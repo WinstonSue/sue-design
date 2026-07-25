@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`time-picker > range-picker > should match snapshot 1`] = `
+"<div class="yc-picker yc-picker-range yc-picker-outlined css-var-root yc-picker-css-var">
+  <!---->
+  <div class="yc-picker-input yc-picker-input-start"><input aria-invalid="false" class="yc-picker-input-start" data-range="start" size="10" placeholder="Start time" value="08:00:00">
+    <!---->
+    <!---->
+  </div>
+  <div class="yc-picker-range-separator"><span aria-label="to" class="yc-picker-separator"><svg class="ycicon yuce-icon ycicon-swap-right" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_arrow_long_right" xlink:href="#yuce-basic_arrow_long_right"></use></svg></span></div>
+  <div class="yc-picker-input yc-picker-input-end"><input aria-invalid="false" class="yc-picker-input-end" data-range="end" size="10" placeholder="End time" value="18:00:00">
+    <!---->
+    <!---->
+  </div>
+  <div class="yc-picker-active-bar" style="position: absolute; width: 0px;"></div><span class="yc-picker-suffix"><svg aria-hidden="true" class="ycicon yuce-icon ycicon-clock-circle" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_time" xlink:href="#yuce-basic_time"></use></svg><!----></span><span role="button" class="yc-picker-clear"><svg class="ycicon yuce-icon ycicon-close-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_clear" xlink:href="#yuce-basic_clear"></use></svg></span>
+</div>"
+`;
+
+exports[`time-picker > should match snapshot 1`] = `
+"<div class="yc-picker yc-picker-outlined css-var-root yc-picker-css-var">
+  <!---->
+  <div class="yc-picker-input"><input aria-invalid="false" size="10" placeholder="Select time" aria-required="false" value="12:30:00"><span class="yc-picker-suffix"><svg aria-hidden="true" class="ycicon yuce-icon ycicon-clock-circle" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_time" xlink:href="#yuce-basic_time"></use></svg><!----></span><span role="button" class="yc-picker-clear"><svg class="ycicon yuce-icon ycicon-close-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_clear" xlink:href="#yuce-basic_clear"></use></svg></span></div>
+</div>"
+`;

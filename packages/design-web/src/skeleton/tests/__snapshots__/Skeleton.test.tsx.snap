@@ -1,0 +1,38 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`skeleton > should match snapshot with all features 1`] = `
+<div
+  class="yc-skeleton yc-skeleton-with-avatar yc-skeleton-active yc-skeleton-round css-var-root"
+>
+  <div
+    class="yc-skeleton-header"
+  >
+    <span
+      class="yc-skeleton-avatar yc-skeleton-avatar-lg yc-skeleton-avatar-circle"
+    />
+  </div>
+  <div
+    class="yc-skeleton-section"
+  >
+    <h3
+      class="yc-skeleton-title"
+      style="width: 50%;"
+    />
+    <ul
+      class="yc-skeleton-paragraph"
+    >
+      
+      <li
+        style="width: 100%;"
+      />
+      <li
+        style="width: 80%;"
+      />
+      <li
+        style="width: 60%;"
+      />
+      
+    </ul>
+  </div>
+</div>
+`;

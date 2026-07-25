@@ -1,0 +1,50 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`statistic > should match snapshot 1`] = `
+<div
+  class="yc-statistic css-var-root"
+>
+  <div
+    class="yc-statistic-header"
+  >
+    <div
+      class="yc-statistic-title"
+    >
+      Account Balance (CNY)
+    </div>
+  </div>
+  
+  <div
+    class="yc-statistic-content"
+  >
+    <span
+      class="yc-statistic-content-prefix"
+    >
+      $
+    </span>
+    <span
+      class="yc-statistic-content-value"
+    >
+      
+      <span
+        class="yc-statistic-content-value-int"
+      >
+        
+        112,893
+      </span>
+      <span
+        class="yc-statistic-content-value-decimal"
+      >
+        .12
+      </span>
+      
+    </span>
+    <span
+      class="yc-statistic-content-suffix"
+    >
+      万
+    </span>
+  </div>
+  
+</div>
+`;

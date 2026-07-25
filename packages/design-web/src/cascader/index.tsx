@@ -1,0 +1,535 @@
+import type { DefaultOptionType, FieldNames, SearchConfig, CascaderProps as VcCascaderProps } from './core'
+import type { App, CSSProperties, SlotsType } from 'vue'
+import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
+import type { SelectCommonPlacement } from '../_util/motion'
+import type { InputStatus } from '../_util/statusUtils'
+import type { VueNode } from '../_util/type'
+import type { Variant } from '../config-provider/context'
+import type { SizeType } from '../config-provider/SizeContext'
+import type { SelectPopupSemanticClassNames, SelectPopupSemanticStyles } from '../select'
+import VcCascader, { SHOW_CHILD, SHOW_PARENT } from './core'
+import { clsx } from '../_util/core'
+import { getTransitionName } from '../_util/core/utils/transition'
+import { omit } from 'es-toolkit'
+import { computed, defineComponent, shallowRef } from 'vue'
+import {
+  getAttrStyleAndClass,
+  useMergeSemantic,
+  useToArr,
+  useToProps,
+  useZIndex,
+} from '../_util/hooks'
+import genPurePanel from '../_util/PurePanel.tsx'
+import { getMergedStatus, getStatusClassNames } from '../_util/statusUtils'
+import { getSlotPropsFnRun, toPropsRefs } from '../_util/tools'
+import { useComponentBaseConfig } from '../config-provider/context'
+import { DefaultRenderEmpty } from '../config-provider/defaultRenderEmpty'
+import { useDisabledContext } from '../config-provider/DisabledContext'
+import useCSSVarCls from '../config-provider/hooks/useCSSVarCls'
+import { useSize } from '../config-provider/hooks/useSize'
+import { useFormItemInputContext } from '../form/context'
+import { useVariants } from '../form/hooks/useVariant'
+import mergedBuiltinPlacements from '../select/mergedBuiltinPlacements'
+import useSelectStyle from '../select/style'
+import useSelectIcons from '../select/useIcons'
+import usePopupRender from '../select/usePopupRender'
+import useShowArrow from '../select/useShowArrow'
+import { useCompactItemContext } from '../space/Compact'
+import useBase from './hooks/useBase'
+import useCheckable from './hooks/useCheckable'
+import useIcons from './hooks/useIcons.tsx'
+import CascaderPanel from './Panel'
+import useStyle from './style'
+
+export type FieldNamesType = FieldNames
+
+export type FilledFieldNamesType = Required<FieldNamesType>
+
+export type CascaderSemanticName = keyof CascaderSemanticClassNames & keyof CascaderSemanticStyles
+
+export interface CascaderSemanticClassNames {
+  root?: string
+  prefix?: string
+  suffix?: string
+  input?: string
+  placeholder?: string
+  content?: string
+  item?: string
+  itemContent?: string
+  itemRemove?: string
+}
+
+export interface CascaderSemanticStyles {
+  root?: CSSProperties
+  prefix?: CSSProperties
+  suffix?: CSSProperties
+  input?: CSSProperties
+  placeholder?: CSSProperties
+  content?: CSSProperties
+  item?: CSSProperties
+  itemContent?: CSSProperties
+  itemRemove?: CSSProperties
+}
+
+function highlightKeyword(str: string, lowerKeyword: string, prefixCls?: string) {
+  const cells = str
+    .toLowerCase()
+    .split(lowerKeyword)
+    .reduce<string[]>(
+      (list, cur, index) => (index === 0 ? [cur] : [...list, lowerKeyword, cur]),
+      [],
+    )
+  const fillCells: any[] = []
+  let start = 0
+
+  cells.forEach((cell, index) => {
+    const end = start + cell.length
+    let originWorld: any = str.slice(start, end)
+    start = end
+
+    if (index % 2 === 1) {
+      originWorld = (
+        <span class={`${prefixCls}-menu-item-keyword`} key={`separator-${index}`}>
+          {originWorld}
+        </span>
+      )
+    }
+
+    fillCells.push(originWorld)
+  })
+
+  return fillCells
+}
+
+const defaultSearchRender: SearchConfig['render'] = (inputValue, path, prefixCls, fieldNames) => {
+  const optionList: any[] = []
+
+  // We do lower here to save perf
+  const lower = inputValue.toLowerCase()
+
+  path.forEach((node, index) => {
+    if (index !== 0) {
+      optionList.push(' / ')
+    }
+
+    let label = node[fieldNames.label!]
+    const type = typeof label
+    if (type === 'string' || type === 'number') {
+      label = highlightKeyword(String(label), lower, prefixCls)
+    }
+
+    optionList.push(label)
+  })
+  return optionList
+}
+
+export type CascaderClassNamesType = SemanticClassNamesType<
+  CascaderProps,
+  CascaderSemanticClassNames,
+  { popup?: SelectPopupSemanticClassNames }
+>
+
+export type CascaderStylesType = SemanticStylesType<
+  CascaderProps,
+  CascaderSemanticStyles,
+  { popup?: SelectPopupSemanticStyles }
+>
+
+export interface CascaderProps<
+  OptionType extends DefaultOptionType = DefaultOptionType,
+  ValueField extends keyof OptionType = keyof OptionType,
+  Multiple extends boolean = boolean,
+> extends Omit<
+    VcCascaderProps<OptionType, ValueField, Multiple>,
+    | 'checkable'
+    | 'className'
+    | 'style'
+    | 'classNames'
+    | 'styles'
+    | 'onChange'
+    | 'onSearch'
+    | 'onPopupVisibleChange'
+    | 'multiple'
+    | 'value'
+  >,
+  /* @vue-ignore */
+  CascaderEmitsProps {
+  value?: any
+  multiple?: boolean
+  size?: SizeType
+  disabled?: boolean
+  placement?: SelectCommonPlacement
+  suffixIcon?: VueNode
+  options?: OptionType[]
+  status?: InputStatus
+
+  rootClass?: string
+  popupRender?: (menu: any) => any
+  popupMenuColumnStyle?: CSSProperties
+  /**
+   * @since 5.13.0
+   * @default "outlined"
+   */
+  variant?: Variant
+  classes?: CascaderClassNamesType
+  styles?: CascaderStylesType
+}
+
+export interface CascaderSlots {
+  suffixIcon?: () => any
+  notFoundContent?: () => any
+  popupRender?: (menu: any) => any
+  displayRender?: (data: { labels: string[], selectedOptions?: DefaultOptionType[] }) => any
+  optionRender?: (option: DefaultOptionType) => any
+  expandIcon?: () => any
+  default?: () => any
+}
+
+export interface CascaderEmits {
+  'openChange': (visible: boolean) => void
+  'change': NonNullable<VcCascaderProps['onChange']>
+  'update:value': (value: any) => void
+  'search': NonNullable<VcCascaderProps['onSearch']>
+}
+export interface CascaderEmitsProps {
+  onOpenChange?: CascaderEmits['openChange']
+  onChange?: CascaderEmits['change']
+  'onUpdate:value'?: CascaderEmits['update:value']
+  onSearch?: CascaderEmits['search']
+}
+
+const InternalCascader = defineComponent<
+  CascaderProps,
+  CascaderEmits,
+  string,
+  SlotsType<CascaderSlots>
+>(
+  (props, { attrs, emit, slots, expose }) => {
+    const {
+      getPopupContainer: getContextPopupContainer,
+      popupOverflow,
+      class: contextClassName,
+      style: contextStyle,
+      classes: contextClassNames,
+      styles: contextStyles,
+      getPrefixCls,
+      expandIcon: contextExpandIcon,
+      loadingIcon: contextLoadingIcon,
+      searchIcon: _contextSearchIcon,
+      clearIcon: contextClearIcon,
+      removeIcon: contextRemoveIcon,
+      suffixIcon: contextSuffixIcon,
+    } = useComponentBaseConfig('cascader', props, ['expandIcon', 'loadingIcon', 'searchIcon', 'clearIcon', 'removeIcon', 'suffixIcon'])
+    // contextSearchIcon is consumed downstream by useShowSearch; reserved for future inline search icon wiring
+    void _contextSearchIcon
+    const {
+      prefixCls: customizePrefixCls,
+      direction: propDirection,
+      variant: customizeVariant,
+      size: customizeSize,
+      disabled: customDisabled,
+      status: customStatus,
+      classes,
+      styles,
+    } = toPropsRefs(
+      props,
+      'prefixCls',
+      'direction',
+      'variant',
+      'size',
+      'disabled',
+      'status',
+      'classes',
+      'styles',
+    )
+
+    const { prefixCls, cascaderPrefixCls, direction: mergedDirection, renderEmpty } = useBase(
+      customizePrefixCls,
+      propDirection,
+    )
+    const isRtl = computed(() => mergedDirection.value === 'rtl')
+    const rootPrefixCls = computed(() => getPrefixCls())
+
+    const rootCls = useCSSVarCls(prefixCls)
+    const cascaderRootCls = useCSSVarCls(cascaderPrefixCls)
+    const [hashId, cssVarCls] = useSelectStyle(prefixCls, rootCls)
+    useStyle(cascaderPrefixCls, cascaderRootCls)
+
+    const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, mergedDirection)
+    const [variant, enableVariantCls] = useVariants('cascader', customizeVariant)
+
+    const mergedSize = useSize(ctx => customizeSize.value ?? compactSize.value ?? ctx)
+
+    const disabled = useDisabledContext()
+    const mergedDisabled = computed(() => customDisabled.value ?? disabled.value)
+
+    const formItemInputContext = useFormItemInputContext()
+    const mergedStatus = computed(() => getMergedStatus(formItemInputContext.value?.status, customStatus.value))
+
+    const mergedProps = computed(() => {
+      return {
+        ...props,
+        variant: variant.value,
+        size: mergedSize.value,
+        status: mergedStatus.value,
+        disabled: mergedDisabled.value,
+      } as CascaderProps
+    })
+
+    const [mergedClassNames, mergedStyles] = useMergeSemantic<
+      CascaderClassNamesType,
+      CascaderStylesType,
+      CascaderProps
+    >(
+      useToArr(contextClassNames, classes),
+      useToArr(contextStyles, styles),
+      useToProps(mergedProps),
+      computed(() => {
+        return {
+          popup: {
+            _default: 'root',
+          },
+        }
+      }),
+    )
+
+    const mergedPopupStyle = computed(() => {
+      const { popupStyle } = props
+      return {
+        ...mergedStyles.value.popup?.root,
+        ...popupStyle,
+      }
+    })
+
+    const [zIndex] = useZIndex(
+      'SelectLike',
+      computed(() => (mergedStyles.value?.popup?.root?.zIndex as number) ?? (mergedPopupStyle.value?.zIndex as number)),
+    )
+
+    const mergedShowSearch = computed(() => {
+      if (!props.showSearch) {
+        return props.showSearch
+      }
+
+      let searchConfig: SearchConfig = {
+        render: defaultSearchRender,
+        onSearch: (...args: Parameters<NonNullable<SearchConfig['onSearch']>>) => {
+          emit('search', ...args)
+        },
+      }
+
+      if (typeof props.showSearch === 'object') {
+        const { onSearch } = props.showSearch
+        searchConfig = {
+          ...searchConfig,
+          ...props.showSearch,
+          onSearch: (...args: Parameters<NonNullable<SearchConfig['onSearch']>>) => {
+            emit('search', ...args)
+            onSearch?.(...args)
+          },
+        }
+      }
+
+      return searchConfig
+    })
+
+    const memoPlacement = computed<SelectCommonPlacement>(() => {
+      if (props.placement !== undefined) {
+        return props.placement
+      }
+      return isRtl.value ? 'bottomRight' : 'bottomLeft'
+    })
+
+    const onPopupVisibleChange = (open: boolean) => {
+      emit('openChange', open)
+    }
+
+    const cascaderRef = shallowRef()
+    expose({
+      focus: () => cascaderRef.value?.focus?.(),
+      blur: () => cascaderRef.value?.blur?.(),
+    })
+
+    return () => {
+      const {
+        rootClass,
+        popupRender,
+        popupMenuColumnStyle,
+        allowClear,
+        expandIcon,
+        transitionName,
+        choiceTransitionName,
+        builtinPlacements,
+        getPopupContainer,
+        displayRender,
+        optionRender,
+        multiple,
+        prefixCls: _prefixCls,
+        direction: _direction,
+        size: _size,
+        disabled: _disabled,
+        status: _status,
+        variant: _variant,
+        classes: _classes,
+        styles: _styles,
+        ...rest
+      } = props
+      const { className, style, restAttrs } = getAttrStyleAndClass(attrs)
+      const mergedSuffixIcon = getSlotPropsFnRun(slots, props, 'suffixIcon', false)
+        ?? contextSuffixIcon.value
+      const showSuffixIcon = useShowArrow(mergedSuffixIcon)
+      const {
+        hasFeedback,
+        isFormItemInput,
+        feedbackIcon,
+      } = formItemInputContext.value || {}
+      const { suffixIcon, removeIcon, clearIcon } = useSelectIcons({
+        ...rest,
+        multiple,
+        hasFeedback,
+        feedbackIcon,
+        showSuffixIcon,
+        suffixIcon: mergedSuffixIcon,
+        removeIcon: (rest as any).removeIcon ?? contextRemoveIcon.value,
+        clearIcon: ((rest as any).allowClear && typeof (rest as any).allowClear === 'object' && (rest as any).allowClear.clearIcon)
+          || contextClearIcon.value,
+        prefixCls: prefixCls.value,
+        componentName: 'Cascader',
+      } as any)
+
+      const mergedAllowClear = (allowClear ?? true) === true ? { clearIcon } : allowClear
+
+      const mergedPopupRender = usePopupRender(slots.popupRender ?? popupRender)
+      const mergedPopupMenuColumnStyle = popupMenuColumnStyle
+
+      const customExpandIcon = getSlotPropsFnRun(slots, props, 'expandIcon', false) ?? expandIcon
+      const { expandIcon: mergedExpandIcon, loadingIcon: mergedLoadingIcon } = useIcons({
+        contextExpandIcon: contextExpandIcon.value,
+        contextLoadingIcon: contextLoadingIcon.value,
+        expandIcon: customExpandIcon,
+        loadingIcon: undefined,
+        isRtl: isRtl.value,
+      })
+
+      const checkable = useCheckable(cascaderPrefixCls.value, multiple)
+
+      const slotNotFound = getSlotPropsFnRun(slots, props, 'notFoundContent', false)
+      let mergedNotFoundContent = slotNotFound
+      if (slotNotFound === undefined) {
+        mergedNotFoundContent = renderEmpty.value?.('Cascader') || <DefaultRenderEmpty componentName="Cascader" />
+      }
+
+      const mergedDisplayRender = slots.displayRender
+        ? (labels: string[], selectedOptions?: DefaultOptionType[]) => slots.displayRender?.({ labels, selectedOptions })
+        : displayRender
+      const mergedOptionRender = slots.optionRender
+        ? (option: DefaultOptionType) => slots.optionRender?.(option)
+        : optionRender
+
+      const mergedPopupClassName = clsx(
+        `${cascaderPrefixCls.value}-dropdown`,
+        {
+          [`${cascaderPrefixCls.value}-dropdown-rtl`]: isRtl.value,
+        },
+        rootClass,
+        mergedClassNames.value?.popup?.root,
+        cssVarCls.value,
+        rootCls.value,
+        cascaderRootCls.value,
+        hashId.value,
+      )
+
+      const mergedClassName = clsx(
+        !customizePrefixCls.value && cascaderPrefixCls.value,
+        {
+          [`${prefixCls.value}-lg`]: mergedSize.value === 'large',
+          [`${prefixCls.value}-sm`]: mergedSize.value === 'small',
+          [`${prefixCls.value}-rtl`]: isRtl.value,
+          [`${prefixCls.value}-${variant.value}`]: enableVariantCls.value,
+          [`${prefixCls.value}-in-form-item`]: isFormItemInput,
+        },
+        getStatusClassNames(prefixCls.value, mergedStatus.value, hasFeedback),
+        compactItemClassnames.value,
+        contextClassName.value,
+        rootClass,
+        mergedClassNames.value?.root,
+        rootCls.value,
+        cascaderRootCls.value,
+        hashId.value,
+        cssVarCls.value,
+        className,
+      )
+      return (
+        <VcCascader
+          {...restAttrs as any}
+          {...omit(rest, ['suffixIcon'])}
+          ref={cascaderRef}
+          classNames={mergedClassNames.value}
+          styles={mergedStyles.value as any}
+          prefixCls={prefixCls.value}
+          popupPrefixCls={customizePrefixCls.value || cascaderPrefixCls.value}
+          className={mergedClassName}
+          style={{ ...mergedStyles.value.root, ...contextStyle.value, ...style }}
+          popupClassName={mergedPopupClassName}
+          popupStyle={{ ...mergedPopupStyle.value, zIndex: zIndex.value }}
+          popupMenuColumnStyle={mergedPopupMenuColumnStyle}
+          placement={memoPlacement.value}
+          direction={mergedDirection.value}
+          builtinPlacements={mergedBuiltinPlacements(builtinPlacements, popupOverflow.value)}
+          allowClear={mergedAllowClear}
+          showSearch={mergedShowSearch.value}
+          notFoundContent={mergedNotFoundContent}
+          expandIcon={mergedExpandIcon}
+          loadingIcon={mergedLoadingIcon}
+          checkable={checkable}
+          suffixIcon={suffixIcon}
+          removeIcon={removeIcon}
+          getPopupContainer={getPopupContainer || getContextPopupContainer}
+          popupRender={mergedPopupRender}
+          transitionName={getTransitionName(rootPrefixCls.value, 'slide-up', transitionName)}
+          choiceTransitionName={getTransitionName(rootPrefixCls.value, '', choiceTransitionName)}
+          displayRender={mergedDisplayRender}
+          optionRender={mergedOptionRender}
+          disabled={mergedDisabled.value}
+          onPopupVisibleChange={onPopupVisibleChange}
+          onChange={(value: any, selectOptions: any) => {
+            emit('change', value, selectOptions)
+            emit('update:value', value)
+          }}
+          v-slots={{
+            default: slots?.default,
+          }}
+        />
+      )
+    }
+  },
+  {
+    name: 'YcCascader',
+    inheritAttrs: false,
+  },
+)
+
+const Cascader = InternalCascader as typeof InternalCascader & {
+  install: (app: App) => void
+  Panel: typeof CascaderPanel
+  SHOW_PARENT: typeof SHOW_PARENT
+  SHOW_CHILD: typeof SHOW_CHILD
+  _InternalPanelDoNotUseOrYouWillBeFired: any
+}
+
+Cascader.Panel = CascaderPanel
+Cascader.SHOW_PARENT = SHOW_PARENT
+Cascader.SHOW_CHILD = SHOW_CHILD
+
+Cascader.install = (app: App) => {
+  app.component(Cascader.name, Cascader)
+  app.component(CascaderPanel.name, CascaderPanel)
+}
+
+// We don't care debug panel
+/* istanbul ignore next */
+const PurePanel = genPurePanel(Cascader, 'popupAlign', (props: any) => omit(props, ['visible']))
+Cascader._InternalPanelDoNotUseOrYouWillBeFired = PurePanel
+
+export { CascaderPanel, SHOW_CHILD, SHOW_PARENT }
+export default Cascader

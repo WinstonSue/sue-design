@@ -1,0 +1,246 @@
+import type { ItemType } from './core'
+import type { App, CSSProperties, SlotsType } from 'vue'
+import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
+import type { VueNode } from '../_util/type.ts'
+import type { SizeType } from '../config-provider/SizeContext.tsx'
+import type { CollapsibleType } from './CollapsePanel.tsx'
+import { RightOutlined } from '../_util/icons'
+import VcCollapse from './core'
+import { classNames } from '../_util/core'
+import { omit } from 'es-toolkit'
+import { computed, defineComponent } from 'vue'
+import {
+  useMergeSemantic,
+  useToArr,
+  useToProps,
+} from '../_util/hooks'
+import initCollapseMotion from '../_util/motion.ts'
+import { toPropsRefs } from '../_util/tools.ts'
+import { resolveSlotsNode } from '../_util/vnode'
+import { checkRenderNode, cloneElement } from '../_util/vueNode.ts'
+import { useComponentBaseConfig } from '../config-provider/context.ts'
+import { useSize } from '../config-provider/hooks/useSize.ts'
+import CollapsePanel, { COLLAPSE_PANEL_MARK } from './CollapsePanel.tsx'
+import useStyle from './style'
+
+export type ExpandIconPlacement = 'start' | 'end'
+
+export type CollapseSemanticName = keyof CollapseSemanticClassNames & keyof CollapseSemanticStyles
+
+export interface CollapseSemanticClassNames {
+  root?: string
+  header?: string
+  title?: string
+  body?: string
+  icon?: string
+}
+
+export interface CollapseSemanticStyles {
+  root?: CSSProperties
+  header?: CSSProperties
+  title?: CSSProperties
+  body?: CSSProperties
+  icon?: CSSProperties
+}
+
+export type CollapseClassNamesType = SemanticClassNamesType<
+  CollapseProps,
+  CollapseSemanticClassNames
+>
+
+export type CollapseStylesType = SemanticStylesType<CollapseProps, CollapseSemanticStyles>
+
+export type CollapseItemType = Omit<ItemType, 'children' | 'classNames'> & {
+  content?: ItemType['children']
+  classes?: ItemType['classNames']
+}
+export interface CollapseProps extends
+  /* @vue-ignore */
+  CollapseEmitsProps {
+  activeKey?: Array<string | number> | string | number
+  defaultActiveKey?: Array<string | number> | string | number
+  /** 手风琴效果 */
+  accordion?: boolean
+  /**
+   * @since 5.25.0
+   */
+  destroyOnHidden?: boolean
+  rootClass?: string
+  bordered?: boolean
+  prefixCls?: string
+  expandIcon?: (panelProps: PanelProps) => any
+  expandIconPlacement?: ExpandIconPlacement
+  ghost?: boolean
+  size?: SizeType
+  collapsible?: CollapsibleType
+  labelRender?: (params: { item: CollapseItemType, index: number }) => any
+  contentRender?: (params: { item: CollapseItemType, index: number }) => any
+  classes?: CollapseClassNamesType
+  styles?: CollapseStylesType
+  items?: CollapseItemType[]
+}
+
+export interface CollapseEmits {
+  change: (key: string[]) => void
+}
+export interface CollapseEmitsProps {
+  onChange?: CollapseEmits['change']
+}
+
+interface PanelProps {
+  isActive?: boolean
+  header?: VueNode
+  className?: string
+  style?: CSSProperties
+  showArrow?: boolean
+  forceRender?: boolean
+  extra?: VueNode
+  collapsible?: CollapsibleType
+}
+
+interface CollapseSlots {
+  default?: () => any
+  expandIcon: (panelProps: PanelProps) => any
+  labelRender: (params: { item: CollapseItemType, index: number }) => any
+  contentRender: (params: { item: CollapseItemType, index: number }) => any
+}
+
+const defaults = {
+  expandIconPlacement: 'start',
+  bordered: true,
+} as any
+const Collapse = defineComponent<
+  CollapseProps,
+  CollapseEmits,
+  string,
+  SlotsType<CollapseSlots>
+>(
+  (props = defaults, { attrs, emit, slots }) => {
+    const {
+      class: contextClassName,
+      style: contextStyle,
+      classes: contextClassNames,
+      styles: contextStyles,
+      direction,
+      prefixCls,
+      getPrefixCls,
+      expandIcon,
+    } = useComponentBaseConfig('collapse', props, ['expandIcon'])
+    const { styles, classes } = toPropsRefs(props, 'styles', 'classes')
+    const mergedSize = useSize<SizeType>(ctxSize => props?.size ?? ctxSize ?? 'medium')
+    const rootPrefixCls = getPrefixCls()
+    const [hashId, cssVarCls] = useStyle(prefixCls)
+    const mergedPlacement = computed(() => props.expandIconPlacement ?? 'start')
+    const mergedProps = computed(() => props)
+    const [mergedClassNames, mergedStyles] = useMergeSemantic<
+      CollapseClassNamesType,
+      CollapseStylesType,
+      CollapseProps
+    >(
+      useToArr(contextClassNames, classes),
+      useToArr(contextStyles, styles),
+      useToProps(mergedProps),
+    )
+
+    const renderExpandIcon = (panelProps: PanelProps = {}) => {
+      const mergedExpandIcon = slots?.expandIcon ?? props?.expandIcon ?? expandIcon.value
+      const icon = typeof mergedExpandIcon === 'function'
+        ? mergedExpandIcon?.(panelProps)
+        : (
+            <RightOutlined
+              rotate={panelProps.isActive ? (direction.value === 'rtl' ? -90 : 90) : undefined}
+              aria-label={panelProps.isActive ? 'expanded' : 'collapsed'}
+            />
+          )
+      return cloneElement(icon, () => {
+        return {
+          class: classNames(
+            icon.props?.class,
+            `${prefixCls.value}-arrow`,
+          ),
+        }
+      })
+    }
+    const openMotion = computed(() => {
+      return {
+        ...initCollapseMotion(rootPrefixCls),
+        appear: false,
+      }
+    })
+    const sourceItems = computed<CollapseItemType[]>(() => {
+      if (props.items) {
+        return props.items
+      }
+
+      return resolveSlotsNode<Record<string, any>>(slots, 'default', undefined, COLLAPSE_PANEL_MARK).map((item) => {
+        return {
+          ...item,
+          label: item.header ?? item.label,
+          content: item.content ?? item.children,
+        }
+      })
+    })
+    return () => {
+      const { bordered, ghost, rootClass, destroyOnHidden } = props
+      const collapseClassName = classNames(
+        `${prefixCls.value}-icon-position-${mergedPlacement.value}`,
+        {
+          [`${prefixCls.value}-borderless`]: !bordered,
+          [`${prefixCls.value}-rtl`]: direction.value === 'rtl',
+          [`${prefixCls.value}-ghost`]: !!ghost,
+          [`${prefixCls.value}-${mergedSize.value}`]: mergedSize.value !== 'medium',
+        },
+        contextClassName.value,
+        (attrs as any).class,
+        rootClass,
+        hashId.value,
+        cssVarCls.value,
+        mergedClassNames.value.root,
+      )
+      const labelRender = slots?.labelRender ?? props?.labelRender
+      const contentRender = slots?.contentRender ?? props?.contentRender
+      const items = sourceItems.value.map((item, index) => {
+        const { classes: itemClasses, ...restItem } = item
+        const label = checkRenderNode(labelRender ? labelRender?.({ item, index }) : item.label)
+        const children = checkRenderNode(contentRender ? contentRender?.({ item, index }) : item.content)
+        const _item: ItemType = {
+          ...restItem,
+          classNames: itemClasses,
+        }
+        if (label) {
+          _item.label = label
+        }
+        if (children) {
+          _item.children = children
+        }
+        return _item
+      })
+      return (
+        <VcCollapse
+          openMotion={openMotion.value}
+          {...omit(attrs, ['class', 'style'])}
+          {...omit(props, ['rootClass', 'items', 'expandIconPlacement', 'classes', 'styles']) as any}
+          class={collapseClassName}
+          prefixCls={prefixCls.value}
+          style={[mergedStyles.value.root, contextStyle.value, (attrs as any).style]}
+          expandIcon={renderExpandIcon}
+          classNames={mergedClassNames.value}
+          styles={mergedStyles.value}
+          onChange={key => emit('change', key)}
+          destroyOnHidden={destroyOnHidden}
+          items={items}
+        />
+      )
+    }
+  },
+  {
+    name: 'YcCollapse',
+    inheritAttrs: false,
+  },
+)
+
+;(Collapse as any).install = (app: App) => {
+  app.component(Collapse.name, Collapse)
+  app.component(CollapsePanel.name, CollapsePanel)
+}
+export default Collapse

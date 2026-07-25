@@ -1,0 +1,38 @@
+# Imperative open
+
+## Description (en-US)
+
+Open a regular drawer imperatively with `Drawer.open`, then update and destroy it from the returned instance.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { Drawer } from '@ylib/design-web'
+
+function openDrawer() {
+  const instance = Drawer.open({
+    title: 'Static Drawer',
+    content: 'This drawer is created by Drawer.open().',
+  })
+
+  setTimeout(() => {
+    instance.update(prevConfig => ({
+      ...prevConfig,
+      title: 'Updated Static Drawer',
+      content: 'The content was updated by instance.update().',
+    }))
+  }, 1000)
+
+  setTimeout(() => {
+    instance.destroy()
+  }, 2500)
+}
+</script>
+
+<template>
+  <yc-button type="primary" @click="openDrawer">
+    Open with Drawer.open
+  </yc-button>
+</template>
+```

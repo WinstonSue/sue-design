@@ -1,0 +1,34 @@
+# badge
+
+## Description (en-US)
+
+FloatButton with Badge.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { QuestionCircleOutlined } from '@ylib/design-web'
+</script>
+
+<template>
+  <yc-float-button shape="circle" style="inset-inline-end: calc(24px + 70px + 70px)" :badge="{ dot: true }" />
+  <yc-float-button-group shape="circle" style="inset-inline-end: calc(24px + 70px)">
+    <yc-float-button href="https://@ylib/design-web.com" :badge="{ count: 5, color: 'blue' }">
+      <template #tooltip>
+        <div>Custom badge color</div>
+      </template>
+    </yc-float-button>
+    <yc-float-button :badge="{ count: 5 }" />
+  </yc-float-button-group>
+  <yc-float-button-group shape="circle">
+    <yc-float-button :badge="{ count: 12 }">
+      <template #icon>
+        <QuestionCircleOutlined />
+      </template>
+    </yc-float-button>
+    <yc-float-button :badge="{ count: 123, overflowCount: 999 }" />
+    <yc-float-back-top :visibility-height="0" />
+  </yc-float-button-group>
+</template>
+```

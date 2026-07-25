@@ -1,0 +1,29 @@
+{
+  "name": "@ylib/design-web-scenarios",
+  "version": "0.0.3-beta",
+  "description": "Ylib Design Web 场景实现 skill：指导使用 @ylib/design-web 编写企业级 Vue3 TSX 页面",
+  "type": "module",
+  "bin": {
+    "design-web-scenarios": "./bin/install.mjs",
+    "ylib-design-web-scenarios": "./bin/install.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "npm run skill:aggregate",
+    "prepack": "npm run build",
+    "skill:aggregate": "node ../design-web-skill/scripts/aggregate-skill.mjs --package-root . --input skill --output dist/design-web-scenarios",
+    "skill:validate": "npm run typecheck && node scripts/validate-skill.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "src"
+  ]
+}

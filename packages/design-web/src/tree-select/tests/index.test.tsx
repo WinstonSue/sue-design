@@ -1,0 +1,493 @@
+import { mount } from '@vue/test-utils'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { nextTick, ref } from 'vue'
+import TreeSelect from '..'
+import Button from '../../button'
+import ConfigProvider from '../../config-provider'
+import Form, { FormItem } from '../../form'
+import Input from '../../input'
+import Compact from '../../space/Compact'
+import { mountTest, rtlTest } from '/@tests/shared'
+
+describe('tree-select', () => {
+  // focusTest(TreeSelect, { refFocus: true })
+  mountTest(TreeSelect)
+  rtlTest(TreeSelect)
+
+  afterEach(() => {
+    document.body.innerHTML = ''
+  })
+
+  describe('treeSelect Custom Icons', () => {
+    it('should support customized icons', () => {
+      const treeData = [
+        {
+          value: 'parent 1',
+          title: 'parent 1',
+          key: '0-1',
+          children: [
+            {
+              value: 'parent 1-0',
+              title: 'parent 1-0',
+              key: '0-1-1',
+              children: [
+                {
+                  value: 'leaf1',
+                  title: 'my leaf',
+                  key: 'random',
+                },
+                {
+                  value: 'leaf2',
+                  title: 'your leaf',
+                  key: 'random1',
+                },
+              ],
+            },
+          ],
+        },
+
+      ]
+      const wrapper = mount({
+        render: () => (
+          <TreeSelect
+            showSearch
+            clearIcon={<span>clear</span>}
+            removeIcon={<span>remove</span>}
+            value={['leaf1', 'leaf2']}
+            placeholder="Please select"
+            multiple
+            allowClear
+            treeDefaultExpandAll
+            treeData={treeData}
+          >
+          </TreeSelect>
+        ),
+      })
+
+      expect(wrapper.html()).toMatchSnapshot()
+    })
+
+    it('should `treeIcon` work', async () => {
+      const treeData = [
+        {
+          value: 'parent 1',
+          title: 'parent 1',
+          key: 'p1',
+          icon: <span class="bamboo"></span>,
+        },
+      ]
+      const open = ref(true)
+      const wrapper = mount(
+        {
+          render: () => (
+            <TreeSelect treeIcon open={open.value} treeData={treeData} />
+          ),
+        },
+        { attachTo: document.body },
+      )
+      await nextTick()
+
+      expect(
+        document.querySelector('.yc-select-tree-treenode .bamboo'),
+      ).toBeTruthy()
+
+      open.value = false
+      await nextTick()
+      wrapper.unmount()
+    })
+  })
+
+  it('should support notFoundContent', async () => {
+    const open = ref(true)
+    const wrapper = mount({
+      render: () => <TreeSelect treeIcon open={open.value} notFoundContent="notFoundContent" />,
+    }, { attachTo: document.body })
+
+    await nextTick()
+    expect(document.querySelector('.yc-select-empty')?.textContent).toBe('notFoundContent')
+
+    open.value = false
+    await nextTick()
+    wrapper.unmount()
+  })
+
+  it('support classes and styles for basic elements (root, prefix, input, suffix, content)', () => {
+    const treeData = [
+      {
+        value: 'parent 1',
+        title: 'parent 1',
+        children: [
+          {
+            value: 'leaf1',
+            title: 'my leaf',
+          },
+        ],
+      },
+    ]
+    const customClassNames = {
+      root: 'test-root',
+      prefix: 'test-prefix',
+      input: 'test-input',
+      suffix: 'test-suffix',
+      content: 'test-content',
+    }
+    const customStyles = {
+      root: { backgroundColor: 'rgb(255, 0, 0)' },
+      prefix: { color: 'rgb(0, 255, 0)' },
+      input: { color: 'rgb(0, 0, 255)' },
+      suffix: { color: 'rgb(255, 255, 0)' },
+      content: { color: 'rgb(255, 192, 203)' },
+    }
+    const wrapper = mount(
+      <TreeSelect
+        classes={customClassNames}
+        styles={customStyles}
+        showSearch
+        prefix="P"
+        suffixIcon={<span />}
+        treeData={treeData}
+      />,
+    )
+
+    const selectRoot = wrapper.find('.yc-tree-select')
+    const prefix = wrapper.find('.yc-select-prefix')
+    const content = wrapper.find('.yc-select-content')
+    const suffix = wrapper.find('.yc-select-suffix')
+    const input = wrapper.find('.yc-select-input')
+
+    expect(selectRoot.classes()).toContain(customClassNames.root)
+    expect(prefix.classes()).toContain(customClassNames.prefix)
+    expect(content.classes()).toContain(customClassNames.content)
+    expect(suffix.classes()).toContain(customClassNames.suffix)
+    expect(input.classes()).toContain(customClassNames.input)
+
+    expect((selectRoot.element as HTMLElement).style.backgroundColor).toBe(
+      'rgb(255, 0, 0)',
+    )
+    expect((prefix.element as HTMLElement).style.color).toBe('rgb(0, 255, 0)')
+    expect((content.element as HTMLElement).style.color).toBe(
+      'rgb(255, 192, 203)',
+    )
+    expect((suffix.element as HTMLElement).style.color).toBe('rgb(255, 255, 0)')
+    expect((input.element as HTMLElement).style.color).toBe('rgb(0, 0, 255)')
+  })
+
+  it('support classNames and styles for placeholder', () => {
+    const treeData = [
+      {
+        value: 'leaf1',
+        title: 'Leaf 1',
+      },
+    ]
+    const customClassNames = {
+      placeholder: 'test-placeholder',
+    }
+    const customStyles = {
+      placeholder: { color: 'rgb(165, 42, 42)' },
+    }
+    const wrapper = mount(
+      <TreeSelect
+        classes={customClassNames}
+        styles={customStyles}
+        placeholder="Please select"
+        treeData={treeData}
+      />,
+    )
+
+    const placeholder = wrapper.find('.yc-select-placeholder')
+
+    expect(placeholder.classes()).toContain(customClassNames.placeholder)
+    expect((placeholder.element as HTMLElement).style.color).toBe(
+      'rgb(165, 42, 42)',
+    )
+  })
+
+  it('support classNames and styles for items (item, itemContent, itemRemove)', async () => {
+    const treeData = [
+      {
+        value: 'parent 1',
+        title: 'parent 1',
+        children: [
+          {
+            value: 'parent 1-0',
+            title: 'parent 1-0',
+            children: [
+              {
+                value: 'leaf1',
+                title: 'my leaf',
+              },
+              {
+                value: 'leaf2',
+                title: 'your leaf',
+              },
+            ],
+          },
+        ],
+      },
+    ]
+    const customClassNames = {
+      item: 'test-item',
+      itemContent: 'test-item-content',
+      itemRemove: 'test-item-remove',
+      popup: {
+        root: 'test-popup',
+        item: 'test-popup-item',
+        itemTitle: 'test-item-title',
+      },
+    }
+    const customStyles = {
+      item: { color: 'rgb(70, 130, 180)' },
+      itemContent: { color: 'rgb(255, 20, 147)' },
+      itemRemove: { color: 'rgb(34, 139, 34)' },
+      popup: {
+        root: { color: 'rgb(255, 165, 0)' },
+        item: { color: 'rgb(0, 0, 0)' },
+        itemTitle: { color: 'rgb(128, 0, 128)' },
+      },
+    }
+    const open = ref(true)
+    const wrapper = mount(
+      <TreeSelect
+        classes={customClassNames}
+        styles={customStyles}
+        multiple
+        value={['leaf1']}
+        open={open.value}
+        treeDefaultExpandAll
+        treeData={treeData}
+      />,
+      { attachTo: document.body },
+    )
+    await nextTick()
+
+    const selectedItem = wrapper.find('.yc-select-selection-item')
+    const itemContent = wrapper.find('.yc-select-selection-item-content')
+    const itemRemove = wrapper.find('.yc-select-selection-item-remove')
+    const popup = document.querySelector(
+      '.yc-tree-select-dropdown',
+    ) as HTMLElement
+
+    expect(popup.classList.contains(customClassNames.popup.root)).toBeTruthy()
+    expect(popup.style.color).toBe('rgb(255, 165, 0)')
+
+    expect(selectedItem.classes()).toContain(customClassNames.item)
+    expect(itemContent.classes()).toContain(customClassNames.itemContent)
+    expect(itemRemove.classes()).toContain(customClassNames.itemRemove)
+
+    expect((selectedItem.element as HTMLElement).style.color).toBe(
+      'rgb(70, 130, 180)',
+    )
+    expect((itemContent.element as HTMLElement).style.color).toBe(
+      'rgb(255, 20, 147)',
+    )
+    expect((itemRemove.element as HTMLElement).style.color).toBe(
+      'rgb(34, 139, 34)',
+    )
+
+    const itemTitle = document.querySelector(
+      '.yc-select-tree-title',
+    ) as HTMLElement
+    if (itemTitle) {
+      expect(
+        itemTitle.classList.contains(customClassNames.popup.itemTitle),
+      ).toBeTruthy()
+      expect(itemTitle.style.color).toBe('rgb(128, 0, 128)')
+    }
+
+    open.value = false
+    await nextTick()
+
+    wrapper.unmount()
+  })
+
+  it('treeSelect ContextIsolator', async () => {
+    const open = ref(true)
+    const wrapper = mount(
+      {
+        render: () => {
+          return (
+            <Compact>
+              <TreeSelect
+                open={open.value}
+                defaultValue="lucy"
+                style={{ width: '120px' }}
+                popupRender={(menu: any) => {
+                  return (
+                    <div>
+                      {menu}
+                      <Button>123</Button>
+                      <Input style={{ width: '50px' }} />
+                    </div>
+                  )
+                }}
+                treeData={[
+                  {
+                    value: 'jack',
+                    title: 'Jack',
+                    children: [{ value: 'Emily', title: 'Emily' }],
+                  },
+                  { value: 'lucy', title: 'Lucy' },
+                ]}
+              />
+              <Button class="test-button">test</Button>
+            </Compact>
+          )
+        },
+      },
+      { attachTo: document.body },
+    )
+    await nextTick()
+
+    const compactButton = wrapper.find('.test-button')
+    const popupElement = document.querySelector('.yc-select-dropdown')
+    // selector should have compact
+    expect(compactButton.exists()).toBeTruthy()
+    expect(compactButton.classes().join(' ')).toContain('compact')
+
+    // popupRender element haven't compact
+    expect(popupElement).toBeInTheDocument()
+    const button = popupElement!.querySelector('button')
+    const input = popupElement!.querySelector('input')
+    expect(button!.className.includes('compact')).toBeFalsy()
+    expect(input!.className.includes('compact')).toBeFalsy()
+
+    open.value = false
+    await nextTick()
+
+    wrapper.unmount()
+  })
+
+  it('should support switcherIcon from ConfigProvider', async () => {
+    const open = ref(true)
+    const treeData = [
+      {
+        value: 'parent 1',
+        title: 'parent 1',
+        key: '0-1',
+        children: [
+          {
+            value: 'parent 1-0',
+            title: 'parent 1-0',
+            key: '0-1-1',
+            children: [
+              { value: 'leaf1', title: 'my leaf', key: 'random' },
+              { value: 'leaf2', title: 'your leaf', key: 'random1' },
+            ],
+          },
+        ],
+      },
+    ]
+    const wrapper = mount(
+      {
+        render: () => {
+          return (
+            <ConfigProvider
+              treeSelect={{
+                switcherIcon: (props: any) => {
+                  return props.expanded
+                    ? (
+                        <span data-testid="custom-expanded">▼</span>
+                      )
+                    : (
+                        <span data-testid="custom-collapsed">▶</span>
+                      )
+                },
+              }}
+            >
+              <TreeSelect open={open.value} treeDefaultExpandAll treeData={treeData} />
+            </ConfigProvider>
+          )
+        },
+      },
+      { attachTo: document.body },
+    )
+    await nextTick()
+
+    const customIcon
+      = document.querySelector('[data-testid="custom-expanded"]')
+        || document.querySelector('[data-testid="custom-collapsed"]')
+
+    expect(customIcon).toBeTruthy()
+
+    open.value = false
+    await nextTick()
+
+    wrapper.unmount()
+  })
+
+  it('should not have any console warnings or errors with events', async () => {
+    const errSpy = vi.spyOn(console, 'error').mockImplementation(() => {})
+    const warnSpy = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const treeData = [
+      {
+        value: 'parent 1',
+        title: 'parent 1',
+        children: [
+          {
+            value: 'parent 1-0',
+            title: 'parent 1-0',
+            children: [
+              { value: 'leaf1', title: 'my leaf' },
+              { value: 'leaf2', title: 'your leaf' },
+            ],
+          },
+        ],
+      },
+    ]
+
+    const handleFocus = vi.fn()
+    const handleFormFocus = vi.fn()
+    const open = ref(true)
+    const wrapper = mount(
+      <TreeSelect
+        onFocus={handleFocus}
+        open={open.value}
+        showSearch={true}
+        placeholder="Please select"
+        treeData={treeData}
+      />,
+    )
+    const formWrapper = mount(
+      <Form>
+        <FormItem>
+          <TreeSelect
+            onFocus={handleFormFocus}
+            open={open.value}
+            showSearch={true}
+            placeholder="Please select"
+            treeData={treeData}
+          />
+        </FormItem>
+      </Form>,
+    )
+
+    await nextTick()
+
+    // 触发focus
+    const select = wrapper.find('.yc-tree-select')
+    await select.trigger('focus')
+
+    const formSelect = formWrapper.find('.yc-tree-select')
+    await formSelect.trigger('focus')
+
+    // 确保控制台没有警告
+    expect(errSpy).not.toHaveBeenCalled()
+    expect(warnSpy).not.toHaveBeenCalled()
+    // 事件是否正确触发
+    expect(handleFocus).toHaveBeenCalled()
+    expect(handleFormFocus).toHaveBeenCalled()
+    // 确保正确渲染
+    expect(
+      wrapper.find('.yc-select-dropdown'),
+    ).toBeTruthy()
+    expect(
+      formWrapper.find('.yc-select-dropdown'),
+    ).toBeTruthy()
+    // 清理
+    await nextTick()
+    errSpy.mockRestore()
+    warnSpy.mockRestore()
+    wrapper.unmount()
+    formWrapper.unmount()
+  })
+})

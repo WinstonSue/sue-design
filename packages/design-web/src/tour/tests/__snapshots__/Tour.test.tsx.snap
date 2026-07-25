@@ -1,0 +1,94 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`tour > should render correct snapshot 1`] = `
+<div
+  class="yc-tour-panel"
+>
+  <div
+    class="yc-tour-section"
+  >
+    <button
+      aria-label="Close"
+      class="yc-tour-close"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="ycicon yuce-icon ycicon-close yc-tour-close-icon"
+        fill="currentColor"
+        focusable="false"
+        height="1em"
+        width="1em"
+      >
+        <use
+          href="#yuce-basic_close"
+          xlink:href="#yuce-basic_close"
+        />
+      </svg>
+    </button>
+    <!---->
+    <div
+      class="yc-tour-header"
+    >
+      <div
+        class="yc-tour-title"
+      >
+        Step 1
+      </div>
+    </div>
+    <div
+      class="yc-tour-description"
+    >
+      Desc 1
+    </div>
+    <div
+      class="yc-tour-footer"
+    >
+      <div
+        class="yc-tour-indicators"
+      >
+        
+        <span
+          class="yc-tour-indicator-active yc-tour-indicator"
+        />
+        <span
+          class="yc-tour-indicator"
+        />
+        
+      </div>
+      <div
+        class="yc-tour-actions"
+      >
+        
+        <!---->
+        <button
+          class="yc-btn css-var-root yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-sm yc-tour-next-btn"
+          type="button"
+        >
+          <transition-stub
+            appear="true"
+            css="true"
+            enteractiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare "
+            enterfromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare yc-btn-loading-icon-motion-enter-start"
+            entertoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-active yc-btn-loading-icon-motion-enter-active"
+            leaveactiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active"
+            leavefromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave"
+            leavetoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active"
+            name="yc-btn-loading-icon-motion"
+            persisted="false"
+          >
+            <!---->
+          </transition-stub>
+          
+          <span>
+            Next
+          </span>
+          
+          <!---->
+        </button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+`;

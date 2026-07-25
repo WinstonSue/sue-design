@@ -1,0 +1,43 @@
+# Max Count
+
+## Description (en-US)
+
+Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { UploadOutlined } from '@ylib/design-web'
+</script>
+
+<template>
+  <yc-space direction="vertical" style="width: 100%" size="large">
+    <yc-upload
+      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      list-type="picture"
+      :max-count="1"
+    >
+      <yc-button>
+        <template #icon>
+          <UploadOutlined />
+        </template>
+        Upload (Max: 1)
+      </yc-button>
+    </yc-upload>
+    <yc-upload
+      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      list-type="picture"
+      :max-count="3"
+      multiple
+    >
+      <yc-button>
+        <template #icon>
+          <UploadOutlined />
+        </template>
+        Upload (Max: 3)
+      </yc-button>
+    </yc-upload>
+  </yc-space>
+</template>
+```

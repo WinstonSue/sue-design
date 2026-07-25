@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "jsx": "react-jsx",
+    "lib": ["dom", "es2017"],
+    "module": "esnext",
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@ylib/design-web-react": ["./components/index.ts"],
+      "@ylib/design-web-react/*": ["./components/*"]
+    },
+    "resolvePackageJsonExports": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "stripInternal": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["components/**/*", "scripts/**/*", "tests/**/*", "*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

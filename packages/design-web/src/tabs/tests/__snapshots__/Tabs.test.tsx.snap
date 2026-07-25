@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`tabs > matches snapshot 1`] = `
+"<div class="yc-tabs yc-tabs-top css-var-root yc-tabs-css-var">
+  <div class="yc-tabs-nav" role="tablist" aria-orientation="horizontal">
+    <!--v-if-->
+    <div class="yc-tabs-nav-wrap">
+      <div class="yc-tabs-nav-list" style="transform: translate(0px, 0px);">
+        <div data-node-key="1" class="yc-tabs-tab yc-tabs-tab-active">
+          <div role="tab" aria-selected="true" class="yc-tabs-tab-btn" tabindex="0"><span>Tab 1</span></div>
+        </div>
+        <div data-node-key="2" class="yc-tabs-tab">
+          <div role="tab" aria-selected="false" class="yc-tabs-tab-btn" tabindex="-1"><span>Tab 2</span></div>
+        </div>
+        <div data-node-key="3" class="yc-tabs-tab">
+          <div role="tab" aria-selected="false" class="yc-tabs-tab-btn" tabindex="-1"><span>Tab 3</span></div>
+        </div>
+        <!--v-if-->
+        <div class="yc-tabs-ink-bar yc-tabs-ink-bar-animated"></div>
+      </div>
+    </div>
+    <div class="yc-tabs-nav-operations yc-tabs-nav-operations-hidden"><button id="null-more" type="button" class="yc-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><svg class="ycicon yuce-icon ycicon-ellipsis" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+          <use href="#yuce-basic_more" xlink:href="#yuce-basic_more"></use>
+        </svg></button>
+      <!---->
+      <!--v-if-->
+    </div>
+    <!--v-if-->
+  </div>
+  <div class="yc-tabs-content-holder" rtl="false" mobile="false">
+    <div class="yc-tabs-content yc-tabs-content-top">
+      <!--v-if-->
+      <div role="tabpanel" tabindex="0" aria-hidden="false" class="yc-tabs-tabpane yc-tabs-tabpane-active">Content 1</div>
+      <!--v-if-->
+      <!--v-if-->
+      <!--v-if-->
+      <!--v-if-->
+    </div>
+  </div>
+</div>"
+`;

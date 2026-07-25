@@ -1,0 +1,141 @@
+---
+category: Components
+group: Other
+title: App
+description: Application wrapper for some global usages.
+cover: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*HJz8SZos2wgAAAAAAAAAAAAADrJ8AQ/original
+coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*oC92TK44Ex8AAAAAAAAAAAAADrJ8AQ/original
+demo:
+  cols: 2
+---
+## When To Use {#when-to-use}
+
+- Provide reset styles based on `.yc-app` element.
+- You could use static methods of `message/notification/Modal` form `useApp` without writing `contextHolder` manually.
+
+## Examples {#examples}
+
+<demo-group>
+  <demo src="./demo/basic.vue">Basic</demo>
+  <demo src="./demo/config.vue">Hooks config</demo>
+</demo-group>
+
+```html
+<!-- myPage.vue -->
+<template>
+  <yc-space>
+    <yc-button type="primary" @click="showMessage">Open message</yc-button>
+    <yc-button type="primary" @click="showModal">Open modal</yc-button>
+    <yc-button type="primary" @click="showNotification">Open notification</yc-button>
+  </yc-space>
+</template>
+
+<script setup lang="ts">
+  import { App } from '@ylib/design-web';
+
+  const { message, modal, notification } = App.useApp();
+
+  const showMessage = () => {
+    message.success('Success!');
+  };
+
+  const showModal = () => {
+    modal.warning({
+      title: 'This is a warning message',
+      content: 'some messages...some messages...',
+    });
+  };
+
+  const showNotification = () => {
+    notification.info({
+      message: `Notification topLeft`,
+      description: 'Hello, Antdv Next!!',
+      placement: 'topLeft',
+    });
+  };
+</script>
+```
+
+```html
+<!-- myPage2.vue -->
+<script setup lang="ts">
+  import { App } from '@ylib/design-web'
+
+  const { message, modal, notification } = App.useApp();
+
+  const showMessage = () => {
+    message.success('Success!');
+  };
+
+  const showNotification = () => {
+    notification.info({
+      title: 'Notification',
+      description: 'Hello, Antdv Next!!',
+    });
+  };
+</script>
+
+<template>
+  <yc-space wrap>
+    <yc-button type="primary" @click="showMessage">
+      Message for only one
+    </yc-button>
+    <yc-button type="primary" @click="showNotification">
+      Notification for bottomLeft
+    </yc-button>
+  </yc-space>
+</template>
+
+```
+
+## How to use
+
+### Basic usage
+
+App provides upstream and downstream method calls through `provide/inject`, because useApp needs to be used as a subcomponent, we recommend encapsulating App at the top level in the application.
+
+Note: App.useApp must be available under App.
+
+#### Embedded usage scenarios (if not necessary, try not to do nesting)
+
+```html
+<yc-app>
+  <yc-space>
+    ...
+    <yc-app>...</yc-app>
+  </yc-space>
+</yc-app>
+```
+
+#### Sequence with ConfigProvider
+
+The App component can only use the token in the `ConfigProvider`, if you need to use the Token, the ConfigProvider and the App component must appear in pairs.
+
+```html
+<yc-config-provider theme="{{ ... }}">
+  <yc-app>...</yc-app>
+</yc-config-provider>
+```
+
+## API
+
+### Property {#property}
+
+Common props ref：[Common props](/docs/vue/common-props)
+
+
+| Property     | Description                                               | Type               | Default | Version |
+| ------------ | --------------------------------------------------------- | ------------------ | ------- | ------- |
+| message      | Global config for Message                                 | MessageConfig      | -       |         |
+| notification | Global config for Notification                            | NotificationConfig | -       |         |
+| component    | Config render element, if`false` will not create DOM node | any                | div     |         |
+
+## Design Token
+
+<ComponentTokenTable component="App"></ComponentTokenTable>
+
+## FAQ
+
+### CSS Var doesn't work inside `<yc-app :component="false">` {#faq-css-var-component-false}
+
+Make sure the App `component` is a valid html tag, so when you're turning on CSS variables, there's a container to hold the CSS class name. If not set, it defaults to the `div` tag. If set to `false`, no additional DOM nodes will be created, and no default styles will be provided.

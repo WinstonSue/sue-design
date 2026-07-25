@@ -1,0 +1,47 @@
+# Search box
+
+## Description (en-US)
+
+Example of creating a search box by grouping a standard input with a search button.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { AudioOutlined } from '@ylib/design-web'
+
+function onSearch(value: string, _e?: Event, info?: { source?: string }) {
+  console.log(info?.source, value)
+}
+</script>
+
+<template>
+  <yc-space direction="vertical">
+    <yc-input-search placeholder="input search text" style="width: 200px;" @search="onSearch" />
+    <yc-input-search placeholder="input search text" allow-clear style="width: 200px;" @search="onSearch" />
+    <yc-space-compact>
+      <yc-space-addon>https://</yc-space-addon>
+      <yc-input-search placeholder="input search text" allow-clear @search="onSearch" />
+    </yc-space-compact>
+
+    <yc-input-search placeholder="input search text" enter-button @search="onSearch" />
+    <yc-input-search
+      placeholder="input search text"
+      allow-clear
+      enter-button="Search"
+      size="large"
+      @search="onSearch"
+    />
+    <yc-input-search
+      placeholder="input search text"
+      enter-button="Search"
+      size="large"
+      @search="onSearch"
+    >
+      <template #suffix>
+        <AudioOutlined style="font-size: 16px; color: #1677ff;" />
+      </template>
+    </yc-input-search>
+  </yc-space>
+</template>
+```

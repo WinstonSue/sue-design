@@ -1,0 +1,30 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`checkable-tag > should match snapshot - checked 1`] = `"<span role="checkbox" aria-checked="true" tabindex="0" class="yc-tag yc-tag-checkable yc-tag-checkable-checked css-var-root"><!----><span>Checked</span></span>"`;
+
+exports[`checkable-tag > should match snapshot - unchecked 1`] = `"<span role="checkbox" aria-checked="false" tabindex="0" class="yc-tag yc-tag-checkable css-var-root"><!----><span>Unchecked</span></span>"`;
+
+exports[`checkable-tag-group > should match snapshot 1`] = `"<div class="yc-tag-checkable-group css-var-root"><span role="checkbox" aria-checked="false" tabindex="0" class="yc-tag yc-tag-checkable yc-tag-checkable-group-item css-var-root"><!----><span>A</span></span><span role="checkbox" aria-checked="true" tabindex="0" class="yc-tag yc-tag-checkable yc-tag-checkable-checked yc-tag-checkable-group-item css-var-root"><!----><span>B</span></span><span role="checkbox" aria-checked="false" tabindex="0" class="yc-tag yc-tag-checkable yc-tag-checkable-group-item css-var-root"><!----><span>C</span></span></div>"`;
+
+exports[`tag > should match snapshot - basic 1`] = `"<span class="yc-tag yc-tag-filled css-var-root">Basic Tag<!----><!----><!----></span>"`;
+
+exports[`tag > should match snapshot - closable 1`] = `"<span class="yc-tag yc-tag-filled css-var-root">Closable Tag<svg role="button" tabIndex="0" aria-label="Close" class="ycicon yuce-icon ycicon-close yc-tag-close-icon" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_close" xlink:href="#yuce-basic_close"></use></svg><!----><!----></span>"`;
+
+exports[`tag > should match snapshot - disabled href 1`] = `
+"<a class="yc-tag yc-tag-filled yc-tag-disabled css-var-root" aria-disabled="true">Disabled Link
+  <!---->
+  <!---->
+  <!---->
+</a>"
+`;
+
+exports[`tag > should match snapshot - preset color 1`] = `"<span class="yc-tag yc-tag-filled yc-tag-blue css-var-root">Blue Tag<!----><!----><!----></span>"`;
+
+exports[`tag > should match snapshot - status color 1`] = `"<span class="yc-tag yc-tag-filled yc-tag-success css-var-root">Success Tag<!----><!----><!----></span>"`;
+
+exports[`tag > should match snapshot - with icon 1`] = `
+"<span class="yc-tag yc-tag-filled css-var-root"><span class="ycicon">!</span><span>Icon Tag</span>
+<!---->
+<!---->
+<!----></span>"
+`;

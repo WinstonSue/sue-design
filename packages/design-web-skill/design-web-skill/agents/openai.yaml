@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ylib Web 实现策略"
+  short_description: "生成和评审 @ylib/design-web Vue3 TSX"
+  default_prompt: "使用 $design-web-skill 将设计稿组件树映射为基于 @ylib/design-web 的 Vue3 TSX。"

@@ -1,0 +1,83 @@
+<docs lang="zh-CN">
+自定义语义化结构的样式和类名。支持对象和函数两种形式。
+</docs>
+
+<docs lang="en-US">
+Customize semantic structure styles and class names. Supports both object and function forms.
+</docs>
+
+<script setup lang="ts">
+import type { SplitterProps } from '@ylib/design-web'
+
+const stylesObject: SplitterProps['styles'] = {
+  root: { backgroundColor: '#fffbe6' },
+  dragger: { backgroundColor: 'rgba(194,223,252,0.4)' },
+}
+
+const stylesFn: SplitterProps['styles'] = ({ props }) => {
+  if (props.orientation === 'horizontal') {
+    return {
+      root: {
+        borderWidth: '2px',
+        borderStyle: 'dashed',
+        marginBottom: '10px',
+      },
+    }
+  }
+  return {}
+}
+</script>
+
+<template>
+  <yc-flex vertical gap="large">
+    <yc-splitter
+      style="height: 200px"
+      root-class="shadow-secondary"
+      :styles="stylesObject"
+    >
+      <yc-splitter-panel>
+        <yc-flex justify="center" align="center" style="height: 100%">
+          <yc-editable-text type="secondary" :level="5" style="color: #000">
+            First
+          </yc-editable-text>
+        </yc-flex>
+      </yc-splitter-panel>
+      <yc-splitter-panel>
+        <yc-flex justify="center" align="center" style="height: 100%">
+          <yc-editable-text type="secondary" :level="5" style="color: #000">
+            Second
+          </yc-editable-text>
+        </yc-flex>
+      </yc-splitter-panel>
+    </yc-splitter>
+    <yc-splitter
+      style="height: 200px"
+      root-class="shadow-secondary"
+      :styles="stylesFn"
+    >
+      <yc-splitter-panel>
+        <yc-flex justify="center" align="center" style="height: 100%">
+          <yc-editable-text type="secondary" :level="5">
+            First
+          </yc-editable-text>
+        </yc-flex>
+      </yc-splitter-panel>
+      <yc-splitter-panel>
+        <yc-flex justify="center" align="center" style="height: 100%">
+          <yc-editable-text type="secondary" :level="5">
+            Second
+          </yc-editable-text>
+        </yc-flex>
+      </yc-splitter-panel>
+    </yc-splitter>
+  </yc-flex>
+</template>
+
+<style scoped>
+.shadow-secondary {
+  box-shadow:
+    0 6px 16px 0 rgba(0, 0, 0, 0.08),
+    0 3px 6px -4px rgba(0, 0, 0, 0.12),
+    0 9px 28px 8px rgba(0, 0, 0, 0.05);
+}
+</style>

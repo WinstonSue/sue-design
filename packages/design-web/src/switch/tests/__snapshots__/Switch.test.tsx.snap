@@ -1,0 +1,25 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`switch > should match snapshot 1`] = `
+"<button checked="true" type="button" role="switch" aria-checked="true" class="yc-switch css-var-root yc-switch-checked">
+  <div class="yc-switch-handle">
+    <!---->
+  </div><span class="yc-switch-inner"><span class="yc-switch-inner-checked">ON</span><span class="yc-switch-inner-unchecked">OFF</span></span>
+</button>"
+`;
+
+exports[`switch > should match snapshot with loading 1`] = `
+"<button checked="false" type="button" role="switch" aria-checked="false" disabled="" class="yc-switch yc-switch-loading css-var-root yc-switch-disabled">
+  <div class="yc-switch-handle"><svg class="ycicon yuce-icon ycicon-loading yc-switch-loading-icon" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-colored_loader" xlink:href="#yuce-colored_loader"></use>
+    </svg></div><span class="yc-switch-inner"><span class="yc-switch-inner-checked">ON</span><span class="yc-switch-inner-unchecked">OFF</span></span>
+</button>"
+`;
+
+exports[`switch > should match snapshot with small size 1`] = `
+"<button checked="true" type="button" role="switch" aria-checked="true" class="yc-switch yc-switch-small css-var-root yc-switch-checked">
+  <div class="yc-switch-handle">
+    <!---->
+  </div><span class="yc-switch-inner"><span class="yc-switch-inner-checked"><!----></span><span class="yc-switch-inner-unchecked"><!----></span></span>
+</button>"
+`;

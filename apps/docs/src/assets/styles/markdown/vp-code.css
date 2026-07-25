@@ -1,0 +1,12 @@
+:root {
+  --yc-doc-dark: #f8f8f2;
+  --yc-doc-light: #282a36;
+}
+
+.dark .yc-doc-code span {
+  color: var(--yc-doc-dark, inherit);
+}
+
+html:not(.dark) .yc-doc-code span {
+  color: var(--yc-doc-light, inherit);
+}

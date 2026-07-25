@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`badge.Ribbon > should match ribbon snapshot 1`] = `
+"<div class="yc-ribbon-wrapper css-var-root">
+  <div style="height: 100px;">Content</div>
+  <div class="yc-ribbon yc-ribbon-placement-end yc-ribbon-color-magenta"><span class="yc-ribbon-content">Hippies</span>
+    <div class="yc-ribbon-corner"></div>
+  </div>
+</div>"
+`;

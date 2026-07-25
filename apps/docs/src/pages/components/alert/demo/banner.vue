@@ -1,0 +1,21 @@
+<docs lang="zh-CN">
+页面顶部通告形式，默认有图标且 `type` 为 'warning'。
+</docs>
+
+<docs lang="en-US">
+Display Alert as a banner at top of page.
+</docs>
+
+<template>
+  <yc-alert title="Warning text" banner />
+  <br>
+  <yc-alert
+    title="Very long warning text warning text text text text text text text"
+    banner
+    closable
+  />
+  <br>
+  <yc-alert :show-icon="false" title="Warning text without icon" banner />
+  <br>
+  <yc-alert type="error" title="Error text" banner />
+</template>

@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`mentions > matches snapshot 1`] = `
+"<div class="yc-mentions css-var-root yc-mentions-css-var yc-mentions-outlined yc-mentions css-var-root yc-mentions-css-var"><textarea rows="1" class="vc-textarea" value=""></textarea>
+  <!---->
+</div>"
+`;
+
+exports[`mentions > matches snapshot with features 1`] = `"<span class="yc-mentions-affix-wrapper yc-mentions-outlined yc-mentions-status-error yc-mentions yc-mentions-lg snap-root css-var-root yc-mentions-css-var yc-mentions-has-suffix"><!----><textarea rows="1" class="vc-textarea" value="hello"></textarea><!----><span class="yc-mentions-suffix"><button type="button" class="yc-mentions-clear-icon"><svg class="ycicon yuce-icon ycicon-close-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_clear" xlink:href="#yuce-basic_clear"></use></svg></button><!----></span></span>"`;

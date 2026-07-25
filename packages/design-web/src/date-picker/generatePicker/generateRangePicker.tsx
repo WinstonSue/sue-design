@@ -1,0 +1,358 @@
+import type { PickerMode, PickerRef } from '../core'
+import type { GenerateConfig } from '../core/generate'
+import type { SlotsType } from 'vue'
+import type { AnyObject, VueNode } from '../../_util/type'
+import type { RangePickerProps } from './interface'
+import { SwapRightOutlined } from '../../_util/icons'
+import { RangePicker } from '../core'
+import { clsx } from '../../_util/core'
+import { getTransitionName } from '../../_util/core/utils/transition'
+import { computed, defineComponent, shallowRef } from 'vue'
+import { ContextIsolator } from '../../_util/ContextIsolator'
+import { getAttrStyleAndClass, useZIndex } from '../../_util/hooks'
+import { getMergedStatus, getStatusClassNames } from '../../_util/statusUtils'
+import { getSlotPropsFnRun, toPropsRefs } from '../../_util/tools'
+import { useComponentBaseConfig } from '../../config-provider/context'
+import { useDisabledContext } from '../../config-provider/DisabledContext'
+import useCSSVarCls from '../../config-provider/hooks/useCSSVarCls'
+import { useSize } from '../../config-provider/hooks/useSize'
+import { useFormItemInputContext } from '../../form/context'
+import { useVariants } from '../../form/hooks/useVariant'
+import useLocale from '../../locale/useLocale'
+import { useCompactItemContext } from '../../space/Compact'
+import useMergedPickerSemantic from '../hooks/useMergedPickerSemantic'
+import enUS from '../locale/en_US'
+import useStyle from '../style'
+import { getRangePlaceholder, useIcons } from '../util'
+import { TIME } from './constant'
+import SuffixIcon from './SuffixIcon'
+import useComponents from './useComponents'
+
+export interface RangePickerEmits<DateType = AnyObject> {
+  'change': (dates: DateType[] | null, dateStrings: [string, string]) => void
+  'update:value': (dates: DateType[] | null) => void
+  'calendarChange': (dates: DateType[], dateStrings: [string, string], info: any) => void
+  'panelChange': (dates: DateType[], modes: [PickerMode, PickerMode]) => void
+  'openChange': (open: boolean) => void
+  'ok': (dates: DateType[]) => void
+  'focus': (e: FocusEvent, info: any) => void
+  'blur': (e: FocusEvent, info: any) => void
+  'keydown': (e: KeyboardEvent, preventDefault: VoidFunction) => void
+}
+
+export interface RangePickerSlots {
+  suffixIcon?: () => any
+  renderExtraFooter?: (mode: PickerMode) => any
+  panelRender?: (originPanel: VueNode) => any
+  inputRender?: (props: Record<string, any>) => any
+  cellRender?: (ctx: { current: AnyObject, info: any }) => any
+  [key: string]: any
+}
+
+export interface RangePickerEmitsProps<DateType = AnyObject> {
+  onChange?: RangePickerEmits<DateType>['change']
+  'onUpdate:value'?: RangePickerEmits<DateType>['update:value']
+  onCalendarChange?: RangePickerEmits<DateType>['calendarChange']
+  onPanelChange?: RangePickerEmits<DateType>['panelChange']
+  onOpenChange?: RangePickerEmits<DateType>['openChange']
+  onOk?: RangePickerEmits<DateType>['ok']
+  onFocus?: RangePickerEmits<DateType>['focus']
+  onBlur?: RangePickerEmits<DateType>['blur']
+  onKeydown?: RangePickerEmits<DateType>['keydown']
+}
+
+export interface InternalRangePickerProps<DateType extends AnyObject = AnyObject> extends RangePickerProps<DateType>,
+  /* @vue-ignore */
+  Omit<RangePickerEmitsProps<DateType>, keyof RangePickerProps<DateType>> {}
+
+function generateRangePicker<DateType extends AnyObject = AnyObject>(generateConfig: GenerateConfig<DateType>) {
+  type DateRangePickerProps = RangePickerProps<DateType>
+
+  const RangePickerComponent = defineComponent<
+    InternalRangePickerProps<DateType>,
+    RangePickerEmits<DateType>,
+    string,
+    SlotsType<RangePickerSlots>
+  >(
+    (props, { slots, attrs, emit, expose }) => {
+      const {
+        size: customizeSize,
+        disabled: customDisabled,
+        status: customStatus,
+        variant: customVariant,
+        classes,
+        styles,
+        rootClass,
+      } = toPropsRefs(
+        props,
+        'size',
+        'disabled',
+        'status',
+        'variant',
+        'classes',
+        'styles',
+        'rootClass',
+        'separator',
+      )
+
+      const pickerType = computed(() => (props.picker === TIME ? 'timePicker' : 'datePicker'))
+
+      const {
+        prefixCls,
+        direction,
+        getPopupContainer,
+        rootPrefixCls,
+        class: contextClassName,
+        style: contextStyle,
+        separator: contextSeparator,
+      } = useComponentBaseConfig('rangePicker' as any, props as any, ['separator'], 'picker')
+
+      const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction)
+      const mergedSize = useSize(ctx => customizeSize.value ?? compactSize.value ?? ctx)
+
+      const disabled = useDisabledContext()
+      const mergedDisabled = computed(() => customDisabled.value ?? disabled.value)
+
+      const mergedProps = computed(() => ({
+        ...props,
+        size: mergedSize.value,
+        disabled: mergedDisabled.value,
+        status: customStatus.value,
+        variant: customVariant.value,
+      } as DateRangePickerProps))
+
+      const [mergedClassNames, mergedStyles] = useMergedPickerSemantic<DateRangePickerProps>(
+        pickerType.value as any,
+        classes as any,
+        styles as any,
+        mergedProps,
+      )
+
+      const innerRef = shallowRef<PickerRef>()
+
+      const [variant, enableVariantCls] = useVariants('rangePicker', customVariant)
+
+      const rootCls = useCSSVarCls(prefixCls)
+      const [hashId, cssVarCls] = useStyle(prefixCls, rootCls)
+
+      const mergedRootClassName = computed(() => clsx(
+        hashId.value,
+        cssVarCls.value,
+        rootCls.value,
+        rootClass.value,
+      ))
+
+      const [contextLocale] = useLocale('Calendar', enUS)
+      const locale = computed(() => ({
+        ...contextLocale?.value,
+        ...(props.locale ?? {}),
+      }))
+
+      const [zIndex] = useZIndex('DatePicker', computed(() => mergedStyles.value?.popup?.root?.zIndex as number))
+
+      const triggerChange = (dates: DateType[] | null, dateStrings: [string, string]) => {
+        emit('update:value', dates)
+        emit('change', dates, dateStrings)
+      }
+
+      const handleCalendarChange = (dates: DateType[], dateStrings: [string, string], info: any) => {
+        emit('calendarChange', dates, dateStrings, info)
+      }
+
+      const handlePanelChange = (values: DateType[], modes: [PickerMode, PickerMode]) => {
+        emit('panelChange', values, modes)
+      }
+
+      const handleOpenChange = (open: boolean) => {
+        emit('openChange', open)
+      }
+
+      const handleOk = (values: DateType[]) => {
+        emit('ok', values)
+      }
+
+      const handleFocus = (e: FocusEvent, info: any) => {
+        emit('focus', e, info)
+      }
+
+      const handleBlur = (e: FocusEvent, info: any) => {
+        emit('blur', e, info)
+      }
+
+      const handleKeyDown = (e: KeyboardEvent, preventDefault: VoidFunction) => {
+        emit('keydown', e, preventDefault)
+      }
+
+      const resolveRender = (
+        key: keyof RangePickerSlots,
+        args: any[],
+        slotParams: any,
+      ) => {
+        const slot = (slots as any)?.[key]
+        if (slot) {
+          return slot(slotParams)
+        }
+        const propValue = (props as any)[key]
+        if (typeof propValue === 'function') {
+          return propValue(...args)
+        }
+        return propValue
+      }
+
+      expose({
+        focus: (options?: FocusOptions) => innerRef.value?.focus?.(options as any),
+        blur: () => innerRef.value?.blur?.(),
+        nativeElement: computed(() => innerRef.value?.nativeElement),
+      })
+
+      return () => {
+        const {
+          placeholder,
+          components,
+          placement,
+          suffixIcon,
+          allowClear,
+          rootClass: _rootClass,
+          classes: _classes,
+          styles: _styles,
+          status: _status,
+          variant: _variant,
+          size: _size,
+          disabled: _disabled,
+          locale: _locale,
+          getPopupContainer: _getPopupContainer,
+          ...restProps
+        } = props as DateRangePickerProps
+
+        const { className, style, restAttrs } = getAttrStyleAndClass(attrs, undefined, props)
+
+        const mergedSuffixIcon = getSlotPropsFnRun(slots, { suffixIcon }, 'suffixIcon', false)
+
+        const [mergedAllowClear] = useIcons({ allowClear }, prefixCls.value)
+
+        const mergedComponents = useComponents(components as any)
+
+        const formItemContext = useFormItemInputContext()
+        const { hasFeedback, status: contextStatus, feedbackIcon } = formItemContext.value
+
+        const mergedStatus = getMergedStatus(contextStatus, customStatus.value)
+
+        const suffixNode = (
+          <SuffixIcon
+            {...{
+              picker: props.picker,
+              hasFeedback,
+              feedbackIcon,
+              suffixIcon: mergedSuffixIcon,
+            }}
+          />
+        )
+
+        const mergedClassName = clsx(
+          {
+            [`${prefixCls.value}-${mergedSize.value}`]: mergedSize.value,
+            [`${prefixCls.value}-${variant.value}`]: enableVariantCls.value,
+          },
+          getStatusClassNames(prefixCls.value, mergedStatus, hasFeedback),
+          compactItemClassnames.value,
+          contextClassName?.value,
+          className,
+        )
+
+        const mergedStyle = {
+          ...contextStyle?.value,
+          ...style,
+        }
+
+        const cellRender = slots.cellRender || (props as any).cellRender
+          ? (current: AnyObject, info: any) => resolveRender('cellRender', [current, info], { current, info })
+          : undefined
+
+        const renderExtraFooter = slots.renderExtraFooter || (props as any).renderExtraFooter
+          ? (mode: PickerMode) => resolveRender('renderExtraFooter', [mode], mode)
+          : undefined
+
+        const panelRender = slots.panelRender || (props as any).panelRender
+          ? (panel: VueNode) => resolveRender('panelRender', [panel], panel)
+          : undefined
+
+        const inputRender = slots.inputRender || (props as any).inputRender
+          ? (inputProps: Record<string, any>) => resolveRender('inputRender', [inputProps], inputProps)
+          : undefined
+        const _contextSeparator = getSlotPropsFnRun({}, {
+          separator: contextSeparator?.value,
+        }, 'separator', false)
+        const separator = getSlotPropsFnRun(slots, props, 'separator', false) || _contextSeparator
+        const mergedSeparator = separator ?? _contextSeparator
+
+        return (
+          <ContextIsolator space>
+            <RangePicker
+              {...restAttrs}
+              {...restProps}
+              ref={innerRef as any}
+              separator={(
+                <span aria-label="to" class={`${prefixCls.value}-separator`}>
+                  { mergedSeparator ?? <SwapRightOutlined />}
+                </span>
+              )}
+              disabled={mergedDisabled.value}
+              placement={placement}
+              placeholder={getRangePlaceholder(locale.value, props.picker, placeholder)}
+              suffixIcon={suffixNode}
+              prevIcon={<span class={`${prefixCls.value}-prev-icon`} />}
+              nextIcon={<span class={`${prefixCls.value}-next-icon`} />}
+              superPrevIcon={<span class={`${prefixCls.value}-super-prev-icon`} />}
+              superNextIcon={<span class={`${prefixCls.value}-super-next-icon`} />}
+              transitionName={getTransitionName(rootPrefixCls.value, 'slide-up')}
+              picker={props.picker}
+              onCalendarChange={handleCalendarChange}
+              onChange={triggerChange}
+              onPanelChange={handlePanelChange as any}
+              onOpenChange={handleOpenChange}
+              onOk={handleOk}
+              onFocus={handleFocus}
+              onBlur={handleBlur}
+              onKeyDown={handleKeyDown}
+              locale={locale.value?.lang}
+              getPopupContainer={props.getPopupContainer || getPopupContainer}
+              generateConfig={generateConfig}
+              components={mergedComponents as any}
+              direction={direction.value}
+              // Style
+              prefixCls={prefixCls.value}
+              rootClassName={mergedRootClassName.value}
+              className={mergedClassName}
+              style={mergedStyle}
+              // Semantic Style
+              classNames={mergedClassNames.value}
+              styles={{
+                ...mergedStyles.value,
+                popup: {
+                  ...mergedStyles.value.popup,
+                  root: {
+                    ...mergedStyles.value.popup?.root,
+                    zIndex: zIndex.value,
+                  },
+                },
+              }}
+              allowClear={mergedAllowClear as any}
+              cellRender={cellRender}
+              renderExtraFooter={renderExtraFooter as any}
+              panelRender={panelRender as any}
+              inputRender={inputRender}
+            />
+          </ContextIsolator>
+        )
+      }
+    },
+    {
+      name: 'YcRangePicker',
+      inheritAttrs: false,
+    },
+  )
+
+  return RangePickerComponent
+}
+
+export default generateRangePicker

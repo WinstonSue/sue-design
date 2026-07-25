@@ -1,0 +1,55 @@
+<docs lang="zh-CN">
+使用 `progress` 属性自定义进度条样式。
+</docs>
+
+<docs lang="en-US">
+Use `progress` for customize progress bar.
+</docs>
+
+<script setup lang="ts">
+import type { UploadEmits } from '@ylib/design-web'
+import { UploadOutlined } from '@ylib/design-web'
+import { message } from '@ylib/design-web'
+
+const handleChange: UploadEmits['change'] = (info) => {
+  if (info.file?.status !== 'uploading') {
+    console.log(info.file, info.fileList)
+  }
+  if (info.file?.status === 'done') {
+    message.success(`${info.file.name} file uploaded successfully`)
+  }
+  else if (info.file?.status === 'error') {
+    message.error(`${info.file.name} file upload failed.`)
+  }
+}
+
+function formatPercent(percent?: number) {
+  return percent && `${Number.parseFloat(percent.toFixed(2))}%`
+}
+</script>
+
+<template>
+  <yc-upload
+    name="file"
+    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    :headers="{
+      authorization: 'authorization-text',
+    }"
+    :progress="{
+      strokeColor: {
+        '0%': '#108ee9',
+        '100%': '#87d068',
+      },
+      size: 3,
+      format: formatPercent,
+    }"
+    @change="handleChange"
+  >
+    <yc-button>
+      <template #icon>
+        <UploadOutlined />
+      </template>
+      Click to Upload
+    </yc-button>
+  </yc-upload>
+</template>

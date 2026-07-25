@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`divider > should render correct snapshot 1`] = `
+<div
+  class="yc-divider css-var-root yc-divider-horizontal yc-divider-with-text yc-divider-with-text-start yc-divider-dashed"
+  role="separator"
+>
+  
+  <div
+    class="yc-divider-rail yc-divider-rail-start"
+  />
+  <span
+    class="yc-divider-inner-text"
+  >
+    
+    Section Title
+    
+  </span>
+  <div
+    class="yc-divider-rail yc-divider-rail-end"
+  />
+  
+</div>
+`;

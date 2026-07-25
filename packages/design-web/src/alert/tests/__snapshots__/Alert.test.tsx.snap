@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`alert > custom action 1`] = `
+"<transition-stub name="yc-alert-motion" leavefromclass="yc-alert-motion-leave" leaveactiveclass="yc-alert-motion-leave yc-alert-motion-leave-active" leavetoclass="yc-alert-motion-leave yc-alert-motion-leave-active" appear="false" persisted="false" css="true">
+  <div data-show="true" role="alert" class="yc-alert yc-alert-success yc-alert-outlined css-var-root" message="Success Tips"><span class="yc-alert-icon"><svg class="ycicon yuce-icon ycicon-check-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_check_circle" xlink:href="#yuce-basic_check_circle"></use></svg></span>
+    <div class="yc-alert-section">
+      <!---->
+      <!---->
+    </div>
+    <div class="yc-alert-actions"><button type="button" class="yc-btn css-var-root yc-btn-text yc-btn-color-default yc-btn-variant-text yc-btn-sm">
+        <transition-stub name="yc-btn-loading-icon-motion" enterfromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare yc-btn-loading-icon-motion-enter-start" enteractiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare " entertoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-active yc-btn-loading-icon-motion-enter-active" leavefromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave" leaveactiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" leavetoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" appear="false" persisted="false" css="true">
+          <!---->
+        </transition-stub><span>UNDO</span>
+        <!---->
+      </button></div><button type="button" class="yc-alert-close-icon" tabindex="0"><svg class="ycicon yuce-icon ycicon-close" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+        <use href="#yuce-basic_close" xlink:href="#yuce-basic_close"></use>
+      </svg></button>
+  </div>
+</transition-stub>"
+`;

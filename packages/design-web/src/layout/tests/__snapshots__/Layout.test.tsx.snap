@@ -1,0 +1,40 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`layout > should render correct snapshot 1`] = `
+<div
+  class="yc-layout css-var-root"
+>
+  <header
+    class="yc-layout-header css-var-root"
+  >
+    Header
+  </header>
+  <div
+    class="yc-layout yc-layout-has-sider css-var-root"
+  >
+    <aside
+      class="yc-layout-sider yc-layout-sider-dark css-var-root"
+      style="flex: 0 0 200px; max-width: 200px; min-width: 200px; width: 200px;"
+    >
+      <div
+        class="yc-layout-sider-children"
+      >
+        
+        Sider
+        
+      </div>
+      <!---->
+    </aside>
+    <main
+      class="yc-layout-content css-var-root"
+    >
+      Content
+    </main>
+  </div>
+  <footer
+    class="yc-layout-footer css-var-root"
+  >
+    Footer
+  </footer>
+</div>
+`;

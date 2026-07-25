@@ -1,0 +1,49 @@
+<docs lang="zh-CN">
+包括成功、失败、警告。
+</docs>
+
+<docs lang="en-US">
+Messages of success, error and warning types.
+</docs>
+
+<script setup lang="ts">
+import { message } from '@ylib/design-web'
+
+const [messageApi, ContextHolder] = message.useMessage()
+
+function success() {
+  messageApi.open({
+    type: 'success',
+    content: 'This is a success message',
+  })
+}
+
+function error() {
+  messageApi.open({
+    type: 'error',
+    content: 'This is an error message',
+  })
+}
+
+function warning() {
+  messageApi.open({
+    type: 'warning',
+    content: 'This is a warning message',
+  })
+}
+</script>
+
+<template>
+  <ContextHolder />
+  <yc-space>
+    <yc-button @click="success">
+      Success
+    </yc-button>
+    <yc-button @click="error">
+      Error
+    </yc-button>
+    <yc-button @click="warning">
+      Warning
+    </yc-button>
+  </yc-space>
+</template>

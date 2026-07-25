@@ -1,0 +1,196 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`radio > should match snapshot 1`] = `
+<label
+  class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+>
+  <span
+    class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+  >
+    <input
+      checked=""
+      class="yc-radio-input"
+      type="radio"
+    />
+  </span>
+  <span
+    class="yc-radio-label"
+  >
+    Option A
+  </span>
+</label>
+`;
+
+exports[`radio button > should match snapshot 1`] = `
+<div
+  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+>
+  
+  <label
+    class="yc-radio-button-wrapper yc-radio-button-wrapper-checked css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio-button yc-radio-button-checked"
+      name="v-0"
+    >
+      <input
+        checked=""
+        class="yc-radio-button-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-button-label"
+    >
+      A
+    </span>
+  </label>
+  <label
+    class="yc-radio-button-wrapper css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio-button"
+      name="v-0"
+    >
+      <input
+        class="yc-radio-button-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-button-label"
+    >
+      B
+    </span>
+  </label>
+  <label
+    class="yc-radio-button-wrapper css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio-button"
+      name="v-0"
+    >
+      <input
+        class="yc-radio-button-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-button-label"
+    >
+      C
+    </span>
+  </label>
+  
+</div>
+`;
+
+exports[`radio group > should match snapshot with children 1`] = `
+<div
+  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+>
+  
+  <label
+    class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+      name="v-0"
+    >
+      <input
+        checked=""
+        class="yc-radio-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-label"
+    >
+      A
+    </span>
+  </label>
+  <label
+    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio yc-wave-target yc-wave-target"
+      name="v-0"
+    >
+      <input
+        class="yc-radio-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-label"
+    >
+      B
+    </span>
+  </label>
+  
+</div>
+`;
+
+exports[`radio group > should match snapshot with options 1`] = `
+<div
+  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+>
+  
+  <label
+    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio yc-wave-target yc-wave-target"
+      name="v-0"
+    >
+      <input
+        class="yc-radio-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-label"
+    >
+      A
+    </span>
+  </label>
+  <label
+    class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+      name="v-0"
+    >
+      <input
+        checked=""
+        class="yc-radio-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-label"
+    >
+      B
+    </span>
+  </label>
+  <label
+    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+  >
+    <span
+      class="yc-radio yc-wave-target yc-wave-target"
+      name="v-0"
+    >
+      <input
+        class="yc-radio-input"
+        type="radio"
+      />
+    </span>
+    <span
+      class="yc-radio-label"
+    >
+      C
+    </span>
+  </label>
+  
+</div>
+`;

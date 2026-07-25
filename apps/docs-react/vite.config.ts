@@ -1,0 +1,46 @@
+import path from 'node:path'
+import { createRequire } from 'node:module'
+import { fileURLToPath } from 'node:url'
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+import { designWebReactResolvePlugin } from './plugins/resolve-design-web-react'
+import { md2reactPlugin } from './plugins/md2react'
+
+const baseUrl = fileURLToPath(new URL('.', import.meta.url))
+const require = createRequire(import.meta.url)
+
+function resolvePkgEs(name: string) {
+  const root = path.dirname(require.resolve(`${name}/package.json`))
+  return path.join(root, 'es/index.js')
+}
+
+const componentsRoot = path.resolve(baseUrl, '../../packages/design-web-react/components')
+const cssinjsEntry = resolvePkgEs('@ant-design/cssinjs')
+const cssinjsUtilsEntry = resolvePkgEs('@ant-design/cssinjs-utils')
+
+export default defineConfig({
+  plugins: [designWebReactResolvePlugin(), react(), md2reactPlugin()],
+  server: {
+    port: 3323,
+  },
+  resolve: {
+    dedupe: ['react', 'react-dom', '@ant-design/cssinjs', '@ant-design/cssinjs-utils'],
+    alias: [
+      { find: '@', replacement: path.resolve(baseUrl, 'src') },
+      { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
+      { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },
+      {
+        find: /^@ylib\/design-web-react$/,
+        replacement: path.join(componentsRoot, 'index.ts'),
+      },
+      {
+        find: /^@ylib\/design-web-react\/(.*)$/,
+        replacement: `${componentsRoot}/$1`,
+      },
+    ],
+  },
+  optimizeDeps: {
+    include: ['@ant-design/cssinjs', '@ant-design/cssinjs-utils', 'react', 'react-dom'],
+    exclude: ['@ylib/design-web-react'],
+  },
+})

@@ -1,0 +1,309 @@
+import { describe, expect, it } from 'vitest'
+import { h, nextTick, ref } from 'vue'
+import Divider from '..'
+import ConfigProvider from '../../config-provider'
+import mountTest from '/@tests/shared/mountTest'
+import rtlTest from '/@tests/shared/rtlTest'
+import { mount } from '/@tests/utils'
+
+describe('divider', () => {
+  mountTest(Divider)
+  rtlTest(() => h(Divider))
+
+  it('should render default horizontal divider', () => {
+    const wrapper = mount(Divider)
+    expect(wrapper.find('.yc-divider').exists()).toBe(true)
+    expect(wrapper.find('.yc-divider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('[role="separator"]').exists()).toBe(true)
+  })
+
+  it('should render vertical divider', () => {
+    const wrapper = mount(Divider, {
+      props: { orientation: 'vertical' },
+    })
+    expect(wrapper.find('.yc-divider-vertical').exists()).toBe(true)
+  })
+
+  it('should render vertical divider via vertical prop', () => {
+    const wrapper = mount(Divider, {
+      props: { vertical: true },
+    })
+    expect(wrapper.find('.yc-divider-vertical').exists()).toBe(true)
+  })
+
+  it('not show children when vertical', () => {
+    const wrapper = mount(Divider, {
+      props: { orientation: 'vertical' },
+      slots: { default: () => 'Bamboo' },
+    })
+    expect(wrapper.find('.yc-divider-inner-text').exists()).toBe(false)
+  })
+
+  it('should render with text', () => {
+    const wrapper = mount(Divider, {
+      slots: { default: () => 'Title' },
+    })
+    expect(wrapper.find('.yc-divider-with-text').exists()).toBe(true)
+    expect(wrapper.find('.yc-divider-inner-text').text()).toBe('Title')
+  })
+
+  it('should render rail elements when has children', () => {
+    const wrapper = mount(Divider, {
+      slots: { default: () => 'Title' },
+    })
+    expect(wrapper.find('.yc-divider-rail-start').exists()).toBe(true)
+    expect(wrapper.find('.yc-divider-rail-end').exists()).toBe(true)
+  })
+
+  it('should render rail class when no children', () => {
+    const wrapper = mount(Divider)
+    expect(wrapper.find('.yc-divider-rail').exists()).toBe(true)
+    expect(wrapper.find('.yc-divider-rail-start').exists()).toBe(false)
+  })
+
+  it('should support dashed', () => {
+    const wrapper = mount(Divider, {
+      props: { dashed: true },
+    })
+    expect(wrapper.find('.yc-divider-dashed').exists()).toBe(true)
+  })
+
+  it('should support variant', () => {
+    const variants = ['dashed', 'dotted'] as const
+    variants.forEach((variant) => {
+      const wrapper = mount(Divider, {
+        props: { variant },
+      })
+      expect(wrapper.find(`.yc-divider-${variant}`).exists()).toBe(true)
+    })
+  })
+
+  it('should not add variant class when solid', () => {
+    const wrapper = mount(Divider, {
+      props: { variant: 'solid' },
+    })
+    expect(wrapper.find('.yc-divider-solid').exists()).toBe(false)
+  })
+
+  it('should support plain', () => {
+    const wrapper = mount(Divider, {
+      props: { plain: true },
+      slots: { default: () => 'Text' },
+    })
+    expect(wrapper.find('.yc-divider-plain').exists()).toBe(true)
+  })
+
+  describe('size', () => {
+    it('should apply size from props', () => {
+      const wrapper = mount(Divider, {
+        props: { size: 'small' },
+      })
+      expect(wrapper.find('.yc-divider-sm').exists()).toBe(true)
+    })
+
+    it('should apply medium size', () => {
+      const wrapper = mount(Divider, {
+        props: { size: 'medium' },
+      })
+      expect(wrapper.find('.yc-divider-md').exists()).toBe(true)
+    })
+
+    it('should apply medium size from ConfigProvider', () => {
+      const wrapper = mount(() => (
+        <ConfigProvider componentSize="medium">
+          <Divider />
+        </ConfigProvider>
+      ))
+      expect(wrapper.find('.yc-divider-md').exists()).toBe(true)
+    })
+
+    it('should apply componentSize from ConfigProvider', () => {
+      const wrapper = mount(() => (
+        <ConfigProvider componentSize="small">
+          <Divider />
+        </ConfigProvider>
+      ))
+      expect(wrapper.find('.yc-divider-sm').exists()).toBe(true)
+    })
+  })
+
+  describe('orientation and titlePlacement', () => {
+    const testCases: [params: Record<string, any>, expected: string][] = [
+      [{ titlePlacement: 'left' }, '.yc-divider-with-text-start'],
+      [{ titlePlacement: 'right' }, '.yc-divider-with-text-end'],
+      [{ titlePlacement: 'center' }, '.yc-divider-with-text-center'],
+      [{ titlePlacement: 'start' }, '.yc-divider-with-text-start'],
+      [{ titlePlacement: 'end' }, '.yc-divider-with-text-end'],
+      [{ orientation: 'vertical' }, '.yc-divider-vertical'],
+      [{ vertical: true }, '.yc-divider-vertical'],
+      [{ orientation: 'horizontal', vertical: true }, '.yc-divider-horizontal'],
+    ]
+
+    it.each(testCases)('with args %j should have %s', (params, expected) => {
+      const wrapper = mount(Divider, {
+        props: params,
+        slots: { default: () => 'Text' },
+      })
+      expect(wrapper.find(expected).exists()).toBe(true)
+    })
+
+    it('titlePlacement should override default center', () => {
+      const wrapper = mount(Divider, {
+        props: { titlePlacement: 'start' },
+        slots: { default: () => 'Text' },
+      })
+      expect(wrapper.find('.yc-divider-with-text-start').exists()).toBe(true)
+      expect(wrapper.find('.yc-divider-with-text-center').exists()).toBe(false)
+    })
+
+  })
+
+  describe('rTL direction', () => {
+    it('should swap titlePlacement left to end in RTL', () => {
+      const wrapper = mount(() => (
+        <ConfigProvider direction="rtl">
+          <Divider titlePlacement="left">Text</Divider>
+        </ConfigProvider>
+      ))
+      expect(wrapper.find('.yc-divider-with-text-end').exists()).toBe(true)
+      expect(wrapper.find('.yc-divider-rtl').exists()).toBe(true)
+    })
+
+    it('should swap titlePlacement right to start in RTL', () => {
+      const wrapper = mount(() => (
+        <ConfigProvider direction="rtl">
+          <Divider titlePlacement="right">Text</Divider>
+        </ConfigProvider>
+      ))
+      expect(wrapper.find('.yc-divider-with-text-start').exists()).toBe(true)
+    })
+  })
+
+  it('should pass class and style via attrs', () => {
+    const wrapper = mount(() => (
+      <Divider class="my-custom-class class-a class-b" style={{ color: 'red', fontSize: '14px' }}>
+        Text
+      </Divider>
+    ))
+    const divider = wrapper.find('.yc-divider')
+    expect(divider.classes()).toContain('my-custom-class')
+    expect(divider.classes()).toContain('class-a')
+    expect(divider.classes()).toContain('class-b')
+    const style = divider.attributes('style')
+    expect(style).toContain('color: red')
+    expect(style).toContain('font-size: 14px')
+  })
+
+  it('should pass data attributes', () => {
+    const wrapper = mount(() => (
+      <Divider data-testid="my-divider" />
+    ))
+    expect(wrapper.find('[data-testid="my-divider"]').exists()).toBe(true)
+  })
+
+  it('should support rootClass', () => {
+    const wrapper = mount(Divider, {
+      props: { rootClass: 'my-root' },
+    })
+    expect(wrapper.find('.yc-divider').classes()).toContain('my-root')
+  })
+
+  it('should support semantic classes and styles', () => {
+    const wrapper = mount(Divider, {
+      props: {
+        classes: { root: 'custom-root', rail: 'custom-rail', content: 'custom-content' },
+        styles: { root: { color: 'rgb(255, 0, 0)' } },
+      },
+      slots: { default: () => 'Text' },
+    })
+    expect(wrapper.find('.yc-divider').classes()).toContain('custom-root')
+    expect(wrapper.find('.yc-divider-rail-start').classes()).toContain('custom-rail')
+    expect(wrapper.find('.yc-divider-inner-text').classes()).toContain('custom-content')
+  })
+
+  it('should filter empty slot content', () => {
+    const wrapper = mount(Divider, {
+      slots: { default: () => [null, undefined, ''] },
+    })
+    // filterEmpty removes null/undefined/empty, so treated as no children
+    expect(wrapper.find('.yc-divider-with-text').exists()).toBe(false)
+    expect(wrapper.find('.yc-divider-rail').exists()).toBe(true)
+  })
+
+  it('should apply semantic rail class and style to root when no children', () => {
+    const wrapper = mount(Divider, {
+      props: {
+        classes: { rail: 'custom-rail' },
+        styles: { rail: { borderColor: 'rgb(0, 128, 0)' } },
+      },
+    })
+    const divider = wrapper.find('.yc-divider')
+    expect(divider.classes()).toContain('custom-rail')
+    expect(divider.attributes('style')).toContain('border-color: rgb(0, 128, 0)')
+  })
+
+  it('should not apply rail class/style to root when has children', () => {
+    const wrapper = mount(Divider, {
+      props: {
+        classes: { rail: 'custom-rail' },
+      },
+      slots: { default: () => 'Text' },
+    })
+    const divider = wrapper.find('.yc-divider')
+    expect(divider.classes()).not.toContain('custom-rail')
+    // rail class should be on the inner rail elements instead
+    expect(wrapper.find('.yc-divider-rail-start').classes()).toContain('custom-rail')
+  })
+
+  it('should apply semantic styles to respective elements', () => {
+    const wrapper = mount(Divider, {
+      props: {
+        styles: {
+          root: { color: 'rgb(255, 0, 0)' },
+          rail: { borderColor: 'rgb(0, 128, 0)' },
+          content: { fontSize: '16px' },
+        },
+      },
+      slots: { default: () => 'Text' },
+    })
+    expect(wrapper.find('.yc-divider').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.yc-divider-rail-start').attributes('style')).toContain('border-color: rgb(0, 128, 0)')
+    expect(wrapper.find('.yc-divider-inner-text').attributes('style')).toContain('font-size: 16px')
+  })
+
+  it('vertical divider should not render rail-start/rail-end', () => {
+    const wrapper = mount(Divider, {
+      props: { orientation: 'vertical' },
+      slots: { default: () => 'Text' },
+    })
+    expect(wrapper.find('.yc-divider-rail-start').exists()).toBe(false)
+    expect(wrapper.find('.yc-divider-rail-end').exists()).toBe(false)
+    expect(wrapper.find('.yc-divider-inner-text').exists()).toBe(false)
+  })
+
+  it('should default titlePlacement to center when not specified', () => {
+    const wrapper = mount(Divider, {
+      slots: { default: () => 'Text' },
+    })
+    expect(wrapper.find('.yc-divider-with-text-center').exists()).toBe(true)
+  })
+
+  it('should render correct snapshot', () => {
+    const wrapper = mount(() => (
+      <Divider dashed={true} titlePlacement="start">
+        Section Title
+      </Divider>
+    ))
+    expect(wrapper.element).toMatchSnapshot()
+  })
+
+  it('should update when props change dynamically', async () => {
+    const dashed = ref(false)
+    const wrapper = mount(() => <Divider dashed={dashed.value} />)
+    expect(wrapper.find('.yc-divider-dashed').exists()).toBe(false)
+
+    dashed.value = true
+    await nextTick()
+    expect(wrapper.find('.yc-divider-dashed').exists()).toBe(true)
+  })
+})

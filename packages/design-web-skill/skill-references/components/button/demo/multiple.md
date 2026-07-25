@@ -1,0 +1,52 @@
+# Multiple Buttons
+
+## Description (en-US)
+
+If you need several buttons, we recommend that you use 1 primary button + n secondary buttons. If there are more than three operations, you can group some of them into a [Dropdown](../../dropdown/docs.md/#dropdown-demo-dropdown-button).
+
+## Source
+
+```vue
+<script setup lang="ts">
+import type { MenuEmits } from '@ylib/design-web'
+import { EllipsisOutlined } from '@ylib/design-web'
+
+const onMenuClick: MenuEmits['click'] = (e) => {
+  console.log('click', e)
+}
+
+const items = [
+  {
+    key: '1',
+    label: '1st item',
+  },
+  {
+    key: '2',
+    label: '2nd item',
+  },
+  {
+    key: '3',
+    label: '3rd item',
+  },
+]
+</script>
+
+<template>
+  <yc-flex align="flex-start" gap="small" vertical>
+    <yc-button type="primary">
+      primary
+    </yc-button>
+    <yc-button>secondary</yc-button>
+    <yc-space-compact>
+      <yc-button>Actions</yc-button>
+      <yc-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
+        <yc-button>
+          <template #icon>
+            <EllipsisOutlined />
+          </template>
+        </yc-button>
+      </yc-dropdown>
+    </yc-space-compact>
+  </yc-flex>
+</template>
+```

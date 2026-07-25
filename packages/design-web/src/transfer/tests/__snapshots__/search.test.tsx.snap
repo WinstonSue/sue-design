@@ -1,0 +1,107 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`transfer.Search > should show cross icon when input value exists 1`] = `
+<span
+  class="yc-input-affix-wrapper yc-input-outlined css-var-root yc-input-css-var"
+>
+  <span
+    class="yc-input-prefix"
+  >
+    <svg
+      aria-hidden="true"
+      class="ycicon yuce-icon ycicon-search"
+      fill="currentColor"
+      focusable="false"
+      height="1em"
+      width="1em"
+    >
+      <use
+        href="#yuce-basic_search"
+        xlink:href="#yuce-basic_search"
+      />
+    </svg>
+  </span>
+  <input
+    class="yc-input"
+    placeholder=""
+    type="text"
+    value=""
+  />
+  <span
+    class="yc-input-suffix"
+  >
+    <button
+      class="yc-input-clear-icon yc-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="ycicon yuce-icon ycicon-close-circle"
+        fill="currentColor"
+        focusable="false"
+        height="1em"
+        width="1em"
+      >
+        <use
+          href="#yuce-basic_clear"
+          xlink:href="#yuce-basic_clear"
+        />
+      </svg>
+    </button>
+    <!---->
+  </span>
+</span>
+`;
+
+exports[`transfer.Search > should show cross icon when input value exists 2`] = `
+<span
+  class="yc-input-affix-wrapper yc-input-outlined css-var-root yc-input-css-var"
+>
+  <span
+    class="yc-input-prefix"
+  >
+    <svg
+      aria-hidden="true"
+      class="ycicon yuce-icon ycicon-search"
+      fill="currentColor"
+      focusable="false"
+      height="1em"
+      width="1em"
+    >
+      <use
+        href="#yuce-basic_search"
+        xlink:href="#yuce-basic_search"
+      />
+    </svg>
+  </span>
+  <input
+    class="yc-input"
+    placeholder=""
+    type="text"
+    value="a"
+  />
+  <span
+    class="yc-input-suffix"
+  >
+    <button
+      class="yc-input-clear-icon"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="ycicon yuce-icon ycicon-close-circle"
+        fill="currentColor"
+        focusable="false"
+        height="1em"
+        width="1em"
+      >
+        <use
+          href="#yuce-basic_clear"
+          xlink:href="#yuce-basic_clear"
+        />
+      </svg>
+    </button>
+    <!---->
+  </span>
+</span>
+`;

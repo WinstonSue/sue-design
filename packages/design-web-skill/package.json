@@ -1,0 +1,35 @@
+{
+  "name": "@ylib/design-web-skill",
+  "version": "0.0.3-beta",
+  "description": "Ylib Design Web skills：Vue3 TSX 执行策略与组件 API 资料库",
+  "type": "module",
+  "bin": {
+    "design-web-skill": "./bin/install-design-web-skill.mjs",
+    "design-web-components": "./bin/install-design-web-components.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./skill-references/skill-assets/index.ts",
+      "import": "./skill-references/skill-assets/index.ts",
+      "default": "./skill-references/skill-assets/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "pnpm run skill:aggregate",
+    "prepack": "pnpm run build",
+    "skill:aggregate": "pnpm run skill:aggregate:strategy && pnpm run skill:aggregate:components",
+    "skill:aggregate:strategy": "node scripts/aggregate-skill.mjs --package-root . --input design-web-skill --output dist/design-web-skill --resource skill-references/skill-assets:references/skill-assets --rewrite packages/design-web-skill/skill-references/skill-assets=references/skill-assets",
+    "skill:aggregate:components": "node scripts/aggregate-skill.mjs --package-root . --input design-web-components --output dist/design-web-components --resource skill-references/components:references/components --resource skill-references/docs:references/docs --resource skill-references/global-token.md:references/global-token.md --resource skill-references/llms-semantic.json:references/llms-semantic.json --resource skill-references/llms-semantic.md:references/llms-semantic.md --resource skill-references/llms-semantic-cn.md:references/llms-semantic-cn.md",
+    "skill:validate": "node scripts/validate-web-skills.mjs && node scripts/validate-web-mapping-rules.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skill-references"
+  ],
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,21 @@
+# Two-tone icon and colorful icon
+
+## Description (en-US)
+
+You can set the `twoToneColor` prop to a specific primary color for two-tone icons.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { CheckCircleTwoTone, HeartTwoTone, SmileTwoTone } from '@ylib/design-web'
+</script>
+
+<template>
+  <yc-space>
+    <SmileTwoTone />
+    <HeartTwoTone two-tone-color="#eb2f96" />
+    <CheckCircleTwoTone two-tone-color="#52c41a" />
+  </yc-space>
+</template>
+```

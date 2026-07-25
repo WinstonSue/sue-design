@@ -1,0 +1,108 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`space > should render correct snapshot 1`] = `
+<div
+  class="yc-space yc-space-horizontal yc-space-align-center yc-space-gap-row-middle yc-space-gap-col-middle css-var-root"
+  style="flex-wrap: wrap;"
+>
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      1
+    </span>
+    
+  </div>
+  <!---->
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      2
+    </span>
+    
+  </div>
+  <!---->
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      3
+    </span>
+    
+  </div>
+  <!---->
+  
+  
+</div>
+`;
+
+exports[`space > should render correct snapshot with separator 1`] = `
+<div
+  class="yc-space yc-space-horizontal yc-space-align-center yc-space-gap-row-small yc-space-gap-col-small css-var-root"
+>
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      1
+    </span>
+    
+  </div>
+  <span
+    class="yc-space-item-item-separator"
+  >
+    
+    <span>
+      |
+    </span>
+    
+  </span>
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      2
+    </span>
+    
+  </div>
+  <span
+    class="yc-space-item-item-separator"
+  >
+    
+    <span>
+      |
+    </span>
+    
+  </span>
+  
+  
+  <div
+    class="yc-space-item"
+  >
+    
+    <span>
+      3
+    </span>
+    
+  </div>
+  <!---->
+  
+  
+</div>
+`;

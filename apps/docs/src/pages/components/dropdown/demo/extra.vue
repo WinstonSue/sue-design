@@ -1,0 +1,50 @@
+<docs lang="zh-CN">
+带有快捷方式的下拉菜单。
+</docs>
+
+<docs lang="en-US">
+The dropdown menu with shortcut.
+</docs>
+
+<script setup lang="ts">
+import type { MenuItemType } from '@ylib/design-web'
+import { DownOutlined, SettingOutlined } from '@ylib/design-web'
+
+const items: MenuItemType[] = [
+  {
+    key: '1',
+    label: 'My Account',
+    disabled: true,
+  },
+  {
+    type: 'divider',
+  },
+  {
+    key: '2',
+    label: 'Profile',
+    extra: '⌘P',
+  },
+  {
+    key: '3',
+    label: 'Billing',
+    extra: '⌘B',
+  },
+  {
+    key: '4',
+    label: 'Settings',
+    icon: SettingOutlined,
+    extra: '⌘S',
+  },
+]
+</script>
+
+<template>
+  <yc-dropdown :menu="{ items }">
+    <a @click.prevent>
+      <yc-space>
+        Hover me
+        <DownOutlined />
+      </yc-space>
+    </a>
+  </yc-dropdown>
+</template>

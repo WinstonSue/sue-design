@@ -1,0 +1,32 @@
+{
+  "name": "ui-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ylib Design skill workspace：设计规范、设计稿生成与 Vue3 TSX 页面代码生成",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@9.7.0",
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/*\" --if-present run build",
+    "design-spec:validate": "pnpm --filter @ylib/design-spec run design-spec:validate",
+    "design-ui-skill:validate": "pnpm --filter @ylib/design-ui-skill run skill:validate",
+    "design-web-skill:validate": "pnpm --filter @ylib/design-web-skill run skill:validate",
+    "design-web-scenarios:validate": "pnpm --filter @ylib/design-web-scenarios run skill:validate",
+    "skill:aggregate": "pnpm --filter @ylib/design-ui-skill --filter @ylib/design-web-skill --filter @ylib/design-web-scenarios run skill:aggregate",
+    "skill:validate": "pnpm run design-spec:validate && pnpm run design-ui-skill:validate && pnpm run design-web-skill:validate && pnpm run design-web-scenarios:validate",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "docs-react:dev": "pnpm --filter docs-react dev"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@types/node": "^20.12.7",
+    "tsup": "^8.0.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}

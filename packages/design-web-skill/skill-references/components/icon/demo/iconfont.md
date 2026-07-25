@@ -1,0 +1,25 @@
+# Use iconfont.cn
+
+## Description (en-US)
+
+If you are using [iconfont.cn](http://iconfont.cn/), you can use the icons in your project gracefully.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { createFromIconfontCN } from '@ylib/design-web'
+
+const IconFont = createFromIconfontCN({
+  scriptUrl: '//at.alicdn.com/t/font_8d5l8fzk5b87iudi.js',
+})
+</script>
+
+<template>
+  <yc-space>
+    <IconFont type="icon-tuichu" />
+    <IconFont type="icon-facebook" style="color: '#1877F2'" />
+    <IconFont type="icon-twitter" />
+  </yc-space>
+</template>
+```

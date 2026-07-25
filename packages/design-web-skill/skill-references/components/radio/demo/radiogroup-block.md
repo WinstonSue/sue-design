@@ -1,0 +1,40 @@
+# Block Radio.Group
+
+## Description (en-US)
+
+The `block` property will make a Radio.Group fit to its parent width.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import type { CheckboxOptionType } from '@ylib/design-web'
+import { shallowRef } from 'vue'
+
+const options: CheckboxOptionType[] = [
+  { label: 'Apple', value: 'Apple' },
+  { label: 'Pear', value: 'Pear' },
+  { label: 'Orange', value: 'Orange' },
+]
+const value = shallowRef('Apple')
+</script>
+
+<template>
+  <yc-flex vertical gap="middle">
+    <yc-radio-group v-model:value="value" block :options="options" />
+    <yc-radio-group
+      v-model:value="value"
+      block
+      :options="options"
+      option-type="button"
+      button-style="solid"
+    />
+    <yc-radio-group
+      v-model:value="value"
+      block
+      :options="options"
+      option-type="button"
+    />
+  </yc-flex>
+</template>
+```

@@ -1,0 +1,36 @@
+# In Card
+
+## Description (en-US)
+
+Display statistic data in Card.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import { ArrowDownOutlined, ArrowUpOutlined } from '@ylib/design-web'
+</script>
+
+<template>
+  <yc-row :gutter="16">
+    <yc-col :span="12">
+      <yc-card variant="borderless">
+        <yc-statistic title="Active" :value="11.28" :precision="2" :styles="{ content: { color: '#3f8600' } }" suffix="%">
+          <template #prefix>
+            <ArrowUpOutlined />
+          </template>
+        </yc-statistic>
+      </yc-card>
+    </yc-col>
+    <yc-col :span="12">
+      <yc-card variant="borderless">
+        <yc-statistic title="Idle" :value="9.3" :precision="2" :styles="{ content: { color: '#cf1322' } }" suffix="%">
+          <template #prefix>
+            <ArrowDownOutlined />
+          </template>
+        </yc-statistic>
+      </yc-card>
+    </yc-col>
+  </yc-row>
+</template>
+```

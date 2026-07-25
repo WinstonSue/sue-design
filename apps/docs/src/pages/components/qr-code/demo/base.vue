@@ -1,0 +1,20 @@
+<docs lang="zh-CN">
+基本用法。
+</docs>
+
+<docs lang="en-US">
+Basic Usage.
+</docs>
+
+<script setup lang="ts">
+import { ref } from 'vue'
+
+const text = ref('https://www.@ylib/design-web.com')
+</script>
+
+<template>
+  <yc-space direction="vertical" align="center">
+    <yc-qrcode :value="text || '-'" />
+    <yc-input v-model:value="text" placeholder="-" :maxlength="60" />
+  </yc-space>
+</template>

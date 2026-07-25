@@ -1,0 +1,45 @@
+# Colorful Badge
+
+## Description (en-US)
+
+We preset a series of colorful Badge styles for use in different situations. You can also set it to a hex color string for custom color.
+
+## Source
+
+```vue
+<script setup lang="ts">
+const colors = [
+  'magenta',
+  'red',
+  'yellow',
+  'orange',
+  'cyan',
+  'green',
+  'blue',
+  'purple',
+  'geekblue',
+  'magenta',
+  'volcano',
+  'gold',
+  'lime',
+]
+</script>
+
+<template>
+  <yc-divider orientation="left">
+    Presets
+  </yc-divider>
+  <yc-space vertical>
+    <yc-badge v-for="color in colors" :key="color" :color="color" :text="color" />
+  </yc-space>
+  <yc-divider orientation="left">
+    Custom
+  </yc-divider>
+  <yc-space vertical>
+    <yc-badge color="#f50" text="#f50" />
+    <yc-badge color="rgb(45, 183, 245)" text="rgb(45, 183, 245)" />
+    <yc-badge color="hsl(102, 53%, 61%)" text="hsl(102, 53%, 61%)" />
+    <yc-badge color="hwb(205 6% 9%)" text="hwb(205 6% 9%)" />
+  </yc-space>
+</template>
+```

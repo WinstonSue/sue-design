@@ -1,0 +1,72 @@
+<docs lang="zh-CN">
+选择后进行操作，完成后清空选择，通过 `rowSelection.selectedRowKeys` 来控制选中项。
+</docs>
+
+<docs lang="en-US">
+To perform operations and clear selections after selecting some rows, use `rowSelection.selectedRowKeys` to control selected rows.
+</docs>
+
+<script setup lang="ts">
+import type { TableProps } from '@ylib/design-web'
+import { computed, ref } from 'vue'
+
+type TableRowSelection = TableProps['rowSelection']
+type Key = string | number
+
+interface DataType {
+  key: Key
+  name: string
+  age: number
+  address: string
+}
+
+const dataSource = Array.from({ length: 46 }).map<DataType>((_, i) => ({
+  key: i,
+  name: `Edward King ${i}`,
+  age: 32,
+  address: `London, Park Lane no. ${i}`,
+}))
+
+const columns: TableProps['columns'] = [
+  { title: 'Name', dataIndex: 'name', key: 'name' },
+  { title: 'Age', dataIndex: 'age', key: 'age' },
+  { title: 'Address', dataIndex: 'address', key: 'address' },
+]
+
+const selectedRowKeys = ref<Key[]>([])
+const loading = ref(false)
+
+function start() {
+  loading.value = true
+  setTimeout(() => {
+    selectedRowKeys.value = []
+    loading.value = false
+  }, 1000)
+}
+
+function onSelectChange(newSelectedRowKeys: Key[]) {
+  console.log('selectedRowKeys changed: ', newSelectedRowKeys)
+  selectedRowKeys.value = newSelectedRowKeys
+}
+
+const rowSelection = computed<TableRowSelection>(() => ({
+  selectedRowKeys: selectedRowKeys.value,
+  onChange: onSelectChange,
+}))
+
+const hasSelected = computed(() => selectedRowKeys.value.length > 0)
+</script>
+
+<template>
+  <yc-flex gap="middle" vertical>
+    <yc-flex align="center" gap="middle">
+      <yc-button type="primary" :disabled="!hasSelected" :loading="loading" @click="start">
+        Reload
+      </yc-button>
+      <span v-if="hasSelected">
+        Selected {{ selectedRowKeys.length }} items
+      </span>
+    </yc-flex>
+    <yc-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection" />
+  </yc-flex>
+</template>

@@ -1,0 +1,22 @@
+<docs lang="zh-CN">
+展示所有配置选项。
+</docs>
+
+<docs lang="en-US">
+Show all configured prop.
+</docs>
+
+<script setup lang="ts">
+import type { PaginationProps } from '@ylib/design-web'
+
+const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
+</script>
+
+<template>
+  <yc-pagination
+    :total="85"
+    show-size-changer
+    show-quick-jumper
+    :show-total="showTotal"
+  />
+</template>

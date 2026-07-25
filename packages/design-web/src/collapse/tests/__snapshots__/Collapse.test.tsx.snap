@@ -1,0 +1,113 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`collapse > should match snapshot 1`] = `
+<div
+  class="yc-collapse yc-collapse-icon-position-start css-var-root"
+>
+  
+  <div
+    class="yc-collapse-item yc-collapse-item-active"
+    content="[object Object]"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="true"
+      class="yc-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="yc-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="true"
+          aria-label="expanded"
+          class="ycicon yuce-icon ycicon-right yc-collapse-arrow"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          style="transform: rotate(90deg);"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_arrow_right"
+            xlink:href="#yuce-basic_arrow_right"
+          />
+        </svg>
+      </div>
+      <span
+        class="yc-collapse-title"
+      >
+        Panel 1
+      </span>
+      <!---->
+    </div>
+    <transition-stub
+      appear="false"
+      css="true"
+      name="yc-motion-collapse"
+      persisted="false"
+    >
+      <div
+        class="yc-collapse-panel yc-collapse-panel-active"
+      >
+        <div
+          class="yc-collapse-body"
+        >
+          
+          <p>
+            Content 1
+          </p>
+          
+        </div>
+      </div>
+    </transition-stub>
+  </div>
+  <div
+    class="yc-collapse-item"
+    content="[object Object]"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="yc-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="yc-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="true"
+          aria-label="collapsed"
+          class="ycicon yuce-icon ycicon-right yc-collapse-arrow"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_arrow_right"
+            xlink:href="#yuce-basic_arrow_right"
+          />
+        </svg>
+      </div>
+      <span
+        class="yc-collapse-title"
+      >
+        Panel 2
+      </span>
+      <!---->
+    </div>
+    <transition-stub
+      appear="false"
+      css="true"
+      name="yc-motion-collapse"
+      persisted="false"
+    >
+      <!---->
+    </transition-stub>
+  </div>
+  
+</div>
+`;

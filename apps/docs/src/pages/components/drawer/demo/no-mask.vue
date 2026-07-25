@@ -1,0 +1,47 @@
+<docs lang="zh-CN">
+通过 `mask={false}` 去掉遮罩。
+</docs>
+
+<docs lang="en-US">
+Remove mask.
+</docs>
+
+<script setup lang="ts">
+import { shallowRef } from 'vue'
+
+const open = shallowRef(false)
+
+function showDrawer() {
+  open.value = true
+}
+
+function onClose() {
+  open.value = false
+}
+</script>
+
+<template>
+  <yc-button type="primary" @click="showDrawer">
+    Open
+  </yc-button>
+  <yc-drawer
+    v-model:open="open"
+    title="Drawer without mask"
+    placement="right"
+    :mask="false"
+    :styles="{
+      mask: {
+        width: '333px',
+        background: 'red',
+        borderRadius: '20px',
+        boxShadow: '-5px 0 5px green',
+        overflow: 'hidden',
+      },
+    }"
+    @close="onClose"
+  >
+    <p>Some contents...</p>
+    <p>Some contents...</p>
+    <p>Some contents...</p>
+  </yc-drawer>
+</template>

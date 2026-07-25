@@ -1,0 +1,38 @@
+{
+  "name": "vite-plugin-tsx-resolve-types",
+  "type": "module",
+  "version": "1.0.1-local",
+  "description": "Local workspace copy of the TSX runtime type resolver plugin.",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./dist/*": "./dist/*"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "peerDependencies": {
+    "typescript": ">=5",
+    "vite": ">=4"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.23.4",
+    "@babel/types": "^7.23.4",
+    "@oxc-project/types": "^0.115.0",
+    "@vue/compiler-core": "^3.5.25",
+    "@vue/compiler-dom": "^3.5.25",
+    "@vue/shared": "^3.5.25",
+    "lru-cache": "^11.2.4",
+    "magic-string": "^0.30.21",
+    "minimatch": "^10.1.1",
+    "oxc-parser": "^0.115.0",
+    "oxc-walker": "^0.7.0",
+    "vue": "^3.5.24"
+  }
+}

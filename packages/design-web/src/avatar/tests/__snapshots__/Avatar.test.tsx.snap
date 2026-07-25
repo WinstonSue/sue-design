@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`avatar > should match icon snapshot 1`] = `"<span class="yc-avatar yc-avatar-lg yc-avatar-circle yc-avatar-icon css-var-root yc-avatar-css-var"><svg class="ycicon yuce-icon ycicon-user" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_user" xlink:href="#yuce-basic_user"></use></svg></span>"`;
+
+exports[`avatar > should match snapshot 1`] = `"<span class="yc-avatar yc-avatar-lg yc-avatar-circle yc-avatar-image css-var-root yc-avatar-css-var"><img src="https://example.com/avatar.png"></span>"`;
+
+exports[`avatar.Group > should match group snapshot 1`] = `"<div class="yc-avatar-group css-var-root yc-avatar-css-var"><span class="yc-avatar yc-avatar-lg yc-avatar-square css-var-root yc-avatar-css-var"><span class="yc-avatar-string" style="opacity: 0;">A</span></span><span class="yc-avatar yc-avatar-lg yc-avatar-square css-var-root yc-avatar-css-var"><span class="yc-avatar-string" style="opacity: 0;">B</span></span></div>"`;

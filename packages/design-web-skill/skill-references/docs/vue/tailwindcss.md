@@ -1,0 +1,255 @@
+---
+title: Tailwind CSS
+---
+
+Before anything else, wrap the `App.vue` entry with `yc-app` so the runtime has a parent style container:
+
+```vue
+<template>
+  <yc-app>
+    <router-view />
+  </yc-app>
+</template>
+```
+
+This plugin maps Ant Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@ylib/design-web` runtime theming.
+
+## Version Compatibility
+
+`@@ylib/design-web/tailwind` ships in lockstep with `@ylib/design-web`. Pick the matching version from the table below:
+
+| `@ylib/design-web` | `@@ylib/design-web/tailwind` | Notes |
+| --- | --- | --- |
+| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
+| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@@ylib/design-web/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
+
+> When you bump `@ylib/design-web` to 1.3.0, bump `@@ylib/design-web/tailwind` to `>=1.1.0` together. If you are still on @ylib/design-web 1.2.x or earlier, pin `@@ylib/design-web/tailwind` to the 1.0.x line.
+
+## Package Info
+
+- Package: `@@ylib/design-web/tailwind`
+- `peerDependencies`: `tailwindcss >= 3.0.0`
+
+## Installation
+
+For @ylib/design-web 1.3.0+:
+
+```bash
+pnpm add -D tailwindcss @@ylib/design-web/tailwind@^1.1.0
+```
+
+For @ylib/design-web 1.2.x and earlier:
+
+```bash
+pnpm add -D tailwindcss @@ylib/design-web/tailwind@~1.0
+```
+
+## When to use it
+
+This package is a good fit when:
+
+- your project already uses Tailwind CSS
+- you want to keep the Tailwind workflow while integrating `@ylib/design-web` theme variables
+- you need runtime theme switching instead of fixed build-time colors
+
+If you prefer an UnoCSS-based approach, see the [UnoCSS](unocss.md) guide.
+
+## Tailwind CSS v4 (Recommended)
+
+Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.1.0, `@@ylib/design-web/tailwind` ships **two parallel entries**:
+
+| Entry | Utility example | When to use |
+| --- | --- | --- |
+| `theme.css` (classic) | `bg-primary`, `p-lg`, `text-lg`, `shadow-card` | Existing projects; accept antdv tokens occupying Tailwind's native utility namespace |
+| `compat.css` (**recommended**) | `bg-yc-primary`, `p-yc-lg`, `text-yc-lg`, `shadow-yc-card` (plus optional `yc-bg-primary` etc. shortcuts) | New projects; avoid clashes with Tailwind built-in tokens or project-level custom tokens |
+
+> For the design rationale, see [css-plugin Issue #7 (RFC)].
+
+### Option 1: Import the theme file directly
+
+```css
+@import "tailwindcss";
+
+/* Pick one — classic entry */
+@import "@@ylib/design-web/tailwind/theme.css";
+
+/* Or — namespace-safe entry (recommended) */
+@import "@@ylib/design-web/tailwind/compat.css";
+```
+
+### Option 2: Generate theme CSS dynamically
+
+If you need a custom CSS variable prefix or namespace, use the generators exported from the `v4` entry:
+
+```ts
+import {
+  generateCompatThemeCSS,
+  generateThemeCSS,
+} from '@@ylib/design-web/tailwind/v4'
+
+// Classic entry (default antPrefix='yc')
+const css = generateThemeCSS({
+  antPrefix: 'my-app',
+})
+
+// Namespace-safe entry
+const compatCss = generateCompatThemeCSS({
+  antPrefix: 'yc',              // @ylib/design-web CSS variable prefix
+  tokenPrefix: 'yc',            // produces --color-yc-primary, @utility p-yc-lg
+  prefix: 'yc',                 // also emits @utility yc-bg-primary shortcuts
+  allowPrefixedUtilities: true, // toggle the shortcuts above
+})
+```
+
+### compat.css options
+
+- `antPrefix`: the @ylib/design-web CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
+- `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-yc-primary`, `--padding-yc-lg`, `--text-yc-lg`. Also emits `@utility p-yc-lg { padding: var(--padding-yc-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
+- `prefix`: extra prefixed utility shortcuts (e.g. `yc-bg-primary`, `yc-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
+- `allowPrefixedUtilities`: toggle the prefixed shortcuts. Disable it to keep only the namespaced tokens in `@theme inline`
+
+## Tailwind CSS v3
+
+If you are still on Tailwind CSS v3, use the plugin form.
+
+### Basic setup
+
+```ts
+import antdPlugin from '@@ylib/design-web/tailwind'
+
+export default {
+  content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
+  plugins: [antdPlugin],
+}
+```
+
+### Custom setup
+
+```ts
+import { createAntdPlugin } from '@@ylib/design-web/tailwind'
+
+export default {
+  content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
+  plugins: [
+    createAntdPlugin({
+      antPrefix: 'yc',
+    }),
+  ],
+}
+```
+
+## Usage Example
+
+```vue
+<template>
+  <!-- Classic theme.css writing -->
+  <div class="bg-primary text-white p-lg rounded-lg shadow-card">
+    <h1 class="text-h1 text-primary">Classic theme.css</h1>
+    <p class="text-text-secondary mt-sm">
+      Tailwind utilities powered by Ant Design theme variables
+    </p>
+  </div>
+
+  <!-- compat.css recommended writing (namespace-safe) -->
+  <div class="bg-yc-primary text-yc-light-solid p-yc-lg rounded-yc-lg shadow-yc-card">
+    <h1 class="text-yc-h1 color-yc-primary">Namespace safe</h1>
+    <p class="color-yc-text-secondary mt-yc-sm">
+      Doesn't collide with Tailwind built-in tokens
+    </p>
+  </div>
+
+  <!-- compat.css also emits yc-* prefixed shortcuts -->
+  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
+    <h1 class="yc-text-h1">Prefixed shortcut</h1>
+  </div>
+</template>
+```
+
+## Tailwind v4 Utility Mapping
+
+| Category | Classic `theme.css` | Recommended `compat.css` | Shortcut |
+| --- | --- | --- | --- |
+| Color | `bg-primary`, `text-blue-5` | `bg-yc-primary`, `text-yc-blue-5` | `yc-bg-primary`, `yc-c-primary` |
+| Padding | `p-lg`, `px-sm` | `p-yc-lg`, `px-yc-sm` | `yc-p-lg`, `yc-px-sm` |
+| Margin | `m-lg`, `my-sm` | `m-yc-lg`, `my-yc-sm` | `yc-m-lg`, `yc-my-sm` |
+| Radius | `rounded-lg` | `rounded-yc-lg` | `yc-rounded-lg`, `yc-rd-lg` |
+| Font size | `text-h1` | `text-yc-h1` | `yc-text-h1` |
+| Shadow | `shadow-card` | `shadow-yc-card` | `yc-shadow-card` |
+
+## Common Utility Reference
+
+### Colors and Backgrounds
+
+| Classic `theme.css` | Namespace-safe `compat.css` | Description |
+| --- | --- | --- |
+| `bg-primary` | `bg-yc-primary` | Primary background color |
+| `text-primary` | `color-yc-primary` | Primary text color |
+| `bg-success` | `bg-yc-success` | Success background color |
+| `text-text-secondary` | `color-yc-text-secondary` | Secondary text color |
+| `bg-container` | `bg-yc-container` | Container background color |
+| `border-border` | `border-yc-border` | Default border color |
+
+### Spacing and Layout
+
+| Classic | Namespace-safe | Description |
+| --- | --- | --- |
+| `p-lg` | `p-yc-lg` | Large padding |
+| `px-md` | `px-yc-md` | Medium horizontal padding |
+| `py-sm` | `py-yc-sm` | Small vertical padding |
+| `m-md` | `m-yc-md` | Medium margin |
+| `mt-sm` | `mt-yc-sm` | Small top margin |
+| `rounded-lg` | `rounded-yc-lg` | Large border radius |
+
+### Typography and Shadows
+
+| Classic | Namespace-safe | Description |
+| --- | --- | --- |
+| `text-h1` | `text-yc-h1` | H1 title size |
+| `text-lg` | `text-yc-lg` | Large text |
+| `text-sm` | `text-yc-sm` | Small text |
+| `shadow-card` | `shadow-yc-card` | Card shadow |
+| `shadow-sec` | `shadow-yc-sec` | Secondary shadow |
+| `shadow-ter` | `shadow-yc-ter` | Tertiary shadow |
+
+## Spacing Tokens (aligned with antdv 1.3.0)
+
+- Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
+- Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
+
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @ylib/design-web 1.2.x or earlier, pin `@@ylib/design-web/tailwind` to the 1.0.x line.
+
+## New Tokens Added in 1.3.0 (available since 1.1.0)
+
+The semantic token set is now fully aligned with antdv 1.3.0:
+
+- Primary / Success / Warning / Error / Info each provide ten steps: `*-bg`, `*-bg-hover`, `*-border`, `*-border-hover`, `*-hover`, `*`, `*-active`, `*-text`, `*-text-hover`, `*-text-active`
+- Error extras: `error-bg-filled-hover`, `error-bg-active`, `error-affix`
+- Warning extras: `warning-affix`
+- Text: `text-placeholder`, `text-disabled`, `text-heading`, `text-label`, `text-description`, `text-light-solid`
+- Fill: `fill-content`, `fill-content-hover`, `fill-alter`
+- Background: `container-disabled`, `spotlight`, `blur`, `solid`, `solid-hover`, `solid-active`
+- Border: `border-disabled`, `border-bg`
+- Icon: `icon`, `icon-hover`
+- Misc: `highlight`, `white`
+
+## Relation to Theming
+
+```vue
+<script setup lang="ts">
+import { ConfigProvider } from '@ylib/design-web'
+</script>
+
+<template>
+  <ConfigProvider>
+    <RouterView />
+  </ConfigProvider>
+</template>
+```
+
+## Notes
+
+- For v4 the recommended path is importing `compat.css`: namespace-safe, no collisions with Tailwind built-in utilities. You can keep `theme.css` for existing projects.
+- Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with antdv 1.3.0's actual CSS variables.
+- Both v3 and v4 keep Tailwind global spacing behavior intact, so classes like `gap-*` and `max-w-*` still follow Tailwind defaults.
+- If you change the CSS variable prefix, keep `antPrefix` aligned in the plugin / generator config.
+- `compat.css`'s namespace defaults to `yc` (i.e. `bg-yc-primary`). Override it via `generateCompatThemeCSS({ tokenPrefix: 'yds' })` to get `bg-yds-primary` style utilities.

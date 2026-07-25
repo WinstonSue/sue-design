@@ -1,0 +1,222 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`descriptions > matches snapshot with basic props 1`] = `
+<div
+  class="yc-descriptions yc-descriptions-bordered css-var-root"
+>
+  <div
+    class="yc-descriptions-header"
+  >
+    <div
+      class="yc-descriptions-title"
+    >
+      User Info
+    </div>
+    <!---->
+  </div>
+  <div
+    class="yc-descriptions-view"
+  >
+    <table>
+      <tbody>
+        
+        <tr
+          class="yc-descriptions-row"
+        >
+          
+          
+          <th
+            class="yc-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Name
+            </span>
+            <!---->
+          </th>
+          <td
+            class="yc-descriptions-item-content"
+            colspan="1"
+          >
+            <!---->
+            <span>
+              Zhou Maomao
+            </span>
+          </td>
+          
+          
+          <th
+            class="yc-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Phone
+            </span>
+            <!---->
+          </th>
+          <td
+            class="yc-descriptions-item-content"
+            colspan="1"
+          >
+            <!---->
+            <span>
+              1810000000
+            </span>
+          </td>
+          
+          
+        </tr>
+        <tr
+          class="yc-descriptions-row"
+        >
+          
+          
+          <th
+            class="yc-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Address
+            </span>
+            <!---->
+          </th>
+          <td
+            class="yc-descriptions-item-content"
+            colspan="3"
+          >
+            <!---->
+            <span>
+              Hangzhou
+            </span>
+          </td>
+          
+          
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+`;
+
+exports[`descriptions > matches snapshot with vertical layout 1`] = `
+<div
+  class="yc-descriptions css-var-root"
+>
+  <!---->
+  <div
+    class="yc-descriptions-view"
+  >
+    <table>
+      <tbody>
+        
+        
+        <tr
+          class="yc-descriptions-row"
+        >
+          
+          <th
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <span
+                class="yc-descriptions-item-label"
+              >
+                Product
+              </span>
+              <!---->
+            </div>
+          </th>
+          <th
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <span
+                class="yc-descriptions-item-label"
+              >
+                Billing
+              </span>
+              <!---->
+            </div>
+          </th>
+          <th
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <span
+                class="yc-descriptions-item-label"
+              >
+                Time
+              </span>
+              <!---->
+            </div>
+          </th>
+          
+        </tr>
+        <tr
+          class="yc-descriptions-row"
+        >
+          
+          <td
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <!---->
+              <span
+                class="yc-descriptions-item-content"
+              >
+                Cloud Database
+              </span>
+            </div>
+          </td>
+          <td
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <!---->
+              <span
+                class="yc-descriptions-item-content"
+              >
+                Prepaid
+              </span>
+            </div>
+          </td>
+          <td
+            class="yc-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="yc-descriptions-item-container"
+            >
+              <!---->
+              <span
+                class="yc-descriptions-item-content"
+              >
+                18:00:00
+              </span>
+            </div>
+          </td>
+          
+        </tr>
+        
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+`;

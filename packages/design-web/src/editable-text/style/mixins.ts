@@ -1,0 +1,301 @@
+import type { CSSObject } from '@ylib/cssinjs'
+import type { EditableTextToken } from '.'
+
+import type { GenerateStyle } from '../../theme/internal'
+import { gold } from '@ant-design/colors'
+import { unit } from '@ylib/cssinjs'
+
+function getTitleStyle(fontSize: number | string, lineHeight: number, color: string, token: EditableTextToken) {
+  const { titleMarginBottom, fontWeightStrong } = token
+
+  return {
+    marginBottom: titleMarginBottom,
+    color,
+    fontWeight: fontWeightStrong,
+    fontSize,
+    lineHeight,
+  }
+}
+
+export const getTitleStyles: GenerateStyle<EditableTextToken, CSSObject> = (token) => {
+  const headings = [1, 2, 3, 4, 5, 6] as const
+
+  const styles: CSSObject = {}
+  headings.forEach((headingLevel) => {
+    styles[
+      `
+      h${headingLevel}&,
+      div&-h${headingLevel},
+      div&-h${headingLevel} textarea,
+      h${headingLevel}
+    `
+    ] = getTitleStyle(
+      token[`fontSizeHeading${headingLevel}`],
+      token[`lineHeightHeading${headingLevel}`],
+      token.colorTextHeading,
+      token,
+    )
+  })
+  return styles
+}
+
+export const getResetStyles: GenerateStyle<EditableTextToken, CSSObject> = token => ({
+  code: {
+    margin: '0 0.2em',
+    paddingInline: '0.4em',
+    paddingBlock: '0.2em 0.1em',
+    fontSize: '85%',
+    fontFamily: token.fontFamilyCode,
+    background: 'rgba(150, 150, 150, 0.1)',
+    border: '1px solid rgba(100, 100, 100, 0.2)',
+    borderRadius: 3,
+  },
+
+  kbd: {
+    margin: '0 0.2em',
+    paddingInline: '0.4em',
+    paddingBlock: '0.15em 0.1em',
+    fontSize: '90%',
+    fontFamily: token.fontFamilyCode,
+    background: 'rgba(150, 150, 150, 0.06)',
+    border: '1px solid rgba(100, 100, 100, 0.2)',
+    borderBottomWidth: 2,
+    borderRadius: 3,
+  },
+
+  mark: {
+    padding: 0,
+    // FIXME hardcode in v4
+    backgroundColor: gold[2],
+  },
+
+  'u, ins': {
+    textDecoration: 'underline',
+    textDecorationSkipInk: 'auto',
+  },
+
+  's, del': {
+    textDecoration: 'line-through',
+  },
+
+  strong: {
+    fontWeight: token.fontWeightStrong,
+  },
+
+  // list
+  'ul, ol': {
+    marginInline: 0,
+    marginBlock: '0 1em',
+    padding: 0,
+
+    li: {
+      marginInline: '20px 0',
+      marginBlock: 0,
+      paddingInline: '4px 0',
+      paddingBlock: 0,
+    },
+  },
+
+  ul: {
+    listStyleType: 'circle',
+
+    ul: {
+      listStyleType: 'disc',
+    },
+  },
+
+  ol: {
+    listStyleType: 'decimal',
+  },
+
+  // pre & block
+  'pre, blockquote': {
+    margin: '1em 0',
+  },
+
+  pre: {
+    padding: '0.4em 0.6em',
+    whiteSpace: 'pre-wrap',
+    wordWrap: 'break-word',
+    background: 'rgba(150, 150, 150, 0.1)',
+    border: '1px solid rgba(100, 100, 100, 0.2)',
+    borderRadius: 3,
+    fontFamily: token.fontFamilyCode,
+
+    // Compatible for marked
+    code: {
+      display: 'inline',
+      margin: 0,
+      padding: 0,
+      fontSize: 'inherit',
+      fontFamily: 'inherit',
+      background: 'transparent',
+      border: 0,
+    },
+  },
+
+  blockquote: {
+    paddingInline: '0.6em 0',
+    paddingBlock: 0,
+    borderInlineStart: '4px solid rgba(100, 100, 100, 0.2)',
+    opacity: 0.85,
+  },
+
+  // table - Follow Table component default style
+  table: {
+    width: '100%',
+    textAlign: 'start',
+    borderCollapse: 'separate',
+    borderSpacing: 0,
+    marginBlock: '1em',
+
+    'th, td': {
+      padding: unit(token.padding),
+      overflowWrap: 'break-word',
+      borderBottom: `${unit(token.lineWidth)} ${token.lineType} ${token.colorSplit}`,
+    },
+
+    'thead > tr:first-child > th:first-child': {
+      borderStartStartRadius: token.borderRadiusLG,
+    },
+
+    'thead > tr:first-child > th:last-child': {
+      borderStartEndRadius: token.borderRadiusLG,
+    },
+
+    'thead > tr > th': {
+      textAlign: 'start',
+      position: 'relative',
+      color: token.colorTextHeading,
+      fontWeight: token.fontWeightStrong,
+      backgroundColor: token.colorFillAlter,
+      transition: `background-color ${token.motionDurationMid} ease`,
+
+      '&:not(:last-child)::before': {
+        position: 'absolute',
+        top: '50%',
+        insetInlineEnd: 0,
+        width: 1,
+        height: '1.6em',
+        backgroundColor: token.colorSplit,
+        transform: 'translateY(-50%)',
+        content: '""',
+      },
+    },
+
+    'tbody > tr': {
+      '> th, > td': {
+        transition: `background-color ${token.motionDurationMid} ease`,
+      },
+      '&:hover > th, &:hover > td': {
+        backgroundColor: token.colorFillAlter,
+      },
+    },
+  },
+})
+
+export const getEditableStyles: GenerateStyle<EditableTextToken, CSSObject> = (token) => {
+  return {
+    '&-edit-content': {
+      display: 'block',
+      width: '100%',
+      maxWidth: '100%',
+      verticalAlign: 'bottom',
+
+      [`
+        textarea,
+        ${token.antCls}-input-affix-wrapper
+      `]: {
+        width: '100%',
+        minWidth: 0,
+        margin: '0!important',
+        // Fix Editable Textarea flash in Firefox
+        MozTransition: 'none',
+      },
+
+      '&-borderless': {
+        [`
+          textarea${token.antCls}-input,
+          textarea${token.antCls}-input${token.antCls}-input-outlined,
+          ${token.antCls}-input-affix-wrapper,
+          ${token.antCls}-input-affix-wrapper${token.antCls}-input-outlined
+        `]: {
+          fontSize: 'inherit',
+          lineHeight: 'inherit',
+          padding: 0,
+          minHeight: 0,
+          border: '0px',
+          background: 'transparent',
+          boxShadow: 'none',
+
+          '&:hover, &:focus, &:focus-within': {
+            borderColor: 'transparent',
+            background: 'transparent',
+            boxShadow: 'none',
+            outline: 0,
+          },
+        },
+
+        [`${token.antCls}-input-affix-wrapper > textarea${token.antCls}-input`]: {
+          padding: 0,
+          minHeight: 0,
+          lineHeight: 'inherit',
+        },
+      },
+    },
+  }
+}
+
+export const getCopyableStyles: GenerateStyle<EditableTextToken, CSSObject> = token => ({
+  [`${token.componentCls}-copy-success`]: {
+    [`
+    &,
+    &:hover,
+    &:focus`]: {
+      color: token.colorSuccess,
+    },
+  },
+  [`${token.componentCls}-copy-icon-only`]: {
+    marginInlineStart: 0,
+  },
+})
+
+export function getEllipsisStyles(): CSSObject {
+  return {
+    [`
+  a&-ellipsis,
+  span&-ellipsis
+  `]: {
+      display: 'inline-block',
+      maxWidth: '100%',
+    },
+
+    '&-ellipsis-single-line': {
+      whiteSpace: 'nowrap',
+      overflow: 'hidden',
+      textOverflow: 'ellipsis',
+
+      // https://blog.csdn.net/iefreer/article/details/50421025
+      'a&, span&': {
+        verticalAlign: 'bottom',
+      },
+
+      '> code': {
+        paddingBlock: 0,
+        maxWidth: 'calc(100% - 1.2em)',
+        display: 'inline-block',
+        overflow: 'hidden',
+        textOverflow: 'ellipsis',
+        verticalAlign: 'bottom',
+        boxSizing: 'content-box',
+      },
+    },
+
+    '&-ellipsis-multiple-line': {
+      display: '-webkit-box',
+      overflow: 'hidden',
+      WebkitLineClamp: 3,
+      WebkitBoxOrient: 'vertical',
+    },
+  }
+}

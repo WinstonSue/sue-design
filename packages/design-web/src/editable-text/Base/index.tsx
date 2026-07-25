@@ -1,0 +1,612 @@
+import type { SlotsType } from 'vue'
+import type { BlockProps, CopyConfig, EditableTextBaseEmits, EditableTextClassNamesType, EditableTextSlots, EditableTextStylesType, EditConfig, EllipsisConfig } from '../interface'
+import { EditOutlined } from '../../_util/icons'
+import ResizeObserver from '../../splitter/resize-observer'
+import { classNames } from '../../_util/core'
+import { filterEmpty } from '../../_util/core/props-util'
+import {
+  computed,
+  defineComponent,
+  h,
+  nextTick,
+  onBeforeUnmount,
+  onMounted,
+  resolveDynamicComponent,
+  shallowRef,
+  watch,
+  watchEffect,
+} from 'vue'
+import { getAttrStyleAndClass, useMergeSemantic, useToArr, useToProps } from '../../_util/hooks'
+import { isStyleSupport } from '../../_util/styleChecker'
+import { toPropsRefs } from '../../_util/tools'
+import { useComponentBaseConfig } from '../../config-provider/context'
+import useLocale from '../../locale/useLocale'
+import Tooltip from '../../tooltip'
+import Editable from '../Editable'
+import useCopyClick from '../hooks/useCopyClick'
+import useMergedConfig from '../hooks/useMergedConfig'
+import usePrevious from '../hooks/usePrevious'
+import useTooltipProps from '../hooks/useTooltipProps'
+import useStyle from '../style'
+import CopyBtn from './CopyBtn'
+import Ellipsis from './Ellipsis'
+import EllipsisTooltip from './EllipsisTooltip'
+
+import { isEleEllipsis, isValidText, toList } from './util'
+
+const ELLIPSIS_STR = '...'
+
+const DECORATION_PROPS: (keyof BlockProps)[] = [
+  'delete',
+  'mark',
+  'code',
+  'underline',
+  'strong',
+  'keyboard',
+  'italic',
+]
+
+function wrapperDecorations(props: BlockProps, content: any) {
+  let currentContent = content
+
+  function wrap(tag: string, needed?: boolean) {
+    if (!needed)
+      return
+
+    currentContent = h(tag, null, currentContent)
+  }
+
+  wrap('strong', props.strong)
+  wrap('u', props.underline)
+  wrap('del', (props as any).delete)
+  wrap('code', props.code)
+  wrap('mark', props.mark)
+  wrap('kbd', props.keyboard)
+  wrap('i', props.italic)
+
+  return currentContent
+}
+
+export type EditableTextBaseEmitsProps = {
+  [K in keyof EditableTextBaseEmits as `on${Capitalize<string & K>}`]?: EditableTextBaseEmits[K]
+}
+
+interface InternalBlockProps extends BlockProps,
+  /* @vue-ignore */
+  EditableTextBaseEmitsProps {}
+
+const Base = defineComponent<
+  InternalBlockProps,
+  EditableTextBaseEmits,
+  string,
+  SlotsType<EditableTextSlots>
+>(
+  (props, { slots, attrs, emit, expose }) => {
+    const editableTextRef = shallowRef<HTMLElement>()
+    const editableTextDom = computed(() => editableTextRef.value as HTMLElement)
+    const editIconRef = shallowRef<HTMLButtonElement>()
+
+    const {
+      prefixCls,
+      direction: contextDirection,
+      class: contextClassName,
+      style: contextStyle,
+      classes: contextClassNames,
+      styles: contextStyles,
+    } = useComponentBaseConfig('editableText', props, undefined, 'editable-text')
+    const [hashId, cssVarCls] = useStyle(prefixCls)
+
+    const mergedDirection = computed(() => props.direction ?? contextDirection.value)
+    expose({ el: editableTextRef })
+
+    const { classes, styles } = toPropsRefs(props, 'classes', 'styles')
+
+    const mergedProps = computed(() => {
+      return {
+        ...props,
+        direction: mergedDirection.value,
+      }
+    })
+
+    const [mergedClassNames, mergedStyles] = useMergeSemantic<
+      EditableTextClassNamesType,
+      EditableTextStylesType,
+      BlockProps
+    >(
+      useToArr(contextClassNames, classes),
+      useToArr(contextStyles, styles),
+      useToProps(mergedProps),
+    )
+
+    const [textLocale] = useLocale('Text')
+
+    // ========================== Editable ==========================
+    const [enableEdit, editConfig] = useMergedConfig<EditConfig>(computed(() => props.editable))
+    const editing = shallowRef(editConfig.value.editing ?? false)
+    watch(() => editConfig.value.editing, val => (editing.value = !!val))
+    const triggerType = computed(() => editConfig.value.triggerType ?? ['icon'])
+
+    const triggerEdit = (edit: boolean) => {
+      if (edit)
+        editConfig.value.onStart?.()
+
+      editing.value = edit
+      emit('update:editing', edit)
+      if (edit)
+        emit('edit:start')
+    }
+
+    const prevEditing = usePrevious(() => editing.value)
+    watch(
+      () => editing.value,
+      (val) => {
+        if (!val && prevEditing.value) {
+          nextTick(() => {
+            editIconRef.value?.focus()
+          })
+        }
+      },
+      { flush: 'post' },
+    )
+
+    const onEditClick = (e?: MouseEvent) => {
+      e?.preventDefault()
+      triggerEdit(true)
+    }
+
+    const onEditChange = (value: string) => {
+      editConfig.value.onChange?.(value)
+      emit('edit:change', value)
+      triggerEdit(false)
+    }
+
+    const onEditCancel = () => {
+      editConfig.value.onCancel?.()
+      emit('edit:cancel')
+      triggerEdit(false)
+    }
+
+    // ========================== Copyable ==========================
+    const [enableCopy, copyConfig] = useMergedConfig<CopyConfig>(computed(() => props.copyable))
+
+    const childrenNodes = shallowRef<any[]>([])
+
+    const { copied, copyLoading, onClick: onCopyClick } = useCopyClick({
+      copyConfig,
+      getText: () => childrenNodes.value,
+    })
+
+    const handleCopyClick = async (e?: MouseEvent) => {
+      await onCopyClick(e)
+      emit('copy', e as any)
+    }
+
+    // ========================== Ellipsis ==========================
+    const isLineClampSupport = shallowRef(false)
+    const isTextOverflowSupport = shallowRef(false)
+    const supportCheckMounted = shallowRef(false)
+
+    const isJsEllipsis = shallowRef(false)
+    const isNativeEllipsis = shallowRef(false)
+    const isNativeVisible = shallowRef(true)
+    const [enableEllipsis, rawEllipsisConfig] = useMergedConfig<EllipsisConfig>(computed(() => props.ellipsis))
+
+    const ellipsisConfig = computed<EllipsisConfig>(() => ({
+      expandable: false,
+      symbol: (isExpanded: boolean) => (isExpanded ? textLocale?.value?.collapse : textLocale?.value?.expand),
+      ...(rawEllipsisConfig.value as EllipsisConfig),
+    }))
+
+    const expanded = shallowRef(ellipsisConfig.value.defaultExpanded || false)
+    watch(
+      () => ellipsisConfig.value.expanded,
+      (val) => {
+        expanded.value = !!val
+      },
+    )
+
+    const mergedEnableEllipsis = computed(() => enableEllipsis.value && (!expanded.value || ellipsisConfig.value.expandable === 'collapsible'))
+
+    const rows = computed(() => ellipsisConfig.value.rows ?? 1)
+
+    const needMeasureEllipsis = computed(() => {
+      return mergedEnableEllipsis.value && (
+        ellipsisConfig.value.suffix !== undefined
+        || ellipsisConfig.value.onEllipsis
+        || ellipsisConfig.value.expandable
+        || enableEdit.value
+        || enableCopy.value
+      )
+    })
+
+    onMounted(() => {
+      supportCheckMounted.value = true
+    })
+
+    watchEffect(() => {
+      if (!supportCheckMounted.value)
+        return
+
+      if (enableEllipsis.value && !needMeasureEllipsis.value) {
+        isLineClampSupport.value = isStyleSupport('webkitLineClamp')
+        isTextOverflowSupport.value = isStyleSupport('textOverflow')
+      }
+    })
+
+    const cssEllipsis = shallowRef(mergedEnableEllipsis.value)
+
+    const canUseCssEllipsis = computed(() => {
+      if (needMeasureEllipsis.value) {
+        return false
+      }
+
+      if (rows.value === 1)
+        return isTextOverflowSupport.value
+
+      return isLineClampSupport.value
+    })
+
+    watch(
+      [canUseCssEllipsis, mergedEnableEllipsis],
+      () => {
+        cssEllipsis.value = canUseCssEllipsis.value && mergedEnableEllipsis.value
+      },
+      {
+        immediate: true,
+      },
+    )
+
+    const tooltipProps = useTooltipProps(
+      computed(() => ellipsisConfig.value.tooltip),
+      computed(() => editConfig.value.text),
+      childrenNodes,
+    )
+    const needNativeEllipsisMeasure = computed(() => cssEllipsis.value && !!tooltipProps.value?.title)
+
+    const isMergedEllipsis = computed(() =>
+      mergedEnableEllipsis.value
+      && (cssEllipsis.value ? needNativeEllipsisMeasure.value && isNativeEllipsis.value : isJsEllipsis.value),
+    )
+
+    const cssTextOverflow = computed(() => mergedEnableEllipsis.value && rows.value === 1 && cssEllipsis.value)
+    const cssLineClamp = computed(() => mergedEnableEllipsis.value && rows.value > 1 && cssEllipsis.value)
+
+    const onExpandClick: EllipsisConfig['onExpand'] = (e, info) => {
+      expanded.value = info.expanded
+      emit('update:expanded', info.expanded)
+      emit('expand', info.expanded, e as any)
+      ellipsisConfig.value.onExpand?.(e, info)
+    }
+
+    const ellipsisWidth = shallowRef(0)
+    const isHoveringOperations = shallowRef(false)
+    const isHoveringEditableText = shallowRef(false)
+    const onResize = ({ offsetWidth }: { offsetWidth: number }) => {
+      ellipsisWidth.value = offsetWidth
+    }
+
+    const onJsEllipsis = (jsEllipsis: boolean) => {
+      const changed = isJsEllipsis.value !== jsEllipsis
+      isJsEllipsis.value = jsEllipsis
+      if (changed)
+        ellipsisConfig.value.onEllipsis?.(jsEllipsis)
+    }
+
+    watch(
+      () => [
+        enableEllipsis.value,
+        needNativeEllipsisMeasure.value,
+        childrenNodes.value,
+        cssLineClamp.value,
+        isNativeVisible.value,
+        ellipsisWidth.value,
+      ],
+      () => {
+        const textEle = editableTextDom.value
+
+        if (enableEllipsis.value && needNativeEllipsisMeasure.value && textEle) {
+          const currentEllipsis = isEleEllipsis(textEle)
+
+          if (isNativeEllipsis.value !== currentEllipsis)
+            isNativeEllipsis.value = currentEllipsis
+        }
+      },
+      { flush: 'post' },
+    )
+
+    let observer: IntersectionObserver | null = null
+    watch(
+      () => [needNativeEllipsisMeasure.value, mergedEnableEllipsis.value],
+      () => {
+        observer?.disconnect()
+        if (typeof IntersectionObserver === 'undefined' || !editableTextDom.value || !needNativeEllipsisMeasure.value || !mergedEnableEllipsis.value)
+          return
+
+        observer = new IntersectionObserver(() => {
+          if (editableTextDom.value)
+            isNativeVisible.value = !!editableTextDom.value.offsetParent
+        })
+        if (editableTextDom.value)
+          observer.observe(editableTextDom.value)
+      },
+      { flush: 'post', immediate: true },
+    )
+
+    onBeforeUnmount(() => {
+      observer?.disconnect()
+      observer = null
+    })
+
+    const getChildrenText = computed(() => {
+      for (const node of childrenNodes.value) {
+        if (isValidText(node))
+          return node
+        if ((node as any)?.children && isValidText((node as any).children))
+          return (node as any).children
+      }
+      return undefined
+    })
+
+    const topAriaLabel = computed(() => {
+      if (!enableEllipsis.value || cssEllipsis.value)
+        return undefined
+      return [editConfig.value.text, getChildrenText.value, props.title, tooltipProps.value?.title].find(isValidText)
+    })
+
+    const placement = computed<'start' | 'end'>(() => props.actions?.placement ?? 'end')
+
+    // Expand
+    const renderExpand = () => {
+      const { expandable, symbol } = ellipsisConfig.value
+      return expandable
+        ? (
+            <button
+              type="button"
+              key="expand"
+              class={classNames(`${prefixCls.value}-${expanded.value ? 'collapse' : 'expand'}`, mergedClassNames.value.action)}
+              onClick={(e: MouseEvent) => onExpandClick(e, { expanded: !expanded.value })}
+              aria-label={expanded.value ? textLocale?.value?.collapse : textLocale?.value?.expand}
+              style={mergedStyles.value.action}
+            >
+              {typeof symbol === 'function' ? symbol(expanded.value) : symbol}
+            </button>
+          )
+        : null
+    }
+
+    // Edit
+    const renderEdit = () => {
+      if (!enableEdit.value)
+        return null
+
+      const { icon, tooltip, tabIndex } = editConfig.value
+      const tooltipNodes = toList(tooltip as any)
+
+      const editTitle = tooltipNodes[0] || textLocale?.value?.edit
+      const ariaLabel = typeof editTitle === 'string' ? editTitle : ''
+
+      return triggerType.value.includes('icon')
+        ? (
+            <Tooltip key="edit" title={tooltip === false ? '' : editTitle}>
+              <button
+                type="button"
+                ref={editIconRef}
+                class={classNames(`${prefixCls.value}-edit`, mergedClassNames.value.action)}
+                onClick={onEditClick}
+                aria-label={ariaLabel}
+                tabindex={tabIndex}
+                style={mergedStyles.value.action}
+              >
+                {icon || <EditOutlined {...{ role: 'button' }} />}
+              </button>
+            </Tooltip>
+          )
+        : null
+    }
+
+    // Copy
+    const renderCopy = () => {
+      if (!enableCopy.value)
+        return null
+
+      return (
+        <CopyBtn
+          key="copy"
+          {...copyConfig.value}
+          prefixCls={prefixCls.value}
+          copied={copied.value}
+          locale={textLocale?.value}
+          onCopy={handleCopyClick}
+          loading={copyLoading.value}
+          iconOnly={childrenNodes.value.length === 0}
+          className={mergedClassNames.value.action as any}
+          style={mergedStyles.value.action as any}
+        />
+      )
+    }
+
+    const renderOperations = (canEllipsis: boolean) => {
+      const expandNode = canEllipsis && renderExpand()
+      const editNode = renderEdit()
+      const copyNode = renderCopy()
+
+      if (!expandNode && !editNode && !copyNode) {
+        return null
+      }
+
+      return (
+        <span
+          key="operations"
+          class={classNames(
+            `${prefixCls.value}-actions`,
+            mergedClassNames.value.actions,
+            {
+              [`${prefixCls.value}-actions-start`]: placement.value === 'start',
+            },
+          )}
+          style={mergedStyles.value.actions}
+          onMouseenter={() => {
+            isHoveringOperations.value = true
+          }}
+          onMouseleave={() => {
+            isHoveringOperations.value = false
+          }}
+        >
+          {expandNode}
+          {editNode}
+          {copyNode}
+        </span>
+      )
+    }
+
+    const renderEllipsis = (canEllipsis: boolean) => {
+      return [
+        canEllipsis && !expanded.value && (
+          <span aria-hidden key="ellipsis">
+            {ELLIPSIS_STR}
+          </span>
+        ),
+        ellipsisConfig.value.suffix,
+      ]
+    }
+
+    const componentCls = computed(() => classNames(
+      prefixCls.value,
+      contextClassName.value,
+      {
+        [`${prefixCls.value}-${props.type}`]: props.type,
+        [`${prefixCls.value}-disabled`]: props.disabled,
+        [`${prefixCls.value}-ellipsis`]: enableEllipsis.value,
+        [`${prefixCls.value}-ellipsis-single-line`]: cssTextOverflow.value,
+        [`${prefixCls.value}-ellipsis-multiple-line`]: cssLineClamp.value,
+        [`${prefixCls.value}-rtl`]: mergedDirection.value === 'rtl',
+      },
+      props.rootClass,
+      mergedClassNames.value.root,
+      hashId.value,
+      cssVarCls.value,
+    ))
+
+    return () => {
+      const { className: attrClass, style: attrStyle, restAttrs } = getAttrStyleAndClass(attrs)
+      const onMouseenter = (restAttrs as any).onMouseenter ?? (restAttrs as any).onMouseEnter
+      const onMouseleave = (restAttrs as any).onMouseleave ?? (restAttrs as any).onMouseLeave
+      delete (restAttrs as any).onMouseenter
+      delete (restAttrs as any).onMouseEnter
+      delete (restAttrs as any).onMouseleave
+      delete (restAttrs as any).onMouseLeave
+      const children = filterEmpty(slots?.default?.())
+      childrenNodes.value = children
+      const clickHandler = triggerType.value.includes('text')
+        ? onEditClick
+        : (e: MouseEvent) => emit('click', e)
+      const mergedClassName = classNames(componentCls.value, attrClass)
+      const mergedStyle = [
+        contextStyle.value,
+        mergedStyles.value.root,
+        cssLineClamp.value ? { WebkitLineClamp: rows.value } : null,
+        attrStyle,
+      ]
+      const Component = resolveDynamicComponent((props.component || 'span')) as any
+
+      // =========================== Render ===========================
+      if (editing.value) {
+        return (
+          <Editable
+            value={editConfig.value.text ?? (getChildrenText.value != null ? String(getChildrenText.value) : '')}
+            onSave={onEditChange}
+            onCancel={onEditCancel}
+            onEnd={() => {
+              editConfig.value.onEnd?.()
+              emit('edit:end')
+            }}
+            prefixCls={prefixCls.value}
+            className={classNames(attrClass, props.rootClass, contextClassName.value)}
+            style={[contextStyle.value, attrStyle] as any}
+            direction={mergedDirection.value}
+            component={props.component as any}
+            maxLength={editConfig.value.maxLength}
+            autoSize={editConfig.value.autoSize}
+            bordered={editConfig.value.bordered ?? false}
+            classes={mergedClassNames.value}
+            styles={mergedStyles.value}
+          />
+        )
+      }
+      return (
+        <ResizeObserver onResize={onResize} disabled={!mergedEnableEllipsis.value}>
+          <EllipsisTooltip
+            tooltipProps={tooltipProps.value}
+            enableEllipsis={mergedEnableEllipsis.value}
+            isEllipsis={isMergedEllipsis.value}
+            open={isHoveringEditableText.value && !isHoveringOperations.value}
+          >
+            <Component
+              class={mergedClassName}
+              style={mergedStyle as any}
+              ref={editableTextRef}
+              onClick={clickHandler}
+              onMouseenter={(e: MouseEvent) => {
+                isHoveringEditableText.value = true
+                onMouseenter?.(e)
+              }}
+              onMouseleave={(e: MouseEvent) => {
+                isHoveringEditableText.value = false
+                onMouseleave?.(e)
+              }}
+              title={props.title!}
+              aria-label={topAriaLabel.value as any}
+              {...restAttrs}
+            >
+              <Ellipsis
+                enableMeasure={mergedEnableEllipsis.value && !cssEllipsis.value}
+                text={children}
+                rows={rows.value}
+                width={ellipsisWidth.value}
+                {
+                  ...{
+                    onEllipsis: onJsEllipsis,
+                  } as any
+                }
+                expanded={expanded.value}
+                miscDeps={[
+                  copied.value,
+                  expanded.value,
+                  copyLoading.value,
+                  enableEdit.value,
+                  enableCopy.value,
+                  textLocale?.value,
+                  ...DECORATION_PROPS.map(key => (props as any)[key]),
+                ]}
+              >
+                {(node: any, canEllipsis: any) => {
+                  return wrapperDecorations(
+                    props,
+                    <>
+                      {placement.value === 'start' ? renderOperations(canEllipsis) : null}
+                      {node.length > 0 && canEllipsis && !expanded.value && topAriaLabel.value
+                        ? (
+                            <span key="show-content" aria-hidden>
+                              {node}
+                            </span>
+                          )
+                        : node}
+                      <>{renderEllipsis(canEllipsis)}</>
+                      {placement.value === 'start' ? null : renderOperations(canEllipsis)}
+                    </>,
+                  )
+                }}
+              </Ellipsis>
+            </Component>
+          </EllipsisTooltip>
+        </ResizeObserver>
+      )
+    }
+  },
+  {
+    name: 'YcEditableTextBase',
+    inheritAttrs: false,
+  },
+)
+
+export default Base

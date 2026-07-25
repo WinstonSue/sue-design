@@ -1,0 +1,140 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`transfer.Section > should render correctly 1`] = `
+<div
+  class="yc-transfer-section"
+>
+  <div
+    class="yc-transfer-list-header"
+  >
+    
+    <label
+      class="yc-checkbox-wrapper yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+    >
+      <span
+        class="yc-checkbox yc-checkbox-indeterminate yc-wave-target yc-checkbox-indeterminate yc-wave-target"
+      >
+        <input
+          class="yc-checkbox-input"
+          type="checkbox"
+        />
+      </span>
+      <!---->
+    </label>
+    
+    <svg
+      aria-hidden="true"
+      class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      disabled="false"
+      fill="currentColor"
+      focusable="false"
+      height="1em"
+      width="1em"
+    >
+      <use
+        href="#yuce-basic_arrow_down"
+        xlink:href="#yuce-basic_arrow_down"
+      />
+    </svg>
+    <!---->
+    
+    
+    <span
+      class="yc-transfer-list-header-selected"
+    >
+      1/3 items
+    </span>
+    <span
+      class="yc-transfer-list-header-title"
+    >
+      source
+    </span>
+  </div>
+  <div
+    class="yc-transfer-list-body"
+  >
+    <!---->
+    
+    <ul
+      class="yc-transfer-list-content"
+    >
+      
+      <li
+        class="yc-transfer-list-content-item yc-transfer-list-content-item-checked"
+        title="a"
+      >
+        <label
+          class="yc-checkbox-wrapper yc-checkbox-wrapper-checked yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+        >
+          <span
+            class="yc-checkbox yc-wave-target yc-checkbox-checked yc-wave-target"
+          >
+            <input
+              checked=""
+              class="yc-checkbox-input"
+              type="checkbox"
+            />
+          </span>
+          <!---->
+        </label>
+        <span
+          class="yc-transfer-list-content-item-text"
+        >
+          a
+        </span>
+      </li>
+      <li
+        class="yc-transfer-list-content-item"
+        title="b"
+      >
+        <label
+          class="yc-checkbox-wrapper yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+        >
+          <span
+            class="yc-checkbox yc-wave-target yc-wave-target"
+          >
+            <input
+              class="yc-checkbox-input"
+              type="checkbox"
+            />
+          </span>
+          <!---->
+        </label>
+        <span
+          class="yc-transfer-list-content-item-text"
+        >
+          b
+        </span>
+      </li>
+      <li
+        class="yc-transfer-list-content-item yc-transfer-list-content-item-disabled"
+        title="c"
+      >
+        <label
+          class="yc-checkbox-wrapper yc-checkbox-wrapper-disabled yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+        >
+          <span
+            class="yc-checkbox yc-wave-target yc-checkbox-disabled yc-wave-target"
+          >
+            <input
+              class="yc-checkbox-input"
+              disabled=""
+              type="checkbox"
+            />
+          </span>
+          <!---->
+        </label>
+        <span
+          class="yc-transfer-list-content-item-text"
+        >
+          c
+        </span>
+      </li>
+      
+    </ul>
+    <!---->
+    
+  </div>
+  <!---->
+</div>
+`;

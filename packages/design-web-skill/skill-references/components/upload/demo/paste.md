@@ -1,0 +1,46 @@
+# Paste
+
+## Description (en-US)
+
+Copy the file and paste it anywhere on the page to upload.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import type { UploadEmits } from '@ylib/design-web'
+import { UploadOutlined } from '@ylib/design-web'
+import { message } from '@ylib/design-web'
+
+const handleChange: UploadEmits['change'] = (info) => {
+  if (info.file?.status !== 'uploading') {
+    console.log(info.file, info.fileList)
+  }
+  if (info.file?.status === 'done') {
+    message.success(`${info.file.name} file uploaded successfully`)
+  }
+  else if (info.file?.status === 'error') {
+    message.error(`${info.file.name} file upload failed.`)
+  }
+}
+</script>
+
+<template>
+  <yc-upload
+    name="file"
+    pastable
+    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    :headers="{
+      authorization: 'authorization-text',
+    }"
+    @change="handleChange"
+  >
+    <yc-button>
+      <template #icon>
+        <UploadOutlined />
+      </template>
+      Paste or click to upload
+    </yc-button>
+  </yc-upload>
+</template>
+```

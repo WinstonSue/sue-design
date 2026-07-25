@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`cascader > should match snapshot - basic 1`] = `
+"<div class="yc-select yc-cascader yc-select-outlined yc-select-css-var yc-cascader-css-var css-var-root yc-select-single yc-select-show-arrow">
+  <!---->
+  <div class="yc-select-content">
+    <div class="yc-select-placeholder" style="visibility: visible;">Please select</div><input id="test-id" type="search" readonly="" autocomplete="off" class="yc-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value="">
+  </div>
+  <div class="yc-select-suffix"><svg class="ycicon yuce-icon ycicon-down" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_arrow_down" xlink:href="#yuce-basic_arrow_down"></use>
+    </svg>
+    <!---->
+  </div>
+  <!---->
+  <!---->
+</div>"
+`;
+
+exports[`cascader > should match snapshot - disabled 1`] = `
+"<div class="yc-select yc-cascader yc-select-outlined yc-select-css-var yc-cascader-css-var css-var-root yc-select-single yc-select-show-arrow yc-select-disabled">
+  <!---->
+  <div class="yc-select-content">
+    <div class="yc-select-placeholder" style="visibility: visible;">
+      <!---->
+    </div><input id="test-id" type="search" readonly="" autocomplete="off" class="yc-select-input" disabled="" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value="">
+  </div>
+  <div class="yc-select-suffix"><svg class="ycicon yuce-icon ycicon-down" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_arrow_down" xlink:href="#yuce-basic_arrow_down"></use>
+    </svg>
+    <!---->
+  </div>
+  <!---->
+  <!---->
+</div>"
+`;
+
+exports[`cascader > should match snapshot - multiple 1`] = `
+"<div class="yc-select yc-cascader yc-select-outlined yc-select-css-var yc-cascader-css-var css-var-root yc-select-multiple yc-select-allow-clear yc-select-show-arrow">
+  <!---->
+  <div class="yc-select-content">
+    <!---->
+    <div class="yc-select-content-item" style="opacity: 1;"><span title="Zhejiang" class="yc-select-selection-item"><span class="yc-select-selection-item-content">Zhejiang</span><span class="yc-select-selection-item-remove" style="user-select: none;" unselectable="on" aria-hidden="true"><svg class="ycicon yuce-icon ycicon-close" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_close" xlink:href="#yuce-basic_close"></use></svg></span></span></div>
+    <!---->
+    <div class="yc-select-content-item yc-select-content-item-suffix" style="opacity: 1;"><input id="test-id" type="search" readonly="" autocomplete="off" class="yc-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value=""></div>
+    <!---->
+  </div>
+  <div class="yc-select-suffix"><svg class="ycicon yuce-icon ycicon-down" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_arrow_down" xlink:href="#yuce-basic_arrow_down"></use>
+    </svg>
+    <!---->
+  </div>
+  <div class="yc-select-clear"><svg class="ycicon yuce-icon ycicon-close-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_clear" xlink:href="#yuce-basic_clear"></use>
+    </svg></div>
+  <!---->
+</div>"
+`;
+
+exports[`cascader > should match snapshot - with value 1`] = `
+"<div class="yc-select yc-cascader yc-select-outlined yc-select-css-var yc-cascader-css-var css-var-root yc-select-single yc-select-allow-clear yc-select-show-arrow">
+  <!---->
+  <div class="yc-select-content yc-select-content-has-value" title="Zhejiang / Hangzhou / West Lake">Zhejiang / Hangzhou / West Lake<input id="test-id" type="search" readonly="" autocomplete="off" class="yc-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value=""></div>
+  <div class="yc-select-suffix"><svg class="ycicon yuce-icon ycicon-down" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_arrow_down" xlink:href="#yuce-basic_arrow_down"></use>
+    </svg>
+    <!---->
+  </div>
+  <div class="yc-select-clear"><svg class="ycicon yuce-icon ycicon-close-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
+      <use href="#yuce-basic_clear" xlink:href="#yuce-basic_clear"></use>
+    </svg></div>
+  <!---->
+</div>"
+`;

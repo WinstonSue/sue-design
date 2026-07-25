@@ -1,0 +1,38 @@
+<docs lang="zh-CN">
+最简单的用法。
+</docs>
+
+<docs lang="en-US">
+The simplest usage.
+</docs>
+
+<template>
+  <yc-row>
+    <yc-col :span="16">
+      <div id="part-1" style="height: 100vh;background: rgba(255,0,0,0.02)" />
+      <div id="part-2" style="height: 100vh;background: rgba(0,255,0,0.02)" />
+      <div id="part-3" style="height: 100vh;background: rgba(0,0,255,0.02)" />
+    </yc-col>
+    <yc-col :span="8">
+      <yc-anchor
+        :items="[
+          {
+            key: 'part-1',
+            href: '#part-1',
+            title: 'Part 1',
+          },
+          {
+            key: 'part-2',
+            href: '#part-2',
+            title: 'Part 2',
+          },
+          {
+            key: 'part-3',
+            href: '#part-3',
+            title: 'Part 3',
+          },
+        ]"
+      />
+    </yc-col>
+  </yc-row>
+</template>

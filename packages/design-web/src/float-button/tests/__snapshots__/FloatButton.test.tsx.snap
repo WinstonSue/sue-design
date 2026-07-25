@@ -1,0 +1,39 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`backTop > should match snapshot 1`] = `
+"<transition-stub name="yc-fade" enterfromclass="yc-fade yc-fade-enter yc-fade-appear yc-fade-appear-prepare yc-fade-enter-prepare yc-fade-enter-start" enteractiveclass="yc-fade yc-fade-enter yc-fade-appear yc-fade-appear-prepare yc-fade-enter-prepare " entertoclass="yc-fade yc-fade-enter yc-fade-appear yc-fade-appear-active yc-fade-enter-active" leavefromclass="yc-fade yc-fade-leave" leaveactiveclass="yc-fade yc-fade-leave yc-fade-leave-active" leavetoclass="yc-fade yc-fade-leave yc-fade-leave-active" appear="true" persisted="false" css="true"><button type="button" class="yc-btn css-var-root yc-btn-circle yc-btn-default yc-btn-color-default yc-btn-variant-outlined yc-btn-lg yc-float-btn css-var-root yc-float-btn-css-var yc-float-btn-default yc-float-btn-circle yc-float-btn-individual yc-float-btn-icon-only"><span class="yc-btn-icon yc-float-btn-icon"><svg class="ycicon yuce-icon ycicon-vertical-align-top" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_arrow_to_top" xlink:href="#yuce-basic_arrow_to_top"></use></svg></span>
+    <!---->
+    <!---->
+    <!---->
+  </button></transition-stub>"
+`;
+
+exports[`floatButton > should match snapshot 1`] = `
+"<button type="button" class="yc-btn css-var-root yc-btn-circle yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-lg yc-float-btn css-var-root yc-float-btn-css-var yc-float-btn-primary yc-float-btn-circle yc-float-btn-individual yc-float-btn-icon-only"><span class="yc-btn-icon yc-float-btn-icon"><svg class="ycicon yuce-icon ycicon-question-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_question" xlink:href="#yuce-basic_question"></use></svg></span>
+  <!---->
+  <!---->
+  <!---->
+</button>"
+`;
+
+exports[`floatButton > should match snapshot with content 1`] = `
+"<button type="button" class="yc-btn css-var-root yc-btn-square yc-btn-default yc-btn-color-default yc-btn-variant-outlined yc-btn-lg yc-float-btn css-var-root yc-float-btn-css-var yc-float-btn-default yc-float-btn-square yc-float-btn-individual"><span class="yc-btn-icon yc-float-btn-icon"><svg class="ycicon yuce-icon ycicon-question-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_question" xlink:href="#yuce-basic_question"></use></svg></span><span class="yc-float-btn-content">Help</span>
+  <!---->
+  <!---->
+</button>"
+`;
+
+exports[`floatButtonGroup > should match group snapshot 1`] = `
+"<div class="yc-float-btn-group css-var-root yc-float-btn-css-var yc-float-btn-group-individual">
+  <div class="yc-flex css-var-root yc-flex-align-stretch yc-flex-vertical yc-float-btn-group-list yc-float-btn-group-list-motion"><button type="button" class="yc-btn css-var-root yc-btn-circle yc-btn-default yc-btn-color-default yc-btn-variant-outlined yc-btn-lg yc-float-btn css-var-root yc-float-btn-css-var yc-float-btn-default yc-float-btn-circle yc-float-btn-individual yc-float-btn-icon-only"><span class="yc-btn-icon yc-float-btn-icon"><svg class="ycicon yuce-icon ycicon-question-circle" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_question" xlink:href="#yuce-basic_question"></use></svg></span>
+      <!---->
+      <!---->
+      <!---->
+    </button><button type="button" class="yc-btn css-var-root yc-btn-circle yc-btn-default yc-btn-color-default yc-btn-variant-outlined yc-btn-lg yc-float-btn css-var-root yc-float-btn-css-var yc-float-btn-default yc-float-btn-circle yc-float-btn-individual yc-float-btn-icon-only"><span class="yc-btn-icon yc-float-btn-icon"><svg class="ycicon yuce-icon ycicon-customer-service" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_headset" xlink:href="#yuce-basic_headset"></use></svg></span>
+      <!---->
+      <!---->
+      <!---->
+    </button></div>
+  <!---->
+</div>"
+`;

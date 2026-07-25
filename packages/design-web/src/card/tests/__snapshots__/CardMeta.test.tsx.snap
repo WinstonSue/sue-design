@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`cardMeta > should match snapshot 1`] = `
+"<div class="yc-card-meta">
+  <div class="yc-card-meta-avatar"><span>A</span></div>
+  <div class="yc-card-meta-section">
+    <div class="yc-card-meta-title">Card Meta Title</div>
+    <div class="yc-card-meta-description">Card Meta Description</div>
+  </div>
+</div>"
+`;

@@ -1,0 +1,26 @@
+{
+  "name": "@ylib/design-spec",
+  "version": "0.1.0",
+  "description": "Ylib Design 规范资产包：中立设计规范、语义组件与 token 资产",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "design-spec:validate": "node scripts/validate-design-spec-assets.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "src",
+    "spec-assets"
+  ],
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5"
+  }
+}

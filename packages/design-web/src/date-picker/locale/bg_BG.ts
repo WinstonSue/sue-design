@@ -1,0 +1,20 @@
+import type { PickerLocale } from '../generatePicker'
+
+import CalendarLocale from '../core/locale/bg_BG'
+import TimePickerLocale from '../../time-picker/locale/bg_BG'
+
+// Merge into a locale object
+const locale: PickerLocale = {
+  lang: {
+    placeholder: 'Избор на дата',
+    rangePlaceholder: ['Начална', 'Крайна'],
+    ...CalendarLocale,
+  },
+  timePickerLocale: {
+    ...TimePickerLocale,
+  },
+}
+
+// All settings at:
+
+export default locale

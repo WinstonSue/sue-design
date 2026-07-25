@@ -1,0 +1,80 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`grid > col > should match snapshot 1`] = `
+<div
+  class="yc-col yc-col-12 yc-col-order-3 yc-col-offset-6 yc-col-push-2 yc-col-pull-1 css-var-root"
+  style="flex: 1 1 auto;"
+>
+  
+  col content
+  
+</div>
+`;
+
+exports[`grid > row + Col integration > should match integration snapshot 1`] = `
+<div
+  class="yc-row yc-row-space-between yc-row-top css-var-root"
+  style="margin-left: -8px; margin-right: -8px; row-gap: 24px;"
+>
+  
+  <div
+    class="yc-col yc-col-xs-24 yc-col-sm-12 yc-col-md-8 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    responsive col
+    
+  </div>
+  <div
+    class="yc-col yc-col-offset-8 yc-col-xs-24 yc-col-sm-12 yc-col-md-8 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    responsive col with offset
+    
+  </div>
+  
+</div>
+`;
+
+exports[`grid > row > should match snapshot 1`] = `
+<div
+  class="yc-row yc-row-center yc-row-middle css-var-root"
+  style="margin-left: -8px; margin-right: -8px; row-gap: 24px;"
+>
+  
+  <div
+    class="yc-col yc-col-6 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    col-6
+    
+  </div>
+  <div
+    class="yc-col yc-col-6 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    col-6
+    
+  </div>
+  <div
+    class="yc-col yc-col-6 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    col-6
+    
+  </div>
+  <div
+    class="yc-col yc-col-6 css-var-root"
+    style="padding-left: 8px; padding-right: 8px;"
+  >
+    
+    col-6
+    
+  </div>
+  
+</div>
+`;

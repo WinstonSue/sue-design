@@ -1,0 +1,19 @@
+{
+  "becomeSponsorUrl": "mailto:antdvnext@gmail.com",
+  "items": [
+    {
+      "name": "Antdv Next",
+      "logo": "/antdv-next.svg",
+      "amount": 0,
+      "url": {
+        "cn": "mailto:antdvnext@gmail.com",
+        "en": "mailto:antdvnext@gmail.com"
+      },
+      "opencollective": "mailto:antdvnext@gmail.com",
+      "description": {
+        "cn": "企业赞助可以联系 antdvnext@gmail.com。",
+        "en": "For corporate sponsorship, contact antdvnext@gmail.com."
+      }
+    }
+  ]
+}

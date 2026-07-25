@@ -1,0 +1,17 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`flex > should render correct snapshot 1`] = `
+<div
+  class="yc-flex css-var-root yc-flex-wrap-wrap yc-flex-align-center yc-flex-justify-center yc-flex-gap-small"
+>
+  <div>
+    1
+  </div>
+  <div>
+    2
+  </div>
+  <div>
+    3
+  </div>
+</div>
+`;

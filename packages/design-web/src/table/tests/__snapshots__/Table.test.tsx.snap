@@ -1,0 +1,119 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`table > should match snapshot 1`] = `
+<div
+  class="css-var-root yc-table-css-var yc-table-wrapper"
+  data-allow-mismatch="true"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="yc-spin css-var-root"
+  >
+    <!---->
+    <div
+      class="yc-spin-container"
+    >
+      
+      <div
+        class="yc-table css-var-root yc-table-css-var"
+      >
+        <!---->
+        <div
+          class="yc-table-container"
+        >
+          <div
+            class="yc-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <!---->
+              <!---->
+              <thead
+                class="yc-table-thead"
+              >
+                
+                <tr
+                  class=""
+                >
+                  
+                  <th
+                    class="yc-table-cell"
+                    colend="0"
+                    colstart="0"
+                    scope="col"
+                  >
+                    <!---->
+                    Name
+                  </th>
+                  <th
+                    class="yc-table-cell"
+                    colend="1"
+                    colstart="1"
+                    scope="col"
+                  >
+                    <!---->
+                    Age
+                  </th>
+                  <th
+                    class="yc-table-cell"
+                    colend="2"
+                    colstart="2"
+                    scope="col"
+                  >
+                    <!---->
+                    Address
+                  </th>
+                  
+                </tr>
+                
+              </thead>
+              <tbody
+                class="yc-table-tbody"
+              >
+                <!---->
+                
+                
+                <tr
+                  class="yc-table-row yc-table-row-level-0"
+                  data-row-key="1"
+                >
+                  
+                  <td
+                    class="yc-table-cell"
+                    scope="row"
+                  >
+                    <!---->
+                    John
+                  </td>
+                  <td
+                    class="yc-table-cell"
+                    scope="row"
+                  >
+                    <!---->
+                    32
+                  </td>
+                  <td
+                    class="yc-table-cell"
+                    scope="row"
+                  >
+                    <!---->
+                    New York
+                  </td>
+                  
+                </tr>
+                
+                
+              </tbody>
+              <!---->
+            </table>
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;

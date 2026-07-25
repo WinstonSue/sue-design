@@ -1,0 +1,122 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`upload List > should be uploading when upload a file 1`] = `
+<span
+  class="yc-upload-wrapper css-var-root yc-upload-css-var"
+>
+  <div
+    class="yc-upload yc-upload-select"
+  >
+    <span
+      class="yc-upload"
+      listtype="text"
+      showuploadlist="true"
+      supportserverrender="true"
+      type="select"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      
+      
+      
+      <button
+        type="button"
+      >
+        upload
+      </button>
+      
+      
+      
+    </span>
+  </div>
+  <transition-group-stub
+    appear="true"
+    class="yc-upload-list yc-upload-list-text"
+    css="true"
+    enteractiveclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-prepare yc-upload-animate-enter-prepare"
+    enterfromclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-prepare yc-upload-animate-appear-start yc-upload-animate-enter-prepare yc-upload-animate-enter-start"
+    entertoclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-active yc-upload-animate-enter-active"
+    leaveactiveclass="yc-upload-animate yc-upload-animate-leave yc-upload-animate-leave-active"
+    leavefromclass="yc-upload-animate yc-upload-animate-leave"
+    leavetoclass="yc-upload-animate yc-upload-animate-leave yc-upload-animate-leave-active"
+    moveclass="yc-upload-animate yc-upload-animate-move"
+    name="yc-upload-animate"
+    persisted="false"
+    tag="div"
+  >
+    
+    <div
+      class="yc-upload-list-item-container"
+    >
+      <div
+        class="yc-upload-list-item yc-upload-list-item-uploading"
+      >
+        <div
+          class="yc-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="ycicon yuce-icon ycicon-loading"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            width="1em"
+          >
+            <use
+              href="#yuce-colored_loader"
+              xlink:href="#yuce-colored_loader"
+            />
+          </svg>
+        </div>
+        <span
+          class="yc-upload-list-item-name"
+          title="foo.png"
+        >
+          foo.png
+          <!---->
+        </span>
+        <span
+          class="yc-upload-list-item-actions"
+        >
+          <!---->
+          <button
+            class="yc-btn css-var-root yc-btn-text yc-btn-color-default yc-btn-variant-text yc-btn-sm yc-btn-icon-only yc-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="yc-btn-icon"
+            >
+              
+              <svg
+                aria-hidden="true"
+                class="ycicon yuce-icon ycicon-delete"
+                fill="currentColor"
+                focusable="false"
+                height="1em"
+                width="1em"
+              >
+                <use
+                  href="#yuce-basic_delete"
+                  xlink:href="#yuce-basic_delete"
+                />
+              </svg>
+              
+            </span>
+            <!---->
+            <!---->
+          </button>
+        </span>
+        <!---->
+        <!---->
+      </div>
+    </div>
+    
+    <!---->
+  </transition-group-stub>
+</span>
+`;

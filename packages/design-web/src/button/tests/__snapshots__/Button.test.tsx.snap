@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`button > should match icon button snapshot 1`] = `
+"<button type="button" class="yc-btn css-var-root yc-btn-circle yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-icon-only"><span class="yc-btn-icon"><svg class="ycicon yuce-icon ycicon-search" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_search" xlink:href="#yuce-basic_search"></use></svg></span>
+  <!---->
+  <!---->
+</button>"
+`;
+
+exports[`button > should match loading snapshot 1`] = `
+"<button type="button" class="yc-btn css-var-root yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-loading">
+  <transition-stub name="yc-btn-loading-icon-motion" enterfromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare yc-btn-loading-icon-motion-enter-start" enteractiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare " entertoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-active yc-btn-loading-icon-motion-enter-active" leavefromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave" leaveactiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" leavetoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" appear="false" persisted="false" css="true"><span class="yc-btn-icon yc-btn-loading-icon"><svg class="ycicon yuce-icon ycicon-loading" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-colored_loader" xlink:href="#yuce-colored_loader"></use></svg></span></transition-stub><span>Loading</span>
+  <!---->
+</button>"
+`;
+
+exports[`button > should match primary snapshot 1`] = `
+"<button type="button" class="yc-btn css-var-root yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-lg">
+  <transition-stub name="yc-btn-loading-icon-motion" enterfromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare yc-btn-loading-icon-motion-enter-start" enteractiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare " entertoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-active yc-btn-loading-icon-motion-enter-active" leavefromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave" leaveactiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" leavetoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active" appear="false" persisted="false" css="true">
+    <!---->
+  </transition-stub><span>Primary</span>
+  <!---->
+</button>"
+`;

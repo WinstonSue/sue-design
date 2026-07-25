@@ -1,0 +1,164 @@
+# SFC Mode (Nested)
+
+## Description (en-US)
+
+Build an SFC menu with declarative `yc-menu-item` and `yc-sub-menu`, equivalent to the `items` structure.
+
+## Source
+
+```vue
+<script setup lang="ts">
+import {
+  AppstoreOutlined,
+  CalendarOutlined,
+  LinkOutlined,
+  MailOutlined,
+  SettingOutlined,
+} from '@ylib/design-web'
+import { computed, ref, shallowRef, watch } from 'vue'
+
+const mode = ref<'vertical' | 'inline'>('inline')
+const theme = ref<'dark' | 'light'>('light')
+const collapsed = ref(false)
+const openKeys = ref<string[]>(['sub1'])
+const cachedOpenKeys = ref<string[]>(['sub1'])
+const inlineCollapsed = computed(() => mode.value === 'inline' && collapsed.value)
+const expandAllChecked = computed(() => !collapsed.value && openKeys.value.length > 0)
+
+watch(openKeys, (keys) => {
+  if (!collapsed.value) {
+    cachedOpenKeys.value = [...keys]
+  }
+}, { deep: true })
+
+function changeExpanded(value: boolean) {
+  if (collapsed.value) {
+    return
+  }
+
+  openKeys.value = value ? ['sub1', 'sub1-2', 'sub2'] : []
+}
+
+function changeCollapsed(value: boolean) {
+  collapsed.value = value
+  if (value) {
+    openKeys.value = []
+  }
+  else {
+    openKeys.value = [...cachedOpenKeys.value]
+  }
+}
+
+function changeMode(value: boolean) {
+  mode.value = value ? 'vertical' : 'inline'
+}
+
+function changeTheme(value: boolean) {
+  theme.value = value ? 'dark' : 'light'
+}
+const selectedKeys = shallowRef(['1'])
+</script>
+
+<template>
+  <yc-switch :checked="mode === 'vertical'" @change="changeMode" />
+  Change Mode
+  <yc-divider type="vertical" />
+  <yc-switch :checked="collapsed" @change="changeCollapsed" />
+  Inline Collapsed
+  <yc-divider type="vertical" />
+  <yc-switch :checked="expandAllChecked" :disabled="collapsed" @change="changeExpanded" />
+  Expand All
+  <yc-divider type="vertical" />
+  <yc-switch :checked="theme === 'dark'" @change="changeTheme" />
+  Change Style
+  <br>
+  <br>
+  <div style="width: 256px">
+    <yc-menu
+      v-model:selected-keys="selectedKeys"
+      v-model:open-keys="openKeys"
+      :inline-collapsed="inlineCollapsed"
+      :mode="mode"
+      :theme="theme"
+    >
+      <yc-menu-item key="1">
+        <template #icon>
+          <MailOutlined />
+        </template>
+        Navigation One
+      </yc-menu-item>
+
+      <yc-menu-item key="2">
+        <template #icon>
+          <CalendarOutlined />
+        </template>
+        Navigation Two
+      </yc-menu-item>
+
+      <yc-sub-menu key="sub1">
+        <template #icon>
+          <AppstoreOutlined />
+        </template>
+        <template #title>
+          Navigation Two
+        </template>
+
+        <yc-menu-item key="3">
+          Option 3
+        </yc-menu-item>
+        <yc-menu-item key="4">
+          Option 4
+        </yc-menu-item>
+
+        <yc-sub-menu key="sub1-2">
+          <template #title>
+            Submenu
+          </template>
+
+          <yc-menu-item key="5">
+            Option 5
+          </yc-menu-item>
+          <yc-menu-item key="6">
+            Option 6
+          </yc-menu-item>
+        </yc-sub-menu>
+      </yc-sub-menu>
+
+      <yc-sub-menu key="sub2">
+        <template #icon>
+          <SettingOutlined />
+        </template>
+        <template #title>
+          Navigation Three
+        </template>
+
+        <yc-menu-item key="7">
+          Option 7
+        </yc-menu-item>
+        <yc-menu-item key="8">
+          Option 8
+        </yc-menu-item>
+        <yc-menu-item key="9">
+          Option 9
+        </yc-menu-item>
+        <yc-menu-item key="10">
+          Option 10
+        </yc-menu-item>
+      </yc-sub-menu>
+
+      <yc-menu-item key="link">
+        <template #icon>
+          <LinkOutlined />
+        </template>
+        <a
+          href="https://@ylib/design-web.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Antdv Next
+        </a>
+      </yc-menu-item>
+    </yc-menu>
+  </div>
+</template>
+```

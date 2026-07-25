@@ -1,0 +1,452 @@
+import type { BasePickerPanelProps, Locale } from '../date-picker/core'
+import type { GenerateConfig } from '../date-picker/core/generate/index'
+import type { CSSProperties, SlotsType } from 'vue'
+import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
+import type { AnyObject, VueNode } from '../_util/type'
+import { PickerPanel } from '../date-picker/core'
+import { clsx } from '../_util/core'
+import { computed, defineComponent, ref, watch } from 'vue'
+import { getAttrStyleAndClass, useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
+import { useComponentBaseConfig } from '../config-provider/context'
+import useCSSVarCls from '../config-provider/hooks/useCSSVarCls'
+import useLocale from '../locale/useLocale'
+import CalendarHeader from './Header'
+import enUS from './locale/en_US'
+import useStyle from './style'
+
+export type CalendarMode = 'year' | 'month'
+
+export type HeaderRender<DateType> = (config: {
+  value: DateType
+  type: CalendarMode
+  onChange: (date: DateType) => void
+  onTypeChange: (type: CalendarMode) => void
+}) => VueNode
+
+export interface SelectInfo {
+  source: 'year' | 'month' | 'date' | 'customize'
+}
+
+export type CalendarSemanticName = keyof CalendarSemanticClassNames & keyof CalendarSemanticStyles
+
+export interface CalendarSemanticClassNames {
+  root?: string
+  header?: string
+  body?: string
+  content?: string
+  item?: string
+  itemContent?: string
+}
+
+export interface CalendarSemanticStyles {
+  root?: CSSProperties
+  header?: CSSProperties
+  body?: CSSProperties
+  content?: CSSProperties
+  item?: CSSProperties
+  itemContent?: CSSProperties
+}
+
+export type CalendarClassNamesType<DateType> = SemanticClassNamesType<
+  CalendarProps<DateType>,
+  CalendarSemanticClassNames
+>
+
+export type CalendarStylesType<DateType> = SemanticStylesType<
+  CalendarProps<DateType>,
+  CalendarSemanticStyles
+>
+
+export interface CalendarProps<DateType> extends
+  /* @vue-ignore */
+  CalendarEmitsProps<DateType> {
+  prefixCls?: string
+  rootClass?: string
+  classes?: CalendarClassNamesType<DateType>
+  styles?: CalendarStylesType<DateType>
+  locale?: typeof enUS
+  validRange?: [DateType, DateType]
+  disabledDate?: (date: DateType) => boolean
+  cellRender?: (date: DateType, info: any) => VueNode
+  fullCellRender?: (date: DateType, info: any) => VueNode
+  headerRender?: HeaderRender<DateType>
+  value?: DateType
+  defaultValue?: DateType
+  mode?: CalendarMode
+  fullscreen?: boolean
+  showWeek?: boolean
+  // onChange?: (date: DateType) => void
+  // onPanelChange?: (date: DateType, mode: CalendarMode) => void
+  // onSelect?: (date: DateType, selectInfo: SelectInfo) => void
+}
+
+export const calendarProps = [
+  'prefixCls',
+  'rootClass',
+  'classes',
+  'styles',
+  'locale',
+  'validRange',
+  'disabledDate',
+  'cellRender',
+  'fullCellRender',
+  'headerRender',
+  'value',
+  'defaultValue',
+  'mode',
+  'fullscreen',
+  'showWeek',
+]
+
+export interface CalendarSlots {
+  cellRender?: (ctx: { date: AnyObject, info: any }) => any
+  fullCellRender?: (ctx: { date: AnyObject, info: any }) => any
+  headerRender?: (config: { value: AnyObject, type: CalendarMode, onChange: (date: AnyObject) => void, onTypeChange: (type: CalendarMode) => void }) => any
+  [key: string]: any
+}
+
+export interface CalendarEmits<DateType = AnyObject> {
+  'change': (date: DateType) => void
+  'update:value': (date: DateType) => void
+  'panelChange': (date: DateType, mode: CalendarMode) => void
+  'select': (date: DateType, selectInfo: SelectInfo) => void
+}
+export interface CalendarEmitsProps<DateType = AnyObject> {
+  onChange?: CalendarEmits<DateType>['change']
+  'onUpdate:value'?: CalendarEmits<DateType>['update:value']
+  onPanelChange?: CalendarEmits<DateType>['panelChange']
+  onSelect?: CalendarEmits<DateType>['select']
+}
+
+function isSameYear<T extends AnyObject>(date1: T, date2: T, config: GenerateConfig<T>) {
+  const { getYear } = config
+  return date1 && date2 && getYear(date1) === getYear(date2)
+}
+
+function isSameMonth<T extends AnyObject>(date1: T, date2: T, config: GenerateConfig<T>) {
+  const { getMonth } = config
+  return isSameYear(date1, date2, config) && getMonth(date1) === getMonth(date2)
+}
+
+function isSameDate<T extends AnyObject>(date1: T, date2: T, config: GenerateConfig<T>) {
+  const { getDate } = config
+  return isSameMonth(date1, date2, config) && getDate(date1) === getDate(date2)
+}
+
+function generateCalendar<DateType extends AnyObject>(generateConfig: GenerateConfig<DateType>) {
+  const Calendar = defineComponent<
+    CalendarProps<DateType>,
+    CalendarEmits<DateType>,
+    string,
+    SlotsType<CalendarSlots>
+  >(
+    (props = { fullscreen: true }, { slots, attrs, emit }) => {
+      const {
+        prefixCls,
+        direction,
+        class: contextClassName,
+        style: contextStyle,
+        classes: contextClassNames,
+        styles: contextStyles,
+      } = useComponentBaseConfig('calendar', props as any, [], 'picker')
+
+      const mergedProps = computed(() => ({
+        ...props,
+        mode: props.mode,
+        fullscreen: props.fullscreen,
+        showWeek: props.showWeek,
+      }))
+
+      const [mergedClassNames, mergedStyles] = useMergeSemantic<
+        CalendarClassNamesType<DateType>,
+        CalendarStylesType<DateType>,
+        CalendarProps<DateType>
+      >(
+        useToArr(contextClassNames, computed(() => props.classes)),
+        useToArr(contextStyles, computed(() => props.styles)),
+        useToProps(mergedProps as any),
+      )
+
+      const rootCls = useCSSVarCls(prefixCls)
+      const [hashId, cssVarCls] = useStyle(prefixCls, rootCls)
+
+      const today = generateConfig.getNow()
+      const calendarPrefixCls = computed(() => `${prefixCls.value}-calendar`)
+
+      const innerValue = ref<DateType>(props.defaultValue || generateConfig.getNow())
+      const innerMode = ref<CalendarMode>(props.mode || 'month')
+
+      watch(
+        () => props.value,
+        (val) => {
+          if (val !== undefined) {
+            innerValue.value = val
+          }
+        },
+      )
+
+      watch(
+        () => props.mode,
+        (val) => {
+          if (val !== undefined) {
+            innerMode.value = val
+          }
+        },
+      )
+
+      const mergedValue = computed(() => props.value ?? innerValue.value)
+      const mergedMode = computed(() => props.mode ?? innerMode.value)
+      const panelMode = computed(() => (mergedMode.value === 'year' ? 'month' : 'date'))
+
+      const mergedDisabledDate = computed(() => {
+        return (date: DateType) => {
+          const notInRange = props.validRange
+            ? generateConfig.isAfter(props.validRange[0], date)
+            || generateConfig.isAfter(date, props.validRange[1])
+            : false
+          return notInRange || !!props.disabledDate?.(date)
+        }
+      })
+
+      const triggerPanelChange = (date: DateType, newMode: CalendarMode) => {
+        emit('panelChange', date, newMode)
+      }
+
+      const triggerChange = (date: DateType) => {
+        const prevValue = mergedValue.value
+        if (props.value === undefined) {
+          innerValue.value = date
+        }
+
+        if (!isSameDate(date, prevValue, generateConfig)) {
+          if (
+            (panelMode.value === 'date' && !isSameMonth(date, prevValue, generateConfig))
+            || (panelMode.value === 'month' && !isSameYear(date, prevValue, generateConfig))
+          ) {
+            triggerPanelChange(date, mergedMode.value)
+          }
+
+          emit('update:value', date)
+          emit('change', date)
+        }
+      }
+
+      const triggerModeChange = (newMode: CalendarMode) => {
+        if (props.mode === undefined) {
+          innerMode.value = newMode
+        }
+        triggerPanelChange(mergedValue.value, newMode)
+      }
+
+      const onInternalSelect = (date: DateType, source: SelectInfo['source']) => {
+        triggerChange(date)
+        emit('select', date, { source })
+      }
+
+      const resolveRender = (
+        key: keyof CalendarSlots,
+        args: any[],
+        slotParams: any,
+      ) => {
+        const slot = (slots as any)?.[key]
+        if (slot) {
+          return slot(slotParams)
+        }
+        const propValue = (props as any)[key]
+        if (typeof propValue === 'function') {
+          return propValue(...args)
+        }
+        return propValue
+      }
+
+      const dateRender = (date: DateType, info: any) => {
+        if (slots.fullCellRender || props.fullCellRender) {
+          return resolveRender('fullCellRender', [date, info], { date, info })
+        }
+        const cellContent = slots.cellRender || props.cellRender
+          ? resolveRender('cellRender', [date, info], { date, info })
+          : undefined
+
+        return (
+          <div
+            class={clsx(`${prefixCls.value}-cell-inner`, `${calendarPrefixCls.value}-date`, {
+              [`${calendarPrefixCls.value}-date-today`]: isSameDate(today, date, generateConfig),
+            })}
+          >
+            <div class={`${calendarPrefixCls.value}-date-value`}>
+              {String(generateConfig.getDate(date)).padStart(2, '0')}
+            </div>
+            <div
+              class={clsx(
+                `${calendarPrefixCls.value}-date-content`,
+                mergedClassNames.value.itemContent,
+              )}
+              style={mergedStyles.value.itemContent}
+            >
+              {cellContent}
+            </div>
+          </div>
+        )
+      }
+
+      const monthRender = (date: DateType, info: any) => {
+        if (slots.fullCellRender || props.fullCellRender) {
+          return resolveRender('fullCellRender', [date, info], { date, info })
+        }
+        const months = info.locale?.shortMonths || generateConfig.locale.getShortMonths!(info.locale?.locale)
+
+        const cellContent = slots.cellRender || props.cellRender
+          ? resolveRender('cellRender', [date, info], { date, info })
+          : undefined
+
+        return (
+          <div
+            class={clsx(`${prefixCls.value}-cell-inner`, `${calendarPrefixCls.value}-date`, {
+              [`${calendarPrefixCls.value}-date-today`]: isSameMonth(today, date, generateConfig),
+            })}
+          >
+            <div class={`${calendarPrefixCls.value}-date-value`}>
+              {months[generateConfig.getMonth(date)]}
+            </div>
+            <div
+              class={clsx(
+                `${calendarPrefixCls.value}-date-content`,
+                mergedClassNames.value.itemContent,
+              )}
+              style={mergedStyles.value.itemContent}
+            >
+              {cellContent}
+            </div>
+          </div>
+        )
+      }
+
+      const [contextLocale] = useLocale('Calendar', enUS)
+      const locale = computed(() => ({
+        ...contextLocale?.value,
+        ...(props.locale ?? {}),
+      }))
+
+      const mergedCellRender: BasePickerPanelProps['cellRender'] = (current: any, info: any) => {
+        if (info.type === 'date') {
+          return dateRender(current, info)
+        }
+
+        if (info.type === 'month') {
+          return monthRender(current, {
+            ...info,
+            locale: locale.value?.lang,
+          })
+        }
+      }
+
+      const splitClassNames = computed(() => {
+        const { root, header, ...panelClassNames } = mergedClassNames.value
+        return {
+          root,
+          header,
+          panelClassNames,
+        }
+      })
+
+      const splitStyles = computed(() => {
+        const { root, header, ...panelStyles } = mergedStyles.value
+        return {
+          root,
+          header,
+          panelStyles,
+        }
+      })
+
+      return () => {
+        const { className, style, restAttrs } = getAttrStyleAndClass(attrs)
+
+        const { root, header, panelClassNames } = splitClassNames.value
+        const { root: rootStyle, header: headerStyle, panelStyles } = splitStyles.value
+
+        const headerConfig = {
+          value: mergedValue.value,
+          type: mergedMode.value,
+          onChange: (nextDate: DateType) => {
+            onInternalSelect(nextDate, 'customize')
+          },
+          onTypeChange: triggerModeChange,
+        }
+
+        const hasHeaderRender = slots.headerRender || props.headerRender
+        const headerNode = hasHeaderRender
+          ? resolveRender('headerRender', [headerConfig], headerConfig)
+          : undefined
+
+        return (
+          <div
+            class={clsx(
+              calendarPrefixCls.value,
+              {
+                [`${calendarPrefixCls.value}-full`]: props.fullscreen !== false,
+                [`${calendarPrefixCls.value}-mini`]: props.fullscreen === false,
+                [`${calendarPrefixCls.value}-rtl`]: direction.value === 'rtl',
+              },
+              contextClassName.value,
+              props.rootClass,
+              root,
+              rootCls.value,
+              hashId.value,
+              cssVarCls.value,
+              className,
+            )}
+            style={{
+              ...rootStyle,
+              ...contextStyle.value,
+              ...style,
+            }}
+            {...restAttrs}
+          >
+            {hasHeaderRender
+              ? headerNode
+              : (
+                  <CalendarHeader
+                    className={header}
+                    style={headerStyle}
+                    prefixCls={calendarPrefixCls.value}
+                    value={mergedValue.value}
+                    generateConfig={generateConfig}
+                    mode={mergedMode.value}
+                    fullscreen={props.fullscreen !== false}
+                    locale={locale.value?.lang as Locale}
+                    validRange={props.validRange}
+                    onChange={onInternalSelect}
+                    onModeChange={triggerModeChange}
+                  />
+                )}
+            <PickerPanel
+              classNames={panelClassNames}
+              styles={panelStyles}
+              value={mergedValue.value}
+              prefixCls={prefixCls.value}
+              locale={locale.value?.lang}
+              generateConfig={generateConfig}
+              cellRender={mergedCellRender}
+              onSelect={(nextDate: DateType) => {
+                onInternalSelect(nextDate, panelMode.value)
+              }}
+              mode={panelMode.value}
+              picker={panelMode.value}
+              disabledDate={mergedDisabledDate.value}
+              hideHeader
+              showWeek={props.showWeek}
+            />
+          </div>
+        )
+      }
+    },
+    {
+      name: 'YcCalendar',
+      inheritAttrs: false,
+    },
+  )
+
+  return Calendar
+}
+
+export default generateCalendar

@@ -1,0 +1,241 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`rate > should render correct snapshot 1`] = `
+<ul
+  class="yc-rate css-var-root"
+  tabindex="0"
+>
+  
+  <li
+    class="yc-rate-star yc-rate-star-full"
+  >
+    <div
+      aria-checked="true"
+      aria-posinset="1"
+      aria-setsize="5"
+      role="radio"
+      tabindex="0"
+    >
+      <div
+        class="yc-rate-star-first"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+      <div
+        class="yc-rate-star-second"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+  <li
+    class="yc-rate-star yc-rate-star-full"
+  >
+    <div
+      aria-checked="true"
+      aria-posinset="2"
+      aria-setsize="5"
+      role="radio"
+      tabindex="0"
+    >
+      <div
+        class="yc-rate-star-first"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+      <div
+        class="yc-rate-star-second"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+  <li
+    class="yc-rate-star yc-rate-star-full"
+  >
+    <div
+      aria-checked="true"
+      aria-posinset="3"
+      aria-setsize="5"
+      role="radio"
+      tabindex="0"
+    >
+      <div
+        class="yc-rate-star-first"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+      <div
+        class="yc-rate-star-second"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+  <li
+    class="yc-rate-star yc-rate-star-zero"
+  >
+    <div
+      aria-checked="false"
+      aria-posinset="4"
+      aria-setsize="5"
+      role="radio"
+      tabindex="0"
+    >
+      <div
+        class="yc-rate-star-first"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+      <div
+        class="yc-rate-star-second"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+  <li
+    class="yc-rate-star yc-rate-star-zero"
+  >
+    <div
+      aria-checked="false"
+      aria-posinset="5"
+      aria-setsize="5"
+      role="radio"
+      tabindex="0"
+    >
+      <div
+        class="yc-rate-star-first"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+      <div
+        class="yc-rate-star-second"
+      >
+        <svg
+          aria-hidden="true"
+          class="ycicon yuce-icon ycicon-star"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          width="1em"
+        >
+          <use
+            href="#yuce-basic_star"
+            xlink:href="#yuce-basic_star"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+  
+</ul>
+`;
