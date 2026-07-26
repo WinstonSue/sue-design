@@ -36,16 +36,11 @@ export default Demo;
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/locale.tsx">国际化</demo>
 <demo src="./demo/direction.tsx">方向</demo>
 <demo src="./demo/size.tsx">组件尺寸</demo>
 <demo src="./demo/theme.tsx">主题</demo>
 <demo src="./demo/wave.tsx">自定义波纹</demo>
-<demo src="./demo/holderRender.tsx">静态方法</demo>
-<demo src="./demo/prefixCls.tsx" debug>前缀</demo>
-<demo src="./demo/useConfig.tsx" debug>获取配置</demo>
-<demo src="./demo/warning.tsx" debug>警告</demo>
 
 ## API
 
@@ -99,7 +94,6 @@ const {
   componentSize, // 5.3.0+
 } = ConfigProvider.useConfig();
 ```
-
 
 | 返回值 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |

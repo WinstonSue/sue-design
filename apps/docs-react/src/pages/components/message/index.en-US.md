@@ -13,18 +13,15 @@ description: Display global messages as feedback in response to user operations.
 
 ## Examples
 
-
 <demo src="./demo/hooks.tsx">Hooks usage (recommended)</demo>
 <demo src="./demo/other.tsx">Other types of message</demo>
 <demo src="./demo/duration.tsx">Customize duration</demo>
-<demo src="./demo/stack.tsx" version="6.4.0">Stack</demo>
 <demo src="./demo/loading.tsx">Message with loading indicator</demo>
 <demo src="./demo/thenable.tsx">Promise interface</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic styles</demo>
 <demo src="./demo/update.tsx">Update Message Content</demo>
 <demo src="./demo/info.tsx">Static method (deprecated)</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

@@ -59,13 +59,10 @@ const columns = [
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
-<demo src="./demo/jsx.tsx">JSX style API</demo>
 <demo src="./demo/row-selection.tsx">selection</demo>
 <demo src="./demo/row-selection-and-operation.tsx">Selection and operation</demo>
 <demo src="./demo/row-selection-custom.tsx">Custom selection</demo>
-<demo src="./demo/row-selection-debug.tsx" debug>Selection Perf</demo>
 <demo src="./demo/head.tsx">Filter and sorter</demo>
 <demo src="./demo/filter-in-tree.tsx">Filter in Tree</demo>
 <demo src="./demo/filter-search.tsx">Filter search</demo>
@@ -83,7 +80,6 @@ const columns = [
 <demo src="./demo/tree-data.tsx">Tree data</demo>
 <demo src="./demo/tree-table-ellipsis.tsx" debug>Tree data ellipsis debug demo</demo>
 <demo src="./demo/fixed-header.tsx">Fixed Header</demo>
-<demo src="./demo/auto-height.tsx">Auto height</demo>
 <demo src="./demo/fixed-columns.tsx">Fixed Columns</demo>
 <demo src="./demo/fixed-gapped-columns.tsx" version="5.14.0">Stack Fixed Columns</demo>
 <demo src="./demo/fixed-columns-header.tsx">Fixed Columns and Header</demo>
@@ -93,24 +89,17 @@ const columns = [
 <demo src="./demo/edit-row.tsx">Editable Rows</demo>
 <demo src="./demo/nested-table.tsx">Nested tables</demo>
 <demo src="./demo/drag-sorting.tsx">Drag sorting</demo>
-<demo src="./demo/drag-column-sorting.tsx">Drag Column sorting</demo>
 <demo src="./demo/drag-sorting-handler.tsx">Drag sorting with handler</demo>
 <demo src="./demo/ellipsis.tsx">ellipsis column</demo>
-<demo src="./demo/column-defaults.tsx" version="6.4.0">Shared column props</demo>
 <demo src="./demo/ellipsis-custom-tooltip.tsx">ellipsis column custom tooltip</demo>
 <demo src="./demo/custom-empty.tsx">Custom empty</demo>
 <demo src="./demo/summary.tsx">Summary</demo>
 <demo src="./demo/virtual-list.tsx" version="5.9.0">Virtual list</demo>
 <demo src="./demo/responsive.tsx">Responsive</demo>
-<demo src="./demo/nest-table-border-debug.tsx" debug>Nested Bordered Table Debug</demo>
-<demo src="./demo/nested-table-in-tabs-debug.tsx" debug>Nested Table in Tabs Debug</demo>
 <demo src="./demo/pagination.tsx">Pagination Settings</demo>
-<demo src="./demo/row-selection-custom-debug.tsx" debug>Custom selection group</demo>
 <demo src="./demo/sticky.tsx">Fixed header and scroll bar with the page</demo>
 <demo src="./demo/dynamic-settings.tsx">Dynamic Settings</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/selections-debug.tsx" debug>selections with icon</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/measure-row-render.tsx" debug>measureRowRender</demo>
 
 ## API

@@ -15,14 +15,8 @@ tag: 6.4.0
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基础用法</demo>
-<demo src="./demo/hover.tsx">鼠标悬浮时显示</demo>
-<demo src="./demo/custom-container.tsx">自定义容器</demo>
 <demo src="./demo/customized-color.tsx">渐变色</demo>
-<demo src="./demo/duration.tsx" version="6.5.0">动画时长</demo>
-<demo src="./demo/size.tsx" version="6.5.0">尺寸</demo>
-<demo src="./demo/line-width.tsx" version="6.5.0">线宽</demo>
 <demo src="./demo/non-uniform-radius.tsx" debug>不规则圆角</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 

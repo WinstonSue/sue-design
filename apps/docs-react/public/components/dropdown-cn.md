@@ -1,0 +1,72 @@
+# Dropdown
+
+## 何时使用 {#when-to-use}
+
+当页面上的操作命令过多时，用此组件可以收纳操作元素。点击或移入触点，会出现一个下拉菜单。可在列表中进行选择，并执行相应的命令。
+
+- 用于收罗一组命令操作。
+- Select 用于选择，而 Dropdown 是命令集合。
+
+## 代码演示 {#examples}
+
+<demo src="./demo/basic.tsx">基本</demo>
+<demo src="./demo/extra.tsx" version="5.21.0">额外节点</demo>
+<demo src="./demo/placement.tsx">弹出位置</demo>
+<demo src="./demo/arrow.tsx">箭头</demo>
+<demo src="./demo/item.tsx">其他元素</demo>
+<demo src="./demo/arrow-center.tsx">箭头指向</demo>
+<demo src="./demo/trigger.tsx">触发方式</demo>
+<demo src="./demo/event.tsx">触发事件</demo>
+<demo src="./demo/dropdown-button.tsx">带下拉框的按钮</demo>
+<demo src="./demo/custom-dropdown.tsx">扩展菜单</demo>
+<demo src="./demo/sub-menu.tsx">多级菜单</demo>
+<demo src="./demo/overlay-open.tsx">菜单隐藏方式</demo>
+<demo src="./demo/context-menu.tsx">右键菜单</demo>
+<demo src="./demo/loading.tsx">加载中状态</demo>
+<demo src="./demo/selectable.tsx">菜单可选选择</demo>
+<demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
+<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
+
+## API
+
+通用属性参考：[通用属性](/docs/react/common-props)
+
+### Dropdown
+
+| 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
+| --- | --- | --- | --- | --- | --- |
+| arrow | 下拉框箭头是否显示 | boolean \| { pointAtCenter: boolean } | false |  | × |
+| autoAdjustOverflow | 下拉框被遮挡时自动调整位置 | boolean | true | 5.2.0 | × |
+| classNames | 用于自定义 Dropdown 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
+| disabled | 菜单是否禁用 | boolean | - |  | × |
+| ~~destroyPopupOnHide~~ | 关闭后是否销毁 Dropdown，使用 `destroyOnHidden` 替换 | boolean | false |  | × |
+| destroyOnHidden | 关闭后是否销毁 Dropdown | boolean | false | 5.25.0 | × |
+| ~~dropdownRender~~ | 自定义下拉框内容，使用 `popupRender` 替换 | (menus: ReactNode) => ReactNode | - | 4.24.0 | × |
+| popupRender | 自定义弹出框内容 | (menus: ReactNode) => ReactNode | - | 5.25.0 | × |
+| getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。[示例](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | (triggerNode: HTMLElement) => HTMLElement | () => document.body |  | × |
+| menu | 菜单配置项 | [MenuProps](/components/menu-cn#api) | - |  | × |
+| ~~overlayClassName~~ | 下拉根元素的类名称, 请使用 `classNames.root` 替换 | string | - |  | × |
+| ~~overlayStyle~~ | 下拉根元素的样式，请使用 `styles.root` | CSSProperties | - |  | × |
+| placement | 菜单弹出位置：`top` `topLeft` `topRight` `bottom` `bottomLeft` `bottomRight` `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom` | string | `bottomLeft` | `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom`：6.5.0 | × |
+| styles | 用于自定义 Dropdown 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom) , CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom) , CSSProperties> | - |  | 6.0.0 |
+| trigger | 触发下拉的行为，移动端不支持 hover | Array&lt;`click`\|`hover`\|`contextMenu`> | \[`hover`] |  | × |
+| open | 菜单是否显示 | boolean | - |  | × |
+| onOpenChange | 菜单显示状态改变时调用，点击菜单按钮导致的消失不会触发 | (open: boolean, info: { source: 'trigger' \| 'menu' }) => void | - | `info.source`: 5.11.0 | × |
+
+## 注意
+
+请确保 `Dropdown` 的子元素能接受 `onMouseEnter`、`onMouseLeave`、`onFocus`、`onClick` 事件。
+
+## Semantic DOM
+
+<demo src="./demo/_semantic.tsx" simplify="true"></demo>
+
+## 主题变量（Design Token）{#design-token}
+
+<ComponentTokenTable component="Dropdown"></ComponentTokenTable>
+
+## FAQ
+
+### Dropdown 在水平方向超出屏幕时会被挤压该怎么办？ {#faq-dropdown-squeezed}
+
+你可以通过 `width: max-content` 来解决这个问题，参考 [#43025](https://github.com/yuce-design/yuce-design/issues/43025#issuecomment-1594394135)。

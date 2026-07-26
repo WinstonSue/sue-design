@@ -11,12 +11,10 @@ When part of the page is waiting for asynchronous data or during a rendering pro
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/size.tsx">Size</demo>
 <demo src="./demo/nested.tsx">Embedded mode</demo>
 <demo src="./demo/tip.tsx">Customized description</demo>
-<demo src="./demo/delayAndDebounce.tsx">Delay</demo>
 <demo src="./demo/custom-indicator.tsx">Custom spinning indicator</demo>
 <demo src="./demo/percent.tsx" version="5.18.0">Progress</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>

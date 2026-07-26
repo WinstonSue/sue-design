@@ -13,7 +13,6 @@ description: 可以折叠/展开的内容区域。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">折叠面板</demo>
 <demo src="./demo/size.tsx">面板尺寸</demo>
 <demo src="./demo/accordion.tsx">手风琴</demo>
@@ -25,7 +24,6 @@ description: 可以折叠/展开的内容区域。
 <demo src="./demo/ghost.tsx">幽灵折叠面板</demo>
 <demo src="./demo/collapsible.tsx">可折叠触发区域</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 
@@ -67,7 +65,6 @@ description: 可以折叠/展开的内容区域。
 | styles | 语义化结构 style | [`Record<header \| body, CSSProperties>`](#semantic-dom) | - | 5.21.0 |
 
 ### Collapse.Panel
-
 
 :::warning{title=已废弃}
 版本 >= 5.6.0 时请使用 items 方式配置面板。

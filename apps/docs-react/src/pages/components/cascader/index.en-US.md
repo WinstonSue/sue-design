@@ -13,7 +13,6 @@ description: Cascade selection box.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/default-value.tsx">Default value</demo>
 <demo src="./demo/custom-trigger.tsx">Custom trigger</demo>
@@ -34,7 +33,6 @@ description: Cascade selection box.
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/panel.tsx" version=">= 5.10.0">Panel</demo>
-<demo src="./demo/ellipsis-debug.tsx" debug>Menu item ellipsis</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 

@@ -56,19 +56,15 @@ description: 协助进行页面级整体布局。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本结构</demo>
 <demo src="./demo/top.tsx" compact background="grey">上中下布局</demo>
 <demo src="./demo/top-side.tsx" compact background="grey">顶部-侧边布局</demo>
 <demo src="./demo/top-side-2.tsx" compact background="grey">顶部-侧边布局-通栏</demo>
 <demo src="./demo/side.tsx" iframe="360">侧边布局</demo>
 <demo src="./demo/custom-trigger.tsx" compact background="grey">自定义触发器</demo>
-<demo src="./demo/collapsible-overlay.tsx" compact background="grey">折叠覆盖布局</demo>
 <demo src="./demo/responsive.tsx" compact background="grey">响应式布局</demo>
 <demo src="./demo/fixed.tsx" iframe="360">固定头部</demo>
 <demo src="./demo/fixed-sider.tsx" iframe="360">固定侧边栏</demo>
-<demo src="./demo/custom-trigger-debug.tsx" compact background="grey" debug>自定义触发器 Debug</demo>
-<demo src="./demo/component-token.tsx" compact background="grey" debug>组件 Token</demo>
 
 ## API
 
@@ -116,8 +112,6 @@ description: 协助进行页面级整体布局。
 | onCollapse | 展开-收起时的回调函数，有点击 trigger 以及响应式反馈两种方式可以触发 | (collapsed, type) => {} | - |  |
 
 ## Semantic DOM
-
-<demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 #### breakpoint width
 

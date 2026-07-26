@@ -13,13 +13,11 @@ description: 给页面的某个区域加上水印。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/multi-line.tsx">多行水印</demo>
 <demo src="./demo/image.tsx">图片水印</demo>
 <demo src="./demo/custom.tsx">自定义配置</demo>
 <demo src="./demo/portal.tsx">Modal 与 Drawer</demo>
-<demo src="./demo/debug.tsx" debug>Table 固定列</demo>
 
 ## API
 
@@ -45,14 +43,12 @@ description: 给页面的某个区域加上水印。
 
 ### WatermarkText
 
-
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | font | 自定义单行文字样式 | [Font](#font) | - | 6.5.0 |
 | text | 单行文字内容 | string | - | 6.5.0 |
 
 ### Font
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |

@@ -14,7 +14,6 @@ group:
 
 ## Examples
 
-
 <demo src="./demo/horizontal.tsx">Horizontal</demo>
 <demo src="./demo/with-text.tsx">Divider with title</demo>
 <demo src="./demo/size.tsx" version="5.25.0">Set the spacing size of the divider</demo>
@@ -23,7 +22,6 @@ group:
 <demo src="./demo/customize-style.tsx" debug>Style Customization</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/variant.tsx">Variant</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 
 ## API
 

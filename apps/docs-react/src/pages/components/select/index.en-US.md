@@ -13,39 +13,29 @@ description: A dropdown menu for displaying choices.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/search.tsx">Select with search field</demo>
 <demo src="./demo/search-filter-option.tsx">Custom Search</demo>
-<demo src="./demo/search-multi-field.tsx">Multi field search</demo>
 <demo src="./demo/multiple.tsx">multiple selection</demo>
 <demo src="./demo/size.tsx">Sizes</demo>
 <demo src="./demo/option-render.tsx">Custom dropdown options</demo>
-<demo src="./demo/search-sort.tsx">Search with sort</demo>
 <demo src="./demo/tags.tsx">Tags</demo>
 <demo src="./demo/optgroup.tsx">Option Group</demo>
 <demo src="./demo/coordinate.tsx">coordinate</demo>
 <demo src="./demo/label-in-value.tsx">Get value of selected item</demo>
 <demo src="./demo/automatic-tokenization.tsx">Automatic tokenization</demo>
-<demo src="./demo/custom-tokenization.tsx" version="6.5.0">Custom tokenization</demo>
-<demo src="./demo/select-users.tsx">Search and Select Users</demo>
 <demo src="./demo/suffix.tsx" version="5.22.0">Prefix and Suffix</demo>
 <demo src="./demo/custom-dropdown-menu.tsx">Custom dropdown</demo>
 <demo src="./demo/hide-selected.tsx">Hide Already Selected</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">Variants</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled debug</demo>
 <demo src="./demo/custom-tag-render.tsx">Custom Tag Render</demo>
 <demo src="./demo/custom-label-render.tsx">Custom Selected Label Render</demo>
 <demo src="./demo/responsive.tsx">Responsive maxTagCount</demo>
 <demo src="./demo/big-data.tsx">Big Data</demo>
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
-<demo src="./demo/placement-debug.tsx" debug>Dynamic Height</demo>
-<demo src="./demo/debug.tsx" debug>For Debug</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/option-label-center.tsx" debug>Options label Centered</demo>
-<demo src="./demo/debug-flip-shift.tsx" iframe="200" debug>Flip + Shift</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/maxCount.tsx" version="5.13.0">Max Count</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 

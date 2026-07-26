@@ -12,11 +12,9 @@ description: 输入或选择日期的控件。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/range-picker.tsx">范围选择器</demo>
 <demo src="./demo/multiple.tsx" version="5.14.0">多选</demo>
-<demo src="./demo/multiple-debug.tsx" debug>多选 Debug</demo>
 <demo src="./demo/needConfirm.tsx" version="5.14.0">选择确认</demo>
 <demo src="./demo/switchable.tsx">切换不同的选择器</demo>
 <demo src="./demo/format.tsx">日期格式</demo>
@@ -37,14 +35,9 @@ description: 输入或选择日期的控件。
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">形态变体</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled Debug</demo>
 <demo src="./demo/placement.tsx">弹出位置</demo>
-<demo src="./demo/mode.tsx" debug>受控面板</demo>
-<demo src="./demo/start-end.tsx" debug>自定义日期范围选择</demo>
 <demo src="./demo/suffix.tsx">前后缀</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
-<demo src="./demo/suffixIcon-debug.tsx" debug>suffixIcon</demo>
 
 ## API
 
@@ -79,7 +72,6 @@ dayjs.locale('zh-cn');
   <DatePicker defaultValue={dayjs('2015-01-01', 'YYYY-MM-DD')} />
 </ConfigProvider>;
 ```
-
 
 :::warning
 在搭配 Next.js 的 App Router 使用时，注意在引入 dayjs 的 locale 文件时加上 `'use client'`。这是由于 Yuce Design 的组件都是客户端组件，在 RSC 中引入 dayjs 的 locale 文件将不会在客户端生效。

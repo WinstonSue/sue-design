@@ -14,13 +14,11 @@ This component is available since `antd@4.20.0`.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/vertical.tsx" version="5.21.0">Vertical Direction</demo>
 <demo src="./demo/block.tsx">Block Segmented</demo>
 <demo src="./demo/shape.tsx" version="5.24.0">Round shape</demo>
 <demo src="./demo/disabled.tsx">Disabled</demo>
-<demo src="./demo/controlled.tsx">Controlled mode</demo>
 <demo src="./demo/custom.tsx">Custom Render</demo>
 <demo src="./demo/dynamic.tsx">Dynamic</demo>
 <demo src="./demo/size.tsx">Three sizes of Segmented</demo>
@@ -28,9 +26,6 @@ This component is available since `antd@4.20.0`.
 <demo src="./demo/icon-only.tsx">With Icon only</demo>
 <demo src="./demo/with-name.tsx" version="5.23.0">With name</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/controlled-two.tsx" debug>Controlled Synced mode</demo>
-<demo src="./demo/size-consistent.tsx" debug>Consistent height</demo>
-<demo src="./demo/componentToken.tsx" debug>Custom component token</demo>
 
 ## API
 

@@ -12,7 +12,6 @@ description: 多层次的结构列表。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/basic-controlled.tsx">受控操作示例</demo>
 <demo src="./demo/draggable.tsx">拖动示例</demo>
@@ -21,23 +20,18 @@ description: 多层次的结构列表。
 <demo src="./demo/line.tsx">连接线</demo>
 <demo src="./demo/customized-icon.tsx">自定义图标</demo>
 <demo src="./demo/directory.tsx">目录</demo>
-<demo src="./demo/directory-debug.tsx" debug>目录 Debug</demo>
 <demo src="./demo/switcher-icon.tsx">自定义展开/折叠图标</demo>
 <demo src="./demo/virtual-scroll.tsx">虚拟滚动</demo>
-<demo src="./demo/drag-debug.tsx" debug>Drag Debug</demo>
 <demo src="./demo/big-data.tsx" debug>大数据</demo>
 <demo src="./demo/block-node.tsx">占据整行</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/multiple-line.tsx" debug>多行</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/line-debug.tsx" debug>连接线调试</demo>
 
 ## API
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
 ### Tree props
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |

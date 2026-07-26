@@ -17,7 +17,6 @@ description: 全局展示通知提醒信息。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/hooks.tsx">Hooks 调用（推荐）</demo>
 <demo src="./demo/duration.tsx">自动关闭的延时</demo>
 <demo src="./demo/with-icon.tsx">带有图标的通知提醒框</demo>
@@ -29,7 +28,6 @@ description: 全局展示通知提醒信息。
 <demo src="./demo/show-with-progress.tsx" version="5.18.0">显示进度条</demo>
 <demo src="./demo/basic.tsx">静态方法（不推荐）</demo>
 <demo src="./demo/progress-color.tsx">自定义进度条颜色</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构样式</demo>
 
@@ -129,7 +127,6 @@ notification.config({
 | maxCount | 最大显示数，超过限制时，最早的消息会被自动关闭 | number | - | 4.17.0 |
 
 ## Semantic DOM
-
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

@@ -58,19 +58,13 @@ const items: DescriptionsProps['items'] = [
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/border.tsx">带边框的</demo>
-<demo src="./demo/text.tsx" debug>复杂文本的情况</demo>
-<demo src="./demo/padding.tsx" debug>间距</demo>
 <demo src="./demo/size.tsx">自定义尺寸</demo>
 <demo src="./demo/responsive.tsx">响应式</demo>
 <demo src="./demo/vertical.tsx">垂直</demo>
 <demo src="./demo/vertical-border.tsx">垂直带边框的</demo>
-<demo src="./demo/style.tsx" debug>自定义 label & wrapper 样式</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/jsx.tsx" debug>JSX demo</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/block.tsx">整行</demo>
 
 ## API

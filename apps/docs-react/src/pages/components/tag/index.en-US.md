@@ -13,17 +13,13 @@ description: Used for marking and categorization.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/colorful.tsx">Colorful Tag</demo>
 <demo src="./demo/control.tsx">Add & Remove Dynamically</demo>
 <demo src="./demo/checkable.tsx">Checkable</demo>
-<demo src="./demo/animation.tsx">Animate</demo>
 <demo src="./demo/icon.tsx">Icon</demo>
 <demo src="./demo/status.tsx">Status Tag</demo>
 <demo src="./demo/customize.tsx" debug>Customize close</demo>
-<demo src="./demo/draggable.tsx">Draggable Tag</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/disabled.tsx" debug>Disabled</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 
@@ -75,8 +71,6 @@ Common props ref：[Common props](/docs/react/common-props)
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Tag.CheckableTagGroup {#semantic-group}
-
-<demo src="./demo/_semantic_group.tsx" simplify="true"></demo>
 
 ## Design Token
 

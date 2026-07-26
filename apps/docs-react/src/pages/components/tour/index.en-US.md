@@ -11,7 +11,6 @@ Use when you want to guide users through a product.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/non-modal.tsx">Non-modal</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
@@ -20,7 +19,6 @@ Use when you want to guide users through a product.
 <demo src="./demo/actions-render.tsx" version="5.25.0">Custom action</demo>
 <demo src="./demo/gap.tsx">Custom highlighted area style</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API
 

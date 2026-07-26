@@ -19,7 +19,6 @@ description: 屏幕边缘滑出的浮层面板。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic-right.tsx">基础抽屉</demo>
 <demo src="./demo/placement.tsx">自定义位置</demo>
 <demo src="./demo/resizable.tsx" version="6.0.0">可调整大小</demo>
@@ -36,8 +35,6 @@ description: 屏幕边缘滑出的浮层面板。
 <demo src="./demo/config-provider.tsx" debug>ConfigProvider</demo>
 <demo src="./demo/no-mask.tsx" debug>无遮罩</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/scroll-debug.tsx" debug>滚动锁定调试</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

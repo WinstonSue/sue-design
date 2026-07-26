@@ -11,7 +11,6 @@ Can be used to separate areas horizontally or vertically. When you need to freel
 
 ## Examples
 
-
 <demo src="./demo/size.tsx">Basic</demo>
 <demo src="./demo/control.tsx">Control mode</demo>
 <demo src="./demo/vertical.tsx">Vertical</demo>
@@ -22,11 +21,9 @@ Can be used to separate areas horizontally or vertically. When you need to freel
 <demo src="./demo/multiple.tsx">Multiple panels</demo>
 <demo src="./demo/group.tsx">Complex combination</demo>
 <demo src="./demo/lazy.tsx" version="5.23.0">Lazy</demo>
-<demo src="./demo/customize.tsx" version="6.0.0">Customize</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/reset.tsx" version="6.3.0">Double-clicked reset</demo>
 <demo src="./demo/nested-in-tabs.tsx" debug>Nested in tabs</demo>
-<demo src="./demo/debug.tsx" debug>Debug</demo>
 <demo src="./demo/size-mix.tsx" debug>Size Mix</demo>
 
 ## API

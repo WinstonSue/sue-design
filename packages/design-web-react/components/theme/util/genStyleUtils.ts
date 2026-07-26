@@ -1,6 +1,6 @@
 import { useContext } from 'react';
 import { genStyleUtils } from '@ant-design/cssinjs-utils';
-import type { GetCompUnitless } from '@ant-design/cssinjs-utils/es/util/genStyleUtils';
+import type { GetCompUnitless } from '@ant-design/cssinjs-utils';
 
 import { ConfigContext, defaultIconPrefixCls } from '../../config-provider/context';
 import { genCommonStyle, genIconStyle, genLinkStyle } from '../../style';

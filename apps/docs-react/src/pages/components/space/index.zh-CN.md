@@ -21,8 +21,6 @@ description: 设置组件之间的间距。
 
 ## 代码演示 {#examples}
 
-
-<demo src="./demo/base.tsx">基本用法</demo>
 <demo src="./demo/vertical.tsx">垂直间距</demo>
 <demo src="./demo/size.tsx">间距大小</demo>
 <demo src="./demo/align.tsx">对齐</demo>
@@ -31,12 +29,7 @@ description: 设置组件之间的间距。
 <demo src="./demo/compact.tsx">紧凑布局组合</demo>
 <demo src="./demo/compact-buttons.tsx">Button 紧凑布局</demo>
 <demo src="./demo/compact-button-vertical.tsx">垂直方向紧凑布局</demo>
-<demo src="./demo/compact-debug.tsx" debug>调试 Input 前置/后置标签</demo>
-<demo src="./demo/compact-nested.tsx" debug>紧凑布局嵌套</demo>
-<demo src="./demo/debug.tsx" debug>多样的 Child</demo>
-<demo src="./demo/gap-in-line.tsx" debug>Flex gap 样式</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" debug>自定义主题</demo>
 
 ## API
 

@@ -28,14 +28,10 @@ And 4 other properties additionally.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Syntactic sugar</demo>
 <demo src="./demo/color-variant.tsx" version="5.21.0">Color & Variant</demo>
-<demo src="./demo/debug-color-variant" debug>Debug Color & Variant</demo>
 <demo src="./demo/icon.tsx">Icon</demo>
 <demo src="./demo/icon-placement.tsx" version="5.17.0">Icon Placement</demo>
-<demo src="./demo/debug-icon.tsx" debug>Debug Icon</demo>
-<demo src="./demo/debug-block.tsx" debug>Debug Block</demo>
 <demo src="./demo/size.tsx">Size</demo>
 <demo src="./demo/disabled.tsx">Disabled</demo>
 <demo src="./demo/loading.tsx">Loading</demo>
@@ -43,12 +39,8 @@ And 4 other properties additionally.
 <demo src="./demo/ghost.tsx">Ghost Button</demo>
 <demo src="./demo/danger.tsx">Danger Buttons</demo>
 <demo src="./demo/block.tsx">Block Button</demo>
-<demo src="./demo/legacy-group.tsx" debug>Deprecated Button Group</demo>
-<demo src="./demo/chinese-chars-loading.tsx" debug>Loading style bug</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/linear-gradient.tsx">Gradient Button</demo>
-<demo src="./demo/wave.tsx">Custom Wave</demo>
-<demo src="./demo/custom-disabled-bg.tsx">Custom disabled backgroundColor</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 
 ## API
@@ -88,7 +80,6 @@ It accepts all props which native buttons support.
 > type PresetColors = 'blue' | 'purple' | 'cyan' | 'green' | 'magenta' | 'pink' | 'red' | 'orange' | 'yellow' | 'volcano' | 'geekblue' | 'lime' | 'gold';
 
 ## Semantic DOM
-
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

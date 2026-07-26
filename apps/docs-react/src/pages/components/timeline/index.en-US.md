@@ -12,14 +12,11 @@ description: Vertical display timeline.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/variant.tsx">Variant</demo>
 <demo src="./demo/pending.tsx">Loading and Reversing</demo>
-<demo src="./demo/pending-legacy.tsx" debug>Pending and Reversing</demo>
 <demo src="./demo/alternate.tsx">Alternate</demo>
 <demo src="./demo/horizontal.tsx">Horizontal</demo>
-<demo src="./demo/horizontal-debug.tsx" debug>Horizontal</demo>
 <demo src="./demo/custom.tsx">Custom</demo>
 <demo src="./demo/end.tsx">End alternate</demo>
 <demo src="./demo/title.tsx">Title</demo>
@@ -71,8 +68,6 @@ Node of timeline.
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Timeline Items
-
-<demo src="./demo/_semantic_items.tsx" simplify="true"></demo>
 
 ## Design Token
 

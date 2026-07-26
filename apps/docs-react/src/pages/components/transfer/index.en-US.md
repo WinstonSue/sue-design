@@ -18,7 +18,6 @@ One or more elements can be selected from either column, one click on the proper
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/oneWay.tsx">One Way</demo>
 <demo src="./demo/search.tsx">Search</demo>
@@ -31,7 +30,6 @@ One or more elements can be selected from either column, one click on the proper
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/custom-select-all-labels.tsx" debug>Custom Select All Labels</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

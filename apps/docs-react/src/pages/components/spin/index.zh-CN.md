@@ -12,12 +12,10 @@ description: 用于页面和区块的加载中状态。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
 <demo src="./demo/size.tsx">各种大小</demo>
 <demo src="./demo/nested.tsx">卡片加载中</demo>
 <demo src="./demo/tip.tsx">自定义描述文案</demo>
-<demo src="./demo/delayAndDebounce.tsx">延迟</demo>
 <demo src="./demo/custom-indicator.tsx">自定义指示符</demo>
 <demo src="./demo/percent.tsx" version="5.18.0">进度</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>

@@ -14,18 +14,15 @@ description: 全局展示操作反馈信息。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/hooks.tsx">Hooks 调用（推荐）</demo>
 <demo src="./demo/other.tsx">其他提示类型</demo>
 <demo src="./demo/duration.tsx">修改延时</demo>
-<demo src="./demo/stack.tsx" version="6.4.0">堆叠</demo>
 <demo src="./demo/loading.tsx">加载中</demo>
 <demo src="./demo/thenable.tsx">Promise 接口</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构样式</demo>
 <demo src="./demo/update.tsx">更新消息内容</demo>
 <demo src="./demo/info.tsx">静态方法（不推荐）</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

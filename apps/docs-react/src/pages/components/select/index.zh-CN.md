@@ -14,39 +14,29 @@ description: 下拉选择器。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本使用</demo>
 <demo src="./demo/search.tsx">带搜索框</demo>
 <demo src="./demo/search-filter-option.tsx">自定义搜索</demo>
-<demo src="./demo/search-multi-field.tsx">多字段搜索</demo>
 <demo src="./demo/multiple.tsx">多选</demo>
 <demo src="./demo/size.tsx">三种大小</demo>
 <demo src="./demo/option-render.tsx">自定义下拉选项</demo>
-<demo src="./demo/search-sort.tsx">带排序的搜索</demo>
 <demo src="./demo/tags.tsx">标签</demo>
 <demo src="./demo/optgroup.tsx">分组</demo>
 <demo src="./demo/coordinate.tsx">联动</demo>
 <demo src="./demo/label-in-value.tsx">获得选项的文本</demo>
 <demo src="./demo/automatic-tokenization.tsx">自动分词</demo>
-<demo src="./demo/custom-tokenization.tsx" version="6.5.0">自定义分词</demo>
-<demo src="./demo/select-users.tsx">搜索用户</demo>
 <demo src="./demo/suffix.tsx" version="5.22.0">前后缀</demo>
 <demo src="./demo/custom-dropdown-menu.tsx">扩展菜单</demo>
 <demo src="./demo/hide-selected.tsx">隐藏已选择选项</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">形态变体</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled debug</demo>
 <demo src="./demo/custom-tag-render.tsx">自定义选择标签</demo>
 <demo src="./demo/custom-label-render.tsx">自定义选中 label</demo>
 <demo src="./demo/responsive.tsx">响应式 maxTagCount</demo>
 <demo src="./demo/big-data.tsx">大数据</demo>
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/placement.tsx">弹出位置</demo>
-<demo src="./demo/placement-debug.tsx" debug>动态高度</demo>
-<demo src="./demo/debug.tsx" debug>Debug 专用</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/option-label-center.tsx" debug>选项文本居中</demo>
-<demo src="./demo/debug-flip-shift.tsx" iframe="200" debug>翻转+偏移</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/maxCount.tsx" version="5.13.0">最大选中数量</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 

@@ -23,9 +23,8 @@ group:
 <demo src="./demo/customSize.tsx">自定义尺寸</demo>
 <demo src="./demo/customColor.tsx">自定义颜色</demo>
 <demo src="./demo/download.tsx">下载二维码</demo>
-<demo src="./demo/errorlevel.tsx">纠错比例</demo>
+<demo src="./demo/errorLevel.tsx">纠错比例</demo>
 <demo src="./demo/Popover.tsx">高级用法</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 
 ## API
 

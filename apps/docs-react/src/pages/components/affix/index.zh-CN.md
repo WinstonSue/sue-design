@@ -20,11 +20,9 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/on-change.tsx">固定状态改变的回调</demo>
 <demo src="./demo/target.tsx">滚动容器</demo>
-<demo src="./demo/debug.tsx" debug>调整浏览器大小，观察 Affix 容器是否发生变化。跟随变化为正常。#17678</demo>
 
 ## API
 

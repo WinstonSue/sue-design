@@ -11,7 +11,6 @@ When a numeric value needs to be provided.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/size.tsx">Sizes</demo>
 <demo src="./demo/addon.tsx" debug>Pre / Post tab</demo>
@@ -22,17 +21,12 @@ When a numeric value needs to be provided.
 <demo src="./demo/change-on-wheel.tsx" version="5.14.0">Wheel</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">Variants</demo>
 <demo src="./demo/spinner.tsx" version="6.0.0">Spinner</demo>
-<demo src="./demo/disabled-hover-debug.tsx" debug>Disabled handler hover</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled Debug</demo>
-<demo src="./demo/borderless-height-debug.tsx" debug>Borderless height alignment</demo>
 <demo src="./demo/out-of-range.tsx">Out of range</demo>
 <demo src="./demo/presuffix.tsx">Prefix / Suffix</demo>
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/focus.tsx" version="5.22.0">Focus</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/controls.tsx" debug>Icon</demo>
-<demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/debug-token.tsx" debug>Override Component Style</demo>
 
 ## API
 

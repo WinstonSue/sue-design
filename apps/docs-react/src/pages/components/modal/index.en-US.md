@@ -13,10 +13,8 @@ Additionally, if you need to show a simple confirmation dialog, you can use [`Ap
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/async.tsx">Asynchronously close</demo>
-<demo src="./demo/footer.tsx">Customized Footer</demo>
 <demo src="./demo/mask.tsx">mask</demo>
 <demo src="./demo/loading.tsx" version="5.18.0">Loading</demo>
 <demo src="./demo/footer-render.tsx" version="5.9.0">Customized Footer render function</demo>
@@ -24,8 +22,6 @@ Additionally, if you need to show a simple confirmation dialog, you can use [`Ap
 <demo src="./demo/locale.tsx">Internationalization</demo>
 <demo src="./demo/manual.tsx">Manual to update destroy</demo>
 <demo src="./demo/position.tsx">To customize the position of modal</demo>
-<demo src="./demo/dark.tsx" debug>Demo for debugging</demo>
-<demo src="./demo/button-props.tsx">Customize footer buttons props</demo>
 <demo src="./demo/modal-render.tsx">Custom modal content render</demo>
 <demo src="./demo/width.tsx">To customize the width of modal</demo>
 <demo src="./demo/static-info.tsx">Static Method</demo>
@@ -34,9 +30,6 @@ Additionally, if you need to show a simple confirmation dialog, you can use [`Ap
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/nested.tsx" debug>Nested Modal</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/custom-mouse-position.tsx" debug>Control modal's animation origin position</demo>
-<demo src="./demo/wireframe.tsx" debug>Wireframe</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

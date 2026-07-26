@@ -20,7 +20,6 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本使用</demo>
 <demo src="./demo/options.tsx">自定义选项</demo>
 <demo src="./demo/custom.tsx">自定义输入组件</demo>
@@ -32,9 +31,6 @@ group:
 <demo src="./demo/allowClear.tsx">自定义清除按钮</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/disabled-custom-debug.tsx" debug>禁用自定义输入 Debug</demo>
-<demo src="./demo/filled-custom-debug.tsx" debug>填充形态自定义输入 Debug</demo>
-<demo src="./demo/form-debug.tsx" debug>在 Form 中 Debug</demo>
-<demo src="./demo/AutoComplete-and-Select.tsx" debug>AutoComplete 和 Select</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API

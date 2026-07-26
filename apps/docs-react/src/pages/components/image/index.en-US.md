@@ -13,7 +13,6 @@ cols: 2
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/placeholder.tsx">Progressive Loading</demo>
 <demo src="./demo/fallback.tsx">Fault tolerant</demo>
@@ -25,12 +24,7 @@ cols: 2
 <demo src="./demo/imageRender.tsx">Custom preview render</demo>
 <demo src="./demo/mask.tsx">preview mask</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/preview-mask.tsx" debug>Custom preview mask</demo>
-<demo src="./demo/coverPlacement.tsx" debug>Custom preview cover placement</demo>
 <demo src="./demo/nested.tsx">nested</demo>
-<demo src="./demo/preview-group-top-progress.tsx" debug>Top progress customization when previewing multiple images</demo>
-<demo src="./demo/component-token.tsx" debug>Custom component token</demo>
-<demo src="./demo/preview-imgInfo.tsx" debug>Gets image info in the render function</demo>
 
 ## API
 

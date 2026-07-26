@@ -1,0 +1,1985 @@
+{
+  "generatedAt": "2026-07-26T06:38:24.277Z",
+  "source": "apps/docs-vue/src/pages/components + config/menu/components.ts",
+  "menuKeys": [
+    "overview",
+    "changelog",
+    "button",
+    "float-button",
+    "icon",
+    "editable-text",
+    "divider",
+    "flex",
+    "grid",
+    "layout",
+    "masonry",
+    "space",
+    "splitter",
+    "anchor",
+    "breadcrumb",
+    "dropdown",
+    "menu",
+    "pagination",
+    "tabs",
+    "auto-complete",
+    "cascader",
+    "checkbox",
+    "color-picker",
+    "date-picker",
+    "form",
+    "input",
+    "input-number",
+    "mentions",
+    "radio",
+    "rate",
+    "select",
+    "slider",
+    "switch",
+    "time-picker",
+    "transfer",
+    "tree-select",
+    "upload",
+    "avatar",
+    "badge",
+    "calendar",
+    "card",
+    "carousel",
+    "collapse",
+    "descriptions",
+    "empty",
+    "image",
+    "popover",
+    "qr-code",
+    "segmented",
+    "statistic",
+    "table",
+    "tag",
+    "timeline",
+    "tooltip",
+    "tour",
+    "tree",
+    "alert",
+    "drawer",
+    "message",
+    "modal",
+    "notification",
+    "popconfirm",
+    "progress",
+    "skeleton",
+    "spin",
+    "watermark",
+    "affix",
+    "app",
+    "border-beam",
+    "config-provider"
+  ],
+  "menuEntries": [
+    {
+      "key": "/components/overview",
+      "slug": "overview",
+      "group": null,
+      "groupLabel": null,
+      "tag": null,
+      "reactDir": "overview",
+      "vueDir": "overview"
+    },
+    {
+      "key": "/components/changelog",
+      "slug": "changelog",
+      "group": null,
+      "groupLabel": null,
+      "tag": "version",
+      "reactDir": "changelog",
+      "vueDir": null
+    },
+    {
+      "key": "/components/button",
+      "slug": "button",
+      "group": "general",
+      "groupLabel": {
+        "zh-CN": "通用",
+        "en-US": "General"
+      },
+      "tag": null,
+      "reactDir": "button",
+      "vueDir": "button"
+    },
+    {
+      "key": "/components/float-button",
+      "slug": "float-button",
+      "group": "general",
+      "groupLabel": {
+        "zh-CN": "通用",
+        "en-US": "General"
+      },
+      "tag": null,
+      "reactDir": "float-button",
+      "vueDir": "float-button"
+    },
+    {
+      "key": "/components/icon",
+      "slug": "icon",
+      "group": "general",
+      "groupLabel": {
+        "zh-CN": "通用",
+        "en-US": "General"
+      },
+      "tag": null,
+      "reactDir": "icon",
+      "vueDir": "icon"
+    },
+    {
+      "key": "/components/editable-text",
+      "slug": "editable-text",
+      "group": "general",
+      "groupLabel": {
+        "zh-CN": "通用",
+        "en-US": "General"
+      },
+      "tag": null,
+      "reactDir": "editable-text",
+      "vueDir": "editable-text"
+    },
+    {
+      "key": "/components/divider",
+      "slug": "divider",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "divider",
+      "vueDir": "divider"
+    },
+    {
+      "key": "/components/flex",
+      "slug": "flex",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "flex",
+      "vueDir": "flex"
+    },
+    {
+      "key": "/components/grid",
+      "slug": "grid",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "grid",
+      "vueDir": "grid"
+    },
+    {
+      "key": "/components/layout",
+      "slug": "layout",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "layout",
+      "vueDir": "layout"
+    },
+    {
+      "key": "/components/masonry",
+      "slug": "masonry",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "masonry",
+      "vueDir": "masonry"
+    },
+    {
+      "key": "/components/space",
+      "slug": "space",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "space",
+      "vueDir": "space"
+    },
+    {
+      "key": "/components/splitter",
+      "slug": "splitter",
+      "group": "layout",
+      "groupLabel": {
+        "zh-CN": "布局",
+        "en-US": "Layout"
+      },
+      "tag": null,
+      "reactDir": "splitter",
+      "vueDir": "splitter"
+    },
+    {
+      "key": "/components/anchor",
+      "slug": "anchor",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "anchor",
+      "vueDir": "anchor"
+    },
+    {
+      "key": "/components/breadcrumb",
+      "slug": "breadcrumb",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "breadcrumb",
+      "vueDir": "breadcrumb"
+    },
+    {
+      "key": "/components/dropdown",
+      "slug": "dropdown",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "dropdown",
+      "vueDir": "dropdown"
+    },
+    {
+      "key": "/components/menu",
+      "slug": "menu",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "menu",
+      "vueDir": "menu"
+    },
+    {
+      "key": "/components/pagination",
+      "slug": "pagination",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "pagination",
+      "vueDir": "pagination"
+    },
+    {
+      "key": "/components/tabs",
+      "slug": "tabs",
+      "group": "navigation",
+      "groupLabel": {
+        "zh-CN": "导航",
+        "en-US": "Navigation"
+      },
+      "tag": null,
+      "reactDir": "tabs",
+      "vueDir": "tabs"
+    },
+    {
+      "key": "/components/auto-complete",
+      "slug": "auto-complete",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "auto-complete",
+      "vueDir": "auto-complete"
+    },
+    {
+      "key": "/components/cascader",
+      "slug": "cascader",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "cascader",
+      "vueDir": "cascader"
+    },
+    {
+      "key": "/components/checkbox",
+      "slug": "checkbox",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "checkbox",
+      "vueDir": "checkbox"
+    },
+    {
+      "key": "/components/color-picker",
+      "slug": "color-picker",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "color-picker",
+      "vueDir": "color-picker"
+    },
+    {
+      "key": "/components/date-picker",
+      "slug": "date-picker",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "date-picker",
+      "vueDir": "date-picker"
+    },
+    {
+      "key": "/components/form",
+      "slug": "form",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "form",
+      "vueDir": "form"
+    },
+    {
+      "key": "/components/input",
+      "slug": "input",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "input",
+      "vueDir": "input"
+    },
+    {
+      "key": "/components/input-number",
+      "slug": "input-number",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "input-number",
+      "vueDir": "input-number"
+    },
+    {
+      "key": "/components/mentions",
+      "slug": "mentions",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "mentions",
+      "vueDir": "mentions"
+    },
+    {
+      "key": "/components/radio",
+      "slug": "radio",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "radio",
+      "vueDir": "radio"
+    },
+    {
+      "key": "/components/rate",
+      "slug": "rate",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "rate",
+      "vueDir": "rate"
+    },
+    {
+      "key": "/components/select",
+      "slug": "select",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "select",
+      "vueDir": "select"
+    },
+    {
+      "key": "/components/slider",
+      "slug": "slider",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "slider",
+      "vueDir": "slider"
+    },
+    {
+      "key": "/components/switch",
+      "slug": "switch",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "switch",
+      "vueDir": "switch"
+    },
+    {
+      "key": "/components/time-picker",
+      "slug": "time-picker",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "time-picker",
+      "vueDir": "time-picker"
+    },
+    {
+      "key": "/components/transfer",
+      "slug": "transfer",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "transfer",
+      "vueDir": "transfer"
+    },
+    {
+      "key": "/components/tree-select",
+      "slug": "tree-select",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "tree-select",
+      "vueDir": "tree-select"
+    },
+    {
+      "key": "/components/upload",
+      "slug": "upload",
+      "group": "data-entry",
+      "groupLabel": {
+        "zh-CN": "数据录入",
+        "en-US": "Data Entry"
+      },
+      "tag": null,
+      "reactDir": "upload",
+      "vueDir": "upload"
+    },
+    {
+      "key": "/components/avatar",
+      "slug": "avatar",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "avatar",
+      "vueDir": "avatar"
+    },
+    {
+      "key": "/components/badge",
+      "slug": "badge",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "badge",
+      "vueDir": "badge"
+    },
+    {
+      "key": "/components/calendar",
+      "slug": "calendar",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "calendar",
+      "vueDir": "calendar"
+    },
+    {
+      "key": "/components/card",
+      "slug": "card",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "card",
+      "vueDir": "card"
+    },
+    {
+      "key": "/components/carousel",
+      "slug": "carousel",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "carousel",
+      "vueDir": "carousel"
+    },
+    {
+      "key": "/components/collapse",
+      "slug": "collapse",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "collapse",
+      "vueDir": "collapse"
+    },
+    {
+      "key": "/components/descriptions",
+      "slug": "descriptions",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "descriptions",
+      "vueDir": "descriptions"
+    },
+    {
+      "key": "/components/empty",
+      "slug": "empty",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "empty",
+      "vueDir": "empty"
+    },
+    {
+      "key": "/components/image",
+      "slug": "image",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "image",
+      "vueDir": "image"
+    },
+    {
+      "key": "/components/popover",
+      "slug": "popover",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "popover",
+      "vueDir": "popover"
+    },
+    {
+      "key": "/components/qr-code",
+      "slug": "qr-code",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "qr-code",
+      "vueDir": "qr-code"
+    },
+    {
+      "key": "/components/segmented",
+      "slug": "segmented",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "segmented",
+      "vueDir": "segmented"
+    },
+    {
+      "key": "/components/statistic",
+      "slug": "statistic",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "statistic",
+      "vueDir": "statistic"
+    },
+    {
+      "key": "/components/table",
+      "slug": "table",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "table",
+      "vueDir": "table"
+    },
+    {
+      "key": "/components/tag",
+      "slug": "tag",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "tag",
+      "vueDir": "tag"
+    },
+    {
+      "key": "/components/timeline",
+      "slug": "timeline",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "timeline",
+      "vueDir": "timeline"
+    },
+    {
+      "key": "/components/tooltip",
+      "slug": "tooltip",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "tooltip",
+      "vueDir": "tooltip"
+    },
+    {
+      "key": "/components/tour",
+      "slug": "tour",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "tour",
+      "vueDir": "tour"
+    },
+    {
+      "key": "/components/tree",
+      "slug": "tree",
+      "group": "data-display",
+      "groupLabel": {
+        "zh-CN": "数据展示",
+        "en-US": "Data Display"
+      },
+      "tag": null,
+      "reactDir": "tree",
+      "vueDir": "tree"
+    },
+    {
+      "key": "/components/alert",
+      "slug": "alert",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "alert",
+      "vueDir": "alert"
+    },
+    {
+      "key": "/components/drawer",
+      "slug": "drawer",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "drawer",
+      "vueDir": "drawer"
+    },
+    {
+      "key": "/components/message",
+      "slug": "message",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "message",
+      "vueDir": "message"
+    },
+    {
+      "key": "/components/modal",
+      "slug": "modal",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "modal",
+      "vueDir": "modal"
+    },
+    {
+      "key": "/components/notification",
+      "slug": "notification",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "notification",
+      "vueDir": "notification"
+    },
+    {
+      "key": "/components/popconfirm",
+      "slug": "popconfirm",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "popconfirm",
+      "vueDir": "popconfirm"
+    },
+    {
+      "key": "/components/progress",
+      "slug": "progress",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "progress",
+      "vueDir": "progress"
+    },
+    {
+      "key": "/components/skeleton",
+      "slug": "skeleton",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "skeleton",
+      "vueDir": "skeleton"
+    },
+    {
+      "key": "/components/spin",
+      "slug": "spin",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "spin",
+      "vueDir": "spin"
+    },
+    {
+      "key": "/components/watermark",
+      "slug": "watermark",
+      "group": "feedback",
+      "groupLabel": {
+        "zh-CN": "反馈",
+        "en-US": "Feedback"
+      },
+      "tag": null,
+      "reactDir": "watermark",
+      "vueDir": "watermark"
+    },
+    {
+      "key": "/components/affix",
+      "slug": "affix",
+      "group": "other",
+      "groupLabel": {
+        "zh-CN": "其他",
+        "en-US": "Other"
+      },
+      "tag": null,
+      "reactDir": "affix",
+      "vueDir": "affix"
+    },
+    {
+      "key": "/components/app",
+      "slug": "app",
+      "group": "other",
+      "groupLabel": {
+        "zh-CN": "其他",
+        "en-US": "Other"
+      },
+      "tag": null,
+      "reactDir": "app",
+      "vueDir": "app"
+    },
+    {
+      "key": "/components/border-beam",
+      "slug": "border-beam",
+      "group": "other",
+      "groupLabel": {
+        "zh-CN": "其他",
+        "en-US": "Other"
+      },
+      "tag": "1.3.0",
+      "reactDir": "border-beam",
+      "vueDir": "border-beam"
+    },
+    {
+      "key": "/components/config-provider",
+      "slug": "config-provider",
+      "group": "other",
+      "groupLabel": {
+        "zh-CN": "其他",
+        "en-US": "Other"
+      },
+      "tag": null,
+      "reactDir": "config-provider",
+      "vueDir": "config-provider"
+    }
+  ],
+  "demos": {
+    "overview": [],
+    "changelog": [],
+    "button": [
+      "_semantic",
+      "basic",
+      "block",
+      "button-loading",
+      "chinese-space",
+      "color-variant",
+      "component-token",
+      "confirm",
+      "danger",
+      "disabled",
+      "ghost",
+      "icon",
+      "icon-placement",
+      "linear-gradient",
+      "loading",
+      "multiple",
+      "size",
+      "style-class"
+    ],
+    "float-button": [
+      "_semantic",
+      "_semantic_group",
+      "back-top",
+      "badge",
+      "basic",
+      "content",
+      "controlled",
+      "group",
+      "group-menu",
+      "placement",
+      "shape",
+      "style-class",
+      "tooltip",
+      "type"
+    ],
+    "icon": [
+      "basic",
+      "custom",
+      "iconfont",
+      "scriptUrl",
+      "two-tone"
+    ],
+    "editable-text": [
+      "_semantic",
+      "basic",
+      "copyable",
+      "editable",
+      "ellipsis",
+      "ellipsis-controlled",
+      "ellipsis-middle",
+      "suffix",
+      "text",
+      "title"
+    ],
+    "divider": [
+      "_semantic",
+      "component-token",
+      "customize-style",
+      "horizontal",
+      "plain",
+      "size",
+      "style-calss",
+      "variant",
+      "vertical",
+      "with-text"
+    ],
+    "flex": [
+      "align",
+      "basic",
+      "combination",
+      "container",
+      "gap",
+      "wrap"
+    ],
+    "grid": [
+      "basic",
+      "flex",
+      "flex-align",
+      "flex-order",
+      "flex-stretch",
+      "gutter",
+      "offset",
+      "playground",
+      "responsive",
+      "responsive-flex",
+      "responsive-more",
+      "sort",
+      "useBreakpoint"
+    ],
+    "layout": [
+      "basic",
+      "custom-trigger",
+      "fixed",
+      "fixed-sider",
+      "responsive",
+      "side",
+      "top",
+      "top-side",
+      "top-side-2"
+    ],
+    "masonry": [
+      "_semantic",
+      "basic",
+      "dynamic",
+      "fresh",
+      "image",
+      "responsive",
+      "style-class"
+    ],
+    "space": [
+      "_semantic",
+      "align",
+      "basic",
+      "compact",
+      "compact-button-vertical",
+      "compact-buttons",
+      "separator",
+      "size",
+      "style-class",
+      "vertical",
+      "wrap"
+    ],
+    "splitter": [
+      "_semantic",
+      "collapsible",
+      "collapsibleIcon",
+      "control",
+      "group",
+      "lazy",
+      "multiple",
+      "nested-in-tabs",
+      "reset",
+      "size",
+      "size-mix",
+      "style-class",
+      "vertical"
+    ],
+    "anchor": [
+      "_semantic",
+      "basic",
+      "customizeHighlight",
+      "horizontal",
+      "onChange",
+      "onClick",
+      "replace",
+      "static",
+      "style-class",
+      "targetOffset"
+    ],
+    "breadcrumb": [
+      "_semantic",
+      "basic",
+      "debug-routes",
+      "overlay",
+      "separator",
+      "separator-component",
+      "sfc",
+      "style-class",
+      "with-icon",
+      "with-params",
+      "withIcon",
+      "withParams"
+    ],
+    "dropdown": [
+      "_semantic",
+      "arrow",
+      "arrow-center",
+      "basic",
+      "context-menu",
+      "custom-dropdown",
+      "dropdown-button",
+      "event",
+      "extra",
+      "item",
+      "loading",
+      "overlay-open",
+      "placement",
+      "render-panel",
+      "selectable",
+      "style-class",
+      "sub-menu",
+      "trigger"
+    ],
+    "menu": [
+      "_semantic",
+      "custom-popup-render",
+      "horizontal",
+      "horizontal-dark",
+      "inline",
+      "inline-collapsed",
+      "sfc",
+      "sider-current",
+      "slot-render",
+      "style-class",
+      "submenu-theme",
+      "switch-mode",
+      "theme",
+      "vertical"
+    ],
+    "pagination": [
+      "_semantic",
+      "align",
+      "all",
+      "basic",
+      "changer",
+      "controlled",
+      "itemRender",
+      "jump",
+      "mini",
+      "more",
+      "simple",
+      "style-class",
+      "total",
+      "wireframe"
+    ],
+    "tabs": [
+      "_semantic",
+      "animated",
+      "basic",
+      "card",
+      "card-top",
+      "centered",
+      "custom-add-trigger",
+      "custom-indicator",
+      "custom-tab-bar",
+      "custom-tab-bar-node",
+      "disabled",
+      "editable-card",
+      "extra",
+      "icon",
+      "placement",
+      "size",
+      "slide",
+      "style-class"
+    ],
+    "auto-complete": [
+      "_semantic",
+      "allowClear",
+      "auto-complete-and-select",
+      "basic",
+      "certain-category",
+      "custom",
+      "disabled-custom-debug",
+      "non-case-sensitive",
+      "options",
+      "render-panel",
+      "status",
+      "style-class",
+      "uncertain-category",
+      "variant"
+    ],
+    "cascader": [
+      "_semantic",
+      "basic",
+      "change-on-select",
+      "component-token",
+      "custom-dropdown",
+      "custom-render",
+      "custom-trigger",
+      "default-value",
+      "disabled-option",
+      "fields-name",
+      "hover",
+      "lazy",
+      "multiple",
+      "panel",
+      "placement",
+      "render-panel",
+      "search",
+      "showCheckedStrategy",
+      "size",
+      "status",
+      "style-class",
+      "suffix",
+      "variant"
+    ],
+    "checkbox": [
+      "_semantic",
+      "basic",
+      "check-all",
+      "controller",
+      "disabled",
+      "group",
+      "layout",
+      "style-class"
+    ],
+    "color-picker": [
+      "_semantic",
+      "allow-clear",
+      "basic",
+      "controlled",
+      "disabled",
+      "disabled-alpha",
+      "format",
+      "line-gradient",
+      "panel-render",
+      "presets",
+      "presets-line-gradient",
+      "pure-panel",
+      "size",
+      "style-class",
+      "text-render",
+      "trigger",
+      "trigger-event",
+      "value-format"
+    ],
+    "date-picker": [
+      "_semantic",
+      "allow-empty",
+      "basic",
+      "buddhist-era",
+      "cell-render",
+      "components",
+      "date-range",
+      "disabled",
+      "disabled-date",
+      "external-panel",
+      "extra-footer",
+      "format",
+      "mask",
+      "multiple",
+      "needConfirm",
+      "placement",
+      "preset-ranges",
+      "range-picker",
+      "render-panel",
+      "select-in-range",
+      "size",
+      "status",
+      "style-class",
+      "suffix",
+      "switchable",
+      "time",
+      "value-format",
+      "variant"
+    ],
+    "form": [
+      "_semantic",
+      "advanced-search",
+      "basic",
+      "col-24-debug",
+      "complex-form-control",
+      "component-token",
+      "control-hooks",
+      "custom-feedback-icons",
+      "customized-form-controls",
+      "disabled",
+      "disabled-input-debug",
+      "dynamic-form-item",
+      "dynamic-form-items",
+      "dynamic-form-items-complex",
+      "dynamic-form-items-no-style",
+      "dynamic-rule",
+      "form-context",
+      "form-dependencies",
+      "form-in-modal",
+      "form-item-path",
+      "getValueProps-normalize",
+      "global-state",
+      "inline-login",
+      "label-debug",
+      "layout",
+      "layout-can-wrap",
+      "layout-multiple",
+      "login",
+      "nest-messages",
+      "ref-item",
+      "register",
+      "required-mark",
+      "size",
+      "style-class",
+      "time-related-controls",
+      "useWatch",
+      "validate-only",
+      "validate-other",
+      "validate-scroll-to-field",
+      "validate-static",
+      "validate-trigger",
+      "variant",
+      "warning-only",
+      "without-form-create"
+    ],
+    "input": [
+      "_semantic",
+      "_semantic-otp",
+      "_semantic-password",
+      "_semantic-search",
+      "_semantic-textarea",
+      "advance-count",
+      "allowClear",
+      "autosize-textarea",
+      "basic",
+      "compact-style",
+      "focus",
+      "otp",
+      "password-input",
+      "presuffix",
+      "search-input",
+      "search-input-loading",
+      "show-count",
+      "size",
+      "status",
+      "style-class",
+      "textarea",
+      "tooltip",
+      "variant"
+    ],
+    "input-number": [
+      "_semantic",
+      "addon",
+      "basic",
+      "change-on-wheel",
+      "controls",
+      "digit",
+      "disabled",
+      "focus",
+      "formatter",
+      "keyboard",
+      "out-of-range",
+      "presuffix",
+      "size",
+      "spinner",
+      "status",
+      "style-class",
+      "variant"
+    ],
+    "mentions": [
+      "_semantic",
+      "allow-clear",
+      "async",
+      "auto-size",
+      "autosize-textarea-debug",
+      "basic",
+      "component-token",
+      "form",
+      "placement",
+      "prefix",
+      "readonly",
+      "render-panel",
+      "size",
+      "status",
+      "style-class",
+      "variant"
+    ],
+    "radio": [
+      "_semantic",
+      "basic",
+      "disabled",
+      "radio-group",
+      "radiobutton",
+      "radiobutton-solid",
+      "radiogroup",
+      "radiogroup-block",
+      "radiogroup-more",
+      "radiogroup-options",
+      "radiogroup-with-name",
+      "size"
+    ],
+    "rate": [
+      "basic",
+      "character",
+      "character-function",
+      "clear",
+      "component-token",
+      "disabled",
+      "half",
+      "size",
+      "text"
+    ],
+    "select": [
+      "_semantic",
+      "automatic-tokenization",
+      "basic",
+      "big-data",
+      "coordinate",
+      "custom-dropdown-menu",
+      "custom-label-render",
+      "custom-tag-render",
+      "hide-selected",
+      "label-in-value",
+      "maxCount",
+      "multiple",
+      "optgroup",
+      "option-label-center",
+      "option-render",
+      "placement",
+      "render-panel",
+      "responsive",
+      "search",
+      "search-box",
+      "search-filter-option",
+      "search-sorts",
+      "search-users",
+      "size",
+      "status",
+      "style-class",
+      "suffix",
+      "tags",
+      "variant"
+    ],
+    "slider": [
+      "_semantic",
+      "basic",
+      "component-token",
+      "draggableTrack",
+      "editable",
+      "event",
+      "icon-slider",
+      "input-number",
+      "mark",
+      "multiple",
+      "reverse",
+      "show-tooltip",
+      "style-class",
+      "tip-formatter",
+      "vertical"
+    ],
+    "switch": [
+      "_semantic",
+      "basic",
+      "component-token",
+      "disabled",
+      "loading",
+      "size",
+      "style-class",
+      "text"
+    ],
+    "time-picker": [
+      "_semantic",
+      "12hours",
+      "addon",
+      "basic",
+      "change-on-scroll",
+      "colored-popup",
+      "disabled",
+      "hide-column",
+      "interval-options",
+      "need-confirm",
+      "range-picker",
+      "render-panel",
+      "size",
+      "status",
+      "style-class",
+      "suffix",
+      "value",
+      "value-format",
+      "variant"
+    ],
+    "transfer": [
+      "_semantic",
+      "actions",
+      "advanced",
+      "basic",
+      "custom-item",
+      "custom-select-all-labels",
+      "large-data",
+      "oneWay",
+      "search",
+      "status",
+      "style-class",
+      "table-transfer",
+      "tree-transfer"
+    ],
+    "tree-select": [
+      "_semantic",
+      "async",
+      "basic",
+      "checkable",
+      "maxCount",
+      "maxCountNoEffect",
+      "multiple",
+      "placement",
+      "status",
+      "style-class",
+      "suffix",
+      "treeData",
+      "treeLine",
+      "variant"
+    ],
+    "upload": [
+      "_semantic",
+      "avatar",
+      "basic",
+      "component-token",
+      "crop-image",
+      "customize-progress-bar",
+      "debug-disabled",
+      "defaultFileList",
+      "directory",
+      "drag",
+      "drag-sorting",
+      "file-type",
+      "fileList",
+      "max-count",
+      "paste",
+      "picture-card",
+      "picture-circle",
+      "picture-style",
+      "preview-file",
+      "style-class",
+      "transform-file",
+      "upload-custom-action-icon",
+      "upload-manually",
+      "upload-png-only",
+      "upload-with-aliyun-oss"
+    ],
+    "avatar": [
+      "badge",
+      "basic",
+      "dynamic",
+      "fallback",
+      "group",
+      "responsive",
+      "type"
+    ],
+    "badge": [
+      "_semantic",
+      "_semantic_ribbon",
+      "basic",
+      "change",
+      "colorful",
+      "dot",
+      "link",
+      "no-wrapper",
+      "offset",
+      "overflow",
+      "ribbon",
+      "size",
+      "status",
+      "style-class",
+      "title"
+    ],
+    "calendar": [
+      "_semantic",
+      "basic",
+      "card",
+      "customize-header",
+      "lunar",
+      "notice-calendar",
+      "select",
+      "style-class",
+      "week"
+    ],
+    "card": [
+      "_semantic",
+      "basic",
+      "border-less",
+      "component-token",
+      "flexible-content",
+      "grid-card",
+      "in-column",
+      "inner",
+      "loading",
+      "meta",
+      "no-body-debug",
+      "simple",
+      "style-class",
+      "tabs"
+    ],
+    "carousel": [
+      "arrows",
+      "autoplay",
+      "basic",
+      "dot-duration",
+      "fade",
+      "placement"
+    ],
+    "collapse": [
+      "_semantic",
+      "accordion",
+      "basic",
+      "borderless",
+      "collapsible",
+      "custom",
+      "extra",
+      "ghost",
+      "mix",
+      "noarrow",
+      "sfc",
+      "size",
+      "style-class"
+    ],
+    "descriptions": [
+      "_semantic",
+      "basic",
+      "block",
+      "border",
+      "responsive",
+      "sfc",
+      "size",
+      "style-class",
+      "vertical",
+      "vertical-border"
+    ],
+    "empty": [
+      "_semantic",
+      "basic",
+      "config-provider",
+      "customize",
+      "description",
+      "simple",
+      "style-class"
+    ],
+    "image": [
+      "_semantic",
+      "basic",
+      "controlled-preview",
+      "fallback",
+      "imageRender",
+      "mask",
+      "nested",
+      "placeholder",
+      "preview-group",
+      "preview-group-visible",
+      "previewSrc",
+      "style-class",
+      "toolbarRender"
+    ],
+    "popover": [
+      "_semantic",
+      "arrow",
+      "basic",
+      "control",
+      "hover-with-click",
+      "placement",
+      "render-panel",
+      "shift",
+      "style-class",
+      "trigger-type"
+    ],
+    "qr-code": [
+      "_semantic",
+      "base",
+      "customColor",
+      "customSize",
+      "customStatusRender",
+      "download",
+      "errorLevel",
+      "icon",
+      "Popover",
+      "status",
+      "type"
+    ],
+    "segmented": [
+      "_semantic",
+      "basic",
+      "block",
+      "custom",
+      "disabled",
+      "dynamic",
+      "icon-only",
+      "shape",
+      "size",
+      "style-class",
+      "vertical",
+      "with-icon",
+      "with-name"
+    ],
+    "statistic": [
+      "_semantic",
+      "basic",
+      "card",
+      "style-class",
+      "timer",
+      "unit"
+    ],
+    "table": [
+      "_semantic",
+      "ajax",
+      "basic",
+      "bordered",
+      "bug-test",
+      "cell-slot",
+      "colspan-rowspan",
+      "custom-empty",
+      "custom-filter-panel",
+      "drag-sorting",
+      "drag-sorting-handler",
+      "dynamic-settings",
+      "edit-cell",
+      "edit-row",
+      "ellipsis",
+      "ellipsis-custom-tooltip",
+      "expand",
+      "expand-sticky",
+      "filter-in-tree",
+      "filter-search",
+      "fixed-columns",
+      "fixed-columns-header",
+      "fixed-gapped-columns",
+      "fixed-header",
+      "grouping-columns",
+      "head",
+      "hidden-columns",
+      "measure-row-render",
+      "multiple-sorter",
+      "narrow",
+      "nested-table",
+      "order-column",
+      "pagination",
+      "reset-filter",
+      "resizable-column",
+      "responsive",
+      "row-selection",
+      "row-selection-and-operation",
+      "row-selection-custom",
+      "size",
+      "sticky",
+      "style-class",
+      "summary",
+      "tree-data",
+      "tree-table-ellipsis",
+      "tree-table-preserveSelectedRowKeys",
+      "virtual-list"
+    ],
+    "tag": [
+      "_semantic",
+      "basic",
+      "borderless",
+      "checkable",
+      "colorful",
+      "control",
+      "customize",
+      "disabled",
+      "icon",
+      "status",
+      "style-class"
+    ],
+    "timeline": [
+      "_semantic",
+      "alternate",
+      "basic",
+      "component-token",
+      "custom",
+      "end",
+      "horizontal",
+      "pending",
+      "semantic",
+      "sfc",
+      "style-class",
+      "title",
+      "title-span",
+      "variant"
+    ],
+    "tooltip": [
+      "_semantic",
+      "arrow",
+      "auto-adjust-overflow",
+      "basic",
+      "colorful",
+      "debug",
+      "destroy-on-close",
+      "disabled",
+      "disabled-children",
+      "placement",
+      "render-panel",
+      "shift",
+      "smooth-transition",
+      "style-class",
+      "wrap-custom-component"
+    ],
+    "tour": [
+      "_semantic",
+      "actions-render",
+      "basic",
+      "gap",
+      "indicator",
+      "mask",
+      "non-modal",
+      "placement",
+      "style-class"
+    ],
+    "tree": [
+      "_semantic",
+      "basic",
+      "basic-controlled",
+      "big-data",
+      "block-node",
+      "customized-icon",
+      "directory",
+      "draggable",
+      "dynamic",
+      "line",
+      "multiple-line",
+      "search",
+      "style-class",
+      "switcher-icon",
+      "virtual-scroll"
+    ],
+    "alert": [
+      "_semantic",
+      "action",
+      "banner",
+      "basic",
+      "closable",
+      "component-token",
+      "custom-icon",
+      "description",
+      "icon",
+      "loop-banner",
+      "smooth-closed",
+      "style",
+      "style-class"
+    ],
+    "drawer": [
+      "_semantic",
+      "basic-right",
+      "closable-placement",
+      "config-provider",
+      "drawer-bottom-actions",
+      "extra",
+      "form-in-drawer",
+      "hooks",
+      "loading",
+      "mask",
+      "multi-level-drawer",
+      "no-mask",
+      "open",
+      "placement",
+      "render-in-current",
+      "render-panel",
+      "resizable",
+      "size",
+      "style-class",
+      "user-profile"
+    ],
+    "message": [
+      "_semantic",
+      "custom-style",
+      "duration",
+      "hooks",
+      "info",
+      "loading",
+      "other",
+      "render-panel",
+      "style-class",
+      "thenable",
+      "update"
+    ],
+    "modal": [
+      "_semantic",
+      "async",
+      "basic",
+      "confirm",
+      "confirm-router",
+      "footer-render",
+      "hooks",
+      "loading",
+      "locale",
+      "manual",
+      "mask",
+      "modal-render",
+      "nested",
+      "open",
+      "position",
+      "render-panel",
+      "static-info",
+      "style-class",
+      "width"
+    ],
+    "notification": [
+      "_semantic",
+      "basic",
+      "custom-icon",
+      "custom-style",
+      "duration",
+      "hooks",
+      "placement",
+      "progress-color",
+      "render-panel",
+      "show-with-progress",
+      "stack",
+      "style-class",
+      "update",
+      "with-btn",
+      "with-icon"
+    ],
+    "popconfirm": [
+      "_semantic",
+      "async",
+      "basic",
+      "dynamic-trigger",
+      "icon",
+      "locale",
+      "placement",
+      "promise",
+      "render-panel",
+      "shift",
+      "style-class"
+    ],
+    "progress": [
+      "_semantic",
+      "circle",
+      "circle-micro",
+      "circle-mini",
+      "circle-steps",
+      "dashboard",
+      "dynamic",
+      "format",
+      "gradient-line",
+      "info-position",
+      "line",
+      "line-mini",
+      "linecap",
+      "segment",
+      "size",
+      "steps",
+      "style-class"
+    ],
+    "skeleton": [
+      "_semantic",
+      "_semantic_element",
+      "active",
+      "basic",
+      "children",
+      "complex",
+      "componentToken",
+      "element",
+      "style-class"
+    ],
+    "spin": [
+      "_semantic",
+      "basic",
+      "custom-indicator",
+      "delay-and-debounce",
+      "full",
+      "fullscreen",
+      "nested",
+      "percent",
+      "size",
+      "style-class",
+      "tip"
+    ],
+    "watermark": [
+      "basic",
+      "custom",
+      "image",
+      "multi-line",
+      "portal"
+    ],
+    "affix": [
+      "basic",
+      "on-change",
+      "target"
+    ],
+    "app": [
+      "basic",
+      "config",
+      "myPage",
+      "myPage2"
+    ],
+    "border-beam": [
+      "basic",
+      "component-token",
+      "customized-color",
+      "non-uniform-radius"
+    ],
+    "config-provider": [
+      "direction",
+      "holder-render",
+      "locale",
+      "prefix-cls",
+      "size",
+      "theme",
+      "use-config",
+      "use-config-display",
+      "wave"
+    ]
+  }
+}

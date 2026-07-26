@@ -22,9 +22,8 @@ Used when the text needs to be converted into a QR Code.
 <demo src="./demo/customSize.tsx">Custom Size</demo>
 <demo src="./demo/customColor.tsx">Custom Color</demo>
 <demo src="./demo/download.tsx">Download QRCode</demo>
-<demo src="./demo/errorlevel.tsx">Error Level</demo>
+<demo src="./demo/errorLevel.tsx">Error Level</demo>
 <demo src="./demo/Popover.tsx">Advanced Usage</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 
 ## API
 

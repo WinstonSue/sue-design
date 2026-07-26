@@ -16,7 +16,6 @@ To display a notification message at any of the four corners of the viewport. Ty
 
 ## Examples
 
-
 <demo src="./demo/hooks.tsx">Hooks usage (recommended)</demo>
 <demo src="./demo/duration.tsx">Duration after which the notification box is closed</demo>
 <demo src="./demo/with-icon.tsx">Notification with icon</demo>
@@ -28,7 +27,6 @@ To display a notification message at any of the four corners of the viewport. Ty
 <demo src="./demo/show-with-progress.tsx" version="5.18.0">Show with progress</demo>
 <demo src="./demo/basic.tsx">Static Method (deprecated)</demo>
 <demo src="./demo/progress-color.tsx">Customize progress bar color</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic styles</demo>
 
@@ -128,7 +126,6 @@ notification.config({
 | maxCount | Max Notification show, drop oldest if exceed limit | number | - | 4.17.0 |
 
 ## Semantic DOM
-
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

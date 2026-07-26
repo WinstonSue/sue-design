@@ -12,7 +12,6 @@ description: Collect user's choices.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/disabled.tsx">Disabled</demo>
 <demo src="./demo/controller.tsx">Controlled Checkbox</demo>
@@ -20,10 +19,6 @@ description: Collect user's choices.
 <demo src="./demo/check-all.tsx">Check all</demo>
 <demo src="./demo/layout.tsx">Use with Grid</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/debug-line.tsx" debug>Same line</demo>
-<demo src="./demo/debug-disable-popover.tsx" debug>Disabled to show Tooltip</demo>
-<demo src="./demo/debug-group-width.tsx" debug>Group same width</demo>
-<demo src="./demo/custom-line-width.tsx" debug>customize lineWidth</demo>
 
 ## API
 

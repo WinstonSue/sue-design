@@ -18,25 +18,17 @@ More layouts with navigation: [Layout](/components/layout).
 
 ## Examples
 
-
 <demo src="./demo/horizontal.tsx">Top Navigation</demo>
 <demo src="./demo/horizontal-dark.tsx" debug>Top Navigation (dark)</demo>
 <demo src="./demo/inline.tsx">Inline menu</demo>
 <demo src="./demo/inline-collapsed.tsx">Collapsed inline menu</demo>
-<demo src="./demo/tooltip.tsx">Menu tooltip</demo>
 <demo src="./demo/sider-current.tsx">Open current submenu only</demo>
 <demo src="./demo/vertical.tsx">Vertical menu</demo>
 <demo src="./demo/theme.tsx">Menu Themes</demo>
 <demo src="./demo/submenu-theme.tsx">Sub-menu theme</demo>
 <demo src="./demo/switch-mode.tsx">Switch the menu type</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/style-debug.tsx" debug>Style debug</demo>
-<demo src="./demo/menu-v4.tsx" debug>Menu v4</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
-<demo src="./demo/extra-style.tsx" debug>Extra Style debug</demo>
-<demo src="./demo/extra-collapsed-debug.tsx" debug>Extra collapsed debug</demo>
 <demo src="./demo/custom-popup-render.tsx">Custom Submenu Render</demo>
-<demo src="./demo/collapsed-icon-debug.tsx" debug>Collapsed menu icon alignment</demo>
 
 ## API
 
@@ -91,7 +83,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | title    | Set display title for collapsed item | string    | -       |         |
 
 #### SubMenuType
-
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |

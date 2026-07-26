@@ -15,7 +15,6 @@ description: 向下弹出的列表。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/extra.tsx" version="5.21.0">额外节点</demo>
 <demo src="./demo/placement.tsx">弹出位置</demo>
@@ -27,16 +26,12 @@ description: 向下弹出的列表。
 <demo src="./demo/dropdown-button.tsx">带下拉框的按钮</demo>
 <demo src="./demo/custom-dropdown.tsx">扩展菜单</demo>
 <demo src="./demo/sub-menu.tsx">多级菜单</demo>
-<demo src="./demo/sub-menu-debug.tsx" debug>多级菜单</demo>
 <demo src="./demo/overlay-open.tsx">菜单隐藏方式</demo>
 <demo src="./demo/context-menu.tsx">右键菜单</demo>
 <demo src="./demo/loading.tsx">加载中状态</demo>
 <demo src="./demo/selectable.tsx">菜单可选选择</demo>
-<demo src="./demo/selection.tsx">划词操作</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/menu-full.tsx" debug>Menu 完整样式</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/icon-debug.tsx" debug>Icon debug</demo>
 
 ## API
 

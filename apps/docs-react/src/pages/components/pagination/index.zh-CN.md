@@ -13,7 +13,6 @@ description: 分页器用于分隔长列表，每次只加载一个页面。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/align.tsx" version="5.19.0">方向</demo>
 <demo src="./demo/more.tsx">更多</demo>
@@ -26,8 +25,6 @@ description: 分页器用于分隔长列表，每次只加载一个页面。
 <demo src="./demo/all.tsx">全部展示</demo>
 <demo src="./demo/itemRender.tsx">上一步和下一步</demo>
 <demo src="./demo/wireframe.tsx" debug>线框风格</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
-<demo src="./demo/variant-debug.tsx" debug>变体 Debug</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 
 ## API

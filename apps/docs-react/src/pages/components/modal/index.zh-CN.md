@@ -14,10 +14,8 @@ description: 展示一个对话框，提供标题、内容区、操作区。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/async.tsx">异步关闭</demo>
-<demo src="./demo/footer.tsx">自定义页脚</demo>
 <demo src="./demo/mask.tsx">遮罩</demo>
 <demo src="./demo/loading.tsx" version="5.18.0">加载中</demo>
 <demo src="./demo/footer-render.tsx" version="5.9.0">自定义页脚渲染函数</demo>
@@ -25,8 +23,6 @@ description: 展示一个对话框，提供标题、内容区、操作区。
 <demo src="./demo/locale.tsx">国际化</demo>
 <demo src="./demo/manual.tsx">手动更新和移除</demo>
 <demo src="./demo/position.tsx">自定义位置</demo>
-<demo src="./demo/dark.tsx" debug>调试使用</demo>
-<demo src="./demo/button-props.tsx">自定义页脚按钮属性</demo>
 <demo src="./demo/modal-render.tsx">自定义渲染对话框</demo>
 <demo src="./demo/width.tsx">自定义模态的宽度</demo>
 <demo src="./demo/static-info.tsx">静态方法</demo>
@@ -35,9 +31,6 @@ description: 展示一个对话框，提供标题、内容区、操作区。
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/nested.tsx" debug>嵌套弹框</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/custom-mouse-position.tsx" debug>控制弹框动画原点</demo>
-<demo src="./demo/wireframe.tsx" debug>线框风格</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

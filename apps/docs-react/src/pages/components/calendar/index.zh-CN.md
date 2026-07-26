@@ -12,17 +12,14 @@ description: 按照日历形式展示数据的容器。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx" clientOnly>基本</demo>
 <demo src="./demo/notice-calendar.tsx" clientOnly>通知事项日历</demo>
-<demo src="./demo/event-range.tsx" clientOnly>跨日期事件</demo>
 <demo src="./demo/card.tsx" clientOnly>卡片模式</demo>
 <demo src="./demo/select.tsx" clientOnly>选择功能</demo>
 <demo src="./demo/lunar.tsx" clientOnly>农历日历</demo>
 <demo src="./demo/week.tsx" clientOnly version="5.23.0">周数</demo>
 <demo src="./demo/customize-header.tsx" clientOnly>自定义头部</demo>
 <demo src="./demo/style-class.tsx" clientOnly version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

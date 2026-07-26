@@ -14,7 +14,6 @@ description: 显示当前页面在系统层级结构中的位置，并能向上�
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/withIcon.tsx">带有图标的</demo>
 <demo src="./demo/withParams.tsx">带有参数的</demo>
@@ -23,7 +22,6 @@ description: 显示当前页面在系统层级结构中的位置，并能向上�
 <demo src="./demo/separator-component.tsx">独立的分隔符</demo>
 <demo src="./demo/debug-routes.tsx">Debug Routes</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

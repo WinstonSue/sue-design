@@ -17,19 +17,15 @@ For displaying anchor hyperlinks on page and jumping between them.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx" iframe="200">Basic</demo>
 <demo src="./demo/horizontal.tsx" iframe="200">Horizontal Anchor</demo>
 <demo src="./demo/static.tsx" >Static Anchor</demo>
 <demo src="./demo/onClick.tsx">Customize the onClick event</demo>
 <demo src="./demo/customizeHighlight.tsx">Customize the anchor highlight</demo>
 <demo src="./demo/targetOffset.tsx" iframe="200">Set Anchor scroll offset</demo>
-<demo src="./demo/targetOffset-per-link.tsx" iframe="200" version="6.4.0" debug>Set scroll offset per link</demo>
 <demo src="./demo/onChange.tsx">Listening for anchor link change</demo>
 <demo src="./demo/replace.tsx" iframe="200">Replace href in history</demo>
-<demo src="./demo/legacy-anchor.tsx" debug>Deprecated JSX demo</demo>
 <demo src="./demo/style-class.tsx" iframe="200" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" iframe="800" debug>Component Token</demo>
 
 ## API
 

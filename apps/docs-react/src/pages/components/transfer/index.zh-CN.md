@@ -19,7 +19,6 @@ description: 双栏穿梭选择框。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
 <demo src="./demo/oneWay.tsx">单向样式</demo>
 <demo src="./demo/search.tsx">带搜索框</demo>
@@ -32,7 +31,6 @@ description: 双栏穿梭选择框。
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/custom-select-all-labels.tsx" debug>自定义全选文字</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

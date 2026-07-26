@@ -35,16 +35,11 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 
 ## Examples
 
-
 <demo src="./demo/locale.tsx">Locale</demo>
 <demo src="./demo/direction.tsx">Direction</demo>
 <demo src="./demo/size.tsx">Component size</demo>
 <demo src="./demo/theme.tsx">Theme</demo>
 <demo src="./demo/wave.tsx">Custom Wave</demo>
-<demo src="./demo/holderRender.tsx">Static function</demo>
-<demo src="./demo/prefixCls.tsx" debug>prefixCls</demo>
-<demo src="./demo/useConfig.tsx" debug>useConfig</demo>
-<demo src="./demo/warning.tsx" debug>warning</demo>
 
 ## API
 

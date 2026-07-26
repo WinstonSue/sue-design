@@ -13,15 +13,12 @@ group:
 
 ## 代码演示 {#examples}
 
-
-<demo src="./demo/base.tsx">基本使用</demo>
 <demo src="./demo/size.tsx">触发器尺寸大小</demo>
 <demo src="./demo/controlled.tsx">受控模式</demo>
 <demo src="./demo/line-gradient.tsx" version="5.20.0">渐变色</demo>
 <demo src="./demo/text-render.tsx">渲染触发器文本</demo>
 <demo src="./demo/disabled.tsx">禁用</demo>
 <demo src="./demo/disabled-alpha.tsx">禁用透明度</demo>
-<demo src="./demo/allowClear.tsx">清除颜色</demo>
 <demo src="./demo/trigger.tsx">自定义触发器</demo>
 <demo src="./demo/trigger-event.tsx">自定义触发事件</demo>
 <demo src="./demo/format.tsx">颜色编码</demo>
@@ -36,7 +33,6 @@ group:
 通用属性参考：[通用属性](/docs/react/common-props)
 
 > 自 `antd@5.5.0` 版本开始提供该组件。
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -92,7 +88,6 @@ type PresetColorType = {
 ```
 
 ### Color
-
 
 | 参数 | 说明 | 类型 | 版本 |
 | :-- | :-- | :-- | :-- |

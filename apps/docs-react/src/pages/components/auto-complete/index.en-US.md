@@ -19,7 +19,6 @@ The differences with Select are:
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/options.tsx">Customized</demo>
 <demo src="./demo/custom.tsx">Customize Input Component</demo>
@@ -31,9 +30,6 @@ The differences with Select are:
 <demo src="./demo/allowClear.tsx">Customize clear button</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/disabled-custom-debug.tsx" debug>Disabled custom input debug</demo>
-<demo src="./demo/filled-custom-debug.tsx" debug>Filled custom input debug</demo>
-<demo src="./demo/form-debug.tsx" debug>Debug in Form</demo>
-<demo src="./demo/AutoComplete-and-Select.tsx" debug>AutoComplete and Select</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API

@@ -12,14 +12,10 @@ description: Through mouse or keyboard input content, it is the most basic form 
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic usage</demo>
 <demo src="./demo/size.tsx">Three sizes of Input</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">Variants</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled Debug</demo>
-<demo src="./demo/addon.tsx" debug>Pre / Post tab</demo>
 <demo src="./demo/compact-style.tsx">Compact Style</demo>
-<demo src="./demo/group.tsx" debug>Input Group</demo>
 <demo src="./demo/search-input.tsx">Search box</demo>
 <demo src="./demo/search-input-loading.tsx">Search box with loading</demo>
 <demo src="./demo/textarea.tsx">TextArea</demo>
@@ -34,11 +30,6 @@ description: Through mouse or keyboard input content, it is the most basic form 
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/focus.tsx">Focus</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/borderless-debug.tsx" debug>Style Debug</demo>
-<demo src="./demo/align.tsx" debug>Text Align</demo>
-<demo src="./demo/textarea-resize.tsx" debug>TextArea</demo>
-<demo src="./demo/debug-addon.tsx" debug>debug Pre / Post tab</demo>
-<demo src="./demo/component-token.tsx" debug>debug token</demo>
 
 ## API
 
@@ -169,23 +160,13 @@ Added in `5.16.0`.
 
 ### Input {#semantic-input}
 
-<demo src="./demo/_semantic_input.tsx" simplify="true"></demo>
-
 ### Input.TextArea {#semantic-textarea}
-
-<demo src="./demo/_semantic_textarea.tsx" simplify="true"></demo>
 
 ### Input.Search {#semantic-search}
 
-<demo src="./demo/_semantic_search.tsx" simplify="true"></demo>
-
 ### Input.Password {#semantic-password}
 
-<demo src="./demo/_semantic_password.tsx" simplify="true"></demo>
-
 ### Input.OTP {#semantic-otp}
-
-<demo src="./demo/_semantic_otp.tsx" simplify="true"></demo>
 
 ## Design Token
 

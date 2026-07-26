@@ -13,7 +13,6 @@ description: 高性能表单控件，自带数据域管理。包含数据录入�
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本使用</demo>
 <demo src="./demo/control-hooks.tsx">表单方法调用</demo>
 <demo src="./demo/layout.tsx">表单布局</demo>
@@ -30,7 +29,6 @@ description: 高性能表单控件，自带数据域管理。包含数据录入�
 <demo src="./demo/form-item-path.tsx">字段路径前缀</demo>
 <demo src="./demo/dynamic-form-item.tsx">动态增减表单项</demo>
 <demo src="./demo/dynamic-form-items.tsx">动态增减嵌套字段</demo>
-<demo src="./demo/dynamic-form-items-drag-sorting.tsx">拖拽排序</demo>
 <demo src="./demo/dynamic-form-items-no-style.tsx" debug>动态增减嵌套纯字段</demo>
 <demo src="./demo/dynamic-form-items-complex.tsx">复杂的动态增减表单项</demo>
 <demo src="./demo/nest-messages.tsx">嵌套结构与校验信息</demo>

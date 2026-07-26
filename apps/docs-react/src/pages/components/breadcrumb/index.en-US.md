@@ -13,7 +13,6 @@ description: Display the current location within a hierarchy. And allow going ba
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/withIcon.tsx">With an Icon</demo>
 <demo src="./demo/withParams.tsx">With Params</demo>
@@ -22,7 +21,6 @@ description: Display the current location within a hierarchy. And allow going ba
 <demo src="./demo/separator-component.tsx">Configuring the Separator Independently</demo>
 <demo src="./demo/debug-routes.tsx">Debug Routes</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

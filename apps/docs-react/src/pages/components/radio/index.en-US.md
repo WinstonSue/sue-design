@@ -46,12 +46,6 @@ return (
 <demo src="./demo/radiogroup-with-name.tsx">Radio.Group with name</demo>
 <demo src="./demo/size.tsx">Size</demo>
 <demo src="./demo/radiobutton-solid.tsx">Solid radio button</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/badge.tsx" debug>Badge style</demo>
-<demo src="./demo/debug-group-width.tsx" debug>Group same width</demo>
-<demo src="./demo/wireframe.tsx" debug>Wireframe</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
-<demo src="./demo/debug-upload.tsx" debug>Upload Debug</demo>
 <!-- prettier-ignore-end -->
 
 ## API

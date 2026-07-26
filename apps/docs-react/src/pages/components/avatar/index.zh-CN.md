@@ -14,16 +14,13 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/type.tsx">类型</demo>
 <demo src="./demo/dynamic.tsx">自动调整字符大小</demo>
 <demo src="./demo/badge.tsx">带徽标的头像</demo>
 <demo src="./demo/group.tsx">Avatar.Group</demo>
-<demo src="./demo/toggle-debug.tsx" debug>隐藏情况下计算字符对齐</demo>
 <demo src="./demo/responsive.tsx">响应式尺寸</demo>
 <demo src="./demo/fallback.tsx" debug>图片不存在时</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

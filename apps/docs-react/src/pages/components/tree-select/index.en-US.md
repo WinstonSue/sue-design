@@ -11,7 +11,6 @@ description: Tree selection control.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/multiple.tsx">Multiple Selection</demo>
 <demo src="./demo/treeData.tsx">Generate from tree data</demo>
@@ -24,8 +23,6 @@ description: Tree selection control.
 <demo src="./demo/maxCount.tsx" version="5.23.0">Max Count</demo>
 <demo src="./demo/suffix.tsx" version="5.22.0">Prefix and Suffix</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

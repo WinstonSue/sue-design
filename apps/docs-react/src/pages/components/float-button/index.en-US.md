@@ -12,7 +12,6 @@ description: A button that floats at the top of the page.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx" iframe="360">Basic</demo>
 <demo src="./demo/type.tsx" iframe="360">Type</demo>
 <demo src="./demo/shape.tsx" iframe="360">Shape</demo>
@@ -22,12 +21,9 @@ description: A button that floats at the top of the page.
 <demo src="./demo/group-menu.tsx" iframe="360">Menu mode</demo>
 <demo src="./demo/controlled.tsx" iframe="360">Controlled mode</demo>
 <demo src="./demo/placement.tsx" iframe="380" version="5.21.0">placement</demo>
-<demo src="./demo/draggable.tsx" iframe="380">draggable</demo>
 <demo src="./demo/back-top.tsx" iframe="360">BackTop</demo>
 <demo src="./demo/badge.tsx" iframe="360">badge</demo>
-<demo src="./demo/badge-debug.tsx" iframe="360" debug>debug dot</demo>
 <demo src="./demo/style-class.tsx" iframe="360" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API
 

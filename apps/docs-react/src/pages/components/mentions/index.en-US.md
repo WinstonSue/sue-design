@@ -11,7 +11,6 @@ When you need to mention someone or something.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/size.tsx" version="6.0.0">Size</demo>
 <demo src="./demo/variant.tsx">Variants</demo>
@@ -20,8 +19,6 @@ When you need to mention someone or something.
 <demo src="./demo/prefix.tsx">Customize Trigger Token</demo>
 <demo src="./demo/readonly.tsx">disabled or readOnly</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
-<demo src="./demo/allowClear.tsx">With clear icon</demo>
-<demo src="./demo/autoSize.tsx">autoSize</demo>
 <demo src="./demo/autosize-textarea-debug.tsx" debug>debug autoSize</demo>
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
@@ -70,7 +67,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | focus() | Get focus    |
 
 ### Option
-
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |

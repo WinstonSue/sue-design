@@ -12,13 +12,11 @@ description: Add specific text or patterns to the page.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/multi-line.tsx">Multi-line watermark</demo>
 <demo src="./demo/image.tsx">Image watermark</demo>
 <demo src="./demo/custom.tsx">Custom configuration</demo>
 <demo src="./demo/portal.tsx">Modal or Drawer</demo>
-<demo src="./demo/debug.tsx" debug>Table fixed columns</demo>
 
 ## API
 
@@ -44,14 +42,12 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### WatermarkText
 
-
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | font | Custom line text style | [Font](#font) | - | 6.5.0 |
 | text | Line text | string | - | 6.5.0 |
 
 ### Font
-
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |

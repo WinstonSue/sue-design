@@ -13,14 +13,11 @@ description: 垂直展示的时间流信息。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
 <demo src="./demo/variant.tsx">变体样式</demo>
 <demo src="./demo/pending.tsx">等待及排序</demo>
-<demo src="./demo/pending-legacy.tsx" debug>最后一个及排序</demo>
 <demo src="./demo/alternate.tsx">交替展现</demo>
 <demo src="./demo/horizontal.tsx">水平布局</demo>
-<demo src="./demo/horizontal-debug.tsx" debug>水平布局</demo>
 <demo src="./demo/custom.tsx">自定义时间轴点</demo>
 <demo src="./demo/end.tsx">另一侧时间轴点</demo>
 <demo src="./demo/title.tsx">标题</demo>
@@ -72,8 +69,6 @@ description: 垂直展示的时间流信息。
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Timeline Items
-
-<demo src="./demo/_semantic_items.tsx" simplify="true"></demo>
 
 ## 主题变量（Design Token）{#design-token}
 

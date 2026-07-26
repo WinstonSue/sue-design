@@ -18,19 +18,15 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx" iframe="200">基本</demo>
 <demo src="./demo/horizontal.tsx" iframe="200">横向 Anchor</demo>
 <demo src="./demo/static.tsx">静态位置</demo>
 <demo src="./demo/onClick.tsx">自定义 onClick 事件</demo>
 <demo src="./demo/customizeHighlight.tsx">自定义锚点高亮</demo>
 <demo src="./demo/targetOffset.tsx" iframe="200">设置锚点滚动偏移量</demo>
-<demo src="./demo/targetOffset-per-link.tsx" iframe="200" version="6.4.0" debug>每个链接单独的滚动偏移量</demo>
 <demo src="./demo/onChange.tsx">监听锚点链接改变</demo>
 <demo src="./demo/replace.tsx" iframe="200">替换历史中的 href</demo>
-<demo src="./demo/legacy-anchor.tsx" debug>废弃的 JSX 示例</demo>
 <demo src="./demo/style-class.tsx" iframe="200" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" iframe="800" debug>组件 Token</demo>
 
 ## API
 

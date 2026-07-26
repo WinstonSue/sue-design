@@ -29,30 +29,21 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">语法糖</demo>
 <demo src="./demo/color-variant.tsx" version="5.21.0">颜色与变体</demo>
-<demo src="./demo/debug-color-variant" debug>调试颜色与变体</demo>
 <demo src="./demo/icon.tsx">按钮图标</demo>
 <demo src="./demo/icon-placement.tsx" version="5.17.0">按钮图标位置</demo>
-<demo src="./demo/debug-icon.tsx" debug>调试图标按钮</demo>
-<demo src="./demo/debug-block.tsx" debug>调试按钮block属性</demo>
 <demo src="./demo/size.tsx">按钮尺寸</demo>
 <demo src="./demo/disabled.tsx">不可用状态</demo>
 <demo src="./demo/loading.tsx">加载中状态</demo>
-<demo src="./demo/loading-button.tsx">ButtonLoading / Button.Loading</demo>
 <demo src="./demo/confirm.tsx">ButtonGroup.Confirm</demo>
 <demo src="./demo/multiple.tsx">多个按钮组合</demo>
 <demo src="./demo/ghost.tsx">幽灵按钮</demo>
 <demo src="./demo/danger.tsx">危险按钮</demo>
 <demo src="./demo/block.tsx">Block 按钮</demo>
-<demo src="./demo/legacy-group.tsx" debug>废弃的 Block 组</demo>
-<demo src="./demo/chinese-chars-loading.tsx" debug>加载中状态 bug 还原</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/linear-gradient.tsx">渐变按钮</demo>
-<demo src="./demo/wave.tsx">自定义按钮波纹</demo>
 <demo src="./demo/chinese-space.tsx" version="5.17.0">移除两个汉字之间的空格</demo>
-<demo src="./demo/custom-disabled-bg.tsx">自定义禁用样式背景</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 
 ## API
@@ -94,7 +85,6 @@ group:
 > type PresetColors = 'blue' | 'purple' | 'cyan' | 'green' | 'magenta' | 'pink' | 'red' | 'orange' | 'yellow' | 'volcano' | 'geekblue' | 'lime' | 'gold';
 
 ## Semantic DOM
-
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

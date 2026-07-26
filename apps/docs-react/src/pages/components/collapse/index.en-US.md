@@ -12,7 +12,6 @@ description: A content area which can be collapsed and expanded.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Collapse</demo>
 <demo src="./demo/size.tsx">Size</demo>
 <demo src="./demo/accordion.tsx">Accordion</demo>
@@ -24,7 +23,6 @@ description: A content area which can be collapsed and expanded.
 <demo src="./demo/ghost.tsx">Ghost Collapse</demo>
 <demo src="./demo/collapsible.tsx">Collapsible</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 
@@ -66,7 +64,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | styles | Semantic DOM style | [`Record<header \| body, CSSProperties>`](#semantic-dom) | - | 5.21.0 |
 
 ### Collapse.Panel
-
 
 :::warning{title=Deprecated}
 When using version >= 5.6.0, we prefer to configuring the panel by `items`.

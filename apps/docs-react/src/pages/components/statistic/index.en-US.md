@@ -12,14 +12,11 @@ description: Display statistic number.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/unit.tsx">Unit</demo>
-<demo src="./demo/animated.tsx">Animated number</demo>
 <demo src="./demo/card.tsx" background="grey">In Card</demo>
 <demo src="./demo/timer.tsx" version="5.25.0">Timer</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 
@@ -45,7 +42,6 @@ Common props ref：[Common props](/docs/react/common-props)
 #### Statistic.Countdown <Badge type="error">Deprecated</Badge>
 
 <Antd component="Alert" title="When using version >= 5.25.0, Please use Statistic.Timer instead." type="warning" banner="true"></Antd>
-
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |

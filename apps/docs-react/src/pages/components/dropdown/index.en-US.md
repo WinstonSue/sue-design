@@ -11,7 +11,6 @@ When there are more than a few options to choose from, you can wrap them in a `D
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/extra.tsx" version="5.21.0">Extra node</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
@@ -23,16 +22,12 @@ When there are more than a few options to choose from, you can wrap them in a `D
 <demo src="./demo/dropdown-button.tsx">Button with dropdown menu</demo>
 <demo src="./demo/custom-dropdown.tsx">Custom dropdown</demo>
 <demo src="./demo/sub-menu.tsx">Cascading menu</demo>
-<demo src="./demo/sub-menu-debug.tsx" debug>Cascading menu</demo>
 <demo src="./demo/overlay-open.tsx">The way of hiding menu.</demo>
 <demo src="./demo/context-menu.tsx">Context Menu</demo>
 <demo src="./demo/loading.tsx">Loading</demo>
 <demo src="./demo/selectable.tsx">Selectable Menu</demo>
-<demo src="./demo/selection.tsx">Selection actions</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/menu-full.tsx" debug>Menu full styles</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/icon-debug.tsx" debug>Icon debug</demo>
 
 ## API
 

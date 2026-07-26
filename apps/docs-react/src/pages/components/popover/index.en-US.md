@@ -13,19 +13,14 @@ Comparing with `Tooltip`, besides information `Popover` card can also provide ac
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
-<demo src="./demo/triggerType.tsx">Three ways to trigger</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
 <demo src="./demo/arrow.tsx">Arrow</demo>
-<demo src="./demo/arrow-point-at-center.tsx" debug>Arrow.pointAtCenter</demo>
 <demo src="./demo/shift.tsx" iframe="300">Auto Shift</demo>
 <demo src="./demo/control.tsx">Controlling the close of the dialog</demo>
 <demo src="./demo/hover-with-click.tsx">Hover with click popover</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/wireframe.tsx" debug>Wireframe</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

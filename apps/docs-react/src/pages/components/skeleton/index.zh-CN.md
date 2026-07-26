@@ -15,13 +15,11 @@ description: 在需要等待加载内容的位置提供一个占位图形组合�
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/complex.tsx">复杂的组合</demo>
 <demo src="./demo/active.tsx">动画效果</demo>
 <demo src="./demo/element.tsx">按钮/头像/输入框/图像/自定义节点</demo>
 <demo src="./demo/children.tsx">包含子组件</demo>
-<demo src="./demo/list.tsx">列表</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/componentToken.tsx" debug>自定义组件 Token</demo>
 

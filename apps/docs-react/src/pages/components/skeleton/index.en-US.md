@@ -14,13 +14,11 @@ description: Provide a placeholder while you wait for content to load, or to vis
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/complex.tsx">Complex combination</demo>
 <demo src="./demo/active.tsx">Active Animation</demo>
 <demo src="./demo/element.tsx">Button/Avatar/Input/Image/Node</demo>
 <demo src="./demo/children.tsx">Contains sub component</demo>
-<demo src="./demo/list.tsx">List</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/componentToken.tsx" debug>Custom component token</demo>
 

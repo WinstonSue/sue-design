@@ -14,7 +14,6 @@ description: 级联选择框。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/default-value.tsx">默认值</demo>
 <demo src="./demo/custom-trigger.tsx">可以自定义显示</demo>
@@ -35,7 +34,6 @@ description: 级联选择框。
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/panel.tsx" version=">= 5.10.0">面板使用</demo>
-<demo src="./demo/ellipsis-debug.tsx" debug>菜单项省略样式调试</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 

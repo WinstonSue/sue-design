@@ -55,19 +55,15 @@ Style of a navigation should conform to its level.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Structure</demo>
 <demo src="./demo/top.tsx" compact background="grey">Header-Content-Footer</demo>
 <demo src="./demo/top-side.tsx" compact background="grey">Header-Sider</demo>
 <demo src="./demo/top-side-2.tsx" compact background="grey">Header Sider 2</demo>
 <demo src="./demo/side.tsx" iframe="360">Sider</demo>
 <demo src="./demo/custom-trigger.tsx" compact background="grey">Custom trigger</demo>
-<demo src="./demo/collapsible-overlay.tsx" compact background="grey">Collapsible overlay</demo>
 <demo src="./demo/responsive.tsx" compact background="grey">Responsive</demo>
 <demo src="./demo/fixed.tsx" iframe="360">Fixed Header</demo>
 <demo src="./demo/fixed-sider.tsx" iframe="360">Fixed Sider</demo>
-<demo src="./demo/custom-trigger-debug.tsx" compact background="grey" debug>Custom trigger debug</demo>
-<demo src="./demo/component-token.tsx" compact background="grey" debug>Component Token</demo>
 
 ## API
 
@@ -115,8 +111,6 @@ The sidebar.
 | onCollapse | The callback function, executed by clicking the trigger or activating the responsive layout | (collapsed, type) => {} | - |  |
 
 ## Semantic DOM
-
-<demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 #### breakpoint width
 

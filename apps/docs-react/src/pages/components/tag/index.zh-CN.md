@@ -13,17 +13,13 @@ description: 进行标记和分类的小标签。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/colorful.tsx">多彩标签</demo>
 <demo src="./demo/control.tsx">动态添加和删除</demo>
 <demo src="./demo/checkable.tsx">可选择标签</demo>
-<demo src="./demo/animation.tsx">添加动画</demo>
 <demo src="./demo/icon.tsx">图标按钮</demo>
 <demo src="./demo/status.tsx">预设状态的标签</demo>
 <demo src="./demo/customize.tsx" debug>自定义关闭按钮</demo>
-<demo src="./demo/draggable.tsx">可拖拽标签</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/disabled.tsx" debug>禁用标签</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 
@@ -75,8 +71,6 @@ description: 进行标记和分类的小标签。
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Tag.CheckableTagGroup {#semantic-group}
-
-<demo src="./demo/_semantic_group.tsx" simplify="true"></demo>
 
 ## 主题变量（Design Token）{#design-token}
 

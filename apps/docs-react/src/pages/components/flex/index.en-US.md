@@ -17,13 +17,11 @@ description: A flex layout container for alignment.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/align.tsx">align</demo>
 <demo src="./demo/gap.tsx">gap</demo>
 <demo src="./demo/wrap.tsx">Wrap</demo>
 <demo src="./demo/combination.tsx">combination</demo>
-<demo src="./demo/debug.tsx" debug>debug</demo>
 
 ## API
 

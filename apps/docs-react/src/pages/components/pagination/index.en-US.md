@@ -12,7 +12,6 @@ description: A long list can be divided into several pages, and only one page wi
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/align.tsx" version="5.19.0">Align</demo>
 <demo src="./demo/more.tsx">More</demo>
@@ -25,8 +24,6 @@ description: A long list can be divided into several pages, and only one page wi
 <demo src="./demo/all.tsx">Show All</demo>
 <demo src="./demo/itemRender.tsx">Prev and next</demo>
 <demo src="./demo/wireframe.tsx" debug>Wireframe</demo>
-<demo src="./demo/component-token.tsx" debug>component Token</demo>
-<demo src="./demo/variant-debug.tsx" debug>Variant Debug</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 
 ## API

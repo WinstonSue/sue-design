@@ -15,20 +15,16 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/style.tsx">四种样式</demo>
-<demo src="./demo/filled.tsx">无边框</demo>
 <demo src="./demo/closable.tsx">可关闭的警告提示</demo>
 <demo src="./demo/description.tsx">含有辅助性文字介绍</demo>
 <demo src="./demo/icon.tsx">图标</demo>
 <demo src="./demo/banner.tsx" iframe="250">顶部公告</demo>
 <demo src="./demo/loop-banner.tsx">轮播的公告</demo>
 <demo src="./demo/smooth-closed.tsx">平滑地卸载</demo>
-<demo src="./demo/error-boundary.tsx">React 错误处理</demo>
 <demo src="./demo/custom-icon.tsx" debug>自定义图标</demo>
 <demo src="./demo/action.tsx">操作</demo>
-<demo src="./demo/custom-title-alignment.tsx">自定义标题对齐</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 

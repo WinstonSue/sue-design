@@ -13,14 +13,11 @@ description: 展示统计数值。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/unit.tsx">单位</demo>
-<demo src="./demo/animated.tsx">动画效果</demo>
 <demo src="./demo/card.tsx" background="grey">在卡片中使用</demo>
 <demo src="./demo/timer.tsx" version="5.25.0">计时器</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 
@@ -46,7 +43,6 @@ description: 展示统计数值。
 #### Statistic.Countdown <Badge type="error">Deprecated</Badge>
 
 <Antd component="Alert" title="版本 >= 5.25.0 时请使用 Statistic.Timer 作为替代方案。" type="warning" banner="true"></Antd>
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |

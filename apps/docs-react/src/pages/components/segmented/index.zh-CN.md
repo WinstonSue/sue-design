@@ -15,13 +15,11 @@ description: 用于展示多个选项并允许用户选择其中单个选项。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/vertical.tsx" version="5.21.0">垂直方向</demo>
 <demo src="./demo/block.tsx">Block 分段选择器</demo>
 <demo src="./demo/shape.tsx" version="5.24.0">胶囊形状</demo>
 <demo src="./demo/disabled.tsx">不可用</demo>
-<demo src="./demo/controlled.tsx">受控模式</demo>
 <demo src="./demo/custom.tsx">自定义渲染</demo>
 <demo src="./demo/dynamic.tsx">动态数据</demo>
 <demo src="./demo/size.tsx">三种大小</demo>
@@ -29,9 +27,6 @@ description: 用于展示多个选项并允许用户选择其中单个选项。
 <demo src="./demo/icon-only.tsx">只设置图标</demo>
 <demo src="./demo/with-name.tsx" version="5.23.0">配合 name 使用</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/controlled-two.tsx" debug>受控同步模式</demo>
-<demo src="./demo/size-consistent.tsx" debug>统一高度</demo>
-<demo src="./demo/componentToken.tsx" debug>自定义组件 Token</demo>
 
 ## API
 

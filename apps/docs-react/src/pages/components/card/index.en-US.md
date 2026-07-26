@@ -11,7 +11,6 @@ A card can be used to display content related to a single subject. The content c
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic card</demo>
 <demo src="./demo/border-less.tsx" background="grey">No border</demo>
 <demo src="./demo/simple.tsx">Simple card</demo>
@@ -24,7 +23,6 @@ A card can be used to display content related to a single subject. The content c
 <demo src="./demo/meta.tsx">Support more content configuration</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/no-body-debug.tsx" debug>Cover and actions without body</demo>
-<demo src="./demo/button-alignment-debug.tsx" debug>Button alignment</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
@@ -79,8 +77,6 @@ Common props ref：[Common props](/docs/react/common-props)
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Card.Meta
-
-<demo src="./demo/_semantic_meta.tsx" simplify="true"></demo>
 
 ## Design Token
 

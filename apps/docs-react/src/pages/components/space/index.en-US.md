@@ -17,8 +17,6 @@ description: Set components spacing.
 
 ## Examples
 
-
-<demo src="./demo/base.tsx">Basic Usage</demo>
 <demo src="./demo/vertical.tsx">Vertical Space</demo>
 <demo src="./demo/size.tsx">Space Size</demo>
 <demo src="./demo/align.tsx">Align</demo>
@@ -27,12 +25,7 @@ description: Set components spacing.
 <demo src="./demo/compact.tsx">Compact Mode for form component</demo>
 <demo src="./demo/compact-buttons.tsx">Button Compact Mode</demo>
 <demo src="./demo/compact-button-vertical.tsx">Vertical Compact Mode</demo>
-<demo src="./demo/compact-debug.tsx" debug>Input addon debug</demo>
-<demo src="./demo/compact-nested.tsx" debug>Nested Space Compact</demo>
-<demo src="./demo/debug.tsx" debug>Diverse Child</demo>
-<demo src="./demo/gap-in-line.tsx" debug>Flex gap style</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" debug>Customize Addon with theme</demo>
 
 ## API
 

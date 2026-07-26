@@ -11,7 +11,6 @@ Used to input a value within a specified range.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/input-number.tsx">Slider with InputNumber</demo>
 <demo src="./demo/icon-slider.tsx">Slider with icon</demo>
@@ -24,7 +23,6 @@ Used to input a value within a specified range.
 <demo src="./demo/draggableTrack.tsx">Draggable track</demo>
 <demo src="./demo/multiple.tsx">Multiple handles</demo>
 <demo src="./demo/editable.tsx" version="5.20.0">Dynamic edit nodes</demo>
-<demo src="./demo/disabled-handle.tsx">Disabled per handle</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 

@@ -12,7 +12,6 @@ description: 通过鼠标或键盘，输入范围内的数值。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/size.tsx">三种大小</demo>
 <demo src="./demo/addon.tsx" debug>前置/后置标签</demo>
@@ -23,17 +22,12 @@ description: 通过鼠标或键盘，输入范围内的数值。
 <demo src="./demo/change-on-wheel.tsx" version="5.14.0">鼠标滚轮</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">形态变体</demo>
 <demo src="./demo/spinner.tsx" version="6.0.0">拨轮</demo>
-<demo src="./demo/disabled-hover-debug.tsx" debug>禁用步进按钮 hover</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled Debug</demo>
-<demo src="./demo/borderless-height-debug.tsx" debug>Borderless 高度对齐</demo>
 <demo src="./demo/out-of-range.tsx">超出边界</demo>
 <demo src="./demo/presuffix.tsx">前缀/后缀</demo>
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/focus.tsx" version="5.22.0">聚焦</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/controls.tsx" debug>图标按钮</demo>
-<demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/debug-token.tsx" debug>覆盖组件样式</demo>
 
 ## API
 

@@ -56,7 +56,31 @@
     "./dist/design-web-react-with-locales.esm.js": "./dist/design-web-react-with-locales.esm.js",
     "./dist/design-web-react.esm.js": "./dist/design-web-react.esm.js",
     "./dist/design-web-react.js": "./dist/design-web-react.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./date-picker/*": {
+      "types": [
+        "./dist/date-picker/*.d.ts",
+        "./dist/date-picker/*/index.d.ts"
+      ],
+      "import": [
+        "./dist/date-picker/*.js",
+        "./dist/date-picker/*/index.js"
+      ],
+      "default": [
+        "./dist/date-picker/*.js",
+        "./dist/date-picker/*/index.js"
+      ]
+    },
+    "./config-provider/context": {
+      "types": "./dist/config-provider/context.d.ts",
+      "import": "./dist/config-provider/context.js",
+      "default": "./dist/config-provider/context.js"
+    },
+    "./theme/interface/components": {
+      "types": "./dist/theme/interface/components.d.ts",
+      "import": "./dist/theme/interface/components.js",
+      "default": "./dist/theme/interface/components.js"
+    }
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -83,7 +107,11 @@
     "build:token": "run-p build:token-meta build:token-statistic",
     "build:style": "cross-env NODE_ENV=production tsx ./scripts/style/build-style.ts",
     "prepublishOnly": "pnpm build",
-    "bump": "bumpp --commit \"chore(release): @sue/design-web-react %s\" --push --tag \"@sue/design-web-react@%s\""
+    "bump": "bumpp --commit \"chore(release): @sue/design-web-react %s\" --push --tag \"@sue/design-web-react@%s\"",
+    "parity:docs-manifest": "tsx ./scripts/parity/generate-docs-vue-manifest.ts",
+    "build:llm": "run-p build:llm-text build:llm-semantic",
+    "build:llm-text": "tsx ./scripts/llm/generate-llms.ts",
+    "build:llm-semantic": "tsx ./scripts/llm/generate-llms-semantic.ts"
   },
   "peerDependencies": {
     "react": ">=18.0.0",

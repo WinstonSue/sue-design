@@ -14,7 +14,6 @@ cols: 2
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
 <demo src="./demo/placeholder.tsx">渐进加载</demo>
 <demo src="./demo/fallback.tsx">容错处理</demo>
@@ -26,12 +25,7 @@ cols: 2
 <demo src="./demo/imageRender.tsx">自定义预览内容</demo>
 <demo src="./demo/mask.tsx">预览遮罩</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/preview-mask.tsx" debug>自定义预览文本</demo>
-<demo src="./demo/coverPlacement.tsx" debug>自定义预览遮罩位置</demo>
 <demo src="./demo/nested.tsx">嵌套</demo>
-<demo src="./demo/preview-group-top-progress.tsx" debug>多图预览时顶部进度自定义</demo>
-<demo src="./demo/component-token.tsx" debug>自定义组件 Token</demo>
-<demo src="./demo/preview-imgInfo.tsx" debug>在渲染函数中获取图片信息</demo>
 
 ## API
 

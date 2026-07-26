@@ -14,7 +14,6 @@ description: 点击元素，弹出气泡式的确认框。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/locale.tsx">国际化</demo>
 <demo src="./demo/placement.tsx">位置</demo>
@@ -25,7 +24,6 @@ description: 点击元素，弹出气泡式的确认框。
 <demo src="./demo/promise.tsx">基于 Promise 的异步关闭</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/wireframe.tsx" debug>线框风格</demo>
 
 ## API
 

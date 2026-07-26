@@ -47,12 +47,6 @@ return (
 <demo src="./demo/radiogroup-with-name.tsx">单选组合 - 配合 name 使用</demo>
 <demo src="./demo/size.tsx">大小</demo>
 <demo src="./demo/radiobutton-solid.tsx">填底的按钮样式</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/badge.tsx" debug>测试 Badge 的样式</demo>
-<demo src="./demo/debug-group-width.tsx" debug>Group 内图标等宽</demo>
-<demo src="./demo/wireframe.tsx" debug>线框风格</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
-<demo src="./demo/debug-upload.tsx" debug>Upload Debug</demo>
 <!-- prettier-ignore-end -->
 
 ## API
@@ -60,7 +54,6 @@ return (
 通用属性参考：[通用属性](/docs/react/common-props)
 
 ### Radio/Radio.Button
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
@@ -74,7 +67,6 @@ return (
 ### Radio.Group
 
 单选框组合，用于包裹一组 `Radio`。
-
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |

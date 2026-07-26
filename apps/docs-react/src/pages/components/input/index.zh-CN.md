@@ -13,14 +13,10 @@ description: 通过鼠标或键盘输入内容，是最基础的表单域的包�
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本使用</demo>
 <demo src="./demo/size.tsx">三种大小</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">形态变体</demo>
-<demo src="./demo/filled-debug.tsx" debug>面性变体 Debug</demo>
-<demo src="./demo/addon.tsx" debug>前置/后置标签</demo>
 <demo src="./demo/compact-style.tsx">紧凑模式</demo>
-<demo src="./demo/group.tsx" debug>输入框组合</demo>
 <demo src="./demo/search-input.tsx">搜索框</demo>
 <demo src="./demo/search-input-loading.tsx">搜索框 loading</demo>
 <demo src="./demo/textarea.tsx">文本域</demo>
@@ -35,11 +31,6 @@ description: 通过鼠标或键盘输入内容，是最基础的表单域的包�
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/focus.tsx">聚焦</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/borderless-debug.tsx" debug>Style Debug</demo>
-<demo src="./demo/align.tsx" debug>文本对齐</demo>
-<demo src="./demo/textarea-resize.tsx" debug>文本域</demo>
-<demo src="./demo/debug-addon.tsx" debug>debug 前置/后置标签</demo>
-<demo src="./demo/component-token.tsx" debug>debug token</demo>
 
 ## API
 
@@ -170,23 +161,13 @@ interface CountConfig {
 
 ### Input {#semantic-input}
 
-<demo src="./demo/_semantic_input.tsx" simplify="true"></demo>
-
 ### Input.TextArea {#semantic-textarea}
-
-<demo src="./demo/_semantic_textarea.tsx" simplify="true"></demo>
 
 ### Input.Search {#semantic-search}
 
-<demo src="./demo/_semantic_search.tsx" simplify="true"></demo>
-
 ### Input.Password {#semantic-password}
 
-<demo src="./demo/_semantic_password.tsx" simplify="true"></demo>
-
 ### Input.OTP {#semantic-otp}
-
-<demo src="./demo/_semantic_otp.tsx" simplify="true"></demo>
 
 ## 主题变量（Design Token）{#design-token}
 

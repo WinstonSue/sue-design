@@ -11,17 +11,14 @@ When data is in the form of dates, such as schedules, timetables, prices calenda
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx" clientOnly>Basic</demo>
 <demo src="./demo/notice-calendar.tsx" clientOnly>Notice Calendar</demo>
-<demo src="./demo/event-range.tsx" clientOnly>Event Range</demo>
 <demo src="./demo/card.tsx" clientOnly>Card</demo>
 <demo src="./demo/select.tsx" clientOnly>Selectable Calendar</demo>
 <demo src="./demo/lunar.tsx" clientOnly>Lunar Calendar</demo>
 <demo src="./demo/week.tsx" clientOnly version="5.23.0">Show Week</demo>
 <demo src="./demo/customize-header.tsx" clientOnly>Customize Header</demo>
 <demo src="./demo/style-class.tsx" clientOnly version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

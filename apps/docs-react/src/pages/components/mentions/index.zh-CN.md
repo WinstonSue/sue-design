@@ -12,7 +12,6 @@ description: 用于在输入中提及某人或某事。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本使用</demo>
 <demo src="./demo/size.tsx" version="6.0.0">尺寸</demo>
 <demo src="./demo/variant.tsx">形态变体</demo>
@@ -21,8 +20,6 @@ description: 用于在输入中提及某人或某事。
 <demo src="./demo/prefix.tsx">自定义触发字符</demo>
 <demo src="./demo/readonly.tsx">无效或只读</demo>
 <demo src="./demo/placement.tsx">向上展开</demo>
-<demo src="./demo/allowClear.tsx">带移除图标</demo>
-<demo src="./demo/autoSize.tsx">自动大小</demo>
 <demo src="./demo/autosize-textarea-debug.tsx" debug>debug 自动大小</demo>
 <demo src="./demo/status.tsx">自定义状态</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>

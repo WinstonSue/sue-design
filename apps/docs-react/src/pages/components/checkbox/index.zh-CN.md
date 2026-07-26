@@ -13,7 +13,6 @@ description: 收集用户的多项选择。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
 <demo src="./demo/disabled.tsx">不可用</demo>
 <demo src="./demo/controller.tsx">受控的 Checkbox</demo>
@@ -21,10 +20,6 @@ description: 收集用户的多项选择。
 <demo src="./demo/check-all.tsx">全选</demo>
 <demo src="./demo/layout.tsx">布局</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/debug-line.tsx" debug>同行布局</demo>
-<demo src="./demo/debug-disable-popover.tsx" debug>禁用下的 Tooltip</demo>
-<demo src="./demo/debug-group-width.tsx" debug>Group 内勾选框等宽</demo>
-<demo src="./demo/custom-line-width.tsx" debug>自定义 lineWidth</demo>
 
 ## API
 

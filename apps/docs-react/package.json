@@ -12,9 +12,12 @@
     "docs:fetch": "bash scripts/fetch-upstream.sh",
     "docs:sync": "tsx scripts/sync-from-upstream.ts",
     "docs:import": "pnpm docs:fetch && pnpm docs:sync",
-    "docs:menu": "tsx scripts/generate-menu.ts",
+    "docs:menu": "tsx scripts/generate-menu-from-vue-manifest.ts",
     "docs:validate": "tsx scripts/validate-docs-pages.ts",
-    "docs:validate:strict": "tsx scripts/validate-docs-pages.ts --strict"
+    "docs:validate:strict": "tsx scripts/validate-docs-pages.ts --strict",
+    "docs:manifest": "pnpm exec tsx ../../packages/design-web-react/scripts/parity/generate-docs-vue-manifest.ts",
+    "docs:sync-demos": "tsx scripts/sync-demos-to-vue-manifest.ts --apply",
+    "docs:parity": "pnpm docs:manifest && pnpm docs:menu && pnpm docs:sync-demos && tsx scripts/clean-md-demo-refs.ts --apply"
   },
   "dependencies": {
     "@ant-design/colors": "^8.0.1",

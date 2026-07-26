@@ -12,7 +12,6 @@ description: 树型选择控件。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/multiple.tsx">多选</demo>
 <demo src="./demo/treeData.tsx">从数据直接生成</demo>
@@ -25,8 +24,6 @@ description: 树型选择控件。
 <demo src="./demo/maxCount.tsx" version="5.23.0">最大选中数量</demo>
 <demo src="./demo/suffix.tsx" version="5.22.0">前后缀</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

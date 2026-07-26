@@ -11,11 +11,9 @@ By clicking the input box, you can select a date from a popup calendar.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/range-picker.tsx">Range Picker</demo>
 <demo src="./demo/multiple.tsx" version="5.14.0">Multiple</demo>
-<demo src="./demo/multiple-debug.tsx" debug>Multiple Debug</demo>
 <demo src="./demo/needConfirm.tsx" version="5.14.0">Need Confirm</demo>
 <demo src="./demo/switchable.tsx">Switchable picker</demo>
 <demo src="./demo/format.tsx">Date Format</demo>
@@ -36,14 +34,9 @@ By clicking the input box, you can select a date from a popup calendar.
 <demo src="./demo/status.tsx">Status</demo>
 <demo src="./demo/variant.tsx" version="5.13.0">Variants</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/filled-debug.tsx" debug>Filled Debug</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
-<demo src="./demo/mode.tsx" debug>Controlled Panels</demo>
-<demo src="./demo/start-end.tsx" debug>Customized Range Picker</demo>
 <demo src="./demo/suffix.tsx">Prefix and Suffix</demo>
 <demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
-<demo src="./demo/suffixIcon-debug.tsx" debug>suffixIcon</demo>
 
 ## API
 
@@ -78,7 +71,6 @@ dayjs.locale('zh-cn');
   <DatePicker defaultValue={dayjs('2015-01-01', 'YYYY-MM-DD')} />
 </ConfigProvider>;
 ```
-
 
 :::warning
 When using the Next.js App Router, make sure to add `'use client'` before importing Day.js locale files. This is because all Yuce Design components only work on the client side, so importing locale files in RSC will not work.

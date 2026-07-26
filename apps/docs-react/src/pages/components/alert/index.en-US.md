@@ -14,20 +14,16 @@ group:
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/style.tsx">More types</demo>
-<demo src="./demo/filled.tsx">Filled</demo>
 <demo src="./demo/closable.tsx">Closable</demo>
 <demo src="./demo/description.tsx">Description</demo>
 <demo src="./demo/icon.tsx">Icon</demo>
 <demo src="./demo/banner.tsx" iframe="250">Banner</demo>
 <demo src="./demo/loop-banner.tsx">Loop Banner</demo>
 <demo src="./demo/smooth-closed.tsx">Smoothly Unmount</demo>
-<demo src="./demo/error-boundary.tsx">ErrorBoundary</demo>
 <demo src="./demo/custom-icon.tsx" debug>Custom Icon</demo>
 <demo src="./demo/action.tsx">Custom action</demo>
-<demo src="./demo/custom-title-alignment.tsx">Custom title alignment</demo>
 <demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 

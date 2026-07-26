@@ -12,7 +12,6 @@ description: 用于分步引导用户了解产品功能的气泡组件。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/non-modal.tsx">非模态</demo>
 <demo src="./demo/placement.tsx">位置</demo>
@@ -21,7 +20,6 @@ description: 用于分步引导用户了解产品功能的气泡组件。
 <demo src="./demo/actions-render.tsx" version="5.25.0">自定义操作按钮</demo>
 <demo src="./demo/gap.tsx">自定义高亮区域的样式</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API
 

@@ -19,25 +19,17 @@ description: 为页面和功能提供导航的菜单列表。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/horizontal.tsx">顶部导航</demo>
 <demo src="./demo/horizontal-dark.tsx" debug>顶部导航（dark）</demo>
 <demo src="./demo/inline.tsx">内嵌菜单</demo>
 <demo src="./demo/inline-collapsed.tsx">缩起内嵌菜单</demo>
-<demo src="./demo/tooltip.tsx">菜单项提示</demo>
 <demo src="./demo/sider-current.tsx">只展开当前父级菜单</demo>
 <demo src="./demo/vertical.tsx">垂直菜单</demo>
 <demo src="./demo/theme.tsx">主题</demo>
 <demo src="./demo/submenu-theme.tsx">子菜单主题</demo>
 <demo src="./demo/switch-mode.tsx">切换菜单类型</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/style-debug.tsx" debug>Style debug</demo>
-<demo src="./demo/menu-v4.tsx" debug>v4 版本 Menu</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
-<demo src="./demo/extra-style.tsx" debug>Extra Style debug</demo>
-<demo src="./demo/extra-collapsed-debug.tsx" debug>Extra 折叠调试</demo>
 <demo src="./demo/custom-popup-render.tsx">自定义弹出框</demo>
-<demo src="./demo/collapsed-icon-debug.tsx" debug>折叠菜单 icon 对齐</demo>
 
 ## API
 

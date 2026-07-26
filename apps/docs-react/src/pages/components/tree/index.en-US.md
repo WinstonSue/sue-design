@@ -11,7 +11,6 @@ Almost anything can be represented in a tree structure. Examples include directo
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/basic-controlled.tsx">Controlled Tree</demo>
 <demo src="./demo/draggable.tsx">draggable</demo>
@@ -20,16 +19,12 @@ Almost anything can be represented in a tree structure. Examples include directo
 <demo src="./demo/line.tsx">Tree with line</demo>
 <demo src="./demo/customized-icon.tsx">Customize Icon</demo>
 <demo src="./demo/directory.tsx">directory</demo>
-<demo src="./demo/directory-debug.tsx" debug>Directory Debug</demo>
 <demo src="./demo/switcher-icon.tsx">Customize collapse/expand icon</demo>
 <demo src="./demo/virtual-scroll.tsx">Virtual scroll</demo>
-<demo src="./demo/drag-debug.tsx" debug>Drag Debug</demo>
 <demo src="./demo/big-data.tsx" debug>Big data</demo>
 <demo src="./demo/block-node.tsx">Block Node</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/multiple-line.tsx" debug>Multiple lines</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/line-debug.tsx" debug>Line debug</demo>
 
 ## API
 

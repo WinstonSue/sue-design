@@ -12,15 +12,12 @@ Used when the user needs to make a customized color selection.
 
 ## Examples
 
-
-<demo src="./demo/base.tsx">Basic Usage</demo>
 <demo src="./demo/size.tsx">Trigger size</demo>
 <demo src="./demo/controlled.tsx">controlled mode</demo>
 <demo src="./demo/line-gradient.tsx" version="5.20.0">Line Gradient</demo>
 <demo src="./demo/text-render.tsx">Rendering Trigger Text</demo>
 <demo src="./demo/disabled.tsx">Disable</demo>
 <demo src="./demo/disabled-alpha.tsx">Disabled Alpha</demo>
-<demo src="./demo/allowClear.tsx">Clear Color</demo>
 <demo src="./demo/trigger.tsx">Custom Trigger</demo>
 <demo src="./demo/trigger-event.tsx">Custom Trigger Event</demo>
 <demo src="./demo/format.tsx">Color Format</demo>
@@ -35,7 +32,6 @@ Used when the user needs to make a customized color selection.
 Common props ref：[Common props](/docs/react/common-props)
 
 > This component is available since `antd@5.5.0`.
-
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -91,7 +87,6 @@ type PresetColorType = {
 ```
 
 ### Color
-
 
 | Property | Description | Type | Version |
 | :-- | :-- | :-- | :-- |

@@ -19,11 +19,9 @@ Please note that Affix should not cover other content on the page, especially wh
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/on-change.tsx">Callback</demo>
 <demo src="./demo/target.tsx">Container to scroll.</demo>
-<demo src="./demo/debug.tsx" debug>debug</demo>
 
 ## API
 

@@ -14,19 +14,14 @@ description: 点击/鼠标移入元素，弹出气泡式的卡片浮层。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
-<demo src="./demo/triggerType.tsx">三种触发方式</demo>
 <demo src="./demo/placement.tsx">位置</demo>
 <demo src="./demo/arrow.tsx">箭头展示</demo>
-<demo src="./demo/arrow-point-at-center.tsx" debug>Arrow.pointAtCenter</demo>
 <demo src="./demo/shift.tsx" iframe="300">贴边偏移</demo>
 <demo src="./demo/control.tsx">从浮层内关闭</demo>
 <demo src="./demo/hover-with-click.tsx">悬停点击弹出窗口</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/wireframe.tsx" debug>线框风格</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

@@ -11,7 +11,6 @@ Badge normally appears in proximity to notifications or user avatars with eye-ca
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/no-wrapper.tsx">Standalone</demo>
 <demo src="./demo/overflow.tsx">Overflow Count</demo>
@@ -24,11 +23,7 @@ Badge normally appears in proximity to notifications or user avatars with eye-ca
 <demo src="./demo/colorful.tsx">Colorful Badge</demo>
 <demo src="./demo/ribbon.tsx">Ribbon</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/ribbon-debug.tsx" debug>Ribbon Debug</demo>
-<demo src="./demo/mix.tsx" debug>Mixed usage</demo>
 <demo src="./demo/title.tsx" debug>Title</demo>
-<demo src="./demo/colorful-with-count-debug.tsx" debug>Colorful Badge support count Debug</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

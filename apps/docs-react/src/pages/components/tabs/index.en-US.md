@@ -15,7 +15,6 @@ Yuce Design has 3 types of Tabs for different situations.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/disabled.tsx">Disabled</demo>
 <demo src="./demo/centered.tsx">Centered</demo>
@@ -33,15 +32,12 @@ Yuce Design has 3 types of Tabs for different situations.
 <demo src="./demo/custom-tab-bar-node.tsx">Draggable Tabs</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/animated.tsx" debug>Animated</demo>
-<demo src="./demo/nest.tsx" debug>Nest</demo>
-<demo src="./demo/component-token.tsx" debug>component Token</demo>
 
 ## API
 
 Common props ref：[Common props](/docs/react/common-props)
 
 ### Tabs
-
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |

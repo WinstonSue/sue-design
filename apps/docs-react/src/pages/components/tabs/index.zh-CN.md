@@ -18,7 +18,6 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/disabled.tsx">禁用</demo>
 <demo src="./demo/centered.tsx">居中</demo>
@@ -36,8 +35,6 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 <demo src="./demo/custom-tab-bar-node.tsx">可拖拽标签</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/animated.tsx" debug>动画</demo>
-<demo src="./demo/nest.tsx" debug>嵌套</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

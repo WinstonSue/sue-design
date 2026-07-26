@@ -15,7 +15,6 @@ group:
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/horizontal.tsx">水平分割线</demo>
 <demo src="./demo/with-text.tsx">带文字的分割线</demo>
 <demo src="./demo/size.tsx" version="5.25.0">设置分割线的间距大小</demo>
@@ -24,7 +23,6 @@ group:
 <demo src="./demo/customize-style.tsx" debug>样式自定义</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/variant.tsx">变体</demo>
-<demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 
 ## API
 

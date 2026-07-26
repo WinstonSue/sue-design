@@ -19,7 +19,6 @@ A Drawer is a panel that is typically overlaid on top of a page and slides in fr
 
 ## Examples
 
-
 <demo src="./demo/basic-right.tsx">Basic</demo>
 <demo src="./demo/placement.tsx">Custom Placement</demo>
 <demo src="./demo/resizable.tsx" version="6.0.0">Resizable</demo>
@@ -36,8 +35,6 @@ A Drawer is a panel that is typically overlaid on top of a page and slides in fr
 <demo src="./demo/config-provider.tsx" debug>ConfigProvider</demo>
 <demo src="./demo/no-mask.tsx" debug>No mask</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/scroll-debug.tsx" debug>Scroll Debug</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

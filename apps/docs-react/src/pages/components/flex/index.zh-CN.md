@@ -18,13 +18,11 @@ description: 用于对齐的弹性布局容器。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本布局</demo>
 <demo src="./demo/align.tsx">对齐方式</demo>
 <demo src="./demo/gap.tsx">设置间隙</demo>
 <demo src="./demo/wrap.tsx">自动换行</demo>
 <demo src="./demo/combination.tsx">组合使用</demo>
-<demo src="./demo/debug.tsx" debug>调试专用</demo>
 
 ## API
 

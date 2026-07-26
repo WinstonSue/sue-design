@@ -57,19 +57,13 @@ const items: DescriptionsProps['items'] = [
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/border.tsx">border</demo>
-<demo src="./demo/text.tsx" debug>border</demo>
-<demo src="./demo/padding.tsx" debug>padding</demo>
 <demo src="./demo/size.tsx">Custom size</demo>
 <demo src="./demo/responsive.tsx">responsive</demo>
 <demo src="./demo/vertical.tsx">Vertical</demo>
 <demo src="./demo/vertical-border.tsx">Vertical border</demo>
-<demo src="./demo/style.tsx" debug>Customize label & wrapper style</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
-<demo src="./demo/jsx.tsx" debug>JSX demo</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 <demo src="./demo/block.tsx">row</demo>
 
 ## API

@@ -13,7 +13,6 @@ description: 悬浮于页面上方的按钮。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx" iframe="360">基本</demo>
 <demo src="./demo/type.tsx" iframe="360">类型</demo>
 <demo src="./demo/shape.tsx" iframe="360">形状</demo>
@@ -23,12 +22,9 @@ description: 悬浮于页面上方的按钮。
 <demo src="./demo/group-menu.tsx" iframe="360">菜单模式</demo>
 <demo src="./demo/controlled.tsx" iframe="360">受控模式</demo>
 <demo src="./demo/placement.tsx" iframe="380" version="5.21.0">弹出方向</demo>
-<demo src="./demo/draggable.tsx" iframe="380">可拖拽</demo>
 <demo src="./demo/back-top.tsx" iframe="360">回到顶部</demo>
 <demo src="./demo/badge.tsx" iframe="360">徽标数</demo>
-<demo src="./demo/badge-debug.tsx" iframe="360" debug>调试小圆点使用</demo>
 <demo src="./demo/style-class.tsx" iframe="360" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/render-panel.tsx" debug>\_InternalPanelDoNotUseOrYouWillBeFired</demo>
 
 ## API
 

@@ -12,7 +12,6 @@ description: 通用卡片容器。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">典型卡片</demo>
 <demo src="./demo/border-less.tsx" background="grey">无边框</demo>
 <demo src="./demo/simple.tsx">简洁卡片</demo>
@@ -25,7 +24,6 @@ description: 通用卡片容器。
 <demo src="./demo/meta.tsx">支持更多内容配置</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/no-body-debug.tsx" debug>封面和操作区不渲染 body</demo>
-<demo src="./demo/button-alignment-debug.tsx" debug>按钮对齐</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
@@ -80,8 +78,6 @@ description: 通用卡片容器。
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
 ### Card.Meta
-
-<demo src="./demo/_semantic_meta.tsx" simplify="true"></demo>
 
 ## 主题变量（Design Token）{#design-token}
 

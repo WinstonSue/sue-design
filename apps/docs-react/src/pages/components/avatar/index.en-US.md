@@ -9,16 +9,13 @@ group:
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/type.tsx">Type</demo>
 <demo src="./demo/dynamic.tsx">Autoset Font Size</demo>
 <demo src="./demo/badge.tsx">With Badge</demo>
 <demo src="./demo/group.tsx">Avatar.Group</demo>
-<demo src="./demo/toggle-debug.tsx" debug>Calculate text style when hiding</demo>
 <demo src="./demo/responsive.tsx">Responsive Size</demo>
 <demo src="./demo/fallback.tsx" debug>Fallback</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

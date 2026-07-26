@@ -14,14 +14,8 @@ tag: 6.4.0
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
-<demo src="./demo/hover.tsx">Show on hover</demo>
-<demo src="./demo/custom-container.tsx">Custom container</demo>
 <demo src="./demo/customized-color.tsx">Gradients</demo>
-<demo src="./demo/duration.tsx" version="6.5.0">Duration</demo>
-<demo src="./demo/size.tsx" version="6.5.0">Size</demo>
-<demo src="./demo/line-width.tsx" version="6.5.0">Line width</demo>
 <demo src="./demo/non-uniform-radius.tsx" debug>Non-uniform radius</demo>
 <demo src="./demo/component-token.tsx" debug>Component token</demo>
 

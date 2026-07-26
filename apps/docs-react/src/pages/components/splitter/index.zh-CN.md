@@ -14,7 +14,6 @@ description: 自由切分指定区域
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/size.tsx">基本用法</demo>
 <demo src="./demo/control.tsx">受控模式</demo>
 <demo src="./demo/vertical.tsx">垂直方向</demo>
@@ -23,11 +22,9 @@ description: 自由切分指定区域
 <demo src="./demo/multiple.tsx">多面板</demo>
 <demo src="./demo/group.tsx">复杂组合</demo>
 <demo src="./demo/lazy.tsx" version="5.23.0">延迟渲染模式</demo>
-<demo src="./demo/customize.tsx" version="6.0.0">自定义样式</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/reset.tsx" version="6.3.0">双击重置</demo>
 <demo src="./demo/nested-in-tabs.tsx" debug>标签页中嵌套</demo>
-<demo src="./demo/debug.tsx" debug>调试</demo>
 <demo src="./demo/size-mix.tsx" debug>尺寸混合</demo>
 
 ## API

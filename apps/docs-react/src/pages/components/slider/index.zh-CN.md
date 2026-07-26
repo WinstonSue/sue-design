@@ -12,7 +12,6 @@ description: 滑动型输入器，展示当前值和可选范围。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/input-number.tsx">带输入框的滑块</demo>
 <demo src="./demo/icon-slider.tsx">带 icon 的滑块</demo>
@@ -25,7 +24,6 @@ description: 滑动型输入器，展示当前值和可选范围。
 <demo src="./demo/draggableTrack.tsx">范围可拖拽</demo>
 <demo src="./demo/multiple.tsx">多点组合</demo>
 <demo src="./demo/editable.tsx" version="5.20.0">动态增减节点</demo>
-<demo src="./demo/disabled-handle.tsx">禁用指定滑块</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
 <demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 

@@ -12,7 +12,6 @@ group: 数据展示
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/no-wrapper.tsx">独立使用</demo>
 <demo src="./demo/overflow.tsx">封顶数字</demo>
@@ -25,11 +24,7 @@ group: 数据展示
 <demo src="./demo/colorful.tsx">多彩徽标</demo>
 <demo src="./demo/ribbon.tsx">缎带</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/ribbon-debug.tsx" debug>Ribbon Debug</demo>
-<demo src="./demo/mix.tsx" debug>各种混用的情况</demo>
 <demo src="./demo/title.tsx" debug>自定义标题</demo>
-<demo src="./demo/colorful-with-count-debug.tsx" debug>多彩徽标支持 count 显示 Debug</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

@@ -60,13 +60,10 @@ const columns = [
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本用法</demo>
-<demo src="./demo/jsx.tsx">JSX 风格的 API</demo>
 <demo src="./demo/row-selection.tsx">可选择</demo>
 <demo src="./demo/row-selection-and-operation.tsx">选择和操作</demo>
 <demo src="./demo/row-selection-custom.tsx">自定义选择项</demo>
-<demo src="./demo/row-selection-debug.tsx" debug>选择性能</demo>
 <demo src="./demo/head.tsx">筛选和排序</demo>
 <demo src="./demo/filter-in-tree.tsx">树型筛选菜单</demo>
 <demo src="./demo/filter-search.tsx">自定义筛选的搜索</demo>
@@ -85,7 +82,6 @@ const columns = [
 <demo src="./demo/tree-table-ellipsis.tsx" debug>树形数据省略情况测试</demo>
 <demo src="./demo/tree-table-preserveSelectedRowKeys.tsx" debug>树形数据保留key测试</demo>
 <demo src="./demo/fixed-header.tsx">固定表头</demo>
-<demo src="./demo/auto-height.tsx">自动高度</demo>
 <demo src="./demo/fixed-columns.tsx">固定列</demo>
 <demo src="./demo/fixed-gapped-columns.tsx" version="5.14.0">堆叠固定列</demo>
 <demo src="./demo/fixed-columns-header.tsx">固定头和列</demo>
@@ -95,24 +91,17 @@ const columns = [
 <demo src="./demo/edit-row.tsx">可编辑行</demo>
 <demo src="./demo/nested-table.tsx">嵌套子表格</demo>
 <demo src="./demo/drag-sorting.tsx">拖拽排序</demo>
-<demo src="./demo/drag-column-sorting.tsx">列拖拽排序</demo>
 <demo src="./demo/drag-sorting-handler.tsx">拖拽手柄列</demo>
 <demo src="./demo/ellipsis.tsx">单元格自动省略</demo>
-<demo src="./demo/column-defaults.tsx" version="6.4.0">统一列配置</demo>
 <demo src="./demo/ellipsis-custom-tooltip.tsx">自定义单元格省略提示</demo>
 <demo src="./demo/custom-empty.tsx">自定义空状态</demo>
 <demo src="./demo/summary.tsx">总结栏</demo>
 <demo src="./demo/virtual-list.tsx" version="5.9.0">虚拟列表</demo>
 <demo src="./demo/responsive.tsx">响应式</demo>
-<demo src="./demo/nest-table-border-debug.tsx" debug>嵌套带边框的表格 Debug</demo>
-<demo src="./demo/nested-table-in-tabs-debug.tsx" debug>Tabs 中的嵌套表格 Debug</demo>
 <demo src="./demo/pagination.tsx">分页设置</demo>
-<demo src="./demo/row-selection-custom-debug.tsx" debug>自定义选择项组</demo>
 <demo src="./demo/sticky.tsx">随页面滚动的固定表头和滚动条</demo>
 <demo src="./demo/dynamic-settings.tsx">动态控制表格属性</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">自定义语义结构的样式和类</demo>
-<demo src="./demo/selections-debug.tsx" debug>带下拉箭头的表头</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 <demo src="./demo/measure-row-render.tsx" debug>measureRowRender</demo>
 
 ## API

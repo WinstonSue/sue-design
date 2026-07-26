@@ -13,7 +13,6 @@ The difference with the `confirm` modal dialog is that it's more lightweight tha
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/locale.tsx">Locale text</demo>
 <demo src="./demo/placement.tsx">Placement</demo>
@@ -24,7 +23,6 @@ The difference with the `confirm` modal dialog is that it's more lightweight tha
 <demo src="./demo/promise.tsx">Asynchronously close on Promise</demo>
 <demo src="./demo/style-class.tsx" version="6.0.0">Custom semantic dom styling</demo>
 <demo src="./demo/render-panel.tsx" debug>_InternalPanelDoNotUseOrYouWillBeFired</demo>
-<demo src="./demo/wireframe.tsx" debug>Wireframe</demo>
 
 ## API
 

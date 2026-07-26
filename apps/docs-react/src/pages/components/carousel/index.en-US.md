@@ -13,14 +13,12 @@ description: A set of carousel areas.
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic</demo>
 <demo src="./demo/placement.tsx">Position</demo>
 <demo src="./demo/autoplay.tsx">Scroll automatically</demo>
 <demo src="./demo/fade.tsx">Fade in</demo>
 <demo src="./demo/arrows.tsx" version="5.17.0">Arrows for switching</demo>
 <demo src="./demo/dot-duration.tsx" version="5.24.0">Progress of dots</demo>
-<demo src="./demo/component-token.tsx" debug>Component Token</demo>
 
 ## API
 

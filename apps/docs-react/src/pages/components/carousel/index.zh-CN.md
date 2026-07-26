@@ -14,14 +14,12 @@ description: 一组轮播的区域。
 
 ## 代码演示 {#examples}
 
-
 <demo src="./demo/basic.tsx">基本</demo>
 <demo src="./demo/placement.tsx">位置</demo>
 <demo src="./demo/autoplay.tsx">自动切换</demo>
 <demo src="./demo/fade.tsx">渐显</demo>
 <demo src="./demo/arrows.tsx" version="5.17.0">切换箭头</demo>
 <demo src="./demo/dot-duration.tsx" version="5.24.0">进度条</demo>
-<demo src="./demo/component-token.tsx" debug>组件 Token</demo>
 
 ## API
 

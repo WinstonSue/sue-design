@@ -12,7 +12,6 @@ description: High-performance form component with data domain management. Includ
 
 ## Examples
 
-
 <demo src="./demo/basic.tsx">Basic Usage</demo>
 <demo src="./demo/control-hooks.tsx">Form methods</demo>
 <demo src="./demo/layout.tsx">Form Layout</demo>
@@ -29,7 +28,6 @@ description: High-performance form component with data domain management. Includ
 <demo src="./demo/form-item-path.tsx">Path Prefix</demo>
 <demo src="./demo/dynamic-form-item.tsx">Dynamic Form Item</demo>
 <demo src="./demo/dynamic-form-items.tsx">Dynamic Form nest Items</demo>
-<demo src="./demo/dynamic-form-items-drag-sorting.tsx">Drag sorting</demo>
 <demo src="./demo/dynamic-form-items-no-style.tsx" debug>Dynamic Form nest pure Items</demo>
 <demo src="./demo/dynamic-form-items-complex.tsx">Complex Dynamic Form Item</demo>
 <demo src="./demo/nest-messages.tsx">Nest</demo>
