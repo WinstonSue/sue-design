@@ -6,7 +6,7 @@ import {
   CaretUpOutlined,
   ColumnWidthOutlined,
 } from '@ant-design/icons';
-import { ConfigProvider, Divider, Flex, Splitter, Typography } from '@sue/design-web-react';
+import { ConfigProvider, Divider, Flex, Splitter } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({
@@ -41,9 +41,9 @@ const useStyles = createStyles(({ token }) => ({
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>
-    <Typography.Title type="secondary" level={5} style={{ whiteSpace: 'nowrap' }}>
+    <h5 style={{ margin: 0, fontWeight: 600, fontSize: 16, color: 'rgba(0,0,0,0.45)', whiteSpace: 'nowrap' }}>
       {props.text}
-    </Typography.Title>
+    </h5>
   </Flex>
 );
 

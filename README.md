@@ -24,7 +24,8 @@ Figma 渲染规则维护在 `packages/design-ui-skill`，Vue3 TSX 映射规则�
 
 | 包 | 作用 |
 |----|------|
-| `packages/design-spec` | 规范资产包：中立组件语义、token、presets 与类型 |
+| `packages/design-spec` | 规范资产包：中立组件语义、token、presets、`reset.css` / `tokens.css` |
+| `packages/design-web-react` | Ylib Design React 组件源码包（`@sue/design-web-react`） |
 | `packages/design-ui-skill` | 设计稿生成 skill：面向 Figma 生成流程与渲染规则 |
 | `packages/design-web-skill` | 前端代码生成 skills：面向 Vue3 TSX 策略映射与 `@sue/design-web-vue` 组件 API 资料 |
 | `packages/design-web-vue` | Ylib Design Vue3 组件源码包（`@sue/design-web-vue`），内部维护说明见 `packages/design-web-vue/README.md` |
@@ -95,3 +96,4 @@ npx @sue/design-web-skill --path ~/.codex/skills
 - `@sue/design-spec` 是规范事实源，禁止写入下游实现字段。
 - Figma 规则和 Web 映射是下游对齐规则，分别放在对应 skill 包内。
 - 上游组件源码变化通过映射资产升级与校验命令引入，保持规范层接口稳定。
+- 静态样式：`reset` / seed token 出自 `@sue/design-spec`；全量组件 CSS 为各 web 包 `dist/yc.css`。消费方（含 docs）只引包路径，详见 [docs/style-architecture.md](docs/style-architecture.md)。

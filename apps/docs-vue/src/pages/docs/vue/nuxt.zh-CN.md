@@ -56,7 +56,7 @@ export default defineNuxtConfig({
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-web-vue/dist/reset.css'],
+  css: ['@sue/design-spec/reset.css'],
 })
 ```
 
@@ -65,8 +65,8 @@ export default defineNuxtConfig({
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-web-vue/dist/reset.css',
-    '@sue/design-web-vue/dist/antd.css',
+    '@sue/design-spec/reset.css',
+    '@sue/design-web-vue/dist/yc.css',
   ],
 })
 ```
@@ -92,7 +92,7 @@ export default defineNuxtConfig({
 `assets/entry.css`
 
 ```css
-@import "@sue/design-web-vue/dist/reset.css";
+@import "@sue/design-spec/reset.css";
 
 ```
 

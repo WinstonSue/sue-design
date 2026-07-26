@@ -30,6 +30,11 @@ export default defineConfig({
       { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
       { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },
       {
+        // Static CSS comes from package dist (build:style), not components alias.
+        find: /^@sue\/design-web-react\/dist\/(.*)$/,
+        replacement: path.resolve(baseUrl, '../../packages/design-web-react/dist/$1'),
+      },
+      {
         find: /^@sue\/design-web-react$/,
         replacement: path.join(componentsRoot, 'index.ts'),
       },

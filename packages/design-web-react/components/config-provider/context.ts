@@ -150,7 +150,8 @@ export interface ThemeConfig {
    * @example
    * ```tsx
    * import { ConfigProvider } from 'antd';
-   * import 'antd/dist/antd.css';
+   * import '@sue/design-spec/reset.css';
+   * import '@sue/design-web-react/dist/yc.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

@@ -42,9 +42,6 @@ export default defineConfig({
   // minify: true,
   clean: false,
   skipNodeModulesBundle: true,
-  copy: [
-    { from: 'src/style/reset.css', to: 'dist/reset.css' },
-  ],
   external: [
     'vue',
     '@ant-design/icons-vue',

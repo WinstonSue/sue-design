@@ -76,7 +76,7 @@ antd 默认内置了一些组件交互动效让企业级页面更加富有细节
 自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Yuce Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 ```tsx
-import 'antd/dist/antd.css';
+import '@sue/design-web-react/dist/yc.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -85,7 +85,7 @@ export default () => (
 );
 ```
 
-`antd/dist/antd.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) 来生成静态样式。
+`@sue/design-web-react/dist/yc.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) 来生成静态样式。
 
 ```tsx
 import fs from 'fs';

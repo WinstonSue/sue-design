@@ -53,7 +53,14 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `antd`.
 
-We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web-vue's npm package. You can also download these files directly from <!--[![CDNJS](https://img.shields.io/cdnjs/v/antdv-next.svg?style=flat-square)](https://cdnjs.com/libraries/antdv-next)，--> [![](https://data.jsdelivr.com/v1/package/npm/antdv-next/badge)](https://www.jsdelivr.com/package/npm/antdv-next) or [UNPKG](https://unpkg.com/antdv-next/dist/).
+Prefer package imports (SSOT: `@sue/design-spec` + this package’s `yc.css`):
+
+```ts
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/yc.css'
+```
+
+Browser CDN examples below use legacy `antdv-next` artifacts for reference only and may not match the current `@sue/design-web-vue` build.
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
@@ -66,6 +73,7 @@ We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Import in browser demo</title>
+    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/yc.css -->
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
   </head>

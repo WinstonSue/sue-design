@@ -23,9 +23,6 @@ export default defineConfig({
   },
   clean: true,
   skipNodeModulesBundle: true,
-  copy: [
-    { from: 'components/style/reset.css', to: 'dist/reset.css' },
-  ],
   external: [
     'react',
     'react-dom',

@@ -53,7 +53,14 @@ title: Ant Design of Vue
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `antd`。
 
-我们在 npm 发布包内的 dist 目录下提供了 `antd.js`  和 `reset.css`。你也可以通过 <!--[![CDNJS](https://img.shields.io/cdnjs/v/antdv-next.svg?style=flat-square)](https://cdnjs.com/libraries/antdv-next)，--> [![](https://data.jsdelivr.com/v1/package/npm/antdv-next/badge)](https://www.jsdelivr.com/package/npm/antdv-next) 或 [UNPKG](https://unpkg.com/antdv-next/dist/) 进行下载。
+推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `yc.css`）：
+
+```ts
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/yc.css'
+```
+
+浏览器 CDN 场景可仍使用历史 `antdv-next` 构建产物（仅作参考，不保证与当前 `@sue/design-web-vue` 同步）：
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
@@ -66,6 +73,7 @@ title: Ant Design of Vue
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>浏览器引入 Demo</title>
+    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/yc.css -->
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
   </head>

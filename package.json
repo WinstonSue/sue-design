@@ -19,10 +19,11 @@
     "typecheck": "pnpm -r --if-present run typecheck",
     "test": "vitest run",
     "test:watch": "vitest",
-    "docs-vue:dev": "pnpm --filter docs-vue dev",
-    "docs-vue:build": "pnpm --filter docs-vue build",
+    "docs-vue:dev": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue dev",
+    "docs-vue:build": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue build",
     "docs-vue:preview": "pnpm --filter docs-vue preview",
-    "docs-react:dev": "pnpm --filter docs-react dev"
+    "docs-react:dev": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react dev",
+    "docs-react:build": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react build"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",

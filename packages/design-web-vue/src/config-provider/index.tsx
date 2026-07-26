@@ -3,7 +3,12 @@ import type { Locale } from '../locale'
 import type { ConfigConsumerProps, Theme, ThemeConfig } from './context'
 import type { ConfigProviderProps as BaseConfigProviderProps, ConfigProviderEmits, ConfigProviderSlots } from './define'
 import { createTheme } from '@sue/cssinjs'
-import { useProvideIconContext } from '@ant-design/icons-vue/es/components/Context'
+import * as IconsVueContext from '@ant-design/icons-vue/es/components/Context'
+
+// tsx loads this path as CJS interop (default only); native ESM exposes named exports.
+const useProvideIconContext
+  = IconsVueContext.useProvideIconContext
+    ?? (IconsVueContext as { default?: typeof IconsVueContext }).default!.useProvideIconContext
 import { computed, defineComponent, ref, shallowReactive } from 'vue'
 import { ANT_MARK, LocaleProvider, useLocaleContext } from '../locale'
 import { defaultTheme, DesignTokenProvider } from '../theme/context.ts'

@@ -8,16 +8,25 @@
       "types": "./src/index.ts",
       "import": "./src/index.ts",
       "default": "./src/index.ts"
-    }
+    },
+    "./reset.css": "./spec-assets/reset.css",
+    "./spec-assets/reset.css": "./spec-assets/reset.css",
+    "./tokens.css": "./spec-assets/tokens.css",
+    "./spec-assets/tokens.css": "./spec-assets/tokens.css"
   },
   "scripts": {
     "build": "tsc --noEmit",
-    "design-spec:validate": "node scripts/validate-design-spec-assets.mjs",
+    "generate:web-seed": "node scripts/generate-web-seed.mjs",
+    "design-spec:validate": "node scripts/validate-design-spec-assets.mjs && node scripts/generate-web-seed.mjs --check",
     "typecheck": "tsc --noEmit"
   },
   "files": [
     "src",
     "spec-assets"
+  ],
+  "sideEffects": [
+    "./spec-assets/reset.css",
+    "./spec-assets/tokens.css"
   ],
   "devDependencies": {
     "tsx": "^4.19.2",

@@ -1,35 +1,42 @@
-import fs from 'node:fs/promises'
+import { spawn } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const distOutput = path.resolve(__dirname, '../../dist/yc.css')
-const docsOutput = path.resolve(__dirname, '../../../../apps/docs-react/src/assets/yc.css')
-const resetSource = path.resolve(__dirname, '../../components/style/reset.css')
+const packageRoot = path.resolve(__dirname, '../..')
 
 /**
- * Full SSR style extraction via @ant-design/static-style-extract is blocked by Node ESM
- * resolution for some @rc-component/* entry points. Docs rely on runtime CSS-in-JS instead.
- *
- * Parity note (see docs/PARITY.md): Vue `@sue/design-web-vue` ships a full `dist/antd.css`.
- * React `dist/yc.css` remains a stub until extract is unblocked — intentional-skip, not
- * pretend-full parity.
+ * Extract via vitest so @ant-design/* / @rc-component/* CJS packages are inlined
+ * (same deps.inline as unit tests). Output: dist/yc.css
  */
 async function buildStyle() {
-  let styleText = ''
-  try {
-    styleText = await fs.readFile(resetSource, 'utf8')
-  }
-  catch {
-    styleText = ''
-  }
-  styleText += '\n.yc-btn { box-sizing: border-box; }\n'
-
-  for (const output of [distOutput, docsOutput]) {
-    await fs.mkdir(path.dirname(output), { recursive: true })
-    await fs.writeFile(output, styleText)
-  }
-  console.log(`Style output saved to: ${distOutput}, ${docsOutput}`)
+  await new Promise<void>((resolve, reject) => {
+    const child = spawn(
+      'pnpm',
+      [
+        'exec',
+        'vitest',
+        'run',
+        'scripts/style/extract-runner.test.ts',
+        '--config',
+        path.join(packageRoot, 'vitest.style.config.ts'),
+      ],
+      {
+        cwd: packageRoot,
+        stdio: 'inherit',
+        env: {
+          ...process.env,
+          NODE_ENV: 'production',
+        },
+      },
+    )
+    child.on('exit', (code) => {
+      if (code === 0)
+        resolve()
+      else
+        reject(new Error(`vitest style extract exited with code ${code}`))
+    })
+  })
 }
 
 async function main() {

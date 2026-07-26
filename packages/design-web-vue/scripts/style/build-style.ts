@@ -10,8 +10,7 @@ import * as _antd from '../../dist/components.js'
 const antd = (_antd as any).components_exports ?? _antd
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const distOutput = path.resolve(__dirname, '../../dist/antd.css')
-const docsOutput = path.resolve(__dirname, '../../../../apps/docs-vue/src/assets/antd.css')
+const distOutput = path.resolve(__dirname, '../../dist/yc.css')
 
 const blackList = ['ConfigProvider', 'Grid']
 
@@ -224,12 +223,10 @@ async function extractStyleText(customTheme?: (node: ReturnType<typeof h>) => Re
 
 async function buildStyle() {
   const styleText = await extractStyleText()
-  for (const output of [distOutput, docsOutput]) {
-    await fs.mkdir(path.dirname(output), { recursive: true })
-    await fs.rm(output, { force: true })
-    await fs.writeFile(output, styleText)
-  }
-  console.log(`Style output saved to: ${distOutput}, ${docsOutput}`)
+  await fs.mkdir(path.dirname(distOutput), { recursive: true })
+  await fs.rm(distOutput, { force: true })
+  await fs.writeFile(distOutput, styleText)
+  console.log(`Style output saved to: ${distOutput}`)
 }
 
 async function main() {

@@ -4,7 +4,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "predev": "pnpm --filter @sue/design-web-react run build:style",
     "dev": "vite",
+    "prebuild": "pnpm --filter @sue/design-web-react run build:style",
     "build": "vite build",
     "preview": "vite preview",
     "docs:fetch": "bash scripts/fetch-upstream.sh",
@@ -22,6 +24,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@rc-component/virtual-list": "^1.4.0",
+    "@sue/design-spec": "workspace:^",
     "@sue/design-web-react": "workspace:^",
     "antd-img-crop": "^4.30.0",
     "antd-style": "^4.1.0",

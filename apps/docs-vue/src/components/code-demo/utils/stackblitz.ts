@@ -14,6 +14,7 @@ function genFilesMap(title: string, code: string) {
       version: antdvPkg.version,
       private: true,
       dependencies: {
+        '@sue/design-spec': antdvPkg.version,
         '@sue/design-web-vue': antdvPkg.version,
         'dayjs': `^${dayjsPkg.version}`,
         'vue': `^${vuePkg.version}`,
@@ -54,7 +55,7 @@ export default defineConfig({
     'src/main.ts': `import { createApp } from 'vue';
 import App from './App.vue';
 import antd from '@sue/design-web-vue';
-import '@sue/design-web-vue/dist/reset.css';
+import '@sue/design-spec/reset.css';
 
 const app = createApp(App);
 app.use(antd);

@@ -200,7 +200,8 @@ This configuration is static and cannot be dynamically configured through `Confi
 Import the style file in `main.ts`:
 
 ```ts
-import '@sue/design-web-vue/dist/antd.css'
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/yc.css'
 ```
 
 Configure the theme in `App.vue`:
@@ -212,7 +213,7 @@ Configure the theme in `App.vue`:
 </template>
 ```
 
-`@sue/design-web-vue/dist/antd.css` contains all @sue/design-web-vue component styles, but does not include hashed className.
+`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/yc.css` contains all component styles, but does not include hashed className.
 
 ### Switch Themes Dynamically
 

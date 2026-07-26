@@ -178,8 +178,9 @@ export interface ThemeConfig {
    * @since 6.0.0
    * @example
    * ```tsx
-   * import { ConfigProvider } from 'antd';
-   * import '@sue/design-web-vue/dist/antd.css';
+   * import { ConfigProvider } from '@sue/design-web-vue';
+   * import '@sue/design-spec/reset.css';
+   * import '@sue/design-web-vue/dist/yc.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

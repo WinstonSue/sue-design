@@ -5,7 +5,6 @@
   "description": "Ylib Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [
-    "./dist/reset.css",
     "./dist/yc.css",
     "./dist/design-web-react-with-locales.js",
     "./dist/design-web-react-with-locales.esm.js",
@@ -52,7 +51,6 @@
       "import": "./dist/theme/internal.js",
       "default": "./dist/theme/internal.js"
     },
-    "./dist/reset.css": "./dist/reset.css",
     "./dist/yc.css": "./dist/yc.css",
     "./dist/design-web-react-with-locales.js": "./dist/design-web-react-with-locales.js",
     "./dist/design-web-react-with-locales.esm.js": "./dist/design-web-react-with-locales.esm.js",

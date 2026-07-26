@@ -9,8 +9,7 @@
   },
   "license": "MIT",
   "sideEffects": [
-    "./dist/reset.css",
-    "./dist/antd.css",
+    "./dist/yc.css",
     "./dist/antd-with-locales.js",
     "./dist/antd-with-locales.esm.js",
     "./dist/antd.esm.js",
@@ -140,8 +139,7 @@
       "import": "./dist/theme/interface/components.js",
       "default": "./dist/theme/interface/components.js"
     },
-    "./dist/reset.css": "./dist/reset.css",
-    "./dist/antd.css": "./dist/antd.css",
+    "./dist/yc.css": "./dist/yc.css",
     "./dist/antd-with-locales.js": "./dist/antd-with-locales.js",
     "./dist/antd-with-locales.esm.js": "./dist/antd-with-locales.esm.js",
     "./dist/antd.esm.js": "./dist/antd.esm.js",

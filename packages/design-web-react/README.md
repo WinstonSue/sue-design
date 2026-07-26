@@ -21,10 +21,24 @@ extended 另含 Ylib 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.
 
 **不对外导出**（相对上游 antd）：`List`, `Result`, `Steps`, `Typography`, `Grid`（源码可保留；请用 `EditableText` / `Row`+`Col` 等）。
 
+## 样式接入
+
+```ts
+import '@sue/design-spec/reset.css'
+// zeroRuntime 时额外引入：
+import '@sue/design-web-react/dist/yc.css'
+```
+
+- `reset` / seed token SSOT：`@sue/design-spec`
+- 全量组件 CSS：`pnpm run build:style` → `dist/yc.css`（vitest 抽取；不含 date/time/calendar，因 Node 下 `@rc-component/picker` ESM 限制）
+- 不再提供 `dist/reset.css`
+- 详见 [docs/style-architecture.md](../../docs/style-architecture.md)
+
 ## 常用命令
 
 ```bash
 pnpm --filter @sue/design-web-react run build
+pnpm --filter @sue/design-web-react run build:style
 pnpm --filter @sue/design-web-react test
 pnpm --filter docs-react dev
 ```

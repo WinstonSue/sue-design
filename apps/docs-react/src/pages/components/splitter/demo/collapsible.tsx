@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Flex, Splitter, Switch, Typography } from '@sue/design-web-react';
+import { Flex, Splitter, Switch } from '@sue/design-web-react';
 import type { SplitterProps } from '@sue/design-web-react';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>
-    <Typography.Title type="secondary" level={5} style={{ whiteSpace: 'nowrap' }}>
+    <h5 style={{ margin: 0, fontWeight: 600, fontSize: 16, color: 'rgba(0,0,0,0.45)', whiteSpace: 'nowrap' }}>
       {props.text}
-    </Typography.Title>
+    </h5>
   </Flex>
 );
 

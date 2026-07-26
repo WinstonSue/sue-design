@@ -1,8 +1,8 @@
 import type { Plugin } from 'vite'
 import path from 'node:path'
 import fs from 'node:fs/promises'
-import { createMarkdown, loadBaseMd } from '../../docs/plugins/markdown/markdown'
-import { demoPlugin } from '../../docs/plugins/markdown/plugins/demo'
+import { createMarkdown, loadBaseMd } from '../../docs-vue/plugins/markdown/markdown'
+import { demoPlugin } from '../../docs-vue/plugins/markdown/plugins/demo'
 
 const appRoot = path.resolve(import.meta.dirname, '..')
 const pagesRoot = path.join(appRoot, 'src/pages')

@@ -76,7 +76,7 @@ antd has built-in interaction animations to make enterprise-level pages more det
 Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Yuce Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 ```tsx
-import 'antd/dist/antd.css';
+import '@sue/design-web-react/dist/yc.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -85,7 +85,7 @@ export default () => (
 );
 ```
 
-`antd/dist/antd.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) to generate static styles.
+`@sue/design-web-react/dist/yc.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) to generate static styles.
 
 ```tsx
 import fs from 'fs';

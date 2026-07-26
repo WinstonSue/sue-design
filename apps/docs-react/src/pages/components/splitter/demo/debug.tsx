@@ -1,17 +1,17 @@
 import React from 'react';
-import { Flex, Splitter, Typography } from '@sue/design-web-react';
+import { Flex, Splitter } from '@sue/design-web-react';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>
-    <Typography.Title type="secondary" level={5} style={{ whiteSpace: 'nowrap' }}>
+    <h5 style={{ margin: 0, fontWeight: 600, fontSize: 16, color: 'rgba(0,0,0,0.45)', whiteSpace: 'nowrap' }}>
       Panel {props.text}
-    </Typography.Title>
+    </h5>
   </Flex>
 );
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">
-    <Typography.Title level={3}>[true, 0, false]</Typography.Title>
+    <h3 style={{ margin: '16px 0 8px', fontWeight: 600, fontSize: 20 }}>[true, 0, false]</h3>
     <Splitter style={{ height: 200, boxShadow: '0 0 10px rgba(0, 0, 0, 0.1)' }}>
       <Splitter.Panel>
         <Desc text={1} />
@@ -23,7 +23,7 @@ const App: React.FC = () => (
         <Desc text={3} />
       </Splitter.Panel>
     </Splitter>
-    <Typography.Title level={3}>[false, 0, true]</Typography.Title>
+    <h3 style={{ margin: '16px 0 8px', fontWeight: 600, fontSize: 20 }}>[false, 0, true]</h3>
     <Splitter style={{ height: 200, boxShadow: '0 0 10px rgba(0, 0, 0, 0.1)' }}>
       <Splitter.Panel resizable={false}>
         <Desc text={1} />
@@ -35,7 +35,7 @@ const App: React.FC = () => (
         <Desc text={3} />
       </Splitter.Panel>
     </Splitter>
-    <Typography.Title level={3}>Start have min & max</Typography.Title>
+    <h3 style={{ margin: '16px 0 8px', fontWeight: 600, fontSize: 20 }}>Start have min & max</h3>
     <Splitter style={{ height: 200, boxShadow: '0 0 10px rgba(0, 0, 0, 0.1)' }}>
       <Splitter.Panel min={50} max={100}>
         <Desc text={1} />
@@ -44,7 +44,7 @@ const App: React.FC = () => (
         <Desc text={2} />
       </Splitter.Panel>
     </Splitter>
-    <Typography.Title level={3}>End have min & max</Typography.Title>
+    <h3 style={{ margin: '16px 0 8px', fontWeight: 600, fontSize: 20 }}>End have min & max</h3>
     <Splitter style={{ height: 200, boxShadow: '0 0 10px rgba(0, 0, 0, 0.1)' }}>
       <Splitter.Panel>
         <Desc text={1} />

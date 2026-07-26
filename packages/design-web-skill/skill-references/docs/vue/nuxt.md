@@ -17,8 +17,8 @@ Create a Nuxt plugin and install the component library on the Vue app.
 ```ts
 // plugins/design-web.client.ts
 import DesignWeb from '@sue/design-web-vue'
-import '@sue/design-web-vue/dist/reset.css'
-import '@sue/design-web-vue/dist/antd.css'
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/yc.css'
 
 export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.use(DesignWeb)

@@ -130,21 +130,21 @@ antd styles will be encapsulated in `@layer` to lower the priority:
 
 ⚠️ zeroRuntime Scenario Notes (Added in 6.0.0)
 
-When `zeroRuntime` is enabled, Yuce Design’s styles are precompiled into a standalone `antd.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `antd.css` is placed inside the same layer (e.g., `layer(antd)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+When `zeroRuntime` is enabled, Yuce Design’s styles are precompiled into a standalone `yc.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `yc.css` is placed inside the same layer (e.g., `layer(yc)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
 
 ```css
 /* global.css / app.css */
 @layer theme, base, antd, components, utilities;
 
-/* The precompiled antd.css output by zeroRuntime must explicitly specify a layer */
-@import url(antd.css) layer(antd);
+/* The precompiled yc.css output by zeroRuntime must explicitly specify a layer */
+@import url(yc.css) layer(yc);
 ```
 
 If you cannot use the `@import ... layer()` syntax, you may wrap the content during your build process instead:
 
 ```css
 @layer antd {
-  /* contents of antd.css */
+  /* contents of yc.css */
 }
 ```
 
@@ -296,25 +296,25 @@ In global.css, adjust `@layer` to control the order of style override. Place `an
 @import 'tailwindcss';
 ```
 
-### reset.css and antd.css
+### reset.css and yc.css
 
-If you are using Yuce Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `antd.css` separately, you must also place it inside `layer(antd)` to keep the layer hierarchy consistent:
+If you are using Yuce Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `yc.css` separately, you must also place it inside `layer(yc)` to keep the layer hierarchy consistent:
 
 ```css
-/* Both reset.css and antd.css must specify a layer */
+/* Both reset.css and yc.css must specify a layer */
 @layer reset, antd;
 
 /* reset styles */
-@import url(reset.css) layer(reset);
+@import url(@sue/design-spec/reset.css) layer(reset);
 
 /* antd styles */
-@import url(antd.css) layer(antd);
+@import url(yc.css) layer(yc);
 ```
 
 This ensures that:
 
 - reset.css will not override Yuce Design styles that have been lowered via @layer
-- antd.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
+- yc.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
 - Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
 
 ### With other CSS-in-JS libraries

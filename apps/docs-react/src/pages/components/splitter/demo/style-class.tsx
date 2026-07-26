@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Splitter, Typography } from '@sue/design-web-react';
+import { Flex, Splitter } from '@sue/design-web-react';
 import type { GetProp, SplitterProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
@@ -8,9 +8,9 @@ const Desc: React.FC<Readonly<{ text?: string | number; style?: React.CSSPropert
 ) => {
   return (
     <Flex justify="center" align="center" style={{ height: '100%' }}>
-      <Typography.Title type="secondary" level={5} style={props.style}>
+      <h5 style={{ margin: 0, fontWeight: 600, fontSize: 16, color: 'rgba(0,0,0,0.45)', ...props.style }}>
         {props.text}
-      </Typography.Title>
+      </h5>
     </Flex>
   );
 };

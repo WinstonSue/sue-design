@@ -200,7 +200,8 @@ onBeforeUnmount(() => {
 在`main.ts`中导入样式文件：
 
 ```ts
-import '@sue/design-web-vue/dist/antd.css'
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/yc.css'
 ```
 
 在`App.vue`中配置主题：
@@ -212,7 +213,7 @@ import '@sue/design-web-vue/dist/antd.css'
 </template>
 ```
 
-`@sue/design-web-vue/dist/antd.css` 包含了所有 @sue/design-web-vue 组件的样式，但是不会包含 hashed class。
+`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/yc.css` 包含所有组件样式，但不包含 hashed class。
 
 ### 动态切换
 

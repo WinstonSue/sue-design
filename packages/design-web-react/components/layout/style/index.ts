@@ -171,6 +171,9 @@ const genLayoutStyle: GenerateStyle<LayoutToken, CSSObject> = (token) => {
   };
 };
 
+/** @deprecated empty map kept for Sider style hook parity with ant-design */
+export const DEPRECATED_TOKENS: [keyof ComponentToken, string][] = [];
+
 export const prepareComponentToken: GetDefaultToken<'Layout'> = (token) => {
   const {
     colorBgLayout,

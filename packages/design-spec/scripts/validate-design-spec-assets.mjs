@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { readdir } from "node:fs/promises";
+import { readFile, readdir, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { components, tokens } from "../spec-assets/index.ts";
@@ -37,6 +37,7 @@ async function main() {
 
   await assertNoImplementationAssets();
   await assertNoJsonAssets();
+  await assertResetCss();
   assertNoForbiddenFields("tokens.ts", tokens);
   assertTokens(tokens);
 
@@ -86,6 +87,23 @@ async function assertNoJsonAssets() {
   }
 }
 
+async function assertResetCss() {
+  const resetPath = path.join(assetRoot, "reset.css");
+  try {
+    const info = await stat(resetPath);
+    if (!info.isFile() || info.size === 0) {
+      errors.push("spec-assets/reset.css must be a non-empty file");
+      return;
+    }
+    const text = await readFile(resetPath, "utf8");
+    if (/@import\s+['"][^'"]*design-web/.test(text)) {
+      errors.push("spec-assets/reset.css must not import design-web packages");
+    }
+  } catch {
+    errors.push("spec-assets/reset.css is required");
+  }
+}
+
 async function listFiles(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
   const files = [];
@@ -117,6 +135,10 @@ function assertTokens(value) {
     if (!(field in value)) {
       errors.push(`tokens.ts is missing ${field}`);
     }
+  }
+
+  if (value.source !== "design-spec") {
+    errors.push('tokens.source must be "design-spec" (SSOT)');
   }
 
   for (const field of ["seedTokens", "aliasTokens", "componentTokens"]) {
@@ -225,3 +247,8 @@ function findForbiddenFields(value) {
 function isObject(value) {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
 }
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

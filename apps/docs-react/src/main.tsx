@@ -6,8 +6,9 @@ import zhCN from '@sue/design-web-react/locale/zh_CN'
 import { RouterProvider, createBrowserRouter } from 'react-router-dom'
 import { routes } from './routes'
 import './styles.css'
-import './assets/yc.css'
-import '../../docs/src/assets/styles/markdown/index.css'
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-react/dist/yc.css'
+import '../../docs-vue/src/assets/styles/markdown/index.css'
 
 const router = createBrowserRouter(routes)
 

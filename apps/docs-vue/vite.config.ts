@@ -8,7 +8,6 @@ import dayjsPlugin from 'vite-plugin-dayjs'
 import inspect from 'vite-plugin-inspect'
 import { tsxResolveTypes } from 'vite-plugin-tsx-resolve-types'
 
-import virtualAntdCss from './plugins/css-plugin'
 import cloudflareAnalytics from './plugins/cloudflare-analytics'
 import { mdPlugin } from './plugins/markdown'
 import { postcssIsolateStyles } from './plugins/markdown/isolateStyles.ts'
@@ -25,9 +24,6 @@ const docsBuildTarget = [
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
-    virtualAntdCss({
-      development: false,
-    }),
     dayjsPlugin(),
     mdPlugin(),
     tsxResolveTypes({
@@ -51,6 +47,11 @@ export default defineConfig({
   },
   resolve: {
     alias: [
+      {
+        // Static CSS comes from package dist (build:style), not src alias.
+        find: /^@sue\/design-web-vue\/dist\/(.*)$/,
+        replacement: path.resolve(baseUrl, '../../packages/design-web-vue/dist/$1'),
+      },
       {
         find: /^@sue\/design-web-vue$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web-vue/src'),
