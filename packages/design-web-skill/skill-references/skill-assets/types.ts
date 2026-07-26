@@ -3,7 +3,7 @@ export type RenderStrategy = "component" | "manual" | "service";
 export interface WebMappingRule {
   componentType: string;
   aliases?: string[];
-  importSource: "@sue/design-web";
+  importSource: "@sue/design-web-vue";
   importName: string | null;
   renderStrategy: RenderStrategy;
   props: Record<string, string>;

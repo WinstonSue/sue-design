@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web'
+import type { CalendarProps } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {

@@ -8,7 +8,7 @@ Set `icon` props to customize the icon.
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web'
+import { QuestionCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

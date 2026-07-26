@@ -5,7 +5,7 @@ import dayjsPkg from 'dayjs/package.json'
 import typescriptPkg from 'typescript/package.json'
 import vueTscPkg from 'vue-tsc/package.json'
 import vuePkg from 'vue/package.json'
-import antdvPkg from '../../../../../../packages/design-web/package.json'
+import antdvPkg from '../../../../../../packages/design-web-vue/package.json'
 
 function genFilesMap(title: string, code: string) {
   return {
@@ -14,7 +14,7 @@ function genFilesMap(title: string, code: string) {
       version: antdvPkg.version,
       private: true,
       dependencies: {
-        '@sue/design-web': antdvPkg.version,
+        '@sue/design-web-vue': antdvPkg.version,
         'dayjs': `^${dayjsPkg.version}`,
         'vue': `^${vuePkg.version}`,
       },
@@ -53,8 +53,8 @@ export default defineConfig({
 })`,
     'src/main.ts': `import { createApp } from 'vue';
 import App from './App.vue';
-import antd from '@sue/design-web';
-import '@sue/design-web/dist/reset.css';
+import antd from '@sue/design-web-vue';
+import '@sue/design-web-vue/dist/reset.css';
 
 const app = createApp(App);
 app.use(antd);
@@ -80,7 +80,7 @@ import Demo from './Demo.vue'
       extends: '@vue/tsconfig/tsconfig.dom.json',
       compilerOptions: {
         baseUrl: '.',
-        types: ['vite/client', '@sue/design-web/global'],
+        types: ['vite/client', '@sue/design-web-vue/global'],
         strict: true,
         noFallthroughCasesInSwitch: true,
         noUnusedLocals: true,

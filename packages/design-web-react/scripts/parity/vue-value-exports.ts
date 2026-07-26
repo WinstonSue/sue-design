@@ -1,5 +1,5 @@
 /**
- * Value exports from @sue/design-web `src/components.ts` (+ index theme/version).
+ * Value exports from @sue/design-web-vue `src/components.ts` (+ index theme/version).
  * Used as the SSOT allowlist for @sue/design-web-react public barrel parity.
  *
  * intentional-skip (framework): Vue Emits/Slots type-only symbols are not listed here.

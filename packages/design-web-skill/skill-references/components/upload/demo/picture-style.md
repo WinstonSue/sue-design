@@ -8,8 +8,8 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 
 ```vue
 <script setup lang="ts">
-import type { UploadFile } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
+import type { UploadFile } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

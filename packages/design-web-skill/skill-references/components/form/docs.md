@@ -102,7 +102,7 @@ Vue event names omit the React `on` prefix. For example, React `onValuesChange` 
 ### Methods 
 
 ```ts
-import { FormInstance } from '@sue/design-web'
+import { FormInstance } from '@sue/design-web-vue'
 
 const formRef = ref<FormInstance>()
 ```

@@ -7,9 +7,9 @@ Both the top navigation and the sidebar, commonly used in documentation site.
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Tabs by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web'
+import type { TabsProps } from '@sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   { key: '1', label: 'Tab 1', content: 'Content of Tab Pane 1' },

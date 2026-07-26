@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { App } from '@sue/design-web'
+import { App } from '@sue/design-web-vue'
 
 const { message, modal, notification } = App.useApp()
 

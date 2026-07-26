@@ -6,9 +6,9 @@
 
 ```vue
 <script setup lang="ts">
-import type { FloatButtonProps } from '@sue/design-web'
-import { QuestionCircleOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { FloatButtonProps } from '@sue/design-web-vue'
+import { QuestionCircleOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 

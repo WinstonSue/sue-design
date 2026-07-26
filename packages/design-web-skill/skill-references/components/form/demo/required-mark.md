@@ -8,8 +8,8 @@ Display required mark styles.
 
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web'
-import { InfoCircleOutlined } from '@sue/design-web'
+import type { FormProps } from '@sue/design-web-vue'
+import { InfoCircleOutlined } from '@sue/design-web-vue'
 import { h, reactive } from 'vue'
 
 const model = reactive({

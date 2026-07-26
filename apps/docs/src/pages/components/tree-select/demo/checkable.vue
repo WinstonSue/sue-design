@@ -7,7 +7,7 @@ Multiple and checkable.
 </docs>
 
 <script setup lang="ts">
-import { TreeSelect } from '@sue/design-web'
+import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT

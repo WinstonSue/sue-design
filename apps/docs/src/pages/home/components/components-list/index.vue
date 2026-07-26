@@ -3,8 +3,8 @@ import {
   CustomerServiceOutlined,
   QuestionCircleOutlined,
   SyncOutlined,
-} from '@sue/design-web'
-import { Card, DatePicker, FloatButton, Masonry, Splitter, SplitterPanel, Tour } from '@sue/design-web'
+} from '@sue/design-web-vue'
+import { Card, DatePicker, FloatButton, Masonry, Splitter, SplitterPanel, Tour } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { storeToRefs } from 'pinia'
 import { computed, h } from 'vue'

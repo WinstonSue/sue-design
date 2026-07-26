@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { CheckOutlined, CopyOutlined } from '@sue/design-web'
-import { message, theme } from '@sue/design-web'
+import { CheckOutlined, CopyOutlined } from '@sue/design-web-vue'
+import { message, theme } from '@sue/design-web-vue'
 import { createStyles } from 'antdv-style'
 import { storeToRefs } from 'pinia'
 import { computed, onBeforeUnmount, ref, watch } from 'vue'

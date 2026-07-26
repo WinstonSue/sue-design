@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Cascader } from '@sue/design-web'
+import { Cascader } from '@sue/design-web-vue'
 
 interface Option {
   value: string | number

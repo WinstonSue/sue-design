@@ -7,9 +7,9 @@ Use Aliyun OSS upload example.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
-import { message } from '@sue/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
+import { message } from '@sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface OSSDataType {

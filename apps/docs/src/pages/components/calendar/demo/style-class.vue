@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Calendar by passing
 </docs>
 
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web'
+import type { CalendarProps } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {

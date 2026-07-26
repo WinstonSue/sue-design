@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Id } from 'flexsearch'
 import type { RouteLocationRaw } from 'vue-router'
-import { AppstoreOutlined, FileTextOutlined, ProfileOutlined } from '@sue/design-web'
+import { AppstoreOutlined, FileTextOutlined, ProfileOutlined } from '@sue/design-web-vue'
 import { onClickOutside, useDebounceFn } from '@vueuse/core'
 import { Charset, Document } from 'flexsearch'
 import { storeToRefs } from 'pinia'

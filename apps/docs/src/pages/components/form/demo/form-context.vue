@@ -7,8 +7,8 @@ Coordinate data between multiple forms.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web'
-import { SmileOutlined, UserOutlined } from '@sue/design-web'
+import type { FormInstance } from '@sue/design-web-vue'
+import { SmileOutlined, UserOutlined } from '@sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface UserType { name: string, age: number }

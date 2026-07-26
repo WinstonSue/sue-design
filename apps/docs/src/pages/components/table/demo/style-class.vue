@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Table by passing ob
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 
 interface DataType {
   key?: string

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Icon } from '@sue/design-web'
+import { Icon } from '@sue/design-web-vue'
 
 defineOptions({ name: 'OutlinedIcon' })
 </script>

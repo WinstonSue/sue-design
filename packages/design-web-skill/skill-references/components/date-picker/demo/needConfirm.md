@@ -8,7 +8,7 @@ DatePicker will automatically determine whether to show a confirm button accordi
 
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web'
+import type { DatePickerProps } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateString) => {

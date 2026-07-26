@@ -8,8 +8,8 @@ Alternative display for picture-card.
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
-import { PlusOutlined } from '@sue/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import { PlusOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

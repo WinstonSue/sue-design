@@ -7,8 +7,8 @@ Use `beforeUpload` for transform file before request such as add a watermark.
 </docs>
 
 <script setup lang="ts">
-import type { UploadProps } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
+import type { UploadProps } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {

@@ -1,4 +1,4 @@
-import type { MenuItemType } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
 import type { InnerLocale } from '@/utils/locale'
 import locales from '@/locales'
 

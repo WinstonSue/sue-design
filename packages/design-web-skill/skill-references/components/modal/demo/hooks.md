@@ -9,7 +9,7 @@ Use `Modal.useModal` to get `contextHolder` with context accessible issue. Only 
 ```vue
 <script setup lang="ts">
 import type { InjectionKey, Ref } from 'vue'
-import { Modal } from '@sue/design-web'
+import { Modal } from '@sue/design-web-vue'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 const [modal, ContextModal] = Modal.useModal()

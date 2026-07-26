@@ -8,7 +8,7 @@ You can add custom styles by setting `button.classes` in ConfigProvider. This ex
 
 ```vue
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web'
+import { AntDesignOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

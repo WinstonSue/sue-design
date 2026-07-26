@@ -8,7 +8,7 @@ Implement a drag-and-drop operation column using native browser APIs.
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {

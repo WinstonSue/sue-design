@@ -8,7 +8,7 @@ Using `info.from` of `disabledDate` to limit the dynamic date range selection.
 
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web'
+import type { DatePickerProps } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()

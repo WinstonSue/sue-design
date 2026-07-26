@@ -7,7 +7,7 @@ Renders the default text of the trigger, effective when `showText` is `true`. Wh
 </docs>
 
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const value = shallowRef('#1677ff')

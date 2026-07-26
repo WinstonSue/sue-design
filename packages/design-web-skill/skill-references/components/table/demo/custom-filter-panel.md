@@ -10,8 +10,8 @@ Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`.
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
-import { SearchOutlined } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
+import { SearchOutlined } from '@sue/design-web-vue'
 import { h, nextTick, ref } from 'vue'
 
 interface DataType {

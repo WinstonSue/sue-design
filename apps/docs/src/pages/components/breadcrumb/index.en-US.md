@@ -97,7 +97,7 @@ The link of Breadcrumb item targets `#` by default, you can use `itemRender` slo
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web'
+import type { BreadcrumbProps } from '@sue/design-web-vue'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [

@@ -26,8 +26,8 @@ Figma 渲染规则维护在 `packages/design-ui-skill`，Vue3 TSX 映射规则�
 |----|------|
 | `packages/design-spec` | 规范资产包：中立组件语义、token、presets 与类型 |
 | `packages/design-ui-skill` | 设计稿生成 skill：面向 Figma 生成流程与渲染规则 |
-| `packages/design-web-skill` | 前端代码生成 skills：面向 Vue3 TSX 策略映射与 `@sue/design-web` 组件 API 资料 |
-| `packages/design-web` | Ylib Design Vue3 组件源码包（`@sue/design-web`），内部维护说明见 `packages/design-web/README.md` |
+| `packages/design-web-skill` | 前端代码生成 skills：面向 Vue3 TSX 策略映射与 `@sue/design-web-vue` 组件 API 资料 |
+| `packages/design-web-vue` | Ylib Design Vue3 组件源码包（`@sue/design-web-vue`），内部维护说明见 `packages/design-web-vue/README.md` |
 | `packages/design-web-scenarios` | 场景组件最佳实现占位包（`@sue/design-web-scenarios`） |
 
 ## Web 组件分层说明
@@ -36,11 +36,11 @@ Web 侧组件分层是项目级/组件库级定位，不属于 `design-web-skill
 
 | 分类 | 定位 | 四维规则 | 包归属 |
 |------|------|----------|--------|
-| `core` | 核心基础组件 | 高频、高稳定、高复用、低复杂度 | `@sue/design-web` |
-| `extended` | 扩展基础组件 | 低频、高稳定、高复用、低复杂度 | `@sue/design-web` |
+| `core` | 核心基础组件 | 高频、高稳定、高复用、低复杂度 | `@sue/design-web-vue` |
+| `extended` | 扩展基础组件 | 低频、高稳定、高复用、低复杂度 | `@sue/design-web-vue` |
 | `scenarios` | 场景组件最佳实现 | 高频、高稳定、复用和复杂度视场景而定 | `@sue/design-web-scenarios` |
 
-`core`、`extended`、`scenarios` 只表达组件定位和项目归属，不是导入子路径。消费方仍统一从 `@sue/design-web` 导入基础组件，不使用 `@sue/design-web/core` 或 `@sue/design-web/extended`。
+`core`、`extended`、`scenarios` 只表达组件定位和项目归属，不是导入子路径。消费方仍统一从 `@sue/design-web-vue` 导入基础组件，不使用 `@sue/design-web-vue/core` 或 `@sue/design-web-vue/extended`。
 
 ## Out of Scope（非目标范围）
 
@@ -53,7 +53,7 @@ Web 侧组件分层是项目级/组件库级定位，不属于 `design-web-skill
 
 - 设计侧输入：产品意图或 design-spec 节点 + `@sue/design-spec` 版本。
 - 设计侧输出：可落到 Figma 的组件实例、Frame 层级、token 应用与布局策略。
-- 前端侧输入：产品意图或 design-spec 节点 + `@sue/design-web` 组件源码版本。
+- 前端侧输入：产品意图或 design-spec 节点 + `@sue/design-web-vue` 组件源码版本。
 - 前端侧输出：Vue3 TSX 页面代码与可追踪的组件映射。
 
 ## 常用命令

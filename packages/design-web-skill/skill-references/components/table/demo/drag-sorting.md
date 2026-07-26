@@ -8,7 +8,7 @@ With custom elements, we can achieve drag-and-drop sorting using native browser 
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {

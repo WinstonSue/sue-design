@@ -8,7 +8,7 @@ Use the `color` prop to feed BorderBeam a solid color string or an array of grad
 
 ```vue
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@sue/design-web'
+import type { BorderBeamGradient } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface Preset {

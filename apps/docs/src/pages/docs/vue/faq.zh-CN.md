@@ -10,7 +10,7 @@ title: FAQ
 
 请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
 
-如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@sue/design-web` 依赖的 `dayjs` 版本是否一致**。
+如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@sue/design-web-vue` 依赖的 `dayjs` 版本是否一致**。
 
 ## 为什么时间类组件的国际化 locale 设置不生效？
 
@@ -30,4 +30,4 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 @sue/design-web 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 @sue/design-web-vue 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。

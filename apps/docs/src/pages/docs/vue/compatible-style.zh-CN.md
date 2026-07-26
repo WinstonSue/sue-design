@@ -9,7 +9,7 @@ title: 样式兼容
 
 Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
-| 特性 | @sue/design-web 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
+| 特性 | @sue/design-web-vue 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- |---------------| --- | --- | --- |
 | [:where 选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=1.0.0`     | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS 逻辑属性](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=1.0.0`     | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |

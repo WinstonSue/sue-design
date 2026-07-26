@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Mentions } from '@sue/design-web'
+import { Mentions } from '@sue/design-web-vue'
 
 const InternalMentions = Mentions._InternalPanelDoNotUseOrYouWillBeFired
 

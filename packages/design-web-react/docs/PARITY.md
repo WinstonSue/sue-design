@@ -1,6 +1,6 @@
-# design-web-react ↔ design-web parity
+# design-web-react ↔ design-web-vue parity
 
-SSOT: [`@sue/design-web`](../../design-web) Vue package (`src/components.ts` + README core/extended).
+SSOT: [`@sue/design-web-vue`](../../design-web-vue) Vue package (`src/components.ts` + README core/extended).
 
 ## Status legend
 

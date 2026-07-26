@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { MenuProps } from '@sue/design-web'
-import { AntDesignOutlined, BgColorsOutlined, CompressOutlined, LinkOutlined, MoonOutlined, ShopOutlined, SunOutlined, SyncOutlined } from '@sue/design-web'
-import { Modal } from '@sue/design-web'
+import type { MenuProps } from '@sue/design-web-vue'
+import { AntDesignOutlined, BgColorsOutlined, CompressOutlined, LinkOutlined, MoonOutlined, ShopOutlined, SunOutlined, SyncOutlined } from '@sue/design-web-vue'
+import { Modal } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, h } from 'vue'
 import ThemeIcon from '@/components/icons/theme.vue'

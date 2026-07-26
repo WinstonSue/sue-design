@@ -7,7 +7,7 @@ When validation fails or manually scroll to the error field.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web'
+import type { FormInstance } from '@sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()

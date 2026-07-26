@@ -7,7 +7,7 @@ You can control the rendering logic of the QR code in different states through t
 </docs>
 
 <script setup lang="ts">
-import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@sue/design-web'
+import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@sue/design-web-vue'
 
 const value = 'https://antdv-next.com'
 </script>

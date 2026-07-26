@@ -8,7 +8,7 @@ Basic usage.
 
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web'
+import type { MentionsOptionProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref<string>('@afc163')

@@ -1319,7 +1319,7 @@
   "language": "en-US",
   "source": {
     "componentsDir": "apps/docs/src/pages/components",
-    "repo": "repos/@sue/design-web"
+    "repo": "repos/@sue/design-web-vue"
   },
   "totals": {
     "components": 56,

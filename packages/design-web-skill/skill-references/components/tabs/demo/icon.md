@@ -8,8 +8,8 @@ The Tab with Icon.
 
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web'
-import { AndroidOutlined, AppleOutlined } from '@sue/design-web'
+import type { TabsProps } from '@sue/design-web-vue'
+import { AndroidOutlined, AppleOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const icons = [AppleOutlined, AndroidOutlined]

@@ -8,7 +8,7 @@ Round shape of Segmented.
 
 ```vue
 <script setup lang="ts">
-import { MoonOutlined, SunOutlined } from '@sue/design-web'
+import { MoonOutlined, SunOutlined } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const size = shallowRef<any>('medium')

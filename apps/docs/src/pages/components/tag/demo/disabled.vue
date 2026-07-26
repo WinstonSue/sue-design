@@ -7,8 +7,8 @@ Set the `disabled` property to make the tag unusable.
 </docs>
 
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web'
-import { message } from '@sue/design-web'
+import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
+import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const selectedTags = ref<string[]>(['Books'])

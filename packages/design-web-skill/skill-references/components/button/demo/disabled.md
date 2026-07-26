@@ -48,10 +48,10 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
       </yc-button>
     </yc-flex>
     <yc-flex gap="small">
-      <yc-button type="primary" href="https://@sue/design-web.com/index-cn">
+      <yc-button type="primary" href="https://@sue/design-web-vue.com/index-cn">
         Href Primary
       </yc-button>
-      <yc-button type="primary" href="https://@sue/design-web.com/index-cn" disabled>
+      <yc-button type="primary" href="https://@sue/design-web-vue.com/index-cn" disabled>
         Href Primary(disabled)
       </yc-button>
     </yc-flex>

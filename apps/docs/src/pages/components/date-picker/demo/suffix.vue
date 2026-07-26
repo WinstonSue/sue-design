@@ -8,7 +8,7 @@ Custom `prefix` and `suffixIcon`.
 
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { SmileOutlined } from '@sue/design-web'
+import { SmileOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const smileIcon = h(SmileOutlined)

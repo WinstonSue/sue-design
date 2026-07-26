@@ -8,7 +8,7 @@ Select multiple options. Disable the `checkbox` by adding the `disableCheckbox` 
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
 
 interface Option {
   value: string | number

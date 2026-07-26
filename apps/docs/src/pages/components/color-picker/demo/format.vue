@@ -7,7 +7,7 @@ Encoding formats, support `HEX`, `HSB`, `RGB`.
 </docs>
 
 <script setup lang="ts">
-import type { ColorPickerProps, ColorValueType } from '@sue/design-web'
+import type { ColorPickerProps, ColorValueType } from '@sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>

@@ -9,7 +9,7 @@ interface IpAddrResponse {
   }
 }
 
-const CN_SITE_ORIGIN = 'https://www.@sue/design-web.cn'
+const CN_SITE_ORIGIN = 'https://www.@sue/design-web-vue.cn'
 const GEO_IP_API_URL = 'https://v4_dx.boce.com:44433/ipaddr'
 const GEO_IP_TIMEOUT = 1200
 const GEO_REDIRECT_PREFERENCE_KEY = 'cn-site-redirect-preference'
@@ -20,8 +20,8 @@ export type GeoRedirectDecision = 'redirect' | 'prompt' | 'skip'
 function isComHost(hostname: string): boolean {
   const normalizedHostname = hostname.trim().toLowerCase().replace(/\.$/, '')
 
-  return normalizedHostname === '@sue/design-web.com'
-    || normalizedHostname === 'www.@sue/design-web.com'
+  return normalizedHostname === '@sue/design-web-vue.com'
+    || normalizedHostname === 'www.@sue/design-web-vue.com'
 }
 
 function isChinaMainlandVisit(from: string | undefined): boolean {

@@ -7,7 +7,7 @@ Add unit through `prefix` and `suffix`.
 </docs>
 
 <script lang="ts" setup>
-import { LikeOutlined } from '@sue/design-web'
+import { LikeOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

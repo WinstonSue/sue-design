@@ -8,7 +8,7 @@ You can use `scriptUrl`  to manage icons in one icon from multiple [iconfont.cn]
 
 ```vue
 <script setup lang="ts">
-import { createFromIconfontCN } from '@sue/design-web'
+import { createFromIconfontCN } from '@sue/design-web-vue'
 
 const IconFont = createFromIconfontCN({
   scriptUrl: [

@@ -7,7 +7,7 @@ Add status to Input with `status`, which could be `error` or `warning`.
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web'
+import { ClockCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

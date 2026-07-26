@@ -7,7 +7,7 @@ A loading indicator can be added to a button by setting the `loading` property o
 </docs>
 
 <script setup lang="ts">
-import { PoweroffOutlined, SyncOutlined } from '@sue/design-web'
+import { PoweroffOutlined, SyncOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const loadings = ref<boolean[]>([])

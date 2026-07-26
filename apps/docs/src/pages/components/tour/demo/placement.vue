@@ -7,7 +7,7 @@ Change the placement of the guide relative to the target, there are 12 placement
 </docs>
 
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web'
+import type { TourStepItem } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref = shallowRef()

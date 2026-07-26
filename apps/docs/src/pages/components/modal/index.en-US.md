@@ -203,7 +203,7 @@ When you need using Context, you can use `contextHolder` which created by `Modal
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web'
+import { Modal } from '@sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -252,9 +252,9 @@ Modal static methods create an instance without context connection. When you nee
 If you still need to use `Modal.xxx` static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web'
+import { App, ConfigProvider } from '@sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web/locale/zh_CN'
+import zhCN from '@sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

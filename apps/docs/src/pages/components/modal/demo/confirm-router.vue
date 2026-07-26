@@ -7,8 +7,8 @@
 </docs>
 
 <script setup lang="ts">
-import { ExclamationCircleOutlined } from '@sue/design-web'
-import { Button, Modal } from '@sue/design-web'
+import { ExclamationCircleOutlined } from '@sue/design-web-vue'
+import { Button, Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm

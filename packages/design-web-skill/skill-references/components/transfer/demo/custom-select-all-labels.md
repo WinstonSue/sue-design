@@ -8,7 +8,7 @@ Custom the labels for select all checkboxes.
 
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web'
+import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {

@@ -7,7 +7,7 @@ Avatar size can be automatically adjusted based on the screen size.
 </docs>
 
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web'
+import { AntDesignOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

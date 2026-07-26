@@ -7,8 +7,8 @@ Use `confirm()` to show a confirmation modal dialog. Let onCancel/onOk function 
 </docs>
 
 <script setup lang="ts">
-import { ExclamationCircleFilled } from '@sue/design-web'
-import { Modal } from '@sue/design-web'
+import { ExclamationCircleFilled } from '@sue/design-web-vue'
+import { Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm

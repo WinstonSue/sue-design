@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

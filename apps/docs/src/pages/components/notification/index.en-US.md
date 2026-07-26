@@ -152,7 +152,7 @@ Calling `notification` methods will render a new instance which does not inherit
 
 ```vue
 <script setup>
-import { notification } from '@sue/design-web'
+import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -169,9 +169,9 @@ const [api, ContextHolder] = notification.useNotification()
 If you still need to use static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web'
+import { App, ConfigProvider } from '@sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web/locale/zh_CN'
+import zhCN from '@sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web'
+import type { TreeSelectProps } from '@sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',

@@ -7,7 +7,7 @@ Using `gap` to control the radius of highlight area and the offset between highl
 </docs>
 
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web'
+import type { TourStepItem } from '@sue/design-web-vue'
 import { computed, ref, shallowRef } from 'vue'
 
 const tourNodeRef = shallowRef()

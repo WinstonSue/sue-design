@@ -7,7 +7,7 @@ support sfc mode
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleFilled } from '@sue/design-web'
+import { ClockCircleFilled } from '@sue/design-web-vue'
 </script>
 
 <template>

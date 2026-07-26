@@ -8,7 +8,7 @@ You can set the position of a button's icon by setting the `iconPlacement` to `s
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web'
+import { SearchOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const position = ref<'start' | 'end'>('end')

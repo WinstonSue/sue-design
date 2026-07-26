@@ -16,7 +16,7 @@
     "@vue/compiler-sfc": "catalog:docs",
     "@vueuse/core": "catalog:prod",
     "@sue/cssinjs": "workspace:^",
-    "@sue/design-web": "workspace:^",
+    "@sue/design-web-vue": "workspace:^",
     "antdv-style": "workspace:^",
     "dayjs": "catalog:prod",
     "es-toolkit": "catalog:prod",

@@ -1,6 +1,6 @@
 # Generation Info
 
-- Source: `repos/@sue/design-web`
+- Source: `repos/@sue/design-web-vue`
 - Git SHA: `460867f0c10866b998ebec9a89c30aede171e4c2`
 - Generated: 2026-05-18
 - Language: en-US

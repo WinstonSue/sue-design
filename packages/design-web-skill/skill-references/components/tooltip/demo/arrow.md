@@ -8,7 +8,7 @@ Support show, hide or keep arrow in the center.
 
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web'
+import type { TooltipProps } from '@sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)

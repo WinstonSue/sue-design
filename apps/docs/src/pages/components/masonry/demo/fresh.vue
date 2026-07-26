@@ -7,7 +7,7 @@ When `fresh` is enabled, the masonry will continuously monitor size changes of c
 </docs>
 
 <script setup lang="ts">
-import { Card } from '@sue/design-web'
+import { Card } from '@sue/design-web-vue'
 import { defineComponent, h, ref } from 'vue'
 
 const RandomHeightCard = defineComponent({

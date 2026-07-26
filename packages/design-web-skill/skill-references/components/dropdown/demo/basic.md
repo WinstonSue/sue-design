@@ -8,8 +8,8 @@ The most basic dropdown menu.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { DownOutlined, SmileOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined, SmileOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

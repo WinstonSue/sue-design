@@ -7,7 +7,7 @@ Multiple selection usage.
 </docs>
 
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web'
+import type { TreeSelectEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [

@@ -14,7 +14,7 @@ import {
   CloseCircleOutlined,
   ExclamationCircleOutlined,
   SyncOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 
 const variants = ['filled', 'solid', 'outlined'] as const
 const presets = [

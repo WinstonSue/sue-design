@@ -8,8 +8,8 @@ You can customize icons for different nodes.
 
 ```vue
 <script lang="ts" setup>
-import type { TreeDataNode } from '@sue/design-web'
-import { DownOutlined, FrownFilled, FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web'
+import type { TreeDataNode } from '@sue/design-web-vue'
+import { DownOutlined, FrownFilled, FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web-vue'
 import { h, ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

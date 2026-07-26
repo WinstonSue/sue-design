@@ -7,7 +7,7 @@ You can set the `color` and `variant` attributes at the same time can derive mor
 </docs>
 
 <script setup lang="ts">
-import { useResponsive } from '@sue/design-web'
+import { useResponsive } from '@sue/design-web-vue'
 
 const { xl } = useResponsive()
 </script>

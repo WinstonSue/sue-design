@@ -7,8 +7,8 @@ Use `prefix` to customize the prefix content, use `suffixIcon` to customize the 
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
-import { SmileOutlined } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
+import { SmileOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 interface Option {

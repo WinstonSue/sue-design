@@ -7,7 +7,7 @@ Use `treeLine` to show the line style.
 </docs>
 
 <script setup lang="ts">
-import { CarryOutOutlined } from '@sue/design-web'
+import { CarryOutOutlined } from '@sue/design-web-vue'
 import { h, ref } from 'vue'
 
 const treeData = [

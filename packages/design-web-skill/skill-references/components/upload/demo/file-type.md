@@ -8,7 +8,7 @@ Displays the corresponding by default by type icon
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
 import {
   FileExcelTwoTone,
   FilePdfTwoTone,
@@ -17,7 +17,7 @@ import {
   PaperClipOutlined,
   PictureTwoTone,
   PlusOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 import { h, ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

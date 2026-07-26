@@ -11,7 +11,7 @@ Here is [a complete demo](/components/layout/#layout-demo-side) with sider layou
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
 import {
   AppstoreOutlined,
   ContainerOutlined,
@@ -20,7 +20,7 @@ import {
   MenuFoldOutlined,
   MenuUnfoldOutlined,
   PieChartOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const collapsed = ref(false)

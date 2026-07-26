@@ -11,7 +11,7 @@ Setting the `content` property allows you to show a FloatButton with a descripti
 </docs>
 
 <script setup lang="ts">
-import { FileTextOutlined } from '@sue/design-web'
+import { FileTextOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

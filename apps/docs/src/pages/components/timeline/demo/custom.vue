@@ -7,8 +7,8 @@ Set a node as an icon or other custom element.
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import { ClockCircleOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const { token } = theme.useToken()

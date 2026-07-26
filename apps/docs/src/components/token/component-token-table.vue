@@ -4,8 +4,8 @@ import {
   LinkOutlined,
   QuestionCircleOutlined,
   RightOutlined,
-} from '@sue/design-web'
-import { theme } from '@sue/design-web'
+} from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import tokenMetaRes from '../../assets/token-meta.json'

@@ -8,7 +8,7 @@
 
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {

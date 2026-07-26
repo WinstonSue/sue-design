@@ -8,8 +8,8 @@ You can control the order of the expand and select columns by using `Table.EXPAN
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
-import { Table } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
+import { Table } from '@sue/design-web-vue'
 
 interface DataType {
   key: number

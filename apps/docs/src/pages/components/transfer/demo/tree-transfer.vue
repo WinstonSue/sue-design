@@ -7,7 +7,7 @@ Customize the render list with a Tree component.
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web'
+import type { TransferEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TreeNode {

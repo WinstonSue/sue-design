@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web'
+import type { FormInstance } from '@sue/design-web-vue'
 import { computed, onMounted, shallowRef } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

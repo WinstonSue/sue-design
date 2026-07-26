@@ -7,7 +7,7 @@ Compact layout component, suitable for combining input boxes, selectors and othe
 </docs>
 
 <script setup lang="ts">
-import { CopyOutlined } from '@sue/design-web'
+import { CopyOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const zhejiangJiangsuOptions = [

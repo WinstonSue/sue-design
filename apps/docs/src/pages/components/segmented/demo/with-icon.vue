@@ -7,7 +7,7 @@ Set icon for Segmented Item.
 </docs>
 
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web'
+import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const options = [

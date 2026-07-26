@@ -7,8 +7,8 @@ Controlled mode, for example, to work with `Form`.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web'
-import { Mentions } from '@sue/design-web'
+import type { FormInstance } from '@sue/design-web-vue'
+import { Mentions } from '@sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({

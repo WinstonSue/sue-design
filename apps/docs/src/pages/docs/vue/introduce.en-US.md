@@ -2,7 +2,7 @@
 title: Ant Design of Vue
 ---
 
-Following the Ant Design specification, we developed a Vue UI library `@sue/design-web` that contains a set of high quality components for building rich, interactive user interfaces.
+Following the Ant Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
@@ -33,7 +33,7 @@ Following the Ant Design specification, we developed a Vue UI library `@sue/desi
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> Dropped support of IE8 after `vue3`. `@sue/design-web` does not support IE by default. We recommend starting from `vue@3.5.x` version.
+> Dropped support of IE8 after `vue3`. `@sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
 
 ## Version
 
@@ -45,7 +45,7 @@ Following the Ant Design specification, we developed a Vue UI library `@sue/desi
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web --save' yarn='$ yarn add @sue/design-web' pnpm='$ pnpm install @sue/design-web --save' bun='$ bun add @sue/design-web'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-vue --save' yarn='$ yarn add @sue/design-web-vue' pnpm='$ pnpm install @sue/design-web-vue --save' bun='$ bun add @sue/design-web-vue'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm].
 
@@ -53,7 +53,7 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `antd`.
 
-We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web's npm package. You can also download these files directly from <!--[![CDNJS](https://img.shields.io/cdnjs/v/antdv-next.svg?style=flat-square)](https://cdnjs.com/libraries/antdv-next)，--> [![](https://data.jsdelivr.com/v1/package/npm/antdv-next/badge)](https://www.jsdelivr.com/package/npm/antdv-next) or [UNPKG](https://unpkg.com/antdv-next/dist/).
+We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web-vue's npm package. You can also download these files directly from <!--[![CDNJS](https://img.shields.io/cdnjs/v/antdv-next.svg?style=flat-square)](https://cdnjs.com/libraries/antdv-next)，--> [![](https://data.jsdelivr.com/v1/package/npm/antdv-next/badge)](https://www.jsdelivr.com/package/npm/antdv-next) or [UNPKG](https://unpkg.com/antdv-next/dist/).
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
@@ -78,7 +78,7 @@ We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web'
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web -->
+    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web-vue -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -92,7 +92,7 @@ We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web'
       const app = createApp({
         setup {
           return {
-            msg: "hello @sue/design-web",
+            msg: "hello @sue/design-web-vue",
           };
         },
       });
@@ -111,13 +111,13 @@ We provide `antd.js` and `reset.css` under the `dist` folder in @sue/design-web'
 </template>
 ```
 
-### Use modularized @sue/design-web
+### Use modularized @sue/design-web-vue
 
-`@sue/design-web` is a Pure ESM project and supports ES modules tree shaking by default.
+`@sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`@sue/design-web` is written in TypeScript with complete definitions.
+`@sue/design-web-vue` is written in TypeScript with complete definitions.
 
 ## Links
 

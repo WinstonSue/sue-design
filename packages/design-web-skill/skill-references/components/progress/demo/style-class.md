@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web'
+import type { ProgressProps } from '@sue/design-web-vue'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',

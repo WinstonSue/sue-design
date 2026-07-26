@@ -8,7 +8,7 @@ async.
 
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web'
+import type { MentionsOptionProps } from '@sue/design-web-vue'
 import { debounce } from 'es-toolkit'
 import { computed, shallowRef } from 'vue'
 

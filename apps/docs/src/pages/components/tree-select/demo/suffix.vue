@@ -7,8 +7,8 @@ Custom `prefix` and `suffixIcon`.
 </docs>
 
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web'
-import { SmileOutlined } from '@sue/design-web'
+import type { TreeSelectEmits } from '@sue/design-web-vue'
+import { SmileOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [

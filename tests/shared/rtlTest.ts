@@ -2,7 +2,7 @@ import type { Component, VNode } from 'vue'
 
 import { h } from 'vue'
 import { describe, expect, it } from 'vitest'
-import ConfigProvider from '../../packages/design-web/src/config-provider'
+import ConfigProvider from '../../packages/design-web-vue/src/config-provider'
 import { mount } from '../utils'
 
 type RtlSource = Component | (() => VNode | VNode[] | string | null)

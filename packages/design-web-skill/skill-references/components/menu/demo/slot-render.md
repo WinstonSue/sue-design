@@ -8,8 +8,8 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { ClockCircleFilled } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { ClockCircleFilled } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

@@ -7,9 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of Card by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { CardProps } from '@sue/design-web'
-import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { CardProps } from '@sue/design-web-vue'
+import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()

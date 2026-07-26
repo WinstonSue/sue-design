@@ -7,7 +7,7 @@ Set `virtual` to enable virtual scroll, and `scroll.x` and `scroll.y` must be se
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface RecordType {

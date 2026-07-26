@@ -53,7 +53,7 @@ Skills 可以包含三种类型的内容，每种在不同时间加载：
 通过 Skills CLI 安装 Antdv Next 技能集：
 
 ```bash
-npx skills add @sue/design-web/skills
+npx skills add @sue/design-web-vue/skills
 ```
 
 ## 使用方法
@@ -61,7 +61,7 @@ npx skills add @sue/design-web/skills
 安装后，AI Agent 会在与 Antdv Next 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
 
 ```
-use @sue/design-web skill, <你的需求>
+use @sue/design-web-vue skill, <你的需求>
 ```
 
 这样可以显式触发技能；否则可能因匹配度不足导致触发不稳定。
@@ -70,22 +70,22 @@ use @sue/design-web skill, <你的需求>
 
 **基础组件开发**：
 ```
-use @sue/design-web skill, 创建一个包含表单验证的登录页面
+use @sue/design-web-vue skill, 创建一个包含表单验证的登录页面
 ```
 
 **复杂交互**：
 ```
-use @sue/design-web skill, 实现一个带搜索、分页和筛选功能的数据表格
+use @sue/design-web-vue skill, 实现一个带搜索、分页和筛选功能的数据表格
 ```
 
 **组件定制**：
 ```
-use @sue/design-web skill, 根据 AGENTS.md 规范重构 Button 组件，确保 Props/Emits/Slots 定义正确
+use @sue/design-web-vue skill, 根据 AGENTS.md 规范重构 Button 组件，确保 Props/Emits/Slots 定义正确
 ```
 
 **问题诊断**：
 ```
-use @sue/design-web skill, 为什么我的 Form 组件验证不生效？
+use @sue/design-web-vue skill, 为什么我的 Form 组件验证不生效？
 ```
 
 ## 技术实现
@@ -96,7 +96,7 @@ Antdv Next Skills 遵循标准 Skill 结构：
 
 ```yaml
 ---
-name: @sue/design-web
+name: @sue/design-web-vue
 description: Antdv Next 组件库开发专家...
 ---
 

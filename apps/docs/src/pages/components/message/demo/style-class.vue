@@ -8,7 +8,7 @@ You can customize the [semantic dom](#semantic-dom) style of messages by passing
 
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

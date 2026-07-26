@@ -8,7 +8,7 @@ Disabled a tab.
 
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web'
+import type { TabsProps } from '@sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {

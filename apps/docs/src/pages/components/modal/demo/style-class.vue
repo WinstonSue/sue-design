@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Modal by passing ob
 </docs>
 
 <script setup lang="ts">
-import type { ModalProps } from '@sue/design-web'
+import type { ModalProps } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)

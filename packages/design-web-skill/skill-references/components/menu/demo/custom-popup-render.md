@@ -8,8 +8,8 @@ Use the `popupRender` prop to customize submenu popup rendering.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const { token } = theme.useToken()

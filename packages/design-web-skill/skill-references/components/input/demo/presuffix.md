@@ -8,7 +8,7 @@ Add a prefix or suffix icons inside input.
 
 ```vue
 <script setup lang="ts">
-import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web'
+import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

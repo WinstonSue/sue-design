@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitest/config'
 
 const resolvePath = (path: string) => fileURLToPath(new URL(path, import.meta.url))
-const requireFromDesignWeb = createRequire(resolvePath('./packages/design-web/package.json'))
+const requireFromDesignWeb = createRequire(resolvePath('./packages/design-web-vue/package.json'))
 const vueJsxModule = requireFromDesignWeb('@vitejs/plugin-vue-jsx') as {
   default?: () => unknown
 } & (() => unknown)
@@ -24,12 +24,12 @@ export default defineConfig({
   resolve: {
     alias: {
       '/@tests': resolvePath('./tests'),
-      '@vue/test-utils': resolvePath('./packages/design-web/node_modules/@vue/test-utils/dist/vue-test-utils.esm-bundler.mjs'),
-      'vue/server-renderer': resolvePath('./packages/design-web/node_modules/vue/server-renderer/index.js'),
-      'vue': resolvePath('./packages/design-web/node_modules/vue/dist/vue.runtime.esm-bundler.js'),
+      '@vue/test-utils': resolvePath('./packages/design-web-vue/node_modules/@vue/test-utils/dist/vue-test-utils.esm-bundler.mjs'),
+      'vue/server-renderer': resolvePath('./packages/design-web-vue/node_modules/vue/server-renderer/index.js'),
+      'vue': resolvePath('./packages/design-web-vue/node_modules/vue/dist/vue.runtime.esm-bundler.js'),
       '@sue/cssinjs/cssinjs-utils': resolvePath('./packages/cssinjs/src/cssinjs-utils/index.ts'),
       '@sue/cssinjs': resolvePath('./packages/cssinjs/src/index.ts'),
-      '@sue/design-web': resolvePath('./packages/design-web/src/index.ts'),
+      '@sue/design-web-vue': resolvePath('./packages/design-web-vue/src/index.ts'),
     },
   },
 })

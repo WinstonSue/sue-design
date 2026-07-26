@@ -8,7 +8,7 @@ Multiple line tree node.
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

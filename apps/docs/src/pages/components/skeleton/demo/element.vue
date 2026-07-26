@@ -7,7 +7,7 @@ Skeleton Button, Avatar, Input, Image and Node.
 </docs>
 
 <script setup lang="ts">
-import { DotChartOutlined } from '@sue/design-web'
+import { DotChartOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 type SizeType = 'large' | 'medium' | 'small'

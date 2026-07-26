@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-scenarios",
   "version": "0.0.3-beta",
-  "description": "Ylib Design Web 场景实现 skill：指导使用 @sue/design-web 编写企业级 Vue3 TSX 页面",
+  "description": "Ylib Design Web 场景实现 skill：指导使用 @sue/design-web-vue 编写企业级 Vue3 TSX 页面",
   "type": "module",
   "bin": {
     "design-web-scenarios": "./bin/install.mjs",

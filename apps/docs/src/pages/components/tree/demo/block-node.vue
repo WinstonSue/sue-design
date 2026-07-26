@@ -7,7 +7,7 @@ Make tree nodes fill the remaining horizontal space.
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web'
+import type { TreeDataNode } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

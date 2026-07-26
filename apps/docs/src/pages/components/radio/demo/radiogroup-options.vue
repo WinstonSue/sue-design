@@ -7,7 +7,7 @@ Render radios by configuring `options`. Radio type can also be set through the `
 </docs>
 
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web'
+import type { CheckboxOptionType } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const plainOptions = ['Apple', 'Pear', 'Orange']

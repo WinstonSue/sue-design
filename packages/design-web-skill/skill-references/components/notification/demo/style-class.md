@@ -7,7 +7,7 @@
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@sue/design-web'
+import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 

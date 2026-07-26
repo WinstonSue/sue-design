@@ -1,2 +1,2 @@
 /// <reference types="vite/client" />
-/// <reference types="@sue/design-web/global" />
+/// <reference types="@sue/design-web-vue/global" />

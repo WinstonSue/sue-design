@@ -7,8 +7,8 @@ A loading indicator can be added to a button by setting the `loading` property.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { DownOutlined, EllipsisOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined, EllipsisOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [

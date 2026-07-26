@@ -1,5 +1,5 @@
 {
-  "name": "@sue/design-web",
+  "name": "@sue/design-web-vue",
   "type": "module",
   "version": "0.0.3-beta",
   "description": "Ylib Design Vue3 Component Library",
@@ -178,7 +178,7 @@
     "build:token": "run-p build:token-meta build:token-statistic",
     "build:style": "cross-env NODE_ENV=production  tsx ./scripts/style/build-style.ts",
     "prepublish": "pnpm build",
-    "bump": "bumpp --commit \"chore(release): @sue/design-web %s\" --push --tag \"@sue/design-web@%s\""
+    "bump": "bumpp --commit \"chore(release): @sue/design-web-vue %s\" --push --tag \"@sue/design-web-vue@%s\""
   },
   "dependencies": {
     "@ant-design/colors": "^7.2.1",

@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { DatePickerProps } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()

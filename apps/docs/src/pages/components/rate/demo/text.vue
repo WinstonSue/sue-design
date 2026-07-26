@@ -7,7 +7,7 @@ Add copywriting in rate components.
 </docs>
 
 <script setup lang="ts">
-import type { RateProps } from '@sue/design-web'
+import type { RateProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 function getDescTitle(value: number, desc: RateProps['tooltips']) {

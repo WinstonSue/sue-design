@@ -8,8 +8,8 @@
       "@/*": ["./src/*"],
       "@antdv-next/cssinjs": ["../../packages/cssinjs/src/index.ts"],
       "@antdv-next/cssinjs/cssinjs-utils": ["../../packages/cssinjs/src/cssinjs-utils/index.ts"],
-      "antdv-next": ["../../packages/design-web/src/index.ts"],
-      "antdv-next/*": ["../../packages/design-web/src/*"],
+      "antdv-next": ["../../packages/design-web-vue/src/index.ts"],
+      "antdv-next/*": ["../../packages/design-web-vue/src/*"],
       "@antdv-next/pro": ["./src/pro/index.ts"],
       "@antdv-next/pro/*": ["./src/pro/*"]
     },

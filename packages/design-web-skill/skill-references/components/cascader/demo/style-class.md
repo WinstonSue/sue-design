@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web'
+import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
 
 interface Option {
   value: string

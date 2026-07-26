@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@sue/design-web": "workspace:^",
+    "@sue/design-web-vue": "workspace:^",
     "vue": "catalog:prod"
   },
   "devDependencies": {

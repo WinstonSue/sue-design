@@ -7,7 +7,7 @@ Customize the dropdown menu via `popupRender`. If you want to close the dropdown
 </docs>
 
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web'
+import { PlusOutlined } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 let index = 0

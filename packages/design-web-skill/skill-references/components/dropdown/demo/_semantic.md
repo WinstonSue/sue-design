@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { DeleteOutlined, DownOutlined, EditOutlined, SaveOutlined } from '@sue/design-web'
+import { DeleteOutlined, DownOutlined, EditOutlined, SaveOutlined } from '@sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web'
+import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useConfig } from '@sue/design-web/config-provider/context'
+import { useConfig } from '@sue/design-web-vue/config-provider/context'
 
 const config = useConfig()
 </script>

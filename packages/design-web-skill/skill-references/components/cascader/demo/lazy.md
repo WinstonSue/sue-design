@@ -10,7 +10,7 @@ Load options lazily with `loadData`.
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {

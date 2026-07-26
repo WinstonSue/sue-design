@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { CategoriesKeys } from './field'
-import * as DesignWeb from '@sue/design-web'
+import * as DesignWeb from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, h, ref } from 'vue'
 import { useLocale } from '@/composables/use-locale'

@@ -8,7 +8,7 @@ Make it vertical.
 
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web'
+import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
 
 const iconObj: Record<string, any> = {
   List: BarsOutlined,

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Modal } from '@sue/design-web'
+import { Modal } from '@sue/design-web-vue'
 
 /** Test usage. Do not use in your production. */
 const InternalPanel = (Modal as any)._InternalPanelDoNotUseOrYouWillBeFired

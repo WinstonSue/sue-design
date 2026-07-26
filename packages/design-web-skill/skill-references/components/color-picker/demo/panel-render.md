@@ -9,7 +9,7 @@ Rendering of the free control panel via `panelRender`.
 ```vue
 <script setup lang="ts">
 import { cyan, generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme

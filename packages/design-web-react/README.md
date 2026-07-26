@@ -2,7 +2,7 @@
 
 公司内部 React 组件源码包，作为 `@sue/design-web-react` 的统一组件库入口维护。
 
-与 Vue 包 [`@sue/design-web`](../design-web) 对齐：同一套公共导出、ConfigProvider、`yc` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
+与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`yc` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
 
 ## 项目定位
 
@@ -50,4 +50,4 @@ export default () => (
 )
 ```
 
-默认样式前缀为 `yc`（与 Vue 包 `@sue/design-web` 一致）。
+默认样式前缀为 `yc`（与 Vue 包 `@sue/design-web-vue` 一致）。

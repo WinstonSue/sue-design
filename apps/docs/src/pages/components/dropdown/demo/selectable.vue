@@ -7,8 +7,8 @@ Configure the `selectable` property in `menu` to enable selectable ability.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { DownOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

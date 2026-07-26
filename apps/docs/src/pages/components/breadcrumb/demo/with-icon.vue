@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@sue/design-web'
+import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const items = [

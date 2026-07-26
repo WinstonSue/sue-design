@@ -7,8 +7,8 @@ A group of radio components.
 </docs>
 
 <script setup lang="ts">
-import type { RadioOptionType } from '@sue/design-web'
-import { BarChartOutlined, DotChartOutlined, LineChartOutlined, PieChartOutlined } from '@sue/design-web'
+import type { RadioOptionType } from '@sue/design-web-vue'
+import { BarChartOutlined, DotChartOutlined, LineChartOutlined, PieChartOutlined } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const iconsMap: any = {

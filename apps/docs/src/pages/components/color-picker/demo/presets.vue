@@ -8,7 +8,7 @@ Set the presets color of the color picker.
 
 <script setup lang="ts">
 import { generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme

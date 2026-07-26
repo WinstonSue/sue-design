@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web'
+import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
 
 const tagStyles = {
   root: {

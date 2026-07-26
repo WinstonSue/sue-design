@@ -7,7 +7,7 @@
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@sue/design-web'
+import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 

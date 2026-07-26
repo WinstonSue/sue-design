@@ -7,7 +7,7 @@ Use `Drawer.useDrawer` to create a context-aware `contextHolder` and open or upd
 </docs>
 
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web'
+import { Drawer } from '@sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 

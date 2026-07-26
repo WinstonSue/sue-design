@@ -7,7 +7,7 @@ Select use [virtual scroll] which get better performance, turn off it by setting
 </docs>
 
 <script setup lang="ts">
-import type { SelectProps } from '@sue/design-web'
+import type { SelectProps } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: SelectProps['options'] = []

@@ -7,7 +7,7 @@ Change the shape of the FloatButton with the `shape` property.
 </docs>
 
 <script setup lang="ts">
-import { CustomerServiceOutlined } from '@sue/design-web'
+import { CustomerServiceOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

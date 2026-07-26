@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { AlipayCircleOutlined, HeartOutlined, TeamOutlined, UserOutlined, WechatOutlined } from '@sue/design-web'
-import { message } from '@sue/design-web'
+import { AlipayCircleOutlined, HeartOutlined, TeamOutlined, UserOutlined, WechatOutlined } from '@sue/design-web-vue'
+import { message } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, reactive, ref, shallowRef, watch } from 'vue'
 import { useRouter } from 'vue-router'

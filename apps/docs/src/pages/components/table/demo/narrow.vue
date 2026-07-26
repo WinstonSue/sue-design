@@ -7,7 +7,7 @@ There are two compacted table sizes: `medium` and `small`. The `small` size is u
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 
 interface DataType {
   key: string

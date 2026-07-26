@@ -8,9 +8,9 @@ A button is on the left, and a related functional menu is on the right. You can 
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web'
-import { message } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web-vue'
+import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { AntDesignOutlined, CheckOutlined, CloseOutlined, DownOutlined } from '@sue/design-web'
-import { message, Modal, theme, Tooltip } from '@sue/design-web'
+import { AntDesignOutlined, CheckOutlined, CloseOutlined, DownOutlined } from '@sue/design-web-vue'
+import { message, Modal, theme, Tooltip } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import Tilt from './tilt.vue'

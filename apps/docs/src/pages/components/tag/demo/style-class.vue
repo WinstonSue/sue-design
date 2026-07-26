@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Tag by passing obje
 </docs>
 
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web'
+import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
 
 const tagStyles = {
   root: {

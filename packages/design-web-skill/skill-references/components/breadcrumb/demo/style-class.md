@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web'
+import type { BreadcrumbProps } from '@sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',

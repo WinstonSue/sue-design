@@ -8,7 +8,7 @@ Used in standalone when children is empty.
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web'
+import { ClockCircleOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const show = ref(true)

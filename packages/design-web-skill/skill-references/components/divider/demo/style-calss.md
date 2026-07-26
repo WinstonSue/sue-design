@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { DividerProps } from '@sue/design-web'
+import type { DividerProps } from '@sue/design-web-vue'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',

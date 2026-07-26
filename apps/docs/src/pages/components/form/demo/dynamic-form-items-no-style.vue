@@ -7,7 +7,7 @@ Combine fields with noStyle form items.
 </docs>
 
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web'
+import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
 import { reactive } from 'vue'
 
 const model = reactive({

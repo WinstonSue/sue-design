@@ -7,9 +7,9 @@ Custom action.
 </docs>
 
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web'
-import { EllipsisOutlined } from '@sue/design-web'
-import { Button } from '@sue/design-web'
+import type { TourStepItem } from '@sue/design-web-vue'
+import { EllipsisOutlined } from '@sue/design-web-vue'
+import { Button } from '@sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()

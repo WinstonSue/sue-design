@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { AnchorProps } from '@sue/design-web'
+import type { AnchorProps } from '@sue/design-web-vue'
 
 const classesObject: AnchorProps['classes'] = {
   root: 'demo-anchor-root',

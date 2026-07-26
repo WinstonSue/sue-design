@@ -8,7 +8,7 @@ Input type of password.
 
 ```vue
 <script setup lang="ts">
-import { EyeInvisibleOutlined, EyeTwoTone } from '@sue/design-web'
+import { EyeInvisibleOutlined, EyeTwoTone } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const passwordVisible = ref(false)

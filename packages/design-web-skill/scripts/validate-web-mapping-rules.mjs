@@ -21,8 +21,8 @@ for (const [index, rule] of webMappingRules.rules.entries()) {
     continue;
   }
 
-  if (rule.importSource !== "@sue/design-web") {
-    errors.push(`${label} importSource must be @sue/design-web`);
+  if (rule.importSource !== "@sue/design-web-vue") {
+    errors.push(`${label} importSource must be @sue/design-web-vue`);
   }
 
   if (!validRenderStrategies.has(rule.renderStrategy)) {

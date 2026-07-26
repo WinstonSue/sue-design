@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web'
+import { SearchOutlined } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { onMounted, ref, useTemplateRef } from 'vue'
 import { RouterLink } from 'vue-router'

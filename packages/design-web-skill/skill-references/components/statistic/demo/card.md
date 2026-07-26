@@ -8,7 +8,7 @@ Display statistic data in Card.
 
 ```vue
 <script setup lang="ts">
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web'
+import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

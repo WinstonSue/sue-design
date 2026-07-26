@@ -7,9 +7,9 @@ Display lunar calendar, solar terms and other information.
 </docs>
 
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web'
+import type { CalendarProps } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { HolidayUtil, Lunar } from 'lunar-typescript'
 import { ref } from 'vue'

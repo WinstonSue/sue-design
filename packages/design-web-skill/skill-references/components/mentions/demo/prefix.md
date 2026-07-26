@@ -8,7 +8,7 @@ Customize Trigger Token by `prefix` props. Default to `@`, `Array<string>` also 
 
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits } from '@sue/design-web'
+import type { MentionsEmits } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const mockData = {

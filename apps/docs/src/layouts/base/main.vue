@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { MenuProps } from '@sue/design-web'
+import type { MenuProps } from '@sue/design-web-vue'
 import type { AntdvMenuItem } from '../../config/menu/interface'
-import { LeftOutlined, RightOutlined } from '@sue/design-web'
+import { LeftOutlined, RightOutlined } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'

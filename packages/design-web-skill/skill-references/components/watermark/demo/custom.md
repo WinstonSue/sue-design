@@ -8,7 +8,7 @@ Preview the watermark effect by configuring custom parameters.
 
 ```vue
 <script setup lang="ts">
-import type { ColorValueType, WatermarkProps } from '@sue/design-web'
+import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({

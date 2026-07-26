@@ -13,7 +13,7 @@ The level of the aside navigation is scalable. The first, second, and third leve
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web'
+import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
 import {
   DesktopOutlined,
   FileOutlined,
@@ -22,8 +22,8 @@ import {
   RightOutlined,
   TeamOutlined,
   UserOutlined,
-} from '@sue/design-web'
-import { theme } from '@sue/design-web'
+} from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

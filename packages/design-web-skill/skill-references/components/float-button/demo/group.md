@@ -8,7 +8,7 @@ When multiple buttons are used together, `<yc-float-button-group />` is recommen
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web'
+import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

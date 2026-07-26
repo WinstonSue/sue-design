@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import { computed, ref, watch } from 'vue'
 
 defineOptions({

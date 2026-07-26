@@ -7,7 +7,7 @@ Change the suggestions placement.
 </docs>
 
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web'
+import type { MentionsProps } from '@sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {

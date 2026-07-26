@@ -8,7 +8,7 @@ Jump to a page directly.
 
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web'
+import type { PaginationEmits } from '@sue/design-web-vue'
 
 const handleChange: PaginationEmits['change'] = (pageNumber) => {
   console.log('Page: ', pageNumber)

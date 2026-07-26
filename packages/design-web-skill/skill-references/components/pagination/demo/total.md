@@ -8,7 +8,7 @@ You can show the total number of data by setting `showTotal`.
 
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web'
+import type { PaginationProps } from '@sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[0]}-${range[1]} of ${total} items`

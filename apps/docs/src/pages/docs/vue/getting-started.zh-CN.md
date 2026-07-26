@@ -20,7 +20,7 @@ Antdv Next 致力于提供给程序员**愉悦**的开发体验。
 
 ### 2. 使用组件
 
-直接用下面的代码替换 `App.vue` 的内容，用 Sfc 的方式直接使用 `@sue/design-web` 组件。
+直接用下面的代码替换 `App.vue` 的内容，用 Sfc 的方式直接使用 `@sue/design-web-vue` 组件。
 
 ```vue
 <script setup lang="ts">
@@ -44,29 +44,29 @@ const value = ref
 
 ### 引入按需加载
 
-`@sue/design-web`默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web';` 就会有按需加载的效果。
+`@sue/design-web-vue`默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-vue';` 就会有按需加载的效果。
 
 ### 借助`unplugin-vue-components`实现自动按需加载
 
 你可以通过 [unplugin-vue-components]来实现自动按需加载。
 
-我们提供了库适配器的库`@sue/design-web/auto-import-resolver`
+我们提供了库适配器的库`@sue/design-web-vue/auto-import-resolver`
 
 #### 安装
 
 <InstallDependencies
-  npm='$ npm i @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  yarn='$ yarn add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  pnpm='$ pnpm add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  bun='$ bun add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  npm='$ npm i @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  yarn='$ yarn add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  pnpm='$ pnpm add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  bun='$ bun add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
 />
 
 #### 使用
 
-> 这里只介绍vite的使用方式，具体的请参考[@sue/design-web/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web/auto-import-resolver)
+> 这里只介绍vite的使用方式，具体的请参考[@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver)
 
 ```ts
-import { AntdvNextResolver } from '@sue/design-web/auto-import-resolver'
+import { AntdvNextResolver } from '@sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 

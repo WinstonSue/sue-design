@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { Frontmatter } from '@/composables/doc-page.ts'
-import { WechatOutlined } from '@sue/design-web'
-import { QRCode } from '@sue/design-web'
-import throttleByAnimationFrameFn from '@sue/design-web/_util/throttleByAnimationFrame'
+import { WechatOutlined } from '@sue/design-web-vue'
+import { QRCode } from '@sue/design-web-vue'
+import throttleByAnimationFrameFn from '@sue/design-web-vue/_util/throttleByAnimationFrame'
 import { h, shallowRef, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import DocHeading from '@/components/docs/heading.vue'

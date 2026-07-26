@@ -8,7 +8,7 @@ Use `renderTabBar` with a sticky container to pin the tab bar.
 
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TabItem {

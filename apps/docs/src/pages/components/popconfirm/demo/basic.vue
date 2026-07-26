@@ -7,7 +7,7 @@ The basic example supports the title and description props of confirmation.
 </docs>
 
 <script setup lang="ts">
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

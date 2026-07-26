@@ -64,7 +64,7 @@ If there are special needs (only modifying single component language), Please us
 
 ```vue
 <script setup lang="ts">
-import zhCN from '@sue/design-web/locale/zh_CN'
+import zhCN from '@sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'

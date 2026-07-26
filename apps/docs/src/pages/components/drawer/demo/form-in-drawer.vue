@@ -7,7 +7,7 @@ Use a form in Drawer with bottom actions. Wrap body content with Flex `full -> f
 </docs>
 
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web'
+import { PlusOutlined } from '@sue/design-web-vue'
 import { reactive, ref } from 'vue'
 
 const open = ref(false)

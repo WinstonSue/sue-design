@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Select } from '@sue/design-web'
+import { Select } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const open = ref(true)

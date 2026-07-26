@@ -7,7 +7,7 @@ Customize separator for each other.
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web'
+import type { BreadcrumbItemType } from '@sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {

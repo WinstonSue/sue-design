@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Tree by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web'
+import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

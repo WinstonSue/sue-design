@@ -7,9 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of the Dropdown by pas
 </docs>
 
 <script setup lang="ts">
-import type { DropdownProps, MenuItemType } from '@sue/design-web'
-import { DownOutlined, LogoutOutlined, SettingOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined, LogoutOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 

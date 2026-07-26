@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { FastColor } from '@ant-design/fast-color'
-import { theme } from '@sue/design-web'
-import getAlphaColor from '@sue/design-web/theme/util/getAlphaColor'
+import { theme } from '@sue/design-web-vue'
+import getAlphaColor from '@sue/design-web-vue/theme/util/getAlphaColor'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import { shouldShowBeian } from '@/utils/beian'
@@ -24,7 +24,7 @@ const details = {
   Resources: [
     { name: 'Ant Design of React', url: 'https://ant.design/docs/react/introduce-cn' },
     { name: 'Ant Design of Angular', url: 'https://ng.ant.design/docs/introduce/zh' },
-    { name: 'Antdv Next X', url: 'https://x.@sue/design-web.com/' },
+    { name: 'Antdv Next X', url: 'https://x.@sue/design-web-vue.com/' },
   ],
   Community: [
     { name: 'Change Log', url: '/components/changelog' },

@@ -1,6 +1,6 @@
 import type { AntdvMenuItem } from './interface'
 import type { InnerLocale } from '@/utils/locale'
-import { version } from '@sue/design-web'
+import { version } from '@sue/design-web-vue'
 import locales from '@/locales'
 
 // Helper function to convert nested component locales to flat structure

@@ -7,7 +7,7 @@ You can customize the semantic dom style of Transfers by passing objects/functio
 </docs>
 
 <script setup lang="ts">
-import type { TransferProps } from '@sue/design-web'
+import type { TransferProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const mockData = Array.from({ length: 20 }).map<any>((_, i) => ({

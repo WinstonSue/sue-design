@@ -7,7 +7,7 @@ This will simply display a red badge, without a specific count. If count equals 
 </docs>
 
 <script setup lang="ts">
-import { NotificationOutlined } from '@sue/design-web'
+import { NotificationOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

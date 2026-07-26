@@ -8,8 +8,8 @@ Dynamically add and remove items. The `layoutChange` event provides column infor
 
 ```vue
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import { CloseOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

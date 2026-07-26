@@ -8,7 +8,7 @@ Choose built-in image.
 
 ```vue
 <script setup lang="ts">
-import { Empty } from '@sue/design-web'
+import { Empty } from '@sue/design-web-vue'
 </script>
 
 <template>

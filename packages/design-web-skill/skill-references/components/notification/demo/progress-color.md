@@ -8,7 +8,7 @@ Customize the progress bar color by configuring the component token.
 
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web'
+import { notification } from '@sue/design-web-vue'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 

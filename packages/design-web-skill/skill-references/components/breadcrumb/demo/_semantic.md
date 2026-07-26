@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@sue/design-web'
+import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

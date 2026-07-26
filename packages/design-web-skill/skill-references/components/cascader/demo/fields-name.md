@@ -8,7 +8,7 @@ Custom field names.
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
 
 interface Option {
   code: string

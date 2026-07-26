@@ -91,7 +91,7 @@ const componentRuleOverrides: Partial<
 
 const directRules = directComponentTypes.map((componentType) => ({
   componentType,
-  importSource: "@sue/design-web",
+  importSource: "@sue/design-web-vue",
   importName: componentType,
   renderStrategy: "component",
   props: {},
@@ -106,7 +106,7 @@ export const webMappingRules = {
     ...directRules,
     {
       componentType: "Select",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: "Select",
       renderStrategy: "component",
       props: {
@@ -127,7 +127,7 @@ export const webMappingRules = {
     },
     {
       componentType: "Drawer",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: "Drawer",
       renderStrategy: "component",
       props: {
@@ -152,7 +152,7 @@ export const webMappingRules = {
     },
     {
       componentType: "Grid",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: "Row",
       renderStrategy: "component",
       props: {
@@ -163,11 +163,11 @@ export const webMappingRules = {
         default: "Use Row children; wrap child nodes in Col when column spans are known.",
       },
       events: {},
-      notes: "Grid is implemented by Row/Col exports in @sue/design-web.",
+      notes: "Grid is implemented by Row/Col exports in @sue/design-web-vue.",
     },
     {
       componentType: "Message",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: "message",
       renderStrategy: "service",
       props: {
@@ -180,7 +180,7 @@ export const webMappingRules = {
     },
     {
       componentType: "Notification",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: "notification",
       renderStrategy: "service",
       props: {
@@ -194,7 +194,7 @@ export const webMappingRules = {
     },
     {
       componentType: "List",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: null,
       renderStrategy: "manual",
       props: {
@@ -206,19 +206,19 @@ export const webMappingRules = {
         default: "Render item rows/cards manually.",
       },
       events: {},
-      notes: "List is in design-spec but is not exported by @sue/design-web yet.",
+      notes: "List is in design-spec but is not exported by @sue/design-web-vue yet.",
     },
     {
       componentType: "Icon",
-      importSource: "@sue/design-web",
+      importSource: "@sue/design-web-vue",
       importName: null,
       renderStrategy: "manual",
       props: {
-        name: "Use an approved project icon source when available; do not invent @sue/design-web Icon imports.",
+        name: "Use an approved project icon source when available; do not invent @sue/design-web-vue Icon imports.",
       },
       slots: {},
       events: {},
-      notes: "Icon is a semantic placeholder; @sue/design-web currently relies on icon packages and component-specific icon props.",
+      notes: "Icon is a semantic placeholder; @sue/design-web-vue currently relies on icon packages and component-specific icon props.",
     },
   ],
 } satisfies WebMappingRules;

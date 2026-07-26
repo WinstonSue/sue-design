@@ -7,7 +7,7 @@ Triggers for customizing color panels.
 </docs>
 
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web'
+import type { ColorValueType } from '@sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>

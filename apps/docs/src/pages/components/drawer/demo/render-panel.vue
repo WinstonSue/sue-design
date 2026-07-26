@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web'
+import { Drawer } from '@sue/design-web-vue'
 
 const InternalDrawer = (Drawer as any)._InternalPanelDoNotUseOrYouWillBeFired
 </script>

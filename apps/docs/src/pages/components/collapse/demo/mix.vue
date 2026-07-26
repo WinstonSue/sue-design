@@ -7,7 +7,7 @@
 </docs>
 
 <script setup lang="ts">
-import { Collapse } from '@sue/design-web'
+import { Collapse } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const text = `

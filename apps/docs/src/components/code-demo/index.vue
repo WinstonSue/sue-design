@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { CheckOutlined, CopyOutlined, EditOutlined, ThunderboltOutlined } from '@sue/design-web'
+import { CheckOutlined, CopyOutlined, EditOutlined, ThunderboltOutlined } from '@sue/design-web-vue'
 import { aquaBlue, atomDark } from '@codesandbox/sandpack-themes'
 import { useClipboard, useDebounceFn } from '@vueuse/core'
 import { SandpackProvider } from 'sandpack-vue3'
@@ -15,7 +15,7 @@ import { getId } from '@/components/code-demo/utils/getId'
 import ExternalLink from '@/components/icons/external-link.vue'
 import { useLocale } from '@/composables/use-locale'
 import { useAppStore } from '@/stores/app.ts'
-import antdvPkg from '../../../../../packages/design-web/package.json'
+import antdvPkg from '../../../../../packages/design-web-vue/package.json'
 import { openStackBlitz } from './utils/stackblitz'
 
 type DemoCodeType = 'ts' | 'js'
@@ -156,7 +156,7 @@ const titleRef = shallowRef<HTMLElement>()
 
 function handleStackBlitz() {
   if (activeSourceCode.value) {
-    const title = `${titleRef.value?.textContent || 'Antdv Next Demo'} - @sue/design-web@${antdvPkg.version}`
+    const title = `${titleRef.value?.textContent || 'Antdv Next Demo'} - @sue/design-web-vue@${antdvPkg.version}`
     openStackBlitz(title, activeSourceCode.value)
   }
 }

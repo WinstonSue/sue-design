@@ -10,7 +10,7 @@ Table with editable rows.
 
 ```vue
 <script setup lang="ts">
-import type { FormInstance, TableProps } from '@sue/design-web'
+import type { FormInstance, TableProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {

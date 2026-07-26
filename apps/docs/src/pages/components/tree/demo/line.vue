@@ -7,8 +7,8 @@ Tree with connected line between nodes, turn on by `showLine`, customize the pre
 </docs>
 
 <script lang="ts" setup>
-import type { TreeDataNode, TreeEmits } from '@sue/design-web'
-import { CarryOutOutlined, CheckOutlined, FormOutlined } from '@sue/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import { CarryOutOutlined, CheckOutlined, FormOutlined } from '@sue/design-web-vue'
 import { h, ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

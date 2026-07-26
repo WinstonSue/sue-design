@@ -7,7 +7,7 @@ Use `oneWay` to make Transfer the one way style.
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web'
+import type { TransferEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {

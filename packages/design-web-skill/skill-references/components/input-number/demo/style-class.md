@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web'
+import type { InputNumberProps } from '@sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',

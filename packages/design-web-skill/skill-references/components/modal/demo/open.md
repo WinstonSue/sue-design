@@ -8,7 +8,7 @@ Open a regular modal imperatively with `Modal.open`, then update and destroy it 
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web'
+import { Modal } from '@sue/design-web-vue'
 
 function openModal() {
   const instance = Modal.open({

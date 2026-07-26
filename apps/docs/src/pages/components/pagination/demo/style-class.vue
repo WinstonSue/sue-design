@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Pagination by passi
 </docs>
 
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web'
+import type { PaginationProps } from '@sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()

@@ -8,7 +8,7 @@ There are three sizes of an Input box: `large` (40px), `medium` (32px) and `smal
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web'
+import { UserOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref()

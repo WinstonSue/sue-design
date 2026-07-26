@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { LoadingOutlined } from '@sue/design-web'
+import { LoadingOutlined } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'

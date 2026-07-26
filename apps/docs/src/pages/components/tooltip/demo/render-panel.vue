@@ -7,7 +7,7 @@ Debug usage. Do not use in your production.
 </docs>
 
 <script setup lang="ts">
-import { Tooltip } from '@sue/design-web'
+import { Tooltip } from '@sue/design-web-vue'
 
 const InternalTooltip = Tooltip._InternalPanelDoNotUseOrYouWillBeFired
 </script>

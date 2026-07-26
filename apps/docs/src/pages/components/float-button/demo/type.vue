@@ -7,7 +7,7 @@ Change the type of the FloatButton with the `type` property.
 </docs>
 
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web'
+import { QuestionCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

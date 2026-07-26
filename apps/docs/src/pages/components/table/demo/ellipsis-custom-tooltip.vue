@@ -7,7 +7,7 @@ Ellipsis cell content via setting `column.ellipsis.showTitle`, use `Tooltip` ins
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 
 interface DataType {
   key: string

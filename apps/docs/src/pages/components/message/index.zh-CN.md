@@ -123,7 +123,7 @@ message.config({
 
 ```vue
 <script setup>
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = message.useMessage()
 </script>
@@ -140,9 +140,9 @@ const [api, ContextHolder] = message.useMessage()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web'
+import { App, ConfigProvider } from '@sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web/locale/zh_CN'
+import zhCN from '@sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

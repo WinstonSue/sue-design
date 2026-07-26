@@ -8,7 +8,7 @@ Set summary content by `summary` prop. Sync column fixed status with `Table.Summ
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 
 interface DataType {
   key: string

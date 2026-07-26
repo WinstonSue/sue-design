@@ -7,7 +7,7 @@ We can set the date format by `format`. When `format` is an array, the input box
 </docs>
 
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web'
+import type { DatePickerProps } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 import { shallowRef } from 'vue'

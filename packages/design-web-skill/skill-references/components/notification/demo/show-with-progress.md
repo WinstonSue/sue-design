@@ -8,7 +8,7 @@ Show progress bar for auto-closing notification.
 
 ```vue
 <script lang="ts" setup>
-import { notification } from '@sue/design-web'
+import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 

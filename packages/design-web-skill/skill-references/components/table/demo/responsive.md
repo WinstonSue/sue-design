@@ -8,7 +8,7 @@ Responsive columns.
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 
 interface DataType {
   key: string

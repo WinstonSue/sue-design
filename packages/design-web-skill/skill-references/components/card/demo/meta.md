@@ -8,7 +8,7 @@ A Card that supports `cover`, `avatar`, `title` and `description`.
 
 ```vue
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web'
+import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

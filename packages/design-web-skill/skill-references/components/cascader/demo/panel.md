@@ -8,7 +8,7 @@ Used for inline view case.
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {

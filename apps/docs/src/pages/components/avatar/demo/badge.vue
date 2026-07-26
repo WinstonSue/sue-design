@@ -7,7 +7,7 @@ Usually used for reminders and notifications.
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web'
+import { UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

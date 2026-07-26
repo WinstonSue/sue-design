@@ -225,7 +225,7 @@ function buildSemanticJson(entries: SemanticJsonEntry[], repoRoot: string, compo
     language: 'en-US',
     source: {
       componentsDir: normalizePath(path.relative(repoRoot, componentsDir)),
-      repo: 'repos/@sue/design-web',
+      repo: 'repos/@sue/design-web-vue',
     },
     totals: {
       components: Object.keys(componentIndex).length,

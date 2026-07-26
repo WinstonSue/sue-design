@@ -7,7 +7,7 @@ Add a prefix or suffix inside input.
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web'
+import { UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

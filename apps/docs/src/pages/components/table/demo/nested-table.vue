@@ -7,8 +7,8 @@ Showing more detailed info of every row.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
-import { DownOutlined } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
+import { DownOutlined } from '@sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string

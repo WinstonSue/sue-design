@@ -7,8 +7,8 @@ Component Token Debug.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
+import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

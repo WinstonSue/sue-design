@@ -8,8 +8,8 @@ The default trigger mode is `hover`, you can change it to `contextMenu`. The pop
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

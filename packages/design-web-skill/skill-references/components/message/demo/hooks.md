@@ -8,7 +8,7 @@ Use `message.useMessage` to get `contextHolder` with context accessible issue. P
 
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web'
+import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

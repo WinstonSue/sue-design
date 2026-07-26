@@ -13,7 +13,7 @@ import {
   LinkOutlined,
   MailOutlined,
   SettingOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 import { computed, ref, shallowRef, watch } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')

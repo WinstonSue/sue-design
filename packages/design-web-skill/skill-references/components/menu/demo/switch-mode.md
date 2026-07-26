@@ -8,14 +8,14 @@ Show the dynamic switching mode (between `inline` and `vertical`).
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
 import {
   AppstoreOutlined,
   CalendarOutlined,
   LinkOutlined,
   MailOutlined,
   SettingOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 import { h, ref } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')

@@ -13,8 +13,8 @@ By using `itemRender`, we can integrate upload with drag to implement drag sorti
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
+import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([

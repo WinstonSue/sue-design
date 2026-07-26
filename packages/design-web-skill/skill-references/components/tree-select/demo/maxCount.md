@@ -8,8 +8,8 @@ You can set the `maxCount` prop to control the max number of items can be select
 
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web'
-import { TreeSelect } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web-vue'
+import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3

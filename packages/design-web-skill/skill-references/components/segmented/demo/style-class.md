@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { SegmentedProps } from '@sue/design-web'
-import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@sue/design-web'
+import type { SegmentedProps } from '@sue/design-web-vue'
+import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const classes: SegmentedProps['classes'] = {

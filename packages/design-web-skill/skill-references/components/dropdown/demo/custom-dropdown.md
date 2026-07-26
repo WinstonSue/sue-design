@@ -8,9 +8,9 @@ Customize the dropdown menu via `popupRender`. If you don't need the Menu conten
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { DownOutlined } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { DownOutlined } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [

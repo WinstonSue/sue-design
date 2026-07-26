@@ -7,8 +7,8 @@ Submenus open as pop-ups.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)

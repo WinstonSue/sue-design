@@ -7,9 +7,9 @@
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadProps } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
-import { message, Upload } from '@sue/design-web'
+import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
+import { message, Upload } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'

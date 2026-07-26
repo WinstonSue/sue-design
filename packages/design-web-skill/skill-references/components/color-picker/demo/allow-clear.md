@@ -8,7 +8,7 @@ Clear Color.
 
 ```vue
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web'
+import type { ColorValueType } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')

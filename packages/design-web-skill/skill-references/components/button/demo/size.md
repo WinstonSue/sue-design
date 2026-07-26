@@ -10,8 +10,8 @@ If a large or small button is desired, set the `size` property to either `large`
 
 ```vue
 <script setup lang="ts">
-import type { SizeType } from '@sue/design-web'
-import { DownloadOutlined } from '@sue/design-web'
+import type { SizeType } from '@sue/design-web-vue'
+import { DownloadOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const size = ref<SizeType>('large')

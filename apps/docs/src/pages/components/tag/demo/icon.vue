@@ -7,7 +7,7 @@ You can add a custom icon to the tag via the `icon` slot.
 </docs>
 
 <script setup lang="ts">
-import { FacebookOutlined, LinkedinOutlined, TwitterOutlined, YoutubeOutlined } from '@sue/design-web'
+import { FacebookOutlined, LinkedinOutlined, TwitterOutlined, YoutubeOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const checked = ref<[boolean, boolean, boolean, boolean]>([true, false, false, false])

@@ -7,7 +7,7 @@ Toggle validation rules dynamically.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web'
+import type { FormInstance } from '@sue/design-web-vue'
 import { reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()

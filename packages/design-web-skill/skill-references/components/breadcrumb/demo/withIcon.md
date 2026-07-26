@@ -8,8 +8,8 @@ The icon should be placed in front of the text.
 
 ```vue
 <script lang="ts" setup>
-import type { BreadcrumbItemType } from '@sue/design-web'
-import { HomeOutlined, UserOutlined } from '@sue/design-web'
+import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {

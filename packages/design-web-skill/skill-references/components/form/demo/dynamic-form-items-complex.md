@@ -8,7 +8,7 @@ Complex nested dynamic form items.
 
 ```vue
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web'
+import { CloseOutlined } from '@sue/design-web-vue'
 import { reactive } from 'vue'
 
 interface SubItem { first: string, second: string }

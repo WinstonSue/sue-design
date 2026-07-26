@@ -8,7 +8,7 @@ Modify theme by `theme` prop.
 
 ```vue
 <script setup lang="ts">
-import type { Color } from '@sue/design-web'
+import type { Color } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 interface ThemeData {

@@ -8,7 +8,7 @@ Display value within it's situation with `formatter`, and we usually use `parser
 
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web'
+import type { InputNumberProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 function onChange(value: number | null) {

@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-Import icons from `@sue/design-web`, component name of icons with different theme is the icon name suffixed by the theme name. Specify the `spin` property to show the spinning animation.
+Import icons from `@sue/design-web-vue`, component name of icons with different theme is the icon name suffixed by the theme name. Specify the `spin` property to show the spinning animation.
 
 ## Source
 
@@ -14,7 +14,7 @@ import {
   SettingFilled,
   SmileOutlined,
   SyncOutlined,
-} from '@sue/design-web'
+} from '@sue/design-web-vue'
 </script>
 
 <template>

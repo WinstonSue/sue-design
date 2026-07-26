@@ -8,7 +8,7 @@ You can customize the semantic dom style of Select by passing objects/functions 
 
 ```vue
 <script setup lang="ts">
-import { MehOutlined } from '@sue/design-web'
+import { MehOutlined } from '@sue/design-web-vue'
 
 const options = [
   { value: 'GuangZhou', label: 'GuangZhou' },

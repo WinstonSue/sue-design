@@ -8,7 +8,7 @@ Use Space.Compact create compact style, See the [Space.Compact](../../space/docs
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web'
+import { SearchOutlined } from '@sue/design-web-vue'
 
 // const options = [
 //   {

@@ -8,7 +8,7 @@ Custom `prefix` and `suffixIcon`.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web'
+import { SmileOutlined } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 

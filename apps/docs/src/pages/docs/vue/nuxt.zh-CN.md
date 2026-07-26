@@ -2,35 +2,35 @@
 title: Nuxt支持
 ---
 
-`@sue/design-web/nuxt` 是 `@sue/design-web` 官方提供的 Nuxt 模块。
+`@sue/design-web-vue/nuxt` 是 `@sue/design-web-vue` 官方提供的 Nuxt 模块。
 
 ## 版本要求
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @sue/design-web >= 1.0.4
-- @sue/design-web >= 1.0.1
+- @sue/design-web-vue >= 1.0.4
+- @sue/design-web-vue >= 1.0.1
 
 ## 安装
 
 ```shell
-npx nuxi@latest module add @sue/design-web/nuxt
+npx nuxi@latest module add @sue/design-web-vue/nuxt
 ```
 
 或手动安装依赖：
 
 <InstallDependencies
-  npm='$ npm i -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
-  yarn='$ yarn add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
-  pnpm='$ pnpm add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
-  bun='$ bun add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
+  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
 />
 
 ## 配置
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web/nuxt'],
+  modules: ['@sue/design-web-vue/nuxt'],
   antd: {
     icon: true,
   },
@@ -56,7 +56,7 @@ export default defineNuxtConfig({
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-web/dist/reset.css'],
+  css: ['@sue/design-web-vue/dist/reset.css'],
 })
 ```
 
@@ -65,8 +65,8 @@ export default defineNuxtConfig({
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-web/dist/reset.css',
-    '@sue/design-web/dist/antd.css',
+    '@sue/design-web-vue/dist/reset.css',
+    '@sue/design-web-vue/dist/antd.css',
   ],
 })
 ```
@@ -75,7 +75,7 @@ export default defineNuxtConfig({
 
 | 选项 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
-| `icon` | `boolean` | `false` | 是否自动注册 `@sue/design-web` 图标组件。 |
+| `icon` | `boolean` | `false` | 是否自动注册 `@sue/design-web-vue` 图标组件。 |
 | `prefix` | `string` | `'A'` | 自动注册组件的统一前缀。 |
 | `include` | `ComponentName[]` | `undefined` | 仅注册列表中的组件，优先级高于 `exclude`。 |
 | `exclude` | `ComponentName[]` | `undefined` | 当未设置 `include` 时，排除列表中的组件。 |
@@ -92,13 +92,13 @@ export default defineNuxtConfig({
 `assets/entry.css`
 
 ```css
-@import "@sue/design-web/dist/reset.css";
+@import "@sue/design-web-vue/dist/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web/nuxt'],
+  modules: ['@sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
   antd: {
     prefix: 'A',

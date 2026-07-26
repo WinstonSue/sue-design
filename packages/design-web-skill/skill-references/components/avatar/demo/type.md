@@ -8,7 +8,7 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web'
+import { UserOutlined } from '@sue/design-web-vue'
 
 const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
 </script>

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Descriptions by pas
 </docs>
 
 <script setup lang="ts">
-import type { DescriptionsProps } from '@sue/design-web'
+import type { DescriptionsProps } from '@sue/design-web-vue'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',

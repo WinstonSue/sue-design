@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Popconfirm by passi
 </docs>
 
 <script setup lang="ts">
-import type { PopconfirmProps } from '@sue/design-web'
+import type { PopconfirmProps } from '@sue/design-web-vue'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',

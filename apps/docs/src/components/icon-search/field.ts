@@ -1,4 +1,4 @@
-import * as DesignWeb from '@sue/design-web'
+import * as DesignWeb from '@sue/design-web-vue'
 
 export const all = Object.keys(DesignWeb)
   .filter(n => /(Outlined|Filled|TwoTone)$/.test(n))

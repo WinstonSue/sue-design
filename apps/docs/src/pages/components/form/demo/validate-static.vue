@@ -7,7 +7,7 @@ Custom validation status display.
 </docs>
 
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web'
+import { SmileOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

@@ -8,8 +8,8 @@ Vertical menu with inline submenus.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 function handleClick(e: any) {

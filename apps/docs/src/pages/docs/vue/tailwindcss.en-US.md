@@ -12,38 +12,38 @@ Before anything else, wrap the `App.vue` entry with `yc-app` so the runtime has 
 </template>
 ```
 
-If you want to keep using Tailwind CSS in an `@sue/design-web` project while aligning utility classes with Ant Design design tokens, use `@sue/design-web/tailwind`.
+If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Ant Design design tokens, use `@sue/design-web-vue/tailwind`.
 
-This plugin maps Ant Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web` runtime theming.
+This plugin maps Ant Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
 
 ## Version Compatibility
 
-`@sue/design-web/tailwind` ships in lockstep with `@sue/design-web`. Pick the matching version from the table below:
+`@sue/design-web-vue/tailwind` ships in lockstep with `@sue/design-web-vue`. Pick the matching version from the table below:
 
-| `@sue/design-web` | `@sue/design-web/tailwind` | Notes |
+| `@sue/design-web-vue` | `@sue/design-web-vue/tailwind` | Notes |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
-| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
+| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
 
-> When you bump `@sue/design-web` to 1.3.0, bump `@sue/design-web/tailwind` to `>=1.1.0` together. If you are still on @sue/design-web 1.2.x or earlier, pin `@sue/design-web/tailwind` to the 1.0.x line.
+> When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/tailwind` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## Package Info
 
-- Package: `@sue/design-web/tailwind`
+- Package: `@sue/design-web-vue/tailwind`
 - `peerDependencies`: `tailwindcss >= 3.0.0`
 
 ## Installation
 
-For @sue/design-web 1.3.0+:
+For @sue/design-web-vue 1.3.0+:
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web/tailwind@^1.1.0
+pnpm add -D tailwindcss @sue/design-web-vue/tailwind@^1.1.0
 ```
 
-For @sue/design-web 1.2.x and earlier:
+For @sue/design-web-vue 1.2.x and earlier:
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web/tailwind@~1.0
+pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 ```
 
 ## When to use it
@@ -52,14 +52,14 @@ This package is a good fit when:
 
 - your project already uses Tailwind CSS
 - you want utilities aligned with Ant Design design tokens
-- you want to keep the Tailwind workflow while integrating `@sue/design-web` theme variables
+- you want to keep the Tailwind workflow while integrating `@sue/design-web-vue` theme variables
 - you need runtime theme switching instead of fixed build-time colors
 
 If you prefer an UnoCSS-based approach, see the [UnoCSS](/docs/vue/unocss) guide.
 
 ## Tailwind CSS v4 (Recommended)
 
-Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.1.0, `@sue/design-web/tailwind` ships **two parallel entries**:
+Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.1.0, `@sue/design-web-vue/tailwind` ships **two parallel entries**:
 
 | Entry | Utility example | When to use |
 | --- | --- | --- |
@@ -74,10 +74,10 @@ Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.
 @import "tailwindcss";
 
 /* Pick one — classic entry */
-@import "@sue/design-web/tailwind/theme.css";
+@import "@sue/design-web-vue/tailwind/theme.css";
 
 /* Or — namespace-safe entry (recommended) */
-@import "@sue/design-web/tailwind/compat.css";
+@import "@sue/design-web-vue/tailwind/compat.css";
 ```
 
 ### Option 2: Generate theme CSS dynamically
@@ -88,7 +88,7 @@ If you need a custom CSS variable prefix or namespace, use the generators export
 import {
   generateCompatThemeCSS,
   generateThemeCSS,
-} from '@sue/design-web/tailwind/v4'
+} from '@sue/design-web-vue/tailwind/v4'
 
 // Classic entry (default antPrefix='ant')
 const css = generateThemeCSS({
@@ -106,7 +106,7 @@ const compatCss = generateCompatThemeCSS({
 
 ### compat.css options
 
-- `antPrefix`: the @sue/design-web CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
+- `antPrefix`: the @sue/design-web-vue CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
 - `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-ant-primary`, `--padding-ant-lg`, `--text-ant-lg`. Also emits `@utility p-ant-lg { padding: var(--padding-ant-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
 - `prefix`: extra prefixed utility shortcuts (e.g. `yc-bg-primary`, `yc-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
 - `allowPrefixedUtilities`: toggle the prefixed shortcuts. Disable it to keep only the namespaced tokens in `@theme inline`
@@ -118,7 +118,7 @@ If you are still on Tailwind CSS v3, use the plugin form.
 ### Basic setup
 
 ```ts
-import antdPlugin from '@sue/design-web/tailwind'
+import antdPlugin from '@sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -129,7 +129,7 @@ export default {
 ### Custom setup
 
 ```ts
-import { createAntdPlugin } from '@sue/design-web/tailwind'
+import { createAntdPlugin } from '@sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -219,7 +219,7 @@ export default {
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web 1.2.x or earlier, pin `@sue/design-web/tailwind` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
@@ -241,7 +241,7 @@ This plugin relies on Ant Design CSS variables, so your app should already be wr
 
 ```vue
 <script setup lang="ts">
-import { ConfigProvider } from '@sue/design-web'
+import { ConfigProvider } from '@sue/design-web-vue'
 </script>
 
 <template>

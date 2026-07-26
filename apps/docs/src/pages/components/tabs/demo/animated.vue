@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web'
+import type { TabsProps } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const inkBar = ref(true)

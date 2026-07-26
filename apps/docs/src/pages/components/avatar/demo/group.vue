@@ -7,7 +7,7 @@ Avatar group display.
 </docs>
 
 <script setup lang="ts">
-import { AntDesignOutlined, UserOutlined } from '@sue/design-web'
+import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>

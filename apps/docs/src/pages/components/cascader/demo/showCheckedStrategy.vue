@@ -7,8 +7,8 @@ Shows a selected item in a box using `showCheckedStrategy`.
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web'
-import { Cascader } from '@sue/design-web'
+import type { CascaderEmits } from '@sue/design-web-vue'
+import { Cascader } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const SHOW_CHILD = Cascader.SHOW_CHILD

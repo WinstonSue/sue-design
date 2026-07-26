@@ -7,9 +7,9 @@ Custom validation feedback icons.
 </docs>
 
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web'
-import { AlertFilled, CloseSquareFilled } from '@sue/design-web'
-import { Tooltip } from '@sue/design-web'
+import type { FormProps } from '@sue/design-web-vue'
+import { AlertFilled, CloseSquareFilled } from '@sue/design-web-vue'
+import { Tooltip } from '@sue/design-web-vue'
 import { h, reactive } from 'vue'
 
 const model = reactive({

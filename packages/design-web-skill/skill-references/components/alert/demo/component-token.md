@@ -8,7 +8,7 @@ Custom component token.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web'
+import { SmileOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const icon = () => h(SmileOutlined)

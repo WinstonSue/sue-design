@@ -16,7 +16,7 @@ Render in current dom. custom container, check `getContainer`.
 
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web'
+import { theme } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()

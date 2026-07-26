@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

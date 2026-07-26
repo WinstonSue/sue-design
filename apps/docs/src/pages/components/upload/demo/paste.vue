@@ -7,9 +7,9 @@ Copy the file and paste it anywhere on the page to upload.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
-import { message } from '@sue/design-web'
+import type { UploadEmits } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
+import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {

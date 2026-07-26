@@ -8,7 +8,7 @@
 
 ```vue
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@sue/design-web'
+import { SyncOutlined, UploadOutlined } from '@sue/design-web-vue'
 
 function delay() {
   return new Promise<void>((resolve) => {

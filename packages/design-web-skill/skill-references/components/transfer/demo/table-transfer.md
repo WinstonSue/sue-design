@@ -8,8 +8,8 @@ Use the Table component as the customize render list.
 
 ```vue
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web'
-import { Table } from '@sue/design-web'
+import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web-vue'
+import { Table } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {

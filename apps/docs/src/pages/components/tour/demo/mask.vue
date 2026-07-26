@@ -7,8 +7,8 @@ Custom mask style.
 </docs>
 
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web'
-import { EllipsisOutlined } from '@sue/design-web'
+import type { TourStepItem } from '@sue/design-web-vue'
+import { EllipsisOutlined } from '@sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()

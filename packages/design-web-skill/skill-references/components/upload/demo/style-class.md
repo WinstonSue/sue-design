@@ -8,8 +8,8 @@ You can customize the [semantic dom](#semantic-upload) style of Upload component
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
-import { UploadOutlined } from '@sue/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import { UploadOutlined } from '@sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',

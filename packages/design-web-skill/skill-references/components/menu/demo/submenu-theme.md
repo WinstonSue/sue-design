@@ -8,8 +8,8 @@ You can config SubMenu theme with `theme` prop to enable different theme color e
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web'
-import { MailOutlined } from '@sue/design-web'
+import type { MenuItemType } from '@sue/design-web-vue'
+import { MailOutlined } from '@sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const menuTheme = ref<'dark' | 'light'>('light')

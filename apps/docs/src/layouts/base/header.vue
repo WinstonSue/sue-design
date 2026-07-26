@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { MenuEmits } from '@sue/design-web'
-import { BarsOutlined } from '@sue/design-web'
-import { version } from '@sue/design-web'
+import type { MenuEmits } from '@sue/design-web-vue'
+import { BarsOutlined } from '@sue/design-web-vue'
+import { version } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'

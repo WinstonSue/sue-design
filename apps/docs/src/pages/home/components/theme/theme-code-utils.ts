@@ -1,7 +1,7 @@
-import type { ThemeConfig } from '@sue/design-web'
-import { theme as antdvTheme } from '@sue/design-web'
+import type { ThemeConfig } from '@sue/design-web-vue'
+import { theme as antdvTheme } from '@sue/design-web-vue'
 
-const MINIMAL_THEME_IMPORTS = `import { ConfigProvider, theme } from '@sue/design-web'`
+const MINIMAL_THEME_IMPORTS = `import { ConfigProvider, theme } from '@sue/design-web-vue'`
 
 function getThemeFileContent(source: string): { content: string, hookName: string } {
   const hookNameMatch = source.match(/export\s+default\s+(\w+)/)
@@ -40,7 +40,7 @@ function getConfigFileContent(hookName: string, fileName: string, themeConfig?: 
   const themeLiteral = buildThemeConfigLiteral(themeConfig)
 
   return `<script setup lang="ts">
-import { ConfigProvider, theme } from '@sue/design-web'
+import { ConfigProvider, theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import ${hookName} from './${fileName}'
 

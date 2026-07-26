@@ -7,7 +7,7 @@ Simple table with actions.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web'
+import type { TableProps } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {

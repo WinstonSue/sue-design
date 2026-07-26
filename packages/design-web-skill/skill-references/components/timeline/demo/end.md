@@ -8,7 +8,7 @@ End alternate timeline.
 
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web'
+import { ClockCircleOutlined } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const items = [

@@ -52,12 +52,12 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: /^@sue\/design-web$/,
-        replacement: path.resolve(baseUrl, '../../packages/design-web/src'),
+        find: /^@sue\/design-web-vue$/,
+        replacement: path.resolve(baseUrl, '../../packages/design-web-vue/src'),
       },
       {
-        find: /^@sue\/design-web\//,
-        replacement: `${path.resolve(baseUrl, '../../packages/design-web/src')}/`,
+        find: /^@sue\/design-web-vue\//,
+        replacement: `${path.resolve(baseUrl, '../../packages/design-web-vue/src')}/`,
       },
       {
         find: /^@sue\/cssinjs$/,
@@ -69,7 +69,7 @@ export default defineConfig({
       },
       {
         find: /^antdv-next/,
-        replacement: path.resolve(baseUrl, '../../packages/design-web/src'),
+        replacement: path.resolve(baseUrl, '../../packages/design-web-vue/src'),
       },
       {
         find: /^@antdv-next\/cssinjs/,

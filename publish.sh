@@ -6,7 +6,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 NPMRC_PATH="$ROOT_DIR/.npmrc"
 
 PACKAGE_DIRS=(
-  "packages/design-web"
+  "packages/design-web-vue"
   "packages/design-web-react"
   "packages/design-web-scenarios"
   "packages/design-web-skill"
@@ -411,7 +411,7 @@ main() {
     [[ -f "$ROOT_DIR/$package_dir/package.json" ]] || die "Missing package manifest: $package_dir/package.json"
   done
 
-  local source_manifest="$ROOT_DIR/packages/design-web/package.json"
+  local source_manifest="$ROOT_DIR/packages/design-web-vue/package.json"
   local source_version target_version
   source_version="$(read_package_field "$source_manifest" version)" || die "Could not read source version."
   assert_supported_version_format "$source_version"
@@ -457,7 +457,7 @@ main() {
   done
 
   log "Building packages"
-  run_build @sue/design-web || fail_before_publish "Build failed for @sue/design-web." "$?"
+  run_build @sue/design-web-vue || fail_before_publish "Build failed for @sue/design-web-vue." "$?"
   run_build @sue/design-web-scenarios || fail_before_publish "Build failed for @sue/design-web-scenarios." "$?"
   run_build @sue/design-web-skill || fail_before_publish "Build failed for @sue/design-web-skill." "$?"
 

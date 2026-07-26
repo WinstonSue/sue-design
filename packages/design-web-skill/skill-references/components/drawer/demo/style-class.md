@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web'
-import { theme } from '@sue/design-web'
+import type { DrawerProps } from '@sue/design-web-vue'
+import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

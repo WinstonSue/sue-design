@@ -1,6 +1,6 @@
 export {}
 
-/// <reference path="../../../packages/design-web/global.d.ts" />
+/// <reference path="../../../packages/design-web-vue/global.d.ts" />
 
 declare module 'vue' {
   export interface GlobalComponents {
