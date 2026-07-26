@@ -375,7 +375,7 @@ describe('upload', () => {
         <Upload fileList={fileList} />
       ),
     })
-    const linkNode = wrapper.find('a.yc-upload-list-item-name')
+    const linkNode = wrapper.find('a.sue-upload-list-item-name')
     expect(linkNode.attributes('download')).toBe('image')
     expect(linkNode.attributes('rel')).toBe('noopener')
   })
@@ -399,7 +399,7 @@ describe('upload', () => {
         <Upload fileList={fileList} />
       ),
     })
-    const linkNode = wrapper.find('a.yc-upload-list-item-name')
+    const linkNode = wrapper.find('a.sue-upload-list-item-name')
     expect(linkNode.attributes('download')).toBe('image')
     expect(linkNode.attributes('rel')).toBe('noopener')
   })
@@ -424,7 +424,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .anticon-delete').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .anticon-delete').trigger('click')
 
     await waitFakeTimer()
 
@@ -456,7 +456,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .anticon-delete').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .anticon-delete').trigger('click')
 
     // Delay return true for remove
     await waitFakeTimer()
@@ -492,7 +492,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .anticon-download').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .anticon-download').trigger('click')
 
     await waitFakeTimer()
     expect(props.fileList).toHaveLength(1)
@@ -508,7 +508,7 @@ describe('upload', () => {
         </Upload>
       ),
     })
-    const normalEl = normalWrapper.find('.yc-upload')
+    const normalEl = normalWrapper.find('.sue-upload')
     expect(normalEl.exists()).toBeTruthy()
     expect(normalEl.attributes('style')).toContain('background: red')
 
@@ -520,7 +520,7 @@ describe('upload', () => {
         </Upload>
       ),
     })
-    const dragEl = dragWrapper.find('.yc-upload-drag')
+    const dragEl = dragWrapper.find('.sue-upload-drag')
     expect(dragEl.exists()).toBeTruthy()
     expect(dragEl.attributes('style')).toContain('background: green')
 
@@ -532,7 +532,7 @@ describe('upload', () => {
         </Upload>
       ),
     })
-    const pictureCardEl = pictureCardWrapper.find('.yc-upload')
+    const pictureCardEl = pictureCardWrapper.find('.sue-upload')
     expect(pictureCardEl.exists()).toBeTruthy()
     expect(pictureCardEl.attributes('style')).toContain('background: blue')
   })

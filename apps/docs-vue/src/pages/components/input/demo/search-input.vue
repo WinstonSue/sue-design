@@ -15,23 +15,23 @@ function onSearch(value: string, _e?: Event, info?: { source?: string }) {
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-input-search placeholder="input search text" style="width: 200px;" @search="onSearch" />
-    <yc-input-search placeholder="input search text" allow-clear style="width: 200px;" @search="onSearch" />
-    <yc-space-compact>
-      <yc-space-addon>https://</yc-space-addon>
-      <yc-input-search placeholder="input search text" allow-clear @search="onSearch" />
-    </yc-space-compact>
+  <sue-space direction="vertical">
+    <sue-input-search placeholder="input search text" style="width: 200px;" @search="onSearch" />
+    <sue-input-search placeholder="input search text" allow-clear style="width: 200px;" @search="onSearch" />
+    <sue-space-compact>
+      <sue-space-addon>https://</sue-space-addon>
+      <sue-input-search placeholder="input search text" allow-clear @search="onSearch" />
+    </sue-space-compact>
 
-    <yc-input-search placeholder="input search text" enter-button @search="onSearch" />
-    <yc-input-search
+    <sue-input-search placeholder="input search text" enter-button @search="onSearch" />
+    <sue-input-search
       placeholder="input search text"
       allow-clear
       enter-button="Search"
       size="large"
       @search="onSearch"
     />
-    <yc-input-search
+    <sue-input-search
       placeholder="input search text"
       enter-button="Search"
       size="large"
@@ -40,6 +40,6 @@ function onSearch(value: string, _e?: Event, info?: { source?: string }) {
       <template #suffix>
         <AudioOutlined style="font-size: 16px; color: #1677ff;" />
       </template>
-    </yc-input-search>
-  </yc-space>
+    </sue-input-search>
+  </sue-space>
 </template>

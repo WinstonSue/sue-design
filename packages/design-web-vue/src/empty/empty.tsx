@@ -61,7 +61,7 @@ const Empty = defineComponent(
     }
   },
   {
-    name: 'YcEmptyImage',
+    name: 'SueEmptyImage',
   },
 )
 

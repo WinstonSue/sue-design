@@ -415,7 +415,7 @@ const Anchor = defineComponent<
     }
   },
   {
-    name: 'YcAnchor',
+    name: 'SueAnchor',
     inheritAttrs: false,
   },
 )

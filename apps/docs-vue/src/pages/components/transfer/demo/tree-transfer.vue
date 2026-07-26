@@ -64,7 +64,7 @@ const handleChange: TransferEmits['change'] = (keys) => {
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     class="tree-transfer"
     :data-source="transferDataSource"
@@ -74,7 +74,7 @@ const handleChange: TransferEmits['change'] = (keys) => {
   >
     <template #default="{ direction, selectedKeys, onItemSelect }">
       <div v-if="direction === 'left'" style="padding: 8px">
-        <yc-tree
+        <sue-tree
           block-node
           checkable
           check-strictly
@@ -86,11 +86,11 @@ const handleChange: TransferEmits['change'] = (keys) => {
         />
       </div>
     </template>
-  </yc-transfer>
+  </sue-transfer>
 </template>
 
 <style scoped>
-:deep(.tree-transfer .yc-transfer-list:first-child) {
+:deep(.tree-transfer .sue-transfer-list:first-child) {
   flex: none;
   width: 50%;
 }

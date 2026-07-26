@@ -31,22 +31,22 @@ function handleCancel() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showModal">
+  <sue-button type="primary" @click="showModal">
     Open Modal with async logic
-  </yc-button>
-  <yc-modal
+  </sue-button>
+  <sue-modal
     v-model:open="open"
     title="Title"
     @cancel="handleCancel"
   >
     <p>{{ modalText }}</p>
-    <yc-space>
-      <yc-button @click="handleCancel">
+    <sue-space>
+      <sue-button @click="handleCancel">
         Cancel
-      </yc-button>
-      <yc-button type="primary" :loading="loading" @click="handleSubmit">
+      </sue-button>
+      <sue-button type="primary" :loading="loading" @click="handleSubmit">
         Submit
-      </yc-button>
-    </yc-space>
-  </yc-modal>
+      </sue-button>
+    </sue-space>
+  </sue-modal>
 </template>

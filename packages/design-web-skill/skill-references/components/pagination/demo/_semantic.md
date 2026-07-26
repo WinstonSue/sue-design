@@ -23,7 +23,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-pagination :default-current="1" :total="50" :classes="classes" />
+      <sue-pagination :default-current="1" :total="50" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

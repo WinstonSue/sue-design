@@ -12,7 +12,7 @@ describe('pagination', () => {
       props: { total: 50 },
     })
 
-    expect(wrapper.find('.yc-pagination').exists()).toBe(true)
+    expect(wrapper.find('.sue-pagination').exists()).toBe(true)
   })
 
   it('should update current before change callback runs in controlled mode', async () => {
@@ -30,7 +30,7 @@ describe('pagination', () => {
       />
     ))
 
-    await wrapper.find('.yc-pagination-next .yc-pagination-item-link').trigger('click')
+    await wrapper.find('.sue-pagination-next .sue-pagination-item-link').trigger('click')
     await nextTick()
 
     expect(onChange).toHaveBeenCalledWith(2, 10)

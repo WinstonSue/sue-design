@@ -20,10 +20,10 @@ async function flushDropdownTimer() {
 }
 
 function isDropdownOpen() {
-  const el = document.querySelector<HTMLElement>('.yc-dropdown')
+  const el = document.querySelector<HTMLElement>('.sue-dropdown')
   if (!el)
     return false
-  if (el.classList.contains('yc-dropdown-hidden'))
+  if (el.classList.contains('sue-dropdown-hidden'))
     return false
   return getComputedStyle(el).display !== 'none'
 }
@@ -69,12 +69,12 @@ describe('dropdown', () => {
     expect(wrapper.find('.trigger-child').text()).toBe('Click me')
   })
 
-  it('should add yc-dropdown-trigger class to child', () => {
+  it('should add sue-dropdown-trigger class to child', () => {
     const wrapper = mount(Dropdown, {
       props: { menu },
       slots: { default: () => <span>trigger</span> },
     })
-    expect(wrapper.find('.yc-dropdown-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-dropdown-trigger').exists()).toBe(true)
   })
 
   it('should render menu overlay when open', async () => {
@@ -85,7 +85,7 @@ describe('dropdown', () => {
     })
     await flushDropdownTimer()
     expect(isDropdownOpen()).toBe(true)
-    const menuEl = document.querySelector('.yc-dropdown-menu')
+    const menuEl = document.querySelector('.sue-dropdown-menu')
     expect(menuEl).toBeTruthy()
   })
 
@@ -96,7 +96,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const items = document.querySelectorAll('.yc-dropdown-menu-item')
+    const items = document.querySelectorAll('.sue-dropdown-menu-item')
     expect(items.length).toBe(3)
   })
 
@@ -368,7 +368,7 @@ describe('dropdown', () => {
     })
     await flushDropdownTimer()
 
-    const menuItem = document.querySelector<HTMLElement>('.yc-dropdown-menu-item')
+    const menuItem = document.querySelector<HTMLElement>('.sue-dropdown-menu-item')
     menuItem?.click()
     await flushDropdownTimer()
 
@@ -392,7 +392,7 @@ describe('dropdown', () => {
     })
     await flushDropdownTimer()
 
-    const menuItem = document.querySelector<HTMLElement>('.yc-dropdown-menu-item')
+    const menuItem = document.querySelector<HTMLElement>('.sue-dropdown-menu-item')
     menuItem?.click()
     await flushDropdownTimer()
 
@@ -424,7 +424,7 @@ describe('dropdown', () => {
     expect(isDropdownOpen()).toBe(true)
 
     // Click menu item — should NOT close
-    const menuItem = document.querySelector<HTMLElement>('.yc-dropdown-menu-item')
+    const menuItem = document.querySelector<HTMLElement>('.sue-dropdown-menu-item')
     menuItem?.click()
     await flushDropdownTimer()
 
@@ -450,7 +450,7 @@ describe('dropdown', () => {
     })
     await flushDropdownTimer()
 
-    const menuItem = document.querySelector<HTMLElement>('.yc-dropdown-menu-item')
+    const menuItem = document.querySelector<HTMLElement>('.sue-dropdown-menu-item')
     menuItem?.click()
     await flushDropdownTimer()
 
@@ -466,7 +466,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    expect(document.querySelector('.yc-dropdown-arrow')).toBeTruthy()
+    expect(document.querySelector('.sue-dropdown-arrow')).toBeTruthy()
   })
 
   it('should not render arrow when arrow=false', async () => {
@@ -476,7 +476,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    expect(document.querySelector('.yc-dropdown-arrow')).toBeNull()
+    expect(document.querySelector('.sue-dropdown-arrow')).toBeNull()
   })
 
   it('should support arrow with pointAtCenter', async () => {
@@ -492,7 +492,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    expect(document.querySelector('.yc-dropdown-arrow')).toBeTruthy()
+    expect(document.querySelector('.sue-dropdown-arrow')).toBeTruthy()
   })
 
   // =================== Transition ===================
@@ -537,7 +537,7 @@ describe('dropdown', () => {
       props: { menu },
       slots: { default: () => [<span>a</span>, <span>b</span>] },
     })
-    expect(wrapper.find('.yc-dropdown-trigger').element.tagName).toBe('SPAN')
+    expect(wrapper.find('.sue-dropdown-trigger').element.tagName).toBe('SPAN')
   })
 
   it('should not wrap single VNode child in extra span', () => {
@@ -545,7 +545,7 @@ describe('dropdown', () => {
       props: { menu },
       slots: { default: () => <button>click</button> },
     })
-    expect(wrapper.find('.yc-dropdown-trigger').element.tagName).toBe('BUTTON')
+    expect(wrapper.find('.sue-dropdown-trigger').element.tagName).toBe('BUTTON')
   })
 
   // =================== popupRender ===================
@@ -618,7 +618,7 @@ describe('dropdown', () => {
     await flushDropdownTimer()
     expect(document.querySelector('.custom-content')).toBeTruthy()
     // No menu rendered
-    expect(document.querySelector('.yc-dropdown-menu')).toBeNull()
+    expect(document.querySelector('.sue-dropdown-menu')).toBeNull()
   })
 
   // =================== Disabled ===================
@@ -628,7 +628,7 @@ describe('dropdown', () => {
       props: { menu },
       slots: { default: () => <button disabled>disabled btn</button> },
     })
-    const trigger = wrapper.find('.yc-dropdown-trigger')
+    const trigger = wrapper.find('.sue-dropdown-trigger')
     expect(trigger.attributes('disabled')).toBeDefined()
   })
 
@@ -637,7 +637,7 @@ describe('dropdown', () => {
       props: { menu, disabled: true },
       slots: { default: () => <button>btn</button> },
     })
-    const trigger = wrapper.find('.yc-dropdown-trigger')
+    const trigger = wrapper.find('.sue-dropdown-trigger')
     expect(trigger.attributes('disabled')).toBeDefined()
   })
 
@@ -658,12 +658,12 @@ describe('dropdown', () => {
     await flushDropdownTimer()
 
     // trigger should have rtl class
-    const trigger = document.querySelector('.yc-dropdown-trigger')
-    expect(trigger?.classList.contains('yc-dropdown-rtl')).toBe(true)
+    const trigger = document.querySelector('.sue-dropdown-trigger')
+    expect(trigger?.classList.contains('sue-dropdown-rtl')).toBe(true)
 
     // overlay should have rtl class
-    const overlay = document.querySelector('.yc-dropdown')
-    expect(overlay?.classList.contains('yc-dropdown-rtl')).toBe(true)
+    const overlay = document.querySelector('.sue-dropdown')
+    expect(overlay?.classList.contains('sue-dropdown-rtl')).toBe(true)
   })
 
   it('should render RightOutlined arrow in LTR submenu', async () => {
@@ -684,7 +684,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    expect(document.querySelector('.yc-dropdown-menu-submenu-arrow-icon')).toBeTruthy()
+    expect(document.querySelector('.sue-dropdown-menu-submenu-arrow-icon')).toBeTruthy()
   })
 
   it('should render LeftOutlined arrow in RTL submenu', async () => {
@@ -711,7 +711,7 @@ describe('dropdown', () => {
       },
     }, { attachTo: document.body })
     await flushDropdownTimer()
-    expect(document.querySelector('.yc-dropdown-menu-submenu-arrow-icon')).toBeTruthy()
+    expect(document.querySelector('.sue-dropdown-menu-submenu-arrow-icon')).toBeTruthy()
   })
 
   // =================== rootClass ===================
@@ -729,7 +729,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const overlay = document.querySelector('.yc-dropdown')
+    const overlay = document.querySelector('.sue-dropdown')
     expect(overlay?.classList.contains('my-root')).toBe(true)
   })
 
@@ -771,7 +771,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const disabledItem = document.querySelector('.yc-dropdown-menu-item-disabled')
+    const disabledItem = document.querySelector('.sue-dropdown-menu-item-disabled')
     expect(disabledItem).toBeTruthy()
   })
 
@@ -790,7 +790,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const dangerItem = document.querySelector('.yc-dropdown-menu-item-danger')
+    const dangerItem = document.querySelector('.sue-dropdown-menu-item-danger')
     expect(dangerItem).toBeTruthy()
   })
 
@@ -810,7 +810,7 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const divider = document.querySelector('.yc-dropdown-menu-item-divider')
+    const divider = document.querySelector('.sue-dropdown-menu-item-divider')
     expect(divider).toBeTruthy()
   })
 
@@ -836,9 +836,9 @@ describe('dropdown', () => {
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()
-    const group = document.querySelector('.yc-dropdown-menu-item-group')
+    const group = document.querySelector('.sue-dropdown-menu-item-group')
     expect(group).toBeTruthy()
-    const groupTitle = document.querySelector('.yc-dropdown-menu-item-group-title')
+    const groupTitle = document.querySelector('.sue-dropdown-menu-item-group-title')
     expect(groupTitle).toBeTruthy()
   })
 
@@ -886,7 +886,7 @@ describe('dropdown', () => {
       },
     }, { attachTo: document.body })
     await flushDropdownTimer()
-    expect(document.querySelectorAll('.yc-dropdown-menu-item').length).toBe(1)
+    expect(document.querySelectorAll('.sue-dropdown-menu-item').length).toBe(1)
 
     items.value = [
       { key: '1', label: 'Item 1' },
@@ -894,7 +894,7 @@ describe('dropdown', () => {
     ]
     await nextTick()
     await flushDropdownTimer()
-    expect(document.querySelectorAll('.yc-dropdown-menu-item').length).toBe(2)
+    expect(document.querySelectorAll('.sue-dropdown-menu-item').length).toBe(2)
   })
 
   // =================== Snapshot ===================
@@ -908,7 +908,7 @@ describe('dropdown', () => {
     await flushDropdownTimer()
 
     const snapshotContainer = document.createElement('div')
-    const dropdownEl = document.querySelector('.yc-dropdown')
+    const dropdownEl = document.querySelector('.sue-dropdown')
     if (dropdownEl) {
       snapshotContainer.appendChild(dropdownEl.cloneNode(true))
     }

@@ -57,7 +57,7 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :pagination="false"
@@ -68,5 +68,5 @@ const dataSource: DataType[] = [
         <a>action</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

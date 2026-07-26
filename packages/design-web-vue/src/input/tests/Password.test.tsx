@@ -11,7 +11,7 @@ describe('password', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(Password)
-    expect(wrapper.find('.yc-input-password').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-password').exists()).toBe(true)
     expect(wrapper.find('input').attributes('type')).toBe('password')
   })
 
@@ -50,7 +50,7 @@ describe('password', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-input-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-disabled').exists()).toBe(true)
     expect(wrapper.find('input').attributes('disabled')).toBeDefined()
   })
 
@@ -63,10 +63,10 @@ describe('password', () => {
 
     expect(wrapper.find('input').attributes('type')).toBe('password')
 
-    await wrapper.find('.yc-input-password-icon').trigger('click')
+    await wrapper.find('.sue-input-password-icon').trigger('click')
     expect(wrapper.find('input').attributes('type')).toBe('text')
 
-    await wrapper.find('.yc-input-password-icon').trigger('click')
+    await wrapper.find('.sue-input-password-icon').trigger('click')
     expect(wrapper.find('input').attributes('type')).toBe('password')
   })
 
@@ -76,7 +76,7 @@ describe('password', () => {
         visibilityToggle: false,
       },
     })
-    expect(wrapper.find('.yc-input-password-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-input-password-icon').exists()).toBe(false)
   })
 
   it('should support controlled visibility', async () => {
@@ -105,7 +105,7 @@ describe('password', () => {
 
     expect(wrapper.find('input').attributes('type')).toBe('password')
 
-    await wrapper.find('.yc-input-password-icon').trigger('mouseover')
+    await wrapper.find('.sue-input-password-icon').trigger('mouseover')
     expect(wrapper.find('input').attributes('type')).toBe('text')
   })
 
@@ -115,19 +115,19 @@ describe('password', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-input-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-error').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(Password, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-input-password-large').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-input-password-large').exists()).toBe(true)
 
     const wrapperSmall = mount(Password, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-input-password-small').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-input-password-small').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -172,6 +172,6 @@ describe('password', () => {
         iconRender: ({ visible }: { visible: boolean }) => (visible ? 'Show' : 'Hide'),
       },
     })
-    expect(wrapper.find('.yc-input-password-icon').text()).toBe('Hide')
+    expect(wrapper.find('.sue-input-password-icon').text()).toBe('Hide')
   })
 })

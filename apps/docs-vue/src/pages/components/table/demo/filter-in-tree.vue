@@ -80,5 +80,5 @@ const handleChange: TableEmits['change'] = (pagination, filters, sorter, extra) 
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource" @change="handleChange" />
+  <sue-table :columns="columns" :data-source="dataSource" @change="handleChange" />
 </template>

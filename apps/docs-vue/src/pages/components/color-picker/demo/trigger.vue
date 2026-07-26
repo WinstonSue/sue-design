@@ -22,9 +22,9 @@ const bgColor = computed(() => {
 </script>
 
 <template>
-  <yc-color-picker v-model:value="color">
-    <yc-button type="primary" :style="{ backgroundColor: bgColor }">
+  <sue-color-picker v-model:value="color">
+    <sue-button type="primary" :style="{ backgroundColor: bgColor }">
       open
-    </yc-button>
-  </yc-color-picker>
+    </sue-button>
+  </sue-color-picker>
 </template>

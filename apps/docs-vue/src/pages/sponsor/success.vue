@@ -278,13 +278,13 @@ onUnmounted(() => {
 
               <!-- Actions -->
               <div class="flex flex-col sm:flex-row items-center justify-center gap-3 fade-in fade-in-d4">
-                <yc-button type="primary" size="large" class="action-btn" @click="goBack">
+                <sue-button type="primary" size="large" class="action-btn" @click="goBack">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
                   返回赞助页
-                </yc-button>
-                <yc-button size="large" class="action-btn" @click="fireConfetti">
+                </sue-button>
+                <sue-button size="large" class="action-btn" @click="fireConfetti">
                   再来一次撒花
-                </yc-button>
+                </sue-button>
               </div>
             </div>
 
@@ -327,9 +327,9 @@ onUnmounted(() => {
                 <div class="order-divider" />
                 <div class="order-row">
                   <span class="order-label">订单状态</span>
-                  <yc-tag color="processing">
+                  <sue-tag color="processing">
                     待支付
-                  </yc-tag>
+                  </sue-tag>
                 </div>
               </div>
               <div v-else class="order-card">
@@ -350,9 +350,9 @@ onUnmounted(() => {
               </div>
 
               <div v-if="pageStatus === 'pending'" class="flex justify-center">
-                <yc-button type="primary" size="large" class="action-btn" @click="goBack">
+                <sue-button type="primary" size="large" class="action-btn" @click="goBack">
                   返回赞助页
-                </yc-button>
+                </sue-button>
               </div>
             </div>
           </div>
@@ -378,12 +378,12 @@ onUnmounted(() => {
               </p>
 
               <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <yc-button size="large" class="action-btn" @click="queryOrder">
+                <sue-button size="large" class="action-btn" @click="queryOrder">
                   重新查询
-                </yc-button>
-                <yc-button type="primary" size="large" class="action-btn" @click="goBack">
+                </sue-button>
+                <sue-button type="primary" size="large" class="action-btn" @click="goBack">
                   返回赞助页
-                </yc-button>
+                </sue-button>
               </div>
             </div>
 
@@ -399,8 +399,8 @@ onUnmounted(() => {
 
 <style scoped>
 .success-page {
-  min-height: calc(100vh - var(--yc-doc-header-height, 64px));
-  background: var(--yc-color-bg-layout);
+  min-height: calc(100vh - var(--sue-doc-header-height, 64px));
+  background: var(--sue-color-bg-layout);
 }
 
 /* Confetti */
@@ -462,10 +462,10 @@ onUnmounted(() => {
 
 /* Glass card */
 .glass-card {
-  background: color-mix(in srgb, var(--yc-color-bg-container) 65%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 65%, transparent);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid color-mix(in srgb, var(--yc-color-bg-container) 70%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sue-color-bg-container) 70%, transparent);
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.04),
     0 12px 40px rgba(0, 0, 0, 0.05);
@@ -481,10 +481,10 @@ onUnmounted(() => {
 }
 
 .top-bar-success {
-  background: linear-gradient(to right, #52c41a, var(--yc-color-primary), #6366f1);
+  background: linear-gradient(to right, #52c41a, var(--sue-color-primary), #6366f1);
 }
 .top-bar-loading {
-  background: linear-gradient(to right, #60a5fa, var(--yc-color-primary), #818cf8);
+  background: linear-gradient(to right, #60a5fa, var(--sue-color-primary), #818cf8);
 }
 .top-bar-fail {
   background: linear-gradient(to right, #fb923c, #f59e0b, #fbbf24);
@@ -506,7 +506,7 @@ onUnmounted(() => {
 }
 
 .icon-loading {
-  background: linear-gradient(135deg, var(--yc-color-primary), #4096ff);
+  background: linear-gradient(135deg, var(--sue-color-primary), #4096ff);
   box-shadow: 0 8px 24px rgba(22, 119, 255, 0.25);
 }
 
@@ -608,14 +608,14 @@ onUnmounted(() => {
 .result-title {
   font-size: 32px;
   font-weight: 800;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   letter-spacing: -0.5px;
   margin: 0 0 12px;
 }
 
 .result-desc {
   font-size: 16px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   margin: 0 0 32px;
   line-height: 1.6;
 }
@@ -623,9 +623,9 @@ onUnmounted(() => {
 /* Order card */
 .order-card {
   border-radius: 16px;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 60%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 60%, transparent);
   backdrop-filter: blur(8px);
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   padding: 20px;
   margin-bottom: 32px;
   text-align: left;
@@ -639,18 +639,18 @@ onUnmounted(() => {
 }
 
 .order-divider {
-  border-top: 1px solid var(--yc-color-border-secondary);
+  border-top: 1px solid var(--sue-color-border-secondary);
 }
 
 .order-label {
   font-size: 14px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
 }
 
 .order-value {
   font-size: 14px;
   font-weight: 500;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
 }
 
 .order-amount {
@@ -681,9 +681,9 @@ onUnmounted(() => {
 .shimmer {
   background: linear-gradient(
     90deg,
-    var(--yc-color-fill-secondary) 25%,
-    var(--yc-color-fill-quaternary) 50%,
-    var(--yc-color-fill-secondary) 75%
+    var(--sue-color-fill-secondary) 25%,
+    var(--sue-color-fill-quaternary) 50%,
+    var(--sue-color-fill-secondary) 75%
   );
   background-size: 200% 100%;
   animation: shimmer 1.5s ease-in-out infinite;
@@ -695,7 +695,7 @@ onUnmounted(() => {
   text-align: center;
   margin-top: 32px;
   font-size: 12px;
-  color: var(--yc-color-text-quaternary);
+  color: var(--sue-color-text-quaternary);
 }
 
 .footer-text p {

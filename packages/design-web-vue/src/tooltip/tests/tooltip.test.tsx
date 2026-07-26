@@ -118,13 +118,13 @@ describe('tooltip', () => {
     await flushTooltipTimer()
     expect(onOpenChange).not.toHaveBeenCalled()
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
 
     await triggerLeave(divElement)
     await flushTooltipTimer()
     expect(onOpenChange).not.toHaveBeenCalled()
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
 
     await wrapper.setProps({
       title: 'Have a nice day!',
@@ -136,13 +136,13 @@ describe('tooltip', () => {
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenLastCalledWith(true)
     expect(isTooltipOpen()).toBeTruthy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
 
     await triggerLeave(updatedDivElement)
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenLastCalledWith(false)
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
 
     await wrapper.setProps({
       open: false,
@@ -153,13 +153,13 @@ describe('tooltip', () => {
     expect(onOpenChange).toHaveBeenLastCalledWith(true)
     const lastCount = onOpenChange.mock.calls.length
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
 
     await triggerLeave(updatedDivElement)
     await flushTooltipTimer()
     expect(onOpenChange.mock.calls.length).toBe(lastCount)
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
   })
 
   it('should switch to uncontrolled mode when controlled open path becomes undefined', async () => {
@@ -189,20 +189,20 @@ describe('tooltip', () => {
 
     await flushTooltipTimer()
     expect(isTooltipOpen()).toBeTruthy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
 
     state.value = {}
     await nextTick()
     await flushTooltipTimer()
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
 
     const target = wrapper.find('#tooltip-open-switch')
     await triggerEnter(target)
     await flushTooltipTimer()
 
     expect(isTooltipOpen()).toBeTruthy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
     expect(state.value.open).toBe(true)
   })
 
@@ -231,13 +231,13 @@ describe('tooltip', () => {
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenCalledWith(true)
     expect(isTooltipOpen()).toBeTruthy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
 
     await triggerLeave(button)
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenCalledWith(false)
     expect(isTooltipOpen()).toBeFalsy()
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
   })
 
   describe('should hide when mouse leave antd disabled component', () => {
@@ -271,13 +271,13 @@ describe('tooltip', () => {
         await flushTooltipTimer()
         expect(onOpenChange).toHaveBeenCalledWith(true)
         expect(isTooltipOpen()).toBeTruthy()
-        expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+        expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
 
         await triggerLeave(button)
         await flushTooltipTimer()
         expect(onOpenChange).toHaveBeenCalledWith(false)
         expect(isTooltipOpen()).toBeFalsy()
-        expect(wrapper.find('.yc-tooltip-open').exists()).toBe(false)
+        expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
       })
     }
 
@@ -373,7 +373,7 @@ describe('tooltip', () => {
     })
 
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-container')?.innerHTML).toBe('0')
+    expect(document.querySelector('.sue-tooltip-container')?.innerHTML).toBe('0')
   })
 
   it('autoAdjustOverflow should be object or undefined', () => {
@@ -438,7 +438,7 @@ describe('tooltip', () => {
         const element = wrapper.find('span')
         await element.trigger('mouseenter')
         await flushTooltipTimer()
-        expect(document.querySelector(`.yc-tooltip-placement-${placement}`)).toBeTruthy()
+        expect(document.querySelector(`.sue-tooltip-placement-${placement}`)).toBeTruthy()
       })
 
       it(`${name} with arrow point at center`, () => {
@@ -482,7 +482,7 @@ describe('tooltip', () => {
     const element = wrapper.find('span')
     await element.trigger('mouseenter')
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip')).not.toBeNull()
   })
 
   it('should pass styles.container through to the inner component', async () => {
@@ -499,7 +499,7 @@ describe('tooltip', () => {
     })
 
     await flushTooltipTimer()
-    expect(document.querySelector<HTMLElement>('.yc-tooltip-container')).toHaveStyle({
+    expect(document.querySelector<HTMLElement>('.sue-tooltip-container')).toHaveStyle({
       color: 'rgb(255, 0, 0)',
     })
   })
@@ -529,7 +529,7 @@ describe('tooltip', () => {
     await triggerEnter(wrapper.find('button'))
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenLastCalledWith(true)
-    expect(wrapper.find('.yc-tooltip-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-tooltip-open').exists()).toBe(true)
   })
 
   it('should work with disabled Radio', async () => {
@@ -554,10 +554,10 @@ describe('tooltip', () => {
       },
     )
 
-    await triggerEnter(wrapper.find('.yc-radio-wrapper'))
+    await triggerEnter(wrapper.find('.sue-radio-wrapper'))
     await flushTooltipTimer()
     expect(onOpenChange).toHaveBeenLastCalledWith(true)
-    expect(document.querySelector('.yc-tooltip')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip')).not.toBeNull()
   })
 
   it('should work with Fragment children', async () => {
@@ -615,7 +615,7 @@ describe('tooltip', () => {
 
     await flushTooltipTimer()
     expect(wrapper.find('.bamboo').exists()).toBe(true)
-    expect(document.querySelector('.yc-tooltip')).toBeTruthy()
+    expect(document.querySelector('.sue-tooltip')).toBeTruthy()
   })
 
   it('support arrow props pass false to hide arrow', async () => {
@@ -631,10 +631,10 @@ describe('tooltip', () => {
     })
 
     await flushTooltipTimer()
-    const tooltip = document.querySelector<HTMLElement>('.yc-tooltip')
+    const tooltip = document.querySelector<HTMLElement>('.sue-tooltip')
     expect(tooltip).not.toBeNull()
     expect(getTooltipSnapshotContainer(wrapper.element, tooltip)).toMatchSnapshot()
-    expect(document.querySelector('.yc-tooltip-arrow')).toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).toBeNull()
   })
 
   it('support arrow props by default', async () => {
@@ -649,10 +649,10 @@ describe('tooltip', () => {
     })
 
     await flushTooltipTimer()
-    const tooltip = document.querySelector<HTMLElement>('.yc-tooltip')
+    const tooltip = document.querySelector<HTMLElement>('.sue-tooltip')
     expect(tooltip).not.toBeNull()
     expect(getTooltipSnapshotContainer(wrapper.element, tooltip)).toMatchSnapshot()
-    expect(document.querySelector('.yc-tooltip-arrow')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).not.toBeNull()
   })
 
   it('should apply custom styles to Tooltip', async () => {
@@ -681,8 +681,8 @@ describe('tooltip', () => {
 
     await flushTooltipTimer()
 
-    const tooltipElement = document.querySelector<HTMLElement>('.yc-tooltip')
-    const tooltipContainerElement = document.querySelector<HTMLElement>('.yc-tooltip-container')
+    const tooltipElement = document.querySelector<HTMLElement>('.sue-tooltip')
+    const tooltipContainerElement = document.querySelector<HTMLElement>('.sue-tooltip-container')
 
     expect(tooltipElement).toHaveClass(customClasses.root)
     expect(tooltipContainerElement).toHaveClass(customClasses.container)
@@ -714,10 +714,10 @@ describe('tooltip', () => {
     const wrapper = mount(TooltipTestComponent, { attachTo: document.body })
 
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-arrow')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).not.toBeNull()
     await wrapper.find('.configArrow').trigger('click')
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-arrow')).toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).toBeNull()
   })
 
   it('configProvider with arrow set to false, Tooltip arrow controlled by prop', async () => {
@@ -744,15 +744,15 @@ describe('tooltip', () => {
     const wrapper = mount(TooltipTestComponent, { attachTo: document.body })
 
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-arrow')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).not.toBeNull()
 
     await wrapper.find('.toggleArrow').trigger('click')
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-arrow')).toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).toBeNull()
 
     await wrapper.find('.toggleArrow').trigger('click')
     await flushTooltipTimer()
-    expect(document.querySelector('.yc-tooltip-arrow')).not.toBeNull()
+    expect(document.querySelector('.sue-tooltip-arrow')).not.toBeNull()
   })
 
   it('ConfigProvider tooltip config should apply to Tooltip', async () => {
@@ -777,15 +777,15 @@ describe('tooltip', () => {
 
     await flushTooltipTimer()
 
-    const tooltip = document.querySelector<HTMLElement>('.yc-tooltip')
+    const tooltip = document.querySelector<HTMLElement>('.sue-tooltip')
     expect(tooltip).toHaveClass('custom-tooltip-root')
 
-    const arrow = document.querySelector<HTMLElement>('.yc-tooltip-arrow')
+    const arrow = document.querySelector<HTMLElement>('.sue-tooltip-arrow')
     expect(arrow).toHaveStyle({ background: 'red' })
   })
 
   describe('parseColor', () => {
-    const prefixCls = 'yc-tooltip'
+    const prefixCls = 'sue-tooltip'
 
     it('should set white text for dark backgrounds', () => {
       const darkColor = '#003366'
@@ -817,7 +817,7 @@ describe('tooltip', () => {
       })
       await flushTooltipTimer()
       const [varName] = genCssVar(defaultPrefixCls, 'tooltip')
-      const tooltipContainer = document.querySelector<HTMLElement>('.yc-tooltip-container')
+      const tooltipContainer = document.querySelector<HTMLElement>('.sue-tooltip-container')
       expect(tooltipContainer).toHaveStyle({ [varName('overlay-color')]: '#FFF' })
     })
 
@@ -836,7 +836,7 @@ describe('tooltip', () => {
       })
 
       await flushTooltipTimer()
-      const tooltipContainer = document.querySelector<HTMLElement>('.yc-tooltip-container')
+      const tooltipContainer = document.querySelector<HTMLElement>('.sue-tooltip-container')
       expect(tooltipContainer).toHaveStyle({
         color: 'rgb(0, 255, 255)',
       })

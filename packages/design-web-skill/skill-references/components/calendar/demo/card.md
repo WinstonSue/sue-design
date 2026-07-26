@@ -21,7 +21,7 @@ function onPanelChange(value: Dayjs, mode: CalendarProps<Dayjs>['mode']) {
 
 <template>
   <div class="wrapStyle">
-    <yc-calendar :fullscreen="false" @panel-change="onPanelChange" />
+    <sue-calendar :fullscreen="false" @panel-change="onPanelChange" />
   </div>
 </template>
 

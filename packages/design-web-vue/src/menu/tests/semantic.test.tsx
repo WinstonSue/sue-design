@@ -69,19 +69,19 @@ describe('menu.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-menu')
+    const root = wrapper.find('.sue-menu')
     expect(root.classes()).toContain('semantic-root')
     expect(root.attributes('style')).toContain('font-size: 12px')
 
-    const item = wrapper.find('.yc-menu-item')
+    const item = wrapper.find('.sue-menu-item')
     expect(item.classes()).toContain('semantic-item')
     expect(item.attributes('style')).toContain('background-color: rgb(240, 249, 255)')
 
-    const itemIcon = wrapper.find('.yc-menu-item-icon')
+    const itemIcon = wrapper.find('.sue-menu-item-icon')
     expect(itemIcon.classes()).toContain('semantic-item-icon')
     expect(itemIcon.attributes('style')).toContain('color: rgb(82, 196, 26)')
 
-    const itemContent = wrapper.find('.yc-menu-title-content')
+    const itemContent = wrapper.find('.sue-menu-title-content')
     expect(itemContent.classes()).toContain('semantic-item-content')
     expect(itemContent.attributes('style')).toContain('color: rgb(22, 119, 255)')
 
@@ -124,13 +124,13 @@ describe('menu.semantic', () => {
 
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-menu').classes()).toContain('fn-inline-root')
-    expect(wrapper.find('.yc-menu').attributes('style')).toContain('background-color: rgb(240, 249, 255)')
+    expect(wrapper.find('.sue-menu').classes()).toContain('fn-inline-root')
+    expect(wrapper.find('.sue-menu').attributes('style')).toContain('background-color: rgb(240, 249, 255)')
 
     await wrapper.setProps({ mode: 'vertical' })
 
-    expect(wrapper.find('.yc-menu').classes()).toContain('fn-other-root')
-    expect(wrapper.find('.yc-menu').attributes('style')).toContain('background-color: rgb(255, 255, 255)')
+    expect(wrapper.find('.sue-menu').classes()).toContain('fn-other-root')
+    expect(wrapper.find('.sue-menu').attributes('style')).toContain('background-color: rgb(255, 255, 255)')
   })
 
   it('merges ConfigProvider and component semantic classes/styles', () => {
@@ -153,7 +153,7 @@ describe('menu.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-menu')
+    const root = wrapper.find('.sue-menu')
     expect(root.classes()).toContain('ctx-root')
     expect(root.classes()).toContain('comp-root')
     const style = root.attributes('style') ?? ''
@@ -188,8 +188,8 @@ describe('menu.semantic', () => {
       'Two-Two': 'color: blue',
     }
 
-    wrapper.findAll('.yc-menu-item').forEach((menuItem) => {
-      const label = menuItem.find('.yc-menu-title-content').text().trim()
+    wrapper.findAll('.sue-menu-item').forEach((menuItem) => {
+      const label = menuItem.find('.sue-menu-title-content').text().trim()
       if (expectedStyles[label]) {
         expect(menuItem.attributes('style')).toContain(expectedStyles[label])
       }

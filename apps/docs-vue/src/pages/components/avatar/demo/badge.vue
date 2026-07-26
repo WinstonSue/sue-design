@@ -11,20 +11,20 @@ import { UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space :size="24">
-    <yc-badge :count="1">
-      <yc-avatar shape="square">
+  <sue-space :size="24">
+    <sue-badge :count="1">
+      <sue-avatar shape="square">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-    </yc-badge>
-    <yc-badge dot>
-      <yc-avatar shape="square">
+      </sue-avatar>
+    </sue-badge>
+    <sue-badge dot>
+      <sue-avatar shape="square">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-    </yc-badge>
-  </yc-space>
+      </sue-avatar>
+    </sue-badge>
+  </sue-space>
 </template>

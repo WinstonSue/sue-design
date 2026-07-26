@@ -11,12 +11,12 @@ import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-input-number>
+  <sue-input-number>
     <template #upIcon>
       <ArrowUpOutlined />
     </template>
     <template #downIcon>
       <ArrowDownOutlined />
     </template>
-  </yc-input-number>
+  </sue-input-number>
 </template>

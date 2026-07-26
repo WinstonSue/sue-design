@@ -14,6 +14,6 @@ const value = ref(2)
 </script>
 
 <template>
-  <yc-rate v-model:value="value" disabled />
+  <sue-rate v-model:value="value" disabled />
 </template>
 ```

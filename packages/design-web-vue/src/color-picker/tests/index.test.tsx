@@ -13,7 +13,7 @@ async function flushColorPickerTimer() {
 }
 
 function expectColorPickerClosed() {
-  const picker = document.querySelector<HTMLElement>('.yc-color-picker')
+  const picker = document.querySelector<HTMLElement>('.sue-color-picker')
   if (!picker) {
     expect(picker).toBeNull()
     return
@@ -53,14 +53,14 @@ describe('color-picker', () => {
 
   it('renders trigger correctly', () => {
     const wrapper = mount(ColorPicker)
-    expect(wrapper.find('.yc-color-picker-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-color-picker-trigger').exists()).toBe(true)
   })
 
   it('supports defaultValue color', () => {
     const wrapper = mount(ColorPicker, {
       props: { defaultValue: '#000000' },
     })
-    const style = wrapper.find('.yc-color-picker-color-block-inner').attributes('style')
+    const style = wrapper.find('.sue-color-picker-color-block-inner').attributes('style')
     expect(style).toContain('background: rgb(0, 0, 0)')
   })
 
@@ -78,7 +78,7 @@ describe('color-picker', () => {
     customTrigger?.click()
     await flushColorPickerTimer()
 
-    expect(document.querySelector('.yc-color-picker')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker')).toBeTruthy()
   })
 
   it('supports controlled open state', async () => {
@@ -94,7 +94,7 @@ describe('color-picker', () => {
 
     await wrapper.setProps({ open: true })
     await flushColorPickerTimer()
-    expect(document.querySelector('.yc-color-picker')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker')).toBeTruthy()
 
     await wrapper.setProps({ open: false })
     await flushColorPickerTimer()
@@ -106,11 +106,11 @@ describe('color-picker', () => {
       attachTo: document.body,
       props: { disabled: true },
     })
-    expect(wrapper.find('.yc-color-picker-trigger-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-color-picker-trigger-disabled').exists()).toBe(true)
 
-    await wrapper.find('.yc-color-picker-trigger').trigger('click')
+    await wrapper.find('.sue-color-picker-trigger').trigger('click')
     await flushColorPickerTimer()
-    expect(document.querySelector('.yc-color-picker')).toBeFalsy()
+    expect(document.querySelector('.sue-color-picker')).toBeFalsy()
   })
 
   it('supports allowClear and onClear', async () => {
@@ -126,14 +126,14 @@ describe('color-picker', () => {
     })
     await flushColorPickerTimer()
 
-    const clearBtn = document.querySelector<HTMLElement>('.yc-color-picker-operation .yc-color-picker-clear')
+    const clearBtn = document.querySelector<HTMLElement>('.sue-color-picker-operation .sue-color-picker-clear')
     expect(clearBtn).toBeTruthy()
     clearBtn?.click()
     await flushColorPickerTimer()
 
     expect(onClear).toHaveBeenCalledTimes(1)
     expect(
-      document.querySelector<HTMLInputElement>('.yc-color-picker-alpha-input input')?.value,
+      document.querySelector<HTMLInputElement>('.sue-color-picker-alpha-input input')?.value,
     ).toContain('0')
   })
 
@@ -146,15 +146,15 @@ describe('color-picker', () => {
       },
     })
     await flushColorPickerTimer()
-    expect(document.querySelector('.yc-color-picker-hex-input')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-hex-input')).toBeTruthy()
 
     await wrapper.setProps({ format: 'hsb' })
     await nextTick()
-    expect(document.querySelector('.yc-color-picker-hsb-input')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-hsb-input')).toBeTruthy()
 
     await wrapper.setProps({ format: 'rgb' })
     await nextTick()
-    expect(document.querySelector('.yc-color-picker-rgb-input')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-rgb-input')).toBeTruthy()
   })
 
   it('supports showText as render function', () => {
@@ -167,7 +167,7 @@ describe('color-picker', () => {
       },
     })
 
-    expect(wrapper.find('.yc-color-picker-trigger-text').text()).toBe('#1677ff')
+    expect(wrapper.find('.sue-color-picker-trigger-text').text()).toBe('#1677ff')
   })
 
   it('shows transparent text for null defaultValue', () => {
@@ -178,7 +178,7 @@ describe('color-picker', () => {
       },
     })
 
-    expect(wrapper.find('.yc-color-picker-trigger-text').text()).toBe('Transparent')
+    expect(wrapper.find('.sue-color-picker-trigger-text').text()).toBe('Transparent')
   })
 
   it('updates showText when controlled format changes', async () => {
@@ -190,24 +190,24 @@ describe('color-picker', () => {
       },
     })
 
-    expect(wrapper.find('.yc-color-picker-trigger-text').text()).toBe('#1677FF')
+    expect(wrapper.find('.sue-color-picker-trigger-text').text()).toBe('#1677FF')
 
     await wrapper.setProps({ format: 'rgb' })
     await nextTick()
-    expect(wrapper.find('.yc-color-picker-trigger-text').text()).toBe('rgb(22,119,255)')
+    expect(wrapper.find('.sue-color-picker-trigger-text').text()).toBe('rgb(22,119,255)')
 
     await wrapper.setProps({ format: 'hsb' })
     await nextTick()
-    expect(wrapper.find('.yc-color-picker-trigger-text').text()).toBe('hsb(215, 91%, 100%)')
+    expect(wrapper.find('.sue-color-picker-trigger-text').text()).toBe('hsb(215, 91%, 100%)')
   })
 
   it('supports size classes', () => {
     const lg = mount(ColorPicker, { props: { size: 'large' } })
-    expect(lg.find('.yc-color-picker-lg').exists()).toBe(true)
+    expect(lg.find('.sue-color-picker-lg').exists()).toBe(true)
     lg.unmount()
 
     const sm = mount(ColorPicker, { props: { size: 'small' } })
-    expect(sm.find('.yc-color-picker-sm').exists()).toBe(true)
+    expect(sm.find('.sue-color-picker-sm').exists()).toBe(true)
   })
 
   it('supports panelRender', async () => {
@@ -221,7 +221,7 @@ describe('color-picker', () => {
     await flushColorPickerTimer()
 
     expect(document.querySelector('.custom-panel')).toBeTruthy()
-    expect(document.querySelector('.yc-color-picker-inner-content')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-inner-content')).toBeTruthy()
   })
 
   it('supports panelRender with components API', async () => {
@@ -240,8 +240,8 @@ describe('color-picker', () => {
     await flushColorPickerTimer()
 
     expect(document.querySelector('.custom-panel-components')).toBeTruthy()
-    expect(document.querySelector('.yc-color-picker-inner')).toBeTruthy()
-    expect(document.querySelector('.yc-color-picker-inner-content')).toBeFalsy()
+    expect(document.querySelector('.sue-color-picker-inner')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-inner-content')).toBeFalsy()
   })
 
   it('handles null value state and recovers alpha after valid hex input', async () => {
@@ -254,8 +254,8 @@ describe('color-picker', () => {
     })
     await flushColorPickerTimer()
 
-    const alphaInput = document.querySelector<HTMLInputElement>('.yc-color-picker-alpha-input input')
-    const hexInput = document.querySelector<HTMLInputElement>('.yc-color-picker-hex-input input')
+    const alphaInput = document.querySelector<HTMLInputElement>('.sue-color-picker-alpha-input input')
+    const hexInput = document.querySelector<HTMLInputElement>('.sue-color-picker-hex-input input')
     expect(alphaInput?.value).toContain('0')
     expect(hexInput?.value.toLowerCase()).toContain('000000')
 
@@ -266,7 +266,7 @@ describe('color-picker', () => {
     }
     await flushColorPickerTimer()
 
-    expect(document.querySelector<HTMLInputElement>('.yc-color-picker-alpha-input input')?.value).toContain(
+    expect(document.querySelector<HTMLInputElement>('.sue-color-picker-alpha-input input')?.value).toContain(
       '100',
     )
   })
@@ -281,9 +281,9 @@ describe('color-picker', () => {
     })
     await flushColorPickerTimer()
 
-    expect(document.querySelector('.yc-color-picker-slider-group-disabled-alpha')).toBeTruthy()
-    expect(document.querySelector('.yc-color-picker-slider-alpha')).toBeFalsy()
-    expect(document.querySelector('.yc-color-picker-alpha-input')).toBeFalsy()
+    expect(document.querySelector('.sue-color-picker-slider-group-disabled-alpha')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-slider-alpha')).toBeFalsy()
+    expect(document.querySelector('.sue-color-picker-alpha-input')).toBeFalsy()
   })
 
   it('supports required validation in Form', async () => {
@@ -316,7 +316,7 @@ describe('color-picker', () => {
       errorInfo = err
     }
     expect(errorInfo?.errorFields?.[0]?.name).toEqual(['color'])
-    expect(document.querySelector('.yc-form-item-explain-error')?.textContent).toBe(
+    expect(document.querySelector('.sue-form-item-explain-error')?.textContent).toBe(
       'color is required!',
     )
   })

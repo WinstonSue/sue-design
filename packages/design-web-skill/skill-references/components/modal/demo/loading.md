@@ -24,10 +24,10 @@ function showLoading() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showLoading">
+  <sue-button type="primary" @click="showLoading">
     Open Modal
-  </yc-button>
-  <yc-modal
+  </sue-button>
+  <sue-modal
     v-model:open="open"
     :loading="loading"
     @cancel="open = false"
@@ -38,6 +38,6 @@ function showLoading() {
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-modal>
+  </sue-modal>
 </template>
 ```

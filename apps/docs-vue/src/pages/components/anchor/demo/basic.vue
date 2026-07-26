@@ -7,14 +7,14 @@ The simplest usage.
 </docs>
 
 <template>
-  <yc-row>
-    <yc-col :span="16">
+  <sue-row>
+    <sue-col :span="16">
       <div id="part-1" style="height: 100vh;background: rgba(255,0,0,0.02)" />
       <div id="part-2" style="height: 100vh;background: rgba(0,255,0,0.02)" />
       <div id="part-3" style="height: 100vh;background: rgba(0,0,255,0.02)" />
-    </yc-col>
-    <yc-col :span="8">
-      <yc-anchor
+    </sue-col>
+    <sue-col :span="8">
+      <sue-anchor
         :items="[
           {
             key: 'part-1',
@@ -33,6 +33,6 @@ The simplest usage.
           },
         ]"
       />
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>

@@ -8,25 +8,25 @@ Additional description for alert message.
 
 ```vue
 <template>
-  <yc-alert
+  <sue-alert
     title="Success Text"
     description="Success Description Success Description Success Description"
     type="success"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Info Text"
     description="Info Description Info Description Info Description Info Description"
     type="info"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Warning Text"
     description="Warning Description Warning Description Warning Description Warning Description"
     type="warning"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Error Text"
     description="Error Description Error Description Error Description Error Description"
     type="error"

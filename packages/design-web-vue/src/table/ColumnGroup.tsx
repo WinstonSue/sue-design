@@ -21,7 +21,7 @@ const ColumnGroup = defineComponent<ColumnGroupProps, EmptyEmit, string, SlotsTy
     return () => null
   },
   {
-    name: 'YcTableColumnGroup',
+    name: 'SueTableColumnGroup',
     inheritAttrs: false,
   },
 )

@@ -17,9 +17,9 @@ function toggleDisabled() {
 </script>
 
 <template>
-  <yc-tooltip :title="disabled ? null : 'prompt text'">
-    <yc-button @click="toggleDisabled">
+  <sue-tooltip :title="disabled ? null : 'prompt text'">
+    <sue-button @click="toggleDisabled">
       {{ disabled ? 'Enable' : 'Disable' }}
-    </yc-button>
-  </yc-tooltip>
+    </sue-button>
+  </sue-tooltip>
 </template>

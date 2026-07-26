@@ -286,7 +286,7 @@ const Splitter = defineComponent<
     }
   },
   {
-    name: 'YcSplitter',
+    name: 'SueSplitter',
     inheritAttrs: false,
   },
 )

@@ -39,7 +39,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     style="width: 100%"
     :styles="{

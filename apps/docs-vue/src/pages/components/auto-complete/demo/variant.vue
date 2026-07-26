@@ -29,15 +29,15 @@ function handleSelect(value: string) {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-auto-complete
+  <sue-flex vertical gap="middle">
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       placeholder="Outlined"
       :show-search="{ onSearch: handleSearch }"
       @select="handleSelect"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       placeholder="Filled"
@@ -45,7 +45,7 @@ function handleSelect(value: string) {
       variant="filled"
       @select="handleSelect"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       placeholder="Borderless"
@@ -53,7 +53,7 @@ function handleSelect(value: string) {
       variant="borderless"
       @select="handleSelect"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       placeholder="Underlined"
@@ -61,5 +61,5 @@ function handleSelect(value: string) {
       variant="underlined"
       @select="handleSelect"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

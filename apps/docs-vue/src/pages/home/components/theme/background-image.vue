@@ -31,7 +31,7 @@ const currentSrc = computed(() => props.src)
 }
 
 .antdv-theme-background-image {
-  transition: all var(--yc-motion-duration-slow);
+  transition: all var(--sue-motion-duration-slow);
   position: absolute;
   inset-inline-start: 0;
   top: 0;

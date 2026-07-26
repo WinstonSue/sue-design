@@ -58,7 +58,7 @@ const panelStyles: TransferProps['styles'] = {
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     :data-source="mockData"
     show-search
@@ -68,22 +68,22 @@ const panelStyles: TransferProps['styles'] = {
     @change="handleChange"
   >
     <template #footer="{ info }">
-      <yc-button
+      <sue-button
         v-if="info?.direction === 'left'"
         size="small"
         style="display: flex; margin: 8px; margin-inline-end: auto"
         @click="getMock"
       >
         Left button reload
-      </yc-button>
-      <yc-button
+      </sue-button>
+      <sue-button
         v-else
         size="small"
         style="display: flex; margin: 8px; margin-inline-start: auto"
         @click="getMock"
       >
         Right button reload
-      </yc-button>
+      </sue-button>
     </template>
-  </yc-transfer>
+  </sue-transfer>
 </template>

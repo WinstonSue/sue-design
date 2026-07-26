@@ -27,7 +27,7 @@ describe('button style extract', () => {
   it('vertically centers the icon glyph in icon-only buttons', async () => {
     const styleText = await extractButtonStyle()
 
-    expect(styleText).toContain('.yc-btn-icon-only.yc-btn-compact-item')
-    expect(styleText).toContain('.yc-btn .yc-btn-icon{display:inline-flex;align-items:center;justify-content:center;}')
+    expect(styleText).toContain('.sue-btn-icon-only.sue-btn-compact-item')
+    expect(styleText).toContain('.sue-btn .sue-btn-icon{display:inline-flex;align-items:center;justify-content:center;}')
   })
 })

@@ -8,7 +8,7 @@ QRCode with Icon.
 
 ```vue
 <template>
-  <yc-qrcode
+  <sue-qrcode
     error-level="H"
     value="'https://www.@sue/design-web-vue.com"
     icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"

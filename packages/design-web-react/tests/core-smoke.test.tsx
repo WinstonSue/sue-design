@@ -18,7 +18,7 @@ describe('core component smoke (Vue parity exports)', () => {
         <Button type="primary">OK</Button>
       </ConfigProvider>,
     )
-    expect(container.querySelector('.yc-btn')).toBeTruthy()
+    expect(container.querySelector('.sue-btn')).toBeTruthy()
   })
 
   it('renders Input and Select with yc prefix', () => {
@@ -28,8 +28,8 @@ describe('core component smoke (Vue parity exports)', () => {
         <Select options={[{ value: 'a', label: 'A' }]} />
       </ConfigProvider>,
     )
-    expect(container.querySelector('.yc-input')).toBeTruthy()
-    expect(container.querySelector('.yc-select')).toBeTruthy()
+    expect(container.querySelector('.sue-input')).toBeTruthy()
+    expect(container.querySelector('.sue-select')).toBeTruthy()
   })
 
   it('exposes Ylib Button helpers and EditableText', () => {
@@ -41,7 +41,7 @@ describe('core component smoke (Vue parity exports)', () => {
         <ButtonLoading>load</ButtonLoading>
       </ConfigProvider>,
     )
-    expect(container.querySelector('.yc-typography')).toBeTruthy()
-    expect(container.querySelector('.yc-btn')).toBeTruthy()
+    expect(container.querySelector('.sue-typography')).toBeTruthy()
+    expect(container.querySelector('.sue-btn')).toBeTruthy()
   })
 })

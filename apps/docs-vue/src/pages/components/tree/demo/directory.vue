@@ -38,7 +38,7 @@ const onExpand: TreeEmits['expand'] = (keys, info) => {
 </script>
 
 <template>
-  <yc-directory-tree
+  <sue-directory-tree
     multiple
     draggable
     default-expand-all

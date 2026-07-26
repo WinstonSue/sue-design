@@ -11,62 +11,62 @@ import { SearchOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-flex wrap gap="small">
-      <yc-button type="primary" shape="circle">
+  <sue-flex gap="small" vertical>
+    <sue-flex wrap gap="small">
+      <sue-button type="primary" shape="circle">
         <template #icon>
           <SearchOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" shape="circle">
+      </sue-button>
+      <sue-button type="primary" shape="circle">
         A
-      </yc-button>
-      <yc-button type="primary">
+      </sue-button>
+      <sue-button type="primary">
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-button shape="circle">
+      </sue-button>
+      <sue-button shape="circle">
         <template #icon>
           <SearchOutlined />
         </template>
-      </yc-button>
-      <yc-button>
-        <template #icon>
-          <SearchOutlined />
-        </template>
-        Search
-      </yc-button>
-    </yc-flex>
-    <yc-flex wrap gap="small">
-      <yc-button shape="circle">
-        <template #icon>
-          <SearchOutlined />
-        </template>
-      </yc-button>
-      <yc-button>
+      </sue-button>
+      <sue-button>
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-button type="dashed" shape="circle">
+      </sue-button>
+    </sue-flex>
+    <sue-flex wrap gap="small">
+      <sue-button shape="circle">
         <template #icon>
           <SearchOutlined />
         </template>
-      </yc-button>
-      <yc-button type="dashed">
+      </sue-button>
+      <sue-button>
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-button href="https://www.google.com" target="_blank">
+      </sue-button>
+      <sue-button type="dashed" shape="circle">
         <template #icon>
           <SearchOutlined />
         </template>
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+      <sue-button type="dashed">
+        <template #icon>
+          <SearchOutlined />
+        </template>
+        Search
+      </sue-button>
+      <sue-button href="https://www.google.com" target="_blank">
+        <template #icon>
+          <SearchOutlined />
+        </template>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

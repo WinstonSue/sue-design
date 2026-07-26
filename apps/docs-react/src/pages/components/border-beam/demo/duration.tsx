@@ -1,5 +1,6 @@
 import React from 'react';
-import { BorderBeam, Card, Flex, Tag, Typography } from '@sue/design-web-react';
+import { BorderBeam, Card, Flex, Tag } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const durations = [
   {

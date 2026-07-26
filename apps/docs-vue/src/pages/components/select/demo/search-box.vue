@@ -59,7 +59,7 @@ function handleSearch(val: string) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     show-search
     :filter-option="false"

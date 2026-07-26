@@ -18,8 +18,8 @@ function handleChangeComplete(value: Color) {
 </script>
 
 <template>
-  <yc-space>
-    <yc-color-picker v-model:value="color" />
-    <yc-color-picker :value="color" @change-complete="handleChangeComplete" />
-  </yc-space>
+  <sue-space>
+    <sue-color-picker v-model:value="color" />
+    <sue-color-picker :value="color" @change-complete="handleChangeComplete" />
+  </sue-space>
 </template>

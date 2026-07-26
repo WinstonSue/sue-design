@@ -59,10 +59,10 @@ describe('popover.Semantic', () => {
     })
     await flushPopoverTimer()
 
-    const popoverEl = document.querySelector<HTMLElement>('.yc-popover')
-    const containerEl = document.querySelector<HTMLElement>('.yc-popover-container')
-    const titleEl = document.querySelector<HTMLElement>('.yc-popover-title')
-    const contentEl = document.querySelector<HTMLElement>('.yc-popover-content')
+    const popoverEl = document.querySelector<HTMLElement>('.sue-popover')
+    const containerEl = document.querySelector<HTMLElement>('.sue-popover-container')
+    const titleEl = document.querySelector<HTMLElement>('.sue-popover-title')
+    const contentEl = document.querySelector<HTMLElement>('.sue-popover-content')
 
     expect(popoverEl).toHaveClass('custom-root')
     expect(containerEl).toHaveClass('custom-container')
@@ -94,10 +94,10 @@ describe('popover.Semantic', () => {
     })
     await flushPopoverTimer()
 
-    const popoverEl = document.querySelector<HTMLElement>('.yc-popover')
-    const containerEl = document.querySelector<HTMLElement>('.yc-popover-container')
-    const titleEl = document.querySelector<HTMLElement>('.yc-popover-title')
-    const contentEl = document.querySelector<HTMLElement>('.yc-popover-content')
+    const popoverEl = document.querySelector<HTMLElement>('.sue-popover')
+    const containerEl = document.querySelector<HTMLElement>('.sue-popover-container')
+    const titleEl = document.querySelector<HTMLElement>('.sue-popover-title')
+    const contentEl = document.querySelector<HTMLElement>('.sue-popover-content')
 
     expect(popoverEl).toHaveStyle('background-color: rgb(255, 0, 0)')
     expect(containerEl).toHaveStyle('color: rgb(0, 0, 255)')
@@ -130,8 +130,8 @@ describe('popover.Semantic', () => {
     })
     await flushPopoverTimer()
 
-    const popoverEl = document.querySelector<HTMLElement>('.yc-popover')
-    const titleEl = document.querySelector<HTMLElement>('.yc-popover-title')
+    const popoverEl = document.querySelector<HTMLElement>('.sue-popover')
+    const titleEl = document.querySelector<HTMLElement>('.sue-popover-title')
 
     expect(popoverEl).toHaveClass('bottom-popover')
     expect(titleEl).toHaveClass('bottom-title')
@@ -162,7 +162,7 @@ describe('popover.Semantic', () => {
     })
     await flushPopoverTimer()
 
-    const contentEl = document.querySelector<HTMLElement>('.yc-popover-content')
+    const contentEl = document.querySelector<HTMLElement>('.sue-popover-content')
     expect(contentEl).toHaveStyle('padding: 8px')
   })
 
@@ -191,8 +191,8 @@ describe('popover.Semantic', () => {
     }, { attachTo: document.body })
     await flushPopoverTimer()
 
-    const popoverEl = document.querySelector<HTMLElement>('.yc-popover')
-    const containerEl = document.querySelector<HTMLElement>('.yc-popover-container')
+    const popoverEl = document.querySelector<HTMLElement>('.sue-popover')
+    const containerEl = document.querySelector<HTMLElement>('.sue-popover-container')
 
     expect(popoverEl).toHaveClass('cp-root')
     expect(containerEl).toHaveClass('comp-container')
@@ -223,7 +223,7 @@ describe('popover.Semantic', () => {
     }, { attachTo: document.body })
     await flushPopoverTimer()
 
-    const containerEl = document.querySelector<HTMLElement>('.yc-popover-container')
+    const containerEl = document.querySelector<HTMLElement>('.sue-popover-container')
     expect(containerEl).toHaveStyle('padding: 12px')
   })
 })

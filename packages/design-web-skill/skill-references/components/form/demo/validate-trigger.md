@@ -17,23 +17,23 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form layout="vertical" :model="model" style="max-width: 600px">
-    <yc-form-item
+  <sue-form layout="vertical" :model="model" style="max-width: 600px">
+    <sue-form-item
       name="blurInput"
       label="Validate on Blur"
       validate-trigger="blur"
       :rules="[{ required: true, message: 'Please input on blur.' }]"
     >
-      <yc-input v-model:value="model.blurInput" placeholder="blur to validate" />
-    </yc-form-item>
-    <yc-form-item
+      <sue-input v-model:value="model.blurInput" placeholder="blur to validate" />
+    </sue-form-item>
+    <sue-form-item
       name="changeInput"
       label="Validate on Change"
       validate-trigger="change"
       :rules="[{ required: true, message: 'Please input on change.' }]"
     >
-      <yc-input v-model:value="model.changeInput" placeholder="change to validate" />
-    </yc-form-item>
-  </yc-form>
+      <sue-input v-model:value="model.changeInput" placeholder="change to validate" />
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

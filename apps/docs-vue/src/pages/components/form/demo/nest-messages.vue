@@ -36,7 +36,7 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="nest-messages"
     :model="model"
     :label-col="{ span: 8 }"
@@ -45,25 +45,25 @@ function handleFinish(values: any) {
     :validate-messages="validateMessages"
     @finish="handleFinish"
   >
-    <yc-form-item :name="['user', 'name']" label="Name" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.user.name" />
-    </yc-form-item>
-    <yc-form-item :name="['user', 'email']" label="Email" :rules="[{ type: 'email' }]">
-      <yc-input v-model:value="model.user.email" />
-    </yc-form-item>
-    <yc-form-item :name="['user', 'age']" label="Age" :rules="[{ type: 'number', min: 0, max: 99 }]">
-      <yc-input-number v-model:value="model.user.age" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item :name="['user', 'website']" label="Website">
-      <yc-input v-model:value="model.user.website" />
-    </yc-form-item>
-    <yc-form-item :name="['user', 'introduction']" label="Introduction">
-      <yc-textarea v-model:value="model.user.introduction" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-button type="primary" html-type="submit">
+    <sue-form-item :name="['user', 'name']" label="Name" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.user.name" />
+    </sue-form-item>
+    <sue-form-item :name="['user', 'email']" label="Email" :rules="[{ type: 'email' }]">
+      <sue-input v-model:value="model.user.email" />
+    </sue-form-item>
+    <sue-form-item :name="['user', 'age']" label="Age" :rules="[{ type: 'number', min: 0, max: 99 }]">
+      <sue-input-number v-model:value="model.user.age" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item :name="['user', 'website']" label="Website">
+      <sue-input v-model:value="model.user.website" />
+    </sue-form-item>
+    <sue-form-item :name="['user', 'introduction']" label="Introduction">
+      <sue-textarea v-model:value="model.user.introduction" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

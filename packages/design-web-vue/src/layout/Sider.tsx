@@ -7,7 +7,7 @@ import { omit } from 'es-toolkit'
 import { computed, defineComponent, inject, onBeforeUnmount, provide, ref, shallowRef, watch } from 'vue'
 import { addMediaQueryListener, removeMediaQueryListener } from '../_util/mediaQueryUtil.ts'
 import { getSlotPropsFnRun } from '../_util/tools.ts'
-import { useBaseConfig } from '../config-provider/context.ts'
+import { defaultPrefixCls, useBaseConfig } from '../config-provider/context.ts'
 import { useLayoutCtx } from './context.ts'
 
 import useStyle from './style/sider'
@@ -158,7 +158,7 @@ const Sider = defineComponent<
     },
   )
 
-  const uniqueId = generateId('yc-sider-')
+  const uniqueId = generateId(`${defaultPrefixCls}-sider-`)
   siderHook.addSider(uniqueId)
   onBeforeUnmount(() => {
     siderHook.removeSider(uniqueId)
@@ -248,7 +248,7 @@ const Sider = defineComponent<
     )
   }
 }, {
-  name: 'YcLayoutSider',
+  name: 'SueLayoutSider',
   inheritAttrs: false,
 })
 

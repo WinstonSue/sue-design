@@ -83,7 +83,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     v-model:file-list="fileList"
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
     @change="handleChange"
@@ -101,13 +101,13 @@ function handleDrop(overUid: string, event: DragEvent) {
         <component :is="originNode" />
       </div>
     </template>
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Click to Upload
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 
 <style scoped>

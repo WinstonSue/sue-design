@@ -15,20 +15,20 @@ describe('space', () => {
     const wrapper = mount(Space, {
       slots: { default: () => [<span>1</span>, <span>2</span>] },
     })
-    expect(wrapper.find('.yc-space').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-space-item').length).toBe(2)
+    expect(wrapper.find('.sue-space').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-space-item').length).toBe(2)
   })
 
   it('should return null with empty children', () => {
     const wrapper = mount(Space)
-    expect(wrapper.find('.yc-space').exists()).toBe(false)
+    expect(wrapper.find('.sue-space').exists()).toBe(false)
   })
 
   it('should filter empty children', () => {
     const wrapper = mount(Space, {
       slots: { default: () => [<span>1</span>, null, undefined, '', <span>2</span>] },
     })
-    expect(wrapper.findAll('.yc-space-item').length).toBe(2)
+    expect(wrapper.findAll('.sue-space-item').length).toBe(2)
   })
 
   describe('orientation', () => {
@@ -36,8 +36,8 @@ describe('space', () => {
       const wrapper = mount(Space, {
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-horizontal').exists()).toBe(true)
-      expect(wrapper.find('.yc-space-vertical').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-horizontal').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-vertical').exists()).toBe(false)
     })
 
     it('should render vertical orientation', () => {
@@ -45,7 +45,7 @@ describe('space', () => {
         props: { orientation: 'vertical' },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-vertical').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-vertical').exists()).toBe(true)
     })
 
     it('should render vertical via `vertical` prop', () => {
@@ -53,7 +53,7 @@ describe('space', () => {
         props: { vertical: true },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-vertical').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-vertical').exists()).toBe(true)
     })
 
   })
@@ -63,15 +63,15 @@ describe('space', () => {
       const wrapper = mount(Space, {
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-gap-row-small').exists()).toBe(true)
-      expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-row-small').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(true)
     })
 
     it.each([
-      ['small', '.yc-space-gap-row-small', '.yc-space-gap-col-small'],
-      ['middle', '.yc-space-gap-row-middle', '.yc-space-gap-col-middle'],
-      ['medium', '.yc-space-gap-row-medium', '.yc-space-gap-col-medium'],
-      ['large', '.yc-space-gap-row-large', '.yc-space-gap-col-large'],
+      ['small', '.sue-space-gap-row-small', '.sue-space-gap-col-small'],
+      ['middle', '.sue-space-gap-row-middle', '.sue-space-gap-col-middle'],
+      ['medium', '.sue-space-gap-row-medium', '.sue-space-gap-col-medium'],
+      ['large', '.sue-space-gap-row-large', '.sue-space-gap-col-large'],
     ] as const)('should apply %s preset size', (size, rowClass, colClass) => {
       const wrapper = mount(Space, {
         props: { size },
@@ -86,12 +86,12 @@ describe('space', () => {
         props: { size: 10 },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      const style = wrapper.find('.yc-space').attributes('style')
+      const style = wrapper.find('.sue-space').attributes('style')
       expect(style).toContain('column-gap: 10px')
       expect(style).toContain('row-gap: 10px')
       // no preset gap classes
-      expect(wrapper.find('.yc-space-gap-row-small').exists()).toBe(false)
-      expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-row-small').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(false)
     })
 
     it('should apply array size [horizontal, vertical]', () => {
@@ -100,9 +100,9 @@ describe('space', () => {
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
       // horizontal is preset → gap-col class
-      expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(true)
       // vertical is custom number → rowGap inline style
-      const style = wrapper.find('.yc-space').attributes('style')
+      const style = wrapper.find('.sue-space').attributes('style')
       expect(style).toContain('row-gap: 20px')
     })
 
@@ -111,10 +111,10 @@ describe('space', () => {
         props: { size: 0 },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      const style = wrapper.find('.yc-space').attributes('style') || ''
+      const style = wrapper.find('.sue-space').attributes('style') || ''
       expect(style).not.toContain('column-gap')
       expect(style).not.toContain('row-gap')
-      expect(wrapper.find('.yc-space-gap-row-small').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-row-small').exists()).toBe(false)
     })
   })
 
@@ -123,7 +123,7 @@ describe('space', () => {
       const wrapper = mount(Space, {
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-align-center').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-align-center').exists()).toBe(true)
     })
 
     it('should not default to center align for vertical', () => {
@@ -131,7 +131,7 @@ describe('space', () => {
         props: { orientation: 'vertical' },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space-align-center').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-align-center').exists()).toBe(false)
     })
 
     it.each(['start', 'end', 'center', 'baseline'] as const)(
@@ -141,7 +141,7 @@ describe('space', () => {
           props: { align },
           slots: { default: () => [<span>1</span>, <span>2</span>] },
         })
-        expect(wrapper.find(`.yc-space-align-${align}`).exists()).toBe(true)
+        expect(wrapper.find(`.sue-space-align-${align}`).exists()).toBe(true)
       },
     )
   })
@@ -152,14 +152,14 @@ describe('space', () => {
         props: { wrap: true },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space').attributes('style')).toContain('flex-wrap: wrap')
+      expect(wrapper.find('.sue-space').attributes('style')).toContain('flex-wrap: wrap')
     })
 
     it('should not apply flex-wrap by default', () => {
       const wrapper = mount(Space, {
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      const style = wrapper.find('.yc-space').attributes('style') || ''
+      const style = wrapper.find('.sue-space').attributes('style') || ''
       expect(style).not.toContain('flex-wrap')
     })
   })
@@ -170,7 +170,7 @@ describe('space', () => {
         props: { separator: h('span', { class: 'sep' }, '|') },
         slots: { default: () => [<span>1</span>, <span>2</span>, <span>3</span>] },
       })
-      const separators = wrapper.findAll('.yc-space-item-item-separator')
+      const separators = wrapper.findAll('.sue-space-item-item-separator')
       // separator between items, not after last
       expect(separators.length).toBe(2)
     })
@@ -207,8 +207,8 @@ describe('space', () => {
         },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space').classes()).toContain('c-root')
-      expect(wrapper.find('.yc-space-item').classes()).toContain('c-item')
+      expect(wrapper.find('.sue-space').classes()).toContain('c-root')
+      expect(wrapper.find('.sue-space-item').classes()).toContain('c-item')
     })
 
     it('should apply styles to root', () => {
@@ -220,7 +220,7 @@ describe('space', () => {
         },
         slots: { default: () => [<span>1</span>, <span>2</span>] },
       })
-      expect(wrapper.find('.yc-space').attributes('style')).toContain('padding: 10px')
+      expect(wrapper.find('.sue-space').attributes('style')).toContain('padding: 10px')
     })
 
     it('should apply separator class and style via semantic', () => {
@@ -234,7 +234,7 @@ describe('space', () => {
           separator: () => <span>|</span>,
         },
       })
-      const sep = wrapper.find('.yc-space-item-item-separator')
+      const sep = wrapper.find('.sue-space-item-item-separator')
       expect(sep.classes()).toContain('c-sep')
       expect(sep.attributes('style')).toContain('color: rgb(255, 0, 0)')
     })
@@ -245,7 +245,7 @@ describe('space', () => {
       props: { rootClass: 'my-root' },
       slots: { default: () => [<span>1</span>, <span>2</span>] },
     })
-    expect(wrapper.find('.yc-space').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-space').classes()).toContain('my-root')
   })
 
   it('should pass style via attrs', () => {
@@ -255,7 +255,7 @@ describe('space', () => {
         <span>2</span>
       </Space>
     ))
-    expect(wrapper.find('.yc-space').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-space').attributes('style')).toContain('color: red')
   })
 
   it('should pass data attributes', () => {
@@ -278,7 +278,7 @@ describe('space', () => {
           </Space>
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-space-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-rtl').exists()).toBe(true)
     })
   })
 
@@ -292,8 +292,8 @@ describe('space', () => {
           </Space>
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-space-gap-row-large').exists()).toBe(true)
-      expect(wrapper.find('.yc-space-gap-col-large').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-row-large').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-col-large').exists()).toBe(true)
     })
 
     it('should use size 0 from ConfigProvider', () => {
@@ -305,8 +305,8 @@ describe('space', () => {
           </Space>
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-space-gap-row-small').exists()).toBe(false)
-      expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-row-small').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(false)
     })
 
     it('should override ConfigProvider size with prop', () => {
@@ -318,8 +318,8 @@ describe('space', () => {
           </Space>
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-space-gap-row-small').exists()).toBe(true)
-      expect(wrapper.find('.yc-space-gap-col-large').exists()).toBe(false)
+      expect(wrapper.find('.sue-space-gap-row-small').exists()).toBe(true)
+      expect(wrapper.find('.sue-space-gap-col-large').exists()).toBe(false)
     })
   })
 
@@ -331,12 +331,12 @@ describe('space', () => {
         <span>2</span>
       </Space>
     ))
-    expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(true)
 
     size.value = 'large'
     await nextTick()
-    expect(wrapper.find('.yc-space-gap-col-large').exists()).toBe(true)
-    expect(wrapper.find('.yc-space-gap-col-small').exists()).toBe(false)
+    expect(wrapper.find('.sue-space-gap-col-large').exists()).toBe(true)
+    expect(wrapper.find('.sue-space-gap-col-small').exists()).toBe(false)
   })
 
   it('should render correct snapshot', () => {
@@ -370,7 +370,7 @@ describe('space', () => {
         </SpaceCompact>
       </Space>
     ))
-    const element = wrapper.find('.yc-space-addon').element
+    const element = wrapper.find('.sue-space-addon').element
     const styles = window.getComputedStyle(element)
     const whiteSpace = styles.getPropertyValue('white-space')
     expect(whiteSpace).toBe('nowrap')

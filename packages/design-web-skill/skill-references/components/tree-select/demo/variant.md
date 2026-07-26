@@ -15,11 +15,11 @@ const style = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-tree-select :style="style" placeholder="Please select" variant="borderless" />
-    <yc-tree-select :style="style" placeholder="Please select" variant="filled" />
-    <yc-tree-select :style="style" placeholder="Please select" variant="outlined" />
-    <yc-tree-select :style="style" placeholder="Please select" variant="underlined" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-tree-select :style="style" placeholder="Please select" variant="borderless" />
+    <sue-tree-select :style="style" placeholder="Please select" variant="filled" />
+    <sue-tree-select :style="style" placeholder="Please select" variant="outlined" />
+    <sue-tree-select :style="style" placeholder="Please select" variant="underlined" />
+  </sue-flex>
 </template>
 ```

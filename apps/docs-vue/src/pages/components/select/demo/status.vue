@@ -10,8 +10,8 @@ Add status to Select with `status`, which could be `error` or `warning`.
 </script>
 
 <template>
-  <yc-space vertical style="width: 100%">
-    <yc-select status="error" style="width: 100%" />
-    <yc-select status="warning" style="width: 100%" />
-  </yc-space>
+  <sue-space vertical style="width: 100%">
+    <sue-select status="error" style="width: 100%" />
+    <sue-select status="warning" style="width: 100%" />
+  </sue-space>
 </template>

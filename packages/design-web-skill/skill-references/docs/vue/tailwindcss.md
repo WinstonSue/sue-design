@@ -2,13 +2,13 @@
 title: Tailwind CSS
 ---
 
-Before anything else, wrap the `App.vue` entry with `yc-app` so the runtime has a parent style container:
+Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has a parent style container:
 
 ```vue
 <template>
-  <yc-app>
+  <sue-app>
     <router-view />
-  </yc-app>
+  </sue-app>
 </template>
 ```
 
@@ -61,7 +61,7 @@ Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.
 | Entry | Utility example | When to use |
 | --- | --- | --- |
 | `theme.css` (classic) | `bg-primary`, `p-lg`, `text-lg`, `shadow-card` | Existing projects; accept antdv tokens occupying Tailwind's native utility namespace |
-| `compat.css` (**recommended**) | `bg-yc-primary`, `p-yc-lg`, `text-yc-lg`, `shadow-yc-card` (plus optional `yc-bg-primary` etc. shortcuts) | New projects; avoid clashes with Tailwind built-in tokens or project-level custom tokens |
+| `compat.css` (**recommended**) | `bg-sue-primary`, `p-sue-lg`, `text-sue-lg`, `shadow-sue-card` (plus optional `sue-bg-primary` etc. shortcuts) | New projects; avoid clashes with Tailwind built-in tokens or project-level custom tokens |
 
 > For the design rationale, see [css-plugin Issue #7 (RFC)].
 
@@ -87,16 +87,16 @@ import {
   generateThemeCSS,
 } from '@@sue/design-web-vue/tailwind/v4'
 
-// Classic entry (default antPrefix='yc')
+// Classic entry (default antPrefix='sue')
 const css = generateThemeCSS({
   antPrefix: 'my-app',
 })
 
 // Namespace-safe entry
 const compatCss = generateCompatThemeCSS({
-  antPrefix: 'yc',              // @sue/design-web-vue CSS variable prefix
-  tokenPrefix: 'yc',            // produces --color-yc-primary, @utility p-yc-lg
-  prefix: 'yc',                 // also emits @utility yc-bg-primary shortcuts
+  antPrefix: 'sue',              // @sue/design-web-vue CSS variable prefix
+  tokenPrefix: 'sue',            // produces --color-sue-primary, @utility p-sue-lg
+  prefix: 'sue',                 // also emits @utility sue-bg-primary shortcuts
   allowPrefixedUtilities: true, // toggle the shortcuts above
 })
 ```
@@ -104,8 +104,8 @@ const compatCss = generateCompatThemeCSS({
 ### compat.css options
 
 - `antPrefix`: the @sue/design-web-vue CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
-- `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-yc-primary`, `--padding-yc-lg`, `--text-yc-lg`. Also emits `@utility p-yc-lg { padding: var(--padding-yc-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
-- `prefix`: extra prefixed utility shortcuts (e.g. `yc-bg-primary`, `yc-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
+- `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-sue-primary`, `--padding-sue-lg`, `--text-sue-lg`. Also emits `@utility p-sue-lg { padding: var(--padding-sue-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
+- `prefix`: extra prefixed utility shortcuts (e.g. `sue-bg-primary`, `sue-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
 - `allowPrefixedUtilities`: toggle the prefixed shortcuts. Disable it to keep only the namespaced tokens in `@theme inline`
 
 ## Tailwind CSS v3
@@ -132,7 +132,7 @@ export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
   plugins: [
     createAntdPlugin({
-      antPrefix: 'yc',
+      antPrefix: 'sue',
     }),
   ],
 }
@@ -151,16 +151,16 @@ export default {
   </div>
 
   <!-- compat.css recommended writing (namespace-safe) -->
-  <div class="bg-yc-primary text-yc-light-solid p-yc-lg rounded-yc-lg shadow-yc-card">
-    <h1 class="text-yc-h1 color-yc-primary">Namespace safe</h1>
-    <p class="color-yc-text-secondary mt-yc-sm">
+  <div class="bg-sue-primary text-sue-light-solid p-sue-lg rounded-sue-lg shadow-sue-card">
+    <h1 class="text-sue-h1 color-sue-primary">Namespace safe</h1>
+    <p class="color-sue-text-secondary mt-sue-sm">
       Doesn't collide with Tailwind built-in tokens
     </p>
   </div>
 
-  <!-- compat.css also emits yc-* prefixed shortcuts -->
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
-    <h1 class="yc-text-h1">Prefixed shortcut</h1>
+  <!-- compat.css also emits sue-* prefixed shortcuts -->
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
+    <h1 class="sue-text-h1">Prefixed shortcut</h1>
   </div>
 </template>
 ```
@@ -169,12 +169,12 @@ export default {
 
 | Category | Classic `theme.css` | Recommended `compat.css` | Shortcut |
 | --- | --- | --- | --- |
-| Color | `bg-primary`, `text-blue-5` | `bg-yc-primary`, `text-yc-blue-5` | `yc-bg-primary`, `yc-c-primary` |
-| Padding | `p-lg`, `px-sm` | `p-yc-lg`, `px-yc-sm` | `yc-p-lg`, `yc-px-sm` |
-| Margin | `m-lg`, `my-sm` | `m-yc-lg`, `my-yc-sm` | `yc-m-lg`, `yc-my-sm` |
-| Radius | `rounded-lg` | `rounded-yc-lg` | `yc-rounded-lg`, `yc-rd-lg` |
-| Font size | `text-h1` | `text-yc-h1` | `yc-text-h1` |
-| Shadow | `shadow-card` | `shadow-yc-card` | `yc-shadow-card` |
+| Color | `bg-primary`, `text-blue-5` | `bg-sue-primary`, `text-sue-blue-5` | `sue-bg-primary`, `sue-c-primary` |
+| Padding | `p-lg`, `px-sm` | `p-sue-lg`, `px-sue-sm` | `sue-p-lg`, `sue-px-sm` |
+| Margin | `m-lg`, `my-sm` | `m-sue-lg`, `my-sue-sm` | `sue-m-lg`, `sue-my-sm` |
+| Radius | `rounded-lg` | `rounded-sue-lg` | `sue-rounded-lg`, `sue-rd-lg` |
+| Font size | `text-h1` | `text-sue-h1` | `sue-text-h1` |
+| Shadow | `shadow-card` | `shadow-sue-card` | `sue-shadow-card` |
 
 ## Common Utility Reference
 
@@ -182,34 +182,34 @@ export default {
 
 | Classic `theme.css` | Namespace-safe `compat.css` | Description |
 | --- | --- | --- |
-| `bg-primary` | `bg-yc-primary` | Primary background color |
-| `text-primary` | `color-yc-primary` | Primary text color |
-| `bg-success` | `bg-yc-success` | Success background color |
-| `text-text-secondary` | `color-yc-text-secondary` | Secondary text color |
-| `bg-container` | `bg-yc-container` | Container background color |
-| `border-border` | `border-yc-border` | Default border color |
+| `bg-primary` | `bg-sue-primary` | Primary background color |
+| `text-primary` | `color-sue-primary` | Primary text color |
+| `bg-success` | `bg-sue-success` | Success background color |
+| `text-text-secondary` | `color-sue-text-secondary` | Secondary text color |
+| `bg-container` | `bg-sue-container` | Container background color |
+| `border-border` | `border-sue-border` | Default border color |
 
 ### Spacing and Layout
 
 | Classic | Namespace-safe | Description |
 | --- | --- | --- |
-| `p-lg` | `p-yc-lg` | Large padding |
-| `px-md` | `px-yc-md` | Medium horizontal padding |
-| `py-sm` | `py-yc-sm` | Small vertical padding |
-| `m-md` | `m-yc-md` | Medium margin |
-| `mt-sm` | `mt-yc-sm` | Small top margin |
-| `rounded-lg` | `rounded-yc-lg` | Large border radius |
+| `p-lg` | `p-sue-lg` | Large padding |
+| `px-md` | `px-sue-md` | Medium horizontal padding |
+| `py-sm` | `py-sue-sm` | Small vertical padding |
+| `m-md` | `m-sue-md` | Medium margin |
+| `mt-sm` | `mt-sue-sm` | Small top margin |
+| `rounded-lg` | `rounded-sue-lg` | Large border radius |
 
 ### Typography and Shadows
 
 | Classic | Namespace-safe | Description |
 | --- | --- | --- |
-| `text-h1` | `text-yc-h1` | H1 title size |
-| `text-lg` | `text-yc-lg` | Large text |
-| `text-sm` | `text-yc-sm` | Small text |
-| `shadow-card` | `shadow-yc-card` | Card shadow |
-| `shadow-sec` | `shadow-yc-sec` | Secondary shadow |
-| `shadow-ter` | `shadow-yc-ter` | Tertiary shadow |
+| `text-h1` | `text-sue-h1` | H1 title size |
+| `text-lg` | `text-sue-lg` | Large text |
+| `text-sm` | `text-sue-sm` | Small text |
+| `shadow-card` | `shadow-sue-card` | Card shadow |
+| `shadow-sec` | `shadow-sue-sec` | Secondary shadow |
+| `shadow-ter` | `shadow-sue-ter` | Tertiary shadow |
 
 ## Spacing Tokens (aligned with antdv 1.3.0)
 
@@ -252,4 +252,4 @@ import { ConfigProvider } from '@sue/design-web-vue'
 - Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with antdv 1.3.0's actual CSS variables.
 - Both v3 and v4 keep Tailwind global spacing behavior intact, so classes like `gap-*` and `max-w-*` still follow Tailwind defaults.
 - If you change the CSS variable prefix, keep `antPrefix` aligned in the plugin / generator config.
-- `compat.css`'s namespace defaults to `yc` (i.e. `bg-yc-primary`). Override it via `generateCompatThemeCSS({ tokenPrefix: 'yds' })` to get `bg-yds-primary` style utilities.
+- `compat.css`'s namespace defaults to `sue` (i.e. `bg-sue-primary`). Override it via `generateCompatThemeCSS({ tokenPrefix: 'yds' })` to get `bg-yds-primary` style utilities.

@@ -512,7 +512,7 @@ const Transfer = defineComponent<
     }
   },
   {
-    name: 'YcTransfer',
+    name: 'SueTransfer',
     inheritAttrs: false,
   },
 )

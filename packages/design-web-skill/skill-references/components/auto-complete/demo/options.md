@@ -25,7 +25,7 @@ function handleSearch(value: string) {
 </script>
 
 <template>
-  <yc-auto-complete
+  <sue-auto-complete
     style="width: 200px"
     placeholder="input here"
     :show-search="{ onSearch: handleSearch }"

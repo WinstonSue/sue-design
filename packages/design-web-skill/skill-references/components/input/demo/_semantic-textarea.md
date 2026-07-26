@@ -25,7 +25,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div style="width: 100%">
-        <yc-textarea
+        <sue-textarea
           default-value="Hello, Antdv-Next"
           :maxlength="100"
           show-count

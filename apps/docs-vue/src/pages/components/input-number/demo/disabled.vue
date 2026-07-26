@@ -19,11 +19,11 @@ const value = ref(3)
 
 <template>
   <div>
-    <yc-input-number v-model:value="value" :min="1" :max="10" :disabled="disabled" />
+    <sue-input-number v-model:value="value" :min="1" :max="10" :disabled="disabled" />
     <div style="margin-top: 20px;">
-      <yc-button type="primary" @click="toggle">
+      <sue-button type="primary" @click="toggle">
         Toggle disabled
-      </yc-button>
+      </sue-button>
     </div>
   </div>
 </template>

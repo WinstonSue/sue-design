@@ -1,5 +1,6 @@
 import React from 'react';
-import { Button, Segmented, Space, Switch, Table, Typography } from '@sue/design-web-react';
+import { Button, Segmented, Space, Switch, Table } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { TableProps } from '@sue/design-web-react';
 
 interface RecordType {

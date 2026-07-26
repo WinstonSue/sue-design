@@ -36,37 +36,37 @@ describe('card semantic DOM', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-card')
+    const root = wrapper.find('.sue-card')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('margin: 10px')
 
     // header
-    const header = wrapper.find('.yc-card-head')
+    const header = wrapper.find('.sue-card-head')
     expect(header.classes()).toContain('custom-header')
     expect(header.attributes('style')).toContain('padding: 20px')
 
     // title
-    const title = wrapper.find('.yc-card-head-title')
+    const title = wrapper.find('.sue-card-head-title')
     expect(title.classes()).toContain('custom-title')
     expect(title.attributes('style')).toContain('font-size: 18px')
 
     // extra
-    const extra = wrapper.find('.yc-card-extra')
+    const extra = wrapper.find('.sue-card-extra')
     expect(extra.classes()).toContain('custom-extra')
     expect(extra.attributes('style')).toContain('color: red')
 
     // body
-    const body = wrapper.find('.yc-card-body')
+    const body = wrapper.find('.sue-card-body')
     expect(body.classes()).toContain('custom-body')
     expect(body.attributes('style')).toContain('padding: 15px')
 
     // cover
-    const cover = wrapper.find('.yc-card-cover')
+    const cover = wrapper.find('.sue-card-cover')
     expect(cover.classes()).toContain('custom-cover')
     expect(cover.attributes('style')).toContain('overflow: hidden')
 
     // actions
-    const actions = wrapper.find('.yc-card-actions')
+    const actions = wrapper.find('.sue-card-actions')
     expect(actions.classes()).toContain('custom-actions')
     expect(actions.attributes('style')).toContain('border-top: 1px solid blue')
   })
@@ -97,11 +97,11 @@ describe('card semantic DOM', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-card')
+    const root = wrapper.find('.sue-card')
     expect(root.classes()).toContain('fn-default')
     expect(root.attributes('style')).toContain('padding: 20px')
 
-    const body = wrapper.find('.yc-card-body')
+    const body = wrapper.find('.sue-card-body')
     expect(body.classes()).toContain('fn-body-default')
 
     // Test reactivity
@@ -169,49 +169,49 @@ describe('card semantic DOM', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-card')
+    const root = wrapper.find('.sue-card')
     expect(root.classes()).toContain('context-root')
     expect(root.classes()).toContain('component-root')
     expect(root.attributes('style')).toContain('margin: 10px')
     expect(root.attributes('style')).toContain('padding: 5px')
 
     // header
-    const header = wrapper.find('.yc-card-head')
+    const header = wrapper.find('.sue-card-head')
     expect(header.classes()).toContain('context-header')
     expect(header.classes()).toContain('component-header')
     expect(header.attributes('style')).toContain('border-bottom: 2px solid red')
     expect(header.attributes('style')).toContain('padding: 16px')
 
     // body
-    const body = wrapper.find('.yc-card-body')
+    const body = wrapper.find('.sue-card-body')
     expect(body.classes()).toContain('context-body')
     expect(body.classes()).toContain('component-body')
     expect(body.attributes('style')).toContain('color: blue')
     expect(body.attributes('style')).toContain('font-size: 14px')
 
     // title
-    const title = wrapper.find('.yc-card-head-title')
+    const title = wrapper.find('.sue-card-head-title')
     expect(title.classes()).toContain('context-title')
     expect(title.classes()).toContain('component-title')
     expect(title.attributes('style')).toContain('font-weight: bold')
     expect(title.attributes('style')).toContain('color: black')
 
     // extra
-    const extra = wrapper.find('.yc-card-extra')
+    const extra = wrapper.find('.sue-card-extra')
     expect(extra.classes()).toContain('context-extra')
     expect(extra.classes()).toContain('component-extra')
     expect(extra.attributes('style')).toContain('font-size: 12px')
     expect(extra.attributes('style')).toContain('text-align: right')
 
     // cover
-    const cover = wrapper.find('.yc-card-cover')
+    const cover = wrapper.find('.sue-card-cover')
     expect(cover.classes()).toContain('context-cover')
     expect(cover.classes()).toContain('component-cover')
     expect(cover.attributes('style')).toContain('border-radius: 4px')
     expect(cover.attributes('style')).toContain('overflow: hidden')
 
     // actions
-    const actions = wrapper.find('.yc-card-actions')
+    const actions = wrapper.find('.sue-card-actions')
     expect(actions.classes()).toContain('context-actions')
     expect(actions.classes()).toContain('component-actions')
     expect(actions.attributes('style')).toContain('padding: 8px')

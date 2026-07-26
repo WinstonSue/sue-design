@@ -89,21 +89,21 @@ describe('anchor Render', () => {
     })
     await waitFakeTimer()
 
-    expect(wrapper.element.querySelectorAll('.yc-anchor .yc-anchor-link')).toHaveLength(5)
+    expect(wrapper.element.querySelectorAll('.sue-anchor .sue-anchor-link')).toHaveLength(5)
     const linkTitles = Array.from(
-      wrapper.element.querySelectorAll('.yc-anchor-link-title'),
+      wrapper.element.querySelectorAll('.sue-anchor-link-title'),
     ) as HTMLAnchorElement[]
     expect(linkTitles[0]?.href).toContain('#anchor-demo-basic')
     expect(linkTitles[1]?.href).toContain('#anchor-demo-static')
     expect(linkTitles[2]?.href).toContain('#api')
     expect(
       wrapper.element.querySelector(
-        '.yc-anchor .yc-anchor-link .yc-anchor-link .yc-anchor-link-title',
+        '.sue-anchor .sue-anchor-link .sue-anchor-link .sue-anchor-link-title',
       )?.href,
     ).toContain('#anchor-props')
     expect(
       wrapper.element.querySelector(
-        '.yc-anchor .yc-anchor-link .yc-anchor-link .yc-anchor-link .yc-anchor-link-title',
+        '.sue-anchor .sue-anchor-link .sue-anchor-link .sue-anchor-link .sue-anchor-link-title',
       )?.href,
     ).toContain('#link-props')
     wrapper.unmount()
@@ -124,8 +124,8 @@ describe('anchor Render', () => {
     })
     await waitFakeTimer()
 
-    expect(wrapper.element.querySelectorAll('.yc-anchor .yc-anchor-link')).toHaveLength(3)
-    const linkTitles = Array.from(wrapper.element.querySelectorAll('.yc-anchor-link-title')) as HTMLAnchorElement[]
+    expect(wrapper.element.querySelectorAll('.sue-anchor .sue-anchor-link')).toHaveLength(3)
+    const linkTitles = Array.from(wrapper.element.querySelectorAll('.sue-anchor-link-title')) as HTMLAnchorElement[]
     expect(linkTitles[0]?.href).toContain('#anchor-demo-basic')
     expect(linkTitles[1]?.href).toContain('#anchor-demo-static')
     expect(linkTitles[2]?.href).toContain('#api')
@@ -154,7 +154,7 @@ describe('anchor Render', () => {
     expect(wrapper.element.querySelector(`a[href="${href}"]`)).toBeTruthy()
     await wrapper.find(`a[href="${href}"]`).trigger('click')
     await waitFakeTimer()
-    const activeLink = wrapper.element.querySelector('.yc-anchor-link-title-active')
+    const activeLink = wrapper.element.querySelector('.sue-anchor-link-title-active')
     expect(activeLink).toBeTruthy()
     expect(activeLink?.getAttribute('href')).toBe(href)
     pushStateSpy.mockRestore()
@@ -221,11 +221,11 @@ describe('anchor Render', () => {
     })
     await waitFakeTimer()
 
-    expect(wrapper.element.querySelectorAll('.yc-anchor-link-title')).toHaveLength(1)
-    expect(wrapper.element.querySelector('.yc-anchor-link-title')).toHaveAttribute('href', `#${hash}`)
+    expect(wrapper.element.querySelectorAll('.sue-anchor-link-title')).toHaveLength(1)
+    expect(wrapper.element.querySelector('.sue-anchor-link-title')).toHaveAttribute('href', `#${hash}`)
 
     await wrapper.setProps({ items: [] })
-    expect(wrapper.element.querySelector('.yc-anchor-link-title')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-anchor-link-title')).toBeFalsy()
     wrapper.unmount()
   })
 
@@ -491,7 +491,7 @@ describe('anchor Render', () => {
     await waitFakeTimer()
     // Check that the link with href "nonexistent" has the active class
     const link = wrapper.element.querySelector(`a[href="nonexistent"]`)
-    expect(link).toHaveClass('yc-anchor-link-title-active')
+    expect(link).toHaveClass('sue-anchor-link-title-active')
     wrapper.unmount()
   })
 
@@ -513,7 +513,7 @@ describe('anchor Render', () => {
       })
       await waitFakeTimer()
 
-      expect(wrapper.element.querySelector(`.yc-anchor-link-title-active`)?.textContent).toBe(hash2)
+      expect(wrapper.element.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash2)
       wrapper.unmount()
     })
 
@@ -595,10 +595,10 @@ describe('anchor Render', () => {
         attachTo: document.body,
       })
       await waitFakeTimer()
-      expect(wrapper.element.querySelector(`.yc-anchor-link-title-active`)?.textContent).toBe(hash1)
+      expect(wrapper.element.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash1)
       await wrapper.setProps({ current: hash2 })
       await waitFakeTimer()
-      expect(wrapper.element.querySelector(`.yc-anchor-link-title-active`)?.textContent).toBe(hash2)
+      expect(wrapper.element.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash2)
       wrapper.unmount()
     })
 
@@ -688,9 +688,9 @@ describe('anchor Render', () => {
         attachTo: document.body,
       })
       await waitFakeTimer()
-      expect(wrapper.element.querySelectorAll('.yc-anchor-ink')).toHaveLength(1)
-      expect(wrapper.element.querySelector('.yc-anchor-wrapper')).toHaveClass(
-        'yc-anchor-wrapper-horizontal',
+      expect(wrapper.element.querySelectorAll('.sue-anchor-ink')).toHaveLength(1)
+      expect(wrapper.element.querySelector('.sue-anchor-wrapper')).toHaveClass(
+        'sue-anchor-wrapper-horizontal',
       )
       wrapper.unmount()
     })
@@ -717,7 +717,7 @@ describe('anchor Render', () => {
         attachTo: document.body,
       })
       await waitFakeTimer()
-      expect(wrapper.element.querySelectorAll('.yc-anchor-link')).toHaveLength(3)
+      expect(wrapper.element.querySelectorAll('.sue-anchor-link')).toHaveLength(3)
       wrapper.unmount()
     })
   })
@@ -748,7 +748,7 @@ describe('anchor Render', () => {
     await waitFakeTimer()
     await wrapper.find('a[href="part-1"]').trigger('click')
     await waitFakeTimer()
-    const inkElement = wrapper.element.querySelector('.yc-anchor-ink')
+    const inkElement = wrapper.element.querySelector('.sue-anchor-ink')
     const toggleButton = wrapper.element.querySelector('button')
 
     expect(toggleButton).toBeInTheDocument()

@@ -25,7 +25,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div :style="{ position: 'absolute' }">
-        <yc-statistic
+        <sue-statistic
           title="Active"
           :value="11.28"
           :precision="2"
@@ -36,7 +36,7 @@ const semantics = computed(() => [
           <template #prefix>
             <ArrowUpOutlined />
           </template>
-        </yc-statistic>
+        </sue-statistic>
       </div>
     </template>
   </SemanticPreview>

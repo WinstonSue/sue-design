@@ -28,11 +28,11 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource">
+  <sue-table :columns="columns" :data-source="dataSource">
     <template #bodyCell="{ column, text }">
       <template v-if="column.key === 'name'">
         <a>{{ text }}</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

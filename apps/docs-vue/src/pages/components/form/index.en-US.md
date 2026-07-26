@@ -249,9 +249,9 @@ const validateMessages = {
 
 ```vue
 <template>
-  <yc-form :validate-messages="validateMessages">
+  <sue-form :validate-messages="validateMessages">
     ...
-  </yc-form>
+  </sue-form>
 </template>
 ```
 
@@ -259,9 +259,9 @@ ConfigProvider also provides a global configuration scheme that allows for unifo
 
 ```vue
 <template>
-  <yc-config-provider :form="{ validateMessages }">
-    <yc-form />
-  </yc-config-provider>
+  <sue-config-provider :form="{ validateMessages }">
+    <sue-form />
+  </sue-config-provider>
 </template>
 ```
 

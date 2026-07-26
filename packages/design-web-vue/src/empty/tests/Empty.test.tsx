@@ -12,17 +12,17 @@ describe('empty', () => {
 
   it('should render default empty', () => {
     const wrapper = mount(Empty)
-    expect(wrapper.find('.yc-empty').exists()).toBe(true)
-    expect(wrapper.find('.yc-empty-image').exists()).toBe(true)
-    expect(wrapper.find('.yc-empty-description').exists()).toBe(true)
+    expect(wrapper.find('.sue-empty').exists()).toBe(true)
+    expect(wrapper.find('.sue-empty-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-empty-description').exists()).toBe(true)
     // default image is the large SVG (DefaultEmptyImg)
-    expect(wrapper.find('.yc-empty-image svg').exists()).toBe(true)
+    expect(wrapper.find('.sue-empty-image svg').exists()).toBe(true)
   })
 
   it('should render default description from locale', () => {
     const wrapper = mount(Empty)
     // default locale description is "No data" or "暂无数据"
-    expect(wrapper.find('.yc-empty-description').text()).toBeTruthy()
+    expect(wrapper.find('.sue-empty-description').text()).toBeTruthy()
   })
 
   describe('description', () => {
@@ -30,14 +30,14 @@ describe('empty', () => {
       const wrapper = mount(Empty, {
         props: { description: 'Custom Description' },
       })
-      expect(wrapper.find('.yc-empty-description').text()).toBe('Custom Description')
+      expect(wrapper.find('.sue-empty-description').text()).toBe('Custom Description')
     })
 
     it('should render description via slot', () => {
       const wrapper = mount(Empty, {
         slots: { description: () => 'Slot Description' },
       })
-      expect(wrapper.find('.yc-empty-description').text()).toBe('Slot Description')
+      expect(wrapper.find('.sue-empty-description').text()).toBe('Slot Description')
     })
 
     it('slot should take priority over prop', () => {
@@ -45,14 +45,14 @@ describe('empty', () => {
         props: { description: 'Prop Description' },
         slots: { description: () => 'Slot Description' },
       })
-      expect(wrapper.find('.yc-empty-description').text()).toBe('Slot Description')
+      expect(wrapper.find('.sue-empty-description').text()).toBe('Slot Description')
     })
 
     it('should hide description when description is false', () => {
       const wrapper = mount(Empty, {
         props: { description: false as any },
       })
-      expect(wrapper.find('.yc-empty-description').exists()).toBe(false)
+      expect(wrapper.find('.sue-empty-description').exists()).toBe(false)
     })
 
     it('should fallback to locale description when description is null', () => {
@@ -60,15 +60,15 @@ describe('empty', () => {
         props: { description: null as any },
       })
       // null triggers ?? fallback to locale description
-      expect(wrapper.find('.yc-empty-description').exists()).toBe(true)
-      expect(wrapper.find('.yc-empty-description').text()).toBeTruthy()
+      expect(wrapper.find('.sue-empty-description').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-description').text()).toBeTruthy()
     })
 
     it('should hide description when description is empty string', () => {
       const wrapper = mount(Empty, {
         props: { description: '' },
       })
-      expect(wrapper.find('.yc-empty-description').exists()).toBe(false)
+      expect(wrapper.find('.sue-empty-description').exists()).toBe(false)
     })
   })
 
@@ -77,23 +77,23 @@ describe('empty', () => {
       const wrapper = mount(Empty, {
         props: { image: Empty.PRESENTED_IMAGE_SIMPLE },
       })
-      expect(wrapper.find('.yc-empty-normal').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-normal').exists()).toBe(true)
       // simple image is the smaller SVG
-      expect(wrapper.find('.yc-empty-image svg').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-image svg').exists()).toBe(true)
     })
 
     it('should render PRESENTED_IMAGE_DEFAULT without normal class', () => {
       const wrapper = mount(Empty, {
         props: { image: Empty.PRESENTED_IMAGE_DEFAULT },
       })
-      expect(wrapper.find('.yc-empty-normal').exists()).toBe(false)
+      expect(wrapper.find('.sue-empty-normal').exists()).toBe(false)
     })
 
     it('should render string image as <img> tag', () => {
       const wrapper = mount(Empty, {
         props: { image: 'https://example.com/empty.png' },
       })
-      const img = wrapper.find('.yc-empty-image img')
+      const img = wrapper.find('.sue-empty-image img')
       expect(img.exists()).toBe(true)
       expect(img.attributes('src')).toBe('https://example.com/empty.png')
       expect(img.attributes('draggable')).toBe('false')
@@ -141,20 +141,20 @@ describe('empty', () => {
       const wrapper = mount(Empty, {
         slots: { default: () => <button>Create</button> },
       })
-      expect(wrapper.find('.yc-empty-footer').exists()).toBe(true)
-      expect(wrapper.find('.yc-empty-footer button').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-footer').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-footer button').exists()).toBe(true)
     })
 
     it('should not render footer when no default slot', () => {
       const wrapper = mount(Empty)
-      expect(wrapper.find('.yc-empty-footer').exists()).toBe(false)
+      expect(wrapper.find('.sue-empty-footer').exists()).toBe(false)
     })
 
     it('should not render footer when default slot content is empty', () => {
       const wrapper = mount(Empty, {
         slots: { default: () => [null, undefined, ''] },
       })
-      expect(wrapper.find('.yc-empty-footer').exists()).toBe(false)
+      expect(wrapper.find('.sue-empty-footer').exists()).toBe(false)
     })
   })
 
@@ -171,10 +171,10 @@ describe('empty', () => {
         },
         slots: { default: () => <button>Action</button> },
       })
-      expect(wrapper.find('.yc-empty').classes()).toContain('c-root')
-      expect(wrapper.find('.yc-empty-image').classes()).toContain('c-image')
-      expect(wrapper.find('.yc-empty-description').classes()).toContain('c-description')
-      expect(wrapper.find('.yc-empty-footer').classes()).toContain('c-footer')
+      expect(wrapper.find('.sue-empty').classes()).toContain('c-root')
+      expect(wrapper.find('.sue-empty-image').classes()).toContain('c-image')
+      expect(wrapper.find('.sue-empty-description').classes()).toContain('c-description')
+      expect(wrapper.find('.sue-empty-footer').classes()).toContain('c-footer')
     })
 
     it('should apply styles to all semantic elements', () => {
@@ -189,10 +189,10 @@ describe('empty', () => {
         },
         slots: { default: () => <button>Action</button> },
       })
-      expect(wrapper.find('.yc-empty').attributes('style')).toContain('padding: 10px')
-      expect(wrapper.find('.yc-empty-image').attributes('style')).toContain('height: 20px')
-      expect(wrapper.find('.yc-empty-description').attributes('style')).toContain('color: rgb(255, 0, 0)')
-      expect(wrapper.find('.yc-empty-footer').attributes('style')).toContain('margin-top: 30px')
+      expect(wrapper.find('.sue-empty').attributes('style')).toContain('padding: 10px')
+      expect(wrapper.find('.sue-empty-image').attributes('style')).toContain('height: 20px')
+      expect(wrapper.find('.sue-empty-description').attributes('style')).toContain('color: rgb(255, 0, 0)')
+      expect(wrapper.find('.sue-empty-footer').attributes('style')).toContain('margin-top: 30px')
     })
   })
 
@@ -200,14 +200,14 @@ describe('empty', () => {
     const wrapper = mount(Empty, {
       props: { rootClass: 'my-root' },
     })
-    expect(wrapper.find('.yc-empty').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-empty').classes()).toContain('my-root')
   })
 
   it('should pass style via attrs', () => {
     const wrapper = mount(() => (
       <Empty style={{ color: 'red' }} />
     ))
-    expect(wrapper.find('.yc-empty').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-empty').attributes('style')).toContain('color: red')
   })
 
   it('should pass data attributes', () => {
@@ -224,7 +224,7 @@ describe('empty', () => {
           <Empty />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-empty-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-rtl').exists()).toBe(true)
     })
 
     it('should render correct snapshot in RTL', () => {
@@ -233,7 +233,7 @@ describe('empty', () => {
           <Empty />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-empty').element).toMatchSnapshot()
+      expect(wrapper.find('.sue-empty').element).toMatchSnapshot()
     })
   })
 
@@ -244,18 +244,18 @@ describe('empty', () => {
           <Empty />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-empty-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-empty-rtl').exists()).toBe(true)
     })
   })
 
   it('should update when props change dynamically', async () => {
     const desc = ref('Initial')
     const wrapper = mount(() => <Empty description={desc.value} />)
-    expect(wrapper.find('.yc-empty-description').text()).toBe('Initial')
+    expect(wrapper.find('.sue-empty-description').text()).toBe('Initial')
 
     desc.value = 'Updated'
     await nextTick()
-    expect(wrapper.find('.yc-empty-description').text()).toBe('Updated')
+    expect(wrapper.find('.sue-empty-description').text()).toBe('Updated')
   })
 
   it('should render correct snapshot', () => {

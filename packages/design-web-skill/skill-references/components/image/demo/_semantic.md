@@ -40,24 +40,24 @@ const previewItems = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex vertical align="center" :style="{ minHeight: '100%', width: '100%' }">
-        <yc-flex :style="{ padding: `${token.padding}px`, flex: 'none' }" justify="center">
-          <yc-image
+      <sue-flex vertical align="center" :style="{ minHeight: '100%', width: '100%' }">
+        <sue-flex :style="{ padding: `${token.padding}px`, flex: 'none' }" justify="center">
+          <sue-image
             :width="200"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
             :classes="classes"
             :preview="{ getContainer: () => holderRef! }"
           />
-        </yc-flex>
+        </sue-flex>
         <div ref="holderRef" :style="{ flex: 1, position: 'relative', minHeight: '500px', width: '100%' }">
-          <yc-image-preview-group
+          <sue-image-preview-group
             :items="previewItems"
             :classes="classes"
             :styles="{ popup: { root: { position: 'absolute' } } }"
             :preview="{ getContainer: () => holderRef!, open: true }"
           />
         </div>
-      </yc-flex>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

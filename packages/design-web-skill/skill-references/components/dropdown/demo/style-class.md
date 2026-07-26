@@ -80,27 +80,27 @@ const sharedProps: DropdownProps = {
 </script>
 
 <template>
-  <yc-flex gap="middle" wrap="wrap">
-    <yc-space direction="vertical" size="large">
-      <yc-dropdown v-bind="sharedProps" :styles="objectStyles">
-        <yc-button>
-          <yc-space>
+  <sue-flex gap="middle" wrap="wrap">
+    <sue-space direction="vertical" size="large">
+      <sue-dropdown v-bind="sharedProps" :styles="objectStyles">
+        <sue-button>
+          <sue-space>
             Object Style
             <DownOutlined />
-          </yc-space>
-        </yc-button>
-      </yc-dropdown>
+          </sue-space>
+        </sue-button>
+      </sue-dropdown>
 
-      <yc-dropdown v-bind="sharedProps" :styles="functionStyles" :trigger="['click']">
-        <yc-button type="primary">
-          <yc-space>
+      <sue-dropdown v-bind="sharedProps" :styles="functionStyles" :trigger="['click']">
+        <sue-button type="primary">
+          <sue-space>
             Function Style
             <DownOutlined />
-          </yc-space>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space>
-  </yc-flex>
+          </sue-space>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space>
+  </sue-flex>
 </template>
 
 <style>

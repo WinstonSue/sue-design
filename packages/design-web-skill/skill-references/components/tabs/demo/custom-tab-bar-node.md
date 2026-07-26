@@ -59,7 +59,7 @@ function handleDrop(overKey: string, event: DragEvent) {
 </script>
 
 <template>
-  <yc-tabs :items="items" :styles="{ item: { cursor: 'move' } }">
+  <sue-tabs :items="items" :styles="{ item: { cursor: 'move' } }">
     <template #renderTabBar="{ TabNavListComponent, props }">
       <component :is="TabNavListComponent" v-bind="props">
         <template #default="node">
@@ -73,12 +73,12 @@ function handleDrop(overKey: string, event: DragEvent) {
         </template>
       </component>
     </template>
-  </yc-tabs>
+  </sue-tabs>
 </template>
 
 <style>
 .draggable-tab {
-  margin-left: var(--yc-tabs-horizontal-item-gutter);
+  margin-left: var(--sue-tabs-horizontal-item-gutter);
 }
 
 .draggable-tab:first-child {

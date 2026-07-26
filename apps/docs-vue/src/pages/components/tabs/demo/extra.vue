@@ -37,31 +37,31 @@ const slot = computed(() => {
 })
 
 const extraContent = computed(() =>
-  h(resolveComponent('yc-button') as any, null, { default: () => 'Extra Action' }),
+  h(resolveComponent('sue-button') as any, null, { default: () => 'Extra Action' }),
 )
 </script>
 
 <template>
   <div>
-    <yc-tabs :items="items" :tab-bar-extra-content="extraContent" />
+    <sue-tabs :items="items" :tab-bar-extra-content="extraContent" />
     <br>
     <br>
     <br>
     <div>You can also specify its direction or both side</div>
-    <yc-divider />
-    <yc-checkbox-group v-model:value="position" :options="options" />
+    <sue-divider />
+    <sue-checkbox-group v-model:value="position" :options="options" />
     <br>
     <br>
-    <yc-tabs :items="items">
+    <sue-tabs :items="items">
       <template v-if="slot?.left" #leftExtra>
-        <yc-button class="tabs-extryc-demo-button">
+        <sue-button class="tabs-extrsue-demo-button">
           Left Extra Action
-        </yc-button>
+        </sue-button>
       </template>
       <template v-if="slot?.right" #rightExtra>
-        <yc-button>Right Extra Action</yc-button>
+        <sue-button>Right Extra Action</sue-button>
       </template>
-    </yc-tabs>
+    </sue-tabs>
   </div>
 </template>
 
@@ -70,7 +70,7 @@ const extraContent = computed(() =>
   margin-inline-end: 16px;
 }
 
-.yc-row-rtl .tabs-extra-demo-button {
+.sue-row-rtl .tabs-extra-demo-button {
   margin-inline-end: 0;
   margin-inline-start: 16px;
 }

@@ -73,9 +73,9 @@ dayjs.locale('zh-cn')
 </script>
 
 <template>
-  <yc-config-provider :locale="zhCN">
-    <yc-date-picker :default-value="dayjs('2015-01-01', 'YYYY-MM-DD')" />
-  </yc-config-provider>
+  <sue-config-provider :locale="zhCN">
+    <sue-date-picker :default-value="dayjs('2015-01-01', 'YYYY-MM-DD')" />
+  </sue-config-provider>
 </template>
 ```
 

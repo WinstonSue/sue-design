@@ -471,7 +471,7 @@ const InternalCompoundedButton = defineComponent<
     }
   },
   {
-    name: 'YcButton',
+    name: 'SueButton',
     inheritAttrs: false,
   },
 )

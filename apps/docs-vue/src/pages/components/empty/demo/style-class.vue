@@ -21,15 +21,15 @@ const styles = {
 </script>
 
 <template>
-  <yc-empty
+  <sue-empty
     description="No Data"
     :classes="classes"
     :styles="styles"
   >
-    <yc-button type="primary">
+    <sue-button type="primary">
       Create
-    </yc-button>
-  </yc-empty>
+    </sue-button>
+  </sue-empty>
 </template>
 
 <style scoped>
@@ -42,7 +42,7 @@ const styles = {
   color: #1677ff;
 }
 
-.empty-demo-footer :deep(.yc-btn) {
+.empty-demo-footer :deep(.sue-btn) {
   border-radius: 999px;
 }
 </style>

@@ -89,7 +89,7 @@ message.config({
 | duration | Time before auto-dismiss, in seconds | number | 3 | - |
 | getContainer | Return the mount node for Message, but still display at fullScreen | () =&gt; HTMLElement \| ShadowRoot | () =&gt; document.body | - |
 | maxCount | Max message show, drop oldest if exceed limit | number | - | - |
-| prefixCls | The prefix class name of message node | string | `yc-message` | - |
+| prefixCls | The prefix class name of message node | string | `sue-message` | - |
 | rtl | Whether to enable RTL mode | boolean | false | - |
 | top | Distance from top | string \| number | 8 | - |
 | transitionName | Animation name | string | - | - |

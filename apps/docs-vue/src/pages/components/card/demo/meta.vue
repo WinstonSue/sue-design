@@ -11,7 +11,7 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
 </script>
 
 <template>
-  <yc-card style="width: 300px">
+  <sue-card style="width: 300px">
     <template #cover>
       <img
         draggable="false"
@@ -24,10 +24,10 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
       <EditOutlined key="edit" />
       <EllipsisOutlined key="ellipsis" />
     </template>
-    <yc-card-meta title="Card title" description="This is the description">
+    <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
-        <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+        <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
       </template>
-    </yc-card-meta>
-  </yc-card>
+    </sue-card-meta>
+  </sue-card>
 </template>

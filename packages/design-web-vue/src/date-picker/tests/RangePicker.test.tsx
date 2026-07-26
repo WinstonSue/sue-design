@@ -18,8 +18,8 @@ describe('range-picker', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(RangePicker)
-    expect(wrapper.find('.yc-picker').exists()).toBe(true)
-    expect(wrapper.find('.yc-picker-range').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-range').exists()).toBe(true)
   })
 
   it('should support custom separator', () => {
@@ -29,7 +29,7 @@ describe('range-picker', () => {
       },
     })
 
-    expect(wrapper.find('.yc-picker-separator').text()).toContain('test')
+    expect(wrapper.find('.sue-picker-separator').text()).toContain('test')
   })
 
   it('should use default placeholders when placeholder is undefined', () => {
@@ -110,7 +110,7 @@ describe('range-picker', () => {
     })
     await nextTick()
 
-    expect(wrapper.find('.yc-picker-clear').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-clear').exists()).toBe(true)
     expect(wrapper.find('[data-testid="custom-range-clear"]').exists()).toBe(true)
 
     open.value = false
@@ -126,7 +126,7 @@ describe('range-picker', () => {
       },
     })
 
-    expect(wrapper.find('.yc-picker-clear').exists()).toBe(false)
+    expect(wrapper.find('.sue-picker-clear').exists()).toBe(false)
   })
 
 })

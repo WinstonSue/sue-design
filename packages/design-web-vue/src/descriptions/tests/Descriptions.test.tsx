@@ -21,16 +21,16 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(3)
+    expect(wrapper.find('.sue-descriptions').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(3)
   })
 
   it('renders empty without items', () => {
     const wrapper = mount(Descriptions, {
       props: { items: [] },
     })
-    expect(wrapper.find('.yc-descriptions').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(0)
+    expect(wrapper.find('.sue-descriptions').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(0)
   })
 
   it('renders item label and content', () => {
@@ -39,8 +39,8 @@ describe('descriptions', () => {
         items: [{ label: 'Product', content: 'Cloud Database' }],
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-label').text()).toBe('Product')
-    expect(wrapper.find('.yc-descriptions-item-content').text()).toBe('Cloud Database')
+    expect(wrapper.find('.sue-descriptions-item-label').text()).toBe('Product')
+    expect(wrapper.find('.sue-descriptions-item-content').text()).toBe('Cloud Database')
   })
 
   it('resolves descriptions-item nodes from default slot', () => {
@@ -55,10 +55,10 @@ describe('descriptions', () => {
       </Descriptions>
     ))
 
-    const items = wrapper.findAll('.yc-descriptions-item')
+    const items = wrapper.findAll('.sue-descriptions-item')
     expect(items).toHaveLength(2)
-    expect(wrapper.findAll('.yc-descriptions-item-label').map(node => node.text())).toEqual(['UserName', 'Telephone'])
-    expect(wrapper.findAll('.yc-descriptions-item-content').map(node => node.text())).toEqual(['Zhou Maomao', '1810000000'])
+    expect(wrapper.findAll('.sue-descriptions-item-label').map(node => node.text())).toEqual(['UserName', 'Telephone'])
+    expect(wrapper.findAll('.sue-descriptions-item-content').map(node => node.text())).toEqual(['Zhou Maomao', '1810000000'])
   })
 
   it('supports label/content slots on descriptions-item', () => {
@@ -87,7 +87,7 @@ describe('descriptions', () => {
       </Descriptions>
     ))
 
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(1)
     expect(wrapper.find('.plain-node').exists()).toBe(false)
   })
 
@@ -96,8 +96,8 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { title: 'User Info', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-header').exists()).toBe(true)
-    expect(wrapper.find('.yc-descriptions-title').text()).toBe('User Info')
+    expect(wrapper.find('.sue-descriptions-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-title').text()).toBe('User Info')
   })
 
   it('renders title from slot', () => {
@@ -105,14 +105,14 @@ describe('descriptions', () => {
       props: { items: basicItems },
       slots: { title: () => <span>Slot Title</span> },
     })
-    expect(wrapper.find('.yc-descriptions-title').text()).toBe('Slot Title')
+    expect(wrapper.find('.sue-descriptions-title').text()).toBe('Slot Title')
   })
 
   it('renders extra from prop', () => {
     const wrapper = mount(Descriptions, {
       props: { extra: 'Edit', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-extra').text()).toBe('Edit')
+    expect(wrapper.find('.sue-descriptions-extra').text()).toBe('Edit')
   })
 
   it('renders extra from slot', () => {
@@ -120,30 +120,30 @@ describe('descriptions', () => {
       props: { items: basicItems },
       slots: { extra: () => <button>Action</button> },
     })
-    expect(wrapper.find('.yc-descriptions-extra').find('button').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-extra').find('button').exists()).toBe(true)
   })
 
   it('does not render header when title and extra are absent', () => {
     const wrapper = mount(Descriptions, {
       props: { items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-header').exists()).toBe(false)
   })
 
   it('renders header when only title is provided', () => {
     const wrapper = mount(Descriptions, {
       props: { title: 'My Title', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-header').exists()).toBe(true)
-    expect(wrapper.find('.yc-descriptions-extra').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-extra').exists()).toBe(false)
   })
 
   it('renders header when only extra is provided', () => {
     const wrapper = mount(Descriptions, {
       props: { extra: 'Edit', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-header').exists()).toBe(true)
-    expect(wrapper.find('.yc-descriptions-title').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-title').exists()).toBe(false)
   })
 
   // ==================== Bordered ====================
@@ -151,14 +151,14 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { bordered: true, items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-bordered').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-bordered').exists()).toBe(true)
   })
 
   it('does not add bordered class when bordered=false', () => {
     const wrapper = mount(Descriptions, {
       props: { bordered: false, items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-bordered').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-bordered').exists()).toBe(false)
   })
 
   it('renders th/td structure when bordered', () => {
@@ -168,8 +168,8 @@ describe('descriptions', () => {
         items: [{ label: 'Product', content: 'Cloud Database' }],
       },
     })
-    expect(wrapper.find('th.yc-descriptions-item-label').exists()).toBe(true)
-    expect(wrapper.find('td.yc-descriptions-item-content').exists()).toBe(true)
+    expect(wrapper.find('th.sue-descriptions-item-label').exists()).toBe(true)
+    expect(wrapper.find('td.sue-descriptions-item-content').exists()).toBe(true)
   })
 
   it('renders td with container div when not bordered', () => {
@@ -179,8 +179,8 @@ describe('descriptions', () => {
         items: [{ label: 'Product', content: 'Cloud Database' }],
       },
     })
-    expect(wrapper.find('td.yc-descriptions-item').exists()).toBe(true)
-    expect(wrapper.find('.yc-descriptions-item-container').exists()).toBe(true)
+    expect(wrapper.find('td.sue-descriptions-item').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-item-container').exists()).toBe(true)
   })
 
   // ==================== Size ====================
@@ -188,14 +188,14 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { size: 'small', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-small').exists()).toBe(true)
   })
 
   it('adds size class for medium', () => {
     const wrapper = mount(Descriptions, {
       props: { size: 'medium', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-medium').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-medium').exists()).toBe(true)
   })
 
   // ==================== Layout ====================
@@ -204,7 +204,7 @@ describe('descriptions', () => {
       props: { items: basicItems },
     })
     // Horizontal: 1 tr per column group
-    const rows = wrapper.findAll('tr.yc-descriptions-row')
+    const rows = wrapper.findAll('tr.sue-descriptions-row')
     expect(rows.length).toBeGreaterThanOrEqual(1)
   })
 
@@ -217,7 +217,7 @@ describe('descriptions', () => {
       },
     })
     // Vertical: 2 rows (label row + content row) per item row
-    const rows = wrapper.findAll('tr.yc-descriptions-row')
+    const rows = wrapper.findAll('tr.sue-descriptions-row')
     expect(rows).toHaveLength(2)
   })
 
@@ -229,7 +229,7 @@ describe('descriptions', () => {
         items: basicItems,
       },
     })
-    const rows = wrapper.findAll('tr.yc-descriptions-row')
+    const rows = wrapper.findAll('tr.sue-descriptions-row')
     expect(rows).toHaveLength(1)
   })
 
@@ -238,7 +238,7 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { items: [{ label: 'Product', content: 'Cloud Database' }] },
     })
-    expect(wrapper.find('.yc-descriptions-item-no-colon').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-item-no-colon').exists()).toBe(false)
   })
 
   it('hides colon when colon=false', () => {
@@ -248,7 +248,7 @@ describe('descriptions', () => {
         items: [{ label: 'Product', content: 'Cloud Database' }],
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-no-colon').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-item-no-colon').exists()).toBe(true)
   })
 
   // ==================== Column ====================
@@ -265,7 +265,7 @@ describe('descriptions', () => {
       },
     })
     // 4 items with column=3: row1 has 3 items, row2 has 1 item
-    const rows = wrapper.findAll('tr.yc-descriptions-row')
+    const rows = wrapper.findAll('tr.sue-descriptions-row')
     expect(rows).toHaveLength(2)
   })
 
@@ -279,7 +279,7 @@ describe('descriptions', () => {
         ],
       },
     })
-    const items = wrapper.findAll('.yc-descriptions-item')
+    const items = wrapper.findAll('.sue-descriptions-item')
     expect(items[0]?.attributes('colspan')).toBe('1')
     // last item should be filled to remaining 5 columns
     expect(items[1]?.attributes('colspan')).toBe('5')
@@ -296,7 +296,7 @@ describe('descriptions', () => {
         ],
       },
     })
-    const items = wrapper.findAll('.yc-descriptions-item')
+    const items = wrapper.findAll('.sue-descriptions-item')
     expect(items[0]?.attributes('colspan')).toBe('2')
     expect(items[1]?.attributes('colspan')).toBe('1')
   })
@@ -312,7 +312,7 @@ describe('descriptions', () => {
         ],
       },
     })
-    const rows = wrapper.findAll('tr.yc-descriptions-row')
+    const rows = wrapper.findAll('tr.sue-descriptions-row')
     // span=filled causes current row to end → new row starts for item '2'
     expect(rows).toHaveLength(2)
   })
@@ -322,7 +322,7 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { id: 'my-desc', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').attributes('id')).toBe('my-desc')
+    expect(wrapper.find('.sue-descriptions').attributes('id')).toBe('my-desc')
   })
 
   it('passes data-* attributes to root', () => {
@@ -333,7 +333,7 @@ describe('descriptions', () => {
       },
       props: { items: basicItems },
     })
-    const root = wrapper.find('.yc-descriptions')
+    const root = wrapper.find('.sue-descriptions')
     expect(root.attributes('data-testid')).toBe('desc-test')
     expect(root.attributes('data-id')).toBe('123')
   })
@@ -343,7 +343,7 @@ describe('descriptions', () => {
       attrs: { 'aria-label': 'User info' },
       props: { items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').attributes('aria-label')).toBe('User info')
+    expect(wrapper.find('.sue-descriptions').attributes('aria-label')).toBe('User info')
   })
 
   it('passes class attribute to root', () => {
@@ -351,7 +351,7 @@ describe('descriptions', () => {
       attrs: { class: 'custom-class' },
       props: { items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').classes()).toContain('custom-class')
+    expect(wrapper.find('.sue-descriptions').classes()).toContain('custom-class')
   })
 
   it('passes style attribute to root', () => {
@@ -359,7 +359,7 @@ describe('descriptions', () => {
       attrs: { style: 'background-color: rgb(232, 232, 232);' },
       props: { items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').attributes('style')).toContain('background-color: rgb(232, 232, 232)')
+    expect(wrapper.find('.sue-descriptions').attributes('style')).toContain('background-color: rgb(232, 232, 232)')
   })
 
   // ==================== rootClass ====================
@@ -367,7 +367,7 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { rootClass: 'my-root', items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-descriptions').classes()).toContain('my-root')
   })
 
   // ==================== RTL ====================
@@ -378,7 +378,7 @@ describe('descriptions', () => {
         default: () => <Descriptions items={basicItems} />,
       },
     })
-    expect(wrapper.find('.yc-descriptions-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-rtl').exists()).toBe(true)
   })
 
   it('does not add rtl class when direction=ltr', () => {
@@ -388,7 +388,7 @@ describe('descriptions', () => {
         default: () => <Descriptions items={basicItems} />,
       },
     })
-    expect(wrapper.find('.yc-descriptions-rtl').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-rtl').exists()).toBe(false)
   })
 
   // ==================== labelRender / contentRender ====================
@@ -399,7 +399,7 @@ describe('descriptions', () => {
         labelRender: ({ value }: any) => `[${value}]`,
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-label').text()).toBe('[Product]')
+    expect(wrapper.find('.sue-descriptions-item-label').text()).toBe('[Product]')
   })
 
   it('supports contentRender prop to customize content', () => {
@@ -409,7 +409,7 @@ describe('descriptions', () => {
         contentRender: ({ value }: any) => `$${value}`,
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-content').text()).toBe('$100')
+    expect(wrapper.find('.sue-descriptions-item-content').text()).toBe('$100')
   })
 
   it('supports labelRender slot to customize label', () => {
@@ -421,7 +421,7 @@ describe('descriptions', () => {
         labelRender: ({ value }: any) => `[${value}]`,
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-label').text()).toBe('[Product]')
+    expect(wrapper.find('.sue-descriptions-item-label').text()).toBe('[Product]')
   })
 
   // ==================== number 0 edge case ====================
@@ -431,8 +431,8 @@ describe('descriptions', () => {
         items: [{ label: 0 as any, content: 0 as any }],
       },
     })
-    expect(wrapper.find('.yc-descriptions-item-label').text()).toBe('0')
-    expect(wrapper.find('.yc-descriptions-item-content').text()).toBe('0')
+    expect(wrapper.find('.sue-descriptions-item-label').text()).toBe('0')
+    expect(wrapper.find('.sue-descriptions-item-content').text()).toBe('0')
   })
 
   // ==================== ConfigProvider ====================
@@ -443,7 +443,7 @@ describe('descriptions', () => {
         default: () => <Descriptions bordered items={basicItems} />,
       },
     })
-    expect(wrapper.find('.yc-descriptions-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-small').exists()).toBe(true)
   })
 
   it('component size prop overrides ConfigProvider size', () => {
@@ -453,8 +453,8 @@ describe('descriptions', () => {
         default: () => <Descriptions size="medium" items={basicItems} />,
       },
     })
-    expect(wrapper.find('.yc-descriptions-medium').exists()).toBe(true)
-    expect(wrapper.find('.yc-descriptions-small').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-medium').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-small').exists()).toBe(false)
   })
 
   // ==================== Dynamic Props Update ====================
@@ -462,20 +462,20 @@ describe('descriptions', () => {
     const wrapper = mount(Descriptions, {
       props: { items: [{ label: 'A', content: '1' }] },
     })
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(1)
 
     await wrapper.setProps({ items: [{ label: 'A', content: '1' }, { label: 'B', content: '2' }] })
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(2)
   })
 
   it('updates when bordered changes', async () => {
     const wrapper = mount(Descriptions, {
       props: { bordered: false, items: basicItems },
     })
-    expect(wrapper.find('.yc-descriptions-bordered').exists()).toBe(false)
+    expect(wrapper.find('.sue-descriptions-bordered').exists()).toBe(false)
 
     await wrapper.setProps({ bordered: true })
-    expect(wrapper.find('.yc-descriptions-bordered').exists()).toBe(true)
+    expect(wrapper.find('.sue-descriptions-bordered').exists()).toBe(true)
   })
 
   // ==================== Item class / style ====================
@@ -502,7 +502,7 @@ describe('descriptions', () => {
       },
     })
     // Both items should be rendered (even with truncation)
-    expect(wrapper.findAll('.yc-descriptions-item')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-descriptions-item')).toHaveLength(2)
   })
 
   // ==================== labelRender / contentRender empty fallback ====================
@@ -514,7 +514,7 @@ describe('descriptions', () => {
       },
     })
     // Should fall back to original label 'Product'
-    expect(wrapper.find('.yc-descriptions-item-label').text()).toBe('Product')
+    expect(wrapper.find('.sue-descriptions-item-label').text()).toBe('Product')
   })
 
   it('contentRender falls back to original content when render result is empty', () => {
@@ -525,7 +525,7 @@ describe('descriptions', () => {
       },
     })
     // Should fall back to original content 'Cloud'
-    expect(wrapper.find('.yc-descriptions-item-content').text()).toBe('Cloud')
+    expect(wrapper.find('.sue-descriptions-item-content').text()).toBe('Cloud')
   })
 
   // ==================== Snapshot ====================

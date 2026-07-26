@@ -11,20 +11,20 @@ Standalone badge with status.
 </script>
 
 <template>
-  <yc-space>
-    <yc-badge status="success" />
-    <yc-badge status="error" />
-    <yc-badge status="default" />
-    <yc-badge status="processing" />
-    <yc-badge status="warning" />
-  </yc-space>
+  <sue-space>
+    <sue-badge status="success" />
+    <sue-badge status="error" />
+    <sue-badge status="default" />
+    <sue-badge status="processing" />
+    <sue-badge status="warning" />
+  </sue-space>
   <br>
-  <yc-space vertical>
-    <yc-badge status="success" text="Success" />
-    <yc-badge status="error" text="Error" />
-    <yc-badge status="default" text="Default" />
-    <yc-badge status="processing" text="Processing" />
-    <yc-badge status="warning" text="Warning" />
-  </yc-space>
+  <sue-space vertical>
+    <sue-badge status="success" text="Success" />
+    <sue-badge status="error" text="Error" />
+    <sue-badge status="default" text="Default" />
+    <sue-badge status="processing" text="Processing" />
+    <sue-badge status="warning" text="Warning" />
+  </sue-space>
 </template>
 ```

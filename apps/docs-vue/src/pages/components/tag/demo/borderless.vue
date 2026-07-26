@@ -7,66 +7,66 @@ Border less.
 </docs>
 
 <template>
-  <yc-flex gap="4px 0" wrap>
-    <yc-tag :bordered="false">
+  <sue-flex gap="4px 0" wrap>
+    <sue-tag :bordered="false">
       Tag 1
-    </yc-tag>
-    <yc-tag :bordered="false">
+    </sue-tag>
+    <sue-tag :bordered="false">
       Tag 2
-    </yc-tag>
-    <yc-tag :bordered="false" closable>
+    </sue-tag>
+    <sue-tag :bordered="false" closable>
       Tag 3
-    </yc-tag>
-    <yc-tag :bordered="false" closable>
+    </sue-tag>
+    <sue-tag :bordered="false" closable>
       Tag 4
-    </yc-tag>
-  </yc-flex>
-  <yc-divider />
-  <yc-flex gap="4px 0" wrap>
-    <yc-tag :bordered="false" color="processing">
+    </sue-tag>
+  </sue-flex>
+  <sue-divider />
+  <sue-flex gap="4px 0" wrap>
+    <sue-tag :bordered="false" color="processing">
       processing
-    </yc-tag>
-    <yc-tag :bordered="false" color="success">
+    </sue-tag>
+    <sue-tag :bordered="false" color="success">
       success
-    </yc-tag>
-    <yc-tag :bordered="false" color="error">
+    </sue-tag>
+    <sue-tag :bordered="false" color="error">
       error
-    </yc-tag>
-    <yc-tag :bordered="false" color="warning">
+    </sue-tag>
+    <sue-tag :bordered="false" color="warning">
       warning
-    </yc-tag>
-    <yc-tag :bordered="false" color="magenta">
+    </sue-tag>
+    <sue-tag :bordered="false" color="magenta">
       magenta
-    </yc-tag>
-    <yc-tag :bordered="false" color="red">
+    </sue-tag>
+    <sue-tag :bordered="false" color="red">
       red
-    </yc-tag>
-    <yc-tag :bordered="false" color="volcano">
+    </sue-tag>
+    <sue-tag :bordered="false" color="volcano">
       volcano
-    </yc-tag>
-    <yc-tag :bordered="false" color="orange">
+    </sue-tag>
+    <sue-tag :bordered="false" color="orange">
       orange
-    </yc-tag>
-    <yc-tag :bordered="false" color="gold">
+    </sue-tag>
+    <sue-tag :bordered="false" color="gold">
       gold
-    </yc-tag>
-    <yc-tag :bordered="false" color="lime">
+    </sue-tag>
+    <sue-tag :bordered="false" color="lime">
       lime
-    </yc-tag>
-    <yc-tag :bordered="false" color="green">
+    </sue-tag>
+    <sue-tag :bordered="false" color="green">
       green
-    </yc-tag>
-    <yc-tag :bordered="false" color="cyan">
+    </sue-tag>
+    <sue-tag :bordered="false" color="cyan">
       cyan
-    </yc-tag>
-    <yc-tag :bordered="false" color="blue">
+    </sue-tag>
+    <sue-tag :bordered="false" color="blue">
       blue
-    </yc-tag>
-    <yc-tag :bordered="false" color="geekblue">
+    </sue-tag>
+    <sue-tag :bordered="false" color="geekblue">
       geekblue
-    </yc-tag>
-    <yc-tag :bordered="false" color="purple">
+    </sue-tag>
+    <sue-tag :bordered="false" color="purple">
       purple
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 </template>

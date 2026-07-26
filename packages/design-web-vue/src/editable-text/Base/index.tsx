@@ -604,7 +604,7 @@ const Base = defineComponent<
     }
   },
   {
-    name: 'YcEditableTextBase',
+    name: 'SueEditableTextBase',
     inheritAttrs: false,
   },
 )

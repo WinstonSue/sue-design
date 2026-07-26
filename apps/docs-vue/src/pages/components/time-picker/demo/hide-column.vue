@@ -14,5 +14,5 @@ const defaultValue = dayjs('12:08', format)
 </script>
 
 <template>
-  <yc-time-picker :default-value="defaultValue" :format="format" />
+  <sue-time-picker :default-value="defaultValue" :format="format" />
 </template>

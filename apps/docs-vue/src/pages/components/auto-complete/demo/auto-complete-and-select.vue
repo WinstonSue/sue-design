@@ -11,15 +11,15 @@ const sizes = ['small', 'medium', 'large'] as const
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-flex v-for="size in sizes" :key="size" gap="small">
-      <yc-select
+  <sue-flex vertical gap="middle">
+    <sue-flex v-for="size in sizes" :key="size" gap="small">
+      <sue-select
         value="centered"
         :options="[{ value: 'centered' }]"
         :size="size"
         style="width: 200px"
       />
-      <yc-auto-complete value="centered" :size="size" style="width: 200px" />
-    </yc-flex>
-  </yc-flex>
+      <sue-auto-complete value="centered" :size="size" style="width: 200px" />
+    </sue-flex>
+  </sue-flex>
 </template>

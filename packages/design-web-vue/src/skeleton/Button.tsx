@@ -55,7 +55,7 @@ const SkeletonButton = defineComponent<SkeletonButtonProps>(
     }
   },
   {
-    name: 'YcSkeletonButton',
+    name: 'SueSkeletonButton',
     inheritAttrs: false,
   },
 )

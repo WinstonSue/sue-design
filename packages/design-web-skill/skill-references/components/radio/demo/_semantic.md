@@ -24,9 +24,9 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-radio :classes="classes">
+      <sue-radio :classes="classes">
         Radio
-      </yc-radio>
+      </sue-radio>
     </template>
   </SemanticPreview>
 </template>

@@ -8,6 +8,6 @@ Complex combination with avatar and multiple paragraphs.
 
 ```vue
 <template>
-  <yc-skeleton avatar :paragraph="{ rows: 4 }" />
+  <sue-skeleton avatar :paragraph="{ rows: 4 }" />
 </template>
 ```

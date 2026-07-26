@@ -23,71 +23,71 @@ const avatarShape = ref<AvatarShapeType>('circle')
 </script>
 
 <template>
-  <yc-flex gap="medium" vertical>
-    <yc-space>
-      <yc-skeleton-button :active="active" :size="size" :shape="buttonShape" :block="block" />
-      <yc-skeleton-avatar :active="active" :size="size" :shape="avatarShape" />
-      <yc-skeleton-input :active="active" :size="size" />
-    </yc-space>
-    <yc-skeleton-button :active="active" :size="size" :shape="buttonShape" :block="block" />
-    <yc-skeleton-input :active="active" :size="size" :block="block" />
-    <yc-space>
-      <yc-skeleton-image :active="active" />
-      <yc-skeleton-node :active="active" style="width: 160px" />
-      <yc-skeleton-node :active="active">
+  <sue-flex gap="medium" vertical>
+    <sue-space>
+      <sue-skeleton-button :active="active" :size="size" :shape="buttonShape" :block="block" />
+      <sue-skeleton-avatar :active="active" :size="size" :shape="avatarShape" />
+      <sue-skeleton-input :active="active" :size="size" />
+    </sue-space>
+    <sue-skeleton-button :active="active" :size="size" :shape="buttonShape" :block="block" />
+    <sue-skeleton-input :active="active" :size="size" :block="block" />
+    <sue-space>
+      <sue-skeleton-image :active="active" />
+      <sue-skeleton-node :active="active" style="width: 160px" />
+      <sue-skeleton-node :active="active">
         <DotChartOutlined style="font-size: 40px; color: #bfbfbf" />
-      </yc-skeleton-node>
-    </yc-space>
-    <yc-divider />
-    <yc-form layout="inline" style="margin: 16px 0">
-      <yc-space :size="16" wrap>
-        <yc-form-item label="Active">
-          <yc-switch v-model:value="active" />
-        </yc-form-item>
-        <yc-form-item label="Button and Input Block">
-          <yc-switch v-model:value="block" />
-        </yc-form-item>
-        <yc-form-item label="Size">
-          <yc-radio-group v-model:value="size">
-            <yc-radio-button value="large">
+      </sue-skeleton-node>
+    </sue-space>
+    <sue-divider />
+    <sue-form layout="inline" style="margin: 16px 0">
+      <sue-space :size="16" wrap>
+        <sue-form-item label="Active">
+          <sue-switch v-model:value="active" />
+        </sue-form-item>
+        <sue-form-item label="Button and Input Block">
+          <sue-switch v-model:value="block" />
+        </sue-form-item>
+        <sue-form-item label="Size">
+          <sue-radio-group v-model:value="size">
+            <sue-radio-button value="large">
               Large
-            </yc-radio-button>
-            <yc-radio-button value="medium">
+            </sue-radio-button>
+            <sue-radio-button value="medium">
               Medium
-            </yc-radio-button>
-            <yc-radio-button value="small">
+            </sue-radio-button>
+            <sue-radio-button value="small">
               Small
-            </yc-radio-button>
-          </yc-radio-group>
-        </yc-form-item>
-        <yc-form-item label="Button Shape">
-          <yc-radio-group v-model:value="buttonShape">
-            <yc-radio-button value="default">
+            </sue-radio-button>
+          </sue-radio-group>
+        </sue-form-item>
+        <sue-form-item label="Button Shape">
+          <sue-radio-group v-model:value="buttonShape">
+            <sue-radio-button value="default">
               Default
-            </yc-radio-button>
-            <yc-radio-button value="square">
+            </sue-radio-button>
+            <sue-radio-button value="square">
               Square
-            </yc-radio-button>
-            <yc-radio-button value="round">
+            </sue-radio-button>
+            <sue-radio-button value="round">
               Round
-            </yc-radio-button>
-            <yc-radio-button value="circle">
+            </sue-radio-button>
+            <sue-radio-button value="circle">
               Circle
-            </yc-radio-button>
-          </yc-radio-group>
-        </yc-form-item>
-        <yc-form-item label="Avatar Shape">
-          <yc-radio-group v-model:value="avatarShape">
-            <yc-radio-button value="square">
+            </sue-radio-button>
+          </sue-radio-group>
+        </sue-form-item>
+        <sue-form-item label="Avatar Shape">
+          <sue-radio-group v-model:value="avatarShape">
+            <sue-radio-button value="square">
               Square
-            </yc-radio-button>
-            <yc-radio-button value="circle">
+            </sue-radio-button>
+            <sue-radio-button value="circle">
               Circle
-            </yc-radio-button>
-          </yc-radio-group>
-        </yc-form-item>
-      </yc-space>
-    </yc-form>
-  </yc-flex>
+            </sue-radio-button>
+          </sue-radio-group>
+        </sue-form-item>
+      </sue-space>
+    </sue-form>
+  </sue-flex>
 </template>
 ```

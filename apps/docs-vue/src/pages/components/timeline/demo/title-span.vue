@@ -16,18 +16,18 @@ const items = [
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-editable-text :level="5" :style="{ margin: 0 }">
+  <sue-flex vertical gap="middle">
+    <sue-editable-text :level="5" :style="{ margin: 0 }">
       titleSpan = 100px
-    </yc-editable-text>
-    <yc-timeline :items="items" title-span="100px" />
-    <yc-editable-text :level="5" :style="{ margin: 0 }">
+    </sue-editable-text>
+    <sue-timeline :items="items" title-span="100px" />
+    <sue-editable-text :level="5" :style="{ margin: 0 }">
       titleSpan = 25%
-    </yc-editable-text>
-    <yc-timeline :items="items" title-span="25%" />
-    <yc-editable-text :level="5" :style="{ margin: 0 }">
+    </sue-editable-text>
+    <sue-timeline :items="items" title-span="25%" />
+    <sue-editable-text :level="5" :style="{ margin: 0 }">
       titleSpan = 18, mode = end
-    </yc-editable-text>
-    <yc-timeline :items="items" :title-span="18" mode="end" />
-  </yc-flex>
+    </sue-editable-text>
+    <sue-timeline :items="items" :title-span="18" mode="end" />
+  </sue-flex>
 </template>

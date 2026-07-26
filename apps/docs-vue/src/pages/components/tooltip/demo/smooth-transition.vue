@@ -11,20 +11,20 @@ import SharedButton from './components/shared-button.vue'
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :tooltip="{
       unique: true,
     }"
   >
-    <yc-flex vertical gap="small">
-      <yc-flex gap="small" justify="center">
+    <sue-flex vertical gap="small">
+      <sue-flex gap="small" justify="center">
         <SharedButton />
         <SharedButton />
-      </yc-flex>
-      <yc-flex gap="small" justify="center">
+      </sue-flex>
+      <sue-flex gap="small" justify="center">
         <SharedButton placement="bottom" />
         <SharedButton placement="bottom" />
-      </yc-flex>
-    </yc-flex>
-  </yc-config-provider>
+      </sue-flex>
+    </sue-flex>
+  </sue-config-provider>
 </template>

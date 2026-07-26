@@ -304,7 +304,7 @@ export const Affix = defineComponent<
     }
   },
   {
-    name: 'YcAffix',
+    name: 'SueAffix',
     inheritAttrs: false,
   },
 )

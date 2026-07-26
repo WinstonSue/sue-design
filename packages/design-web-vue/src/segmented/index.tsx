@@ -249,7 +249,7 @@ const InternalSegmented = defineComponent<
     }
   },
   {
-    name: 'YcSegmented',
+    name: 'SueSegmented',
     inheritAttrs: false,
   },
 )

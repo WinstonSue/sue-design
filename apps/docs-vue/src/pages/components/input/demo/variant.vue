@@ -13,11 +13,11 @@ const value = ref()
 </script>
 
 <template>
-  <yc-flex vertical :gap="12">
-    <yc-input v-model:value="value" placeholder="Outlined" />
-    <yc-input v-model:value="value" placeholder="Filled" variant="filled" />
-    <yc-input v-model:value="value" placeholder="Borderless" variant="borderless" />
-    <yc-input v-model:value="value" placeholder="Underlined" variant="underlined" />
-    <yc-input-search v-model:value="value" placeholder="Filled" variant="filled" />
-  </yc-flex>
+  <sue-flex vertical :gap="12">
+    <sue-input v-model:value="value" placeholder="Outlined" />
+    <sue-input v-model:value="value" placeholder="Filled" variant="filled" />
+    <sue-input v-model:value="value" placeholder="Borderless" variant="borderless" />
+    <sue-input v-model:value="value" placeholder="Underlined" variant="underlined" />
+    <sue-input-search v-model:value="value" placeholder="Filled" variant="filled" />
+  </sue-flex>
 </template>

@@ -1,5 +1,6 @@
 import React from 'react';
-import { ConfigProvider, DatePicker, Space, Typography } from '@sue/design-web-react';
+import { ConfigProvider, DatePicker, Space } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { DatePickerProps } from '@sue/design-web-react';
 import en from '@sue/design-web-react/date-picker/locale/en_US';
 import enUS from '@sue/design-web-react/locale/en_US';

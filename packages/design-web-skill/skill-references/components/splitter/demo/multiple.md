@@ -11,28 +11,28 @@ Multiple panels split.
 </script>
 
 <template>
-  <yc-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
-    <yc-splitter-panel collapsible>
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+  <sue-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
+    <sue-splitter-panel collapsible>
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 1
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
-    <yc-splitter-panel :collapsible="{ start: true }">
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
+    <sue-splitter-panel :collapsible="{ start: true }">
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 2
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
-    <yc-splitter-panel>
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
+    <sue-splitter-panel>
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 3
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
-  </yc-splitter>
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
+  </sue-splitter>
 </template>
 ```

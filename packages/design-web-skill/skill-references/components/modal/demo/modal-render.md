@@ -18,10 +18,10 @@ function renderModal(node: any) {
 </script>
 
 <template>
-  <yc-button type="primary" @click="open = true">
+  <sue-button type="primary" @click="open = true">
     Open Custom Render Modal
-  </yc-button>
-  <yc-modal
+  </sue-button>
+  <sue-modal
     v-model:open="open"
     title="Custom Render Modal"
     :modal-render="renderModal"
@@ -30,7 +30,7 @@ function renderModal(node: any) {
     <p>Just don't learn physics at school and your life will be full of magic and miracles.</p>
     <br>
     <p>Day before yesterday I saw a rabbit, and yesterday a deer, and today, you.</p>
-  </yc-modal>
+  </sue-modal>
 </template>
 
 <style scoped>

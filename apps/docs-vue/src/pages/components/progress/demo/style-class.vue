@@ -38,14 +38,14 @@ const stylesFn: ProgressProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="10" />
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="20" />
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="40" />
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="60" />
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="80" />
-    <yc-progress :classes="classes" :styles="stylesFn" :percent="99" />
-  </yc-flex>
+  <sue-flex vertical gap="large">
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="10" />
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="20" />
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="40" />
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="60" />
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="80" />
+    <sue-progress :classes="classes" :styles="stylesFn" :percent="99" />
+  </sue-flex>
 </template>
 
 <style>

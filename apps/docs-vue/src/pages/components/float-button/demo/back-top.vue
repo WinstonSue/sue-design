@@ -15,6 +15,6 @@
     <div>Scroll to bottom</div>
     <div>Scroll to bottom</div>
     <div>Scroll to bottom</div>
-    <yc-float-back-top />
+    <sue-float-back-top />
   </div>
 </template>

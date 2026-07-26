@@ -16,11 +16,11 @@ describe('badge.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-badge')
+    const rootElement = wrapper.find('.sue-badge')
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('margin: 10px')
 
-    const indicatorElement = wrapper.find('.yc-badge-count')
+    const indicatorElement = wrapper.find('.sue-badge-count')
     expect(indicatorElement.classes()).toContain('custom-indicator')
     expect(indicatorElement.attributes('style')).toContain('font-size: 16px')
   })
@@ -55,14 +55,14 @@ describe('badge.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-badge')
+    const rootElement = wrapper.find('.sue-badge')
     expect(rootElement.classes()).toContain('error-badge')
 
     await wrapper.setProps({
       status: 'success' as any,
     })
 
-    const updatedRootElement = wrapper.find('.yc-badge')
+    const updatedRootElement = wrapper.find('.sue-badge')
     expect(updatedRootElement.classes()).toContain('default-badge')
   })
 })

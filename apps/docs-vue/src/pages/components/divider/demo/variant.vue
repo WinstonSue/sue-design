@@ -11,23 +11,23 @@ You can use `variant` to set the style of Divider, options are `solid`, `dashed`
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider style="border-color:#7cb305">
+  <sue-divider style="border-color:#7cb305">
     Solid
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider variant="dotted" style="border-color:#7cb305">
+  <sue-divider variant="dotted" style="border-color:#7cb305">
     Dotted
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider variant="dashed" style="border-color:#7cb305" dashed>
+  <sue-divider variant="dashed" style="border-color:#7cb305" dashed>
     Dashed
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.

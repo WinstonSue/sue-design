@@ -31,7 +31,7 @@ const items = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-breadcrumb :items="items" :classes="classes" />
+      <sue-breadcrumb :items="items" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

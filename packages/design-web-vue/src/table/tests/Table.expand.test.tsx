@@ -32,7 +32,7 @@ describe('table expand', () => {
         expandedRowRender: ({ record }: any) => h('p', `Details for ${record.name}`),
       },
     })
-    expect(wrapper.findAll('.yc-table-row-expand-icon').length).toBe(3)
+    expect(wrapper.findAll('.sue-table-row-expand-icon').length).toBe(3)
   })
 
   it('should expand row when clicking expand icon', async () => {
@@ -43,7 +43,7 @@ describe('table expand', () => {
       },
     })
     // Click first expand icon
-    const expandIcon = wrapper.find('.yc-table-row-expand-icon')
+    const expandIcon = wrapper.find('.sue-table-row-expand-icon')
     await expandIcon.trigger('click')
     await nextTick()
     expect(wrapper.find('.expanded-content').exists()).toBe(true)
@@ -57,15 +57,15 @@ describe('table expand', () => {
         expandedRowRender: ({ record }: any) => h('p', { class: 'expanded-content' }, record.name),
       },
     })
-    const expandIcon = wrapper.find('.yc-table-row-expand-icon')
+    const expandIcon = wrapper.find('.sue-table-row-expand-icon')
     // Expand
     await expandIcon.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-row-expand-icon-expanded').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-row-expand-icon-expanded').exists()).toBe(true)
     // Collapse
-    await wrapper.find('.yc-table-row-expand-icon-expanded').trigger('click')
+    await wrapper.find('.sue-table-row-expand-icon-expanded').trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-row-expand-icon-collapsed').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-row-expand-icon-collapsed').exists()).toBe(true)
   })
 
   it('should support controlled expandedRowKeys', async () => {
@@ -88,7 +88,7 @@ describe('table expand', () => {
     expandedKeys.value = []
     await nextTick()
     // Verify the expand icon reverts to collapsed state
-    expect(wrapper.find('.yc-table-row-expand-icon-expanded').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-row-expand-icon-expanded').exists()).toBe(false)
   })
 
   it('should support defaultExpandedRowKeys', () => {
@@ -153,9 +153,9 @@ describe('table expand', () => {
     await teamACell!.trigger('mouseenter')
     await nextTick()
 
-    expect(firstRow.findAll('td').some(cell => cell.classes().includes('yc-table-cell-row-hover'))).toBe(true)
-    expect(secondRow.findAll('td').some(cell => cell.classes().includes('yc-table-cell-row-hover'))).toBe(true)
-    expect(thirdRow.findAll('td').some(cell => cell.classes().includes('yc-table-cell-row-hover'))).toBe(false)
+    expect(firstRow.findAll('td').some(cell => cell.classes().includes('sue-table-cell-row-hover'))).toBe(true)
+    expect(secondRow.findAll('td').some(cell => cell.classes().includes('sue-table-cell-row-hover'))).toBe(true)
+    expect(thirdRow.findAll('td').some(cell => cell.classes().includes('sue-table-cell-row-hover'))).toBe(false)
   })
 
   it('should not hover previous offset cells when moving into the next grouped row', async () => {
@@ -202,9 +202,9 @@ describe('table expand', () => {
     await notExpandableAgeCell!.trigger('mouseenter')
     await nextTick()
 
-    expect(notExpandableAgeCell!.classes()).toContain('yc-table-cell-row-hover')
-    expect(teamACell!.classes()).not.toContain('yc-table-cell-row-hover')
-    expect(jimNameCell!.classes()).not.toContain('yc-table-cell-row-hover')
+    expect(notExpandableAgeCell!.classes()).toContain('sue-table-cell-row-hover')
+    expect(teamACell!.classes()).not.toContain('sue-table-cell-row-hover')
+    expect(jimNameCell!.classes()).not.toContain('sue-table-cell-row-hover')
   })
 
   it('should support defaultExpandAllRows', () => {
@@ -229,7 +229,7 @@ describe('table expand', () => {
         expandedRowRender: ({ record }: any) => h('p', record.name),
       },
     })
-    const icon = wrapper.find('.yc-table-row-expand-icon')
+    const icon = wrapper.find('.sue-table-row-expand-icon')
     expect(icon.attributes('aria-expanded')).toBe('false')
     expect(icon.attributes('aria-label')).toBeDefined()
   })
@@ -249,7 +249,7 @@ describe('table expand', () => {
       },
     })
     // John is expandable, others have spaced icon
-    const spacedIcons = wrapper.findAll('.yc-table-row-expand-icon-spaced')
+    const spacedIcons = wrapper.findAll('.sue-table-row-expand-icon-spaced')
     expect(spacedIcons.length).toBe(2)
   })
 
@@ -270,7 +270,7 @@ describe('table expand', () => {
       props: { columns, dataSource: treeData, pagination: false },
     })
     // Should auto detect nest expand type and show expand icons
-    expect(wrapper.find('.yc-table-row-expand-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-row-expand-icon').exists()).toBe(true)
   })
 
   it('should expand tree data on click', async () => {
@@ -288,7 +288,7 @@ describe('table expand', () => {
       props: { columns, dataSource: treeData, pagination: false },
     })
     expect(wrapper.findAll('tbody tr')).toHaveLength(1)
-    await wrapper.find('.yc-table-row-expand-icon').trigger('click')
+    await wrapper.find('.sue-table-row-expand-icon').trigger('click')
     await nextTick()
     expect(wrapper.findAll('tbody tr')).toHaveLength(2)
   })
@@ -312,8 +312,8 @@ describe('table expand', () => {
         expandable: { childrenColumnName: 'subItems' },
       },
     })
-    expect(wrapper.find('.yc-table-row-expand-icon').exists()).toBe(true)
-    await wrapper.find('.yc-table-row-expand-icon').trigger('click')
+    expect(wrapper.find('.sue-table-row-expand-icon').exists()).toBe(true)
+    await wrapper.find('.sue-table-row-expand-icon').trigger('click')
     await nextTick()
     expect(wrapper.findAll('tbody tr')).toHaveLength(2)
   })
@@ -348,7 +348,7 @@ describe('table expand', () => {
         expandedRowRender: ({ record }: any) => h('p', record.name),
       },
     })
-    expect(wrapper.find('.yc-table-row-expand-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-row-expand-icon').exists()).toBe(false)
   })
 
   // ====================== indentSize ======================
@@ -376,7 +376,7 @@ describe('table expand', () => {
     // The child row (indent level 1) should have padding-left = 1 * indentSize = 30px
     const rows = wrapper.findAll('tbody tr')
     const childRow = rows[1]!
-    const indentCell = childRow.find('.yc-table-row-indent')
+    const indentCell = childRow.find('.sue-table-row-indent')
     if (indentCell.exists()) {
       expect(indentCell.attributes('style')).toContain('padding-left: 30px')
     }
@@ -412,7 +412,7 @@ describe('table expand', () => {
         expandedRowRender: ({ record }: any) => h('p', record.name),
       },
     })
-    await wrapper.find('.yc-table-row-expand-icon').trigger('click')
+    await wrapper.find('.sue-table-row-expand-icon').trigger('click')
     await nextTick()
     expect(onUpdate).toHaveBeenCalled()
   })

@@ -32,7 +32,7 @@ describe('form item control events', () => {
     ))
 
     expect(wrapper.find('input#profile_username').exists()).toBe(true)
-    expect(wrapper.find('.yc-form-item-label > label').attributes('for')).toBe('profile_username')
+    expect(wrapper.find('.sue-form-item-label > label').attributes('for')).toBe('profile_username')
 
     wrapper.unmount()
   })
@@ -47,7 +47,7 @@ describe('form item control events', () => {
     ))
 
     expect(wrapper.find('input#profile_username').exists()).toBe(true)
-    expect(wrapper.find('.yc-form-item-label > label').attributes('for')).toBe('custom-control-id')
+    expect(wrapper.find('.sue-form-item-label > label').attributes('for')).toBe('custom-control-id')
 
     wrapper.unmount()
   })

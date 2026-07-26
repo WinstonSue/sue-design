@@ -23,29 +23,29 @@ describe('slider', () => {
   // ========================= Basic Rendering =========================
   it('should render correctly', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
   })
 
   it('should render as horizontal by default', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(false)
   })
 
   it('should render rail element', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider-rail').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-rail').exists()).toBe(true)
   })
 
   it('should render track element', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider-track').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-track').exists()).toBe(true)
   })
 
   it('should render handle element', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider-handle').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-handle').exists()).toBe(true)
   })
 
   // ========================= Value Props =========================
@@ -53,7 +53,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { defaultValue: 30 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuenow')).toBe('30')
   })
 
@@ -61,7 +61,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { value: 50 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuenow')).toBe('50')
   })
 
@@ -69,7 +69,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { range: true, defaultValue: [20, 50] },
     })
-    const handles = wrapper.findAll('.yc-slider-handle')
+    const handles = wrapper.findAll('.sue-slider-handle')
     expect(handles.length).toBe(2)
     expect(handles[0]?.attributes('aria-valuenow')).toBe('20')
     expect(handles[1]?.attributes('aria-valuenow')).toBe('50')
@@ -80,7 +80,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { min: 10, max: 90, defaultValue: 50 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuemin')).toBe('10')
     expect(handle.attributes('aria-valuemax')).toBe('90')
     expect(handle.attributes('aria-valuenow')).toBe('50')
@@ -91,7 +91,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { marks, defaultValue: 48, step: null },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuenow')).toBe('48')
   })
 
@@ -100,7 +100,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { marks, defaultValue: 49, step: 1 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuenow')).toBe('49')
   })
 
@@ -110,8 +110,8 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { marks, defaultValue: 37 },
     })
-    expect(wrapper.find('.yc-slider-with-marks').exists()).toBe(true)
-    const markTexts = wrapper.findAll('.yc-slider-mark-text')
+    expect(wrapper.find('.sue-slider-with-marks').exists()).toBe(true)
+    const markTexts = wrapper.findAll('.sue-slider-mark-text')
     expect(markTexts.length).toBe(4)
   })
 
@@ -130,7 +130,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { dots: true, step: 10, defaultValue: 50 },
     })
-    expect(wrapper.find('.yc-slider-dot').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-dot').exists()).toBe(true)
   })
 
   // ========================= included =========================
@@ -141,8 +141,8 @@ describe('slider', () => {
     })
     // included=false disables track fill between marks in VcSlider
     // Verify marks still render correctly with this prop
-    expect(wrapper.find('.yc-slider-with-marks').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-slider-mark-text').length).toBe(3)
+    expect(wrapper.find('.sue-slider-with-marks').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-slider-mark-text').length).toBe(3)
   })
 
   // ========================= Vertical / Orientation =========================
@@ -150,30 +150,30 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { vertical: true },
     })
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(false)
   })
 
   it('should support orientation="vertical"', () => {
     const wrapper = mount(Slider, {
       props: { orientation: 'vertical' },
     })
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
   })
 
   it('should support orientation="horizontal"', () => {
     const wrapper = mount(Slider, {
       props: { orientation: 'horizontal' },
     })
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
   })
 
   it('should prefer orientation over vertical', () => {
     const wrapper = mount(Slider, {
       props: { vertical: true, orientation: 'horizontal' },
     })
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(false)
   })
 
   // ========================= Disabled =========================
@@ -181,12 +181,12 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { disabled: true },
     })
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(true)
   })
 
   it('should not be disabled by default', () => {
     const wrapper = mount(Slider)
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(false)
   })
 
   it('should inherit disabled from DisabledContext', () => {
@@ -195,7 +195,7 @@ describe('slider', () => {
         <Slider />
       </DisabledContextProvider>
     ))
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(true)
   })
 
   it('should prefer disabled prop over DisabledContext', () => {
@@ -204,7 +204,7 @@ describe('slider', () => {
         <Slider disabled={false} />
       </DisabledContextProvider>
     ))
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(false)
   })
 
   // ========================= rootClass =========================
@@ -212,7 +212,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { rootClass: 'my-slider' },
     })
-    expect(wrapper.find('.yc-slider').classes()).toContain('my-slider')
+    expect(wrapper.find('.sue-slider').classes()).toContain('my-slider')
   })
 
   // ========================= Attrs passthrough =========================
@@ -220,7 +220,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       attrs: { style: { width: '300px' } },
     })
-    expect(wrapper.find('.yc-slider').attributes('style')).toContain('width: 300px')
+    expect(wrapper.find('.sue-slider').attributes('style')).toContain('width: 300px')
   })
 
   it('should pass data-* attributes', () => {
@@ -235,7 +235,7 @@ describe('slider', () => {
       props: { defaultValue: 30 },
       attrs: { class: 'extra-class' },
     })
-    expect(wrapper.find('.yc-slider').classes()).toContain('extra-class')
+    expect(wrapper.find('.sue-slider').classes()).toContain('extra-class')
   })
 
   // ========================= reverse =========================
@@ -244,7 +244,7 @@ describe('slider', () => {
       props: { reverse: true, defaultValue: 30 },
     })
     // reverse is forwarded to VcSlider via restProps
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-valuenow')).toBe('30')
   })
 
@@ -255,7 +255,7 @@ describe('slider', () => {
         <Slider />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-slider-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-rtl').exists()).toBe(true)
   })
 
   it('should auto-reverse in RTL mode for horizontal slider', () => {
@@ -265,8 +265,8 @@ describe('slider', () => {
         <Slider defaultValue={30} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-slider-rtl').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
   })
 
   it('should not auto-reverse in RTL mode for vertical slider', () => {
@@ -276,8 +276,8 @@ describe('slider', () => {
         <Slider vertical defaultValue={30} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-slider-rtl').exists()).toBe(true)
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
   })
 
   // ========================= Tooltip =========================
@@ -304,7 +304,7 @@ describe('slider', () => {
       })
       // formatter=null → getTipFormatter returns null
       // open = lockOpen && (mergedTipFormatter !== null) → false
-      expect(wrapper.find('.yc-slider').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider').exists()).toBe(true)
       wrapper.unmount()
     })
 
@@ -314,7 +314,7 @@ describe('slider', () => {
         props: { defaultValue: 30, tooltip: { open: true } },
         attachTo: document.body,
       })
-      expect(wrapper.find('.yc-slider').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider').exists()).toBe(true)
       wrapper.unmount()
     })
 
@@ -325,7 +325,7 @@ describe('slider', () => {
         attachTo: document.body,
       })
       // open=false → lockOpen=false, tooltip stays hidden
-      expect(wrapper.find('.yc-slider').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider').exists()).toBe(true)
       wrapper.unmount()
     })
 
@@ -334,7 +334,7 @@ describe('slider', () => {
         props: { defaultValue: 30, tooltip: { placement: 'bottom' } },
       })
       // placement is forwarded to SliderTooltip component
-      expect(wrapper.find('.yc-slider').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider').exists()).toBe(true)
     })
 
     it('should default to right placement for vertical slider', () => {
@@ -342,7 +342,7 @@ describe('slider', () => {
       const wrapper = mount(Slider, {
         props: { vertical: true, defaultValue: 30 },
       })
-      expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
     })
 
     it('should default to left placement for vertical in RTL', () => {
@@ -352,8 +352,8 @@ describe('slider', () => {
           <Slider vertical defaultValue={30} />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
-      expect(wrapper.find('.yc-slider-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider-rtl').exists()).toBe(true)
     })
   })
 
@@ -390,7 +390,7 @@ describe('slider', () => {
         ariaLabelForHandle: 'Volume',
       },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('aria-label')).toBe('Volume')
   })
 
@@ -398,7 +398,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { defaultValue: 30 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('tabindex')).toBe('0')
   })
 
@@ -406,7 +406,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { defaultValue: 30, tabIndex: 5 },
     })
-    const handle = wrapper.find('.yc-slider-handle')
+    const handle = wrapper.find('.sue-slider-handle')
     expect(handle.attributes('tabindex')).toBe('5')
   })
 
@@ -415,7 +415,7 @@ describe('slider', () => {
       props: { defaultValue: 30, id: 'my-slider' },
     })
     // id is forwarded via restProps to VcSlider
-    expect(wrapper.find('.yc-slider-handle').attributes('aria-valuenow')).toBe('30')
+    expect(wrapper.find('.sue-slider-handle').attributes('aria-valuenow')).toBe('30')
   })
 
   it('should forward keyboard prop to VcSlider', () => {
@@ -424,7 +424,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { defaultValue: 30, keyboard: false },
     })
-    expect(wrapper.find('.yc-slider-handle').attributes('aria-valuenow')).toBe('30')
+    expect(wrapper.find('.sue-slider-handle').attributes('aria-valuenow')).toBe('30')
   })
 
   it('should forward autoFocus prop to VcSlider', () => {
@@ -433,7 +433,7 @@ describe('slider', () => {
       attachTo: document.body,
     })
     // autoFocus is forwarded to VcSlider via restProps
-    expect(wrapper.find('.yc-slider-handle').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-handle').exists()).toBe(true)
     wrapper.unmount()
   })
 
@@ -443,11 +443,11 @@ describe('slider', () => {
     const wrapper = mount(() => (
       <Slider value={value.value} />
     ))
-    expect(wrapper.find('.yc-slider-handle').attributes('aria-valuenow')).toBe('30')
+    expect(wrapper.find('.sue-slider-handle').attributes('aria-valuenow')).toBe('30')
 
     value.value = 60
     await nextTick()
-    expect(wrapper.find('.yc-slider-handle').attributes('aria-valuenow')).toBe('60')
+    expect(wrapper.find('.sue-slider-handle').attributes('aria-valuenow')).toBe('60')
   })
 
   it('should toggle disabled dynamically', async () => {
@@ -455,11 +455,11 @@ describe('slider', () => {
     const wrapper = mount(() => (
       <Slider disabled={disabled.value} />
     ))
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(false)
 
     disabled.value = true
     await nextTick()
-    expect(wrapper.find('.yc-slider-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-disabled').exists()).toBe(true)
   })
 
   it('should toggle vertical dynamically', async () => {
@@ -467,11 +467,11 @@ describe('slider', () => {
     const wrapper = mount(() => (
       <Slider vertical={vertical.value} />
     ))
-    expect(wrapper.find('.yc-slider-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-horizontal').exists()).toBe(true)
 
     vertical.value = true
     await nextTick()
-    expect(wrapper.find('.yc-slider-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-slider-vertical').exists()).toBe(true)
   })
 
   // ========================= dragging lock class =========================
@@ -479,7 +479,7 @@ describe('slider', () => {
     const wrapper = mount(Slider, {
       props: { defaultValue: 30 },
     })
-    expect(wrapper.find('.yc-slider-lock').exists()).toBe(false)
+    expect(wrapper.find('.sue-slider-lock').exists()).toBe(false)
   })
 
   // ========================= range activeHandleRender =========================
@@ -491,7 +491,7 @@ describe('slider', () => {
         defaultValue: [20, 50],
       },
     })
-    const handles = wrapper.findAll('.yc-slider-handle')
+    const handles = wrapper.findAll('.sue-slider-handle')
     expect(handles.length).toBe(2)
     expect(handles[0]?.attributes('aria-valuenow')).toBe('20')
     expect(handles[1]?.attributes('aria-valuenow')).toBe('50')
@@ -507,7 +507,7 @@ describe('slider', () => {
       },
       attachTo: document.body,
     })
-    const handles = wrapper.findAll('.yc-slider-handle')
+    const handles = wrapper.findAll('.sue-slider-handle')
     expect(handles.length).toBe(2)
     wrapper.unmount()
   })
@@ -523,7 +523,7 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('mouseenter')
       vi.advanceTimersByTime(100)
       // hoverOpen is set to true via useRafLock
@@ -536,7 +536,7 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('mouseenter')
       vi.advanceTimersByTime(100)
       await handle.trigger('mouseleave')
@@ -550,12 +550,12 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('mousedown')
       // mousedown → setFocusOpen(true) + setDragging(true)
       // dragging=true → lock class on root
       await nextTick()
-      expect(wrapper.find('.yc-slider-lock').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider-lock').exists()).toBe(true)
       wrapper.unmount()
     })
 
@@ -564,7 +564,7 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('focus')
       vi.advanceTimersByTime(100)
       expect(handle.exists()).toBe(true)
@@ -576,7 +576,7 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('focus')
       vi.advanceTimersByTime(100)
       await handle.trigger('blur')
@@ -592,7 +592,7 @@ describe('slider', () => {
         attrs: { onFocus },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('focus')
       vi.advanceTimersByTime(100)
       // Source L328-331: passedProps.onFocus calls restProps.onFocus(e)
@@ -607,7 +607,7 @@ describe('slider', () => {
         attrs: { onBlur },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       await handle.trigger('focus')
       vi.advanceTimersByTime(100)
       await handle.trigger('blur')
@@ -622,18 +622,18 @@ describe('slider', () => {
         props: { defaultValue: 30 },
         attachTo: document.body,
       })
-      const handle = wrapper.find('.yc-slider-handle')
+      const handle = wrapper.find('.sue-slider-handle')
       // First mousedown to set dragging
       await handle.trigger('mousedown')
       await nextTick()
-      expect(wrapper.find('.yc-slider-lock').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider-lock').exists()).toBe(true)
 
       // Then document mouseup to clear dragging
       document.dispatchEvent(new MouseEvent('mouseup'))
       vi.advanceTimersByTime(100)
       await nextTick()
       // useRafLock debounces the false transition via raf
-      expect(wrapper.find('.yc-slider').exists()).toBe(true)
+      expect(wrapper.find('.sue-slider').exists()).toBe(true)
       wrapper.unmount()
     })
   })

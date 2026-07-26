@@ -15,11 +15,11 @@ const modalCenterOpen = ref(false)
 </script>
 
 <template>
-  <yc-space direction="vertical" :size="24">
-    <yc-button type="primary" @click="modalTopOpen = true">
+  <sue-space direction="vertical" :size="24">
+    <sue-button type="primary" @click="modalTopOpen = true">
       Display a modal dialog at 20px to Top
-    </yc-button>
-    <yc-modal
+    </sue-button>
+    <sue-modal
       v-model:open="modalTopOpen"
       title="20px to Top"
       :style="{ top: '20px' }"
@@ -28,12 +28,12 @@ const modalCenterOpen = ref(false)
       <p>some contents...</p>
       <p>some contents...</p>
       <p>some contents...</p>
-    </yc-modal>
+    </sue-modal>
 
-    <yc-button type="primary" @click="modalCenterOpen = true">
+    <sue-button type="primary" @click="modalCenterOpen = true">
       Vertically centered modal dialog
-    </yc-button>
-    <yc-modal
+    </sue-button>
+    <sue-modal
       v-model:open="modalCenterOpen"
       title="Vertically centered modal dialog"
       centered
@@ -42,7 +42,7 @@ const modalCenterOpen = ref(false)
       <p>some contents...</p>
       <p>some contents...</p>
       <p>some contents...</p>
-    </yc-modal>
-  </yc-space>
+    </sue-modal>
+  </sue-space>
 </template>
 ```

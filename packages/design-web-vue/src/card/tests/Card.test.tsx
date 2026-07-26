@@ -12,9 +12,9 @@ describe('card', () => {
     const wrapper = mount(Card, {
       slots: { default: () => 'Card content' },
     })
-    expect(wrapper.find('.yc-card').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-body').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-body').text()).toBe('Card content')
+    expect(wrapper.find('.sue-card').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-body').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-body').text()).toBe('Card content')
   })
 
   it('should render title and extra via props', () => {
@@ -22,9 +22,9 @@ describe('card', () => {
       props: { title: 'Card Title', extra: 'Extra' },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-head').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-head-title').text()).toBe('Card Title')
-    expect(wrapper.find('.yc-card-extra').text()).toBe('Extra')
+    expect(wrapper.find('.sue-card-head').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-head-title').text()).toBe('Card Title')
+    expect(wrapper.find('.sue-card-extra').text()).toBe('Extra')
   })
 
   it('should render title and extra via slots', () => {
@@ -35,22 +35,22 @@ describe('card', () => {
         extra: () => 'Slot Extra',
       },
     })
-    expect(wrapper.find('.yc-card-head-title').text()).toBe('Slot Title')
-    expect(wrapper.find('.yc-card-extra').text()).toBe('Slot Extra')
+    expect(wrapper.find('.sue-card-head-title').text()).toBe('Slot Title')
+    expect(wrapper.find('.sue-card-extra').text()).toBe('Slot Extra')
   })
 
   it('should not render head when no title or extra', () => {
     const wrapper = mount(Card, {
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-head').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-head').exists()).toBe(false)
   })
 
   it('should render bordered card by default', () => {
     const wrapper = mount(Card, {
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-bordered').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-bordered').exists()).toBe(true)
   })
 
   it('should support variant borderless', () => {
@@ -58,7 +58,7 @@ describe('card', () => {
       props: { variant: 'borderless' },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-bordered').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-bordered').exists()).toBe(false)
   })
 
   it('should support loading state', () => {
@@ -66,8 +66,8 @@ describe('card', () => {
       props: { loading: true },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-loading').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-loading').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
   })
 
   it('should support hoverable', () => {
@@ -75,7 +75,7 @@ describe('card', () => {
       props: { hoverable: true },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-hoverable').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-hoverable').exists()).toBe(true)
   })
 
   it('should support size small', () => {
@@ -83,7 +83,7 @@ describe('card', () => {
       props: { size: 'small' },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-small').exists()).toBe(true)
   })
 
   it('should not add medium class from ConfigProvider size', () => {
@@ -93,10 +93,10 @@ describe('card', () => {
         default: () => <Card>Card content</Card>,
       },
     })
-    const card = wrapper.find('.yc-card')
-    expect(card.classes()).not.toContain('yc-card-small')
-    expect(card.classes()).not.toContain('yc-card-medium')
-    expect(card.classes()).not.toContain('yc-card-large')
+    const card = wrapper.find('.sue-card')
+    expect(card.classes()).not.toContain('sue-card-small')
+    expect(card.classes()).not.toContain('sue-card-medium')
+    expect(card.classes()).not.toContain('sue-card-large')
   })
 
   it('should support type inner', () => {
@@ -104,7 +104,7 @@ describe('card', () => {
       props: { type: 'inner' },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-type-inner').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-type-inner').exists()).toBe(true)
   })
 
   it('should render cover via prop', () => {
@@ -112,8 +112,8 @@ describe('card', () => {
       props: { cover: h('img', { src: 'test.jpg', alt: 'cover' }) },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-cover').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-cover img').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-cover').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-cover img').exists()).toBe(true)
   })
 
   it('should render cover via slot', () => {
@@ -123,7 +123,7 @@ describe('card', () => {
         cover: () => h('img', { src: 'test.jpg', alt: 'cover' }),
       },
     })
-    expect(wrapper.find('.yc-card-cover').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-cover').exists()).toBe(true)
   })
 
   it('should render actions via prop', () => {
@@ -133,8 +133,8 @@ describe('card', () => {
       },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-actions').exists()).toBe(true)
-    const items = wrapper.findAll('.yc-card-actions li')
+    expect(wrapper.find('.sue-card-actions').exists()).toBe(true)
+    const items = wrapper.findAll('.sue-card-actions li')
     expect(items).toHaveLength(2)
     expect(items[0].attributes('style')).toContain('width: 50%')
   })
@@ -146,8 +146,8 @@ describe('card', () => {
         actions: () => [h('span', 'A1'), h('span', 'A2'), h('span', 'A3')],
       },
     })
-    expect(wrapper.find('.yc-card-actions').exists()).toBe(true)
-    const items = wrapper.findAll('.yc-card-actions li')
+    expect(wrapper.find('.sue-card-actions').exists()).toBe(true)
+    const items = wrapper.findAll('.sue-card-actions li')
     expect(items).toHaveLength(3)
   })
 
@@ -171,9 +171,9 @@ describe('card', () => {
       },
       slots: { default: () => 'content' },
     })
-    expect(wrapper.find('.yc-card-contain-tabs').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-head').exists()).toBe(true)
-    expect(wrapper.find('.yc-tabs').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-contain-tabs').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-head').exists()).toBe(true)
+    expect(wrapper.find('.sue-tabs').exists()).toBe(true)
   })
 
   it('should emit tabChange when tab changes', async () => {
@@ -189,7 +189,7 @@ describe('card', () => {
       },
       slots: { default: () => 'content' },
     })
-    const tabs = wrapper.findAll('.yc-tabs-tab')
+    const tabs = wrapper.findAll('.sue-tabs-tab')
     expect(tabs.length).toBeGreaterThan(1)
     await tabs[1].trigger('click')
     expect(onTabChange).toHaveBeenCalledWith('tab2')
@@ -208,7 +208,7 @@ describe('card', () => {
       },
       slots: { default: () => 'content' },
     })
-    const tabs = wrapper.findAll('.yc-tabs-tab')
+    const tabs = wrapper.findAll('.sue-tabs-tab')
     await tabs[1].trigger('click')
     expect(onUpdate).toHaveBeenCalledWith('tab2')
   })
@@ -224,7 +224,7 @@ describe('card', () => {
       },
       slots: { default: () => 'content' },
     })
-    const activeTab = wrapper.find('.yc-tabs-tab-active')
+    const activeTab = wrapper.find('.sue-tabs-tab-active')
     expect(activeTab.exists()).toBe(true)
     expect(activeTab.text()).toBe('Tab 2')
   })
@@ -240,16 +240,16 @@ describe('card', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-card-contain-grid').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-card-grid')).toHaveLength(2)
+    expect(wrapper.find('.sue-card-contain-grid').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-card-grid')).toHaveLength(2)
   })
 
   it('should render Card.Grid with hoverable', () => {
     const wrapper = mount(CardGrid, {
       slots: { default: () => 'Grid content' },
     })
-    expect(wrapper.find('.yc-card-grid').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-grid-hoverable').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-grid').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-grid-hoverable').exists()).toBe(true)
   })
 
   it('should render Card.Grid without hoverable', () => {
@@ -257,7 +257,7 @@ describe('card', () => {
       props: { hoverable: false },
       slots: { default: () => 'Grid content' },
     })
-    expect(wrapper.find('.yc-card-grid-hoverable').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-grid-hoverable').exists()).toBe(false)
   })
 
   it('should not render body when no children and not loading', () => {
@@ -267,17 +267,17 @@ describe('card', () => {
         actions: [h('span', 'A1'), h('span', 'A2')],
       },
     })
-    expect(wrapper.find('.yc-card-body').exists()).toBe(false)
-    expect(wrapper.find('.yc-card-cover').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-actions').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-body').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-cover').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-actions').exists()).toBe(true)
   })
 
   it('should render body when loading even without children', () => {
     const wrapper = mount(Card, {
       props: { loading: true },
     })
-    expect(wrapper.find('.yc-card-body').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-body').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
   })
 
   // ============ Snapshots ============

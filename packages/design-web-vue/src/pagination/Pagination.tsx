@@ -285,7 +285,7 @@ const Pagination = defineComponent<
     }
   },
   {
-    name: 'YcPagination',
+    name: 'SuePagination',
     inheritAttrs: false,
   },
 )

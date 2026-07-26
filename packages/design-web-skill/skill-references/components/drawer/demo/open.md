@@ -31,8 +31,8 @@ function openDrawer() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="openDrawer">
+  <sue-button type="primary" @click="openDrawer">
     Open with Drawer.open
-  </yc-button>
+  </sue-button>
 </template>
 ```

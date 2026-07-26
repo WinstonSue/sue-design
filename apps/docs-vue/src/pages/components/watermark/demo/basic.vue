@@ -7,7 +7,7 @@ The most basic usage.
 </docs>
 
 <template>
-  <yc-watermark content="Antdv Next">
+  <sue-watermark content="Antdv Next">
     <div class="h-500px" />
-  </yc-watermark>
+  </sue-watermark>
 </template>

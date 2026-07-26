@@ -55,7 +55,7 @@ const SkeletonNode = defineComponent<SkeletonNodeProps, EmptyEmit, string, Slots
     }
   },
   {
-    name: 'YcSkeletonNode',
+    name: 'SueSkeletonNode',
     inheritAttrs: false,
   },
 )

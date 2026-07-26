@@ -24,34 +24,34 @@ const modelVertical = reactive({
 </script>
 
 <template>
-  <yc-form name="layout-multiple-horizontal" layout="horizontal" :model="modelHorizontal">
-    <yc-form-item
+  <sue-form name="layout-multiple-horizontal" layout="horizontal" :model="modelHorizontal">
+    <sue-form-item
       label="horizontal"
       name="horizontal"
       :rules="[{ required: true }]"
       :label-col="{ span: 4 }"
       :wrapper-col="{ span: 20 }"
     >
-      <yc-input v-model:value="modelHorizontal.horizontal" />
-    </yc-form-item>
-    <yc-form-item layout="vertical" label="vertical" name="vertical" :rules="[{ required: true }]">
-      <yc-input v-model:value="modelHorizontal.vertical" />
-    </yc-form-item>
-    <yc-form-item layout="vertical" label="vertical2" name="vertical2" :rules="[{ required: true }]">
-      <yc-input v-model:value="modelHorizontal.vertical2" />
-    </yc-form-item>
-  </yc-form>
+      <sue-input v-model:value="modelHorizontal.horizontal" />
+    </sue-form-item>
+    <sue-form-item layout="vertical" label="vertical" name="vertical" :rules="[{ required: true }]">
+      <sue-input v-model:value="modelHorizontal.vertical" />
+    </sue-form-item>
+    <sue-form-item layout="vertical" label="vertical2" name="vertical2" :rules="[{ required: true }]">
+      <sue-input v-model:value="modelHorizontal.vertical2" />
+    </sue-form-item>
+  </sue-form>
 
-  <yc-divider />
+  <sue-divider />
 
-  <yc-form name="layout-multiple-vertical" layout="vertical" :model="modelVertical">
-    <yc-form-item label="vertical" name="vertical" :rules="[{ required: true }]">
-      <yc-input v-model:value="modelVertical.vertical" />
-    </yc-form-item>
-    <yc-form-item label="vertical2" name="vertical2" :rules="[{ required: true }]">
-      <yc-input v-model:value="modelVertical.vertical2" />
-    </yc-form-item>
-    <yc-form-item
+  <sue-form name="layout-multiple-vertical" layout="vertical" :model="modelVertical">
+    <sue-form-item label="vertical" name="vertical" :rules="[{ required: true }]">
+      <sue-input v-model:value="modelVertical.vertical" />
+    </sue-form-item>
+    <sue-form-item label="vertical2" name="vertical2" :rules="[{ required: true }]">
+      <sue-input v-model:value="modelVertical.vertical2" />
+    </sue-form-item>
+    <sue-form-item
       layout="horizontal"
       label="horizontal"
       name="horizontal"
@@ -59,8 +59,8 @@ const modelVertical = reactive({
       :label-col="{ span: 4 }"
       :wrapper-col="{ span: 20 }"
     >
-      <yc-input v-model:value="modelVertical.horizontal" />
-    </yc-form-item>
-  </yc-form>
+      <sue-input v-model:value="modelVertical.horizontal" />
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

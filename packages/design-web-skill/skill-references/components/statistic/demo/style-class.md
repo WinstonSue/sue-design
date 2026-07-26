@@ -30,8 +30,8 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-statistic
+  <sue-flex vertical gap="middle">
+    <sue-statistic
       :value="93241"
       title="Monthly Active Users"
       :classes="classes"
@@ -41,9 +41,9 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       <template #prefix>
         <ArrowUpOutlined />
       </template>
-    </yc-statistic>
+    </sue-statistic>
 
-    <yc-statistic
+    <sue-statistic
       :value="-18.7"
       title="Yearly Loss"
       :precision="1"
@@ -54,8 +54,8 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       <template #prefix>
         <ArrowDownOutlined />
       </template>
-    </yc-statistic>
-  </yc-flex>
+    </sue-statistic>
+  </sue-flex>
 </template>
 
 <style scoped>

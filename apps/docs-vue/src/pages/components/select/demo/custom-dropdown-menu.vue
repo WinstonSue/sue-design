@@ -23,27 +23,27 @@ function addItem(e: MouseEvent) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     style="width: 300px"
     placeholder="custom dropdown render"
     :options="items.map((item) => ({ label: item, value: item }))"
   >
     <template #popupRender="menu">
       <component :is="menu" />
-      <yc-divider style="margin: 8px 0" />
-      <yc-space style="padding: 0 8px 4px">
-        <yc-input
+      <sue-divider style="margin: 8px 0" />
+      <sue-space style="padding: 0 8px 4px">
+        <sue-input
           v-model:value="name"
           placeholder="Please enter item"
           @keydown.stop
         />
-        <yc-button type="text" @click="addItem">
+        <sue-button type="text" @click="addItem">
           <template #icon>
             <PlusOutlined />
           </template>
           Add item
-        </yc-button>
-      </yc-space>
+        </sue-button>
+      </sue-space>
     </template>
-  </yc-select>
+  </sue-select>
 </template>

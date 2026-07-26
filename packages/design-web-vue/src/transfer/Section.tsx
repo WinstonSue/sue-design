@@ -371,7 +371,7 @@ const TransferSection = defineComponent<
     }
   },
   {
-    name: 'YcTransferList',
+    name: 'SueTransferList',
     inheritAttrs: false,
   },
 )

@@ -15,79 +15,79 @@ const position = ref<'start' | 'end'>('end')
 </script>
 
 <template>
-  <yc-space>
-    <yc-radio-group v-model:value="position">
-      <yc-radio-button value="start">
+  <sue-space>
+    <sue-radio-group v-model:value="position">
+      <sue-radio-button value="start">
         start
-      </yc-radio-button>
-      <yc-radio-button value="end">
+      </sue-radio-button>
+      <sue-radio-button value="end">
         end
-      </yc-radio-button>
-    </yc-radio-group>
-  </yc-space>
-  <yc-divider title-placement="start" plain>
+      </sue-radio-button>
+    </sue-radio-group>
+  </sue-space>
+  <sue-divider title-placement="start" plain>
     Preview
-  </yc-divider>
-  <yc-flex gap="small" vertical>
-    <yc-flex wrap gap="small">
-      <yc-tooltip title="search">
-        <yc-button type="primary" shape="circle">
+  </sue-divider>
+  <sue-flex gap="small" vertical>
+    <sue-flex wrap gap="small">
+      <sue-tooltip title="search">
+        <sue-button type="primary" shape="circle">
           <template #icon>
             <SearchOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-      <yc-button type="primary" shape="circle">
+        </sue-button>
+      </sue-tooltip>
+      <sue-button type="primary" shape="circle">
         A
-      </yc-button>
-      <yc-button type="primary" :icon-placement="position">
+      </sue-button>
+      <sue-button type="primary" :icon-placement="position">
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-tooltip title="search">
-        <yc-button shape="circle">
+      </sue-button>
+      <sue-tooltip title="search">
+        <sue-button shape="circle">
           <template #icon>
             <SearchOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-      <yc-button :icon-placement="position">
+        </sue-button>
+      </sue-tooltip>
+      <sue-button :icon-placement="position">
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-    </yc-flex>
-    <yc-flex wrap gap="small">
-      <yc-tooltip title="search">
-        <yc-button shape="circle">
+      </sue-button>
+    </sue-flex>
+    <sue-flex wrap gap="small">
+      <sue-tooltip title="search">
+        <sue-button shape="circle">
           <template #icon>
             <SearchOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-      <yc-button type="text" :icon-placement="position">
+        </sue-button>
+      </sue-tooltip>
+      <sue-button type="text" :icon-placement="position">
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-tooltip title="search">
-        <yc-button type="dashed" shape="circle">
+      </sue-button>
+      <sue-tooltip title="search">
+        <sue-button type="dashed" shape="circle">
           <template #icon>
             <SearchOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-      <yc-button type="dashed" :icon-placement="position">
+        </sue-button>
+      </sue-tooltip>
+      <sue-button type="dashed" :icon-placement="position">
         <template #icon>
           <SearchOutlined />
         </template>
         Search
-      </yc-button>
-      <yc-button
+      </sue-button>
+      <sue-button
         href="https://www.google.com"
         target="_blank"
         :icon-placement="position"
@@ -95,11 +95,11 @@ const position = ref<'start' | 'end'>('end')
         <template #icon>
           <SearchOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" loading :icon-placement="position">
+      </sue-button>
+      <sue-button type="primary" loading :icon-placement="position">
         Loading
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

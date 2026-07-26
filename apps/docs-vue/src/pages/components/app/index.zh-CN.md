@@ -12,7 +12,7 @@ demo:
 ## 何时使用 {#when-to-use}
 
 - 提供可消费 provider/inject 的 `message.xxx`、`Modal.xxx`、`notification.xxx` 的静态方法，可以简化 useMessage 等方法需要手动植入 `contextHolder` 的问题。
-- 提供基于 `.yc-app` 的默认重置样式，解决原生元素没有 antd 规范样式的问题。
+- 提供基于 `.sue-app` 的默认重置样式，解决原生元素没有 antd 规范样式的问题。
 
 ## 代码演示 {#examples}
 
@@ -24,11 +24,11 @@ demo:
 ```html
 <!-- myPage.vue -->
 <template>
-  <yc-space>
-    <yc-button type="primary" @click="showMessage">Open message</yc-button>
-    <yc-button type="primary" @click="showModal">Open modal</yc-button>
-    <yc-button type="primary" @click="showNotification">Open notification</yc-button>
-  </yc-space>
+  <sue-space>
+    <sue-button type="primary" @click="showMessage">Open message</sue-button>
+    <sue-button type="primary" @click="showModal">Open modal</sue-button>
+    <sue-button type="primary" @click="showNotification">Open notification</sue-button>
+  </sue-space>
 </template>
 
 <script setup lang="ts">
@@ -77,14 +77,14 @@ demo:
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button type="primary" @click="showMessage">
+  <sue-space wrap>
+    <sue-button type="primary" @click="showMessage">
       Message for only one
-    </yc-button>
-    <yc-button type="primary" @click="showNotification">
+    </sue-button>
+    <sue-button type="primary" @click="showNotification">
       Notification for bottomLeft
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 
 ```
@@ -100,12 +100,12 @@ App 组件通过 `provide/inject` 提供上下文方法调用，因而 useApp �
 ### 内嵌使用场景（如无必要，尽量不做嵌套）
 
 ```html
-<yc-app>
-  <yc-space>
+<sue-app>
+  <sue-space>
     ...
-    <yc-app>...</yc-app>
-  </yc-space>
-</yc-app>
+    <sue-app>...</sue-app>
+  </sue-space>
+</sue-app>
 ```
 
 #### 与 ConfigProvider 先后顺序
@@ -113,9 +113,9 @@ App 组件通过 `provide/inject` 提供上下文方法调用，因而 useApp �
 App 组件只能在 `ConfigProvider` 之下才能使用 Design Token， 如果需要使用其样式重置能力，则 ConfigProvider 与 App 组件必须成对出现。
 
 ```html
-<yc-config-provider theme="{{ ... }}">
-  <yc-app>...</yc-app>
-</yc-config-provider>
+<sue-config-provider theme="{{ ... }}">
+  <sue-app>...</sue-app>
+</sue-config-provider>
 ```
 
 ## API
@@ -137,6 +137,6 @@ App 组件只能在 `ConfigProvider` 之下才能使用 Design Token， 如果�
 
 ## FAQ
 
-### CSS Var 在 `<yc-app :component="false">` 内不起作用 {#faq-css-var-component-false}
+### CSS Var 在 `<sue-app :component="false">` 内不起作用 {#faq-css-var-component-false}
 
 请确保 App 的 `component` 是一个有效的 html 标签名，以便在启用 CSS 变量时有一个容器来承载 CSS 类名。如果不设置，则默认为 `div` 标签，如果设置为 `false`，则不会创建额外的 DOM 节点，也不会提供默认样式。

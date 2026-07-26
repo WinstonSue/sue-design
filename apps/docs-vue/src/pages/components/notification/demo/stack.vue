@@ -47,14 +47,14 @@ function updateThreshold(value: number | null) {
 
 <template>
   <ContextHolder />
-  <yc-space size="large">
-    <yc-space :style="{ width: '100%' }">
+  <sue-space size="large">
+    <sue-space :style="{ width: '100%' }">
       <span>Enabled:</span>
-      <yc-switch :checked="enabled" @change="toggleEnabled" />
-    </yc-space>
-    <yc-space :style="{ width: '100%' }">
+      <sue-switch :checked="enabled" @change="toggleEnabled" />
+    </sue-space>
+    <sue-space :style="{ width: '100%' }">
       <span>Threshold:</span>
-      <yc-input-number
+      <sue-input-number
         :value="threshold"
         :min="1"
         :max="10"
@@ -62,10 +62,10 @@ function updateThreshold(value: number | null) {
         :disabled="!enabled"
         @change="updateThreshold"
       />
-    </yc-space>
-  </yc-space>
-  <yc-divider />
-  <yc-button type="primary" @click="openNotification">
+    </sue-space>
+  </sue-space>
+  <sue-divider />
+  <sue-button type="primary" @click="openNotification">
     Open the notification box
-  </yc-button>
+  </sue-button>
 </template>

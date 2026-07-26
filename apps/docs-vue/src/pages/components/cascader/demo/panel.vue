@@ -63,15 +63,15 @@ const onMultipleChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="small" align="flex-start">
-    <yc-switch
+  <sue-flex vertical gap="small" align="flex-start">
+    <sue-switch
       v-model:checked="disabled"
       checked-children="Enabled"
       un-checked-children="Disabled"
       aria-label="disabled switch"
     />
-    <yc-cascader-panel :options="options" :disabled="disabled" @change="onChange" />
-    <yc-cascader-panel multiple :options="options" :disabled="disabled" @change="onMultipleChange" />
-    <yc-cascader-panel />
-  </yc-flex>
+    <sue-cascader-panel :options="options" :disabled="disabled" @change="onChange" />
+    <sue-cascader-panel multiple :options="options" :disabled="disabled" @change="onMultipleChange" />
+    <sue-cascader-panel />
+  </sue-flex>
 </template>

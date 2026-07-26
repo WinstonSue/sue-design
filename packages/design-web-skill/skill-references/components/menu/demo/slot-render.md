@@ -78,7 +78,7 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-menu
+  <sue-menu
     style="width: 320px"
     :default-open-keys="['sub1']"
     :default-selected-keys="['1']"
@@ -105,7 +105,7 @@ const items: MenuItemType[] = [
         <ClockCircleFilled />
       </span>
     </template>
-  </yc-menu>
+  </sue-menu>
 </template>
 
 <style scoped>

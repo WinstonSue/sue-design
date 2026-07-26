@@ -32,34 +32,34 @@ function random() {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-space size="large">
-      <yc-badge :count="count">
-        <yc-avatar shape="square" size="large" />
-      </yc-badge>
-      <yc-space-compact>
-        <yc-button @click="decline">
+  <sue-space vertical>
+    <sue-space size="large">
+      <sue-badge :count="count">
+        <sue-avatar shape="square" size="large" />
+      </sue-badge>
+      <sue-space-compact>
+        <sue-button @click="decline">
           <template #icon>
             <MinusOutlined />
           </template>
-        </yc-button>
-        <yc-button @click="increase">
+        </sue-button>
+        <sue-button @click="increase">
           <template #icon>
             <PlusOutlined />
           </template>
-        </yc-button>
-        <yc-button @click="random">
+        </sue-button>
+        <sue-button @click="random">
           <template #icon>
             <QuestionOutlined />
           </template>
-        </yc-button>
-      </yc-space-compact>
-    </yc-space>
-    <yc-space size="large">
-      <yc-badge :dot="show">
-        <yc-avatar shape="square" size="large" />
-      </yc-badge>
-      <yc-switch v-model:checked="show" />
-    </yc-space>
-  </yc-space>
+        </sue-button>
+      </sue-space-compact>
+    </sue-space>
+    <sue-space size="large">
+      <sue-badge :dot="show">
+        <sue-avatar shape="square" size="large" />
+      </sue-badge>
+      <sue-switch v-model:checked="show" />
+    </sue-space>
+  </sue-space>
 </template>

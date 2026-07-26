@@ -23,19 +23,19 @@ const placeholderStyle = {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-button type="primary" @click="showModal = true">
+  <sue-flex gap="middle">
+    <sue-button type="primary" @click="showModal = true">
       Show in Modal
-    </yc-button>
-    <yc-button type="primary" @click="showDrawer = true">
+    </sue-button>
+    <sue-button type="primary" @click="showDrawer = true">
       Show in Drawer
-    </yc-button>
-    <yc-button type="primary" @click="showDrawer2 = true">
+    </sue-button>
+    <sue-button type="primary" @click="showDrawer2 = true">
       Not Show in Drawer
-    </yc-button>
-  </yc-flex>
-  <yc-watermark content="Antdv Next">
-    <yc-modal
+    </sue-button>
+  </sue-flex>
+  <sue-watermark content="Antdv Next">
+    <sue-modal
       v-model:open="showModal"
       destroy-on-hidden
       title="Modal"
@@ -45,8 +45,8 @@ const placeholderStyle = {
       <div :style="placeholderStyle">
         A mock height
       </div>
-    </yc-modal>
-    <yc-drawer
+    </sue-modal>
+    <sue-drawer
       v-model:open="showDrawer"
       destroy-on-hidden
       title="Drawer"
@@ -55,10 +55,10 @@ const placeholderStyle = {
       <div :style="placeholderStyle">
         A mock height
       </div>
-    </yc-drawer>
-  </yc-watermark>
-  <yc-watermark content="Antdv Next" :inherit="false">
-    <yc-drawer
+    </sue-drawer>
+  </sue-watermark>
+  <sue-watermark content="Antdv Next" :inherit="false">
+    <sue-drawer
       v-model:open="showDrawer2"
       destroy-on-hidden
       title="Drawer"
@@ -67,6 +67,6 @@ const placeholderStyle = {
       <div :style="placeholderStyle">
         A mock height
       </div>
-    </yc-drawer>
-  </yc-watermark>
+    </sue-drawer>
+  </sue-watermark>
 </template>

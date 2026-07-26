@@ -105,15 +105,15 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form name="customized_form_controls" layout="inline" :model="model" @finish="handleFinish">
-    <yc-form-item name="price" label="Price" :rules="[{ validator: checkPrice }]">
+  <sue-form name="customized_form_controls" layout="inline" :model="model" @finish="handleFinish">
+    <sue-form-item name="price" label="Price" :rules="[{ validator: checkPrice }]">
       <PriceInput v-model:value="model.price" />
-    </yc-form-item>
-    <yc-form-item>
-      <yc-button type="primary" html-type="submit">
+    </sue-form-item>
+    <sue-form-item>
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

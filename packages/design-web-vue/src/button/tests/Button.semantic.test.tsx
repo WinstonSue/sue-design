@@ -19,11 +19,11 @@ describe('button.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-btn')
+    const rootElement = wrapper.find('.sue-btn')
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('margin: 10px')
 
-    const iconElement = wrapper.find('.yc-btn-icon')
+    const iconElement = wrapper.find('.sue-btn-icon')
     expect(iconElement.classes()).toContain('custom-icon')
     expect(iconElement.attributes('style')).toContain('font-size: 20px')
   })
@@ -57,12 +57,12 @@ describe('button.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-btn')
+    const rootElement = wrapper.find('.sue-btn')
     expect(rootElement.classes()).toContain('primary-button')
 
     await wrapper.setProps({ type: 'default' })
 
-    const updatedRootElement = wrapper.find('.yc-btn')
+    const updatedRootElement = wrapper.find('.sue-btn')
     expect(updatedRootElement.classes()).toContain('default-button')
   })
 
@@ -85,7 +85,7 @@ describe('button.Semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-btn').classes()).toContain('resolved-primary-solid')
+    expect(wrapper.find('.sue-btn').classes()).toContain('resolved-primary-solid')
   })
 
   it('should merge context and component classNames and styles', () => {
@@ -125,8 +125,8 @@ describe('button.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-btn')
-    const iconElement = wrapper.find('.yc-btn-icon')
+    const rootElement = wrapper.find('.sue-btn')
+    const iconElement = wrapper.find('.sue-btn-icon')
 
     expect(rootElement.classes()).toContain('context-root')
     expect(rootElement.classes()).toContain('component-root')

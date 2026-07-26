@@ -8,10 +8,10 @@ Auto wrap line.
 
 ```vue
 <template>
-  <yc-flex wrap="wrap" gap="small">
-    <yc-button v-for="item in new Array(24)" :key="item" type="primary">
+  <sue-flex wrap="wrap" gap="small">
+    <sue-button v-for="item in new Array(24)" :key="item" type="primary">
       Button
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

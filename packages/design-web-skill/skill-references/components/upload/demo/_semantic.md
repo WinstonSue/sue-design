@@ -31,18 +31,18 @@ const defaultFileList = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-upload
+      <sue-upload
         action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
         :default-file-list="defaultFileList"
         :classes="classes"
       >
-        <yc-button>
+        <sue-button>
           <template #icon>
             <UploadOutlined />
           </template>
           Upload
-        </yc-button>
-      </yc-upload>
+        </sue-button>
+      </sue-upload>
     </template>
   </SemanticPreview>
 </template>

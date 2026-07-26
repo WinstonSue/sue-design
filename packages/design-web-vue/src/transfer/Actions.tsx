@@ -72,7 +72,7 @@ const Action = defineComponent<ActionProps>(
     }
   },
   {
-    name: 'YcTransferAction',
+    name: 'SueTransferAction',
     inheritAttrs: false,
   },
 )
@@ -93,7 +93,7 @@ const Actions = defineComponent<
     }
   },
   {
-    name: 'YcTransferOperation',
+    name: 'SueTransferOperation',
     inheritAttrs: false,
   },
 )

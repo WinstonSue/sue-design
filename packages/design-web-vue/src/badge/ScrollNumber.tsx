@@ -82,7 +82,7 @@ export default defineComponent<
     }
   },
   {
-    name: 'YcScrollNumber',
+    name: 'SueScrollNumber',
     inheritAttrs: false,
   },
 )

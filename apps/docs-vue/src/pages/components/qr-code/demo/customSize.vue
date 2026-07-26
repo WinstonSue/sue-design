@@ -37,21 +37,21 @@ function decline() {
 </script>
 
 <template>
-  <yc-space-compact class="mb-16px">
-    <yc-button :disabled="size <= MIN_SIZE" @click="decline">
+  <sue-space-compact class="mb-16px">
+    <sue-button :disabled="size <= MIN_SIZE" @click="decline">
       <template #icon>
         <MinusOutlined />
       </template>
       Smaller
-    </yc-button>
-    <yc-button :disabled="size >= MAX_SIZE" @click="increase">
+    </sue-button>
+    <sue-button :disabled="size >= MAX_SIZE" @click="increase">
       <template #icon>
         <PlusOutlined />
       </template>
       Larger
-    </yc-button>
-  </yc-space-compact>
-  <yc-qrcode
+    </sue-button>
+  </sue-space-compact>
+  <sue-qrcode
     error-level="H"
     :size="size"
     :icon-size="size / 4"

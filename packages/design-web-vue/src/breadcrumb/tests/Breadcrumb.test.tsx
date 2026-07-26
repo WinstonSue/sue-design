@@ -18,8 +18,8 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-breadcrumb').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-breadcrumb-link').length).toBe(3)
+    expect(wrapper.find('.sue-breadcrumb').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-breadcrumb-link').length).toBe(3)
   })
 
   it('should render separator', () => {
@@ -31,8 +31,8 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-breadcrumb-separator').exists()).toBe(true)
-    expect(wrapper.find('.yc-breadcrumb-separator').text()).toBe('/')
+    expect(wrapper.find('.sue-breadcrumb-separator').exists()).toBe(true)
+    expect(wrapper.find('.sue-breadcrumb-separator').text()).toBe('/')
   })
 
   it('should render custom separator', () => {
@@ -45,7 +45,7 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-breadcrumb-separator').text()).toBe('>')
+    expect(wrapper.find('.sue-breadcrumb-separator').text()).toBe('>')
   })
 
   it('should render item with href as link', () => {
@@ -87,7 +87,7 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    await wrapper.find('.yc-breadcrumb-link').trigger('click')
+    await wrapper.find('.sue-breadcrumb-link').trigger('click')
     expect(onClick).toHaveBeenCalled()
   })
 
@@ -121,7 +121,7 @@ describe('breadcrumb', () => {
       },
     })
 
-    expect(wrapper.find('.yc-breadcrumb-overlay-link').exists()).toBe(true)
+    expect(wrapper.find('.sue-breadcrumb-overlay-link').exists()).toBe(true)
     expect(wrapper.find('.anticon-down').exists()).toBe(true)
   })
 
@@ -205,8 +205,8 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-breadcrumb').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-breadcrumb-link').length).toBe(3)
+    expect(wrapper.find('.sue-breadcrumb').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-breadcrumb-link').length).toBe(3)
   })
 
   it('should support data attributes', () => {

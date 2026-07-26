@@ -84,7 +84,7 @@ The properties of `config` are as follows:
 | showProgress | Show progress bar for auto-closing notification | boolean | - | - |
 | pauseOnHover | Keep the timer running or not on hover | boolean | true | - |
 | closeIcon | Custom close icon. Set to null or false to hide close button | VueNode | true | - |
-| prefixCls | - | string | `yc-notification` | - |
+| prefixCls | - | string | `sue-notification` | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | NotificationClassNamesType | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | NotificationStylesType | - | - |
 
@@ -114,7 +114,7 @@ notification.config({
 | duration | Time in seconds before Notification is closed. When set to `0` or `false`, it will never be closed automatically | number \| false | 4.5 | - |
 | showProgress | Show progress bar for auto-closing notification | boolean | - | - |
 | pauseOnHover | Keep the timer running or not on hover | boolean | true | - |
-| prefixCls | - | string | `yc-notification` | - |
+| prefixCls | - | string | `sue-notification` | - |
 | getContainer | Return the mount node for Notification | () =&gt; HTMLElement \| ShadowRoot | () =&gt; document.body | - |
 | placement | Position of Notification, can be one of `top` \| `topLeft` \| `topRight` \| `bottom` \| `bottomLeft` \| `bottomRight` | NotificationPlacement | `topRight` | - |
 | closeIcon | Custom close icon. Set to null or false to hide close button | VueNode | true | - |

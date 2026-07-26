@@ -254,7 +254,7 @@ const Carousel = defineComponent<
     }
   },
   {
-    name: 'YcCarousel',
+    name: 'SueCarousel',
     inheritAttrs: false,
   },
 )

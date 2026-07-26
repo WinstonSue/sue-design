@@ -29,5 +29,5 @@ const items: TabsProps['items'] = [
 </script>
 
 <template>
-  <yc-tabs :items="items" />
+  <sue-tabs :items="items" />
 </template>

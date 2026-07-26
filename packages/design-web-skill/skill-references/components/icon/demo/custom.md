@@ -12,7 +12,7 @@ import { Icon,  HomeOutlined  } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space>
+  <sue-space>
     <Icon>
       <template #component>
         <svg width="1em" height="1em" fill="currentColor" viewBox="0 0 1024 1024">
@@ -64,6 +64,6 @@ import { Icon,  HomeOutlined  } from '@sue/design-web-vue'
     </Icon>
     <Icon :component="HomeOutlined" />
     <HomeOutlined />
-  </yc-space>
+  </sue-space>
 </template>
 ```

@@ -13,5 +13,5 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-time-picker change-on-scroll :need-confirm="false" @change="onChange" />
+  <sue-time-picker change-on-scroll :need-confirm="false" @change="onChange" />
 </template>

@@ -14,7 +14,7 @@ const spring = ref('spring')
 </script>
 
 <template>
-  <yc-segmented
+  <sue-segmented
     :options="[
       {
         value: 'user1',
@@ -33,27 +33,27 @@ const spring = ref('spring')
     <template #labelRender="{ value }">
       <template v-if="value === 'user1'">
         <div style="padding: 4px">
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
           <div>User 1</div>
         </div>
       </template>
       <template v-else-if="value === 'user2'">
         <div style="padding: 4px">
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
           <div>User 2</div>
         </div>
       </template>
       <template v-else-if="value === 'user3'">
         <div style="padding: 4px">
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
           <div>User 3</div>
         </div>
       </template>
     </template>
-  </yc-segmented>
+  </sue-segmented>
   <br>
   <br>
-  <yc-segmented
+  <sue-segmented
     v-model:value="spring"
     :options="[
       {
@@ -96,6 +96,6 @@ const spring = ref('spring')
         </div>
       </template>
     </template>
-  </yc-segmented>
+  </sue-segmented>
 </template>
 ```

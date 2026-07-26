@@ -7,52 +7,52 @@ Col provides `flex` to support filling the rest space.
 </docs>
 
 <template>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Percentage columns
-  </yc-divider>
-  <yc-row>
-    <yc-col :flex="2" class="flex-col">
+  </sue-divider>
+  <sue-row>
+    <sue-col :flex="2" class="flex-col">
       2 / 5
-    </yc-col>
-    <yc-col :flex="3" class="flex-col">
+    </sue-col>
+    <sue-col :flex="3" class="flex-col">
       3 / 5
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Fill rest
-  </yc-divider>
-  <yc-row>
-    <yc-col flex="100px" class="flex-col">
+  </sue-divider>
+  <sue-row>
+    <sue-col flex="100px" class="flex-col">
       100px
-    </yc-col>
-    <yc-col flex="auto" class="flex-col">
+    </sue-col>
+    <sue-col flex="auto" class="flex-col">
       Fill Rest
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Raw flex style
-  </yc-divider>
-  <yc-row>
-    <yc-col flex="1 1 200px" class="flex-col">
+  </sue-divider>
+  <sue-row>
+    <sue-col flex="1 1 200px" class="flex-col">
       1 1 200px
-    </yc-col>
-    <yc-col flex="0 1 300px" class="flex-col">
+    </sue-col>
+    <sue-col flex="0 1 300px" class="flex-col">
       0 1 300px
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-row :wrap="false">
-    <yc-col flex="none" class="flex-col">
+  <sue-row :wrap="false">
+    <sue-col flex="none" class="flex-col">
       <div class="flex-none">
         none
       </div>
-    </yc-col>
-    <yc-col flex="auto" class="flex-col">
+    </sue-col>
+    <sue-col flex="auto" class="flex-col">
       auto with no-wrap
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style scoped>

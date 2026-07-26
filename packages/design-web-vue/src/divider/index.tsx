@@ -177,7 +177,7 @@ const Divider = defineComponent<DividerProps>(
     }
   },
   {
-    name: 'YcDivider',
+    name: 'SueDivider',
     inheritAttrs: false,
   },
 )

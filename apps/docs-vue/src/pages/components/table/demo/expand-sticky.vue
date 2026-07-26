@@ -71,7 +71,7 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     bordered
     :columns="columns"
     :data-source="dataSource"
@@ -85,5 +85,5 @@ const dataSource: DataType[] = [
         <a>Delete</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

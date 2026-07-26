@@ -53,7 +53,7 @@ const patternId = computed(() => `bezier-pattern-${Math.random().toString(36).sl
 </script>
 
 <template>
-  <yc-flex v-if="controls" vertical gap="small">
+  <sue-flex v-if="controls" vertical gap="small">
     <svg :width="width" :height="height" :viewBox="`0 0 ${width} ${height}`">
       <title>Cubic Bezier Visualizer</title>
 
@@ -125,10 +125,10 @@ const patternId = computed(() => `bezier-pattern-${Math.random().toString(36).sl
       />
     </svg>
 
-    <yc-flex align="center">
-      <yc-editable-text>{{ value }}</yc-editable-text>
-      <yc-tooltip :title="t('components.bezierVisualizer.open')">
-        <yc-button
+    <sue-flex align="center">
+      <sue-editable-text>{{ value }}</sue-editable-text>
+      <sue-tooltip :title="t('components.bezierVisualizer.open')">
+        <sue-button
           type="link"
           :href="cubicBezierUrl"
           target="_blank"
@@ -136,8 +136,8 @@ const patternId = computed(() => `bezier-pattern-${Math.random().toString(36).sl
           <template #icon>
             <LinkOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-    </yc-flex>
-  </yc-flex>
+        </sue-button>
+      </sue-tooltip>
+    </sue-flex>
+  </sue-flex>
 </template>

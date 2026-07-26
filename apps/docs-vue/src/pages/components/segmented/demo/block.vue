@@ -14,5 +14,5 @@ const value = ref(data[0])
 </script>
 
 <template>
-  <yc-segmented v-model:value="value" block :options="data" />
+  <sue-segmented v-model:value="value" block :options="data" />
 </template>

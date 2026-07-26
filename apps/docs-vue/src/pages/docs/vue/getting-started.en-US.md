@@ -30,7 +30,7 @@ const value = ref
 </script>
 
 <template>
-  <yc-date-picker v-model:value="value" need-confirm />
+  <sue-date-picker v-model:value="value" need-confirm />
 </template>
 ```
 

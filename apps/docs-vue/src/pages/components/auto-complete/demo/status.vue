@@ -30,18 +30,18 @@ function handleAnotherSearch(text: string) {
 </script>
 
 <template>
-  <yc-space direction="vertical" style="width: 100%">
-    <yc-auto-complete
+  <sue-space direction="vertical" style="width: 100%">
+    <sue-auto-complete
       :options="options"
       :show-search="{ onSearch: handleSearch }"
       status="error"
       style="width: 200px"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       :options="anotherOptions"
       :show-search="{ onSearch: handleAnotherSearch }"
       status="warning"
       style="width: 200px"
     />
-  </yc-space>
+  </sue-space>
 </template>

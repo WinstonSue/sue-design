@@ -37,7 +37,7 @@ const MenuItemGroup = defineComponent<
     }
   },
   {
-    name: 'YcMenuItemGroup',
+    name: 'SueMenuItemGroup',
     inheritAttrs: false,
   },
 )

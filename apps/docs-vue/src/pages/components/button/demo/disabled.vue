@@ -7,84 +7,84 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
 </docs>
 
 <template>
-  <yc-flex gap="small" align="flex-start" vertical>
-    <yc-flex gap="small">
-      <yc-button type="primary">
+  <sue-flex gap="small" align="flex-start" vertical>
+    <sue-flex gap="small">
+      <sue-button type="primary">
         Primary
-      </yc-button>
-      <yc-button type="primary" disabled>
+      </sue-button>
+      <sue-button type="primary" disabled>
         Primary(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button>Default</yc-button>
-      <yc-button disabled>
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button>Default</sue-button>
+      <sue-button disabled>
         Default(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button type="dashed">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button type="dashed">
         Dashed
-      </yc-button>
-      <yc-button type="dashed" disabled>
+      </sue-button>
+      <sue-button type="dashed" disabled>
         Dashed(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button type="text">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button type="text">
         Text
-      </yc-button>
-      <yc-button type="text" disabled>
+      </sue-button>
+      <sue-button type="text" disabled>
         Text(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button type="link">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button type="link">
         Link
-      </yc-button>
-      <yc-button type="link" disabled>
+      </sue-button>
+      <sue-button type="link" disabled>
         Link(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button type="primary" href="https://antdv-next.com/index-cn">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button type="primary" href="https://antdv-next.com/index-cn">
         Href Primary
-      </yc-button>
-      <yc-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      </sue-button>
+      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
         Href Primary(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button danger>
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button danger>
         Danger Default
-      </yc-button>
-      <yc-button danger disabled>
+      </sue-button>
+      <sue-button danger disabled>
         Danger Default(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button danger type="text">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button danger type="text">
         Danger Text
-      </yc-button>
-      <yc-button danger type="text" disabled>
+      </sue-button>
+      <sue-button danger type="text" disabled>
         Danger Text(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small">
-      <yc-button type="link" danger>
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small">
+      <sue-button type="link" danger>
         Danger Link
-      </yc-button>
-      <yc-button type="link" danger disabled>
+      </sue-button>
+      <sue-button type="link" danger disabled>
         Danger Link(disabled)
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small" class="site-button-ghost-wrapper">
-      <yc-button ghost>
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small" class="site-button-ghost-wrapper">
+      <sue-button ghost>
         Ghost
-      </yc-button>
-      <yc-button ghost disabled>
+      </sue-button>
+      <sue-button ghost disabled>
         Ghost(disabled)
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

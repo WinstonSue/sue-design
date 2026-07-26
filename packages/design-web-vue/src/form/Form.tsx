@@ -682,7 +682,7 @@ const InternalForm = defineComponent<
     }
   },
   {
-    name: 'YcForm',
+    name: 'SueForm',
     inheritAttrs: false,
   },
 )

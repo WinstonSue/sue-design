@@ -8,10 +8,10 @@ Configure size via `size` property.
 
 ```vue
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions size="large" placeholder="large size" />
-    <yc-mentions placeholder="medium size" />
-    <yc-mentions size="small" placeholder="small size" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-mentions size="large" placeholder="large size" />
+    <sue-mentions placeholder="medium size" />
+    <sue-mentions size="small" placeholder="small size" />
+  </sue-flex>
 </template>
 ```

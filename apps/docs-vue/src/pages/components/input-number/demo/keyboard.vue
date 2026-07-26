@@ -14,10 +14,10 @@ const value = ref(3)
 </script>
 
 <template>
-  <yc-space>
-    <yc-input-number v-model:value="value" :min="1" :max="10" :keyboard="keyboard" />
-    <yc-checkbox v-model:checked="keyboard">
+  <sue-space>
+    <sue-input-number v-model:value="value" :min="1" :max="10" :keyboard="keyboard" />
+    <sue-checkbox v-model:checked="keyboard">
       Toggle keyboard
-    </yc-checkbox>
-  </yc-space>
+    </sue-checkbox>
+  </sue-space>
 </template>

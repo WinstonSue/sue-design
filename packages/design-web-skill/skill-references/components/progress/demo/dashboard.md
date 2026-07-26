@@ -18,10 +18,10 @@ const gapDegree = ref<number>(50)
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
+  <sue-flex vertical gap="large">
     <div>
       gapDegree:
-      <yc-segmented
+      <sue-segmented
         v-model:value="gapDegree"
         :options="[
           { label: 50, value: 50 },
@@ -31,7 +31,7 @@ const gapDegree = ref<number>(50)
     </div>
     <div>
       gapPlacement:
-      <yc-segmented
+      <sue-segmented
         v-model:value="gapPlacement"
         :options="[
           { label: 'start', value: 'start' },
@@ -41,7 +41,7 @@ const gapDegree = ref<number>(50)
         ]"
       />
     </div>
-    <yc-progress type="dashboard" :gap-degree="gapDegree" :percent="30" :gap-placement="gapPlacement" />
-  </yc-flex>
+    <sue-progress type="dashboard" :gap-degree="gapDegree" :percent="30" :gap-placement="gapPlacement" />
+  </sue-flex>
 </template>
 ```

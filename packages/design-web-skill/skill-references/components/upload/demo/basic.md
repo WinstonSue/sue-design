@@ -28,7 +28,7 @@ const onChange: UploadEmits['change'] = (info) => {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     v-model:file-list="fileList"
     name="file"
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
@@ -37,12 +37,12 @@ const onChange: UploadEmits['change'] = (info) => {
     }"
     @change="onChange"
   >
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Click to Upload
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

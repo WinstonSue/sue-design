@@ -20,83 +20,83 @@ function handleClose(tagName: string) {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-flex gap="small" wrap>
-      <yc-tag disabled>
+  <sue-flex vertical gap="middle">
+    <sue-flex gap="small" wrap>
+      <sue-tag disabled>
         Basic Tag
-      </yc-tag>
-      <yc-tag disabled>
+      </sue-tag>
+      <sue-tag disabled>
         <a href="https://ant.design">Link Tag</a>
-      </yc-tag>
-      <yc-tag disabled href="https://ant.design">
+      </sue-tag>
+      <sue-tag disabled href="https://ant.design">
         Href Tag
-      </yc-tag>
-      <yc-tag disabled color="success">
+      </sue-tag>
+      <sue-tag disabled color="success">
         Icon Tag
         <template #icon>
           <CheckCircleOutlined />
         </template>
-      </yc-tag>
-    </yc-flex>
-  </yc-flex>
+      </sue-tag>
+    </sue-flex>
+  </sue-flex>
 
-  <yc-flex gap="small" wrap>
-    <yc-tag disabled color="red">
+  <sue-flex gap="small" wrap>
+    <sue-tag disabled color="red">
       Preset Color Red
-    </yc-tag>
-    <yc-tag disabled color="#f50">
+    </sue-tag>
+    <sue-tag disabled color="#f50">
       Custom Color #f50 Outlined
-    </yc-tag>
-    <yc-tag disabled color="#f50" variant="solid">
+    </sue-tag>
+    <sue-tag disabled color="#f50" variant="solid">
       Custom Color #f50 Filled
-    </yc-tag>
-    <yc-tag disabled color="#f50" variant="filled">
+    </sue-tag>
+    <sue-tag disabled color="#f50" variant="filled">
       Custom Color #f50 Borderless
-    </yc-tag>
-    <yc-tag disabled color="success">
+    </sue-tag>
+    <sue-tag disabled color="success">
       Preset Status Success
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 
-  <yc-flex gap="small" wrap>
+  <sue-flex gap="small" wrap>
     <template v-for="tag in ['Books', 'Movies', 'Music']" :key="tag">
-      <yc-checkable-tag :checked="selectedTags.includes(tag)" disabled :value="selectedTags.includes(tag)">
+      <sue-checkable-tag :checked="selectedTags.includes(tag)" disabled :value="selectedTags.includes(tag)">
         {{ tag }}
-      </yc-checkable-tag>
+      </sue-checkable-tag>
     </template>
-  </yc-flex>
+  </sue-flex>
 
-  <yc-flex gap="small" wrap>
-    <yc-tag disabled closable @close="() => handleClose('Closable')">
+  <sue-flex gap="small" wrap>
+    <sue-tag disabled closable @close="() => handleClose('Closable')">
       Closable Tag
-    </yc-tag>
-    <yc-tag disabled closable color="success" @close="() => handleClose('Closable Success')">
+    </sue-tag>
+    <sue-tag disabled closable color="success" @close="() => handleClose('Closable Success')">
       Closable with Icon
       <template #icon>
         <CheckCircleOutlined />
       </template>
-    </yc-tag>
-    <yc-tag disabled closable>
+    </sue-tag>
+    <sue-tag disabled closable>
       Closable with Custom Icon
       <template #closeIcon>
         <CloseCircleOutlined />
       </template>
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 
-  <yc-flex gap="small" wrap>
-    <yc-tag disabled variant="filled">
+  <sue-flex gap="small" wrap>
+    <sue-tag disabled variant="filled">
       Borderless Basic
-    </yc-tag>
-    <yc-tag disabled variant="filled" color="success">
+    </sue-tag>
+    <sue-tag disabled variant="filled" color="success">
       Borderless with Icon
       <template #icon>
         <CheckCircleOutlined />
       </template>
-    </yc-tag>
-    <yc-tag disabled variant="filled" closable @close="() => handleClose('Borderless Closable')">
+    </sue-tag>
+    <sue-tag disabled variant="filled" closable @close="() => handleClose('Borderless Closable')">
       Borderless Closable
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 </template>
 ```

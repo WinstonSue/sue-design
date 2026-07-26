@@ -14,18 +14,18 @@ const loading = ref(false)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-spin :spinning="loading" :delay="500">
-      <yc-alert
+  <sue-flex gap="middle" vertical>
+    <sue-spin :spinning="loading" :delay="500">
+      <sue-alert
         message="Alert message title"
         description="Further details about the context of this alert."
         type="info"
       />
-    </yc-spin>
-    <yc-flex align="center" gap="small">
+    </sue-spin>
+    <sue-flex align="center" gap="small">
       <span>Loading state:</span>
-      <yc-switch v-model:checked="loading" />
-    </yc-flex>
-  </yc-flex>
+      <sue-switch v-model:checked="loading" />
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

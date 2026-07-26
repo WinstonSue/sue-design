@@ -7,8 +7,8 @@ import { RouterProvider, createBrowserRouter } from 'react-router-dom'
 import { routes } from './routes'
 import './styles.css'
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-react/dist/yc.css'
-import '../../docs-vue/src/assets/styles/markdown/index.css'
+import '@sue/design-web-react/dist/sue.css'
+import './styles/markdown.css'
 
 const router = createBrowserRouter(routes)
 

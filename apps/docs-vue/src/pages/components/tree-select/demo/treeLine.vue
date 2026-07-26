@@ -55,28 +55,28 @@ const showIcon = ref(false)
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-switch
+  <sue-space direction="vertical">
+    <sue-switch
       v-model:checked="showIcon"
       checked-children="showIcon"
       un-checked-children="showIcon"
     />
-    <yc-switch
+    <sue-switch
       v-model:checked="treeLine"
       checked-children="treeLine"
       un-checked-children="treeLine"
     />
-    <yc-switch
+    <sue-switch
       v-model:checked="showLeafIcon"
       :disabled="!treeLine"
       checked-children="showLeafIcon"
       un-checked-children="showLeafIcon"
     />
-    <yc-tree-select
+    <sue-tree-select
       :tree-line="treeLine ? { showLeafIcon } : false"
       style="width: 300px"
       :tree-data="treeData"
       :tree-icon="showIcon"
     />
-  </yc-space>
+  </sue-space>
 </template>

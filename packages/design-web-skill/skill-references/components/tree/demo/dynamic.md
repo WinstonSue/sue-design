@@ -58,6 +58,6 @@ const loadData: TreeProps['loadData'] = ({ key, children }) =>
 </script>
 
 <template>
-  <yc-tree :load-data="loadData" :tree-data="treeData" />
+  <sue-tree :load-data="loadData" :tree-data="treeData" />
 </template>
 ```

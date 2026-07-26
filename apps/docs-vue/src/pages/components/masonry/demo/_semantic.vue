@@ -23,7 +23,7 @@ const heights = [75, 50, 70, 60, 85, 75, 50].map((height, index) => ({
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-masonry
+      <sue-masonry
         :columns="3"
         :gutter="16"
         :items="heights"
@@ -31,11 +31,11 @@ const heights = [75, 50, 70, 60, 85, 75, 50].map((height, index) => ({
         :classes="classes"
       >
         <template #itemRender="{ data, index }">
-          <yc-card size="small" :style="{ height: data }">
+          <sue-card size="small" :style="{ height: data }">
             {{ index + 1 }}
-          </yc-card>
+          </sue-card>
         </template>
-      </yc-masonry>
+      </sue-masonry>
     </template>
   </SemanticPreview>
 </template>

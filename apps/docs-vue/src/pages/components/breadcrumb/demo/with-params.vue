@@ -12,5 +12,5 @@ const params = { id: 1 }
 </script>
 
 <template>
-  <yc-breadcrumb :items="items" :params="params" />
+  <sue-breadcrumb :items="items" :params="params" />
 </template>

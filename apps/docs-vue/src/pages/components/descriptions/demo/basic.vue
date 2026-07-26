@@ -37,5 +37,5 @@ const items = [
 </script>
 
 <template>
-  <yc-descriptions title="User Info" :items="items" />
+  <sue-descriptions title="User Info" :items="items" />
 </template>

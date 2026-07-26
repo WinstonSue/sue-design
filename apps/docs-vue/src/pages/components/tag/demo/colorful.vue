@@ -26,27 +26,27 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 
 <template>
   <div v-for="variant in variants" :key="variant">
-    <yc-divider title-placement="start">
+    <sue-divider title-placement="start">
       Presets {{ variant }}
-    </yc-divider>
-    <yc-flex gap="small" align="center" wrap>
+    </sue-divider>
+    <sue-flex gap="small" align="center" wrap>
       <template v-for="color in presets" :key="color">
-        <yc-tag :variant="variant" :color="color">
+        <sue-tag :variant="variant" :color="color">
           {{ color }}
-        </yc-tag>
+        </sue-tag>
       </template>
-    </yc-flex>
+    </sue-flex>
   </div>
   <div v-for="variant in variants" :key="variant">
-    <yc-divider title-placement="start">
+    <sue-divider title-placement="start">
       Custom {{ variant }}
-    </yc-divider>
-    <yc-flex gap="small" align="center" wrap>
+    </sue-divider>
+    <sue-flex gap="small" align="center" wrap>
       <template v-for="color in customs" :key="color">
-        <yc-tag :variant="variant" :color="color">
+        <sue-tag :variant="variant" :color="color">
           {{ color }}
-        </yc-tag>
+        </sue-tag>
       </template>
-    </yc-flex>
+    </sue-flex>
   </div>
 </template>

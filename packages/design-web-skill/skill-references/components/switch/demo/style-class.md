@@ -33,16 +33,16 @@ function stylesFn(info: any) {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-switch
+  <sue-flex vertical gap="middle">
+    <sue-switch
       size="small"
       checked-children="on"
       un-checked-children="off"
       :classes="classes"
       :styles="stylesObject"
     />
-    <yc-switch :classes="classes" size="medium" :styles="stylesFn" />
-  </yc-flex>
+    <sue-switch :classes="classes" size="medium" :styles="stylesFn" />
+  </sue-flex>
 </template>
 
 <style scoped>

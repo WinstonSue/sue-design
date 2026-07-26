@@ -26,11 +26,11 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <yc-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
-      <yc-button type="primary">
+    <sue-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
+      <sue-button type="primary">
         Scroll The Window
-      </yc-button>
-    </yc-tooltip>
+      </sue-button>
+    </sue-tooltip>
   </div>
 </template>
 ```

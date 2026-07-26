@@ -34,11 +34,11 @@ const containerStyle = computed<CSSProperties>(() => ({
   <div :style="containerStyle">
     Render in this
     <div style="margin-top: 16px">
-      <yc-button type="primary" @click="open = true">
+      <sue-button type="primary" @click="open = true">
         Open
-      </yc-button>
+      </sue-button>
     </div>
-    <yc-drawer
+    <sue-drawer
       v-model:open="open"
       title="Basic Drawer"
       placement="right"
@@ -47,7 +47,7 @@ const containerStyle = computed<CSSProperties>(() => ({
       @close="open = false"
     >
       <p>Some contents...</p>
-    </yc-drawer>
+    </sue-drawer>
   </div>
 </template>
 ```

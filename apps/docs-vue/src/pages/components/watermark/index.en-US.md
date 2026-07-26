@@ -74,14 +74,14 @@ When using an image watermark and the image loads abnormally, you can add `conte
 
 ```vue
 <template>
-  <yc-watermark
+  <sue-watermark
     :height="30"
     :width="130"
     content="Antdv Next"
     image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
   >
     <div style="height: 500px" />
-  </yc-watermark>
+  </sue-watermark>
 </template>
 ```
 
@@ -91,6 +91,6 @@ Users can hide the watermark by setting the container height to 0 through the de
 
 ```vue
 <template>
-  <yc-watermark :style="{ overflow: 'visible' }" />
+  <sue-watermark :style="{ overflow: 'visible' }" />
 </template>
 ```

@@ -45,34 +45,34 @@ function openNotification(placement: NotificationPlacement) {
 
 <template>
   <ContextHolder />
-  <yc-space>
-    <yc-button type="primary" @click="openNotification('topLeft')">
+  <sue-space>
+    <sue-button type="primary" @click="openNotification('topLeft')">
       <template #icon>
         <RadiusUpleftOutlined />
       </template>
       topLeft
-    </yc-button>
-    <yc-button type="primary" @click="openNotification('topRight')">
+    </sue-button>
+    <sue-button type="primary" @click="openNotification('topRight')">
       <template #icon>
         <RadiusUprightOutlined />
       </template>
       topRight
-    </yc-button>
-  </yc-space>
-  <yc-divider />
-  <yc-space>
-    <yc-button type="primary" @click="openNotification('bottomLeft')">
+    </sue-button>
+  </sue-space>
+  <sue-divider />
+  <sue-space>
+    <sue-button type="primary" @click="openNotification('bottomLeft')">
       <template #icon>
         <RadiusBottomleftOutlined />
       </template>
       bottomLeft
-    </yc-button>
-    <yc-button type="primary" @click="openNotification('bottomRight')">
+    </sue-button>
+    <sue-button type="primary" @click="openNotification('bottomRight')">
       <template #icon>
         <RadiusBottomrightOutlined />
       </template>
       bottomRight
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

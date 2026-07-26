@@ -124,5 +124,5 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource" bordered />
+  <sue-table :columns="columns" :data-source="dataSource" bordered />
 </template>

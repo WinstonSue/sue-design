@@ -8,8 +8,8 @@ Show week number in fullscreen calendar by setting `showWeek` prop to `true`.
 
 ```vue
 <template>
-  <yc-calendar fullscreen show-week />
+  <sue-calendar fullscreen show-week />
   <br>
-  <yc-calendar :fullscreen="false" show-week />
+  <sue-calendar :fullscreen="false" show-week />
 </template>
 ```

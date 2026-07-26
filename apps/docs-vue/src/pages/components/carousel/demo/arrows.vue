@@ -7,7 +7,7 @@ Show the arrows for switching.
 </docs>
 
 <template>
-  <yc-carousel arrows :infinite="false">
+  <sue-carousel arrows :infinite="false">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -28,9 +28,9 @@ Show the arrows for switching.
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
   <br>
-  <yc-carousel arrows dot-placement="start" :infinite="false">
+  <sue-carousel arrows dot-placement="start" :infinite="false">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -51,5 +51,5 @@ Show the arrows for switching.
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>

@@ -24,10 +24,10 @@ function showLoading() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showLoading">
+  <sue-button type="primary" @click="showLoading">
     Open Drawer
-  </yc-button>
-  <yc-drawer
+  </sue-button>
+  <sue-drawer
     v-model:open="open"
     closable
     destroy-on-hidden
@@ -39,11 +39,11 @@ function showLoading() {
         Loading Drawer
       </p>
     </template>
-    <yc-button type="primary" style="margin-bottom: 16px" @click="showLoading">
+    <sue-button type="primary" style="margin-bottom: 16px" @click="showLoading">
       Reload
-    </yc-button>
+    </sue-button>
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>

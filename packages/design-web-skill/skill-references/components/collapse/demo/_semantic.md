@@ -34,12 +34,12 @@ const items = computed(() => [
 <template>
   <SemanticPreview
     component-name="Collapse"
-    items-yc-p-i="items"
+    items-sue-p-i="items"
     :semantics="semantics"
   >
     <template #default="{ classes }">
       <div :style="{ position: 'absolute', inset: 0, margin: `${token.marginXL}px` }">
-        <yc-collapse
+        <sue-collapse
           :items="items"
           :default-active-key="['1']"
           :classes="classes"

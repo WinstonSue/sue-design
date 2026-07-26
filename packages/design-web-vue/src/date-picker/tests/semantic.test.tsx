@@ -43,30 +43,30 @@ describe('date-picker.Semantic', () => {
     })
     await nextTick()
 
-    const root = wrapper.find('.yc-picker')
+    const root = wrapper.find('.sue-picker')
     expect(root.classes()).toContain('dp-root')
     expect((root.element as HTMLElement).style.backgroundColor).toBe('rgb(255, 0, 0)')
 
-    const prefix = wrapper.find('.yc-picker-prefix')
+    const prefix = wrapper.find('.sue-picker-prefix')
     expect(prefix.classes()).toContain('dp-prefix')
     expect((prefix.element as HTMLElement).style.color).toBe('rgb(0, 128, 0)')
 
-    const input = wrapper.find('.yc-picker-input input')
+    const input = wrapper.find('.sue-picker-input input')
     expect(input.classes()).toContain('dp-input')
     expect((input.element as HTMLInputElement).style.color).toBe('rgb(0, 0, 255)')
 
-    const suffix = wrapper.find('.yc-picker-suffix')
+    const suffix = wrapper.find('.sue-picker-suffix')
     expect(suffix.classes()).toContain('dp-suffix')
     expect((suffix.element as HTMLElement).style.fontSize).toBe('20px')
 
-    const popup = document.querySelector('.yc-picker-dropdown') as HTMLElement | null
+    const popup = document.querySelector('.sue-picker-dropdown') as HTMLElement | null
     expect(popup).toBeTruthy()
     expect(popup?.classList.contains('dp-popup-root')).toBe(true)
     expect((popup as HTMLElement).style.backgroundColor).toBe('rgb(200, 200, 200)')
-    expect(document.querySelector('.yc-picker-header')?.classList.contains('dp-popup-header')).toBe(true)
-    expect(document.querySelector('.yc-picker-body')?.classList.contains('dp-popup-body')).toBe(true)
-    expect(document.querySelector('.yc-picker-content')?.classList.contains('dp-popup-content')).toBe(true)
-    expect(document.querySelector('.yc-picker-cell')?.classList.contains('dp-popup-item')).toBe(true)
+    expect(document.querySelector('.sue-picker-header')?.classList.contains('dp-popup-header')).toBe(true)
+    expect(document.querySelector('.sue-picker-body')?.classList.contains('dp-popup-body')).toBe(true)
+    expect(document.querySelector('.sue-picker-content')?.classList.contains('dp-popup-content')).toBe(true)
+    expect(document.querySelector('.sue-picker-cell')?.classList.contains('dp-popup-item')).toBe(true)
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -95,11 +95,11 @@ describe('date-picker.Semantic', () => {
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-picker')
+    const root = wrapper.find('.sue-picker')
     expect(root.classes()).toContain('dp-enabled-root')
     expect((root.element as HTMLElement).style.fontSize).toBe('18px')
 
-    const suffix = wrapper.find('.yc-picker-suffix')
+    const suffix = wrapper.find('.sue-picker-suffix')
     expect(suffix.classes()).toContain('dp-size-large')
   })
 
@@ -122,14 +122,14 @@ describe('date-picker.Semantic', () => {
     })
     await nextTick()
 
-    expect(wrapper.find('.yc-picker-range').classes()).toContain('range-root')
-    expect((wrapper.find('.yc-picker-range').element as HTMLElement).style.borderWidth).toBe('2px')
-    expect(wrapper.findAll('.yc-picker-input input')[0]?.classes()).toContain('range-input')
-    expect((wrapper.findAll('.yc-picker-input input')[0]?.element as HTMLInputElement).style.color).toBe('rgb(128, 0, 128)')
+    expect(wrapper.find('.sue-picker-range').classes()).toContain('range-root')
+    expect((wrapper.find('.sue-picker-range').element as HTMLElement).style.borderWidth).toBe('2px')
+    expect(wrapper.findAll('.sue-picker-input input')[0]?.classes()).toContain('range-input')
+    expect((wrapper.findAll('.sue-picker-input input')[0]?.element as HTMLInputElement).style.color).toBe('rgb(128, 0, 128)')
 
-    const popup = document.querySelector('.yc-picker-dropdown') as HTMLElement | null
+    const popup = document.querySelector('.sue-picker-dropdown') as HTMLElement | null
     expect(popup?.classList.contains('range-popup-root')).toBe(true)
-    expect(document.querySelector('.yc-picker-content')?.classList.contains('range-popup-content')).toBe(true)
+    expect(document.querySelector('.sue-picker-content')?.classList.contains('range-popup-content')).toBe(true)
 
     await wrapper.setProps({ open: false })
     await nextTick()

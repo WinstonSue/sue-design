@@ -2,6 +2,7 @@ import type { CSSObject } from '@sue/cssinjs'
 import type { CSSUtil, FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { Keyframes, unit } from '@sue/cssinjs'
+import { defaultPrefixCls } from '../../config-provider/context'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 
 export interface ComponentToken {
@@ -37,7 +38,7 @@ export interface ComponentToken {
   paragraphLiHeight: number
 }
 
-const skeletonClsLoading = new Keyframes(`yc-skeleton-loading`, {
+const skeletonClsLoading = new Keyframes(`${defaultPrefixCls}-skeleton-loading`, {
   '0%': {
     backgroundPosition: '100% 50%',
   },

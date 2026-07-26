@@ -164,7 +164,7 @@ const CheckableTagGroup = defineComponent<
     )
   }
 }, {
-  name: 'YcCheckableTagGroup',
+  name: 'SueCheckableTagGroup',
   inheritAttrs: false,
 })
 

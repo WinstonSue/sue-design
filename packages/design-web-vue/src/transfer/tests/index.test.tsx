@@ -103,7 +103,7 @@ async function setInputValue(input: HTMLInputElement, value: string) {
 }
 
 function getTransferItemByTitle(wrapper: ReturnType<typeof mount>, title: string) {
-  return wrapper.element.querySelector(`.yc-transfer-list-content-item[title="${title}"]`) as HTMLElement | null
+  return wrapper.element.querySelector(`.sue-transfer-list-content-item[title="${title}"]`) as HTMLElement | null
 }
 
 function clickElement(element: Element | null | undefined, eventInit: MouseEventInit = {}) {
@@ -146,7 +146,7 @@ describe('transfer', () => {
       },
     })
 
-    clickElement(wrapper.element.querySelector('.yc-transfer-actions button'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-actions button'))
 
     expect(handleChange).toHaveBeenCalledWith(['a', 'b'], 'right', ['a'])
   })
@@ -162,7 +162,7 @@ describe('transfer', () => {
       },
     })
 
-    const actionButtons = wrapper.element.querySelectorAll('.yc-transfer-actions button')
+    const actionButtons = wrapper.element.querySelectorAll('.sue-transfer-actions button')
     clickElement(actionButtons[1])
 
     expect(handleChange).toHaveBeenCalledWith([], 'left', ['a'])
@@ -177,7 +177,7 @@ describe('transfer', () => {
       },
     })
 
-    clickElement(wrapper.element.querySelector('.yc-transfer-actions button'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-actions button'))
 
     expect(handleChange).toHaveBeenCalledWith(['b'], 'right', ['b'])
   })
@@ -368,7 +368,7 @@ describe('transfer', () => {
       },
     })
 
-    const headers = wrapper.element.querySelectorAll('.yc-transfer-list-header')
+    const headers = wrapper.element.querySelectorAll('.sue-transfer-list-header')
     const input = headers[1]?.querySelector('input[type="checkbox"]') as HTMLInputElement | null
     if (input) {
       input.checked = true
@@ -387,7 +387,7 @@ describe('transfer', () => {
       },
     })
 
-    const headers = wrapper.element.querySelectorAll('.yc-transfer-list-header')
+    const headers = wrapper.element.querySelectorAll('.sue-transfer-list-header')
     const input = headers[0]?.querySelector('input[type="checkbox"]') as HTMLInputElement | null
     if (input) {
       input.checked = false
@@ -410,12 +410,12 @@ describe('transfer', () => {
       },
     })
 
-    const sections = wrapper.element.querySelectorAll('.yc-transfer-section')
+    const sections = wrapper.element.querySelectorAll('.sue-transfer-section')
     const input = sections[0]?.querySelector('input[type="text"]') as HTMLInputElement
     await setInputValue(input, 'a')
 
     expect(
-      sections[0]?.querySelectorAll('.yc-transfer-list-content input[type="checkbox"]'),
+      sections[0]?.querySelectorAll('.sue-transfer-list-content input[type="checkbox"]'),
     ).toHaveLength(1)
   })
 
@@ -432,7 +432,7 @@ describe('transfer', () => {
       },
     })
 
-    const sections = wrapper.element.querySelectorAll('.yc-transfer-section')
+    const sections = wrapper.element.querySelectorAll('.sue-transfer-section')
     const input = sections[0]?.querySelector('input[type="text"]') as HTMLInputElement
     await setInputValue(input, 'content2')
 
@@ -452,7 +452,7 @@ describe('transfer', () => {
       },
     })
 
-    const selectedLabels = wrapper.element.querySelectorAll('.yc-transfer-list-header-selected')
+    const selectedLabels = wrapper.element.querySelectorAll('.sue-transfer-list-header-selected')
     expect(selectedLabels).toHaveLength(2)
     expect(selectedLabels[0]?.textContent).toContain('0 Person')
     expect(selectedLabels[1]?.textContent).toContain('0 Person')
@@ -460,7 +460,7 @@ describe('transfer', () => {
     const inputs = wrapper.element.querySelectorAll('input[placeholder="Search"]')
     expect(inputs).toHaveLength(2)
 
-    const notFound = Array.from(wrapper.element.querySelectorAll('.yc-transfer-list-body-not-found') as HTMLElement[])
+    const notFound = Array.from(wrapper.element.querySelectorAll('.sue-transfer-list-body-not-found') as HTMLElement[])
       .filter(node => node.textContent?.includes('Nothing'))
     expect(notFound).toHaveLength(2)
   })
@@ -489,7 +489,7 @@ describe('transfer', () => {
     const inputs = wrapper.element.querySelectorAll('input[placeholder="new2"]')
     expect(inputs).toHaveLength(2)
 
-    const notFound = Array.from(wrapper.element.querySelectorAll('.yc-transfer-list-body-not-found') as HTMLElement[])
+    const notFound = Array.from(wrapper.element.querySelectorAll('.sue-transfer-list-body-not-found') as HTMLElement[])
       .filter(node => node.textContent?.includes('new1'))
     expect(notFound).toHaveLength(2)
 
@@ -542,7 +542,7 @@ describe('transfer', () => {
       },
     })
 
-    const sections = wrapper.element.querySelectorAll('.yc-transfer-section')
+    const sections = wrapper.element.querySelectorAll('.sue-transfer-section')
     const input = sections[0]?.querySelector('input[type="text"]') as HTMLInputElement
     await setInputValue(input, 'content2')
 
@@ -582,12 +582,12 @@ describe('transfer', () => {
 
     const wrapper = mount(TransferDemo)
 
-    const leftSearch = wrapper.element.querySelector('.yc-transfer-list-search input') as HTMLInputElement
+    const leftSearch = wrapper.element.querySelector('.sue-transfer-list-search input') as HTMLInputElement
     await setInputValue(leftSearch, 'content2')
 
     clickElement(getTransferItemByTitle(wrapper, 'content2'))
     await nextTick()
-    clickElement(wrapper.element.querySelector('.yc-transfer-actions button'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-actions button'))
 
     expect(handleChange).toHaveBeenCalledWith(['1', '3', '4'], 'right', ['1'])
   })
@@ -610,7 +610,7 @@ describe('transfer', () => {
     clickElement(getTransferItemByTitle(wrapper, 'b'))
     expect(handleSelectChange).toHaveBeenLastCalledWith(['b'], [])
 
-    const sections = wrapper.element.querySelectorAll('.yc-transfer-section')
+    const sections = wrapper.element.querySelectorAll('.sue-transfer-section')
     const input = sections[0]?.querySelector('input[type="text"]') as HTMLInputElement
     await setInputValue(input, 'a')
 
@@ -660,9 +660,9 @@ describe('transfer', () => {
       },
     })
 
-    const root = wrapper.find('.yc-transfer').element as HTMLElement
-    const sections = wrapper.element.querySelectorAll('.yc-transfer-section') as HTMLElement[]
-    const operation = wrapper.element.querySelector('.yc-transfer-actions') as HTMLElement[]
+    const root = wrapper.find('.sue-transfer').element as HTMLElement
+    const sections = wrapper.element.querySelectorAll('.sue-transfer-section') as HTMLElement[]
+    const operation = wrapper.element.querySelector('.sue-transfer-actions') as HTMLElement[]
 
     expect(root).toHaveStyle({ padding: '10px' })
     expect(sections[0]).toHaveStyle({ padding: '20px' })
@@ -694,10 +694,10 @@ describe('transfer', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-transfer').element as HTMLElement
-    const sectionElements = wrapper.element.querySelectorAll('.yc-transfer-section') as HTMLElement[]
-    const headerElements = wrapper.element.querySelectorAll('.yc-transfer-list-header') as HTMLElement[]
-    const actionsElement = wrapper.element.querySelector('.yc-transfer-actions') as HTMLElement[]
+    const rootElement = wrapper.find('.sue-transfer').element as HTMLElement
+    const sectionElements = wrapper.element.querySelectorAll('.sue-transfer-section') as HTMLElement[]
+    const headerElements = wrapper.element.querySelectorAll('.sue-transfer-list-header') as HTMLElement[]
+    const actionsElement = wrapper.element.querySelector('.sue-transfer-actions') as HTMLElement[]
 
     expect(rootElement).toHaveClass(customClasses.root)
     expect(sectionElements[0]).toHaveClass(customClasses.section)
@@ -739,7 +739,7 @@ describe('transfer', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-transfer').element as HTMLElement
+    const rootElement = wrapper.find('.sue-transfer').element as HTMLElement
     expect(rootElement).toHaveClass('disabled-transfer')
     expect(rootElement).toHaveStyle({ margin: '10px' })
 
@@ -762,7 +762,7 @@ describe('transfer', () => {
       },
     })
 
-    const lists = wrapper.element.querySelectorAll('.yc-transfer-list-content')
+    const lists = wrapper.element.querySelectorAll('.sue-transfer-list-content')
 
     lists[0]?.dispatchEvent(new Event('scroll', { bubbles: true }))
     expect(onScroll).toHaveBeenLastCalledWith('left', expect.anything())
@@ -792,11 +792,11 @@ describe('transfer', () => {
 
     const wrapper = mount(Demo)
 
-    clickElement(wrapper.element.querySelector('.yc-transfer-list-content input'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-list-content input'))
 
     expect(onSelectChange).toHaveBeenCalledWith(['key_a'])
     expect(
-      (wrapper.element.querySelector('.yc-transfer-list-content input') as HTMLInputElement).checked,
+      (wrapper.element.querySelector('.sue-transfer-list-content input') as HTMLInputElement).checked,
     ).toBeTruthy()
   })
 
@@ -864,7 +864,7 @@ describe('transfer', () => {
     })
 
     expect(
-      wrapper.element.querySelectorAll('.yc-transfer-actions button').item(0),
+      wrapper.element.querySelectorAll('.sue-transfer-actions button').item(0),
     ).toBeDisabled()
   })
 
@@ -891,9 +891,9 @@ describe('transfer', () => {
 
       expect(
         wrapper.element
-          .querySelectorAll('.yc-transfer-section')
+          .querySelectorAll('.sue-transfer-section')
           .item(0)
-          ?.querySelectorAll('.yc-transfer-list-content-item'),
+          ?.querySelectorAll('.sue-transfer-list-content-item'),
       ).toHaveLength(1)
 
       await nextTick()
@@ -908,7 +908,7 @@ describe('transfer', () => {
         },
       })
 
-      clickElement(wrapper.element.querySelector('.yc-pagination-next .yc-pagination-item-link'))
+      clickElement(wrapper.element.querySelector('.sue-pagination-next .sue-pagination-item-link'))
       await nextTick()
       expect(wrapper.element.querySelector('[title="2/2"]')).toBeTruthy()
 
@@ -930,13 +930,13 @@ describe('transfer', () => {
         },
       })
 
-      expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item').length).toBe(10)
+      expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item').length).toBe(10)
 
       await wrapper.setProps({
         pagination: { showSizeChanger: true, simple: false, pageSize: 20 },
       })
 
-      expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item').length).toBe(20)
+      expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item').length).toBe(20)
     })
 
     it('should be used first when pagination has pageSize', async () => {
@@ -950,12 +950,12 @@ describe('transfer', () => {
         },
       })
 
-      clickElement(wrapper.element.querySelector('.yc-select'))
+      clickElement(wrapper.element.querySelector('.sue-select'))
       await nextTick()
-      clickElement(document.querySelectorAll('.yc-select-item-option')[2])
+      clickElement(document.querySelectorAll('.sue-select-item-option')[2])
       await nextTick()
 
-      expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item').length).toBe(20)
+      expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item').length).toBe(20)
     })
   })
 
@@ -969,7 +969,7 @@ describe('transfer', () => {
       },
     })
 
-    clickElement(wrapper.element.querySelectorAll('.yc-transfer-list-content-item-remove')[0])
+    clickElement(wrapper.element.querySelectorAll('.sue-transfer-list-content-item-remove')[0])
 
     expect(onChange).toHaveBeenCalledWith([], 'left', ['b'])
   })
@@ -998,7 +998,7 @@ describe('transfer', () => {
 
     const wrapper = mount(App)
 
-    clickElement(wrapper.element.querySelector('.yc-transfer-list-header input[type="checkbox"]'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-list-header input[type="checkbox"]'))
 
     expect(errSpy).not.toHaveBeenCalled()
 
@@ -1060,7 +1060,7 @@ describe('transfer', () => {
     clickElement(wrapper.element.querySelector('.update-btn'))
     await waitFakeTimer()
 
-    const items = wrapper.element.querySelectorAll('.yc-transfer-list-content-item')
+    const items = wrapper.element.querySelectorAll('.sue-transfer-list-content-item')
     defaultCheckedKeys.forEach((itemKey) => {
       expect(
         items.item(Number(itemKey))?.querySelector('input[type="checkbox"]'),
@@ -1083,7 +1083,7 @@ describe('transfer', () => {
       },
     })
 
-    const searchInputs = wrapper.element.querySelectorAll('.yc-transfer-list-search input')
+    const searchInputs = wrapper.element.querySelectorAll('.sue-transfer-list-search input')
     expect(searchInputs).toHaveLength(2)
 
     searchInputs.forEach((input: HTMLInputElement) => {
@@ -1100,7 +1100,7 @@ describe('transfer', () => {
       },
     })
 
-    expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item-checked')).toHaveLength(0)
+    expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item-checked')).toHaveLength(0)
   })
 
   describe('form disabled', () => {
@@ -1115,7 +1115,7 @@ describe('transfer', () => {
         ),
       })
 
-      expect(wrapper.element.querySelector('.yc-transfer.yc-transfer-disabled')).toBeTruthy()
+      expect(wrapper.element.querySelector('.sue-transfer.sue-transfer-disabled')).toBeTruthy()
     })
 
     it('set Transfer enabled when ConfigProvider componentDisabled is false', () => {
@@ -1134,9 +1134,9 @@ describe('transfer', () => {
         ),
       })
 
-      const transfers = wrapper.element.querySelectorAll('.yc-transfer')
-      expect(transfers[0]).not.toHaveClass('yc-transfer-disabled')
-      expect(transfers[1]).toHaveClass('yc-transfer-disabled')
+      const transfers = wrapper.element.querySelectorAll('.sue-transfer')
+      expect(transfers[0]).not.toHaveClass('sue-transfer-disabled')
+      expect(transfers[1]).toHaveClass('sue-transfer-disabled')
     })
 
     it('prioritize using the disabled property of the Transfer component', async () => {
@@ -1183,20 +1183,20 @@ describe('transfer', () => {
       })
 
       const wrapper = mount(App)
-      const transfer = wrapper.element.querySelector('.yc-transfer')
-      expect(transfer).toHaveClass('yc-transfer-disabled')
+      const transfer = wrapper.element.querySelector('.sue-transfer')
+      expect(transfer).toHaveClass('sue-transfer-disabled')
 
       transferDisabled.value = false
       await nextTick()
-      expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item-disabled')).toHaveLength(6)
+      expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item-disabled')).toHaveLength(6)
 
       componentDisabled.value = false
       await nextTick()
-      expect(wrapper.element.querySelectorAll('.yc-transfer-list-content-item-disabled')).toHaveLength(6)
+      expect(wrapper.element.querySelectorAll('.sue-transfer-list-content-item-disabled')).toHaveLength(6)
 
       transferDisabled.value = true
       await nextTick()
-      expect(transfer).toHaveClass('yc-transfer-disabled')
+      expect(transfer).toHaveClass('sue-transfer-disabled')
     })
   })
 })
@@ -1266,33 +1266,33 @@ describe('transfer immutable data', () => {
     await nextTick()
 
     const leftInput = wrapper.element
-      .querySelectorAll('.yc-transfer-section')[0]
-      ?.querySelector('.yc-transfer-list-content-item input[type="checkbox"]')
+      .querySelectorAll('.sue-transfer-section')[0]
+      ?.querySelector('.sue-transfer-list-content-item input[type="checkbox"]')
     clickElement(leftInput)
     await nextTick()
-    clickElement(wrapper.element.querySelector('.yc-transfer-actions .yc-btn'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-actions .sue-btn'))
     await nextTick()
 
-    expect(wrapper.element.querySelectorAll('.yc-transfer-section')[1]).toBeTruthy()
+    expect(wrapper.element.querySelectorAll('.sue-transfer-section')[1]).toBeTruthy()
     expect(
       wrapper.element
-        .querySelectorAll('.yc-transfer-section')[1]
-        ?.querySelectorAll('.yc-transfer-list-content-item')
+        .querySelectorAll('.sue-transfer-section')[1]
+        ?.querySelectorAll('.sue-transfer-list-content-item')
         .length,
     ).toBe(2)
 
     const rightSectionItems = wrapper.element
-      .querySelectorAll('.yc-transfer-section')[1]
-      ?.querySelectorAll('.yc-transfer-list-content-item')
+      .querySelectorAll('.sue-transfer-section')[1]
+      ?.querySelectorAll('.sue-transfer-list-content-item')
     clickElement(rightSectionItems?.[0] as Element | undefined)
     clickElement(rightSectionItems?.[1] as Element | undefined)
     await nextTick()
 
-    expect(wrapper.element.querySelectorAll('.yc-transfer-list-header-selected')[1]).toContainHTML('2/2')
+    expect(wrapper.element.querySelectorAll('.sue-transfer-list-header-selected')[1]).toContainHTML('2/2')
 
-    clickElement(wrapper.element.querySelector('.yc-transfer-list-footer .yc-btn'))
+    clickElement(wrapper.element.querySelector('.sue-transfer-list-footer .sue-btn'))
     await nextTick()
 
-    expect(wrapper.element.querySelectorAll('.yc-transfer-list-header-selected')[1]).toContainHTML('1/1')
+    expect(wrapper.element.querySelectorAll('.sue-transfer-list-header-selected')[1]).toContainHTML('1/1')
   })
 })

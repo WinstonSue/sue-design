@@ -38,5 +38,5 @@ const items = [
 </script>
 
 <template>
-  <yc-descriptions title="User Info" :items="items" layout="vertical" />
+  <sue-descriptions title="User Info" :items="items" layout="vertical" />
 </template>

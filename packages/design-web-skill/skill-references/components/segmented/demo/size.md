@@ -17,12 +17,12 @@ const value3 = ref(data[0])
 </script>
 
 <template>
-  <yc-segmented v-model:value="value" :options="data" size="large" />
+  <sue-segmented v-model:value="value" :options="data" size="large" />
   <br>
   <br>
-  <yc-segmented v-model:value="value2" :options="data" />
+  <sue-segmented v-model:value="value2" :options="data" />
   <br>
   <br>
-  <yc-segmented v-model:value="value3" :options="data" size="small" />
+  <sue-segmented v-model:value="value3" :options="data" size="small" />
 </template>
 ```

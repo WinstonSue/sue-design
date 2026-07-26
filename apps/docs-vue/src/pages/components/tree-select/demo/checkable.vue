@@ -57,7 +57,7 @@ function onChange(newValue: string[]) {
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     :tree-data="treeData"
     tree-checkable

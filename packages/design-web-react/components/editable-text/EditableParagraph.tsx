@@ -24,6 +24,6 @@ const EditableParagraph = React.forwardRef<HTMLElement, EditableParagraphProps>(
   );
 });
 
-EditableParagraph.displayName = 'YcEditableParagraph';
+EditableParagraph.displayName = 'SueEditableParagraph';
 
 export default EditableParagraph;

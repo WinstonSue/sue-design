@@ -23,7 +23,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div style="width: 100%">
-        <yc-input-password
+        <sue-input-password
           default-value="Hello, Antdv-Next"
           show-count
           :classes="classes"
@@ -34,7 +34,7 @@ const semantics = computed(() => [
           <template #suffix>
             <EditOutlined />
           </template>
-        </yc-input-password>
+        </sue-input-password>
       </div>
     </template>
   </SemanticPreview>

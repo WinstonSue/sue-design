@@ -13,7 +13,7 @@ const val = shallowRef()
 </script>
 
 <template>
-  <yc-radio v-model:checked="val">
+  <sue-radio v-model:checked="val">
     Radio
-  </yc-radio>
+  </sue-radio>
 </template>

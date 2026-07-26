@@ -55,16 +55,16 @@ const disabled6MonthsDate: DatePickerProps['disabledDate'] = (current, { from, t
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-editable-text :level="5">
+  <sue-space vertical>
+    <sue-editable-text :level="5">
       7 days range
-    </yc-editable-text>
-    <yc-range-picker :disabled-date="disabled7DaysDate" />
+    </sue-editable-text>
+    <sue-range-picker :disabled-date="disabled7DaysDate" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       6 months range
-    </yc-editable-text>
-    <yc-range-picker picker="month" :disabled-date="disabled6MonthsDate" />
-  </yc-space>
+    </sue-editable-text>
+    <sue-range-picker picker="month" :disabled-date="disabled6MonthsDate" />
+  </sue-space>
 </template>
 ```

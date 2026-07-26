@@ -51,10 +51,10 @@ function onRadioChange(e: any) {
 </script>
 
 <template>
-  <yc-editable-paragraph :editable="{ onChange: (val: string) => editableStr = val }">
+  <sue-editable-paragraph :editable="{ onChange: (val: string) => editableStr = val }">
     {{ editableStr }}
-  </yc-editable-paragraph>
-  <yc-editable-paragraph
+  </sue-editable-paragraph>
+  <sue-editable-paragraph
     :editable="{
       onChange: (val: string) => editableStrWithSuffix = val,
       text: editableStrWithSuffix,
@@ -64,8 +64,8 @@ function onRadioChange(e: any) {
     }"
   >
     {{ editableStrWithSuffixStartPart }}
-  </yc-editable-paragraph>
-  <yc-editable-paragraph
+  </sue-editable-paragraph>
+  <sue-editable-paragraph
     :editable="{
       icon: h(HighlightOutlined),
       tooltip: 'click to edit text',
@@ -73,20 +73,20 @@ function onRadioChange(e: any) {
     }"
   >
     {{ customIconStr }}
-  </yc-editable-paragraph>
+  </sue-editable-paragraph>
   Trigger edit with:
-  <yc-radio-group :value="stateToRadio" @change="onRadioChange">
-    <yc-radio value="icon">
+  <sue-radio-group :value="stateToRadio" @change="onRadioChange">
+    <sue-radio value="icon">
       icon
-    </yc-radio>
-    <yc-radio value="text">
+    </sue-radio>
+    <sue-radio value="text">
       text
-    </yc-radio>
-    <yc-radio value="both">
+    </sue-radio>
+    <sue-radio value="both">
       both
-    </yc-radio>
-  </yc-radio-group>
-  <yc-editable-paragraph
+    </sue-radio>
+  </sue-radio-group>
+  <sue-editable-paragraph
     :editable="{
       tooltip: 'click to edit text',
       onChange: (val: string) => clickTriggerStr = val,
@@ -94,11 +94,11 @@ function onRadioChange(e: any) {
     }"
   >
     {{ clickTriggerStr }}
-  </yc-editable-paragraph>
-  <yc-editable-paragraph :editable="{ tooltip: false, onChange: (val: string) => hideTooltipStr = val }">
+  </sue-editable-paragraph>
+  <sue-editable-paragraph :editable="{ tooltip: false, onChange: (val: string) => hideTooltipStr = val }">
     {{ hideTooltipStr }}
-  </yc-editable-paragraph>
-  <yc-editable-paragraph
+  </sue-editable-paragraph>
+  <sue-editable-paragraph
     :editable="{
       onChange: (val: string) => lengthLimitedStr = val,
       maxLength: 50,
@@ -106,29 +106,29 @@ function onRadioChange(e: any) {
     }"
   >
     {{ lengthLimitedStr }}
-  </yc-editable-paragraph>
-  <yc-editable-paragraph
+  </sue-editable-paragraph>
+  <sue-editable-paragraph
     :editable="{
       bordered: true,
       onChange: (val: string) => borderedStr = val,
     }"
   >
     {{ borderedStr }}
-  </yc-editable-paragraph>
-  <yc-editable-text editable :level="1" :style="{ margin: 0 }">
+  </sue-editable-paragraph>
+  <sue-editable-text editable :level="1" :style="{ margin: 0 }">
     h1. Antdv Next
-  </yc-editable-text>
-  <yc-editable-text editable :level="2" :style="{ margin: 0 }">
+  </sue-editable-text>
+  <sue-editable-text editable :level="2" :style="{ margin: 0 }">
     h2. Antdv Next
-  </yc-editable-text>
-  <yc-editable-text editable :level="3" :style="{ margin: 0 }">
+  </sue-editable-text>
+  <sue-editable-text editable :level="3" :style="{ margin: 0 }">
     h3. Antdv Next
-  </yc-editable-text>
-  <yc-editable-text editable :level="4" :style="{ margin: 0 }">
+  </sue-editable-text>
+  <sue-editable-text editable :level="4" :style="{ margin: 0 }">
     h4. Antdv Next
-  </yc-editable-text>
-  <yc-editable-text editable :level="5" :style="{ margin: 0 }">
+  </sue-editable-text>
+  <sue-editable-text editable :level="5" :style="{ margin: 0 }">
     h5. Antdv Next
-  </yc-editable-text>
+  </sue-editable-text>
 </template>
 ```

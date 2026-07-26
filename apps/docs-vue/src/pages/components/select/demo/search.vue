@@ -27,7 +27,7 @@ function onSearch(val: string) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     show-search
     option-filter-prop="label"

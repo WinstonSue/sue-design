@@ -39,7 +39,7 @@ const useStyle = createStyles(({ css, cssVar }) => {
       width: '100%',
       overflow: 'hidden',
 
-      '.yc-card-body': {
+      '.sue-card-body': {
         padding: cssVar.padding,
       },
     }),
@@ -47,23 +47,23 @@ const useStyle = createStyles(({ css, cssVar }) => {
       width: '100%',
       minWidth: 0,
 
-      '.yc-flex:not(.yc-flex-vertical)': {
+      '.sue-flex:not(.sue-flex-vertical)': {
         flexWrap: 'wrap',
       },
 
-      '.yc-picker, .yc-select, .yc-progress, .yc-slider': {
+      '.sue-picker, .sue-select, .sue-progress, .sue-slider': {
         minWidth: 0,
       },
 
-      '.yc-timeline': {
+      '.sue-timeline': {
         minWidth: 0,
       },
 
-      '.yc-radio-group, .yc-checkbox-group': {
+      '.sue-radio-group, .sue-checkbox-group': {
         maxWidth: '100%',
       },
 
-      '.yc-checkbox-group': {
+      '.sue-checkbox-group': {
         display: 'flex',
         flexWrap: 'wrap',
         gap: cssVar.marginXS,
@@ -125,109 +125,109 @@ const segmentedOptions = computed(() => [
 </script>
 
 <template>
-  <yc-config-provider v-bind="mergedConfig">
-    <yc-card :class="[containerClassName, styles.container, compact && styles.compactCard]">
-      <yc-app>
-        <yc-flex vertical gap="middle" :style="style" :class="[className, compact && styles.compactContent]">
+  <sue-config-provider v-bind="mergedConfig">
+    <sue-card :class="[containerClassName, styles.container, compact && styles.compactCard]">
+      <sue-app>
+        <sue-flex vertical gap="middle" :style="style" :class="[className, compact && styles.compactContent]">
           <ModalPanel title="Antdv Next" width="100%">
             {{ t('homePage.componentsBlock.text') }}
           </ModalPanel>
 
-          <yc-alert :message="t('homePage.componentsBlock.infoText')" type="info" />
+          <sue-alert :message="t('homePage.componentsBlock.infoText')" type="info" />
 
-          <yc-flex gap="middle">
+          <sue-flex gap="middle">
             <div style="flex: none;">
-              <yc-space-compact>
-                <yc-button>{{ t('homePage.componentsBlock.dropdown') }}</yc-button>
-                <yc-dropdown :menu="{ items: dropdownItems }">
-                  <yc-button>
+              <sue-space-compact>
+                <sue-button>{{ t('homePage.componentsBlock.dropdown') }}</sue-button>
+                <sue-dropdown :menu="{ items: dropdownItems }">
+                  <sue-button>
                     <template #icon>
                       <DownOutlined />
                     </template>
-                  </yc-button>
-                </yc-dropdown>
-              </yc-space-compact>
+                  </sue-button>
+                </sue-dropdown>
+              </sue-space-compact>
             </div>
 
-            <yc-color-picker show-text default-value="#1677ff" style="flex: none;" />
+            <sue-color-picker show-text default-value="#1677ff" style="flex: none;" />
 
-            <yc-select
+            <sue-select
               style="flex: auto;"
               mode="multiple"
               max-tag-count="responsive"
               :default-value="['apple', 'banana']"
               :options="selectOptions"
             />
-          </yc-flex>
+          </sue-flex>
 
-          <yc-flex gap="middle">
-            <yc-date-picker />
+          <sue-flex gap="middle">
+            <sue-date-picker />
 
-            <yc-select
+            <sue-select
               style="flex: auto;"
               mode="multiple"
               max-tag-count="responsive"
               :default-value="['apple', 'banana']"
               :options="selectOptions"
             />
-          </yc-flex>
+          </sue-flex>
 
-          <yc-progress style="margin: 0;" :percent="60" />
+          <sue-progress style="margin: 0;" :percent="60" />
 
-          <yc-timeline orientation="horizontal" :items="timelineItems" />
+          <sue-timeline orientation="horizontal" :items="timelineItems" />
 
-          <yc-slider :default-value="50" />
+          <sue-slider :default-value="50" />
 
-          <yc-flex gap="middle">
-            <yc-button type="primary" :class="styles.flexAuto">
+          <sue-flex gap="middle">
+            <sue-button type="primary" :class="styles.flexAuto">
               {{ t('homePage.componentsBlock.primary') }}
-            </yc-button>
-            <yc-button type="primary" danger :class="styles.flexAuto">
+            </sue-button>
+            <sue-button type="primary" danger :class="styles.flexAuto">
               {{ t('homePage.componentsBlock.danger') }}
-            </yc-button>
-            <yc-button :class="styles.flexAuto">
+            </sue-button>
+            <sue-button :class="styles.flexAuto">
               {{ t('homePage.componentsBlock.default') }}
-            </yc-button>
-            <yc-button type="dashed" :class="styles.flexAuto">
+            </sue-button>
+            <sue-button type="dashed" :class="styles.flexAuto">
               {{ t('homePage.componentsBlock.dashed') }}
-            </yc-button>
-          </yc-flex>
+            </sue-button>
+          </sue-flex>
 
-          <yc-flex gap="middle">
-            <yc-switch :default-value="true" style="width: 48px;">
+          <sue-flex gap="middle">
+            <sue-switch :default-value="true" style="width: 48px;">
               <template #checkedChildren>
                 <CheckOutlined />
               </template>
               <template #unCheckedChildren>
                 <CloseOutlined />
               </template>
-            </yc-switch>
-            <yc-checkbox-group
+            </sue-switch>
+            <sue-checkbox-group
               :options="checkboxOptions"
               :default-value="[t('homePage.componentsBlock.apple')]"
             />
-            <yc-radio-group
+            <sue-radio-group
               :default-value="t('homePage.componentsBlock.apple')"
               :options="radioOptions"
             />
-          </yc-flex>
+          </sue-flex>
 
-          <yc-flex gap="middle" align="center">
-            <yc-radio-group default-value="a">
-              <yc-radio-button value="a">
+          <sue-flex gap="middle" align="center">
+            <sue-radio-group default-value="a">
+              <sue-radio-button value="a">
                 A
-              </yc-radio-button>
-              <yc-radio-button value="b">
+              </sue-radio-button>
+              <sue-radio-button value="b">
                 B
-              </yc-radio-button>
-              <yc-radio-button value="c">
+              </sue-radio-button>
+              <sue-radio-button value="c">
                 C
-              </yc-radio-button>
-            </yc-radio-group>
-            <yc-segmented :default-value="t('homePage.componentsBlock.segmentedDaily')" :options="segmentedOptions" />
-          </yc-flex>
-        </yc-flex>
-      </yc-app>
-    </yc-card>
-  </yc-config-provider>
+              </sue-radio-button>
+            </sue-radio-group>
+            <sue-segmented :default-value="t('homePage.componentsBlock.segmentedDaily')" :options="segmentedOptions" />
+          </sue-flex>
+        </sue-flex>
+      </sue-app>
+    </sue-card>
+  </sue-config-provider>
 </template>

@@ -59,7 +59,7 @@ export default defineComponent<
     }
   },
   {
-    name: 'YcColorPickerPanel',
+    name: 'SueColorPickerPanel',
     inheritAttrs: false,
   },
 )

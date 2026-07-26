@@ -29,10 +29,10 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, classes },
     })
 
-    expect(wrapper.find('.yc-collapse').classes()).toContain('custom-root')
-    expect(wrapper.find('.yc-collapse-header').classes()).toContain('custom-header')
-    expect(wrapper.find('.yc-collapse-title').classes()).toContain('custom-title')
-    expect(wrapper.find('.yc-collapse-expand-icon').classes()).toContain('custom-icon')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('custom-root')
+    expect(wrapper.find('.sue-collapse-header').classes()).toContain('custom-header')
+    expect(wrapper.find('.sue-collapse-title').classes()).toContain('custom-title')
+    expect(wrapper.find('.sue-collapse-expand-icon').classes()).toContain('custom-icon')
   })
 
   it('supports static object classes on body (with open panel)', () => {
@@ -40,7 +40,7 @@ describe('collapse.Semantic', () => {
     const wrapper = mount(Collapse, {
       props: { items: openItems, classes, defaultActiveKey: ['1'] },
     })
-    expect(wrapper.find('.yc-collapse-body').classes()).toContain('custom-body')
+    expect(wrapper.find('.sue-collapse-body').classes()).toContain('custom-body')
   })
 
   // ==================== static object styles ====================
@@ -54,9 +54,9 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, styles, defaultActiveKey: ['1'] },
     })
 
-    expect(wrapper.find('.yc-collapse').attributes('style')).toContain('background-color: red')
-    expect(wrapper.find('.yc-collapse-header').attributes('style')).toContain('color: blue')
-    expect(wrapper.find('.yc-collapse-body').attributes('style')).toContain('padding: 8px')
+    expect(wrapper.find('.sue-collapse').attributes('style')).toContain('background-color: red')
+    expect(wrapper.find('.sue-collapse-header').attributes('style')).toContain('color: blue')
+    expect(wrapper.find('.sue-collapse-body').attributes('style')).toContain('padding: 8px')
   })
 
   // ==================== function-based classes ====================
@@ -72,8 +72,8 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, classes, ghost: true },
     })
 
-    expect(wrapper.find('.yc-collapse').classes()).toContain('ghost-root')
-    expect(wrapper.find('.yc-collapse-header').classes()).toContain('ghost-header')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('ghost-root')
+    expect(wrapper.find('.sue-collapse-header').classes()).toContain('ghost-header')
   })
 
   it('function-based classes: else branch', () => {
@@ -88,8 +88,8 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, classes, ghost: false },
     })
 
-    expect(wrapper.find('.yc-collapse').classes()).toContain('normal-root')
-    expect(wrapper.find('.yc-collapse').classes()).not.toContain('ghost-root')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('normal-root')
+    expect(wrapper.find('.sue-collapse').classes()).not.toContain('ghost-root')
   })
 
   // ==================== function-based styles ====================
@@ -105,7 +105,7 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, styles, bordered: false },
     })
 
-    expect(wrapper.find('.yc-collapse').attributes('style')).toContain('padding: 0px')
+    expect(wrapper.find('.sue-collapse').attributes('style')).toContain('padding: 0px')
   })
 
   it('function-based styles: else branch', () => {
@@ -120,6 +120,6 @@ describe('collapse.Semantic', () => {
       props: { items: openItems, styles, bordered: true },
     })
 
-    expect(wrapper.find('.yc-collapse').attributes('style')).toContain('padding: 8px')
+    expect(wrapper.find('.sue-collapse').attributes('style')).toContain('padding: 8px')
   })
 })

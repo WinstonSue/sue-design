@@ -44,22 +44,22 @@ const stylesFn: MentionsProps['styles'] = ({ props }) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions
+  <sue-flex vertical gap="middle">
+    <sue-mentions
       :options="options"
       :classes="classes"
       :styles="stylesObject"
       placeholder="Object"
       :rows="2"
     />
-    <yc-mentions
+    <sue-mentions
       :options="options"
       :classes="classes"
       :styles="stylesFn"
       variant="filled"
       placeholder="Function"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

@@ -20,15 +20,15 @@ function handleOpenChange() {
 </script>
 
 <template>
-  <yc-popconfirm
+  <sue-popconfirm
     title="Title"
     description="Open Popconfirm with Promise"
     @confirm="confirm"
     @open-change="handleOpenChange"
   >
-    <yc-button type="primary">
+    <sue-button type="primary">
       Open Popconfirm with Promise
-    </yc-button>
-  </yc-popconfirm>
+    </sue-button>
+  </sue-popconfirm>
 </template>
 ```

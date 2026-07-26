@@ -19,7 +19,7 @@ function formatter(value: number) {
 </script>
 
 <template>
-  <yc-slider v-model:value="value" :tooltip="{ formatter }" />
-  <yc-slider v-model:value="value2" :tooltip="{ formatter: null }" />
+  <sue-slider v-model:value="value" :tooltip="{ formatter }" />
+  <sue-slider v-model:value="value2" :tooltip="{ formatter: null }" />
 </template>
 ```

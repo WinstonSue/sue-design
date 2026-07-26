@@ -56,15 +56,15 @@ function showModal() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-button type="primary" @click="showMessage">
+  <sue-space>
+    <sue-button type="primary" @click="showMessage">
       message
-    </yc-button>
-    <yc-button type="primary" @click="showNotification">
+    </sue-button>
+    <sue-button type="primary" @click="showNotification">
       notification
-    </yc-button>
-    <yc-button type="primary" @click="showModal">
+    </sue-button>
+    <sue-button type="primary" @click="showModal">
       Modal
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

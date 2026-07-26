@@ -28,7 +28,7 @@ describe('mentions.Semantic', () => {
         classes: { root: 'custom-root' },
       },
     })
-    const root = document.querySelector('.yc-mentions')
+    const root = document.querySelector('.sue-mentions')
     expect(root?.classList.contains('custom-root')).toBe(true)
   })
 
@@ -40,7 +40,7 @@ describe('mentions.Semantic', () => {
         styles: { root: { backgroundColor: 'red' } },
       },
     })
-    const root = document.querySelector<HTMLElement>('.yc-mentions')
+    const root = document.querySelector<HTMLElement>('.sue-mentions')
     expect(root?.style.backgroundColor).toBe('red')
   })
 
@@ -60,7 +60,7 @@ describe('mentions.Semantic', () => {
         classes,
       },
     })
-    const root = document.querySelector('.yc-mentions')
+    const root = document.querySelector('.sue-mentions')
     expect(root?.classList.contains('enabled-root')).toBe(true)
   })
 
@@ -80,7 +80,7 @@ describe('mentions.Semantic', () => {
         styles,
       },
     })
-    const root = document.querySelector<HTMLElement>('.yc-mentions')
+    const root = document.querySelector<HTMLElement>('.sue-mentions')
     expect(root?.style.opacity).toBe('1')
   })
 
@@ -102,7 +102,7 @@ describe('mentions.Semantic', () => {
       },
     }, { attachTo: document.body })
 
-    const root = document.querySelector('.yc-mentions')
+    const root = document.querySelector('.sue-mentions')
     expect(root?.classList.contains('cp-root')).toBe(true)
     expect(root?.classList.contains('comp-root')).toBe(true)
   })
@@ -125,7 +125,7 @@ describe('mentions.Semantic', () => {
       },
     }, { attachTo: document.body })
 
-    const root = document.querySelector<HTMLElement>('.yc-mentions')
+    const root = document.querySelector<HTMLElement>('.sue-mentions')
     expect(root?.style.padding).toBe('2px')
   })
 })

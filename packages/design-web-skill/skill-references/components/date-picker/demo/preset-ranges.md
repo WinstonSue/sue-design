@@ -41,8 +41,8 @@ function handleRangeChange(dates: null | (Dayjs | null)[], dateStrings: string[]
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker
+  <sue-space vertical :size="12">
+    <sue-date-picker
       :presets="[
         { label: 'Yesterday', value: dayjs().add(-1, 'd') },
         { label: 'Last Week', value: dayjs().add(-7, 'd') },
@@ -50,8 +50,8 @@ function handleRangeChange(dates: null | (Dayjs | null)[], dateStrings: string[]
       ]"
       @change="handleChange"
     />
-    <yc-range-picker :presets="rangePresets" @change="handleRangeChange" />
-    <yc-range-picker
+    <sue-range-picker :presets="rangePresets" @change="handleRangeChange" />
+    <sue-range-picker
       :presets="[
         {
           label: h('span', { 'aria-label': 'Current Time to End of Day' }, 'Now ~ EOD'),
@@ -63,6 +63,6 @@ function handleRangeChange(dates: null | (Dayjs | null)[], dateStrings: string[]
       format="YYYY/MM/DD HH:mm:ss"
       @change="handleRangeChange"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

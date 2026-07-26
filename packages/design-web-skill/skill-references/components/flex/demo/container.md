@@ -8,22 +8,22 @@ Use `container` to control the size and flex behavior of the Flex root container
 
 ```vue
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-flex gap="middle" class="demo-flex-shell">
-      <yc-flex container="fixed" align="center" justify="center" class="demo-flex-panel demo-flex-fixed">
+  <sue-flex vertical gap="middle">
+    <sue-flex gap="middle" class="demo-flex-shell">
+      <sue-flex container="fixed" align="center" justify="center" class="demo-flex-panel demo-flex-fixed">
         fixed
-      </yc-flex>
-      <yc-flex container="fill" align="center" justify="center" class="demo-flex-panel demo-flex-fill">
+      </sue-flex>
+      <sue-flex container="fill" align="center" justify="center" class="demo-flex-panel demo-flex-fill">
         fill
-      </yc-flex>
-    </yc-flex>
+      </sue-flex>
+    </sue-flex>
 
     <div class="demo-flex-outer">
-      <yc-flex container="full" align="center" justify="center" class="demo-flex-panel demo-flex-full">
+      <sue-flex container="full" align="center" justify="center" class="demo-flex-panel demo-flex-full">
         full
-      </yc-flex>
+      </sue-flex>
     </div>
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

@@ -49,7 +49,7 @@ const data = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-table
+      <sue-table
         bordered
         :style="{ width: '100%' }"
         :columns="columns"
@@ -64,7 +64,7 @@ const data = [
         <template #footer>
           table footer
         </template>
-      </yc-table>
+      </sue-table>
     </template>
   </SemanticPreview>
 </template>

@@ -65,7 +65,7 @@ function handleAction(record: Record<string, any>) {
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource">
+  <sue-table :columns="columns" :data-source="dataSource">
     <template #headerCell="{ column }">
       <template v-if="column.key === 'name'">
         <span class="table-header-strong">{{ column.title }}</span>
@@ -79,7 +79,7 @@ function handleAction(record: Record<string, any>) {
         <a @click.prevent="handleAction(record)">Action</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style scoped>
@@ -88,6 +88,6 @@ function handleAction(record: Record<string, any>) {
 }
 
 .table-name {
-  color: var(--yc-color-link);
+  color: var(--sue-color-link);
 }
 </style>

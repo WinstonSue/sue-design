@@ -44,41 +44,41 @@ const checkboxOptions = computed(() => [
     <ModalPanel title="Antdv Next" width="100%">
       {{ t('homePage.componentsBlock.text') }}
     </ModalPanel>
-    <yc-alert :title="t('homePage.componentsBlock.infoText')" type="info" />
+    <sue-alert :title="t('homePage.componentsBlock.infoText')" type="info" />
     <!-- Line -->
     <div class="flex">
-      <yc-color-picker style="flex: none;" />
+      <sue-color-picker style="flex: none;" />
       <div style="flex: none;">
-        <yc-space-compact>
-          <yc-button>{{ t('homePage.componentsBlock.dropdown') }}</yc-button>
-          <yc-dropdown :menu="{ items: dropdownItems }">
-            <yc-button>
+        <sue-space-compact>
+          <sue-button>{{ t('homePage.componentsBlock.dropdown') }}</sue-button>
+          <sue-dropdown :menu="{ items: dropdownItems }">
+            <sue-button>
               <template #icon>
                 <DownOutlined />
               </template>
-            </yc-button>
-          </yc-dropdown>
-        </yc-space-compact>
+            </sue-button>
+          </sue-dropdown>
+        </sue-space-compact>
       </div>
-      <yc-select
+      <sue-select
         style="flex: auto;"
         mode="multiple"
         max-tag-count="responsive"
         :default-value="['apple', 'banana']"
         :options="selectOptions"
       />
-      <yc-input style="flex: none; width: 120px;" />
+      <sue-input style="flex: none; width: 120px;" />
     </div>
-    <yc-progress
+    <sue-progress
       style="margin: 0;"
       :percent="100"
       :stroke-color="{ '0%': '#108ee9', '100%': '#87d068' }"
     />
-    <yc-progress style="margin: 0;" :percent="33" status="exception" />
-    <yc-timeline orientation="horizontal" :items="timelineItems" />
+    <sue-progress style="margin: 0;" :percent="33" status="exception" />
+    <sue-timeline orientation="horizontal" :items="timelineItems" />
     <!-- Line -->
     <div class="block">
-      <yc-slider
+      <sue-slider
         style="margin-inline: 20px;"
         range
         :marks="{
@@ -92,29 +92,29 @@ const checkboxOptions = computed(() => [
     </div>
     <!-- Line -->
     <div class="flex">
-      <yc-button class="ptg_20" type="primary">
+      <sue-button class="ptg_20" type="primary">
         {{ t('homePage.componentsBlock.primary') }}
-      </yc-button>
-      <yc-button class="ptg_20" type="primary" danger>
+      </sue-button>
+      <sue-button class="ptg_20" type="primary" danger>
         {{ t('homePage.componentsBlock.danger') }}
-      </yc-button>
-      <yc-button class="ptg_20">
+      </sue-button>
+      <sue-button class="ptg_20">
         {{ t('homePage.componentsBlock.default') }}
-      </yc-button>
-      <yc-button class="ptg_20" type="dashed">
+      </sue-button>
+      <sue-button class="ptg_20" type="dashed">
         {{ t('homePage.componentsBlock.dashed') }}
-      </yc-button>
-      <yc-button class="ptg_20">
+      </sue-button>
+      <sue-button class="ptg_20">
         <template #icon>
           <AntDesignOutlined />
         </template>
         {{ t('homePage.componentsBlock.icon') }}
-      </yc-button>
+      </sue-button>
     </div>
     <!-- Line -->
     <div class="block">
       <div class="flex">
-        <yc-switch
+        <sue-switch
           class="ptg_none"
           default-checked
         >
@@ -124,8 +124,8 @@ const checkboxOptions = computed(() => [
           <template #unCheckedChildren>
             <CloseOutlined />
           </template>
-        </yc-switch>
-        <yc-checkbox-group
+        </sue-switch>
+        <sue-checkbox-group
           class="ptg_none"
           :options="checkboxOptions"
           :default-value="[t('homePage.componentsBlock.apple')]"
@@ -136,7 +136,7 @@ const checkboxOptions = computed(() => [
       <InternalMessage :content="t('homePage.componentsBlock.release')" type="success" />
     </div>
     <InternalTooltip :title="t('homePage.componentsBlock.hello')" placement="topLeft" class="noMargin" />
-    <yc-alert title="Antdv Next love you!" type="success" />
+    <sue-alert title="Antdv Next love you!" type="success" />
   </Tilt>
 </template>
 

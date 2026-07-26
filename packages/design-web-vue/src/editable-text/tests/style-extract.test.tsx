@@ -26,20 +26,20 @@ describe('editable text style extract', () => {
   it('extracts heading level 6 styles', async () => {
     const styleText = await extractEditableTextStyle()
 
-    expect(styleText).toContain('h6.yc-editable-text')
+    expect(styleText).toContain('h6.sue-editable-text')
   })
 
   it('extracts borderless editable textarea styles without legacy offset', async () => {
     const styleText = await extractEditableTextStyle()
 
-    expect(styleText).toContain('.yc-editable-text-edit-content-borderless')
-    expect(styleText).toContain('.yc-editable-text-edit-content{display:block;width:100%;max-width:100%;vertical-align:bottom;')
+    expect(styleText).toContain('.sue-editable-text-edit-content-borderless')
+    expect(styleText).toContain('.sue-editable-text-edit-content{display:block;width:100%;max-width:100%;vertical-align:bottom;')
     expect(styleText).toContain('border:0px;')
     expect(styleText).toContain('background:transparent;')
     expect(styleText).toContain('box-shadow:none;')
     expect(styleText).not.toContain('edit-content-confirm')
-    expect(styleText).not.toContain('div.yc-editable-text-edit-content{inset-inline-start')
-    expect(styleText).not.toContain('div.yc-editable-text-edit-content{inset-block-start')
-    expect(styleText).not.toContain('.yc-editable-text-edit-content{position:relative')
+    expect(styleText).not.toContain('div.sue-editable-text-edit-content{inset-inline-start')
+    expect(styleText).not.toContain('div.sue-editable-text-edit-content{inset-block-start')
+    expect(styleText).not.toContain('.sue-editable-text-edit-content{position:relative')
   })
 })

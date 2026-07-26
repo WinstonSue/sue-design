@@ -31,10 +31,10 @@ const styleFn: InputNumberProps['styles'] = ({ props }) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-input-number :classes="shardStyle" :styles="styleObject" placeholder="Object" />
-    <yc-input-number :classes="shardStyle" :styles="styleFn" placeholder="Function" size="large" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-input-number :classes="shardStyle" :styles="styleObject" placeholder="Object" />
+    <sue-input-number :classes="shardStyle" :styles="styleFn" placeholder="Function" size="large" />
+  </sue-flex>
 </template>
 
 <style scoped>

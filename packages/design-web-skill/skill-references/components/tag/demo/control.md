@@ -64,10 +64,10 @@ const tagPlusStyle: CSSProperties = {
 </script>
 
 <template>
-  <yc-flex gap="small" align="center" wrap>
+  <sue-flex gap="small" align="center" wrap>
     <template v-for="(tag, index) in tags">
       <template v-if="index === editInputIndex">
-        <yc-input
+        <sue-input
           :key="tag"
           ref="editInputRef"
           v-model:value="editInputValue"
@@ -78,8 +78,8 @@ const tagPlusStyle: CSSProperties = {
         />
       </template>
       <template v-if="tag.length > 20">
-        <yc-tooltip :key="tag" :title="tag">
-          <yc-tag :key="tag" :closable="index !== 0" style="user-select: none;" @close="handleClose(tag)">
+        <sue-tooltip :key="tag" :title="tag">
+          <sue-tag :key="tag" :closable="index !== 0" style="user-select: none;" @close="handleClose(tag)">
             <span
               @doubleClick="(e: MouseEvent) => {
                 if (index !== 0) {
@@ -89,11 +89,11 @@ const tagPlusStyle: CSSProperties = {
                 }
               }"
             >{{ `${tag.slice(0, 20)}...` }}</span>
-          </yc-tag>
-        </yc-tooltip>
+          </sue-tag>
+        </sue-tooltip>
       </template>
       <template v-else>
-        <yc-tag :key="tag" :closable="index !== 0" style="user-select: none;" @close="handleClose(tag)">
+        <sue-tag :key="tag" :closable="index !== 0" style="user-select: none;" @close="handleClose(tag)">
           <span
             @doubleClick="(e: MouseEvent) => {
               if (index !== 0) {
@@ -103,11 +103,11 @@ const tagPlusStyle: CSSProperties = {
               }
             }"
           >{{ tag }}</span>
-        </yc-tag>
+        </sue-tag>
       </template>
     </template>
     <template v-if="inputVisible">
-      <yc-input
+      <sue-input
         ref="inputRef"
         v-model:value="inputValue"
         type="text" size="small"
@@ -117,11 +117,11 @@ const tagPlusStyle: CSSProperties = {
       />
     </template>
     <template v-else>
-      <yc-tag :style="tagPlusStyle" @click="showInput">
+      <sue-tag :style="tagPlusStyle" @click="showInput">
         <PlusOutlined />
         New Tag
-      </yc-tag>
+      </sue-tag>
     </template>
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

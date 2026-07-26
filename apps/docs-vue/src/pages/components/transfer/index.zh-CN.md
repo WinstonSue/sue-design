@@ -107,7 +107,7 @@ Transfer 支持接收 `children` 自定义渲染列表，并返回以下参数�
 
 ```vue
 <!-- 比如你的数据主键是 uid -->
-<yc-transfer :row-key="(record) => record.uid" />
+<sue-transfer :row-key="(record) => record.uid" />
 ```
 
 ## 语义化 DOM {#semantic-dom}

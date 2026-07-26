@@ -25,19 +25,19 @@ const colors = [
 </script>
 
 <template>
-  <yc-divider orientation="left">
+  <sue-divider orientation="left">
     Presets
-  </yc-divider>
-  <yc-space vertical>
-    <yc-badge v-for="color in colors" :key="color" :color="color" :text="color" />
-  </yc-space>
-  <yc-divider orientation="left">
+  </sue-divider>
+  <sue-space vertical>
+    <sue-badge v-for="color in colors" :key="color" :color="color" :text="color" />
+  </sue-space>
+  <sue-divider orientation="left">
     Custom
-  </yc-divider>
-  <yc-space vertical>
-    <yc-badge color="#f50" text="#f50" />
-    <yc-badge color="rgb(45, 183, 245)" text="rgb(45, 183, 245)" />
-    <yc-badge color="hsl(102, 53%, 61%)" text="hsl(102, 53%, 61%)" />
-    <yc-badge color="hwb(205 6% 9%)" text="hwb(205 6% 9%)" />
-  </yc-space>
+  </sue-divider>
+  <sue-space vertical>
+    <sue-badge color="#f50" text="#f50" />
+    <sue-badge color="rgb(45, 183, 245)" text="rgb(45, 183, 245)" />
+    <sue-badge color="hsl(102, 53%, 61%)" text="hsl(102, 53%, 61%)" />
+    <sue-badge color="hwb(205 6% 9%)" text="hwb(205 6% 9%)" />
+  </sue-space>
 </template>

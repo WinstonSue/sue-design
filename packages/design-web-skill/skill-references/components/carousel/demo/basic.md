@@ -14,7 +14,7 @@ function onChange(currentSlide: number) {
 </script>
 
 <template>
-  <yc-carousel :after-change="onChange">
+  <sue-carousel :after-change="onChange">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -35,6 +35,6 @@ function onChange(currentSlide: number) {
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>
 ```

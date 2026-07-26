@@ -13,7 +13,7 @@ function handleChange(date: any, dateString: string | string[]) {
 </script>
 
 <template>
-  <yc-range-picker
+  <sue-range-picker
     :placeholder="['Start Date', 'Till Now']"
     :allow-empty="[false, true]"
     @change="handleChange"

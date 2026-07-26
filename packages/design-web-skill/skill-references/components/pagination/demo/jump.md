@@ -16,20 +16,20 @@ const handleChange: PaginationEmits['change'] = (pageNumber) => {
 </script>
 
 <template>
-  <yc-space direction="vertical" size="medium" style="width: 100%">
-    <yc-pagination
+  <sue-space direction="vertical" size="medium" style="width: 100%">
+    <sue-pagination
       show-quick-jumper
       :default-current="2"
       :total="500"
       @change="handleChange"
     />
-    <yc-pagination
+    <sue-pagination
       show-quick-jumper
       :default-current="2"
       :total="500"
       disabled
       @change="handleChange"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

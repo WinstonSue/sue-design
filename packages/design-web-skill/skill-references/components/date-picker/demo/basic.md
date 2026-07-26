@@ -18,12 +18,12 @@ const quarter = shallowRef()
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-date-picker v-model:value="date" />
-    <yc-date-picker v-model:value="week" picker="week" />
-    <yc-date-picker v-model:value="month" picker="month" />
-    <yc-date-picker v-model:value="quarter" picker="quarter" />
-    <yc-date-picker v-model:value="year" picker="year" />
-  </yc-space>
+  <sue-space vertical>
+    <sue-date-picker v-model:value="date" />
+    <sue-date-picker v-model:value="week" picker="week" />
+    <sue-date-picker v-model:value="month" picker="month" />
+    <sue-date-picker v-model:value="quarter" picker="quarter" />
+    <sue-date-picker v-model:value="year" picker="year" />
+  </sue-space>
 </template>
 ```

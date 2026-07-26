@@ -56,7 +56,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :field-names="{ label: 'name', value: 'code', children: 'items' }"
     :options="options"
     placeholder="Please select"

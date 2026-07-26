@@ -10,12 +10,12 @@ The badge will display `title` when hovered over, instead of `count`.
 </script>
 
 <template>
-  <yc-space size="large">
-    <yc-badge :count="5" title="Custom hover text">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge :count="-5" title="Negative">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-  </yc-space>
+  <sue-space size="large">
+    <sue-badge :count="5" title="Custom hover text">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge :count="-5" title="Negative">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+  </sue-space>
 </template>

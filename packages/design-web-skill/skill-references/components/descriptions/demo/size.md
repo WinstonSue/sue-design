@@ -99,20 +99,20 @@ const items = [
 </script>
 
 <template>
-  <yc-radio-group v-model:value="size">
-    <yc-radio value="medium">
+  <sue-radio-group v-model:value="size">
+    <sue-radio value="medium">
       medium
-    </yc-radio>
-    <yc-radio value="small">
+    </sue-radio>
+    <sue-radio value="small">
       small
-    </yc-radio>
-  </yc-radio-group>
+    </sue-radio>
+  </sue-radio-group>
   <br>
   <br>
-  <yc-descriptions title="User Info" :items="borderItems" bordered :size="size">
+  <sue-descriptions title="User Info" :items="borderItems" bordered :size="size">
     <template #contentRender="{ index, item }">
       <template v-if="index === 5">
-        <yc-badge status="processing" text="running" />
+        <sue-badge status="processing" text="running" />
       </template>
       <template v-if="item.key === '10'">
         Data disk type: MongoDB
@@ -129,15 +129,15 @@ const items = [
         <br>
       </template>
     </template>
-  </yc-descriptions>
+  </sue-descriptions>
   <br>
   <br>
-  <yc-descriptions title="Custom Size" :items="items" :size="size">
+  <sue-descriptions title="Custom Size" :items="items" :size="size">
     <template #extra>
-      <yc-button type="primary">
+      <sue-button type="primary">
         Edit
-      </yc-button>
+      </sue-button>
     </template>
-  </yc-descriptions>
+  </sue-descriptions>
 </template>
 ```

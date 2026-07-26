@@ -29,16 +29,16 @@ function stylesFn(info: any) {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-slider v-model:value="value" class="custom-slider" :styles="stylesObject" />
-    <yc-slider
+  <sue-flex vertical gap="middle">
+    <sue-slider v-model:value="value" class="custom-slider" :styles="stylesObject" />
+    <sue-slider
       v-model:value="valueVertical"
       class="custom-slider-vertical"
       orientation="vertical"
       reverse
       :styles="stylesFn"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>
@@ -48,14 +48,14 @@ function stylesFn(info: any) {
 .custom-slider-vertical {
   width: 100px;
 }
-.custom-slider-vertical:hover :deep(.yc-slider-handle):after {
+.custom-slider-vertical:hover :deep(.sue-slider-handle):after {
   box-shadow: 0 0 0 2px #722ed1;
 }
 
-.custom-slider-vertical :deep(.yc-slider-handle):hover::after,
-.custom-slider-vertical :deep(.yc-slider-handle):active::after,
-.custom-slider-vertical :deep(.yc-slider-handle):focus::after,
-.custom-slider-vertical :deep(.yc-slider-handle)::after {
+.custom-slider-vertical :deep(.sue-slider-handle):hover::after,
+.custom-slider-vertical :deep(.sue-slider-handle):active::after,
+.custom-slider-vertical :deep(.sue-slider-handle):focus::after,
+.custom-slider-vertical :deep(.sue-slider-handle)::after {
   box-shadow: 0 0 0 2px #722ed1;
 }
 </style>

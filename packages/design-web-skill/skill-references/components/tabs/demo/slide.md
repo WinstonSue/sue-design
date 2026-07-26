@@ -36,15 +36,15 @@ const activeKey = ref('0')
 
 <template>
   <div>
-    <yc-radio-group v-model:value="mode" style="margin-bottom: 8px;">
-      <yc-radio-button value="top">
+    <sue-radio-group v-model:value="mode" style="margin-bottom: 8px;">
+      <sue-radio-button value="top">
         Horizontal
-      </yc-radio-button>
-      <yc-radio-button value="left">
+      </sue-radio-button>
+      <sue-radio-button value="left">
         Vertical
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-tabs
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-tabs
       v-model:active-key="activeKey"
       :tab-placement="mode"
       style="height: 220px;"

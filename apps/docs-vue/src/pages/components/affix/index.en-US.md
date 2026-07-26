@@ -52,7 +52,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 **Note:** Children of `Affix` must not have the property `position: absolute`, but you can set `position: absolute` on `Affix` itself:
 
 ```html
-<yc-affix style="position: absolute;top: y; left: x">...</yc-affix>
+<sue-affix style="position: absolute;top: y; left: x">...</sue-affix>
 ```
 
 ## Design Token {#design-token}

@@ -69,14 +69,14 @@ function cssVarToTokenName(cssVar: string): string {
 }
 
 // Resolve CSS variable value to actual value
-// e.g., "var(--yc-font-size-heading-3)" -> actual value from defaultToken
+// e.g., "var(--sue-font-size-heading-3)" -> actual value from defaultToken
 function resolveValue(value: any): any {
   if (typeof value !== 'string') {
     return value
   }
 
-  // Match CSS variable pattern: var(--yc-xxx)
-  const cssVarMatch = value.match(/^var\(--yc-([^)]+)\)(.*)$/)
+  // Match CSS variable pattern: var(--sue-xxx)
+  const cssVarMatch = value.match(/^var\(--sue-([^)]+)\)(.*)$/)
   if (cssVarMatch && cssVarMatch[1]) {
     const tokenName = cssVarToTokenName(cssVarMatch[1])
     const suffix = cssVarMatch[2] // e.g., "px" or other suffix
@@ -92,12 +92,12 @@ function resolveValue(value: any): any {
   }
 
   // Handle complex expressions with multiple CSS variables
-  // e.g., "var(--yc-padding-md)px var(--yc-padding-content-horizontal-lg)px"
-  const complexMatch = value.match(/var\(--yc-([^)]+)\)/g)
+  // e.g., "var(--sue-padding-md)px var(--sue-padding-content-horizontal-lg)px"
+  const complexMatch = value.match(/var\(--sue-([^)]+)\)/g)
   if (complexMatch && complexMatch.length > 0) {
     let resolvedValue = value
     for (const match of complexMatch) {
-      const varName = match.match(/var\(--yc-([^)]+)\)/)?.[1]
+      const varName = match.match(/var\(--sue-([^)]+)\)/)?.[1]
       if (varName != null) {
         const tokenName = cssVarToTokenName(varName)
         const tokenValue = (defaultToken as Record<string, any>)[tokenName]
@@ -214,7 +214,7 @@ const globalOpen = ref(import.meta.env.DEV)
 
 // Code generation
 const componentCode = computed(() => {
-  return `<yc-config-provider
+  return `<sue-config-provider
   :theme="{
     components: {
       ${props.component}: {
@@ -224,11 +224,11 @@ const componentCode = computed(() => {
   }"
 >
   ...
-</yc-config-provider>`
+</sue-config-provider>`
 })
 
 const globalCode = computed(() => {
-  return `<yc-config-provider
+  return `<sue-config-provider
   :theme="{
     token: {
       /* ${t('components.componentTokenTable.globalComment')} */
@@ -236,7 +236,7 @@ const globalCode = computed(() => {
   }"
 >
   ...
-</yc-config-provider>`
+</sue-config-provider>`
 })
 </script>
 
@@ -249,9 +249,9 @@ const globalCode = computed(() => {
           class="text-16px transition-all duration-300"
           :rotate="componentOpen ? 90 : 0"
         />
-        <yc-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
+        <sue-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
           {{ t('components.componentTokenTable.componentToken') }}
-          <yc-popover
+          <sue-popover
             destroy-on-hidden
             :overlay-style="{ width: '400px' }"
           >
@@ -268,12 +268,12 @@ const globalCode = computed(() => {
               <QuestionCircleOutlined style="margin-inline-end: 4px;" />
               {{ t('components.componentTokenTable.help') }}
             </span>
-          </yc-popover>
-        </yc-flex>
+          </sue-popover>
+        </sue-flex>
       </div>
       <div v-if="componentOpen">
-        <yc-config-provider :theme="{ token: { borderRadius: 0 } }">
-          <yc-table
+        <sue-config-provider :theme="{ token: { borderRadius: 0 } }">
+          <sue-table
             size="middle"
             :columns="columns"
             bordered
@@ -307,8 +307,8 @@ const globalCode = computed(() => {
                 </template>
               </template>
             </template>
-          </yc-table>
-        </yc-config-provider>
+          </sue-table>
+        </sue-config-provider>
       </div>
     </div>
 
@@ -319,9 +319,9 @@ const globalCode = computed(() => {
           class="text-16px transition-all duration-300"
           :rotate="globalOpen ? 90 : 0"
         />
-        <yc-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
+        <sue-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
           {{ t('components.componentTokenTable.globalToken') }}
-          <yc-popover
+          <sue-popover
             destroy-on-hidden
             :overlay-style="{ width: '400px' }"
           >
@@ -338,12 +338,12 @@ const globalCode = computed(() => {
               <QuestionCircleOutlined style="margin-inline-end: 4px;" />
               {{ t('components.componentTokenTable.help') }}
             </span>
-          </yc-popover>
-        </yc-flex>
+          </sue-popover>
+        </sue-flex>
       </div>
       <div v-if="globalOpen">
-        <yc-config-provider :theme="{ token: { borderRadius: 0 } }">
-          <yc-table
+        <sue-config-provider :theme="{ token: { borderRadius: 0 } }">
+          <sue-table
             size="middle"
             :columns="columns"
             bordered
@@ -377,8 +377,8 @@ const globalCode = computed(() => {
                 </template>
               </template>
             </template>
-          </yc-table>
-        </yc-config-provider>
+          </sue-table>
+        </sue-config-provider>
       </div>
     </div>
   </div>

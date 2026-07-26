@@ -7,11 +7,11 @@ A simple card only containing a content area.
 </docs>
 
 <template>
-  <yc-card style="width: 300px">
+  <sue-card style="width: 300px">
     <p>Card content</p>
     <p>Card content</p>
     <p>Card content</p>
-  </yc-card>
+  </sue-card>
 </template>
 
 <style scoped>

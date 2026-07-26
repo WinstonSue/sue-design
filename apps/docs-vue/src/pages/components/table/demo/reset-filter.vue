@@ -123,16 +123,16 @@ function setAgeSort() {
 </script>
 
 <template>
-  <yc-space style="margin-bottom: 16px">
-    <yc-button @click="setAgeSort">
+  <sue-space style="margin-bottom: 16px">
+    <sue-button @click="setAgeSort">
       Sort age
-    </yc-button>
-    <yc-button @click="clearFilters">
+    </sue-button>
+    <sue-button @click="clearFilters">
       Clear filters
-    </yc-button>
-    <yc-button @click="clearAll">
+    </sue-button>
+    <sue-button @click="clearAll">
       Clear filters and sorters
-    </yc-button>
-  </yc-space>
-  <yc-table :columns="columns" :data-source="dataSource" @change="handleChange" />
+    </sue-button>
+  </sue-space>
+  <sue-table :columns="columns" :data-source="dataSource" @change="handleChange" />
 </template>

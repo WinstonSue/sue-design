@@ -136,25 +136,25 @@ const BasicLayout = defineComponent<BasicPropsWithTagName>(
 
 const Layout = generator({
   tagName: 'div',
-  displayName: 'YcLayout',
+  displayName: 'SueLayout',
 })(BasicLayout)
 
 const Header = generator({
   suffixCls: 'header',
   tagName: 'header',
-  displayName: 'YcLayoutHeader',
+  displayName: 'SueLayoutHeader',
 })(Basic)
 
 const Footer = generator({
   suffixCls: 'footer',
   tagName: 'footer',
-  displayName: 'YcLayoutFooter',
+  displayName: 'SueLayoutFooter',
 })(Basic)
 
 const Content = generator({
   suffixCls: 'content',
   tagName: 'main',
-  displayName: 'YcLayoutContent',
+  displayName: 'SueLayoutContent',
 })(Basic)
 
 export { Content, Footer, Header }

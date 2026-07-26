@@ -26,13 +26,13 @@ const handleChange: UploadEmits['change'] = (info) => {
 </script>
 
 <template>
-  <yc-upload :before-upload="beforeUpload" @change="handleChange">
-    <yc-button>
+  <sue-upload :before-upload="beforeUpload" @change="handleChange">
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Upload png only
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

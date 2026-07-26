@@ -63,10 +63,10 @@ const items = [
 </script>
 
 <template>
-  <yc-descriptions title="User Info" :items="items" bordered layout="vertical">
+  <sue-descriptions title="User Info" :items="items" bordered layout="vertical">
     <template #contentRender="{ index, item }">
       <template v-if="index === 5">
-        <yc-badge status="processing" text="running" />
+        <sue-badge status="processing" text="running" />
       </template>
       <template v-if="item.key === '10'">
         Data disk type: MongoDB
@@ -83,6 +83,6 @@ const items = [
         <br>
       </template>
     </template>
-  </yc-descriptions>
+  </sue-descriptions>
 </template>
 ```

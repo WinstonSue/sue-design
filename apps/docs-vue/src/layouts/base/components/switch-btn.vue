@@ -11,8 +11,8 @@ const emit = defineEmits<{
 </script>
 
 <template>
-  <yc-tooltip :title="value === 1 ? tooltip1 : tooltip2">
-    <yc-button type="text" class="yc-switch-btn" @click="emit('click', value === 1 ? 2 : 1)">
+  <sue-tooltip :title="value === 1 ? tooltip1 : tooltip2">
+    <sue-button type="text" class="sue-switch-btn" @click="emit('click', value === 1 ? 2 : 1)">
       <div class="btn-inner">
         <template v-if="pure">
           <template v-if="value === 1">
@@ -33,14 +33,14 @@ const emit = defineEmits<{
           </div>
         </template>
       </div>
-    </yc-button>
-  </yc-tooltip>
+    </sue-button>
+  </sue-tooltip>
 </template>
 
 <style scoped>
-.yc-switch-btn {
+.sue-switch-btn {
   --base-size: 1.2em;
-  @apply w-[var(--yc-control-height)];
+  @apply w-[var(--sue-control-height)];
   .btn-inner {
     transition: all 0.3s;
     display: flex;
@@ -61,14 +61,14 @@ const emit = defineEmits<{
     position: absolute;
     font-size: var(--base-size);
     line-height: 1;
-    @apply border-1 border-solid yc-border-text yc-color-text;
+    @apply border-1 border-solid sue-border-text sue-color-text;
   }
 
   .label1-style {
     inset-inline-start: -5%;
     top: 0;
     z-index: 1;
-    @apply yc-bg-text yc-color-container;
+    @apply sue-bg-text sue-color-container;
     transform: scale(0.7);
     transform-origin: 0 0;
   }

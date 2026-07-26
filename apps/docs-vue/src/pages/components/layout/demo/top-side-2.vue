@@ -42,30 +42,30 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-layout>
-    <yc-layout-header class="demo-header">
+  <sue-layout>
+    <sue-layout-header class="demo-header">
       <div class="demo-logo" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="horizontal"
         :default-selected-keys="['2']"
         :items="items1"
         class="demo-menu"
       />
-    </yc-layout-header>
-    <yc-layout>
-      <yc-layout-sider :width="200" :style="{ background: token.colorBgContainer }">
-        <yc-menu
+    </sue-layout-header>
+    <sue-layout>
+      <sue-layout-sider :width="200" :style="{ background: token.colorBgContainer }">
+        <sue-menu
           mode="inline"
           :default-selected-keys="['1']"
           :default-open-keys="['sub1']"
           :items="items2"
           class="demo-sider-menu"
         />
-      </yc-layout-sider>
-      <yc-layout class="demo-main">
-        <yc-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
-        <yc-layout-content
+      </sue-layout-sider>
+      <sue-layout class="demo-main">
+        <sue-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
+        <sue-layout-content
           class="demo-content"
           :style="{
             background: token.colorBgContainer,
@@ -73,10 +73,10 @@ const breadcrumbItems: BreadcrumbItemType[] = [
           }"
         >
           Content
-        </yc-layout-content>
-      </yc-layout>
-    </yc-layout>
-  </yc-layout>
+        </sue-layout-content>
+      </sue-layout>
+    </sue-layout>
+  </sue-layout>
 </template>
 
 <style scoped>

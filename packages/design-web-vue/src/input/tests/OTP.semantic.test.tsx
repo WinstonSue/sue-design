@@ -23,19 +23,19 @@ describe('otp.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-otp')
+    const rootElement = wrapper.find('.sue-otp')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
 
     // input
-    const inputElements = wrapper.findAll('.yc-otp-input')
+    const inputElements = wrapper.findAll('.sue-otp-input')
     expect(inputElements.length).toBeGreaterThan(0)
     inputElements.forEach((input) => {
       expect(input.classes()).toContain('custom-input')
     })
 
     // separator
-    const separatorElements = wrapper.findAll('.yc-otp-separator')
+    const separatorElements = wrapper.findAll('.sue-otp-separator')
     expect(separatorElements.length).toBeGreaterThan(0)
     separatorElements.forEach((separator) => {
       expect(separator.classes()).toContain('custom-separator')
@@ -61,13 +61,13 @@ describe('otp.Semantic', () => {
     })
 
     // root
-    const rootElement = wrapper.find('.yc-otp')
+    const rootElement = wrapper.find('.sue-otp')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('padding: 10px')
 
     // input
-    const inputElements = wrapper.findAll('.yc-otp-input')
+    const inputElements = wrapper.findAll('.sue-otp-input')
     expect(inputElements.length).toBeGreaterThan(0)
     inputElements.forEach((input) => {
       expect(input.classes()).toContain('custom-input')
@@ -75,7 +75,7 @@ describe('otp.Semantic', () => {
     })
 
     // separator
-    const separatorElements = wrapper.findAll('.yc-otp-separator')
+    const separatorElements = wrapper.findAll('.sue-otp-separator')
     expect(separatorElements.length).toBeGreaterThan(0)
     separatorElements.forEach((separator) => {
       expect(separator.classes()).toContain('custom-separator')

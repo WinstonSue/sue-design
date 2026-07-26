@@ -95,20 +95,20 @@ function handleDelete(key: string) {
 
 <template>
   <div style="margin-bottom: 16px">
-    <yc-button type="primary" @click="handleAdd">
+    <sue-button type="primary" @click="handleAdd">
       Add a row
-    </yc-button>
+    </sue-button>
   </div>
-  <yc-table :columns="columns" :data-source="dataSource" bordered>
+  <sue-table :columns="columns" :data-source="dataSource" bordered>
     <template #bodyCell="{ column, record, text }">
       <template v-if="column.key === 'operation'">
-        <yc-popconfirm title="Sure to delete?" @confirm="handleDelete(record.key)">
+        <sue-popconfirm title="Sure to delete?" @confirm="handleDelete(record.key)">
           <a>Delete</a>
-        </yc-popconfirm>
+        </sue-popconfirm>
       </template>
       <template v-else-if="editableColumns.has(String(column.dataIndex))">
         <template v-if="editing && editing.key === record.key && editing.dataIndex === column.dataIndex">
-          <yc-input
+          <sue-input
             v-model:value="inputValue"
             @keyup.enter="saveEdit(record)"
             @blur="saveEdit(record)"
@@ -119,7 +119,7 @@ function handleDelete(key: string) {
         </template>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style>

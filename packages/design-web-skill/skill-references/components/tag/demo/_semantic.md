@@ -26,12 +26,12 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-tag closable :classes="classes">
+      <sue-tag closable :classes="classes">
         <template #icon>
           <AntDesignOutlined />
         </template>
         Ant Design
-      </yc-tag>
+      </sue-tag>
     </template>
   </SemanticPreview>
 </template>

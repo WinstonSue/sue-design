@@ -48,12 +48,12 @@ function getMonthData(value: any) {
 </script>
 
 <template>
-  <yc-calendar>
+  <sue-calendar>
     <template #cellRender="{ date, info }">
       <template v-if="info.type === 'date'">
         <ul class="events">
           <li v-for="item in getListData(date)" :key="item.content">
-            <yc-badge :status="item.type as BadgeProps['status']" :text="item.content" />
+            <sue-badge :status="item.type as BadgeProps['status']" :text="item.content" />
           </li>
         </ul>
       </template>
@@ -64,7 +64,7 @@ function getMonthData(value: any) {
         </div>
       </template>
     </template>
-  </yc-calendar>
+  </sue-calendar>
 </template>
 
 <style scoped>
@@ -74,7 +74,7 @@ function getMonthData(value: any) {
   list-style: none;
 }
 
-.events .yc-badge-status {
+.events .sue-badge-status {
   width: 100%;
   overflow: hidden;
   font-size: 12px;

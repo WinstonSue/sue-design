@@ -1,5 +1,6 @@
 import React from 'react';
-import { Flex, Table, Typography } from '@sue/design-web-react';
+import { Flex, Table } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { TableColumnsType } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 

@@ -85,9 +85,9 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
 </script>
 
 <template>
-  <yc-form :label-col="{ span: 4 }">
-    <yc-form-item label="Photos" name="photos">
-      <yc-upload
+  <sue-form :label-col="{ span: 4 }">
+    <sue-form-item label="Photos" name="photos">
+      <sue-upload
         v-model:file-list="fileList"
         name="file"
         :action="ossData?.host"
@@ -96,13 +96,13 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
         :on-remove="handleRemove"
         @change="handleChange"
       >
-        <yc-button>
+        <sue-button>
           <template #icon>
             <UploadOutlined />
           </template>
           Click to Upload
-        </yc-button>
-      </yc-upload>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-upload>
+    </sue-form-item>
+  </sue-form>
 </template>

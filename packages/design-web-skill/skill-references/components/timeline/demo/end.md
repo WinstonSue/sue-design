@@ -30,6 +30,6 @@ const items = [
 </script>
 
 <template>
-  <yc-timeline mode="right" :items="items" />
+  <sue-timeline mode="right" :items="items" />
 </template>
 ```

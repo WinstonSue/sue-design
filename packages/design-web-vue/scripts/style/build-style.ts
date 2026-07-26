@@ -10,7 +10,7 @@ import * as _antd from '../../dist/components.js'
 const antd = (_antd as any).components_exports ?? _antd
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const distOutput = path.resolve(__dirname, '../../dist/yc.css')
+const distOutput = path.resolve(__dirname, '../../dist/sue.css')
 
 const blackList = ['ConfigProvider', 'Grid']
 

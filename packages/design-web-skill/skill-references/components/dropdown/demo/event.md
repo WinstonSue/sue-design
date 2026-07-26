@@ -36,13 +36,13 @@ const items: MenuItemType[] = [
 
 <template>
   <ContextHolder />
-  <yc-dropdown :menu="{ items }" @menu-click="onClick">
+  <sue-dropdown :menu="{ items }" @menu-click="onClick">
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Hover me, Click menu item
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>
 ```

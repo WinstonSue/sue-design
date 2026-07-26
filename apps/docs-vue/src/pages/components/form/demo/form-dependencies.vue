@@ -39,7 +39,7 @@ const confirmRules = [
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     name="dependencies"
     :model="model"
@@ -47,15 +47,15 @@ const confirmRules = [
     style="max-width: 600px"
     layout="vertical"
   >
-    <yc-alert title="Try modify `Password2` and then modify `Password`" type="info" show-icon />
+    <sue-alert title="Try modify `Password2` and then modify `Password`" type="info" show-icon />
 
-    <yc-form-item label="Password" name="password" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.password" />
-    </yc-form-item>
+    <sue-form-item label="Password" name="password" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.password" />
+    </sue-form-item>
 
-    <yc-form-item label="Confirm Password" name="password2" :rules="confirmRules">
-      <yc-input v-model:value="model.password2" />
-    </yc-form-item>
+    <sue-form-item label="Confirm Password" name="password2" :rules="confirmRules">
+      <sue-input v-model:value="model.password2" />
+    </sue-form-item>
 
     <div>
       <p>
@@ -63,5 +63,5 @@ const confirmRules = [
       </p>
       <pre>{{ JSON.stringify(model, null, 2) }}</pre>
     </div>
-  </yc-form>
+  </sue-form>
 </template>

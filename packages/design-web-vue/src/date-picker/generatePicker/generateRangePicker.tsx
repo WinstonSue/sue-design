@@ -342,7 +342,7 @@ function generateRangePicker<DateType extends AnyObject = AnyObject>(generateCon
       }
     },
     {
-      name: 'YcRangePicker',
+      name: 'SueRangePicker',
       inheritAttrs: false,
     },
   )

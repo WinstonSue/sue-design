@@ -23,7 +23,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div :style="{ display: 'flex', flexDirection: 'column', gap: '16px' }">
-        <yc-input-number
+        <sue-input-number
           prefix="￥"
           suffix="RMB"
           :default-value="100"
@@ -31,7 +31,7 @@ const semantics = computed(() => [
           :styles="{ actions: { opacity: 1, width: '24px' }, suffix: { marginRight: '28px' } }"
           :classes="classes"
         />
-        <yc-input-number
+        <sue-input-number
           :default-value="100"
           :style="{ width: '200px' }"
           :styles="{ actions: { opacity: 1, width: '24px' }, suffix: { marginRight: '28px' } }"

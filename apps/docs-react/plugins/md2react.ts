@@ -30,7 +30,9 @@ export function md2reactPlugin(): Plugin {
       }
       const html = await md.renderAsync(code, env)
       const frontmatter = (env as { frontmatter?: Record<string, unknown> }).frontmatter ?? {}
-      const title = (env as { title?: string }).title ?? frontmatter.title ?? ''
+      const envTitle = (env as { title?: string }).title
+      const fmTitle = typeof frontmatter.title === 'string' ? frontmatter.title : ''
+      const title = (envTitle && String(envTitle).trim()) || fmTitle || ''
       return {
         code: `
 import { createElement } from 'react'

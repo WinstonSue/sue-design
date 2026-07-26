@@ -12,7 +12,7 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-float-button-group
+  <sue-float-button-group
     trigger="click"
     type="primary"
     shape="square"
@@ -21,15 +21,15 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     <template #icon>
       <CustomerServiceOutlined />
     </template>
-    <yc-float-button />
-    <yc-float-button>
+    <sue-float-button />
+    <sue-float-button>
       <template #icon>
         <CommentOutlined />
       </template>
-    </yc-float-button>
-  </yc-float-button-group>
+    </sue-float-button>
+  </sue-float-button-group>
 
-  <yc-float-button-group
+  <sue-float-button-group
     trigger="hover"
     type="primary"
     style="inset-inline-end: 94px"
@@ -37,13 +37,13 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     <template #icon>
       <CustomerServiceOutlined />
     </template>
-    <yc-float-button />
-    <yc-float-button>
+    <sue-float-button />
+    <sue-float-button>
       <template #icon>
         <CommentOutlined />
       </template>
-    </yc-float-button>
-  </yc-float-button-group>
+    </sue-float-button>
+  </sue-float-button-group>
 </template>
 
 <style scoped>

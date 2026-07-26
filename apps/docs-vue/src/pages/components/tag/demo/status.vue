@@ -27,18 +27,18 @@ const presets = [
 
 <template>
   <div v-for="variant in variants" :key="variant">
-    <yc-divider title-placement="start">
+    <sue-divider title-placement="start">
       {{ variant }}
-    </yc-divider>
-    <yc-flex gap="small" wrap align="center">
+    </sue-divider>
+    <sue-flex gap="small" wrap align="center">
       <template v-for="preset in presets" :key="preset.status">
-        <yc-tag :variant="variant" :color="preset.status">
+        <sue-tag :variant="variant" :color="preset.status">
           <template #icon>
             <component :is="preset.icon" :spin="preset.icon === SyncOutlined" />
           </template>
           {{ preset.status }}
-        </yc-tag>
+        </sue-tag>
       </template>
-    </yc-flex>
+    </sue-flex>
   </div>
 </template>

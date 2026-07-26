@@ -63,8 +63,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
 </script>
 
 <template>
-  <yc-flex gap="middle" wrap>
-    <yc-upload
+  <sue-flex gap="middle" wrap>
+    <sue-upload
       name="avatar"
       list-type="picture-card"
       class="avatar-uploader"
@@ -87,9 +87,9 @@ const handleChange: UploadEmits['change'] = async (info) => {
           Upload
         </div>
       </button>
-    </yc-upload>
+    </sue-upload>
 
-    <yc-upload
+    <sue-upload
       name="avatar"
       list-type="picture-circle"
       class="avatar-uploader"
@@ -112,7 +112,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
           Upload
         </div>
       </button>
-    </yc-upload>
-  </yc-flex>
+    </sue-upload>
+  </sue-flex>
 </template>
 ```

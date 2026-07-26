@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react'
 import type { RouteObject } from 'react-router-dom'
+import DocsRouteError from '@/components/DocsRouteError'
 import DocsLayout from '@/layouts/DocsLayout'
 import Home from '@/pages/Home'
 
@@ -22,6 +23,7 @@ function buildComponentRoutes(): RouteObject[] {
     const loadEn = enComponents[filePath]
     routes.push({
       path: `/components/${slug}`,
+      errorElement: <DocsRouteError />,
       lazy: async () => {
         const mod = await loadEn()
         return { Component: mod.default }
@@ -32,6 +34,7 @@ function buildComponentRoutes(): RouteObject[] {
     if (loadCn) {
       routes.push({
         path: `/components/${slug}-cn`,
+        errorElement: <DocsRouteError />,
         lazy: async () => {
           const mod = await loadCn()
           return { Component: mod.default }
@@ -56,6 +59,7 @@ function buildGuideRoutes(): RouteObject[] {
     const load = guideDocs[filePath]
     routes.push({
       path: routePath,
+      errorElement: <DocsRouteError />,
       lazy: async () => {
         const mod = await load()
         return { Component: mod.default }

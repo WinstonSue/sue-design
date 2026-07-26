@@ -56,7 +56,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | title | The text shown in the tooltip | VueNode | - | - |
 | overlay | Legacy alias of `title` | VueNode | - | - |
 | openClass | Class added to child when tooltip is open | string | - | - |
-| unique | Enable unique display inside `YcUniqueProvider`/ConfigProvider | boolean | - | - |
+| unique | Enable unique display inside `SueUniqueProvider`/ConfigProvider | boolean | - | - |
 
 ### Events
 

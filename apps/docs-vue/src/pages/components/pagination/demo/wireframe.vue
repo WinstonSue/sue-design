@@ -7,12 +7,12 @@ Wireframe style.
 </docs>
 
 <template>
-  <yc-config-provider :theme="{ token: { wireframe: true } }">
-    <yc-space direction="vertical" size="medium" style="width: 100%">
-      <yc-pagination show-size-changer :default-current="3" :total="500" />
-      <yc-pagination show-size-changer :default-current="3" :total="500" disabled />
-      <yc-pagination size="small" :default-current="50" :total="500" />
-      <yc-pagination size="small" :default-current="50" :total="500" disabled />
-    </yc-space>
-  </yc-config-provider>
+  <sue-config-provider :theme="{ token: { wireframe: true } }">
+    <sue-space direction="vertical" size="medium" style="width: 100%">
+      <sue-pagination show-size-changer :default-current="3" :total="500" />
+      <sue-pagination show-size-changer :default-current="3" :total="500" disabled />
+      <sue-pagination size="small" :default-current="50" :total="500" />
+      <sue-pagination size="small" :default-current="50" :total="500" disabled />
+    </sue-space>
+  </sue-config-provider>
 </template>

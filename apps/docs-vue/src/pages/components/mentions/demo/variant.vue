@@ -7,10 +7,10 @@ Variants of Mentions, there are four variants: `outlined` `filled` `borderless` 
 </docs>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions placeholder="Outlined" />
-    <yc-mentions placeholder="Filled" variant="filled" />
-    <yc-mentions placeholder="Borderless" variant="borderless" />
-    <yc-mentions placeholder="Underlined" variant="underlined" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-mentions placeholder="Outlined" />
+    <sue-mentions placeholder="Filled" variant="filled" />
+    <sue-mentions placeholder="Borderless" variant="borderless" />
+    <sue-mentions placeholder="Underlined" variant="underlined" />
+  </sue-flex>
 </template>

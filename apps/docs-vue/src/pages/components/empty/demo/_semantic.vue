@@ -20,20 +20,20 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-empty
+      <sue-empty
         :image="1"
         :styles="{ image: { height: '60px' } }"
         :classes="classes"
       >
         <template #description>
-          <yc-editable-text>
+          <sue-editable-text>
             Customize <a href="#API">Description</a>
-          </yc-editable-text>
+          </sue-editable-text>
         </template>
-        <yc-button type="primary">
+        <sue-button type="primary">
           Create Now
-        </yc-button>
-      </yc-empty>
+        </sue-button>
+      </sue-empty>
     </template>
   </SemanticPreview>
 </template>

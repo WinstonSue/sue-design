@@ -10,7 +10,7 @@ describe('input', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(Input)
-    expect(wrapper.find('.yc-input').exists()).toBe(true)
+    expect(wrapper.find('.sue-input').exists()).toBe(true)
   })
 
   it('should support v-model:value', async () => {
@@ -48,7 +48,7 @@ describe('input', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-input-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-disabled').exists()).toBe(true)
     expect(wrapper.find('input').attributes('disabled')).toBeDefined()
   })
 
@@ -68,7 +68,7 @@ describe('input', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-input-clear-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-clear-icon').exists()).toBe(true)
   })
 
   it('should trigger onClear when clear button is clicked', async () => {
@@ -81,7 +81,7 @@ describe('input', () => {
       },
     })
 
-    await wrapper.find('.yc-input-clear-icon').trigger('click')
+    await wrapper.find('.sue-input-clear-icon').trigger('click')
     expect(onClear).toHaveBeenCalled()
   })
 
@@ -91,7 +91,7 @@ describe('input', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-input-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-error').exists()).toBe(true)
   })
 
   it('should support warning status', () => {
@@ -100,19 +100,19 @@ describe('input', () => {
         status: 'warning',
       },
     })
-    expect(wrapper.find('.yc-input-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-warning').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(Input, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-input-lg').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-input-lg').exists()).toBe(true)
 
     const wrapperSmall = mount(Input, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-input-sm').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-input-sm').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -178,7 +178,7 @@ describe('input', () => {
         data-id="12345"
       />
     ))
-    const input = wrapper.find('.yc-input')
+    const input = wrapper.find('.sue-input')
     expect(input.attributes('data-test')).toBe('test-id')
     expect(input.attributes('data-id')).toBe('12345')
   })
@@ -187,17 +187,17 @@ describe('input', () => {
     const wrapperOutlined = mount(Input, {
       props: { variant: 'outlined' },
     })
-    expect(wrapperOutlined.find('.yc-input-outlined').exists()).toBe(true)
+    expect(wrapperOutlined.find('.sue-input-outlined').exists()).toBe(true)
 
     const wrapperFilled = mount(Input, {
       props: { variant: 'filled' },
     })
-    expect(wrapperFilled.find('.yc-input-filled').exists()).toBe(true)
+    expect(wrapperFilled.find('.sue-input-filled').exists()).toBe(true)
 
     const wrapperBorderless = mount(Input, {
       props: { variant: 'borderless' },
     })
-    expect(wrapperBorderless.find('.yc-input-borderless').exists()).toBe(true)
+    expect(wrapperBorderless.find('.sue-input-borderless').exists()).toBe(true)
   })
 
   it('should support global variant from ConfigProvider', () => {
@@ -208,7 +208,7 @@ describe('input', () => {
       },
     })
 
-    expect(wrapper.find('.yc-input-filled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-filled').exists()).toBe(true)
   })
 
   it('should support prefix and suffix', () => {
@@ -218,8 +218,8 @@ describe('input', () => {
         suffix: 'Suffix',
       },
     })
-    expect(wrapper.find('.yc-input-prefix').exists()).toBe(true)
-    expect(wrapper.find('.yc-input-suffix').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-prefix').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-suffix').exists()).toBe(true)
   })
 
   it('should support maxlength', () => {
@@ -239,7 +239,7 @@ describe('input', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-input-show-count-suffix').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-show-count-suffix').exists()).toBe(true)
   })
 
   it('should support type prop', () => {
@@ -265,7 +265,7 @@ describe('input', () => {
       const wrapper = mount(Input, {
         props: { changeOnComposing: true },
       })
-      expect(wrapper.find('.yc-input').exists()).toBe(true)
+      expect(wrapper.find('.sue-input').exists()).toBe(true)
     })
 
     it('should render with ConfigProvider changeOnComposing', () => {
@@ -277,7 +277,7 @@ describe('input', () => {
           default: () => h(Input),
         },
       })
-      expect(wrapper.find('.yc-input').exists()).toBe(true)
+      expect(wrapper.find('.sue-input').exists()).toBe(true)
     })
 
     it('should accept component prop alongside ConfigProvider', () => {
@@ -289,7 +289,7 @@ describe('input', () => {
           default: () => h(Input, { changeOnComposing: false }),
         },
       })
-      expect(wrapper.find('.yc-input').exists()).toBe(true)
+      expect(wrapper.find('.sue-input').exists()).toBe(true)
     })
   })
 })

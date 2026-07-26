@@ -24,24 +24,24 @@ const InternalPanel = (Modal as any)._InternalPanelDoNotUseOrYouWillBeFired
       title="Custom Footer Render"
       style="width: 380px; height: 200px"
     >
-      <yc-editable-paragraph>
+      <sue-editable-paragraph>
         <a href="">
           Feature #44318
         </a>
-      </yc-editable-paragraph>
+      </sue-editable-paragraph>
       <template #footer="{ originNode, extra: { OkBtn, CancelBtn } }">
-        <yc-space vertical>
-          <yc-space>
+        <sue-space vertical>
+          <sue-space>
             <component :is="originNode" />
-          </yc-space>
-          <yc-space>
+          </sue-space>
+          <sue-space>
             <component :is="CancelBtn" />
-            <yc-button danger type="primary">
+            <sue-button danger type="primary">
               Custom
-            </yc-button>
+            </sue-button>
             <component :is="OkBtn" />
-          </yc-space>
-        </yc-space>
+          </sue-space>
+        </sue-space>
       </template>
     </InternalPanel>
   </div>

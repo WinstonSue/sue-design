@@ -58,12 +58,12 @@ const stylesFn: MasonryProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical :gap="24">
+  <sue-flex vertical :gap="24">
     <div>
-      <yc-editable-text :level="4">
+      <sue-editable-text :level="4">
         classNames and styles Object
-      </yc-editable-text>
-      <yc-masonry
+      </sue-editable-text>
+      <sue-masonry
         :columns="4"
         :gutter="16"
         :items="items"
@@ -71,18 +71,18 @@ const stylesFn: MasonryProps['styles'] = (info) => {
         :styles="styles"
       >
         <template #itemRender="{ data, index }">
-          <yc-card size="small" :style="{ height: `${data}px` }">
+          <sue-card size="small" :style="{ height: `${data}px` }">
             {{ index + 1 }}
-          </yc-card>
+          </sue-card>
         </template>
-      </yc-masonry>
+      </sue-masonry>
     </div>
-    <yc-divider />
+    <sue-divider />
     <div>
-      <yc-editable-text :level="4">
+      <sue-editable-text :level="4">
         classNames and styles Function
-      </yc-editable-text>
-      <yc-masonry
+      </sue-editable-text>
+      <sue-masonry
         :columns="3"
         :gutter="12"
         :items="items.slice(0, 6)"
@@ -90,13 +90,13 @@ const stylesFn: MasonryProps['styles'] = (info) => {
         :styles="stylesFn"
       >
         <template #itemRender="{ data, index }">
-          <yc-card size="small" :style="{ height: `${data}px` }">
+          <sue-card size="small" :style="{ height: `${data}px` }">
             {{ index + 1 }}
-          </yc-card>
+          </sue-card>
         </template>
-      </yc-masonry>
+      </sue-masonry>
     </div>
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

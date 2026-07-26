@@ -8,6 +8,6 @@ Triggers event for customizing color panels, provide options `click` and `hover`
 
 ```vue
 <template>
-  <yc-color-picker default-value="#1677ff" trigger="hover" />
+  <sue-color-picker default-value="#1677ff" trigger="hover" />
 </template>
 ```

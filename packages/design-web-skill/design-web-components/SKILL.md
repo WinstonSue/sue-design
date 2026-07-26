@@ -18,8 +18,8 @@ description: Ylib Design Web 组件 API 参考。用于查询 @sue/design-web-vu
 ## 使用方式
 
 - 从统一入口 `@sue/design-web-vue` 导入可用组件。
-- 在 Vue 模板中，全局注册的组件默认使用 `yc-` 标签前缀，例如 `<yc-button>` 和 `<yc-config-provider>`。
-- 在 JSX／TSX 中，优先使用 `import { Button } from '@sue/design-web-vue'` 这样的具名导入并渲染 `<Button />`；除非宿主项目明确如此配置，否则不要在 TSX 中依赖全局 `yc-*` 注册。
+- 在 Vue 模板中，全局注册的组件默认使用 `sue-` 标签前缀，例如 `<sue-button>` 和 `<sue-config-provider>`。
+- 在 JSX／TSX 中，优先使用 `import { Button } from '@sue/design-web-vue'` 这样的具名导入并渲染 `<Button />`；除非宿主项目明确如此配置，否则不要在 TSX 中依赖全局 `sue-*` 注册。
 - 先查看每个组件的 `docs.md`，了解组件选择、`When To Use` 指引、相关组件取舍、props、events、slots、方法与示例索引。
 - 加载示例前，使用 `docs.md` 中的 `When To Use` 要点选择最相关的示例路径。
 - 只有在需要具体 Vue 用法代码时才查看组件的 `demo/` 目录。`demo/*.md` 是完整示例代码的来源；除小型 API／类型／配置片段外，`docs.md` 有意不包含完整用法示例。

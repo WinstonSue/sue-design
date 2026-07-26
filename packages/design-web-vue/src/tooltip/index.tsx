@@ -353,14 +353,14 @@ const InternalTooltip = defineComponent<
     }
   },
   {
-    name: 'YcTooltip',
+    name: 'SueTooltip',
     inheritAttrs: false,
   },
 )
 
 ;(InternalTooltip as any).install = (app: App) => {
   app.component(InternalTooltip.name, InternalTooltip)
-  app.component('YcUniqueProvider', UniqueProvider)
+  app.component('SueUniqueProvider', UniqueProvider)
 }
 
 ;(InternalTooltip as any).UniqueProvider = UniqueProvider

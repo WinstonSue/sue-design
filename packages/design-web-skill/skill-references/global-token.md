@@ -3,7 +3,7 @@
 Use these variables through `ConfigProvider` `theme.token` to define global Design Tokens. This table lists definitions only and does not include values.
 
 ```vue
-<yc-config-provider
+<sue-config-provider
   :theme="{
     token: {
       // Global token configuration
@@ -11,7 +11,7 @@ Use these variables through `ConfigProvider` `theme.token` to define global Desi
   }"
 >
   ...
-</yc-config-provider>
+</sue-config-provider>
 ```
 
 ## Spacing Presets {#spacing-presets}

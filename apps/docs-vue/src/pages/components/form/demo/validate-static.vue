@@ -11,60 +11,60 @@ import { SmileOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     :label-col="{ xs: { span: 24 }, sm: { span: 6 } }"
     :wrapper-col="{ xs: { span: 24 }, sm: { span: 14 } }"
     style="max-width: 600px"
   >
-    <yc-form-item
+    <sue-form-item
       label="Fail"
       validate-status="error"
       help="Should be combination of numbers & alphabets"
     >
-      <yc-input placeholder="unavailable choice" />
-    </yc-form-item>
+      <sue-input placeholder="unavailable choice" />
+    </sue-form-item>
 
-    <yc-form-item label="Warning" validate-status="warning">
-      <yc-input placeholder="Warning">
+    <sue-form-item label="Warning" validate-status="warning">
+      <sue-input placeholder="Warning">
         <template #prefix>
           <SmileOutlined />
         </template>
-      </yc-input>
-    </yc-form-item>
+      </sue-input>
+    </sue-form-item>
 
-    <yc-form-item
+    <sue-form-item
       label="Validating"
       has-feedback
       validate-status="validating"
       help="The information is being validated..."
     >
-      <yc-input placeholder="I'm the content is being validated" />
-    </yc-form-item>
+      <sue-input placeholder="I'm the content is being validated" />
+    </sue-form-item>
 
-    <yc-form-item label="Success" has-feedback validate-status="success">
-      <yc-input placeholder="I'm the content" />
-    </yc-form-item>
+    <sue-form-item label="Success" has-feedback validate-status="success">
+      <sue-input placeholder="I'm the content" />
+    </sue-form-item>
 
-    <yc-form-item label="Error" has-feedback validate-status="error">
-      <yc-date-picker style="width: 100%" />
-    </yc-form-item>
+    <sue-form-item label="Error" has-feedback validate-status="error">
+      <sue-date-picker style="width: 100%" />
+    </sue-form-item>
 
-    <yc-form-item label="Warning" has-feedback validate-status="warning">
-      <yc-select
+    <sue-form-item label="Warning" has-feedback validate-status="warning">
+      <sue-select
         placeholder="I'm Select"
         :options="[
           { label: 'Option 1', value: '1' },
           { label: 'Option 2', value: '2' },
         ]"
       />
-    </yc-form-item>
+    </sue-form-item>
 
-    <yc-form-item label="Success" has-feedback validate-status="success">
-      <yc-input-number style="width: 100%" />
-    </yc-form-item>
+    <sue-form-item label="Success" has-feedback validate-status="success">
+      <sue-input-number style="width: 100%" />
+    </sue-form-item>
 
-    <yc-form-item label="Fail" validate-status="error" has-feedback>
-      <yc-textarea allow-clear show-count />
-    </yc-form-item>
-  </yc-form>
+    <sue-form-item label="Fail" validate-status="error" has-feedback>
+      <sue-textarea allow-clear show-count />
+    </sue-form-item>
+  </sue-form>
 </template>

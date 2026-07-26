@@ -12,8 +12,8 @@ import MyPage2 from './myPage2.vue'
 </script>
 
 <template>
-  <yc-app :message="{ maxCount: 1 }" :notification="{ placement: 'bottomLeft' }">
+  <sue-app :message="{ maxCount: 1 }" :notification="{ placement: 'bottomLeft' }">
     <MyPage2 />
-  </yc-app>
+  </sue-app>
 </template>
 ```

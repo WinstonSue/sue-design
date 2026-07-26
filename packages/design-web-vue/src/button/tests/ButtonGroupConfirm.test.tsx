@@ -18,11 +18,11 @@ describe('ButtonGroup.Confirm', () => {
       <ButtonGroup.Confirm />
     ))
 
-    const space = wrapper.find('.yc-space')
+    const space = wrapper.find('.sue-space')
     expect(space.exists()).toBe(true)
-    expect(wrapper.find('.yc-space-compact').exists()).toBe(false)
+    expect(wrapper.find('.sue-space-compact').exists()).toBe(false)
     expect(space.attributes('style')).toContain('column-gap: 8px')
-    expect(wrapper.findAll('.yc-btn')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-btn')).toHaveLength(2)
   })
 
   it('passes size to both buttons', () => {
@@ -30,10 +30,10 @@ describe('ButtonGroup.Confirm', () => {
       <ButtonGroup.Confirm size="small" />
     ))
 
-    const buttons = wrapper.findAll('.yc-btn')
+    const buttons = wrapper.findAll('.sue-btn')
     expect(buttons).toHaveLength(2)
-    expect(buttons[0]!.classes()).toContain('yc-btn-sm')
-    expect(buttons[1]!.classes()).toContain('yc-btn-sm')
+    expect(buttons[0]!.classes()).toContain('sue-btn-sm')
+    expect(buttons[1]!.classes()).toContain('sue-btn-sm')
   })
 
   it('does not pass a Button size when size is default', () => {
@@ -41,11 +41,11 @@ describe('ButtonGroup.Confirm', () => {
       <ButtonGroup.Confirm size="default" />
     ))
 
-    const buttons = wrapper.findAll('.yc-btn')
-    expect(buttons[0]!.classes()).not.toContain('yc-btn-sm')
-    expect(buttons[0]!.classes()).not.toContain('yc-btn-lg')
-    expect(buttons[1]!.classes()).not.toContain('yc-btn-sm')
-    expect(buttons[1]!.classes()).not.toContain('yc-btn-lg')
+    const buttons = wrapper.findAll('.sue-btn')
+    expect(buttons[0]!.classes()).not.toContain('sue-btn-sm')
+    expect(buttons[0]!.classes()).not.toContain('sue-btn-lg')
+    expect(buttons[1]!.classes()).not.toContain('sue-btn-sm')
+    expect(buttons[1]!.classes()).not.toContain('sue-btn-lg')
   })
 
   it('lets per-button props override inherited size and default confirm type', () => {
@@ -57,12 +57,12 @@ describe('ButtonGroup.Confirm', () => {
       />
     ))
 
-    const buttons = wrapper.findAll('.yc-btn')
-    expect(buttons[0]!.classes()).toContain('yc-btn-lg')
-    expect(buttons[0]!.classes()).toContain('yc-btn-dangerous')
-    expect(buttons[1]!.classes()).toContain('yc-btn-lg')
-    expect(buttons[1]!.classes()).toContain('yc-btn-dangerous')
-    expect(buttons[1]!.classes()).toContain('yc-btn-variant-outlined')
+    const buttons = wrapper.findAll('.sue-btn')
+    expect(buttons[0]!.classes()).toContain('sue-btn-lg')
+    expect(buttons[0]!.classes()).toContain('sue-btn-dangerous')
+    expect(buttons[1]!.classes()).toContain('sue-btn-lg')
+    expect(buttons[1]!.classes()).toContain('sue-btn-dangerous')
+    expect(buttons[1]!.classes()).toContain('sue-btn-variant-outlined')
   })
 
   it('calls cancel handler', async () => {
@@ -71,7 +71,7 @@ describe('ButtonGroup.Confirm', () => {
       <ButtonGroup.Confirm onCancel={onCancel} />
     ))
 
-    await wrapper.findAll('.yc-btn')[0]!.trigger('click')
+    await wrapper.findAll('.sue-btn')[0]!.trigger('click')
     expect(onCancel).toHaveBeenCalledTimes(1)
   })
 
@@ -84,14 +84,14 @@ describe('ButtonGroup.Confirm', () => {
       <ButtonGroup.Confirm onConfirm={onConfirm} />
     ))
 
-    const confirmButton = wrapper.findAll('.yc-btn')[1]!
+    const confirmButton = wrapper.findAll('.sue-btn')[1]!
     await confirmButton.trigger('click')
     expect(onConfirm).toHaveBeenCalledTimes(1)
-    expect(confirmButton.classes()).toContain('yc-btn-loading')
+    expect(confirmButton.classes()).toContain('sue-btn-loading')
 
     resolve()
     await flushPromises()
-    expect(wrapper.findAll('.yc-btn')[1]!.classes()).not.toContain('yc-btn-loading')
+    expect(wrapper.findAll('.sue-btn')[1]!.classes()).not.toContain('sue-btn-loading')
   })
 
   it('disables and ignores cancel while confirm promise is pending', async () => {
@@ -107,17 +107,17 @@ describe('ButtonGroup.Confirm', () => {
       />
     ))
 
-    await wrapper.findAll('.yc-btn')[1]!.trigger('click')
-    expect(wrapper.findAll('.yc-btn')[0]!.attributes('disabled')).toBeDefined()
+    await wrapper.findAll('.sue-btn')[1]!.trigger('click')
+    expect(wrapper.findAll('.sue-btn')[0]!.attributes('disabled')).toBeDefined()
 
-    await wrapper.findAll('.yc-btn')[0]!.trigger('click')
+    await wrapper.findAll('.sue-btn')[0]!.trigger('click')
     expect(onCancel).not.toHaveBeenCalled()
 
     resolve()
     await flushPromises()
-    expect(wrapper.findAll('.yc-btn')[0]!.attributes('disabled')).toBeUndefined()
+    expect(wrapper.findAll('.sue-btn')[0]!.attributes('disabled')).toBeUndefined()
 
-    await wrapper.findAll('.yc-btn')[0]!.trigger('click')
+    await wrapper.findAll('.sue-btn')[0]!.trigger('click')
     expect(onCancel).toHaveBeenCalledTimes(1)
   })
 })

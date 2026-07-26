@@ -161,7 +161,7 @@ const InternalPreviewGroup = defineComponent<PreviewGroupProps>(
     }
   },
   {
-    name: 'YcImagePreviewGroup',
+    name: 'SueImagePreviewGroup',
     inheritAttrs: false,
   },
 )

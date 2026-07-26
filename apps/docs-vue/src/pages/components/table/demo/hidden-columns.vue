@@ -51,12 +51,12 @@ const dataSource: DataType[] = [
 
 <template>
   <div>
-    <yc-divider>Columns displayed</yc-divider>
-    <yc-checkbox-group
+    <sue-divider>Columns displayed</sue-divider>
+    <sue-checkbox-group
       v-model:value="checkedList"
       :options="options"
     />
-    <yc-table
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       :style="{ marginTop: '24px' }"

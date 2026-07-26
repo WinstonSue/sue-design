@@ -137,7 +137,7 @@ const columns: TableProps['columns'] = [
 </script>
 
 <template>
-  <yc-table sticky :columns="columns" :data-source="dataSource">
+  <sue-table sticky :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ column, filtered }">
       <SearchOutlined
         v-if="isSearchColumn(column as any)"
@@ -148,7 +148,7 @@ const columns: TableProps['columns'] = [
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if=" isSearchColumn(column as any)">
         <div class="p-8px" @keydown.stop>
-          <yc-input
+          <sue-input
             ref="searchInput"
             class="mb-8px block"
             :placeholder="`Search ${getDataIndex(column as any)}`"
@@ -156,8 +156,8 @@ const columns: TableProps['columns'] = [
             @update:value="value => setSelectedKeys(value ? [String(value)] : [])"
             @keydown.enter="handleSearch(selectedKeys as string[], confirm, getDataIndex(column as any)!)"
           />
-          <yc-space>
-            <yc-button
+          <sue-space>
+            <sue-button
               type="primary"
               size="small"
               style="width: 90px"
@@ -167,29 +167,29 @@ const columns: TableProps['columns'] = [
                 <SearchOutlined />
               </template>
               Search
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               size="small"
               style="width: 90px"
               @click="handleReset(clearFilters)"
             >
               Reset
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               type="link"
               size="small"
               @click="handleFilter(selectedKeys as string[], confirm, getDataIndex(column as any)!)"
             >
               Filter
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               type="link"
               size="small"
               @click="close?.()"
             >
               close
-            </yc-button>
-          </yc-space>
+            </sue-button>
+          </sue-space>
         </div>
       </template>
     </template>
@@ -201,7 +201,7 @@ const columns: TableProps['columns'] = [
         </template>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style scoped>

@@ -19,5 +19,5 @@ const handleChange: PaginationEmits['change'] = (page) => {
 </script>
 
 <template>
-  <yc-pagination :current="current" :total="50" @change="handleChange" />
+  <sue-pagination :current="current" :total="50" @change="handleChange" />
 </template>

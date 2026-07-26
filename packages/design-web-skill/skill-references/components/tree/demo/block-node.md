@@ -34,7 +34,7 @@ const selectedKeys = ref(['0-1'])
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     v-model:selected-keys="selectedKeys"
     checkable
     default-expand-all

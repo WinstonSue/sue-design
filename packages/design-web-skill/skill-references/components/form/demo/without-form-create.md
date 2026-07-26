@@ -37,16 +37,16 @@ validatePrimeNumber(state.value)
 </script>
 
 <template>
-  <yc-form style="max-width: 600px">
-    <yc-form-item
+  <sue-form style="max-width: 600px">
+    <sue-form-item
       :label-col="{ span: 7 }"
       :wrapper-col="{ span: 12 }"
       label="Prime between 8 & 12"
       :validate-status="state.validateStatus"
       :help="state.errorMsg || tips"
     >
-      <yc-input-number :min="8" :max="12" :value="state.value" @change="handleChange" />
-    </yc-form-item>
-  </yc-form>
+      <sue-input-number :min="8" :max="12" :value="state.value" @change="handleChange" />
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

@@ -1,31 +1,31 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`image > should match snapshot 1`] = `
-"<div class="yc-image css-var-root yc-image-css-var" role="button" tabindex="0" aria-label="Test" style="width: 200px;"><img alt="Test" src="https://example.com/test.png" class="yc-image-img" width="200">
+"<div class="sue-image css-var-root sue-image-css-var" role="button" tabindex="0" aria-label="Test" style="width: 200px;"><img alt="Test" src="https://example.com/test.png" class="sue-image-img" width="200">
   <!---->
-  <div class="yc-image-cover yc-image-cover-center">
+  <div class="sue-image-cover sue-image-cover-center">
     <!---->
   </div>
 </div>"
 `;
 
 exports[`image > should match snapshot with preview disabled 1`] = `
-"<div class="yc-image css-var-root yc-image-css-var"><img src="https://example.com/test.png" class="yc-image-img">
+"<div class="sue-image css-var-root sue-image-css-var"><img src="https://example.com/test.png" class="sue-image-img">
   <!---->
   <!---->
 </div>"
 `;
 
 exports[`image.PreviewGroup > should match snapshot 1`] = `
-"<div class="yc-image css-var-root yc-image-css-var" role="button" tabindex="0" style="width: 200px;"><img src="https://example.com/test.png" class="yc-image-img" width="200">
+"<div class="sue-image css-var-root sue-image-css-var" role="button" tabindex="0" style="width: 200px;"><img src="https://example.com/test.png" class="sue-image-img" width="200">
   <!---->
-  <div class="yc-image-cover yc-image-cover-center">
+  <div class="sue-image-cover sue-image-cover-center">
     <!---->
   </div>
 </div>
-<div class="yc-image css-var-root yc-image-css-var" role="button" tabindex="0" style="width: 200px;"><img src="https://example.com/test2.png" class="yc-image-img" width="200">
+<div class="sue-image css-var-root sue-image-css-var" role="button" tabindex="0" style="width: 200px;"><img src="https://example.com/test2.png" class="sue-image-img" width="200">
   <!---->
-  <div class="yc-image-cover yc-image-cover-center">
+  <div class="sue-image-cover sue-image-cover-center">
     <!---->
   </div>
 </div>"

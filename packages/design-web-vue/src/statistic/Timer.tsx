@@ -114,7 +114,7 @@ const StatisticTimer = defineComponent<
     }
   },
   {
-    name: 'YcStatisticTimer',
+    name: 'SueStatisticTimer',
     inheritAttrs: false,
   },
 )

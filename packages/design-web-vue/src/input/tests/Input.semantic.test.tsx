@@ -26,27 +26,27 @@ describe('input.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-input-affix-wrapper')
+    const rootElement = wrapper.find('.sue-input-affix-wrapper')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-input-prefix')
+    const prefixElement = wrapper.find('.sue-input-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-input-suffix')
+    const suffixElement = wrapper.find('.sue-input-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
 
     // input
-    const inputElement = wrapper.find('.yc-input')
+    const inputElement = wrapper.find('.sue-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
 
     // count
-    const countElement = wrapper.find('.yc-input-show-count-suffix')
+    const countElement = wrapper.find('.sue-input-show-count-suffix')
     expect(countElement.exists()).toBe(true)
     expect(countElement.classes()).toContain('custom-count')
   })
@@ -77,31 +77,31 @@ describe('input.Semantic', () => {
     })
 
     // root
-    const rootElement = wrapper.find('.yc-input-affix-wrapper')
+    const rootElement = wrapper.find('.sue-input-affix-wrapper')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('padding: 10px')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-input-prefix')
+    const prefixElement = wrapper.find('.sue-input-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
     expect(prefixElement.attributes('style')).toContain('margin-right: 8px')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-input-suffix')
+    const suffixElement = wrapper.find('.sue-input-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
     expect(suffixElement.attributes('style')).toContain('margin-left: 8px')
 
     // input
-    const inputElement = wrapper.find('.yc-input')
+    const inputElement = wrapper.find('.sue-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
     expect(inputElement.attributes('style')).toContain('line-height: 1.5')
 
     // count
-    const countElement = wrapper.find('.yc-input-show-count-suffix')
+    const countElement = wrapper.find('.sue-input-show-count-suffix')
     expect(countElement.exists()).toBe(true)
     expect(countElement.classes()).toContain('custom-count')
     expect(countElement.attributes('style')).toContain('color: rgb(153, 153, 153)')
@@ -122,7 +122,7 @@ describe('input.Semantic', () => {
       },
     })
 
-    const countElement = wrapper.find('.yc-input-show-count-suffix')
+    const countElement = wrapper.find('.sue-input-show-count-suffix')
     expect(countElement.exists()).toBe(true)
     expect(countElement.classes()).toContain('custom-count')
     expect(countElement.attributes('style')).toContain('color: rgb(153, 153, 153)')

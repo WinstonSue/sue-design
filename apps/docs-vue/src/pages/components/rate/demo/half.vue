@@ -13,5 +13,5 @@ const val = ref(2.5)
 </script>
 
 <template>
-  <yc-rate v-model:value="val" allow-half />
+  <sue-rate v-model:value="val" allow-half />
 </template>

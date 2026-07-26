@@ -1,5 +1,5 @@
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Skeleton: {
@@ -13,6 +13,6 @@
       },
     }"
   >
-    <yc-skeleton loading active />
-  </yc-config-provider>
+    <sue-skeleton loading active />
+  </sue-config-provider>
 </template>

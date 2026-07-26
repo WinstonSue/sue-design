@@ -24,27 +24,27 @@ const handleChange: DatePickerEmits<Dayjs>['change'] = (date, dateString) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="small">
-    <yc-date-picker
+  <sue-flex vertical gap="small">
+    <sue-date-picker
       v-model:value="smallValue"
       multiple
       size="small"
       max-tag-count="responsive"
       @change="handleChange"
     />
-    <yc-date-picker
+    <sue-date-picker
       v-model:value="middleValue"
       multiple
       max-tag-count="responsive"
       @change="handleChange"
     />
-    <yc-date-picker
+    <sue-date-picker
       v-model:value="largeValue"
       multiple
       size="large"
       max-tag-count="responsive"
       @change="handleChange"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

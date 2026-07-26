@@ -12,10 +12,10 @@ import { CheckCircleTwoTone, HeartTwoTone, SmileTwoTone } from '@sue/design-web-
 </script>
 
 <template>
-  <yc-space>
+  <sue-space>
     <SmileTwoTone />
     <HeartTwoTone two-tone-color="#eb2f96" />
     <CheckCircleTwoTone two-tone-color="#52c41a" />
-  </yc-space>
+  </sue-space>
 </template>
 ```

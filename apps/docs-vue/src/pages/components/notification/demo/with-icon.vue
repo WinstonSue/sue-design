@@ -24,18 +24,18 @@ function openNotificationWithIcon(type: NotificationType) {
 
 <template>
   <ContextHolder />
-  <yc-flex gap="8" wrap="wrap">
-    <yc-button color="green" variant="outlined" @click="openNotificationWithIcon('success')">
+  <sue-flex gap="8" wrap="wrap">
+    <sue-button color="green" variant="outlined" @click="openNotificationWithIcon('success')">
       Success
-    </yc-button>
-    <yc-button color="blue" variant="outlined" @click="openNotificationWithIcon('info')">
+    </sue-button>
+    <sue-button color="blue" variant="outlined" @click="openNotificationWithIcon('info')">
       Info
-    </yc-button>
-    <yc-button color="yellow" variant="outlined" @click="openNotificationWithIcon('warning')">
+    </sue-button>
+    <sue-button color="yellow" variant="outlined" @click="openNotificationWithIcon('warning')">
       Warning
-    </yc-button>
-    <yc-button color="red" variant="outlined" @click="openNotificationWithIcon('error')">
+    </sue-button>
+    <sue-button color="red" variant="outlined" @click="openNotificationWithIcon('error')">
       Error
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>

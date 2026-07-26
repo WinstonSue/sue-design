@@ -7,7 +7,7 @@ Use `content` to set a string array to specify multi-line text watermark content
 </docs>
 
 <template>
-  <yc-watermark :content="['Antdv Next', 'Happy Working']">
+  <sue-watermark :content="['Antdv Next', 'Happy Working']">
     <div class="h-500px" />
-  </yc-watermark>
+  </sue-watermark>
 </template>

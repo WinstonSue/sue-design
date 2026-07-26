@@ -94,40 +94,40 @@ const segmentOptions = computed(() => presets.map(preset => ({ label: preset.nam
 </script>
 
 <template>
-  <yc-flex vertical :gap="16" :style="{ maxWidth: '480px' }">
-    <yc-segmented
+  <sue-flex vertical :gap="16" :style="{ maxWidth: '480px' }">
+    <sue-segmented
       v-model:value="currentKey"
       block
       :options="segmentOptions"
     />
-    <yc-border-beam :color="currentPreset.color">
-      <yc-card
+    <sue-border-beam :color="currentPreset.color">
+      <sue-card
         :title="currentPreset.name"
         :styles="{ body: { display: 'flex', flexDirection: 'column', gap: '16px' } }"
       >
         <template #extra>
-          <yc-tag variant="filled">
+          <sue-tag variant="filled">
             {{ currentPreset.usage }}
-          </yc-tag>
+          </sue-tag>
         </template>
-        <yc-editable-text type="secondary">
+        <sue-editable-text type="secondary">
           {{ currentPreset.description }}
-        </yc-editable-text>
-        <yc-flex :gap="8" wrap>
-          <yc-tag
+        </sue-editable-text>
+        <sue-flex :gap="8" wrap>
+          <sue-tag
             v-for="item in currentPreset.color"
             :key="`${item.color}-${item.percent}`"
             :color="item.color"
             variant="filled"
           >
             {{ item.color }} · {{ item.percent }}%
-          </yc-tag>
-        </yc-flex>
-        <yc-editable-text type="secondary">
+          </sue-tag>
+        </sue-flex>
+        <sue-editable-text type="secondary">
           Stop positions use the public 0-100 input range.
-        </yc-editable-text>
-      </yc-card>
-    </yc-border-beam>
-  </yc-flex>
+        </sue-editable-text>
+      </sue-card>
+    </sue-border-beam>
+  </sue-flex>
 </template>
 ```

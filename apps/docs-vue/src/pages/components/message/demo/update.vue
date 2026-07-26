@@ -31,7 +31,7 @@ function openMessage() {
 
 <template>
   <ContextHolder />
-  <yc-button type="primary" @click="openMessage">
+  <sue-button type="primary" @click="openMessage">
     Open the message box
-  </yc-button>
+  </sue-button>
 </template>

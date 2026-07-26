@@ -14,20 +14,20 @@ const val = shallowRef(1)
 </script>
 
 <template>
-  <yc-radio-group v-model:value="val" vertical>
-    <yc-radio :value="1">
+  <sue-radio-group v-model:value="val" vertical>
+    <sue-radio :value="1">
       Option A
-    </yc-radio>
-    <yc-radio :value="2">
+    </sue-radio>
+    <sue-radio :value="2">
       Option B
-    </yc-radio>
-    <yc-radio :value="3">
+    </sue-radio>
+    <sue-radio :value="3">
       Option C
-    </yc-radio>
-    <yc-radio :value="4">
+    </sue-radio>
+    <sue-radio :value="4">
       More...
-      <yc-input v-if="val === 4" style="width: 100px; margin-left: 10px" />
-    </yc-radio>
-  </yc-radio-group>
+      <sue-input v-if="val === 4" style="width: 100px; margin-left: 10px" />
+    </sue-radio>
+  </sue-radio-group>
 </template>
 ```

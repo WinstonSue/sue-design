@@ -91,12 +91,12 @@ const hoveredSemanticClasses = computed(() => {
   return clone
 })
 
-// 组件转成 yc- 开头，小写短横线格式
+// 组件转成 sue- 开头，小写短横线格式
 const componentNameParser = computed(() => {
   if (!props.componentName) {
     return ''
   }
-  return `yc-${props.componentName.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '')}`
+  return `sue-${props.componentName.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '')}`
 })
 
 // Generate highlight code example
@@ -154,17 +154,17 @@ function togglePin(semanticName: string) {
 
 <template>
   <div ref="containerRef" class="semantic-preview-container">
-    <yc-row class="semantic-preview-row" :style="{ minHeight: height ? `${height}px` : undefined }">
-      <yc-col
+    <sue-row class="semantic-preview-row" :style="{ minHeight: height ? `${height}px` : undefined }">
+      <sue-col
         :span="16"
         class="semantic-preview-col"
         :class="{ 'semantic-preview-col-no-padding': !padding }"
       >
-        <yc-config-provider :theme="{ token: { motion } }">
+        <sue-config-provider :theme="{ token: { motion } }">
           <slot :classes="hoveredSemanticClasses" />
-        </yc-config-provider>
-      </yc-col>
-      <yc-col :span="8">
+        </sue-config-provider>
+      </sue-col>
+      <sue-col :span="8">
         <ul class="semantic-list">
           <li
             v-for="semantic in semantics"
@@ -173,21 +173,21 @@ function togglePin(semanticName: string) {
             @mouseenter="hoverSemantic = semantic.name"
             @mouseleave="hoverSemantic = null"
           >
-            <yc-flex vertical gap="small">
-              <yc-flex gap="small" align="center" justify="space-between">
+            <sue-flex vertical gap="small">
+              <sue-flex gap="small" align="center" justify="space-between">
                 <!-- Title + Version -->
-                <yc-flex gap="small" align="center">
-                  <yc-editable-text :level="5" :style="{ margin: 0 }">
+                <sue-flex gap="small" align="center">
+                  <sue-editable-text :level="5" :style="{ margin: 0 }">
                     {{ semantic.name }}
-                  </yc-editable-text>
-                  <yc-tag v-if="semantic.version" color="blue">
+                  </sue-editable-text>
+                  <sue-tag v-if="semantic.version" color="blue">
                     {{ semantic.version }}
-                  </yc-tag>
-                </yc-flex>
+                  </sue-tag>
+                </sue-flex>
 
                 <!-- Pin + Sample -->
-                <yc-flex gap="small" align="center">
-                  <yc-button
+                <sue-flex gap="small" align="center">
+                  <sue-button
                     size="small"
                     :type="pinSemantic === semantic.name ? 'primary' : 'text'"
                     @click="togglePin(semantic.name)"
@@ -195,29 +195,29 @@ function togglePin(semanticName: string) {
                     <template #icon>
                       <PushpinOutlined />
                     </template>
-                  </yc-button>
-                  <yc-popover :title="t('components.semanticPreview.usage')">
+                  </sue-button>
+                  <sue-popover :title="t('components.semanticPreview.usage')">
                     <template #content>
                       <div :style="{ fontSize: '12px', minWidth: '300px' }">
                         <pre dir="ltr"><code dir="ltr" v-html="generateHighlightCode(semantic.name)" /></pre>
                       </div>
                     </template>
-                    <yc-button size="small" type="text">
+                    <sue-button size="small" type="text">
                       <template #icon>
                         <InfoCircleOutlined />
                       </template>
-                    </yc-button>
-                  </yc-popover>
-                </yc-flex>
-              </yc-flex>
-              <yc-editable-paragraph :style="{ margin: 0, fontSize: `${token.fontSizeSM}px` }">
+                    </sue-button>
+                  </sue-popover>
+                </sue-flex>
+              </sue-flex>
+              <sue-editable-paragraph :style="{ margin: 0, fontSize: `${token.fontSizeSM}px` }">
                 {{ semantic.desc }}
-              </yc-editable-paragraph>
-            </yc-flex>
+              </sue-editable-paragraph>
+            </sue-flex>
           </li>
         </ul>
-      </yc-col>
-    </yc-row>
+      </sue-col>
+    </sue-row>
     <Markers
       :container-ref="containerRef"
       :target-class-name="mergedSemantic ? getMarkClassName(mergedSemantic) : null"
@@ -229,16 +229,16 @@ function togglePin(semanticName: string) {
 .semantic-preview-container {
   position: relative;
   z-index: 0;
-  border: 1px solid var(--yc-color-border-secondary);
-  border-radius: var(--yc-border-radius-lg);
+  border: 1px solid var(--sue-color-border-secondary);
+  border-radius: var(--sue-border-radius-lg);
 }
 
 .semantic-preview-col {
-  border-inline-end: 1px solid var(--yc-color-border-secondary);
+  border-inline-end: 1px solid var(--sue-color-border-secondary);
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: var(--yc-padding-md);
+  padding: var(--sue-padding-md);
   overflow: hidden;
   position: relative;
   z-index: 0;
@@ -259,15 +259,15 @@ function togglePin(semanticName: string) {
 
 .semantic-list-item {
   cursor: pointer;
-  padding: var(--yc-padding-sm);
-  transition: background-color var(--yc-motion-duration-fast) ease;
+  padding: var(--sue-padding-sm);
+  transition: background-color var(--sue-motion-duration-fast) ease;
 }
 
 .semantic-list-item:hover {
-  background-color: var(--yc-control-item-bg-hover);
+  background-color: var(--sue-control-item-bg-hover);
 }
 
 .semantic-list-item:not(:first-of-type) {
-  border-top: 1px solid var(--yc-color-border-secondary);
+  border-top: 1px solid var(--sue-color-border-secondary);
 }
 </style>

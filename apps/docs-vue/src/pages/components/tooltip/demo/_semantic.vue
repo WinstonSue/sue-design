@@ -22,7 +22,7 @@ const divRef = ref<HTMLDivElement | null>(null)
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', marginTop: '60px' }">
-        <yc-tooltip
+        <sue-tooltip
           open
           placement="top"
           title="tooltip prompt text"

@@ -32,8 +32,8 @@ function countDown() {
 </script>
 
 <template>
-  <yc-button @click="countDown">
+  <sue-button @click="countDown">
     Open modal to close in 5s
-  </yc-button>
+  </sue-button>
   <ContextHolder />
 </template>

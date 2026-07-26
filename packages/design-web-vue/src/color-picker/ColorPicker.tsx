@@ -381,7 +381,7 @@ const ColorPicker = defineComponent<
     }
   },
   {
-    name: 'YcColorPicker',
+    name: 'SueColorPicker',
     inheritAttrs: false,
   },
 )

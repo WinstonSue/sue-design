@@ -31,15 +31,15 @@ const treeData = dig()
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     :tree-data="treeData"
     :height="233"
     default-expand-all
   >
     <template #titleRender="{ title }">
-      <yc-tooltip :title="title as any">
+      <sue-tooltip :title="title as any">
         {{ title }}
-      </yc-tooltip>
+      </sue-tooltip>
     </template>
-  </yc-tree>
+  </sue-tree>
 </template>

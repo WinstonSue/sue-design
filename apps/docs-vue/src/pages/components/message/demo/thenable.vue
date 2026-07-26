@@ -25,7 +25,7 @@ function success() {
 
 <template>
   <ContextHolder />
-  <yc-button @click="success">
+  <sue-button @click="success">
     Display a loading indicator
-  </yc-button>
+  </sue-button>
 </template>

@@ -25,7 +25,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-drawer
+      <sue-drawer
         title="Title"
         placement="right"
         open
@@ -35,10 +35,10 @@ const semantics = computed(() => [
         :classes="classes"
       >
         <template #extra>
-          <yc-button>Cancel</yc-button>
+          <sue-button>Cancel</sue-button>
         </template>
         <p>Some contents...</p>
-      </yc-drawer>
+      </sue-drawer>
     </template>
   </SemanticPreview>
 </template>

@@ -58,5 +58,5 @@ const value = shallowRef()
 </script>
 
 <template>
-  <yc-cascader v-model:value="value" :options="options" change-on-select @change="onChange" />
+  <sue-cascader v-model:value="value" :options="options" change-on-select @change="onChange" />
 </template>

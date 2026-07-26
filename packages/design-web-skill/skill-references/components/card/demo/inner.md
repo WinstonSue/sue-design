@@ -8,19 +8,19 @@ It can be placed inside the ordinary card to display the information of the mult
 
 ```vue
 <template>
-  <yc-card title="Card title">
-    <yc-card type="inner" title="Inner Card title">
+  <sue-card title="Card title">
+    <sue-card type="inner" title="Inner Card title">
       <template #extra>
         <a href="#">More</a>
       </template>
       Inner Card content
-    </yc-card>
-    <yc-card style="margin-top: 16px" type="inner" title="Inner Card title">
+    </sue-card>
+    <sue-card style="margin-top: 16px" type="inner" title="Inner Card title">
       <template #extra>
         <a href="#">More</a>
       </template>
       Inner Card content
-    </yc-card>
-  </yc-card>
+    </sue-card>
+  </sue-card>
 </template>
 ```

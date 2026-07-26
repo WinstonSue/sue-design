@@ -19,8 +19,8 @@ function onSelect(value: Dayjs) {
 </script>
 
 <template>
-  <yc-alert :title="`You selected date: ${selectedValue?.format('YYYY-MM-DD')}`" />
-  <yc-calendar
+  <sue-alert :title="`You selected date: ${selectedValue?.format('YYYY-MM-DD')}`" />
+  <sue-calendar
     v-model:value="date"
     @select="onSelect"
   />

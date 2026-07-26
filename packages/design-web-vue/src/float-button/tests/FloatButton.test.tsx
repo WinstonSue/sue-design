@@ -10,9 +10,9 @@ describe('floatButton', () => {
 
   it('should render default float button', () => {
     const wrapper = mount(FloatButton)
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(true)
-    expect(wrapper.find('.yc-float-btn-circle').exists()).toBe(true)
-    expect(wrapper.find('.yc-float-btn-default').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-default').exists()).toBe(true)
   })
 
   it('should render default icon (FileTextOutlined) when no content', () => {
@@ -24,14 +24,14 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { type: 'primary' },
     })
-    expect(wrapper.find('.yc-float-btn-primary').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-primary').exists()).toBe(true)
   })
 
   it('should render square shape', () => {
     const wrapper = mount(FloatButton, {
       props: { shape: 'square' },
     })
-    expect(wrapper.find('.yc-float-btn-square').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-square').exists()).toBe(true)
   })
 
   it('should render custom icon', () => {
@@ -58,7 +58,7 @@ describe('floatButton', () => {
     })
     expect(wrapper.text()).toContain('Help')
     // has content, should not show icon-only class
-    expect(wrapper.find('.yc-float-btn-icon-only').exists()).toBe(false)
+    expect(wrapper.find('.sue-float-btn-icon-only').exists()).toBe(false)
   })
 
   it('should render content via default slot', () => {
@@ -70,7 +70,7 @@ describe('floatButton', () => {
 
   it('should show icon-only class when no content', () => {
     const wrapper = mount(FloatButton)
-    expect(wrapper.find('.yc-float-btn-icon-only').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-icon-only').exists()).toBe(true)
   })
 
   it('should render tooltip', () => {
@@ -78,7 +78,7 @@ describe('floatButton', () => {
       props: { tooltip: 'Help Info' },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(true)
     wrapper.unmount()
   })
 
@@ -89,7 +89,7 @@ describe('floatButton', () => {
       },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(true)
     wrapper.unmount()
   })
 
@@ -99,7 +99,7 @@ describe('floatButton', () => {
         badge: { count: 5 },
       },
     })
-    expect(wrapper.find('.yc-float-btn-badge').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-badge').exists()).toBe(true)
   })
 
   it('should render badge dot', () => {
@@ -108,7 +108,7 @@ describe('floatButton', () => {
         badge: { dot: true },
       },
     })
-    expect(wrapper.find('.yc-float-btn-badge-dot').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-badge-dot').exists()).toBe(true)
   })
 
   it('should render as anchor when href is provided', () => {
@@ -128,7 +128,7 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { onClick },
     })
-    await wrapper.find('.yc-float-btn').trigger('click')
+    await wrapper.find('.sue-float-btn').trigger('click')
     expect(onClick).toHaveBeenCalled()
   })
 
@@ -138,9 +138,9 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { onMouseenter, onMouseleave },
     })
-    await wrapper.find('.yc-float-btn').trigger('mouseenter')
+    await wrapper.find('.sue-float-btn').trigger('mouseenter')
     expect(onMouseenter).toHaveBeenCalled()
-    await wrapper.find('.yc-float-btn').trigger('mouseleave')
+    await wrapper.find('.sue-float-btn').trigger('mouseleave')
     expect(onMouseleave).toHaveBeenCalled()
   })
 
@@ -150,15 +150,15 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { onFocus, onBlur },
     })
-    await wrapper.find('.yc-float-btn').trigger('focus')
+    await wrapper.find('.sue-float-btn').trigger('focus')
     expect(onFocus).toHaveBeenCalled()
-    await wrapper.find('.yc-float-btn').trigger('blur')
+    await wrapper.find('.sue-float-btn').trigger('blur')
     expect(onBlur).toHaveBeenCalled()
   })
 
   it('should render individual class by default', () => {
     const wrapper = mount(FloatButton)
-    expect(wrapper.find('.yc-float-btn-individual').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-individual').exists()).toBe(true)
   })
 
   it('should support htmlType', () => {
@@ -172,7 +172,7 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { ariaLabel: 'Float Action' },
     })
-    expect(wrapper.find('.yc-float-btn').attributes('aria-label')).toBe('Float Action')
+    expect(wrapper.find('.sue-float-btn').attributes('aria-label')).toBe('Float Action')
   })
 
   it('should match snapshot', () => {
@@ -202,8 +202,8 @@ describe('floatButtonGroup', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-float-btn-group').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-float-btn').length).toBe(2)
+    expect(wrapper.find('.sue-float-btn-group').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-float-btn').length).toBe(2)
   })
 
   it('should render group with square shape (non-individual)', () => {
@@ -216,9 +216,9 @@ describe('floatButtonGroup', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-float-btn-group').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group').exists()).toBe(true)
     // square shape means non-individual, uses SpaceCompact
-    expect(wrapper.find('.yc-float-btn-group-individual').exists()).toBe(false)
+    expect(wrapper.find('.sue-float-btn-group-individual').exists()).toBe(false)
   })
 
   it('should render circle shape (individual)', () => {
@@ -231,7 +231,7 @@ describe('floatButtonGroup', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-float-btn-group-individual').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group-individual').exists()).toBe(true)
   })
 
   it('should pass shape to children via context', () => {
@@ -241,7 +241,7 @@ describe('floatButtonGroup', () => {
         default: () => h(FloatButton),
       },
     })
-    expect(wrapper.find('.yc-float-btn-square').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-square').exists()).toBe(true)
   })
 
   it('should render trigger button with click trigger', () => {
@@ -251,8 +251,8 @@ describe('floatButtonGroup', () => {
         default: () => h(FloatButton),
       },
     })
-    expect(wrapper.find('.yc-float-btn-group-trigger').exists()).toBe(true)
-    expect(wrapper.find('.yc-float-btn-group-menu-mode').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group-menu-mode').exists()).toBe(true)
   })
 
   it('should render trigger button with hover trigger', () => {
@@ -262,7 +262,7 @@ describe('floatButtonGroup', () => {
         default: () => h(FloatButton),
       },
     })
-    expect(wrapper.find('.yc-float-btn-group-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group-trigger').exists()).toBe(true)
   })
 
   it('should toggle open state on click trigger', async () => {
@@ -274,10 +274,10 @@ describe('floatButtonGroup', () => {
       },
     })
     // Initially closed
-    expect(wrapper.findAll('.yc-float-btn').length).toBe(1) // only trigger button
+    expect(wrapper.findAll('.sue-float-btn').length).toBe(1) // only trigger button
 
-    // Click trigger to open (rootClass is on the same element as yc-float-btn)
-    await wrapper.find('.yc-float-btn-group-trigger').trigger('click')
+    // Click trigger to open (rootClass is on the same element as sue-float-btn)
+    await wrapper.find('.sue-float-btn-group-trigger').trigger('click')
     expect(onOpenChange).toHaveBeenCalledWith(true)
   })
 
@@ -290,10 +290,10 @@ describe('floatButtonGroup', () => {
       },
     })
 
-    await wrapper.find('.yc-float-btn-group').trigger('mouseenter')
+    await wrapper.find('.sue-float-btn-group').trigger('mouseenter')
     expect(onOpenChange).toHaveBeenCalledWith(true)
 
-    await wrapper.find('.yc-float-btn-group').trigger('mouseleave')
+    await wrapper.find('.sue-float-btn-group').trigger('mouseleave')
     expect(onOpenChange).toHaveBeenCalledWith(false)
   })
 
@@ -305,7 +305,7 @@ describe('floatButtonGroup', () => {
       },
     })
     // Should be open, so list is visible + trigger
-    expect(wrapper.findAll('.yc-float-btn').length).toBe(2)
+    expect(wrapper.findAll('.sue-float-btn').length).toBe(2)
   })
 
   it('should support defaultOpen', () => {
@@ -315,7 +315,7 @@ describe('floatButtonGroup', () => {
         default: () => h(FloatButton),
       },
     })
-    expect(wrapper.findAll('.yc-float-btn').length).toBe(2)
+    expect(wrapper.findAll('.sue-float-btn').length).toBe(2)
   })
 
   it('should render custom close icon', () => {
@@ -326,8 +326,8 @@ describe('floatButtonGroup', () => {
       },
     })
     // When open, trigger shows close icon
-    // rootClass is on the same element as yc-float-btn
-    const triggerEl = wrapper.find('.yc-float-btn-group-trigger')
+    // rootClass is on the same element as sue-float-btn
+    const triggerEl = wrapper.find('.sue-float-btn-group-trigger')
     expect(triggerEl.find('.anticon-question-circle').exists()).toBe(true)
   })
 
@@ -339,7 +339,7 @@ describe('floatButtonGroup', () => {
         closeIcon: () => h('span', { class: 'custom-close' }, 'X'),
       },
     })
-    const triggerEl = wrapper.find('.yc-float-btn-group-trigger')
+    const triggerEl = wrapper.find('.sue-float-btn-group-trigger')
     expect(triggerEl.find('.custom-close').exists()).toBe(true)
   })
 
@@ -352,7 +352,7 @@ describe('floatButtonGroup', () => {
           default: () => h(FloatButton),
         },
       })
-      expect(wrapper.find(`.yc-float-btn-group-${placement}`).exists()).toBe(true)
+      expect(wrapper.find(`.sue-float-btn-group-${placement}`).exists()).toBe(true)
     })
   })
 
@@ -363,7 +363,7 @@ describe('floatButtonGroup', () => {
         default: () => h(FloatButton),
       },
     })
-    expect(wrapper.find('.yc-float-btn-group-top').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn-group-top').exists()).toBe(true)
   })
 
   it('should close on outside click for click trigger', async () => {
@@ -392,7 +392,7 @@ describe('floatButtonGroup', () => {
       },
     })
 
-    await wrapper.find('.yc-float-btn-group-trigger').trigger('click')
+    await wrapper.find('.sue-float-btn-group-trigger').trigger('click')
     expect(onUpdateOpen).toHaveBeenCalledWith(true)
   })
 
@@ -414,7 +414,7 @@ describe('backTop', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0 },
     })
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(true)
   })
 
   it('should render default back-top icon', () => {
@@ -444,14 +444,14 @@ describe('backTop', () => {
   it('should be hidden by default (visibilityHeight=400)', () => {
     const wrapper = mount(BackTop)
     // Default visibilityHeight is 400, scroll is 0, should be hidden
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(false)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(false)
   })
 
   it('should show when visibilityHeight is 0', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0 },
     })
-    expect(wrapper.find('.yc-float-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-float-btn').exists()).toBe(true)
   })
 
   it('should trigger click event', async () => {
@@ -459,7 +459,7 @@ describe('backTop', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0, onClick },
     })
-    await wrapper.find('.yc-float-btn').trigger('click')
+    await wrapper.find('.sue-float-btn').trigger('click')
     expect(onClick).toHaveBeenCalled()
   })
 

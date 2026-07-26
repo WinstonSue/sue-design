@@ -7,7 +7,7 @@ import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-radio'
+const prefixCls = 'sue-radio'
 const groupPrefixCls = `${prefixCls}-group`
 
 describe('radio', () => {

@@ -67,32 +67,32 @@ async function handleClick() {
 
 <template>
   <ReachableProvider value="Light">
-    <yc-space>
-      <yc-button @click="handleClick">
+    <sue-space>
+      <sue-button @click="handleClick">
         Confirm
-      </yc-button>
-      <yc-button
+      </sue-button>
+      <sue-button
         @click="() => {
           modal.warning(config)
         }"
       >
         Warning
-      </yc-button>
-      <yc-button
+      </sue-button>
+      <sue-button
         @click="() => {
           modal.info(config)
         }"
       >
         Info
-      </yc-button>
-      <yc-button
+      </sue-button>
+      <sue-button
         @click="() => {
           modal.error(config)
         }"
       >
         Error
-      </yc-button>
-    </yc-space>
+      </sue-button>
+    </sue-space>
     <ContextModal />
     <UnreachableProvider value="Bamboo" />
   </ReachableProvider>

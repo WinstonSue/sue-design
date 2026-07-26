@@ -50,13 +50,13 @@ const options: Option[] = [
 </script>
 
 <template>
-  <yc-cascader :options="options" placeholder="Please select">
+  <sue-cascader :options="options" placeholder="Please select">
     <template #popupRender="menus">
       <component :is="menus" />
-      <yc-divider style="margin: 0" />
+      <sue-divider style="margin: 0" />
       <div style="padding: 8px">
         The footer is not very short.
       </div>
     </template>
-  </yc-cascader>
+  </sue-cascader>
 </template>

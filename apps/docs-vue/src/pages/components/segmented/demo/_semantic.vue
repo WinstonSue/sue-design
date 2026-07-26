@@ -26,7 +26,7 @@ const options = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-segmented :options="options" :classes="classes" />
+      <sue-segmented :options="options" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

@@ -46,7 +46,7 @@ const RadioButton = defineComponent<
     }
   },
   {
-    name: 'YcRadioButton',
+    name: 'SueRadioButton',
     inheritAttrs: false,
   },
 )

@@ -55,33 +55,33 @@ function ribbonStylesFn(info: any) {
 </script>
 
 <template>
-  <yc-space size="large" vertical>
-    <yc-flex gap="middle">
-      <yc-badge size="small" :count="5" :classes="badgeClasses" :styles="badgeStyles">
-        <yc-avatar shape="square" size="large" />
-      </yc-badge>
-      <yc-badge :count="5" :classes="badgeClasses" :styles="badgeStylesFn">
-        <yc-avatar shape="square" size="large" />
-      </yc-badge>
-    </yc-flex>
-    <yc-flex vertical gap="middle">
-      <yc-badge-ribbon text="Custom Ribbon" :classes="ribbonClasses" :styles="ribbonStyles">
-        <yc-card title="Card with custom ribbon" size="small">
+  <sue-space size="large" vertical>
+    <sue-flex gap="middle">
+      <sue-badge size="small" :count="5" :classes="badgeClasses" :styles="badgeStyles">
+        <sue-avatar shape="square" size="large" />
+      </sue-badge>
+      <sue-badge :count="5" :classes="badgeClasses" :styles="badgeStylesFn">
+        <sue-avatar shape="square" size="large" />
+      </sue-badge>
+    </sue-flex>
+    <sue-flex vertical gap="middle">
+      <sue-badge-ribbon text="Custom Ribbon" :classes="ribbonClasses" :styles="ribbonStyles">
+        <sue-card title="Card with custom ribbon" size="small">
           This card has a customized ribbon with semantic classNames and styles.
-        </yc-card>
-      </yc-badge-ribbon>
-      <yc-badge-ribbon
+        </sue-card>
+      </sue-badge-ribbon>
+      <sue-badge-ribbon
         text="Custom Ribbon"
         color="#696FC7"
         :classes="ribbonClasses"
         :styles="ribbonStylesFn"
       >
-        <yc-card title="Card with custom ribbon" size="small">
+        <sue-card title="Card with custom ribbon" size="small">
           This card has a customized ribbon with semantic classNames and styles.
-        </yc-card>
-      </yc-badge-ribbon>
-    </yc-flex>
-  </yc-space>
+        </sue-card>
+      </sue-badge-ribbon>
+    </sue-flex>
+  </sue-space>
 </template>
 
 <style>

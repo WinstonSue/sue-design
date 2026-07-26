@@ -16,13 +16,13 @@ const scaleStep = ref(0.5)
 <template>
   <div>
     scaleStep: {{ scaleStep }}
-    <yc-input-number v-model:value="scaleStep" min="0.1" max="5" step="0.1" />
+    <sue-input-number v-model:value="scaleStep" min="0.1" max="5" step="0.1" />
   </div>
   <br>
-  <yc-button type="primary" @click="open = true">
+  <sue-button type="primary" @click="open = true">
     show image preview
-  </yc-button>
-  <yc-image
+  </sue-button>
+  <sue-image
     alt="basic image"
     :width="200"
     style="display: none;"

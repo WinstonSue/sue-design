@@ -137,7 +137,7 @@ const MenuItem = defineComponent<
     }
   },
   {
-    name: 'YcMenuItem',
+    name: 'SueMenuItem',
     inheritAttrs: false,
   },
 )

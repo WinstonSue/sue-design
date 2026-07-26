@@ -30,7 +30,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div :style="{ position: 'absolute' }">
-        <yc-card
+        <sue-card
           title="Card title"
           extra="More"
           :style="{ width: '300px' }"
@@ -48,15 +48,15 @@ const semantics = computed(() => [
             <EditOutlined key="edit" />
             <EllipsisOutlined key="ellipsis" />
           </template>
-          <yc-card-meta
+          <sue-card-meta
             title="Card Meta title"
             description="This is the description"
           >
             <template #avatar>
-              <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+              <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
             </template>
-          </yc-card-meta>
-        </yc-card>
+          </sue-card-meta>
+        </sue-card>
       </div>
     </template>
   </SemanticPreview>

@@ -27,17 +27,17 @@ function handleSelect(value: string) {
 </script>
 
 <template>
-  <yc-auto-complete
+  <sue-auto-complete
     :options="options"
     style="width: 220px"
     :show-search="{ onSearch: handleSearch }"
     @select="handleSelect"
   >
-    <yc-textarea
+    <sue-textarea
       placeholder="input here"
       class="custom"
       style="height: 50px"
       @keypress="handleKeyPress"
     />
-  </yc-auto-complete>
+  </sue-auto-complete>
 </template>

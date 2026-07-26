@@ -33,23 +33,23 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 </script>
 
 <template>
-  <yc-upload-dragger
+  <sue-upload-dragger
     name="file"
     multiple
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
     @change="handleChange"
     @drop="handleDrop"
   >
-    <p class="yc-upload-drag-icon">
+    <p class="sue-upload-drag-icon">
       <InboxOutlined />
     </p>
-    <p class="yc-upload-text">
+    <p class="sue-upload-text">
       Click or drag file to this area to upload
     </p>
-    <p class="yc-upload-hint">
+    <p class="sue-upload-hint">
       Support for a single or bulk upload. Strictly prohibited from uploading company data or other
       banned files.
     </p>
-  </yc-upload-dragger>
+  </sue-upload-dragger>
 </template>
 ```

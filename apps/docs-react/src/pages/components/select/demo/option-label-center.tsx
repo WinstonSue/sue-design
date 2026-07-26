@@ -1,15 +1,6 @@
 import React from 'react';
-import {
-  AutoComplete,
-  Cascader,
-  Flex,
-  Form,
-  Input,
-  Select,
-  Space,
-  TreeSelect,
-  Typography,
-} from '@sue/design-web-react';
+import { AutoComplete, Cascader, Flex, Form, Input, Select, Space, TreeSelect } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const options = [
   { value: 'long', label: <Typography>long, long, long piece of text</Typography> },

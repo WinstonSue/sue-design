@@ -18,19 +18,19 @@ const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(v
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions
+  <sue-flex vertical gap="middle">
+    <sue-mentions
       style="width: 100%"
       placeholder="this is disabled Mentions"
       disabled
       :options="options"
     />
-    <yc-mentions
+    <sue-mentions
       style="width: 100%"
       placeholder="this is readOnly Mentions"
       readonly
       :options="options"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

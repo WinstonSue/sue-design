@@ -21,12 +21,12 @@ const value2 = shallowRef('lucy')
 </script>
 
 <template>
-  <yc-space wrap>
+  <sue-space wrap>
     <div>
       {{ value1 }}
     </div>
-    <yc-select v-model:value="value1" style="width: 120px" :options="options" />
-    <yc-select v-model:value="value2" style="width: 120px" disabled :options="[{ value: 'lucy', label: 'lucy' }]" />
-  </yc-space>
+    <sue-select v-model:value="value1" style="width: 120px" :options="options" />
+    <sue-select v-model:value="value2" style="width: 120px" disabled :options="[{ value: 'lucy', label: 'lucy' }]" />
+  </sue-space>
 </template>
 ```

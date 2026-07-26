@@ -31,7 +31,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div style="width: 100%">
-        <yc-input-search
+        <sue-input-search
           default-value="Hello, Antdv-Next"
           enter-button="Searching..."
           loading
@@ -44,7 +44,7 @@ const semantics = computed(() => [
           <template #suffix>
             <EditOutlined />
           </template>
-        </yc-input-search>
+        </sue-input-search>
       </div>
     </template>
   </SemanticPreview>

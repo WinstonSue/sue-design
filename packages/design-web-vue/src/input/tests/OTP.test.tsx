@@ -11,12 +11,12 @@ describe('otp', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(OTP)
-    expect(wrapper.find('.yc-otp').exists()).toBe(true)
+    expect(wrapper.find('.sue-otp').exists()).toBe(true)
   })
 
   it('should render default 6 inputs', () => {
     const wrapper = mount(OTP)
-    const inputs = wrapper.findAll('.yc-otp-input')
+    const inputs = wrapper.findAll('.sue-otp-input')
     expect(inputs.length).toBe(6)
   })
 
@@ -26,7 +26,7 @@ describe('otp', () => {
         length: 4,
       },
     })
-    const inputs = wrapper.findAll('.yc-otp-input')
+    const inputs = wrapper.findAll('.sue-otp-input')
     expect(inputs.length).toBe(4)
   })
 
@@ -75,31 +75,31 @@ describe('otp', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-input-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-error').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(OTP, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-otp-lg').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-otp-lg').exists()).toBe(true)
 
     const wrapperSmall = mount(OTP, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-otp-sm').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-otp-sm').exists()).toBe(true)
   })
 
   it('should support variant prop', () => {
     const wrapperOutlined = mount(OTP, {
       props: { variant: 'outlined' },
     })
-    expect(wrapperOutlined.find('.yc-input-outlined').exists()).toBe(true)
+    expect(wrapperOutlined.find('.sue-input-outlined').exists()).toBe(true)
 
     const wrapperFilled = mount(OTP, {
       props: { variant: 'filled' },
     })
-    expect(wrapperFilled.find('.yc-input-filled').exists()).toBe(true)
+    expect(wrapperFilled.find('.sue-input-filled').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -153,7 +153,7 @@ describe('otp', () => {
         value: '123456',
       },
     })
-    expect(wrapper.find('.yc-otp-mask-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-otp-mask-icon').exists()).toBe(true)
   })
 
   it('should support separator', () => {
@@ -163,7 +163,7 @@ describe('otp', () => {
         length: 4,
       },
     })
-    const separators = wrapper.findAll('.yc-otp-separator')
+    const separators = wrapper.findAll('.sue-otp-separator')
     expect(separators.length).toBe(3)
     expect(separators[0]!.text()).toBe('-')
   })
@@ -175,7 +175,7 @@ describe('otp', () => {
         length: 4,
       },
     })
-    const separators = wrapper.findAll('.yc-otp-separator')
+    const separators = wrapper.findAll('.sue-otp-separator')
     expect(separators.length).toBe(1)
   })
 

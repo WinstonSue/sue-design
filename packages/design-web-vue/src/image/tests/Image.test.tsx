@@ -13,7 +13,7 @@ describe('image', () => {
     const wrapper = mount(Image, {
       props: { src },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
     expect(wrapper.find('img').exists()).toBe(true)
     expect(wrapper.find('img').attributes('src')).toBe(src)
   })
@@ -40,7 +40,7 @@ describe('image', () => {
     const wrapper = mount(Image, {
       props: { src, fallback: fallbackSrc },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
   })
 
   it('should render fallback via slot', () => {
@@ -50,7 +50,7 @@ describe('image', () => {
         fallback: () => h('img', { src: 'fallback.png', class: 'custom-fallback' }),
       },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
   })
 
   it('should render placeholder via slot', () => {
@@ -67,9 +67,9 @@ describe('image', () => {
     const wrapper = mount(Image, {
       props: { src, preview: false },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
     // When preview is disabled, cover overlay should not render
-    expect(wrapper.find('.yc-image-cover').exists()).toBe(false)
+    expect(wrapper.find('.sue-image-cover').exists()).toBe(false)
   })
 
   it('should support preview config object', () => {
@@ -79,7 +79,7 @@ describe('image', () => {
         preview: { src: 'https://example.com/large.png' },
       },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
   })
 
   it('should trigger error event on image error', async () => {
@@ -136,7 +136,7 @@ describe('image.PreviewGroup', () => {
         ],
       },
     })
-    expect(wrapper.findAll('.yc-image').length).toBe(2)
+    expect(wrapper.findAll('.sue-image').length).toBe(2)
   })
 
   it('should support preview config on group', () => {
@@ -148,7 +148,7 @@ describe('image.PreviewGroup', () => {
         default: () => h(Image, { src }),
       },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
   })
 
   it('should disable preview when preview is false', () => {
@@ -158,7 +158,7 @@ describe('image.PreviewGroup', () => {
         default: () => h(Image, { src }),
       },
     })
-    expect(wrapper.find('.yc-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-image').exists()).toBe(true)
   })
 
   it('should match snapshot', () => {
@@ -180,7 +180,7 @@ describe('image.PreviewGroup', () => {
       },
     })
     await new Promise(resolve => setTimeout(resolve, 100))
-    expect(document.querySelector('.yc-image-preview-mask-blur')).not.toBeNull()
+    expect(document.querySelector('.sue-image-preview-mask-blur')).not.toBeNull()
     wrapper.unmount()
 
     // 2. mask=false should not have blur
@@ -192,7 +192,7 @@ describe('image.PreviewGroup', () => {
     })
     await new Promise(resolve => setTimeout(resolve, 100))
     // wait for DOM to update
-    expect(document.querySelector('.yc-image-preview-mask-blur')).toBeNull()
+    expect(document.querySelector('.sue-image-preview-mask-blur')).toBeNull()
     wrapper2.unmount()
 
     // 3. Object mask can disable blur
@@ -203,7 +203,7 @@ describe('image.PreviewGroup', () => {
       },
     })
     await new Promise(resolve => setTimeout(resolve, 100))
-    expect(document.querySelector('.yc-image-preview-mask-blur')).toBeNull()
+    expect(document.querySelector('.sue-image-preview-mask-blur')).toBeNull()
     wrapper3.unmount()
   })
 })

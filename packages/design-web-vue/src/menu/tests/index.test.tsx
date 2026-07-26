@@ -42,7 +42,7 @@ describe('menu', () => {
       },
     })
 
-    expect(wrapper.find('.yc-menu').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu').exists()).toBe(true)
     expect(wrapper.text()).toContain('Navigation One')
     expect(wrapper.text()).toContain('Navigation Two')
   })
@@ -63,7 +63,7 @@ describe('menu', () => {
       },
     })
 
-    expect(wrapper.find('.yc-menu-submenu-open').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-submenu-open').exists()).toBe(true)
     expect(wrapper.text()).toContain('Option 1')
   })
 
@@ -90,13 +90,13 @@ describe('menu', () => {
 
     await nextTick()
 
-    expect(wrapper.findAll('.yc-menu-submenu')).toHaveLength(2)
-    expect(wrapper.find('.yc-menu-submenu-open').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-menu-submenu')).toHaveLength(2)
+    expect(wrapper.find('.sue-menu-submenu-open').exists()).toBe(true)
     expect(wrapper.text()).toContain('Navigation One')
     expect(wrapper.text()).toContain('Core Views')
     expect(wrapper.text()).toContain('Level Two')
     expect(wrapper.text()).toContain('Option 2-2')
-    expect(wrapper.find('.yc-menu-item-selected').text()).toContain('Option 2-2')
+    expect(wrapper.find('.sue-menu-item-selected').text()).toContain('Option 2-2')
   })
 
   it('supports menu divider in declarative mode', () => {
@@ -112,7 +112,7 @@ describe('menu', () => {
       </Menu>
     ))
 
-    expect(wrapper.find('.yc-menu-item-divider').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-divider').exists()).toBe(true)
   })
 
   it('supports menu item group in declarative mode', () => {
@@ -129,7 +129,7 @@ describe('menu', () => {
     ))
 
     expect(wrapper.find('.group-title').exists()).toBe(true)
-    expect(wrapper.find('.yc-menu-item-group').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-group').exists()).toBe(true)
     expect(wrapper.text()).toContain('Option 1')
   })
 
@@ -147,19 +147,19 @@ describe('menu', () => {
       </Menu>
     ))
 
-    const subMenu = wrapper.find('.yc-menu-submenu')
-    const title = wrapper.find('.yc-menu-submenu-title')
+    const subMenu = wrapper.find('.sue-menu-submenu')
+    const title = wrapper.find('.sue-menu-submenu-title')
 
-    expect(subMenu.classes()).not.toContain('yc-menu-submenu-open')
+    expect(subMenu.classes()).not.toContain('sue-menu-submenu-open')
 
     await title.trigger('click')
     await nextTick()
-    expect(subMenu.classes()).toContain('yc-menu-submenu-open')
+    expect(subMenu.classes()).toContain('sue-menu-submenu-open')
     expect(wrapper.text()).toContain('Option 1')
 
     await title.trigger('click')
     await nextTick()
-    expect(subMenu.classes()).not.toContain('yc-menu-submenu-open')
+    expect(subMenu.classes()).not.toContain('sue-menu-submenu-open')
   })
 
   it('supports controlled openKeys in inline mode', async () => {
@@ -171,12 +171,12 @@ describe('menu', () => {
       },
     })
 
-    expect(wrapper.find('.yc-menu-submenu-open').exists()).toBe(false)
+    expect(wrapper.find('.sue-menu-submenu-open').exists()).toBe(false)
 
     await wrapper.setProps({ openKeys: ['sub1'] })
     await nextTick()
 
-    const openSubMenu = wrapper.find('.yc-menu-submenu-open')
+    const openSubMenu = wrapper.find('.sue-menu-submenu-open')
     expect(openSubMenu.exists()).toBe(true)
     expect(openSubMenu.text()).toContain('Navigation One')
   })
@@ -199,7 +199,7 @@ describe('menu', () => {
       },
     })
 
-    await wrapper.find('.yc-menu-item').trigger('click')
+    await wrapper.find('.sue-menu-item').trigger('click')
     await nextTick()
 
     expect(onClick).toHaveBeenCalled()
@@ -220,7 +220,7 @@ describe('menu', () => {
       },
     })
 
-    const root = wrapper.find('.yc-menu')
+    const root = wrapper.find('.sue-menu')
     expect(root.classes()).toContain('menu-attr-class')
     expect(root.attributes('style')).toContain('border: 1px solid red')
     expect(wrapper.find('.menu-root-class').exists()).toBe(true)
@@ -248,8 +248,8 @@ describe('menu', () => {
     expect(wrapper.find('.menu-prop-label').exists()).toBe(true)
     expect(wrapper.find('.menu-prop-extra').exists()).toBe(true)
     expect(wrapper.find('.menu-prop-icon').exists()).toBe(true)
-    expect(wrapper.find('.yc-menu-item-extra').exists()).toBe(true)
-    expect(wrapper.find('.yc-menu-item-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-extra').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-icon').exists()).toBe(true)
   })
 
   it('aligns inline-collapsed icon when collapsedIconSize is customized', async () => {
@@ -280,8 +280,8 @@ describe('menu', () => {
       .map(style => style.innerHTML)
       .join('\n')
 
-    expect(dynamicStyleText).toMatch(/yc-menu-inline-collapsed[\s\S]*justify-content:center/)
-    expect(dynamicStyleText).toMatch(/yc-menu-inline-collapsed[\s\S]*yc-menu-title-content\{width:0;opacity:0;overflow:hidden/)
+    expect(dynamicStyleText).toMatch(/sue-menu-inline-collapsed[\s\S]*justify-content:center/)
+    expect(dynamicStyleText).toMatch(/sue-menu-inline-collapsed[\s\S]*sue-menu-title-content\{width:0;opacity:0;overflow:hidden/)
 
     wrapper.unmount()
   })

@@ -7,9 +7,9 @@ withDefaults(defineProps<{
 </script>
 
 <template>
-  <yc-tooltip title="Hello, Antdv Next!" :placement="placement">
-    <yc-button type="primary">
+  <sue-tooltip title="Hello, Antdv Next!" :placement="placement">
+    <sue-button type="primary">
       Button
-    </yc-button>
-  </yc-tooltip>
+    </sue-button>
+  </sue-tooltip>
 </template>

@@ -6,7 +6,7 @@ import { mount } from '/@tests/utils'
 const noop = vi.fn()
 
 const listCommonProps: TransferListProps<KeyWiseTransferItem> = {
-  prefixCls: 'yc-transfer',
+  prefixCls: 'sue-transfer',
   classes: {},
   styles: {},
   titleText: 'source',
@@ -69,7 +69,7 @@ describe('transfer.Section', () => {
       },
     })
 
-    const checkbox = wrapper.find<HTMLInputElement>('.yc-transfer-list-header input[type="checkbox"]')
+    const checkbox = wrapper.find<HTMLInputElement>('.sue-transfer-list-header input[type="checkbox"]')
     expect(checkbox.element.checked).toBeTruthy()
   })
 
@@ -86,8 +86,8 @@ describe('transfer.Section', () => {
       props: emptyListProps,
     })
 
-    expect(wrapper.find('label.yc-checkbox-wrapper').classes()).toContain('yc-checkbox-wrapper-disabled')
-    expect(wrapper.find('span.yc-checkbox').classes()).toContain('yc-checkbox-disabled')
+    expect(wrapper.find('label.sue-checkbox-wrapper').classes()).toContain('sue-checkbox-wrapper-disabled')
+    expect(wrapper.find('span.sue-checkbox').classes()).toContain('sue-checkbox-disabled')
   })
 
   it('checkbox should not disabled when dataSource not is empty', () => {
@@ -95,8 +95,8 @@ describe('transfer.Section', () => {
       props: listCommonProps,
     })
 
-    expect(wrapper.find('label.yc-checkbox-wrapper').classes()).not.toContain('yc-checkbox-wrapper-disabled')
-    expect(wrapper.find('span.yc-checkbox').classes()).not.toContain('yc-checkbox-disabled')
+    expect(wrapper.find('label.sue-checkbox-wrapper').classes()).not.toContain('sue-checkbox-wrapper-disabled')
+    expect(wrapper.find('span.sue-checkbox').classes()).not.toContain('sue-checkbox-disabled')
   })
 
   it('should disabled all select checkbox when each item of dataSource is disabled', () => {
@@ -109,8 +109,8 @@ describe('transfer.Section', () => {
       props: allDisabledListProps,
     })
 
-    expect(wrapper.find('label.yc-checkbox-wrapper').classes()).toContain('yc-checkbox-wrapper-disabled')
-    expect(wrapper.find('span.yc-checkbox').classes()).toContain('yc-checkbox-disabled')
+    expect(wrapper.find('label.sue-checkbox-wrapper').classes()).toContain('sue-checkbox-wrapper-disabled')
+    expect(wrapper.find('span.sue-checkbox').classes()).toContain('sue-checkbox-disabled')
   })
 
   it('support custom dropdown Icon', () => {
@@ -122,7 +122,7 @@ describe('transfer.Section', () => {
     })
 
     expect(
-      wrapper.find('.yc-transfer-section .yc-transfer-list-header .test-dropdown-icon').exists(),
+      wrapper.find('.sue-transfer-section .sue-transfer-list-header .test-dropdown-icon').exists(),
     ).toBeTruthy()
   })
 
@@ -159,8 +159,8 @@ describe('transfer.Section', () => {
       },
     })
 
-    expect(wrapper.find('.yc-transfer-list-body-customize-wrapper').exists()).toBe(false)
-    expect(wrapper.find('ul.yc-transfer-list-content').exists()).toBe(true)
+    expect(wrapper.find('.sue-transfer-list-body-customize-wrapper').exists()).toBe(false)
+    expect(wrapper.find('ul.sue-transfer-list-content').exists()).toBe(true)
   })
 
   it('should fallback to empty string text when render result is non-text', async () => {
@@ -175,9 +175,9 @@ describe('transfer.Section', () => {
       },
     })
 
-    await wrapper.find('.yc-transfer-list-search input').trigger('click')
+    await wrapper.find('.sue-transfer-list-search input').trigger('click')
 
     expect(handleFilter).toHaveBeenCalled()
-    expect(wrapper.find('.yc-transfer-list-body-not-found')).toBeTruthy()
+    expect(wrapper.find('.sue-transfer-list-body-not-found')).toBeTruthy()
   })
 })

@@ -231,7 +231,7 @@ interface VisibilityToggle {
 
 ```vue
 <template>
-  <yc-input>
+  <sue-input>
     <template #suffix>
       <template v-if="condition">
         <Icon type="smile" />
@@ -240,7 +240,7 @@ interface VisibilityToggle {
         <span />
       </template>
     </template>
-  </yc-input>
+  </sue-input>
 </template>
 ```
 

@@ -1,9 +1,9 @@
 <docs lang="zh-CN">
-支持 SFC 模式，使用 `yc-breadcrumb-item` 与 `yc-breadcrumb-separator` 组合并支持下拉菜单。
+支持 SFC 模式，使用 `sue-breadcrumb-item` 与 `sue-breadcrumb-separator` 组合并支持下拉菜单。
 </docs>
 
 <docs lang="en-US">
-Support SFC mode using `yc-breadcrumb-item` and `yc-breadcrumb-separator` with dropdown menu.
+Support SFC mode using `sue-breadcrumb-item` and `sue-breadcrumb-separator` with dropdown menu.
 </docs>
 
 <script setup lang="ts">
@@ -26,23 +26,23 @@ const menuItems = [
 </script>
 
 <template>
-  <yc-breadcrumb separator="">
-    <yc-breadcrumb-item>
+  <sue-breadcrumb separator="">
+    <sue-breadcrumb-item>
       Antdv Next
-    </yc-breadcrumb-item>
-    <yc-breadcrumb-separator>
+    </sue-breadcrumb-item>
+    <sue-breadcrumb-separator>
       >
-    </yc-breadcrumb-separator>
-    <yc-breadcrumb-item href="">
+    </sue-breadcrumb-separator>
+    <sue-breadcrumb-item href="">
       Component
-    </yc-breadcrumb-item>
-    <yc-breadcrumb-separator />
-    <yc-breadcrumb-item href="" :menu="{ items: menuItems }">
+    </sue-breadcrumb-item>
+    <sue-breadcrumb-separator />
+    <sue-breadcrumb-item href="" :menu="{ items: menuItems }">
       General
-    </yc-breadcrumb-item>
-    <yc-breadcrumb-separator />
-    <yc-breadcrumb-item>
+    </sue-breadcrumb-item>
+    <sue-breadcrumb-separator />
+    <sue-breadcrumb-item>
       Button
-    </yc-breadcrumb-item>
-  </yc-breadcrumb>
+    </sue-breadcrumb-item>
+  </sue-breadcrumb>
 </template>

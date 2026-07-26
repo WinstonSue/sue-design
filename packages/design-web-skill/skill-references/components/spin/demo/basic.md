@@ -8,6 +8,6 @@ A simple loading status.
 
 ```vue
 <template>
-  <yc-spin />
+  <sue-spin />
 </template>
 ```

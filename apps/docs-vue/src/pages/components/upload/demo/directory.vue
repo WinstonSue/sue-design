@@ -11,12 +11,12 @@ import { UploadOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
-    <yc-button>
+  <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Upload Directory
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>

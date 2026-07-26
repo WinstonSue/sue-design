@@ -1,5 +1,6 @@
 import React from 'react';
-import { Alert, Form, Input, Typography } from '@sue/design-web-react';
+import { Alert, Form, Input } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => {
   const [form] = Form.useForm();

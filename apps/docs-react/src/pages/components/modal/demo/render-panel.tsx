@@ -1,5 +1,6 @@
 import React from 'react';
-import { Button, Modal, Space, Typography } from '@sue/design-web-react';
+import { Button, Modal, Space } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { ModalFuncProps } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */

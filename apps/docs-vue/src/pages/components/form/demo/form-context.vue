@@ -47,7 +47,7 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="basicForm"
     :model="mainForm"
     :label-col="{ span: 8 }"
@@ -55,35 +55,35 @@ function handleFinish(values: any) {
     style="max-width: 600px"
     @finish="handleFinish"
   >
-    <yc-form-item name="group" label="Group Name" :rules="[{ required: true }]">
-      <yc-input v-model:value="mainForm.group" />
-    </yc-form-item>
+    <sue-form-item name="group" label="Group Name" :rules="[{ required: true }]">
+      <sue-input v-model:value="mainForm.group" />
+    </sue-form-item>
 
-    <yc-form-item label="User List">
-      <yc-flex v-if="users.length" vertical gap="8">
-        <yc-space v-for="user in users" :key="`${user.name}-${user.age}`">
-          <yc-avatar>
+    <sue-form-item label="User List">
+      <sue-flex v-if="users.length" vertical gap="8">
+        <sue-space v-for="user in users" :key="`${user.name}-${user.age}`">
+          <sue-avatar>
             <UserOutlined />
-          </yc-avatar>
+          </sue-avatar>
           {{ `${user.name} - ${user.age}` }}
-        </yc-space>
-      </yc-flex>
-      <yc-editable-text v-else type="secondary" class="ant-form-text">
+        </sue-space>
+      </sue-flex>
+      <sue-editable-text v-else type="secondary" class="ant-form-text">
         (<SmileOutlined /> No user yet.)
-      </yc-editable-text>
-    </yc-form-item>
+      </sue-editable-text>
+    </sue-form-item>
 
-    <yc-form-item :wrapper-col="{ offset: 8, span: 16 }">
-      <yc-button html-type="submit" type="primary">
+    <sue-form-item :wrapper-col="{ offset: 8, span: 16 }">
+      <sue-button html-type="submit" type="primary">
         Submit
-      </yc-button>
-      <yc-button html-type="button" style="margin-left: 8px" @click="showUserModal">
+      </sue-button>
+      <sue-button html-type="button" style="margin-left: 8px" @click="showUserModal">
         Add User
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 
-  <yc-modal
+  <sue-modal
     v-model:open="open"
     title="Add User"
     ok-text="Create"
@@ -91,13 +91,13 @@ function handleFinish(values: any) {
     @cancel="hideUserModal"
     @ok="userFormRef?.submit?.()"
   >
-    <yc-form ref="userFormRef" layout="vertical" name="userForm" :model="userForm" @finish="handleUserFinish">
-      <yc-form-item name="name" label="User Name" :rules="[{ required: true }]">
-        <yc-input v-model:value="userForm.name" />
-      </yc-form-item>
-      <yc-form-item name="age" label="User Age" :rules="[{ required: true }]">
-        <yc-input-number v-model:value="userForm.age" style="width: 100%" />
-      </yc-form-item>
-    </yc-form>
-  </yc-modal>
+    <sue-form ref="userFormRef" layout="vertical" name="userForm" :model="userForm" @finish="handleUserFinish">
+      <sue-form-item name="name" label="User Name" :rules="[{ required: true }]">
+        <sue-input v-model:value="userForm.name" />
+      </sue-form-item>
+      <sue-form-item name="age" label="User Age" :rules="[{ required: true }]">
+        <sue-input-number v-model:value="userForm.age" style="width: 100%" />
+      </sue-form-item>
+    </sue-form>
+  </sue-modal>
 </template>

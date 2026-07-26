@@ -13,9 +13,9 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-time-picker use12-hours @change="onChange" />
-    <yc-time-picker use12-hours format="h:mm:ss A" @change="onChange" />
-    <yc-time-picker use12-hours format="h:mm a" @change="onChange" />
-  </yc-space>
+  <sue-space wrap>
+    <sue-time-picker use12-hours @change="onChange" />
+    <sue-time-picker use12-hours format="h:mm:ss A" @change="onChange" />
+    <sue-time-picker use12-hours format="h:mm a" @change="onChange" />
+  </sue-space>
 </template>

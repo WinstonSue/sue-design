@@ -44,7 +44,7 @@ const UniqueProvider = defineComponent(
     }
   },
   {
-    name: 'YcUniqueProvider',
+    name: 'SueUniqueProvider',
   },
 )
 

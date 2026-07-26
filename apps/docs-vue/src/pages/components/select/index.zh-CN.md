@@ -188,7 +188,7 @@ demo:
 Select 当失去焦点时会关闭下拉框，如果你可以通过阻止默认行为避免丢失焦点导致的关闭：
 
 ```html
-  <yc-select>
+  <sue-select>
     <template #popupRender>
       <div
         @mousedown="(e) => {
@@ -199,7 +199,7 @@ Select 当失去焦点时会关闭下拉框，如果你可以通过阻止默认�
         Some Content
       </div>
     </template>
-  </yc-select>
+  </sue-select>
 ```
 
 ### 自定义 Option 样式导致滚动异常怎么办？ {#faq-custom-option-scroll}
@@ -207,7 +207,7 @@ Select 当失去焦点时会关闭下拉框，如果你可以通过阻止默认�
 这是由于虚拟滚动默认选项高度为 `24px`，如果你的选项高度小于该值则需要通过 `listItemHeight` 属性调整，而 `listHeight` 用于设置滚动容器高度：
 
 ```html
-  <yc-select :list-item-height="10" :list-height="250" />
+  <sue-select :list-item-height="10" :list-height="250" />
 ```
 
 注意：`listItemHeight` 和 `listHeight` 为内部属性，如无必要，请勿修改该值。
@@ -223,7 +223,7 @@ Select 虚拟滚动会模拟无障碍绑定元素。如果需要读屏器完整�
 如果你不希望点击某个元素后下拉框自动出现（例如关闭按钮），可以在其上阻止 `mousedown` 事件的传播。
 
 ```html
-  <yc-select>
+  <sue-select>
     <template #tagRender="{ closable, label, onClose }">
       <span class="border">
         &#123;&#123; label &#125;&#125;
@@ -237,5 +237,5 @@ Select 虚拟滚动会模拟无障碍绑定元素。如果需要读屏器完整�
         </span>
       </span>
     </template>
-  </yc-select>
+  </sue-select>
 ```

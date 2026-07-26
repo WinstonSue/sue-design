@@ -7,29 +7,29 @@ To change the element order by `order`.
 </docs>
 
 <template>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Normal
-  </yc-divider>
-  <yc-row class="row-demo">
-    <yc-col :span="6" :order="4">
+  </sue-divider>
+  <sue-row class="row-demo">
+    <sue-col :span="6" :order="4">
       1 col-order-4
-    </yc-col>
-    <yc-col :span="6" :order="3">
+    </sue-col>
+    <sue-col :span="6" :order="3">
       2 col-order-3
-    </yc-col>
-    <yc-col :span="6" :order="2">
+    </sue-col>
+    <sue-col :span="6" :order="2">
       3 col-order-2
-    </yc-col>
-    <yc-col :span="6" :order="1">
+    </sue-col>
+    <sue-col :span="6" :order="1">
       4 col-order-1
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Responsive
-  </yc-divider>
-  <yc-row class="row-demo">
-    <yc-col
+  </sue-divider>
+  <sue-row class="row-demo">
+    <sue-col
       :span="6"
       :xs="{ order: 1 }"
       :sm="{ order: 2 }"
@@ -37,8 +37,8 @@ To change the element order by `order`.
       :lg="{ order: 4 }"
     >
       1 col-order-responsive
-    </yc-col>
-    <yc-col
+    </sue-col>
+    <sue-col
       :span="6"
       :xs="{ order: 2 }"
       :sm="{ order: 1 }"
@@ -46,8 +46,8 @@ To change the element order by `order`.
       :lg="{ order: 3 }"
     >
       2 col-order-responsive
-    </yc-col>
-    <yc-col
+    </sue-col>
+    <sue-col
       :span="6"
       :xs="{ order: 3 }"
       :sm="{ order: 4 }"
@@ -55,8 +55,8 @@ To change the element order by `order`.
       :lg="{ order: 1 }"
     >
       3 col-order-responsive
-    </yc-col>
-    <yc-col
+    </sue-col>
+    <sue-col
       :span="6"
       :xs="{ order: 4 }"
       :sm="{ order: 3 }"
@@ -64,8 +64,8 @@ To change the element order by `order`.
       :lg="{ order: 2 }"
     >
       4 col-order-responsive
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style scoped>

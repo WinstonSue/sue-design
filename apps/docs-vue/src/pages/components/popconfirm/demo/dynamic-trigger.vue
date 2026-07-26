@@ -41,7 +41,7 @@ function handleOpenChange(value: boolean) {
 
 <template>
   <ContextHolder />
-  <yc-popconfirm
+  <sue-popconfirm
     title="Delete the task"
     description="Are you sure to delete this task?"
     :open="open"
@@ -51,12 +51,12 @@ function handleOpenChange(value: boolean) {
     @confirm="confirm"
     @cancel="cancel"
   >
-    <yc-button danger>
+    <sue-button danger>
       Delete a task
-    </yc-button>
-  </yc-popconfirm>
+    </sue-button>
+  </sue-popconfirm>
   <br>
   <br>
   Whether directly execute:
-  <yc-switch v-model:checked="condition" />
+  <sue-switch v-model:checked="condition" />
 </template>

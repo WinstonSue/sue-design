@@ -85,18 +85,18 @@ function getTagColor(tag: string) {
 <template>
   <div>
     <div>
-      <yc-radio-group
+      <sue-radio-group
         v-model:value="top"
         style="margin-bottom: 10px"
         :options="topOptions"
       />
     </div>
-    <yc-radio-group
+    <sue-radio-group
       v-model:value="bottom"
       style="margin-bottom: 10px"
       :options="bottomOptions"
     />
-    <yc-table
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       :pagination="pagination"
@@ -106,24 +106,24 @@ function getTagColor(tag: string) {
           <a>{{ text }}</a>
         </template>
         <template v-else-if="column.key === 'tags'">
-          <yc-space size="small" wrap>
-            <yc-tag
+          <sue-space size="small" wrap>
+            <sue-tag
               v-for="tag in record.tags"
               :key="tag"
               :color="getTagColor(tag)"
             >
               {{ tag.toUpperCase() }}
-            </yc-tag>
-          </yc-space>
+            </sue-tag>
+          </sue-space>
         </template>
         <template v-else-if="column.key === 'action'">
-          <yc-space size="medium">
+          <sue-space size="medium">
             <a>Invite {{ record.name }}</a>
             <a>Delete</a>
-          </yc-space>
+          </sue-space>
         </template>
       </template>
-    </yc-table>
+    </sue-table>
   </div>
 </template>
 ```

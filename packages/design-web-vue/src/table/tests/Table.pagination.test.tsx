@@ -28,7 +28,7 @@ describe('table pagination', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: generateData(15) },
     })
-    expect(wrapper.find('.yc-pagination').exists()).toBe(true)
+    expect(wrapper.find('.sue-pagination').exists()).toBe(true)
   })
 
   it('should show all rows on single page when data fits default pageSize', () => {
@@ -42,7 +42,7 @@ describe('table pagination', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: generateData(20), pagination: false },
     })
-    expect(wrapper.find('.yc-pagination').exists()).toBe(false)
+    expect(wrapper.find('.sue-pagination').exists()).toBe(false)
     // All rows visible
     expect(wrapper.findAll('tbody tr')).toHaveLength(20)
   })
@@ -84,7 +84,7 @@ describe('table pagination', () => {
       },
     })
     // Click page 2
-    const page2 = wrapper.findAll('.yc-pagination-item').find(el => el.text() === '2')
+    const page2 = wrapper.findAll('.sue-pagination-item').find(el => el.text() === '2')
     expect(page2).toBeDefined()
     await page2!.trigger('click')
     await nextTick()
@@ -121,7 +121,7 @@ describe('table pagination', () => {
       },
     })
     // Top pagination should exist
-    expect(wrapper.find('.yc-table-pagination-end').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-pagination-end').exists()).toBe(true)
   })
 
   it('should support placement=["bottomCenter"]', () => {
@@ -132,7 +132,7 @@ describe('table pagination', () => {
         pagination: { placement: ['bottomCenter'] },
       },
     })
-    expect(wrapper.find('.yc-table-pagination-center').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-pagination-center').exists()).toBe(true)
   })
 
   it('should support both top and bottom placement', () => {
@@ -143,7 +143,7 @@ describe('table pagination', () => {
         pagination: { placement: ['topStart', 'bottomEnd'] },
       },
     })
-    const paginationNodes = wrapper.findAll('.yc-table-pagination')
+    const paginationNodes = wrapper.findAll('.sue-table-pagination')
     expect(paginationNodes.length).toBe(2)
   })
 
@@ -155,7 +155,7 @@ describe('table pagination', () => {
         pagination: { placement: ['none'] },
       },
     })
-    expect(wrapper.find('.yc-pagination').exists()).toBe(false)
+    expect(wrapper.find('.sue-pagination').exists()).toBe(false)
   })
 
   // ====================== Pagination + Size ======================
@@ -167,7 +167,7 @@ describe('table pagination', () => {
         size: 'small',
       },
     })
-    expect(wrapper.find('.yc-pagination-mini').exists()).toBe(true)
+    expect(wrapper.find('.sue-pagination-mini').exists()).toBe(true)
   })
 
   it('should use small pagination size when table is medium', () => {
@@ -178,6 +178,6 @@ describe('table pagination', () => {
         size: 'medium',
       },
     })
-    expect(wrapper.find('.yc-pagination-mini').exists()).toBe(true)
+    expect(wrapper.find('.sue-pagination-mini').exists()).toBe(true)
   })
 })

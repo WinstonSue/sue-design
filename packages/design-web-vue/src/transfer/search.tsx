@@ -55,7 +55,7 @@ const Search = defineComponent<
     )
   },
   {
-    name: 'YcTransferSearch',
+    name: 'SueTransferSearch',
     inheritAttrs: false,
   },
 )

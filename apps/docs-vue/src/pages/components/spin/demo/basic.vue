@@ -7,5 +7,5 @@ A simple loading status.
 </docs>
 
 <template>
-  <yc-spin />
+  <sue-spin />
 </template>

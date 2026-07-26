@@ -154,9 +154,9 @@ group:
 
 ```vue
 <template>
-  <yc-button type="primary">
+  <sue-button type="primary">
     click
-  </yc-button>
+  </sue-button>
 </template>
 ```
 
@@ -164,9 +164,9 @@ group:
 
 ```vue
 <template>
-  <yc-button color="primary" variant="solid">
+  <sue-button color="primary" variant="solid">
     click
-  </yc-button>
+  </sue-button>
 </template>
 ```
 
@@ -176,8 +176,8 @@ group:
 
 ```vue
 <template>
-  <yc-config-provider :wave="{ disabled: true }">
-    <yc-button>click</yc-button>
-  </yc-config-provider>
+  <sue-config-provider :wave="{ disabled: true }">
+    <sue-button>click</sue-button>
+  </sue-config-provider>
 </template>
 ```

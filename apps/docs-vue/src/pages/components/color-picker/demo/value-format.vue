@@ -15,23 +15,23 @@ const hsbValue = shallowRef('hsb(215, 91%, 100%)')
 </script>
 
 <template>
-  <yc-space wrap size="large">
-    <yc-space direction="vertical" :size="8">
+  <sue-space wrap size="large">
+    <sue-space direction="vertical" :size="8">
       <span>HEX String</span>
-      <yc-color-picker v-model:value="hexValue" value-format="hex" />
+      <sue-color-picker v-model:value="hexValue" value-format="hex" />
       <span>value: {{ hexValue }}</span>
-    </yc-space>
+    </sue-space>
 
-    <yc-space direction="vertical" :size="8">
+    <sue-space direction="vertical" :size="8">
       <span>RGB String</span>
-      <yc-color-picker v-model:value="rgbValue" value-format="rgb" />
+      <sue-color-picker v-model:value="rgbValue" value-format="rgb" />
       <span>value: {{ rgbValue }}</span>
-    </yc-space>
+    </sue-space>
 
-    <yc-space direction="vertical" :size="8">
+    <sue-space direction="vertical" :size="8">
       <span>HSB String</span>
-      <yc-color-picker v-model:value="hsbValue" value-format="hsb" />
+      <sue-color-picker v-model:value="hsbValue" value-format="hsb" />
       <span>value: {{ hsbValue }}</span>
-    </yc-space>
-  </yc-space>
+    </sue-space>
+  </sue-space>
 </template>

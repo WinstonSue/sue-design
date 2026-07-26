@@ -58,7 +58,7 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :expandable="{ rowExpandable: record => record.name !== 'Not Expandable' }"
@@ -73,6 +73,6 @@ const dataSource: DataType[] = [
         <a>Delete</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 ```

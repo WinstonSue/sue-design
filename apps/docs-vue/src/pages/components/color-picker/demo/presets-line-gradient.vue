@@ -33,7 +33,7 @@ const presets: any[] = [
 </script>
 
 <template>
-  <yc-color-picker
+  <sue-color-picker
     :mode="['single', 'gradient']"
     :presets="presets"
   />

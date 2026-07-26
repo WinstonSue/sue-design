@@ -35,7 +35,7 @@ const options = computed(() => {
 </script>
 
 <template>
-  <yc-mentions
+  <sue-mentions
     style="width: 100%"
     placeholder="input @ to mention people, # to mention tag"
     :prefix="['@', '#']"

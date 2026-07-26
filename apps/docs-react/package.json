@@ -12,7 +12,9 @@
     "docs:fetch": "bash scripts/fetch-upstream.sh",
     "docs:sync": "tsx scripts/sync-from-upstream.ts",
     "docs:import": "pnpm docs:fetch && pnpm docs:sync",
-    "docs:menu": "tsx scripts/generate-menu.ts"
+    "docs:menu": "tsx scripts/generate-menu.ts",
+    "docs:validate": "tsx scripts/validate-docs-pages.ts",
+    "docs:validate:strict": "tsx scripts/validate-docs-pages.ts --strict"
   },
   "dependencies": {
     "@ant-design/colors": "^8.0.1",

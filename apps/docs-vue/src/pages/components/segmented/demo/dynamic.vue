@@ -19,10 +19,10 @@ const value = ref(data[0])
 </script>
 
 <template>
-  <yc-segmented v-model:value="value" :options="data" />
+  <sue-segmented v-model:value="value" :options="data" />
   <br>
   <br>
-  <yc-button type="primary" :disabled="isDisabled" @click="loadMore">
+  <sue-button type="primary" :disabled="isDisabled" @click="loadMore">
     Load More
-  </yc-button>
+  </sue-button>
 </template>

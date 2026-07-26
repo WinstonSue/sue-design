@@ -8,7 +8,7 @@ Use CSS animation to create a loop banner.
 
 ```vue
 <template>
-  <yc-alert banner>
+  <sue-alert banner>
     <template #title>
       <div class="alert-marquee">
         <div class="alert-marquee__content">
@@ -16,7 +16,7 @@ Use CSS animation to create a loop banner.
         </div>
       </div>
     </template>
-  </yc-alert>
+  </sue-alert>
 </template>
 
 <style scoped>

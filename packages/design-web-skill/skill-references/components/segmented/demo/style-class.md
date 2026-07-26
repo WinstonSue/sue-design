@@ -63,10 +63,10 @@ const segmentedSharedProps: SegmentedProps = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-segmented v-bind="segmentedSharedProps" :styles="styles" />
-    <yc-segmented v-bind="segmentedSharedProps" :styles="styleFn" vertical />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-segmented v-bind="segmentedSharedProps" :styles="styles" />
+    <sue-segmented v-bind="segmentedSharedProps" :styles="styleFn" vertical />
+  </sue-flex>
 </template>
 
 <style scoped>

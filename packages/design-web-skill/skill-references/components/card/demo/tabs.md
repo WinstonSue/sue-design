@@ -64,7 +64,7 @@ const content2 = computed(() => contentListNoTitle[activeTabKey2.value])
 
 <template>
   <div>
-    <yc-card
+    <sue-card
       style="width: 100%"
       title="Card title"
       :tab-list="tabList"
@@ -75,10 +75,10 @@ const content2 = computed(() => contentListNoTitle[activeTabKey2.value])
         <a href="#">More</a>
       </template>
       <p>{{ content1 }}</p>
-    </yc-card>
+    </sue-card>
     <br>
     <br>
-    <yc-card
+    <sue-card
       style="width: 100%"
       :tab-list="tabListNoTitle"
       :active-tab-key="activeTabKey2"
@@ -91,7 +91,7 @@ const content2 = computed(() => contentListNoTitle[activeTabKey2.value])
         <a href="#">More</a>
       </template>
       <p>{{ content2 }}</p>
-    </yc-card>
+    </sue-card>
   </div>
 </template>
 ```

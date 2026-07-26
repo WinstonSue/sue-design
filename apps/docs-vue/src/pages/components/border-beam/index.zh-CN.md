@@ -81,8 +81,8 @@ const radius = 24
 </script>
 
 <template>
-  <yc-border-beam>
-    <yc-card :style="{ borderRadius: `${radius}px` }" />
-  </yc-border-beam>
+  <sue-border-beam>
+    <sue-card :style="{ borderRadius: `${radius}px` }" />
+  </sue-border-beam>
 </template>
 ```

@@ -7,8 +7,8 @@ Input box with the remove icon, click the icon to delete everything.
 </docs>
 
 <template>
-  <yc-input allow-clear placeholder="input with clear icon" />
+  <sue-input allow-clear placeholder="input with clear icon" />
   <br>
   <br>
-  <yc-textarea allow-clear placeholder="textarea with clear icon" />
+  <sue-textarea allow-clear placeholder="textarea with clear icon" />
 </template>

@@ -17,35 +17,35 @@ const customGapSize = ref<number>(0)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-radio-group v-model:value="gapSize">
-      <yc-radio value="small">
+  <sue-flex gap="middle" vertical>
+    <sue-radio-group v-model:value="gapSize">
+      <sue-radio value="small">
         small
-      </yc-radio>
-      <yc-radio value="medium">
+      </sue-radio>
+      <sue-radio value="medium">
       medium
-    </yc-radio>
-      <yc-radio value="large">
+    </sue-radio>
+      <sue-radio value="large">
         large
-      </yc-radio>
-      <yc-radio value="customize">
+      </sue-radio>
+      <sue-radio value="customize">
         customize
-      </yc-radio>
-    </yc-radio-group>
+      </sue-radio>
+    </sue-radio-group>
     <template v-if="gapSize === 'customize'">
-      <yc-slider v-model:value="customGapSize" />
+      <sue-slider v-model:value="customGapSize" />
     </template>
-    <yc-flex :gap="gapSize !== 'customize' ? gapSize : customGapSize">
-      <yc-button type="primary">
+    <sue-flex :gap="gapSize !== 'customize' ? gapSize : customGapSize">
+      <sue-button type="primary">
         Primary
-      </yc-button>
-      <yc-button>Default</yc-button>
-      <yc-button type="dashed">
+      </sue-button>
+      <sue-button>Default</sue-button>
+      <sue-button type="dashed">
         Dashed
-      </yc-button>
-      <yc-button type="link">
+      </sue-button>
+      <sue-button type="link">
         Link
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

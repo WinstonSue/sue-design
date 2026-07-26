@@ -1,5 +1,6 @@
 import React from 'react';
-import { Flex, Progress, Slider, Typography } from '@sue/design-web-react';
+import { Flex, Progress, Slider } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => {
   const [stepsCount, setStepsCount] = React.useState<number>(5);

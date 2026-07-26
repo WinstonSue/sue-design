@@ -14,15 +14,15 @@ const bottom = ref(100)
 </script>
 
 <template>
-  <yc-affix :offset-top="top">
-    <yc-button type="primary" @click="() => top = top + 10">
+  <sue-affix :offset-top="top">
+    <sue-button type="primary" @click="() => top = top + 10">
       Affix top
-    </yc-button>
-  </yc-affix>
+    </sue-button>
+  </sue-affix>
   <br>
-  <yc-affix :offset-bottom="bottom">
-    <yc-button type="primary" @click="() => bottom = bottom + 10">
+  <sue-affix :offset-bottom="bottom">
+    <sue-button type="primary" @click="() => bottom = bottom + 10">
       Affix bottom
-    </yc-button>
-  </yc-affix>
+    </sue-button>
+  </sue-affix>
 </template>

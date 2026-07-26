@@ -25,14 +25,14 @@ describe('collapse', () => {
   })
 
   // ==================== Basic Rendering ====================
-  it('should render correctly with yc-collapse class', () => {
+  it('should render correctly with sue-collapse class', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    expect(wrapper.find('.yc-collapse').exists()).toBe(true)
+    expect(wrapper.find('.sue-collapse').exists()).toBe(true)
   })
 
   it('should render items as panels', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    expect(wrapper.findAll('.yc-collapse-item').length).toBe(2)
+    expect(wrapper.findAll('.sue-collapse-item').length).toBe(2)
   })
 
   it('should support Collapse.Panel static property', () => {
@@ -51,12 +51,12 @@ describe('collapse', () => {
       </Collapse>
     ))
 
-    const items = wrapper.findAll('.yc-collapse-item')
+    const items = wrapper.findAll('.sue-collapse-item')
     expect(items).toHaveLength(2)
-    expect(wrapper.find('.yc-collapse-title').text()).toBe('Slot Header 1')
+    expect(wrapper.find('.sue-collapse-title').text()).toBe('Slot Header 1')
     expect(wrapper.find('.slot-body-1').exists()).toBe(true)
     expect(wrapper.find('.slot-extra').exists()).toBe(true)
-    expect(items[1]!.find('.yc-collapse-expand-icon').exists()).toBe(false)
+    expect(items[1]!.find('.sue-collapse-expand-icon').exists()).toBe(false)
   })
 
   it('should resolve named slots from collapse panel nodes', () => {
@@ -88,7 +88,7 @@ describe('collapse', () => {
       </Collapse>
     ))
 
-    expect(wrapper.findAll('.yc-collapse-item')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-collapse-item')).toHaveLength(1)
     expect(wrapper.find('.plain-node').exists()).toBe(false)
   })
 
@@ -101,57 +101,57 @@ describe('collapse', () => {
       </Collapse>
     ))
 
-    expect(wrapper.findAll('.yc-collapse-item')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-collapse-item')).toHaveLength(2)
     expect(wrapper.text()).not.toContain('Slot Header')
   })
 
   // ==================== expandIconPlacement ====================
   it('should default expandIconPlacement to start', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-icon-position-start')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-icon-position-start')
   })
 
   it('should support expandIconPlacement=end', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, expandIconPlacement: 'end' } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-icon-position-end')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-icon-position-end')
   })
 
   // ==================== bordered ====================
   it('should have border by default (no borderless class)', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    expect(wrapper.find('.yc-collapse').classes()).not.toContain('yc-collapse-borderless')
+    expect(wrapper.find('.sue-collapse').classes()).not.toContain('sue-collapse-borderless')
   })
 
   it('should support bordered=false', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, bordered: false } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-borderless')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-borderless')
   })
 
   // ==================== ghost ====================
   it('should support ghost mode', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, ghost: true } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-ghost')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-ghost')
   })
 
   it('should not have ghost class when ghost=false', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, ghost: false } })
-    expect(wrapper.find('.yc-collapse').classes()).not.toContain('yc-collapse-ghost')
+    expect(wrapper.find('.sue-collapse').classes()).not.toContain('sue-collapse-ghost')
   })
 
   // ==================== size ====================
   it('should support size=small', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, size: 'small' } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-small')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-small')
   })
 
   it('should support size=large', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, size: 'large' } })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-large')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-large')
   })
 
   it('should not add size class when size=medium (default)', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems, size: 'medium' } })
-    expect(wrapper.find('.yc-collapse').classes()).not.toContain('yc-collapse-medium')
+    expect(wrapper.find('.sue-collapse').classes()).not.toContain('sue-collapse-medium')
   })
 
   // ==================== defaultActiveKey / activeKey ====================
@@ -159,9 +159,9 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, defaultActiveKey: ['1'] },
     })
-    const panelItems = wrapper.findAll('.yc-collapse-item')
-    expect(panelItems[0]!.classes()).toContain('yc-collapse-item-active')
-    expect(panelItems[1]!.classes()).not.toContain('yc-collapse-item-active')
+    const panelItems = wrapper.findAll('.sue-collapse-item')
+    expect(panelItems[0]!.classes()).toContain('sue-collapse-item-active')
+    expect(panelItems[1]!.classes()).not.toContain('sue-collapse-item-active')
   })
 
   it('should control active panel via activeKey', () => {
@@ -169,18 +169,18 @@ describe('collapse', () => {
     const wrapper = mount(() => (
       <Collapse items={basicItems} activeKey={activeKey.value} />
     ))
-    expect(wrapper.find('.yc-collapse-item-active').exists()).toBe(false)
+    expect(wrapper.find('.sue-collapse-item-active').exists()).toBe(false)
     activeKey.value = ['2']
     return nextTick().then(() => {
-      const panelItems = wrapper.findAll('.yc-collapse-item')
-      expect(panelItems[1]!.classes()).toContain('yc-collapse-item-active')
+      const panelItems = wrapper.findAll('.sue-collapse-item')
+      expect(panelItems[1]!.classes()).toContain('sue-collapse-item-active')
     })
   })
 
   // ==================== expand icon ====================
   it('should render default expand icon with aria-label=collapsed', () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    const arrow = wrapper.find('.yc-collapse-arrow')
+    const arrow = wrapper.find('.sue-collapse-arrow')
     expect(arrow.exists()).toBe(true)
     expect(arrow.attributes('aria-label')).toBe('collapsed')
   })
@@ -189,7 +189,7 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, defaultActiveKey: ['1'] },
     })
-    const arrow = wrapper.findAll('.yc-collapse-arrow')[0]!
+    const arrow = wrapper.findAll('.sue-collapse-arrow')[0]!
     expect(arrow.attributes('aria-label')).toBe('expanded')
   })
 
@@ -234,8 +234,8 @@ describe('collapse', () => {
         expandIcon: () => h('span', { class: 'my-icon' }, '▶'),
       },
     })
-    // cloneElement merges yc-collapse-arrow onto custom icon
-    expect(wrapper.find('.my-icon').classes()).toContain('yc-collapse-arrow')
+    // cloneElement merges sue-collapse-arrow onto custom icon
+    expect(wrapper.find('.my-icon').classes()).toContain('sue-collapse-arrow')
   })
 
   it('should support expandIcon slot (takes precedence over prop)', () => {
@@ -308,13 +308,13 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, accordion: true },
     })
-    const headers = wrapper.findAll('.yc-collapse-header')
+    const headers = wrapper.findAll('.sue-collapse-header')
     await headers[0]!.trigger('click')
     await headers[1]!.trigger('click')
     await nextTick()
-    const accordionItems = wrapper.findAll('.yc-collapse-item')
-    expect(accordionItems[0]!.classes()).not.toContain('yc-collapse-item-active')
-    expect(accordionItems[1]!.classes()).toContain('yc-collapse-item-active')
+    const accordionItems = wrapper.findAll('.sue-collapse-item')
+    expect(accordionItems[0]!.classes()).not.toContain('sue-collapse-item-active')
+    expect(accordionItems[1]!.classes()).toContain('sue-collapse-item-active')
   })
 
   // ==================== collapsible ====================
@@ -322,9 +322,9 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, collapsible: 'disabled' },
     })
-    const item = wrapper.find('.yc-collapse-item')
-    expect(item.classes()).toContain('yc-collapse-item-disabled')
-    expect(wrapper.find('.yc-collapse-header').attributes('aria-disabled')).toBe('true')
+    const item = wrapper.find('.sue-collapse-item')
+    expect(item.classes()).toContain('sue-collapse-item-disabled')
+    expect(wrapper.find('.sue-collapse-header').attributes('aria-disabled')).toBe('true')
   })
 
   // ==================== showArrow (via item + CollapsePanel) ====================
@@ -335,11 +335,11 @@ describe('collapse', () => {
       },
     })
     // Arrow icon should not be rendered when showArrow=false
-    const iconWrapper = wrapper.find('.yc-collapse-expand-icon')
+    const iconWrapper = wrapper.find('.sue-collapse-expand-icon')
     expect(iconWrapper.exists()).toBe(false)
   })
 
-  // Note: yc-collapse-no-arrow class is added by @sue/design-web-vue's CollapsePanel wrapper,
+  // Note: sue-collapse-no-arrow class is added by @sue/design-web-vue's CollapsePanel wrapper,
   // but the items API renders the internal collapse Panel directly (bypassing the wrapper),
   // so that class never appears in the DOM. No test for it here.
   it('collapsePanel: showArrow=true (default) renders expand icon', () => {
@@ -348,7 +348,7 @@ describe('collapse', () => {
         items: [{ key: '1', label: 'Panel', content: h('p', 'Body'), showArrow: true }],
       },
     })
-    expect(wrapper.find('.yc-collapse-expand-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-collapse-expand-icon').exists()).toBe(true)
   })
 
   // ==================== change emit ====================
@@ -357,13 +357,13 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, onChange },
     })
-    await wrapper.find('.yc-collapse-header').trigger('click')
+    await wrapper.find('.sue-collapse-header').trigger('click')
     expect(onChange).toHaveBeenCalledWith(['1'])
   })
 
   it('should emit change via v-on:change', async () => {
     const wrapper = mount(Collapse, { props: { items: basicItems } })
-    await wrapper.find('.yc-collapse-header').trigger('click')
+    await wrapper.find('.sue-collapse-header').trigger('click')
     expect(wrapper.emitted('change')).toBeTruthy()
     expect(wrapper.emitted('change')![0]).toEqual([['1']])
   })
@@ -373,7 +373,7 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, rootClass: 'my-collapse' },
     })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('my-collapse')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('my-collapse')
   })
 
   // ==================== attrs passthrough ====================
@@ -382,7 +382,7 @@ describe('collapse', () => {
       props: { items: basicItems },
       attrs: { class: 'extra-class' },
     })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('extra-class')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('extra-class')
   })
 
   it('should pass style attr to root element', () => {
@@ -390,7 +390,7 @@ describe('collapse', () => {
       props: { items: basicItems },
       attrs: { style: { color: 'red' } },
     })
-    expect(wrapper.find('.yc-collapse').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-collapse').attributes('style')).toContain('color: red')
   })
 
   it('should pass data-* attrs', () => {
@@ -406,14 +406,14 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, classes: { root: 'c-root' } },
     })
-    expect(wrapper.find('.yc-collapse').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('c-root')
   })
 
   it('should apply semantic styles.root', () => {
     const wrapper = mount(Collapse, {
       props: { items: basicItems, styles: { root: { color: 'red' } } },
     })
-    expect(wrapper.find('.yc-collapse').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-collapse').attributes('style')).toContain('color: red')
   })
 
   // ==================== ConfigProvider ====================
@@ -423,7 +423,7 @@ describe('collapse', () => {
         <Collapse items={basicItems} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-large')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-large')
   })
 
   it('should prefer component size over ConfigProvider size', () => {
@@ -432,8 +432,8 @@ describe('collapse', () => {
         <Collapse items={basicItems} size="small" />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-small')
-    expect(wrapper.find('.yc-collapse').classes()).not.toContain('yc-collapse-large')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-small')
+    expect(wrapper.find('.sue-collapse').classes()).not.toContain('sue-collapse-large')
   })
 
   // ==================== RTL ====================
@@ -443,7 +443,7 @@ describe('collapse', () => {
         <Collapse items={basicItems} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-collapse').classes()).toContain('yc-collapse-rtl')
+    expect(wrapper.find('.sue-collapse').classes()).toContain('sue-collapse-rtl')
   })
 
   // ==================== dynamic updates ====================
@@ -453,14 +453,14 @@ describe('collapse', () => {
         items: [{ key: '1', label: 'Panel 1', content: h('p', 'Body') }],
       },
     })
-    expect(wrapper.findAll('.yc-collapse-item').length).toBe(1)
+    expect(wrapper.findAll('.sue-collapse-item').length).toBe(1)
     await wrapper.setProps({
       items: [
         { key: '1', label: 'Panel 1', content: h('p', 'Body') },
         { key: '2', label: 'Panel 2', content: h('p', 'Body 2') },
       ],
     })
-    expect(wrapper.findAll('.yc-collapse-item').length).toBe(2)
+    expect(wrapper.findAll('.sue-collapse-item').length).toBe(2)
   })
 
   // ==================== snapshot ====================

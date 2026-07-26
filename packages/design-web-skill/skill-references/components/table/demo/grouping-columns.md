@@ -99,7 +99,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     class="custom-table"
     :columns="columns"
     :data-source="dataSource"
@@ -110,8 +110,8 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 </template>
 
 <style scoped>
-.custom-table :deep(.yc-table .yc-table-container .yc-table-body),
-.custom-table :deep(.yc-table .yc-table-container .yc-table-content) {
+.custom-table :deep(.sue-table .sue-table-container .sue-table-body),
+.custom-table :deep(.sue-table .sue-table-container .sue-table-content) {
   scrollbar-width: thin;
   scrollbar-color: #eaeaea transparent;
 }

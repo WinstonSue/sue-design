@@ -2,13 +2,13 @@
 
 exports[`space > should render correct snapshot 1`] = `
 <div
-  class="yc-space yc-space-horizontal yc-space-align-center yc-space-gap-row-middle yc-space-gap-col-middle css-var-root"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-middle sue-space-gap-col-middle css-var-root"
   style="flex-wrap: wrap;"
 >
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>
@@ -20,7 +20,7 @@ exports[`space > should render correct snapshot 1`] = `
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>
@@ -32,7 +32,7 @@ exports[`space > should render correct snapshot 1`] = `
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>
@@ -48,12 +48,12 @@ exports[`space > should render correct snapshot 1`] = `
 
 exports[`space > should render correct snapshot with separator 1`] = `
 <div
-  class="yc-space yc-space-horizontal yc-space-align-center yc-space-gap-row-small yc-space-gap-col-small css-var-root"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-root"
 >
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>
@@ -62,7 +62,7 @@ exports[`space > should render correct snapshot with separator 1`] = `
     
   </div>
   <span
-    class="yc-space-item-item-separator"
+    class="sue-space-item-item-separator"
   >
     
     <span>
@@ -73,7 +73,7 @@ exports[`space > should render correct snapshot with separator 1`] = `
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>
@@ -82,7 +82,7 @@ exports[`space > should render correct snapshot with separator 1`] = `
     
   </div>
   <span
-    class="yc-space-item-item-separator"
+    class="sue-space-item-item-separator"
   >
     
     <span>
@@ -93,7 +93,7 @@ exports[`space > should render correct snapshot with separator 1`] = `
   
   
   <div
-    class="yc-space-item"
+    class="sue-space-item"
   >
     
     <span>

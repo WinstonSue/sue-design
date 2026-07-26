@@ -22,7 +22,7 @@ const filteredOptions = computed(() =>
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="selectedItems"
     mode="multiple"
     placeholder="Inserted are removed"

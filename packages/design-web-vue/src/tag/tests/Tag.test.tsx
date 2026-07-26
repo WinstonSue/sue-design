@@ -6,7 +6,7 @@ import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-tag'
+const prefixCls = 'sue-tag'
 
 // Suppress jsdom/cssstyle error when Wave component injects CSS with var() border shorthand.
 // cssstyle cannot parse CSS custom property values in border shorthand (jsdom limitation).
@@ -493,7 +493,7 @@ describe('tag', () => {
 
   it('should match snapshot - with icon', () => {
     const wrapper = mount(Tag, {
-      props: { icon: h('span', { class: 'ycicon' }, '!') },
+      props: { icon: h('span', { class: 'sueicon' }, '!') },
       slots: { default: () => 'Icon Tag' },
     })
     expect(wrapper.html()).toMatchSnapshot()

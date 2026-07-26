@@ -53,7 +53,7 @@ const columns = [
 </script>
 
 <template>
-  <yc-table :data-source="dataSource" :columns="columns" />
+  <sue-table :data-source="dataSource" :columns="columns" />
 </template>
 ```
 

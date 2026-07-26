@@ -14,7 +14,7 @@ const icon = () => h(SmileOutlined)
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Alert: {
@@ -24,12 +24,12 @@ const icon = () => h(SmileOutlined)
       },
     }"
   >
-    <yc-alert
+    <sue-alert
       :icon="icon"
       title="Success Tips"
       description="Detailed description and advice about successful copywriting."
       type="success"
       show-icon
     />
-  </yc-config-provider>
+  </sue-config-provider>
 </template>

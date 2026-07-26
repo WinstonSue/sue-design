@@ -27,7 +27,7 @@ describe('grid style extract', () => {
     const styleText = await extractGridStyle()
 
     expect(styleText).toContain('@media (min-width: 1920px)')
-    expect(styleText).not.toContain('@media (min-width: var(--yc-screen-xxxl-min))')
-    expect(styleText).not.toContain('@media (min-width: var(--yc-screen-xxxl))')
+    expect(styleText).not.toContain('@media (min-width: var(--sue-screen-xxxl-min))')
+    expect(styleText).not.toContain('@media (min-width: var(--sue-screen-xxxl))')
   })
 })

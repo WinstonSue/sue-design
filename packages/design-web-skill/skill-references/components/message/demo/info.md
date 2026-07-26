@@ -16,8 +16,8 @@ function info() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="info">
+  <sue-button type="primary" @click="info">
     Static Method
-  </yc-button>
+  </sue-button>
 </template>
 ```

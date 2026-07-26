@@ -7,24 +7,24 @@ Customize the description text.
 </docs>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-flex gap="middle">
-      <yc-spin tip="Loading" size="small">
+  <sue-flex gap="middle" vertical>
+    <sue-flex gap="middle">
+      <sue-spin tip="Loading" size="small">
         <div style="padding: 50px;background: rgba(0, 0, 0, 0.05);border-radius: 4px;" />
-      </yc-spin>
-      <yc-spin tip="Loading">
+      </sue-spin>
+      <sue-spin tip="Loading">
         <div style="padding: 50px;background: rgba(0, 0, 0, 0.05);border-radius: 4px;" />
-      </yc-spin>
-      <yc-spin tip="Loading" size="large">
+      </sue-spin>
+      <sue-spin tip="Loading" size="large">
         <div style="padding: 50px;background: rgba(0, 0, 0, 0.05);border-radius: 4px;" />
-      </yc-spin>
-    </yc-flex>
-    <yc-spin tip="Loading...">
-      <yc-alert
+      </sue-spin>
+    </sue-flex>
+    <sue-spin tip="Loading...">
+      <sue-alert
         message="Alert message title"
         description="Further details about the context of this alert."
         type="info"
       />
-    </yc-spin>
-  </yc-flex>
+    </sue-spin>
+  </sue-flex>
 </template>

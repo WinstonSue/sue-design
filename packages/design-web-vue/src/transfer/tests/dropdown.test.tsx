@@ -42,7 +42,7 @@ describe('transfer.Dropdown', () => {
       },
     })
 
-    const trigger = wrapper.element.querySelector('.yc-dropdown-trigger')
+    const trigger = wrapper.element.querySelector('.sue-dropdown-trigger')
     expect(trigger).toBeTruthy()
 
     await openDropdown(trigger!)
@@ -66,7 +66,7 @@ describe('transfer.Dropdown', () => {
       },
     })
 
-    const trigger = wrapper.element.querySelector('.yc-dropdown-trigger')
+    const trigger = wrapper.element.querySelector('.sue-dropdown-trigger')
     expect(trigger).toBeTruthy()
 
     await openDropdown(trigger!)
@@ -86,9 +86,9 @@ describe('transfer.Dropdown', () => {
       },
     })
 
-    expect(wrapper.element.querySelector('.yc-dropdown-trigger')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-dropdown-trigger')).toBeFalsy()
     expect(
-      wrapper.element.querySelector('.yc-transfer-list-header .yc-transfer-list-checkbox'),
+      wrapper.element.querySelector('.sue-transfer-list-header .sue-transfer-list-checkbox'),
     ).toBeFalsy()
   })
 
@@ -106,7 +106,7 @@ describe('transfer.Dropdown', () => {
         },
       })
 
-      const trigger = wrapper.element.querySelector('.yc-dropdown-trigger')
+      const trigger = wrapper.element.querySelector('.sue-dropdown-trigger')
       expect(trigger).toBeTruthy()
 
       await openDropdown(trigger!)
@@ -135,7 +135,7 @@ describe('transfer.Dropdown', () => {
         },
       })
 
-      const trigger = wrapper.element.querySelector('.yc-dropdown-trigger')
+      const trigger = wrapper.element.querySelector('.sue-dropdown-trigger')
       expect(trigger).toBeTruthy()
 
       await openDropdown(trigger!)
@@ -167,7 +167,7 @@ describe('transfer.Dropdown', () => {
           },
         })
 
-        const triggers = wrapper.element.querySelectorAll('.yc-dropdown-trigger')
+        const triggers = wrapper.element.querySelectorAll('.sue-dropdown-trigger')
         expect(triggers).toHaveLength(2)
 
         await openDropdown(triggers[1]!)

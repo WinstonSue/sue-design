@@ -14,15 +14,15 @@ function handleChange(date: any, dateString: string | string[]) {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-date-picker
+  <sue-space vertical>
+    <sue-date-picker
       :format="{ format: 'YYYY-MM-DD', type: 'mask' }"
       @change="handleChange"
     />
-    <yc-date-picker
+    <sue-date-picker
       :format="{ format: 'YYYY-MM-DD HH:mm:ss', type: 'mask' }"
       @change="handleChange"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

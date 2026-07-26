@@ -16,7 +16,7 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Form: {
@@ -26,18 +26,18 @@ const model = reactive({
       },
     }"
   >
-    <yc-form :model="model" :label-col="{ span: 6 }" :wrapper-col="{ span: 18 }" style="max-width: 600px">
-      <yc-form-item label="Username" name="username" :rules="[{ required: true }]">
-        <yc-input v-model:value="model.username" />
-      </yc-form-item>
-      <yc-form-item label="Password" name="password" :rules="[{ required: true }]">
-        <yc-input-password v-model:value="model.password" />
-      </yc-form-item>
-      <yc-form-item :label="null">
-        <yc-button type="primary">
+    <sue-form :model="model" :label-col="{ span: 6 }" :wrapper-col="{ span: 18 }" style="max-width: 600px">
+      <sue-form-item label="Username" name="username" :rules="[{ required: true }]">
+        <sue-input v-model:value="model.username" />
+      </sue-form-item>
+      <sue-form-item label="Password" name="password" :rules="[{ required: true }]">
+        <sue-input-password v-model:value="model.password" />
+      </sue-form-item>
+      <sue-form-item :label="null">
+        <sue-button type="primary">
           Submit
-        </yc-button>
-      </yc-form-item>
-    </yc-form>
-  </yc-config-provider>
+        </sue-button>
+      </sue-form-item>
+    </sue-form>
+  </sue-config-provider>
 </template>

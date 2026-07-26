@@ -18,22 +18,22 @@ function handleFocus(options: unknown) {
 </script>
 
 <template>
-  <yc-space vertical style="width: 100%;">
-    <yc-space wrap>
-      <yc-button @click="() => handleFocus({ cursor: 'start' })">
+  <sue-space vertical style="width: 100%;">
+    <sue-space wrap>
+      <sue-button @click="() => handleFocus({ cursor: 'start' })">
         Focus at first
-      </yc-button>
-      <yc-button @click="() => handleFocus({ cursor: 'end' })">
+      </sue-button>
+      <sue-button @click="() => handleFocus({ cursor: 'end' })">
         Focus at last
-      </yc-button>
-      <yc-button @click="() => handleFocus({ cursor: 'all' })">
+      </sue-button>
+      <sue-button @click="() => handleFocus({ cursor: 'all' })">
         Focus to select all
-      </yc-button>
-      <yc-button @click="() => handleFocus({ preventScroll: true })">
+      </sue-button>
+      <sue-button @click="() => handleFocus({ preventScroll: true })">
         Focus prevent scroll
-      </yc-button>
-    </yc-space>
-    <yc-input-number ref="input" v-model:value="value" style="width: 100%;" />
-  </yc-space>
+      </sue-button>
+    </sue-space>
+    <sue-input-number ref="input" v-model:value="value" style="width: 100%;" />
+  </sue-space>
 </template>
 ```

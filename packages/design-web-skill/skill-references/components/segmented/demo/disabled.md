@@ -24,10 +24,10 @@ const value2 = ref('Daily')
 
 <template>
   <div>
-    <yc-segmented v-model:value="value" disabled :options="data" />
+    <sue-segmented v-model:value="value" disabled :options="data" />
     <br>
     <br>
-    <yc-segmented v-model:value="value2" :options="data2" />
+    <sue-segmented v-model:value="value2" :options="data2" />
   </div>
 </template>
 ```

@@ -18,10 +18,10 @@ function toggle() {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-switch v-model:checked="checked" :disabled="disabled" />
-    <yc-button type="primary" @click="toggle">
+  <sue-space vertical>
+    <sue-switch v-model:checked="checked" :disabled="disabled" />
+    <sue-button type="primary" @click="toggle">
       Toggle disabled
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

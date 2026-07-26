@@ -1,18 +1,6 @@
 import React from 'react';
-import {
-  AutoComplete,
-  Button,
-  Cascader,
-  DatePicker,
-  Input,
-  InputNumber,
-  Mentions,
-  Radio,
-  Select,
-  TimePicker,
-  TreeSelect,
-  Typography,
-} from '@sue/design-web-react';
+import { AutoComplete, Button, Cascader, DatePicker, Input, InputNumber, Mentions, Radio, Select, TimePicker, TreeSelect } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const { Text } = Typography;
 const { RangePicker } = DatePicker;

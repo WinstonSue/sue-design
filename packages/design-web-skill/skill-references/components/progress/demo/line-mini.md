@@ -8,11 +8,11 @@ Appropriate for a narrow area.
 
 ```vue
 <template>
-  <yc-flex vertical gap="small" style="width: 180px">
-    <yc-progress :percent="30" size="small" />
-    <yc-progress :percent="50" size="small" status="active" />
-    <yc-progress :percent="70" size="small" status="exception" />
-    <yc-progress :percent="100" size="small" />
-  </yc-flex>
+  <sue-flex vertical gap="small" style="width: 180px">
+    <sue-progress :percent="30" size="small" />
+    <sue-progress :percent="50" size="small" status="active" />
+    <sue-progress :percent="70" size="small" status="exception" />
+    <sue-progress :percent="100" size="small" />
+  </sue-flex>
 </template>
 ```

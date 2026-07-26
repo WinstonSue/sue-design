@@ -89,7 +89,7 @@ async function handlePreview(file: UploadFile) {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     v-model:file-list="fileList"
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
     list-type="picture-card"
@@ -100,6 +100,6 @@ async function handlePreview(file: UploadFile) {
     <template v-if="fileList.length < 5">
       + Upload
     </template>
-  </yc-upload>
+  </sue-upload>
 </template>
 ```

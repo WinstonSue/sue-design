@@ -8,6 +8,6 @@ Display active animation.
 
 ```vue
 <template>
-  <yc-skeleton active />
+  <sue-skeleton active />
 </template>
 ```

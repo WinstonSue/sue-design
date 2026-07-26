@@ -49,7 +49,7 @@ function toKebabCase(key: string) {
     .toLowerCase()
 }
 
-function createCssVarProxy(prefix = 'yc') {
+function createCssVarProxy(prefix = 'sue') {
   return new Proxy({}, {
     get(_target, prop: string | symbol) {
       if (typeof prop !== 'string')
@@ -153,8 +153,8 @@ export function createStyles<P = void>(
         css,
         cx,
         cssVar,
-        prefixCls: 'yc',
-        iconPrefixCls: 'ycicon',
+        prefixCls: 'sue',
+        iconPrefixCls: 'sueicon',
         isDarkMode: false,
         appearance: 'light',
         responsive: {},
@@ -171,8 +171,8 @@ export function createStyles<P = void>(
       styles: styles.value,
       cx,
       theme: tokenRef.value,
-      prefixCls: 'yc',
-      iconPrefixCls: 'ycicon',
+      prefixCls: 'sue',
+      iconPrefixCls: 'sueicon',
     }
   }
 }
@@ -189,7 +189,7 @@ export const ThemeProvider: Component = defineComponent({
 export const StyleProvider = ThemeProvider
 export const keyframes = css
 export const injectGlobal = (style: CSSInterpolation) => updateCSS(serializeStyle(style), `antdv-style-global-${++styleId}`, { mark: STYLE_KEY })
-export const cssVarPrefix = 'yc'
+export const cssVarPrefix = 'sue'
 export const useTheme = () => theme.useToken().token
 export const useAntdToken = useTheme
 export const useAntdTheme = useTheme
@@ -201,8 +201,8 @@ export const createGlobalStyle = (factory: (utils: StyleUtils) => CSSInterpolati
   css,
   cx,
   cssVar,
-  prefixCls: 'yc',
-  iconPrefixCls: 'ycicon',
+  prefixCls: 'sue',
+  iconPrefixCls: 'sueicon',
   isDarkMode: false,
   appearance: 'light',
   responsive: {},
@@ -213,8 +213,8 @@ export const createStylish = <T extends Record<string, string>>(factory: (utils:
   css,
   cx,
   cssVar,
-  prefixCls: 'yc',
-  iconPrefixCls: 'ycicon',
+  prefixCls: 'sue',
+  iconPrefixCls: 'sueicon',
   isDarkMode: false,
   appearance: 'light',
   responsive: {},
@@ -223,7 +223,7 @@ export const createStylish = <T extends Record<string, string>>(factory: (utils:
 export const createStaticStyles = createStyles
 export const createInstance = () => ({ createStyles, ThemeProvider, StyleProvider, css, cx, keyframes, cssVar })
 export const tokenToCSSVar = (token: Record<string, unknown>) => hyphenateStyle(Object.fromEntries(
-  Object.entries(token).map(([key, value]) => [`--yc-${toKebabCase(key)}`, value]),
+  Object.entries(token).map(([key, value]) => [`--sue-${toKebabCase(key)}`, value]),
 ))
 export const responsive = {}
 export const responsiveHelpers = {}

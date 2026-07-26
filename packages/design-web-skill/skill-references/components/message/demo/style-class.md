@@ -67,13 +67,13 @@ function showFunctionStyle() {
 
 <template>
   <ContextHolder />
-  <yc-space>
-    <yc-button @click="showObjectStyle">
+  <sue-space>
+    <sue-button @click="showObjectStyle">
       Object style
-    </yc-button>
-    <yc-button type="primary" @click="showFunctionStyle">
+    </sue-button>
+    <sue-button type="primary" @click="showFunctionStyle">
       Function style
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

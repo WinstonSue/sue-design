@@ -41,39 +41,39 @@ function getMonthOptions(value: Dayjs) {
 
 <template>
   <div class="wrapStyle">
-    <yc-calendar :fullscreen="false">
+    <sue-calendar :fullscreen="false">
       <template #headerRender="{ value, type, onChange, onTypeChange }">
         <div style="padding: 8px;">
-          <yc-editable-text :level="4">
+          <sue-editable-text :level="4">
             Custom header
-          </yc-editable-text>
-          <yc-flex gap="8">
-            <yc-radio-group size="small" :value="type" @change="(e) => onTypeChange(e.target.value)">
-              <yc-radio-button value="month">
+          </sue-editable-text>
+          <sue-flex gap="8">
+            <sue-radio-group size="small" :value="type" @change="(e) => onTypeChange(e.target.value)">
+              <sue-radio-button value="month">
                 Month
-              </yc-radio-button>
-              <yc-radio-button value="year">
+              </sue-radio-button>
+              <sue-radio-button value="year">
                 Year
-              </yc-radio-button>
-            </yc-radio-group>
-            <yc-select
+              </sue-radio-button>
+            </sue-radio-group>
+            <sue-select
               size="small"
               :popup-match-select-width="false"
               :value="value.year()"
               :options="getYearOptions(value)"
               @change="(newYear) => onChange(value.clone().year(newYear))"
             />
-            <yc-select
+            <sue-select
               size="small"
               :popup-match-select-width="false"
               :value="value.month()"
               :options="getMonthOptions(value)"
               @change="(newMonth) => onChange(value.clone().month(newMonth))"
             />
-          </yc-flex>
+          </sue-flex>
         </div>
       </template>
-    </yc-calendar>
+    </sue-calendar>
   </div>
 </template>
 

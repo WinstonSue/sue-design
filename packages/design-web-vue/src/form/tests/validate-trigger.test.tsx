@@ -59,7 +59,7 @@ async function makeFieldEmpty(wrapper: ReturnType<typeof mount>) {
 
 async function selectFirstOption() {
   await nextTick()
-  const option = document.querySelector('.yc-select-item-option') as HTMLElement | null
+  const option = document.querySelector('.sue-select-item-option') as HTMLElement | null
   if (!option) {
     throw new Error('select option not found')
   }
@@ -69,7 +69,7 @@ async function selectFirstOption() {
 
 async function selectOptionByIndex(index: number) {
   await nextTick()
-  const options = document.querySelectorAll('.yc-select-item-option')
+  const options = document.querySelectorAll('.sue-select-item-option')
   const option = options[index] as HTMLElement | undefined
   if (!option) {
     throw new Error(`select option at index ${index} not found`)

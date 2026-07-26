@@ -3,7 +3,8 @@ import dayjs from 'dayjs';
 
 import 'dayjs/locale/zh-cn';
 
-import { Calendar, Flex, Radio, Select, theme, Typography } from '@sue/design-web-react';
+import { Calendar, Flex, Radio, Select, theme } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { CalendarProps } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 import dayLocaleData from 'dayjs/plugin/localeData';

@@ -241,7 +241,7 @@ const Image = defineComponent<
     }
   },
   {
-    name: 'YcImage',
+    name: 'SueImage',
     inheritAttrs: false,
   },
 )

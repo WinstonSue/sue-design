@@ -59,7 +59,7 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :scroll="{ x: 'max-content', y: 275 }"
@@ -69,5 +69,5 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
         <a>action</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

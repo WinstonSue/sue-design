@@ -40,9 +40,9 @@ describe('table style extract', () => {
   it('keeps fixed header from stretching and lets body fill full height', async () => {
     const styleText = await extractTableStyle()
 
-    expect(styleText).toContain('.yc-table-wrapper-full .yc-table-header')
+    expect(styleText).toContain('.sue-table-wrapper-full .sue-table-header')
     expect(styleText).toContain('flex:none;')
-    expect(styleText).toContain('.yc-table-wrapper-full .yc-table-body')
+    expect(styleText).toContain('.sue-table-wrapper-full .sue-table-body')
     expect(styleText).toContain('height:100%;')
     expect(styleText).toContain('flex:auto;')
     expect(styleText).toContain('min-height:0;')

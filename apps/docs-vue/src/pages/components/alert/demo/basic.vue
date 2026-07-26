@@ -7,5 +7,5 @@ The simplest usage for short messages.
 </docs>
 
 <template>
-  <yc-alert title="Success Text" type="success" />
+  <sue-alert title="Success Text" type="success" />
 </template>

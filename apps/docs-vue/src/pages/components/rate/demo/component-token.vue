@@ -13,7 +13,7 @@ const value = ref(2.5)
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Rate: {
@@ -25,6 +25,6 @@ const value = ref(2.5)
       },
     }"
   >
-    <yc-rate v-model:value="value" allow-half />
-  </yc-config-provider>
+    <sue-rate v-model:value="value" allow-half />
+  </sue-config-provider>
 </template>

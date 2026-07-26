@@ -7,5 +7,5 @@ Display active animation.
 </docs>
 
 <template>
-  <yc-skeleton active />
+  <sue-skeleton active />
 </template>

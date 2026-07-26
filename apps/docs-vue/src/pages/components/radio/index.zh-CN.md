@@ -24,7 +24,7 @@ const value = ref()
 
 <template>
   <!-- 使用 Radio.Group 组件时，推荐的写法 ✅ -->
-  <yc-radio-group
+  <sue-radio-group
     v-model:value="value"
     :options="[
       { value: 1, label: 'A' },
@@ -33,17 +33,17 @@ const value = ref()
     ]"
   />
   <!-- 不推荐的写法 🙅🏻‍♀️ -->
-  <yc-radio-group v-model:value="value">
-    <yc-radio :value="1">
+  <sue-radio-group v-model:value="value">
+    <sue-radio :value="1">
       A
-    </yc-radio>
-    <yc-radio :value="2">
+    </sue-radio>
+    <sue-radio :value="2">
       B
-    </yc-radio>
-    <yc-radio :value="3">
+    </sue-radio>
+    <sue-radio :value="3">
       C
-    </yc-radio>
-  </yc-radio-group>
+    </sue-radio>
+  </sue-radio-group>
 </template>
 ```
 

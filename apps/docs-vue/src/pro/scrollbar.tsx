@@ -39,7 +39,7 @@ function mergeStyle(...styles: Array<CSSProperties | CSSProperties[] | undefined
 }
 
 export default defineComponent({
-  name: 'YcScrollbar',
+  name: 'SueScrollbar',
   inheritAttrs: false,
   props: {
     visibility: String as PropType<ScrollbarVisibility>,
@@ -136,7 +136,7 @@ export default defineComponent({
                 bottom: '4px',
                 height: '6px',
                 borderRadius: '999px',
-                background: 'color-mix(in srgb, var(--yc-color-fill-secondary), transparent 20%)',
+                background: 'color-mix(in srgb, var(--sue-color-fill-secondary), transparent 20%)',
                 pointerEvents: 'none',
               }, semanticStyles.value.track, semanticStyles.value.trackX),
             }, [
@@ -146,7 +146,7 @@ export default defineComponent({
                   width: '34%',
                   height: '100%',
                   borderRadius: 'inherit',
-                  background: 'var(--yc-color-fill)',
+                  background: 'var(--sue-color-fill)',
                 }, semanticStyles.value.thumb, semanticStyles.value.thumbX),
               }),
             ])
@@ -160,7 +160,7 @@ export default defineComponent({
                 insetInlineEnd: '4px',
                 width: '6px',
                 borderRadius: '999px',
-                background: 'color-mix(in srgb, var(--yc-color-fill-secondary), transparent 20%)',
+                background: 'color-mix(in srgb, var(--sue-color-fill-secondary), transparent 20%)',
                 pointerEvents: 'none',
               }, semanticStyles.value.track, semanticStyles.value.trackY),
             }, [
@@ -170,7 +170,7 @@ export default defineComponent({
                   width: '100%',
                   height: '34%',
                   borderRadius: 'inherit',
-                  background: 'var(--yc-color-fill)',
+                  background: 'var(--sue-color-fill)',
                 }, semanticStyles.value.thumb, semanticStyles.value.thumbY),
               }),
             ])

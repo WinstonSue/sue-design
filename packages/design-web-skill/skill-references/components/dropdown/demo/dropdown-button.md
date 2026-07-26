@@ -58,78 +58,78 @@ const menuProps = {
 
 <template>
   <ContextHolder />
-  <yc-space wrap>
-    <yc-space-compact>
-      <yc-button @click="handleButtonClick">
+  <sue-space wrap>
+    <sue-space-compact>
+      <sue-button @click="handleButtonClick">
         Dropdown
-      </yc-button>
-      <yc-dropdown :menu="menuProps" placement="bottomRight">
-        <yc-button>
+      </sue-button>
+      <sue-dropdown :menu="menuProps" placement="bottomRight">
+        <sue-button>
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
 
-    <yc-space-compact>
-      <yc-button @click="handleButtonClick">
+    <sue-space-compact>
+      <sue-button @click="handleButtonClick">
         Dropdown
-      </yc-button>
-      <yc-dropdown :menu="menuProps" placement="bottomRight">
-        <yc-button>
+      </sue-button>
+      <sue-dropdown :menu="menuProps" placement="bottomRight">
+        <sue-button>
           <template #icon>
             <UserOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
 
-    <yc-space-compact>
-      <yc-button disabled @click="handleButtonClick">
+    <sue-space-compact>
+      <sue-button disabled @click="handleButtonClick">
         Dropdown
-      </yc-button>
-      <yc-dropdown :menu="menuProps" placement="bottomRight" disabled>
-        <yc-button disabled>
+      </sue-button>
+      <sue-dropdown :menu="menuProps" placement="bottomRight" disabled>
+        <sue-button disabled>
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
 
-    <yc-space-compact>
-      <yc-tooltip title="tooltip">
-        <yc-button @click="handleButtonClick">
+    <sue-space-compact>
+      <sue-tooltip title="tooltip">
+        <sue-button @click="handleButtonClick">
           With Tooltip
-        </yc-button>
-      </yc-tooltip>
-      <yc-dropdown :menu="menuProps" placement="bottomRight">
-        <yc-button loading />
-      </yc-dropdown>
-    </yc-space-compact>
+        </sue-button>
+      </sue-tooltip>
+      <sue-dropdown :menu="menuProps" placement="bottomRight">
+        <sue-button loading />
+      </sue-dropdown>
+    </sue-space-compact>
 
-    <yc-dropdown :menu="menuProps">
-      <yc-button icon-placement="end" @click="handleButtonClick">
+    <sue-dropdown :menu="menuProps">
+      <sue-button icon-placement="end" @click="handleButtonClick">
         <template #icon>
           <DownOutlined />
         </template>
         Button
-      </yc-button>
-    </yc-dropdown>
+      </sue-button>
+    </sue-dropdown>
 
-    <yc-space-compact>
-      <yc-button danger @click="handleButtonClick">
+    <sue-space-compact>
+      <sue-button danger @click="handleButtonClick">
         Danger
-      </yc-button>
-      <yc-dropdown :menu="menuProps" placement="bottomRight">
-        <yc-button danger>
+      </sue-button>
+      <sue-dropdown :menu="menuProps" placement="bottomRight">
+        <sue-button danger>
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-  </yc-space>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+  </sue-space>
 </template>
 ```

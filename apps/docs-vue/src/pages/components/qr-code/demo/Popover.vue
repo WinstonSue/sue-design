@@ -11,12 +11,12 @@ defineOptions({ name: 'Popover' })
 </script>
 
 <template>
-  <yc-popover>
+  <sue-popover>
     <template #content>
-      <yc-qrcode value="https://ant.design" :bordered="false" />
+      <sue-qrcode value="https://ant.design" :bordered="false" />
     </template>
-    <yc-button type="primary">
+    <sue-button type="primary">
       Hover me
-    </yc-button>
-  </yc-popover>
+    </sue-button>
+  </sue-popover>
 </template>

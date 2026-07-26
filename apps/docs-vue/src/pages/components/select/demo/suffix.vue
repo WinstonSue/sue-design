@@ -30,8 +30,8 @@ function handleChange(val: string | string[]) {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-select
+  <sue-space wrap>
+    <sue-select
       v-model:value="value1"
       prefix="User"
       placeholder="Select User"
@@ -41,7 +41,7 @@ function handleChange(val: string | string[]) {
       show-search
       @change="handleChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="value2"
       placeholder="Select"
       style="width: 120px"
@@ -51,8 +51,8 @@ function handleChange(val: string | string[]) {
       <template #suffixIcon>
         <SmileOutlined />
       </template>
-    </yc-select>
-    <yc-select
+    </sue-select>
+    <sue-select
       v-model:value="value3"
       placeholder="Select"
       style="width: 120px"
@@ -62,9 +62,9 @@ function handleChange(val: string | string[]) {
       <template #suffixIcon>
         <MehOutlined />
       </template>
-    </yc-select>
+    </sue-select>
     <br>
-    <yc-select
+    <sue-select
       v-model:value="value4"
       prefix="User"
       placeholder="Select"
@@ -73,7 +73,7 @@ function handleChange(val: string | string[]) {
       :options="options"
       @change="handleChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="value5"
       placeholder="Select"
       mode="multiple"
@@ -84,8 +84,8 @@ function handleChange(val: string | string[]) {
       <template #suffixIcon>
         <SmileOutlined />
       </template>
-    </yc-select>
-    <yc-select
+    </sue-select>
+    <sue-select
       v-model:value="value6"
       placeholder="Select"
       mode="multiple"
@@ -96,6 +96,6 @@ function handleChange(val: string | string[]) {
       <template #suffixIcon>
         <MehOutlined />
       </template>
-    </yc-select>
-  </yc-space>
+    </sue-select>
+  </sue-space>
 </template>

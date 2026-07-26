@@ -8,7 +8,7 @@ import { genRoundedArrow, getArrowToken } from '../src/style/roundedArrow'
 const calc = genCalc('js', new Set())
 
 const mockToken = {
-  componentCls: '.yc-btn',
+  componentCls: '.sue-btn',
   antCls: '.ant',
   lineWidth: 1,
   colorText: '#000000',
@@ -30,7 +30,7 @@ const mockToken = {
 describe('style helpers', () => {
   it('generates compact item style buckets', () => {
     const style = genCompactItemStyle(mockToken) as Record<string, any>
-    expect(style['.yc-btn-compact']).toBeTruthy()
+    expect(style['.sue-btn-compact']).toBeTruthy()
   })
 
   it('generates arrow styles with rounded arrow helpers', () => {

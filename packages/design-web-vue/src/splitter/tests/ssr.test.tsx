@@ -23,11 +23,11 @@ describe('splitter.SSR', () => {
     div.innerHTML = str
     document.body.appendChild(div)
 
-    expect(div.querySelectorAll('.yc-splitter-panel')[0]).toHaveStyle({
+    expect(div.querySelectorAll('.sue-splitter-panel')[0]).toHaveStyle({
       flexBasis: '23px',
       flexGrow: '0',
     })
-    expect(div.querySelectorAll('.yc-splitter-panel')[1]).toHaveStyle({
+    expect(div.querySelectorAll('.sue-splitter-panel')[1]).toHaveStyle({
       flexBasis: 'auto',
       flexGrow: '1',
     })
@@ -45,11 +45,11 @@ describe('splitter.SSR', () => {
     div.innerHTML = str
     document.body.appendChild(div)
 
-    expect(div.querySelectorAll('.yc-splitter-panel')[0]).toHaveStyle({
+    expect(div.querySelectorAll('.sue-splitter-panel')[0]).toHaveStyle({
       flexBasis: '33%',
       flexGrow: '0',
     })
-    expect(div.querySelectorAll('.yc-splitter-panel')[1]).toHaveStyle({
+    expect(div.querySelectorAll('.sue-splitter-panel')[1]).toHaveStyle({
       flexBasis: 'auto',
       flexGrow: '1',
     })

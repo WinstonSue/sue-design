@@ -33,7 +33,7 @@ describe('borderBeam', () => {
     const host = document.querySelector('.host') as HTMLElement
     expect(host).toBeTruthy()
 
-    const beam = host.querySelector('.yc-border-beam') as HTMLElement
+    const beam = host.querySelector('.sue-border-beam') as HTMLElement
     expect(beam).toBeTruthy()
     expect(beam.getAttribute('aria-hidden')).toBe('true')
 
@@ -46,11 +46,11 @@ describe('borderBeam', () => {
     await nextTick()
 
     const host = document.querySelector('.host') as HTMLElement
-    const beam = host.querySelector('.yc-border-beam') as HTMLElement
+    const beam = host.querySelector('.sue-border-beam') as HTMLElement
     expect(beam).toBeTruthy()
 
     const inline = beam.getAttribute('style') ?? ''
-    expect(inline).toContain('--yc-border-beam-inset-offset')
+    expect(inline).toContain('--sue-border-beam-inset-offset')
     expect(inline).toContain('-4px')
 
     wrapper.unmount()
@@ -62,11 +62,11 @@ describe('borderBeam', () => {
     await nextTick()
 
     const host = document.querySelector('.host') as HTMLElement
-    const beam = host.querySelector('.yc-border-beam') as HTMLElement
+    const beam = host.querySelector('.sue-border-beam') as HTMLElement
     expect(beam).toBeTruthy()
 
     const inline = beam.getAttribute('style') ?? ''
-    expect(inline).toContain('--yc-border-beam-beam-gradient')
+    expect(inline).toContain('--sue-border-beam-beam-gradient')
 
     wrapper.unmount()
   })
@@ -77,7 +77,7 @@ describe('borderBeam', () => {
     await nextTick()
 
     // No teleport target was captured, so no beam should land in the DOM.
-    expect(document.querySelector('.yc-border-beam')).toBeNull()
+    expect(document.querySelector('.sue-border-beam')).toBeNull()
 
     wrapper.unmount()
   })

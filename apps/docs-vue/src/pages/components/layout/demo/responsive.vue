@@ -36,8 +36,8 @@ function handleCollapse(collapsed: boolean, type: string) {
 </script>
 
 <template>
-  <yc-layout>
-    <yc-layout-sider
+  <sue-layout>
+    <sue-layout-sider
       breakpoint="lg"
       :collapsed-width="0"
       @breakpoint="handleBreakpoint"
@@ -47,16 +47,16 @@ function handleCollapse(collapsed: boolean, type: string) {
         <BarsOutlined />
       </template>
       <div class="demo-logo-vertical" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="inline"
         :default-selected-keys="['4']"
         :items="items"
       />
-    </yc-layout-sider>
-    <yc-layout>
-      <yc-layout-header class="responsive-header" :style="{ background: token.colorBgContainer }" />
-      <yc-layout-content class="responsive-content">
+    </sue-layout-sider>
+    <sue-layout>
+      <sue-layout-header class="responsive-header" :style="{ background: token.colorBgContainer }" />
+      <sue-layout-content class="responsive-content">
         <div
           class="responsive-content-box"
           :style="{
@@ -66,12 +66,12 @@ function handleCollapse(collapsed: boolean, type: string) {
         >
           content
         </div>
-      </yc-layout-content>
-      <yc-layout-footer class="responsive-footer">
+      </sue-layout-content>
+      <sue-layout-footer class="responsive-footer">
         Antdv Next ©{{ year }} Created by Ant UED
-      </yc-layout-footer>
-    </yc-layout>
-  </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
+  </sue-layout>
 </template>
 
 <style scoped>

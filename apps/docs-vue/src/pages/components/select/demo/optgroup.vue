@@ -36,7 +36,7 @@ function handleChange(val: string) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     style="width: 200px"
     :options="options"

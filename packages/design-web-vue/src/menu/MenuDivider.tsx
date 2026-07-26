@@ -20,7 +20,7 @@ const MenuDivider = defineComponent<MenuDividerProps>(
     }
   },
   {
-    name: 'YcMenuDivider',
+    name: 'SueMenuDivider',
     inheritAttrs: false,
   },
 )

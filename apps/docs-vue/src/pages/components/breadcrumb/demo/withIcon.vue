@@ -24,7 +24,7 @@ const items: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-breadcrumb :items="items">
+  <sue-breadcrumb :items="items">
     <template #titleRender="{ index }">
       <template v-if="index === 0">
         <HomeOutlined />
@@ -34,5 +34,5 @@ const items: BreadcrumbItemType[] = [
         <span>Application List</span>
       </template>
     </template>
-  </yc-breadcrumb>
+  </sue-breadcrumb>
 </template>

@@ -3,7 +3,7 @@
 Use these variables through `theme.components.Form`. This document lists definitions only and does not include values.
 
 ```vue
-<yc-config-provider
+<sue-config-provider
   :theme="{
     token: {
       // Global token configuration
@@ -16,7 +16,7 @@ Use these variables through `theme.components.Form`. This document lists definit
   }"
 >
   ...
-</yc-config-provider>
+</sue-config-provider>
 ```
 
 ## Token List

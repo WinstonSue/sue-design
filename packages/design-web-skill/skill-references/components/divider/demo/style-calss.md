@@ -45,18 +45,18 @@ const stylesFn: DividerProps['styles'] = (info) => {
 
 <template>
   <div>
-    <yc-divider :classes="classesObject">
+    <sue-divider :classes="classesObject">
       classes Object
-    </yc-divider>
-    <yc-divider title-placement="start" :classes="classesFn">
+    </sue-divider>
+    <sue-divider title-placement="start" :classes="classesFn">
       classes Function
-    </yc-divider>
-    <yc-divider :styles="stylesObject">
+    </sue-divider>
+    <sue-divider :styles="stylesObject">
       styles Object
-    </yc-divider>
-    <yc-divider size="small" :styles="stylesFn">
+    </sue-divider>
+    <sue-divider size="small" :styles="stylesFn">
       styles Function
-    </yc-divider>
+    </sue-divider>
   </div>
 </template>
 ```

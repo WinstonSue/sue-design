@@ -14,7 +14,7 @@ const checked2 = shallowRef(true)
 </script>
 
 <template>
-  <yc-switch v-model:checked="checked1" />
+  <sue-switch v-model:checked="checked1" />
   <br>
-  <yc-switch v-model:checked="checked2" size="small" />
+  <sue-switch v-model:checked="checked2" size="small" />
 </template>

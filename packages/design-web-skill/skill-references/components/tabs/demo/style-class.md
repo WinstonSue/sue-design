@@ -38,10 +38,10 @@ const stylesFn: TabsProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-tabs :items="items" :classes="classes" :styles="stylesObject" />
-    <yc-tabs type="card" :items="items" :classes="classes" :styles="stylesFn" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-tabs :items="items" :classes="classes" :styles="stylesObject" />
+    <sue-tabs type="card" :items="items" :classes="classes" :styles="stylesFn" />
+  </sue-flex>
 </template>
 
 <style>

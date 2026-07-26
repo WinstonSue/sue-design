@@ -20,6 +20,6 @@ describe('week-picker', () => {
       },
     })
 
-    expect((wrapper.find('.yc-picker').element as HTMLElement).style.width).toBe('400px')
+    expect((wrapper.find('.sue-picker').element as HTMLElement).style.width).toBe('400px')
   })
 })

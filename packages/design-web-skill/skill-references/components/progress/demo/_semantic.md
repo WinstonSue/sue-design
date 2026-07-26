@@ -34,30 +34,30 @@ const colorMap = {
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex vertical gap="middle" :style="{ width: '100%' }" align="center">
-        <yc-flex align="center" gap="middle">
-          <yc-segmented
+      <sue-flex vertical gap="middle" :style="{ width: '100%' }" align="center">
+        <sue-flex align="center" gap="middle">
+          <sue-segmented
             :options="['line', 'steps', 'circle', 'dashboard']"
             :value="type"
             @change="(val: string) => type = val"
           />
-          <yc-switch
+          <sue-switch
             :checked="gradient"
             checked-children="Gradient"
             un-checked-children="Gradient"
             @change="(val: boolean) => gradient = val"
           />
-        </yc-flex>
-        <yc-flex vertical align="center" :style="{ height: '200px', width: '100%' }">
-          <yc-progress
+        </sue-flex>
+        <sue-flex vertical align="center" :style="{ height: '200px', width: '100%' }">
+          <sue-progress
             :percent="80"
             :type="type === 'steps' ? 'line' : type"
             :steps="type === 'steps' ? 5 : undefined"
             :stroke-color="gradient ? colorMap : undefined"
             :classes="classes"
           />
-        </yc-flex>
-      </yc-flex>
+        </sue-flex>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

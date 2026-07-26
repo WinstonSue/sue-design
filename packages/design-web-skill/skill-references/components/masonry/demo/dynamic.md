@@ -59,17 +59,17 @@ function handleLayoutChange(sortedItems: ItemType[]) {
 </script>
 
 <template>
-  <yc-flex vertical :gap="16">
-    <yc-masonry
+  <sue-flex vertical :gap="16">
+    <sue-masonry
       :columns="4"
       :gutter="16"
       :items="items"
       @layout-change="handleLayoutChange"
     >
       <template #itemRender="{ data, key }">
-        <yc-card size="small" :style="{ height: `${data}px` }">
+        <sue-card size="small" :style="{ height: `${data}px` }">
           {{ Number(key) + 1 }}
-          <yc-button
+          <sue-button
             :style="{
               position: 'absolute',
               insetBlockStart: `${token.paddingSM}px`,
@@ -81,13 +81,13 @@ function handleLayoutChange(sortedItems: ItemType[]) {
             <template #icon>
               <CloseOutlined />
             </template>
-          </yc-button>
-        </yc-card>
+          </sue-button>
+        </sue-card>
       </template>
-    </yc-masonry>
-    <yc-button block @click="addItem">
+    </sue-masonry>
+    <sue-button block @click="addItem">
       Add Item
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

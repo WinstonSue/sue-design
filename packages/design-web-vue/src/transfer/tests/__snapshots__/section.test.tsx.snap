@@ -2,20 +2,20 @@
 
 exports[`transfer.Section > should render correctly 1`] = `
 <div
-  class="yc-transfer-section"
+  class="sue-transfer-section"
 >
   <div
-    class="yc-transfer-list-header"
+    class="sue-transfer-list-header"
   >
     
     <label
-      class="yc-checkbox-wrapper yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
     >
       <span
-        class="yc-checkbox yc-checkbox-indeterminate yc-wave-target yc-checkbox-indeterminate yc-wave-target"
+        class="sue-checkbox sue-checkbox-indeterminate sue-wave-target sue-checkbox-indeterminate sue-wave-target"
       >
         <input
-          class="yc-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
@@ -24,7 +24,7 @@ exports[`transfer.Section > should render correctly 1`] = `
     
     <span
       aria-label="down"
-      class="anticon anticon-down yc-dropdown-trigger"
+      class="anticon anticon-down sue-dropdown-trigger"
       disabled="false"
       role="img"
     >
@@ -47,84 +47,84 @@ exports[`transfer.Section > should render correctly 1`] = `
     
     
     <span
-      class="yc-transfer-list-header-selected"
+      class="sue-transfer-list-header-selected"
     >
       1/3 items
     </span>
     <span
-      class="yc-transfer-list-header-title"
+      class="sue-transfer-list-header-title"
     >
       source
     </span>
   </div>
   <div
-    class="yc-transfer-list-body"
+    class="sue-transfer-list-body"
   >
     <!---->
     
     <ul
-      class="yc-transfer-list-content"
+      class="sue-transfer-list-content"
     >
       
       <li
-        class="yc-transfer-list-content-item yc-transfer-list-content-item-checked"
+        class="sue-transfer-list-content-item sue-transfer-list-content-item-checked"
         title="a"
       >
         <label
-          class="yc-checkbox-wrapper yc-checkbox-wrapper-checked yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-checkbox-wrapper-checked sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="yc-checkbox yc-wave-target yc-checkbox-checked yc-wave-target"
+            class="sue-checkbox sue-wave-target sue-checkbox-checked sue-wave-target"
           >
             <input
               checked=""
-              class="yc-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
           <!---->
         </label>
         <span
-          class="yc-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         >
           a
         </span>
       </li>
       <li
-        class="yc-transfer-list-content-item"
+        class="sue-transfer-list-content-item"
         title="b"
       >
         <label
-          class="yc-checkbox-wrapper yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="yc-checkbox yc-wave-target yc-wave-target"
+            class="sue-checkbox sue-wave-target sue-wave-target"
           >
             <input
-              class="yc-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
           <!---->
         </label>
         <span
-          class="yc-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         >
           b
         </span>
       </li>
       <li
-        class="yc-transfer-list-content-item yc-transfer-list-content-item-disabled"
+        class="sue-transfer-list-content-item sue-transfer-list-content-item-disabled"
         title="c"
       >
         <label
-          class="yc-checkbox-wrapper yc-checkbox-wrapper-disabled yc-transfer-list-checkbox css-var-root yc-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-checkbox-wrapper-disabled sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="yc-checkbox yc-wave-target yc-checkbox-disabled yc-wave-target"
+            class="sue-checkbox sue-wave-target sue-checkbox-disabled sue-wave-target"
           >
             <input
-              class="yc-checkbox-input"
+              class="sue-checkbox-input"
               disabled=""
               type="checkbox"
             />
@@ -132,7 +132,7 @@ exports[`transfer.Section > should render correctly 1`] = `
           <!---->
         </label>
         <span
-          class="yc-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         >
           c
         </span>

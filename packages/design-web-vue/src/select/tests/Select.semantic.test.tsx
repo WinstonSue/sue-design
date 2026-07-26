@@ -27,32 +27,32 @@ describe('select.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-select')
+    const rootElement = wrapper.find('.sue-select')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-select')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-select-prefix')
+    const prefixElement = wrapper.find('.sue-select-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
 
     // input
-    const inputElement = wrapper.find('.yc-select-input')
+    const inputElement = wrapper.find('.sue-select-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
 
     // content
-    const contentElement = wrapper.find('.yc-select-content')
+    const contentElement = wrapper.find('.sue-select-content')
     expect(contentElement.exists()).toBe(true)
     expect(contentElement.classes()).toContain('custom-content')
 
     // clear
-    const clearElement = wrapper.find('.yc-select-clear')
+    const clearElement = wrapper.find('.sue-select-clear')
     expect(clearElement.exists()).toBe(true)
     expect(clearElement.classes()).toContain('custom-clear')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-select-suffix')
+    const suffixElement = wrapper.find('.sue-select-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
   })
@@ -84,37 +84,37 @@ describe('select.Semantic', () => {
     })
 
     // root
-    const rootElement = wrapper.find('.yc-select')
+    const rootElement = wrapper.find('.sue-select')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('padding: 10px')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-select-prefix')
+    const prefixElement = wrapper.find('.sue-select-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
     expect(prefixElement.attributes('style')).toContain('margin-right: 8px')
 
     // input
-    const inputElement = wrapper.find('.yc-select-input')
+    const inputElement = wrapper.find('.sue-select-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
     expect(inputElement.attributes('style')).toContain('line-height: 1.5')
 
     // content
-    const contentElement = wrapper.find('.yc-select-content')
+    const contentElement = wrapper.find('.sue-select-content')
     expect(contentElement.exists()).toBe(true)
     expect(contentElement.classes()).toContain('custom-content')
     expect(contentElement.attributes('style')).toContain('min-height: 100px')
 
     // clear
-    const clearElement = wrapper.find('.yc-select-clear')
+    const clearElement = wrapper.find('.sue-select-clear')
     expect(clearElement.exists()).toBe(true)
     expect(clearElement.classes()).toContain('custom-clear')
     expect(clearElement.attributes('style')).toContain('font-size: 16px')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-select-suffix')
+    const suffixElement = wrapper.find('.sue-select-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
     expect(suffixElement.attributes('style')).toContain('width: 20px')
@@ -133,7 +133,7 @@ describe('select.Semantic', () => {
       },
     })
 
-    const placeholderElement = wrapper.find('.yc-select-placeholder')
+    const placeholderElement = wrapper.find('.sue-select-placeholder')
     expect(placeholderElement.exists()).toBe(true)
     expect(placeholderElement.classes()).toContain('custom-placeholder')
     expect(placeholderElement.attributes('style')).toContain('color: rgb(153, 153, 153)')
@@ -166,14 +166,14 @@ describe('select.Semantic', () => {
     await nextTick()
 
     // popup.root
-    const popupElement = document.querySelector('.yc-select-dropdown')
+    const popupElement = document.querySelector('.sue-select-dropdown')
     expect(popupElement).toBeTruthy()
     expect(popupElement?.classList.contains('custom-popup-root')).toBe(true)
     const popupStyle = (popupElement as HTMLElement)?.style
     expect(popupStyle?.maxHeight).toBe('200px')
 
     // popup.listItem
-    const listItems = document.querySelectorAll('.yc-select-item-option')
+    const listItems = document.querySelectorAll('.sue-select-item-option')
     expect(listItems.length).toBe(2)
     listItems.forEach((item) => {
       expect(item.classList.contains('custom-popup-listItem')).toBe(true)
@@ -211,19 +211,19 @@ describe('select.Semantic', () => {
     await nextTick()
 
     // item
-    const itemElement = wrapper.find('.yc-select-selection-item')
+    const itemElement = wrapper.find('.sue-select-selection-item')
     expect(itemElement.exists()).toBe(true)
     expect(itemElement.classes()).toContain('custom-item')
     expect(itemElement.attributes('style')).toContain('background-color: rgb(240, 240, 240)')
 
     // itemContent
-    const itemContentElement = wrapper.find('.yc-select-selection-item-content')
+    const itemContentElement = wrapper.find('.sue-select-selection-item-content')
     expect(itemContentElement.exists()).toBe(true)
     expect(itemContentElement.classes()).toContain('custom-item-content')
     expect(itemContentElement.attributes('style')).toContain('font-weight: bold')
 
     // itemRemove
-    const itemRemoveElement = wrapper.find('.yc-select-selection-item-remove')
+    const itemRemoveElement = wrapper.find('.sue-select-selection-item-remove')
     expect(itemRemoveElement.exists()).toBe(true)
     expect(itemRemoveElement.classes()).toContain('custom-item-remove')
     expect(itemRemoveElement.attributes('style')).toContain('color: red')

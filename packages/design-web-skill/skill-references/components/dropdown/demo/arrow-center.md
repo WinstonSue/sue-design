@@ -33,10 +33,10 @@ const href: Record<string, string> = {
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-space wrap>
-      <yc-dropdown :menu="{ items }" placement="bottomLeft" :arrow="{ pointAtCenter: true }">
-        <yc-button>bottomLeft</yc-button>
+  <sue-space direction="vertical">
+    <sue-space wrap>
+      <sue-dropdown :menu="{ items }" placement="bottomLeft" :arrow="{ pointAtCenter: true }">
+        <sue-button>bottomLeft</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -47,9 +47,9 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-      <yc-dropdown :menu="{ items }" placement="bottom" :arrow="{ pointAtCenter: true }">
-        <yc-button>bottom</yc-button>
+      </sue-dropdown>
+      <sue-dropdown :menu="{ items }" placement="bottom" :arrow="{ pointAtCenter: true }">
+        <sue-button>bottom</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -60,9 +60,9 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-      <yc-dropdown :menu="{ items }" placement="bottomRight" :arrow="{ pointAtCenter: true }">
-        <yc-button>bottomRight</yc-button>
+      </sue-dropdown>
+      <sue-dropdown :menu="{ items }" placement="bottomRight" :arrow="{ pointAtCenter: true }">
+        <sue-button>bottomRight</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -73,11 +73,11 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-    </yc-space>
-    <yc-space wrap>
-      <yc-dropdown :menu="{ items }" placement="topLeft" :arrow="{ pointAtCenter: true }">
-        <yc-button>topLeft</yc-button>
+      </sue-dropdown>
+    </sue-space>
+    <sue-space wrap>
+      <sue-dropdown :menu="{ items }" placement="topLeft" :arrow="{ pointAtCenter: true }">
+        <sue-button>topLeft</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -88,9 +88,9 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-      <yc-dropdown :menu="{ items }" placement="top" :arrow="{ pointAtCenter: true }">
-        <yc-button>top</yc-button>
+      </sue-dropdown>
+      <sue-dropdown :menu="{ items }" placement="top" :arrow="{ pointAtCenter: true }">
+        <sue-button>top</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -101,9 +101,9 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-      <yc-dropdown :menu="{ items }" placement="topRight" :arrow="{ pointAtCenter: true }">
-        <yc-button>topRight</yc-button>
+      </sue-dropdown>
+      <sue-dropdown :menu="{ items }" placement="topRight" :arrow="{ pointAtCenter: true }">
+        <sue-button>topRight</sue-button>
         <template #labelRender="item">
           <a
             v-if="item && ['1', '2', '3'].includes(item.key as string)"
@@ -114,8 +114,8 @@ const href: Record<string, string> = {
             {{ item?.label }}
           </a>
         </template>
-      </yc-dropdown>
-    </yc-space>
-  </yc-space>
+      </sue-dropdown>
+    </sue-space>
+  </sue-space>
 </template>
 ```

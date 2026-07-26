@@ -69,9 +69,9 @@ import type { TypographyProps } from '../typography';
 import type { UploadProps } from '../upload';
 import type { RenderEmptyHandler } from './defaultRenderEmpty';
 
-export const defaultPrefixCls = 'yc';
+export const defaultPrefixCls = 'sue';
 
-export const defaultIconPrefixCls = 'ycicon';
+export const defaultIconPrefixCls = 'sueicon';
 
 export interface Theme {
   primaryColor?: string;
@@ -151,7 +151,7 @@ export interface ThemeConfig {
    * ```tsx
    * import { ConfigProvider } from 'antd';
    * import '@sue/design-spec/reset.css';
-   * import '@sue/design-web-react/dist/yc.css';
+   * import '@sue/design-web-react/dist/sue.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

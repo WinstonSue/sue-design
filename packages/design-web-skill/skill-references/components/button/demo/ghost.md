@@ -8,19 +8,19 @@ The `ghost` property will make a button's background transparent, this is common
 
 ```vue
 <template>
-  <yc-flex wrap gap="small" class="site-button-ghost-wrapper">
-    <yc-button type="primary" ghost>
+  <sue-flex wrap gap="small" class="site-button-ghost-wrapper">
+    <sue-button type="primary" ghost>
       Primary
-    </yc-button>
-    <yc-button ghost>
+    </sue-button>
+    <sue-button ghost>
       Default
-    </yc-button>
-    <yc-button type="dashed" ghost>
+    </sue-button>
+    <sue-button type="dashed" ghost>
       Dashed
-    </yc-button>
-    <yc-button type="primary" danger ghost>
+    </sue-button>
+    <sue-button type="primary" danger ghost>
       Danger
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

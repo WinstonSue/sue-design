@@ -11,16 +11,16 @@ If a large or small trigger is desired, set the `size` property to either `large
 </docs>
 
 <template>
-  <yc-space>
-    <yc-space vertical>
-      <yc-color-picker default-value="#1677ff" size="small" />
-      <yc-color-picker default-value="#1677ff" />
-      <yc-color-picker default-value="#1677ff" size="large" />
-    </yc-space>
-    <yc-space vertical>
-      <yc-color-picker default-value="#1677ff" size="small" show-text />
-      <yc-color-picker default-value="#1677ff" show-text />
-      <yc-color-picker default-value="#1677ff" size="large" show-text />
-    </yc-space>
-  </yc-space>
+  <sue-space>
+    <sue-space vertical>
+      <sue-color-picker default-value="#1677ff" size="small" />
+      <sue-color-picker default-value="#1677ff" />
+      <sue-color-picker default-value="#1677ff" size="large" />
+    </sue-space>
+    <sue-space vertical>
+      <sue-color-picker default-value="#1677ff" size="small" show-text />
+      <sue-color-picker default-value="#1677ff" show-text />
+      <sue-color-picker default-value="#1677ff" size="large" show-text />
+    </sue-space>
+  </sue-space>
 </template>

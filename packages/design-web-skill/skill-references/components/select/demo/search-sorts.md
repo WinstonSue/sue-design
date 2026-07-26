@@ -27,7 +27,7 @@ function filterSort(optionA: { label?: string }, optionB: { label?: string }) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     show-search
     option-filter-prop="label"

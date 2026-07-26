@@ -26,7 +26,7 @@ describe('alert style extract', () => {
   it('adds focus-visible outline to the close button', async () => {
     const styleText = await extractAlertStyle()
 
-    expect(styleText).toContain('.yc-alert .yc-alert-close-icon:focus-visible')
+    expect(styleText).toContain('.sue-alert .sue-alert-close-icon:focus-visible')
     expect(styleText).toContain('outline:')
   })
 })

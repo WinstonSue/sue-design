@@ -88,7 +88,7 @@ const selectedKeys = ref(['1'])
 </script>
 
 <template>
-  <yc-menu
+  <sue-menu
     v-model:open-keys="openKeys"
     v-model:selected-keys="selectedKeys"
     style="width: 256px"

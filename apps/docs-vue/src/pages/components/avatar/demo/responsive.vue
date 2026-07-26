@@ -11,11 +11,11 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-avatar
+  <sue-avatar
     :size="{ xs: 24, sm: 32, md: 40, lg: 64, xl: 80, xxl: 100 }"
   >
     <template #icon>
       <AntDesignOutlined />
     </template>
-  </yc-avatar>
+  </sue-avatar>
 </template>

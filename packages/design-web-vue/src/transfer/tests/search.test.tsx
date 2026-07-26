@@ -58,7 +58,7 @@ describe('transfer.Search', () => {
       },
     })
 
-    const inputs = wrapper.findAll('.yc-input')
+    const inputs = wrapper.findAll('.sue-input')
     expect(inputs.length).toBeGreaterThan(0)
 
     await setInputValue(inputs[0]!.element as HTMLInputElement, 'a')
@@ -67,7 +67,7 @@ describe('transfer.Search', () => {
 
     onSearch.mockReset()
 
-    const clearIcons = document.querySelectorAll('.yc-input-clear-icon')
+    const clearIcons = document.querySelectorAll('.sue-input-clear-icon')
     clearIcons[0]?.dispatchEvent(new MouseEvent('click', { bubbles: true }))
     await nextTick()
 
@@ -89,7 +89,7 @@ describe('transfer.Search', () => {
       },
     })
 
-    const input = wrapper.find('input.yc-input')
+    const input = wrapper.find('input.sue-input')
     await setInputValue(input.element as HTMLInputElement, 'a')
 
     expect(errorSpy).not.toHaveBeenCalled()
@@ -107,7 +107,7 @@ describe('transfer.Search', () => {
       },
     })
 
-    const input = wrapper.find('input.yc-input')
+    const input = wrapper.find('input.sue-input')
     await setInputValue(input.element as HTMLInputElement, ' ')
 
     expect(filterOption).toHaveBeenCalledTimes(dataSource.length)
@@ -125,9 +125,9 @@ describe('transfer.Search', () => {
       },
     })
 
-    const sections = wrapper.findAll('.yc-transfer-section')
-    const leftInput = sections[0]?.find('input.yc-input')
-    const rightInput = sections[1]?.find('input.yc-input')
+    const sections = wrapper.findAll('.sue-transfer-section')
+    const leftInput = sections[0]?.find('input.sue-input')
+    const rightInput = sections[1]?.find('input.sue-input')
 
     await setInputValue(leftInput!.element as HTMLInputElement, 'a')
 

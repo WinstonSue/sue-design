@@ -39,7 +39,7 @@ const items = computed(() =>
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-tabs
+      <sue-tabs
         default-active-key="1"
         :style="{ height: '220px', width: '100%' }"
         :styles="{

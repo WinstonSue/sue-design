@@ -59,7 +59,7 @@ const items: any[] = [
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ height: '120px', position: 'absolute', top: '50px' }">
-        <yc-dropdown
+        <sue-dropdown
           open
           :menu="{ items }"
           :styles="{ root: { width: '200px', zIndex: 1 } }"
@@ -67,12 +67,12 @@ const items: any[] = [
           :classes="classes"
         >
           <a @click.prevent>
-            <yc-space>
+            <sue-space>
               Hover me
               <DownOutlined />
-            </yc-space>
+            </sue-space>
           </a>
-        </yc-dropdown>
+        </sue-dropdown>
       </div>
     </template>
   </SemanticPreview>

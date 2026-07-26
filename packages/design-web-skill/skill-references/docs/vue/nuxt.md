@@ -18,7 +18,7 @@ Create a Nuxt plugin and install the component library on the Vue app.
 // plugins/design-web.client.ts
 import DesignWeb from '@sue/design-web-vue'
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 
 export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.use(DesignWeb)
@@ -29,11 +29,11 @@ export default defineNuxtPlugin((nuxtApp) => {
 
 ```vue
 <template>
-  <yc-button type="primary">Primary</yc-button>
+  <sue-button type="primary">Primary</sue-button>
 </template>
 ```
 
-Components are globally registered with the `yc-` tag prefix by default, for example `yc-button`, `yc-table`, and `yc-qrcode`.
+Components are globally registered with the `sue-` tag prefix by default, for example `sue-button`, `sue-table`, and `sue-qrcode`.
 
 For JSX/TSX files, prefer named imports:
 

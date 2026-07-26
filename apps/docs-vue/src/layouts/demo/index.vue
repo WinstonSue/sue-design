@@ -62,11 +62,11 @@ watch(
 </script>
 
 <template>
-  <yc-style-provider>
-    <yc-config-provider :direction="direction" :theme="themeConfig">
-      <yc-app>
+  <sue-style-provider>
+    <sue-config-provider :direction="direction" :theme="themeConfig">
+      <sue-app>
         <router-view />
-      </yc-app>
-    </yc-config-provider>
-  </yc-style-provider>
+      </sue-app>
+    </sue-config-provider>
+  </sue-style-provider>
 </template>

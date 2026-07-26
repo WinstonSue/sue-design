@@ -52,8 +52,8 @@ const stylesFn: AlertProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="small">
-    <yc-alert
+  <sue-flex vertical gap="small">
+    <sue-alert
       title="Object styles"
       type="info"
       show-icon
@@ -61,19 +61,19 @@ const stylesFn: AlertProps['styles'] = (info) => {
       :styles="stylesObject"
     >
       <template #action>
-        <yc-button size="small">
+        <sue-button size="small">
           Action
-        </yc-button>
+        </sue-button>
       </template>
-    </yc-alert>
-    <yc-alert
+    </sue-alert>
+    <sue-alert
       title="Function styles"
       type="success"
       show-icon
       :classes="classes"
       :styles="stylesFn"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style>

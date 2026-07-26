@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-Support SFC mode with `yc-collapse-panel`.
+Support SFC mode with `sue-collapse-panel`.
 
 ## Source
 
@@ -14,25 +14,25 @@ const activeKeys = ref(['1'])
 </script>
 
 <template>
-  <yc-collapse v-model:active-key="activeKeys">
-    <yc-collapse-panel key="1" header="This is panel header 1">
+  <sue-collapse v-model:active-key="activeKeys">
+    <sue-collapse-panel key="1" header="This is panel header 1">
       <p>
         A dog is a type of domesticated animal. Known for its loyalty and faithfulness.
       </p>
-    </yc-collapse-panel>
-    <yc-collapse-panel key="2">
+    </sue-collapse-panel>
+    <sue-collapse-panel key="2">
       <template #header>
         <span>This is panel header 2</span>
       </template>
       <template #extra>
-        <yc-tag color="blue">
+        <sue-tag color="blue">
           Extra
-        </yc-tag>
+        </sue-tag>
       </template>
       <p>
         It can be found as a welcome guest in many households across the world.
       </p>
-    </yc-collapse-panel>
-  </yc-collapse>
+    </sue-collapse-panel>
+  </sue-collapse>
 </template>
 ```

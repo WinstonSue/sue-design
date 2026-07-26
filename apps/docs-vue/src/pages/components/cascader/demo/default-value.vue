@@ -56,5 +56,5 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-cascader :default-value="['zhejiang', 'hangzhou', 'xihu']" :options="options" @change="onChange" />
+  <sue-cascader :default-value="['zhejiang', 'hangzhou', 'xihu']" :options="options" @change="onChange" />
 </template>

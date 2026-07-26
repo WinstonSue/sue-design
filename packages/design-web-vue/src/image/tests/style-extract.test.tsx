@@ -26,8 +26,8 @@ describe('image style extract', () => {
   it('adds keyboard focus-visible styles for cover and preview actions', async () => {
     const styleText = await extractImageStyle()
 
-    expect(styleText).toContain('.yc-image:hover .yc-image-cover,.yc-image:focus-visible .yc-image-cover')
-    expect(styleText).toContain('.yc-image-preview-close:focus-visible')
-    expect(styleText).toContain('.yc-image-preview-actions-action:focus-visible')
+    expect(styleText).toContain('.sue-image:hover .sue-image-cover,.sue-image:focus-visible .sue-image-cover')
+    expect(styleText).toContain('.sue-image-preview-close:focus-visible')
+    expect(styleText).toContain('.sue-image-preview-actions-action:focus-visible')
   })
 })

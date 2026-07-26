@@ -25,12 +25,12 @@ const items = [
 </script>
 
 <template>
-  <yc-flex vertical>
-    <yc-timeline mode="start" orientation="horizontal" :items="items" />
-    <yc-divider />
-    <yc-timeline mode="right" orientation="horizontal" :items="items" />
-    <yc-divider />
-    <yc-timeline mode="alternate" orientation="horizontal" :items="items" />
-  </yc-flex>
+  <sue-flex vertical>
+    <sue-timeline mode="start" orientation="horizontal" :items="items" />
+    <sue-divider />
+    <sue-timeline mode="right" orientation="horizontal" :items="items" />
+    <sue-divider />
+    <sue-timeline mode="alternate" orientation="horizontal" :items="items" />
+  </sue-flex>
 </template>
 ```

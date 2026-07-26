@@ -21,6 +21,6 @@ const val = shallowRef(1)
 </script>
 
 <template>
-  <yc-radio-group v-model:value="val" name="radiogroup" :options="options" />
+  <sue-radio-group v-model:value="val" name="radiogroup" :options="options" />
 </template>
 ```

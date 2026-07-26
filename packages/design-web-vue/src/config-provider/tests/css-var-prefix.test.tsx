@@ -28,6 +28,6 @@ describe('ConfigProvider css variable prefix', () => {
 
     expect(styleText).toContain('--ak-color-text')
     expect(styleText).toContain('var(--ak-border-radius)')
-    expect(styleText).not.toContain('--yc-color-text')
+    expect(styleText).not.toContain('--sue-color-text')
   })
 })

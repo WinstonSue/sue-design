@@ -84,7 +84,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 ### Note
 
 - The state of Modal will be preserved at its component lifecycle by default, if you wish to open it with a brand new state every time, set `destroyOnHidden` on it.
-- If you use Form in Modal, and need to clear fields when closing, set `<yc-form :preserve="false" />`.
+- If you use Form in Modal, and need to clear fields when closing, set `<sue-form :preserve="false" />`.
 - `Modal.method()` RTL mode only supports hooks usage.
 
 ### Modal.open()

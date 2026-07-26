@@ -2,28 +2,28 @@
 
 exports[`table > should match snapshot 1`] = `
 <div
-  class="css-var-root yc-table-css-var yc-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
   data-allow-mismatch="true"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="yc-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <!---->
     <div
-      class="yc-spin-container"
+      class="sue-spin-container"
     >
       
       <div
-        class="yc-table css-var-root yc-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <!---->
         <div
-          class="yc-table-container"
+          class="sue-table-container"
         >
           <div
-            class="yc-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
@@ -31,7 +31,7 @@ exports[`table > should match snapshot 1`] = `
               <!---->
               <!---->
               <thead
-                class="yc-table-thead"
+                class="sue-table-thead"
               >
                 
                 <tr
@@ -39,7 +39,7 @@ exports[`table > should match snapshot 1`] = `
                 >
                   
                   <th
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     colend="0"
                     colstart="0"
                     scope="col"
@@ -48,7 +48,7 @@ exports[`table > should match snapshot 1`] = `
                     Name
                   </th>
                   <th
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     colend="1"
                     colstart="1"
                     scope="col"
@@ -57,7 +57,7 @@ exports[`table > should match snapshot 1`] = `
                     Age
                   </th>
                   <th
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     colend="2"
                     colstart="2"
                     scope="col"
@@ -70,32 +70,32 @@ exports[`table > should match snapshot 1`] = `
                 
               </thead>
               <tbody
-                class="yc-table-tbody"
+                class="sue-table-tbody"
               >
                 <!---->
                 
                 
                 <tr
-                  class="yc-table-row yc-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   
                   <td
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     scope="row"
                   >
                     <!---->
                     John
                   </td>
                   <td
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     scope="row"
                   >
                     <!---->
                     32
                   </td>
                   <td
-                    class="yc-table-cell"
+                    class="sue-table-cell"
                     scope="row"
                   >
                     <!---->

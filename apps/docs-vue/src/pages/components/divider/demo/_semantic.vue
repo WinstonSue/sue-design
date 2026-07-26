@@ -24,34 +24,34 @@ const semantics = computed(() => [
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi
           ista probare, quae sunt a te dicta? Refert tamen, quo modo.
         </p>
-        <yc-divider :classes="classes" />
+        <sue-divider :classes="classes" />
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi
           ista probare, quae sunt a te dicta? Refert tamen, quo modo.
         </p>
-        <yc-divider :classes="classes">
+        <sue-divider :classes="classes">
           Solid
-        </yc-divider>
+        </sue-divider>
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi
           ista probare, quae sunt a te dicta? Refert tamen, quo modo.
         </p>
-        <yc-divider title-placement="left" variant="dotted" :classes="classes">
+        <sue-divider title-placement="left" variant="dotted" :classes="classes">
           Dotted
-        </yc-divider>
+        </sue-divider>
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi
           ista probare, quae sunt a te dicta? Refert tamen, quo modo.
         </p>
-        <yc-divider title-placement="right" variant="dashed" :classes="classes">
+        <sue-divider title-placement="right" variant="dashed" :classes="classes">
           Dashed
-        </yc-divider>
+        </sue-divider>
         These
-        <yc-divider orientation="vertical" :classes="classes" />
+        <sue-divider orientation="vertical" :classes="classes" />
         are
-        <yc-divider orientation="vertical" :classes="classes" />
+        <sue-divider orientation="vertical" :classes="classes" />
         vertical
-        <yc-divider orientation="vertical" :classes="classes" />
+        <sue-divider orientation="vertical" :classes="classes" />
         Dividers
       </div>
     </template>

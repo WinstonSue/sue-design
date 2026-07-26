@@ -38,15 +38,15 @@ describe('drawer.Semantic', () => {
     await nextTick()
     await nextTick()
 
-    const header = document.querySelector('.yc-drawer-header')
+    const header = document.querySelector('.sue-drawer-header')
     expect(header?.classList.contains('custom-header')).toBe(true)
     expect((header as HTMLElement)?.style.color).toBe('red')
 
-    const title = document.querySelector('.yc-drawer-title')
+    const title = document.querySelector('.sue-drawer-title')
     expect(title?.classList.contains('custom-title')).toBe(true)
     expect((title as HTMLElement)?.style.fontSize).toBe('20px')
 
-    const body = document.querySelector('.yc-drawer-body')
+    const body = document.querySelector('.sue-drawer-body')
     expect(body?.classList.contains('custom-body')).toBe(true)
     expect((body as HTMLElement)?.style.padding).toBe('16px')
 
@@ -74,10 +74,10 @@ describe('drawer.Semantic', () => {
 
     expect(classNamesFn).toHaveBeenCalled()
 
-    const header = document.querySelector('.yc-drawer-header')
+    const header = document.querySelector('.sue-drawer-header')
     expect(header?.classList.contains('fn-header')).toBe(true)
 
-    const body = document.querySelector('.yc-drawer-body')
+    const body = document.querySelector('.sue-drawer-body')
     expect(body?.classList.contains('fn-body')).toBe(true)
 
     wrapper.unmount()
@@ -107,12 +107,12 @@ describe('drawer.Semantic', () => {
     await nextTick()
     await nextTick()
 
-    const header = document.querySelector('.yc-drawer-header')
+    const header = document.querySelector('.sue-drawer-header')
     expect(header?.classList.contains('provider-header')).toBe(true)
     expect(header?.classList.contains('comp-header')).toBe(true)
     expect((header as HTMLElement)?.style.color).toBe('blue')
 
-    const body = document.querySelector('.yc-drawer-body')
+    const body = document.querySelector('.sue-drawer-body')
     expect(body?.classList.contains('provider-body')).toBe(true)
 
     wrapper.unmount()

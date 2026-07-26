@@ -32,35 +32,35 @@ describe('empty.Semantic', () => {
     expect(stylesFn).toHaveBeenCalled()
 
     // Verify simple image branch values
-    const root = wrapper.find('.yc-empty')
+    const root = wrapper.find('.sue-empty')
     expect(root.classes()).toContain('simple-root')
     expect(root.attributes('style')).toContain('color: rgb(255, 0, 0)')
 
-    const image = wrapper.find('.yc-empty-image')
+    const image = wrapper.find('.sue-empty-image')
     expect(image.classes()).toContain('simple-image')
     expect(image.attributes('style')).toContain('opacity: 0.5')
 
-    const description = wrapper.find('.yc-empty-description')
+    const description = wrapper.find('.sue-empty-description')
     expect(description.classes()).toContain('simple-desc')
 
-    const footer = wrapper.find('.yc-empty-footer')
+    const footer = wrapper.find('.sue-empty-footer')
     expect(footer.classes()).toContain('simple-footer')
 
     // Update props — function should return different values
     await wrapper.setProps({ image: Empty.PRESENTED_IMAGE_DEFAULT })
 
-    const updatedRoot = wrapper.find('.yc-empty')
+    const updatedRoot = wrapper.find('.sue-empty')
     expect(updatedRoot.classes()).toContain('default-root')
     expect(updatedRoot.attributes('style')).toContain('color: rgb(0, 0, 255)')
 
-    const updatedImage = wrapper.find('.yc-empty-image')
+    const updatedImage = wrapper.find('.sue-empty-image')
     expect(updatedImage.classes()).toContain('default-image')
     expect(updatedImage.attributes('style')).toContain('opacity: 1')
 
-    const updatedDescription = wrapper.find('.yc-empty-description')
+    const updatedDescription = wrapper.find('.sue-empty-description')
     expect(updatedDescription.classes()).toContain('default-desc')
 
-    const updatedFooter = wrapper.find('.yc-empty-footer')
+    const updatedFooter = wrapper.find('.sue-empty-footer')
     expect(updatedFooter.classes()).toContain('default-footer')
   })
 
@@ -84,22 +84,22 @@ describe('empty.Semantic', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-empty')
+    const root = wrapper.find('.sue-empty')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('padding: 10px')
 
     // image
-    const image = wrapper.find('.yc-empty-image')
+    const image = wrapper.find('.sue-empty-image')
     expect(image.classes()).toContain('custom-image')
     expect(image.attributes('style')).toContain('height: 50px')
 
     // description
-    const description = wrapper.find('.yc-empty-description')
+    const description = wrapper.find('.sue-empty-description')
     expect(description.classes()).toContain('custom-desc')
     expect(description.attributes('style')).toContain('color: rgb(0, 128, 0)')
 
     // footer
-    const footer = wrapper.find('.yc-empty-footer')
+    const footer = wrapper.find('.sue-empty-footer')
     expect(footer.classes()).toContain('custom-footer')
     expect(footer.attributes('style')).toContain('margin-top: 20px')
   })
@@ -122,12 +122,12 @@ describe('empty.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root and image should have classes
-    expect(wrapper.find('.yc-empty').classes()).toContain('fn-root')
-    expect(wrapper.find('.yc-empty-image').classes()).toContain('fn-image')
+    expect(wrapper.find('.sue-empty').classes()).toContain('fn-root')
+    expect(wrapper.find('.sue-empty-image').classes()).toContain('fn-image')
 
     // description and footer should not exist
-    expect(wrapper.find('.yc-empty-description').exists()).toBe(false)
-    expect(wrapper.find('.yc-empty-footer').exists()).toBe(false)
+    expect(wrapper.find('.sue-empty-description').exists()).toBe(false)
+    expect(wrapper.find('.sue-empty-footer').exists()).toBe(false)
   })
 
   it('should react to classNames function when props change', async () => {
@@ -142,9 +142,9 @@ describe('empty.Semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-empty').classes()).toContain('normal-root')
+    expect(wrapper.find('.sue-empty').classes()).toContain('normal-root')
 
     await wrapper.setProps({ description: 'Error' })
-    expect(wrapper.find('.yc-empty').classes()).toContain('error-root')
+    expect(wrapper.find('.sue-empty').classes()).toContain('error-root')
   })
 })

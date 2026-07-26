@@ -94,7 +94,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
         const el = e.target as HTMLElement | null
         if (!el)
           return
-        if (el.closest('.yc-table-selection-column'))
+        if (el.closest('.sue-table-selection-column'))
           return
         const key = row.key
         const selected = slot.selectedKeys.includes(key)
@@ -108,7 +108,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
 
 <template>
   <div>
-    <yc-transfer
+    <sue-transfer
       v-model:target-keys="targetKeys"
       :data-source="mockData"
       :disabled="interactionEnabled"
@@ -120,7 +120,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
       @change="handleChange"
     >
       <template #default="slotProps">
-        <yc-table
+        <sue-table
           size="small"
           :row-selection="tableRowSelection(slotProps as ListSlotProps)"
           :on-row="tableOnRow(slotProps as ListSlotProps)"
@@ -130,20 +130,20 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
         >
           <template #bodyCell="{ column, text }">
             <template v-if="column.key === 'tag'">
-              <yc-tag color="cyan">
+              <sue-tag color="cyan">
                 {{ String(text).toUpperCase() }}
-              </yc-tag>
+              </sue-tag>
             </template>
           </template>
-        </yc-table>
+        </sue-table>
       </template>
-    </yc-transfer>
-    <yc-space align="center" style="margin-top: 12px">
-      <yc-switch
+    </sue-transfer>
+    <sue-space align="center" style="margin-top: 12px">
+      <sue-switch
         v-model:checked="interactionEnabled"
         checked-children="disabled"
         un-checked-children="disabled"
       />
-    </yc-space>
+    </sue-space>
   </div>
 </template>

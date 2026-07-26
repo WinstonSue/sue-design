@@ -14,12 +14,12 @@ const open = shallowRef(false)
 </script>
 
 <template>
-  <yc-flex gap="small">
-    <yc-button type="primary" @click="open = true">
+  <sue-flex gap="small">
+    <sue-button type="primary" @click="open = true">
       Open Modal
-    </yc-button>
-  </yc-flex>
-  <yc-modal
+    </sue-button>
+  </sue-flex>
+  <sue-modal
     v-model:open="open"
     title="Basic Modal"
     :closable="{ 'aria-label': 'Custom Close Button' }"
@@ -27,6 +27,6 @@ const open = shallowRef(false)
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-modal>
+  </sue-modal>
 </template>
 ```

@@ -18,11 +18,11 @@ function reset() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-input-number v-model:value="value" :min="1" :max="10" />
-    <yc-button type="primary" @click="reset">
+  <sue-space>
+    <sue-input-number v-model:value="value" :min="1" :max="10" />
+    <sue-button type="primary" @click="reset">
       Reset
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

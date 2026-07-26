@@ -11,35 +11,35 @@ Divider with inner text, use `title-placement` to align it.
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider>Text</yc-divider>
+  <sue-divider>Text</sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Left Text
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider title-placement="right">
+  <sue-divider title-placement="right">
     Right Text
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider title-placement="left" :styles="{ content: { margin: '0px' } }">
+  <sue-divider title-placement="left" :styles="{ content: { margin: '0px' } }">
     Left Text margin with 0
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>
-  <yc-divider title-placement="right" :styles="{ content: { margin: '0 50px' } }">
+  <sue-divider title-placement="right" :styles="{ content: { margin: '0 50px' } }">
     Right Text margin with 50px
-  </yc-divider>
+  </sue-divider>
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista
     probare, quae sunt a te dicta? Refert tamen, quo modo.

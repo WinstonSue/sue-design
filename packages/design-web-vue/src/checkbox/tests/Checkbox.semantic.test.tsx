@@ -22,17 +22,17 @@ describe('checkbox semantic DOM', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-checkbox-wrapper')
+    const root = wrapper.find('.sue-checkbox-wrapper')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('padding: 10px')
 
     // icon
-    const icon = wrapper.find('.yc-checkbox')
+    const icon = wrapper.find('.sue-checkbox')
     expect(icon.classes()).toContain('custom-icon')
     expect(icon.attributes('style')).toContain('width: 20px')
 
     // label
-    const label = wrapper.find('.yc-checkbox-label')
+    const label = wrapper.find('.sue-checkbox-label')
     expect(label.exists()).toBe(true)
     expect(label.classes()).toContain('custom-label')
     expect(label.attributes('style')).toContain('font-size: 14px')
@@ -60,14 +60,14 @@ describe('checkbox semantic DOM', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-checkbox-wrapper')
+    const root = wrapper.find('.sue-checkbox-wrapper')
     expect(root.classes()).toContain('fn-root')
     expect(root.attributes('style')).toContain('padding: 5px')
 
-    const icon = wrapper.find('.yc-checkbox')
+    const icon = wrapper.find('.sue-checkbox')
     expect(icon.classes()).toContain('fn-icon')
 
-    const label = wrapper.find('.yc-checkbox-label')
+    const label = wrapper.find('.sue-checkbox-label')
     expect(label.classes()).toContain('fn-label')
   })
 
@@ -83,11 +83,11 @@ describe('checkbox semantic DOM', () => {
       slots: { default: () => 'Checkbox' },
     })
 
-    const root = wrapper.find('.yc-checkbox-wrapper')
+    const root = wrapper.find('.sue-checkbox-wrapper')
     expect(root.classes()).toContain('custom-disabled-root')
-    expect(root.classes()).toContain('yc-checkbox-wrapper-disabled')
+    expect(root.classes()).toContain('sue-checkbox-wrapper-disabled')
 
-    const icon = wrapper.find('.yc-checkbox')
+    const icon = wrapper.find('.sue-checkbox')
     expect(icon.classes()).toContain('custom-disabled-icon')
   })
 })

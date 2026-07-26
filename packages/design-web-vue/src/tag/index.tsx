@@ -286,7 +286,7 @@ const InternalTag = defineComponent<
     }
   },
   {
-    name: 'YcTag',
+    name: 'SueTag',
     inheritAttrs: false,
   },
 )

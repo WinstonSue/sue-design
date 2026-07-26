@@ -13,5 +13,5 @@ const value = ref(0)
 </script>
 
 <template>
-  <yc-rate v-model:value="value" />
+  <sue-rate v-model:value="value" />
 </template>

@@ -373,7 +373,7 @@ const Dropdown = defineComponent<
     }
   },
   {
-    name: 'YcDropdown',
+    name: 'SueDropdown',
     inheritAttrs: false,
   },
 )

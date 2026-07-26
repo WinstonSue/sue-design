@@ -2,19 +2,19 @@
 
 exports[`tour > should render correct snapshot 1`] = `
 <div
-  class="yc-tour-panel"
+  class="sue-tour-panel"
 >
   <div
-    class="yc-tour-section"
+    class="sue-tour-section"
   >
     <button
       aria-label="Close"
-      class="yc-tour-close"
+      class="sue-tour-close"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close yc-tour-close-icon"
+        class="anticon anticon-close sue-tour-close-icon"
         role="img"
       >
         <svg
@@ -36,53 +36,53 @@ exports[`tour > should render correct snapshot 1`] = `
     </button>
     <!---->
     <div
-      class="yc-tour-header"
+      class="sue-tour-header"
     >
       <div
-        class="yc-tour-title"
+        class="sue-tour-title"
       >
         Step 1
       </div>
     </div>
     <div
-      class="yc-tour-description"
+      class="sue-tour-description"
     >
       Desc 1
     </div>
     <div
-      class="yc-tour-footer"
+      class="sue-tour-footer"
     >
       <div
-        class="yc-tour-indicators"
+        class="sue-tour-indicators"
       >
         
         <span
-          class="yc-tour-indicator-active yc-tour-indicator"
+          class="sue-tour-indicator-active sue-tour-indicator"
         />
         <span
-          class="yc-tour-indicator"
+          class="sue-tour-indicator"
         />
         
       </div>
       <div
-        class="yc-tour-actions"
+        class="sue-tour-actions"
       >
         
         <!---->
         <button
-          class="yc-btn css-var-root yc-btn-primary yc-btn-color-primary yc-btn-variant-solid yc-btn-sm yc-tour-next-btn"
+          class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
           type="button"
         >
           <transition-stub
             appear="true"
             css="true"
-            enteractiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare "
-            enterfromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-prepare yc-btn-loading-icon-motion-enter-prepare yc-btn-loading-icon-motion-enter-start"
-            entertoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-enter yc-btn-loading-icon-motion-appear yc-btn-loading-icon-motion-appear-active yc-btn-loading-icon-motion-enter-active"
-            leaveactiveclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active"
-            leavefromclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave"
-            leavetoclass="yc-btn-loading-icon-motion yc-btn-loading-icon-motion-leave yc-btn-loading-icon-motion-leave-active"
-            name="yc-btn-loading-icon-motion"
+            enteractiveclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-enter sue-btn-loading-icon-motion-appear sue-btn-loading-icon-motion-appear-prepare sue-btn-loading-icon-motion-enter-prepare "
+            enterfromclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-enter sue-btn-loading-icon-motion-appear sue-btn-loading-icon-motion-appear-prepare sue-btn-loading-icon-motion-enter-prepare sue-btn-loading-icon-motion-enter-start"
+            entertoclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-enter sue-btn-loading-icon-motion-appear sue-btn-loading-icon-motion-appear-active sue-btn-loading-icon-motion-enter-active"
+            leaveactiveclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-leave sue-btn-loading-icon-motion-leave-active"
+            leavefromclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-leave"
+            leavetoclass="sue-btn-loading-icon-motion sue-btn-loading-icon-motion-leave sue-btn-loading-icon-motion-leave-active"
+            name="sue-btn-loading-icon-motion"
             persisted="false"
           >
             <!---->

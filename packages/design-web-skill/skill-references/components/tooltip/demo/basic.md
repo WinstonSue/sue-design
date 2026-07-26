@@ -8,8 +8,8 @@ The simplest usage.
 
 ```vue
 <template>
-  <yc-tooltip title="prompt text">
+  <sue-tooltip title="prompt text">
     <span>Tooltip will show on mouse enter.</span>
-  </yc-tooltip>
+  </sue-tooltip>
 </template>
 ```

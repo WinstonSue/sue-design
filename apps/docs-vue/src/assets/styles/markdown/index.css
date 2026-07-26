@@ -5,7 +5,7 @@
 
 .markdown {
   line-height: 2;
-  /*color: var(--yc-text-color);*/
+  /*color: var(--sue-text-color);*/
   @apply color-text;
 }
 

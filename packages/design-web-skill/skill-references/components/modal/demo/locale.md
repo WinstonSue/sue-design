@@ -21,10 +21,10 @@ function hideModal() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showModal">
+  <sue-button type="primary" @click="showModal">
     Modal
-  </yc-button>
-  <yc-modal
+  </sue-button>
+  <sue-modal
     v-model:open="open"
     title="Modal"
     @cancel="hideModal"
@@ -32,6 +32,6 @@ function hideModal() {
     <p>Bla bla ...</p>
     <p>Bla bla ...</p>
     <p>Bla bla ...</p>
-  </yc-modal>
+  </sue-modal>
 </template>
 ```

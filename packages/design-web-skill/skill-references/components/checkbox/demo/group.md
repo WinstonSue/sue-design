@@ -28,12 +28,12 @@ const val = shallowRef()
 </script>
 
 <template>
-  <yc-checkbox-group v-model:value="val" :default-value="['Apple']" :options="plainOptions" />
+  <sue-checkbox-group v-model:value="val" :default-value="['Apple']" :options="plainOptions" />
   <br>
   <br>
-  <yc-checkbox-group v-model:value="val" :default-value="['Apple']" :options="options" />
+  <sue-checkbox-group v-model:value="val" :default-value="['Apple']" :options="options" />
   <br>
   <br>
-  <yc-checkbox-group v-model:value="val" disabled :default-value="['Apple']" :options="optionsWithDisabled" />
+  <sue-checkbox-group v-model:value="val" disabled :default-value="['Apple']" :options="optionsWithDisabled" />
 </template>
 ```

@@ -68,7 +68,7 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 </script>
 
 <template>
-  <yc-tabs
+  <sue-tabs
     v-model:active-key="activeKey"
     type="editable-card"
     :items="items"

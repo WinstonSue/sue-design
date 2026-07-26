@@ -22,7 +22,7 @@ describe('time-picker', () => {
   // ====================== Basic Rendering ======================
   it('should render correctly', () => {
     const wrapper = mount(TimePicker)
-    expect(wrapper.find('.yc-picker').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker').exists()).toBe(true)
   })
 
   it('should have default placeholder', () => {
@@ -42,14 +42,14 @@ describe('time-picker', () => {
     const wrapper = mount(TimePicker, {
       props: { size: 'large' },
     })
-    expect(wrapper.find('.yc-picker-large').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-large').exists()).toBe(true)
   })
 
   it('should support size=small', () => {
     const wrapper = mount(TimePicker, {
       props: { size: 'small' },
     })
-    expect(wrapper.find('.yc-picker-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-small').exists()).toBe(true)
   })
 
   // ====================== Disabled ======================
@@ -57,7 +57,7 @@ describe('time-picker', () => {
     const wrapper = mount(TimePicker, {
       props: { disabled: true },
     })
-    expect(wrapper.find('.yc-picker-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-disabled').exists()).toBe(true)
     expect(wrapper.find('input').attributes('disabled')).toBeDefined()
   })
 
@@ -66,14 +66,14 @@ describe('time-picker', () => {
     const wrapper = mount(TimePicker, {
       props: { status: 'error' },
     })
-    expect(wrapper.find('.yc-picker-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-status-error').exists()).toBe(true)
   })
 
   it('should support status=warning', () => {
     const wrapper = mount(TimePicker, {
       props: { status: 'warning' },
     })
-    expect(wrapper.find('.yc-picker-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-status-warning').exists()).toBe(true)
   })
 
   // ====================== Value & Format ======================
@@ -114,7 +114,7 @@ describe('time-picker', () => {
         value: dayjs('12:00:00', 'HH:mm:ss'),
       },
     })
-    expect(wrapper.find('.yc-picker-clear').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-clear').exists()).toBe(true)
   })
 
   it('should hide clear icon when allowClear=false', () => {
@@ -124,7 +124,7 @@ describe('time-picker', () => {
         allowClear: false,
       },
     })
-    expect(wrapper.find('.yc-picker-clear').exists()).toBe(false)
+    expect(wrapper.find('.sue-picker-clear').exists()).toBe(false)
   })
 
   it('should support custom clear icon', () => {
@@ -152,7 +152,7 @@ describe('time-picker', () => {
     })
 
     try {
-      await wrapper.find('.yc-picker-clear').trigger('click')
+      await wrapper.find('.sue-picker-clear').trigger('click')
       await nextTick()
 
       expect(errSpy).not.toHaveBeenCalled()
@@ -174,7 +174,7 @@ describe('time-picker', () => {
     })
     await nextTick()
 
-    expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -188,12 +188,12 @@ describe('time-picker', () => {
     })
     await nextTick()
 
-    const columns = document.querySelectorAll('.yc-picker-time-panel-column')
+    const columns = document.querySelectorAll('.sue-picker-time-panel-column')
     // Default: hour, minute, second
     expect(columns.length).toBe(3)
-    expect(columns[0]?.querySelectorAll('.yc-picker-time-panel-cell').length).toBe(24)
-    expect(columns[1]?.querySelectorAll('.yc-picker-time-panel-cell').length).toBe(60)
-    expect(columns[2]?.querySelectorAll('.yc-picker-time-panel-cell').length).toBe(60)
+    expect(columns[0]?.querySelectorAll('.sue-picker-time-panel-cell').length).toBe(24)
+    expect(columns[1]?.querySelectorAll('.sue-picker-time-panel-cell').length).toBe(60)
+    expect(columns[2]?.querySelectorAll('.sue-picker-time-panel-cell').length).toBe(60)
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -212,7 +212,7 @@ describe('time-picker', () => {
     })
     await nextTick()
 
-    const columns = document.querySelectorAll('.yc-picker-time-panel-column')
+    const columns = document.querySelectorAll('.sue-picker-time-panel-column')
     expect(columns.length).toBe(2)
 
     await wrapper.setProps({ open: false })
@@ -230,10 +230,10 @@ describe('time-picker', () => {
     })
     await nextTick()
 
-    const columns = document.querySelectorAll('.yc-picker-time-panel-column')
+    const columns = document.querySelectorAll('.sue-picker-time-panel-column')
     // 12-hour mode: hour(12), minute(60), second(60), AM/PM(2)
     expect(columns.length).toBe(4)
-    expect(columns[0]?.querySelectorAll('.yc-picker-time-panel-cell').length).toBe(12)
+    expect(columns[0]?.querySelectorAll('.sue-picker-time-panel-cell').length).toBe(12)
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -249,11 +249,11 @@ describe('time-picker', () => {
       attachTo: document.body,
     })
 
-    expect(document.querySelector('.yc-picker-dropdown')).toBeFalsy()
+    expect(document.querySelector('.sue-picker-dropdown')).toBeFalsy()
 
     open.value = true
     await nextTick()
-    expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
 
     open.value = false
     await nextTick()
@@ -354,14 +354,14 @@ describe('time-picker', () => {
     const wrapper = mount(TimePicker, {
       props: { variant: 'filled' },
     })
-    expect(wrapper.find('.yc-picker-filled').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-filled').exists()).toBe(true)
   })
 
   it('should support variant=borderless', () => {
     const wrapper = mount(TimePicker, {
       props: { variant: 'borderless' },
     })
-    expect(wrapper.find('.yc-picker-borderless').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-borderless').exists()).toBe(true)
   })
 
   // ====================== Suffix Icon ======================
@@ -389,7 +389,7 @@ describe('time-picker', () => {
         <TimePicker />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-picker-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-rtl').exists()).toBe(true)
   })
 
   // ====================== ConfigProvider Size ======================
@@ -399,7 +399,7 @@ describe('time-picker', () => {
         <TimePicker />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-picker-large').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-large').exists()).toBe(true)
   })
 
   // ====================== Snapshot ======================
@@ -417,7 +417,7 @@ describe('time-picker', () => {
   describe('range-picker', () => {
     it('should render correctly', () => {
       const wrapper = mount(RangePicker)
-      expect(wrapper.find('.yc-picker-range').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-range').exists()).toBe(true)
     })
 
     it('should have default placeholders', () => {
@@ -431,21 +431,21 @@ describe('time-picker', () => {
       const wrapper = mount(RangePicker, {
         props: { disabled: true },
       })
-      expect(wrapper.find('.yc-picker-disabled').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-disabled').exists()).toBe(true)
     })
 
     it('should support size variants', () => {
       const wrapper = mount(RangePicker, {
         props: { size: 'small' },
       })
-      expect(wrapper.find('.yc-picker-small').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-small').exists()).toBe(true)
     })
 
     it('should support status=error', () => {
       const wrapper = mount(RangePicker, {
         props: { status: 'error' },
       })
-      expect(wrapper.find('.yc-picker-status-error').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-status-error').exists()).toBe(true)
     })
 
     it('should display range values', () => {
@@ -467,7 +467,7 @@ describe('time-picker', () => {
       })
       await nextTick()
 
-      expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
+      expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
 
       await wrapper.setProps({ open: false })
       await nextTick()
@@ -492,7 +492,7 @@ describe('time-picker', () => {
       open.value = true
       await nextTick()
       // Verify open state applies
-      expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
+      expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
 
       open.value = false
       await nextTick()
@@ -503,7 +503,7 @@ describe('time-picker', () => {
       const wrapper = mount(RangePicker, {
         props: { variant: 'filled' },
       })
-      expect(wrapper.find('.yc-picker-filled').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-filled').exists()).toBe(true)
     })
 
     it('should render correctly in RTL', () => {
@@ -512,7 +512,7 @@ describe('time-picker', () => {
           <RangePicker />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-picker-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-rtl').exists()).toBe(true)
     })
 
     it('should expose focus and blur methods', async () => {
@@ -531,14 +531,14 @@ describe('time-picker', () => {
       const wrapper = mount(RangePicker, {
         props: { status: 'warning' },
       })
-      expect(wrapper.find('.yc-picker-status-warning').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-status-warning').exists()).toBe(true)
     })
 
     it('should support variant=borderless', () => {
       const wrapper = mount(RangePicker, {
         props: { variant: 'borderless' },
       })
-      expect(wrapper.find('.yc-picker-borderless').exists()).toBe(true)
+      expect(wrapper.find('.sue-picker-borderless').exists()).toBe(true)
     })
 
     it('should match snapshot', () => {

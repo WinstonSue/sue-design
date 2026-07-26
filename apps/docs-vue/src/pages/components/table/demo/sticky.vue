@@ -59,35 +59,35 @@ const fixedTop = ref(false)
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :scroll="{ x: 1500 }"
     :sticky="{ offsetHeader: 64 }"
   >
     <template #summary>
-      <yc-table-summary :fixed="fixedTop ? 'top' : 'bottom'">
-        <yc-table-summary-row>
-          <yc-table-summary-cell :index="0" :col-span="2">
-            <yc-switch
+      <sue-table-summary :fixed="fixedTop ? 'top' : 'bottom'">
+        <sue-table-summary-row>
+          <sue-table-summary-cell :index="0" :col-span="2">
+            <sue-switch
               v-model:checked="fixedTop"
               checked-children="Fixed Top"
               un-checked-children="Fixed Top"
             />
-          </yc-table-summary-cell>
-          <yc-table-summary-cell :index="2" :col-span="8">
+          </sue-table-summary-cell>
+          <sue-table-summary-cell :index="2" :col-span="8">
             Scroll Context
-          </yc-table-summary-cell>
-          <yc-table-summary-cell :index="10">
+          </sue-table-summary-cell>
+          <sue-table-summary-cell :index="10">
             Fix Right
-          </yc-table-summary-cell>
-        </yc-table-summary-row>
-      </yc-table-summary>
+          </sue-table-summary-cell>
+        </sue-table-summary-row>
+      </sue-table-summary>
     </template>
     <template #bodyCell="{ column }">
       <template v-if="column.key === 'operation'">
         <a>action</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

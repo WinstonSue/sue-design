@@ -8,22 +8,22 @@ The `danger` is a property of buttons after antd 4.0.
 
 ```vue
 <template>
-  <yc-flex wrap gap="small">
-    <yc-button type="primary" danger>
+  <sue-flex wrap gap="small">
+    <sue-button type="primary" danger>
       Primary
-    </yc-button>
-    <yc-button danger>
+    </sue-button>
+    <sue-button danger>
       Default
-    </yc-button>
-    <yc-button type="dashed" danger>
+    </sue-button>
+    <sue-button type="dashed" danger>
       Dashed
-    </yc-button>
-    <yc-button type="text" danger>
+    </sue-button>
+    <sue-button type="text" danger>
       Text
-    </yc-button>
-    <yc-button type="link" danger>
+    </sue-button>
+    <sue-button type="link" danger>
       Link
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

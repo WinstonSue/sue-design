@@ -12,8 +12,8 @@ import MyPage from './myPage.vue'
 </script>
 
 <template>
-  <yc-app>
+  <sue-app>
     <MyPage />
-  </yc-app>
+  </sue-app>
 </template>
 ```

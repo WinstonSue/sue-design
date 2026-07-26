@@ -2,22 +2,22 @@
 
 exports[`divider > should render correct snapshot 1`] = `
 <div
-  class="yc-divider css-var-root yc-divider-horizontal yc-divider-with-text yc-divider-with-text-start yc-divider-dashed"
+  class="sue-divider css-var-root sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start sue-divider-dashed"
   role="separator"
 >
   
   <div
-    class="yc-divider-rail yc-divider-rail-start"
+    class="sue-divider-rail sue-divider-rail-start"
   />
   <span
-    class="yc-divider-inner-text"
+    class="sue-divider-inner-text"
   >
     
     Section Title
     
   </span>
   <div
-    class="yc-divider-rail yc-divider-rail-end"
+    class="sue-divider-rail sue-divider-rail-end"
   />
   
 </div>

@@ -24,8 +24,8 @@ const body = document?.body
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex ref="divRef" :style="{ height: '300px' }" align="flex-start" gap="small">
-        <yc-color-picker
+      <sue-flex ref="divRef" :style="{ height: '300px' }" align="flex-start" gap="small">
+        <sue-color-picker
           default-value="#1677ff"
           open
           show-text
@@ -33,8 +33,8 @@ const body = document?.body
           :styles="{ popup: { root: { zIndex: 1 } } }"
           :classes="classes"
         />
-        <yc-color-picker :open="false" allow-clear :classes="classes" />
-      </yc-flex>
+        <sue-color-picker :open="false" allow-clear :classes="classes" />
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

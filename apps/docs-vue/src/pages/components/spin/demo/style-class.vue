@@ -38,10 +38,10 @@ const sharedProps: SpinProps = {
 </script>
 
 <template>
-  <yc-flex align="center" gap="middle">
-    <yc-spin v-bind="sharedProps" :styles="stylesObject" />
-    <yc-spin v-bind="sharedProps" :styles="stylesFn" size="small" />
-  </yc-flex>
+  <sue-flex align="center" gap="middle">
+    <sue-spin v-bind="sharedProps" :styles="stylesObject" />
+    <sue-spin v-bind="sharedProps" :styles="stylesFn" size="small" />
+  </sue-flex>
 </template>
 
 <style>

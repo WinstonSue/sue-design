@@ -160,18 +160,18 @@ function onChangeSearchKey() {
 
 <template>
   <div class="markdown">
-    <yc-affix :offset-top="80" @change="v => (searchBarAffixed = v)">
+    <sue-affix :offset-top="80" @change="v => (searchBarAffixed = v)">
       <div
         class="icon-search-affix"
         :style="searchBarAffixed ? affixedStyle : {}"
       >
-        <yc-segmented
+        <sue-segmented
           v-model:value="theme"
           size="large"
           :options="options"
           @change="onChangeTheme"
         />
-        <yc-input-search
+        <sue-input-search
           v-model:value="searchKey"
           :placeholder="`${t('ui.iconSearch.searchPlaceholder')} (${all.length})`"
           style="flex: 1; margin-inline-start: 16px"
@@ -181,7 +181,7 @@ function onChangeSearchKey() {
           @change="onChangeSearchKey"
         />
       </div>
-    </yc-affix>
+    </sue-affix>
     <div id="list-of-icons">
       <template v-if="matchedCategories.length">
         <Category
@@ -193,7 +193,7 @@ function onChangeSearchKey() {
           :new-icons="[]"
         />
       </template>
-      <yc-empty v-else style="margin: 2em 0" />
+      <sue-empty v-else style="margin: 2em 0" />
     </div>
   </div>
 </template>

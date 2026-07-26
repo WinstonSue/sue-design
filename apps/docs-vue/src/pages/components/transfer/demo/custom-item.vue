@@ -65,7 +65,7 @@ const panelStyles: TransferProps['styles'] = {
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     :data-source="mockData"
     :styles="panelStyles"

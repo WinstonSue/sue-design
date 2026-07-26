@@ -17,6 +17,6 @@ const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateStrin
 </script>
 
 <template>
-  <yc-date-picker need-confirm @change="handleChange" />
+  <sue-date-picker need-confirm @change="handleChange" />
 </template>
 ```

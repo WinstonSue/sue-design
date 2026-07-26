@@ -11,9 +11,9 @@ describe('cardMeta', () => {
         description: 'Description',
       },
     })
-    expect(wrapper.find('.yc-card-meta').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-title').text()).toBe('Title')
-    expect(wrapper.find('.yc-card-meta-description').text()).toBe('Description')
+    expect(wrapper.find('.sue-card-meta').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-title').text()).toBe('Title')
+    expect(wrapper.find('.sue-card-meta-description').text()).toBe('Description')
   })
 
   it('should render avatar prop', () => {
@@ -23,7 +23,7 @@ describe('cardMeta', () => {
         title: 'Title',
       },
     })
-    expect(wrapper.find('.yc-card-meta-avatar').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-avatar').exists()).toBe(true)
     expect(wrapper.find('.avatar-icon').exists()).toBe(true)
   })
 
@@ -35,35 +35,35 @@ describe('cardMeta', () => {
         description: () => 'Slot Description',
       },
     })
-    expect(wrapper.find('.yc-card-meta-avatar').text()).toBe('Avatar')
-    expect(wrapper.find('.yc-card-meta-title').text()).toBe('Slot Title')
-    expect(wrapper.find('.yc-card-meta-description').text()).toBe('Slot Description')
+    expect(wrapper.find('.sue-card-meta-avatar').text()).toBe('Avatar')
+    expect(wrapper.find('.sue-card-meta-title').text()).toBe('Slot Title')
+    expect(wrapper.find('.sue-card-meta-description').text()).toBe('Slot Description')
   })
 
   it('should render section when only title is provided', () => {
     const wrapper = mount(CardMeta, {
       props: { title: 'Title Only' },
     })
-    expect(wrapper.find('.yc-card-meta-section').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-title').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-avatar').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-meta-section').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-title').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-avatar').exists()).toBe(false)
   })
 
   it('should render section when only description is provided', () => {
     const wrapper = mount(CardMeta, {
       props: { description: 'Desc Only' },
     })
-    expect(wrapper.find('.yc-card-meta-section').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-description').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-avatar').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-meta-section').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-description').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-avatar').exists()).toBe(false)
   })
 
   it('should not render section when no title or description', () => {
     const wrapper = mount(CardMeta, {
       props: { avatar: h('span', 'A') },
     })
-    expect(wrapper.find('.yc-card-meta-avatar').exists()).toBe(true)
-    expect(wrapper.find('.yc-card-meta-section').exists()).toBe(false)
+    expect(wrapper.find('.sue-card-meta-avatar').exists()).toBe(true)
+    expect(wrapper.find('.sue-card-meta-section').exists()).toBe(false)
   })
 
   it('should match snapshot', () => {

@@ -67,15 +67,15 @@ const options2 = ['meet-student', 'thinkasany']
 </script>
 
 <template>
-  <yc-space size="large" vertical>
-    <yc-flex gap="middle">
-      <yc-tag :classes="{ root: 'custom-tag-root' }" :styles="tagStyles">
+  <sue-space size="large" vertical>
+    <sue-flex gap="middle">
+      <sue-tag :classes="{ root: 'custom-tag-root' }" :styles="tagStyles">
         <template #icon>
           <CheckCircleOutlined />
         </template>
         Object
-      </yc-tag>
-      <yc-tag
+      </sue-tag>
+      <sue-tag
         variant="filled"
         :classes="{ root: 'custom-tag-root' }"
         :styles="filledTagStyles"
@@ -84,22 +84,22 @@ const options2 = ['meet-student', 'thinkasany']
           <CloseCircleOutlined />
         </template>
         Function
-      </yc-tag>
-    </yc-flex>
-    <yc-flex vertical gap="middle">
-      <yc-checkable-tag-group
+      </sue-tag>
+    </sue-flex>
+    <sue-flex vertical gap="middle">
+      <sue-checkable-tag-group
         :classes="{ root: 'custom-tag-root' }"
         :styles="groupStyles"
         :options="options1"
       />
-      <yc-checkable-tag-group
+      <sue-checkable-tag-group
         :classes="{ root: 'custom-tag-root' }"
         :styles="multipleGroupStyles"
         :options="options2"
         multiple
       />
-    </yc-flex>
-  </yc-space>
+    </sue-flex>
+  </sue-space>
 </template>
 
 <style scoped>

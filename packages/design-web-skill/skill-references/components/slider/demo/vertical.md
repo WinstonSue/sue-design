@@ -33,13 +33,13 @@ const marks = {
 
 <template>
   <div :style="style">
-    <yc-slider v-model:value="value" vertical />
+    <sue-slider v-model:value="value" vertical />
   </div>
   <div :style="style">
-    <yc-slider v-model:value="valueRange" vertical range :step="10" />
+    <sue-slider v-model:value="valueRange" vertical range :step="10" />
   </div>
   <div :style="style">
-    <yc-slider v-model:value="valueMarks" vertical range :marks="marks" />
+    <sue-slider v-model:value="valueMarks" vertical range :marks="marks" />
   </div>
 </template>
 ```

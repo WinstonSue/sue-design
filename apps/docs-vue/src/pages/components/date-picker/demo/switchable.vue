@@ -28,10 +28,10 @@ function handleChange(value: any) {
 </script>
 
 <template>
-  <yc-space>
-    <yc-select v-model:value="type" aria-label="Picker Type" :options="options" />
-    <yc-time-picker v-if="type === 'time'" @change="handleChange" />
-    <yc-date-picker v-else-if="type === 'date'" @change="handleChange" />
-    <yc-date-picker v-else :picker="type" @change="handleChange" />
-  </yc-space>
+  <sue-space>
+    <sue-select v-model:value="type" aria-label="Picker Type" :options="options" />
+    <sue-time-picker v-if="type === 'time'" @change="handleChange" />
+    <sue-date-picker v-else-if="type === 'date'" @change="handleChange" />
+    <sue-date-picker v-else :picker="type" @change="handleChange" />
+  </sue-space>
 </template>

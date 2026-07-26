@@ -21,7 +21,7 @@ const value = shallowRef('1')
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     style="width: 100%"
     :options="options"
@@ -32,6 +32,6 @@ const value = shallowRef('1')
       </template>
       <span v-else>No option match</span>
     </template>
-  </yc-select>
+  </sue-select>
 </template>
 ```

@@ -15,19 +15,19 @@ const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[
 </script>
 
 <template>
-  <yc-space direction="vertical" size="medium" style="width: 100%">
-    <yc-pagination
+  <sue-space direction="vertical" size="medium" style="width: 100%">
+    <sue-pagination
       :total="85"
       :show-total="showTotal"
       :default-page-size="20"
       :default-current="1"
     />
-    <yc-pagination
+    <sue-pagination
       :total="85"
       :show-total="showRangeTotal"
       :default-page-size="20"
       :default-current="1"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

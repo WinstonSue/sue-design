@@ -16,29 +16,29 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="label-ellipsis"
     :model="model"
     :label-col="{ span: 8 }"
     :wrapper-col="{ span: 16 }"
     style="max-width: 600px"
   >
-    <yc-form-item name="username">
+    <sue-form-item name="username">
       <template #label>
-        <yc-editable-text ellipsis>
+        <sue-editable-text ellipsis>
           longtextlongtextlongtextlongtextlongtextlongtextlongtext
-        </yc-editable-text>
+        </sue-editable-text>
       </template>
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
 
-    <yc-form-item name="password">
+    <sue-form-item name="password">
       <template #label>
-        <yc-editable-text ellipsis>
+        <sue-editable-text ellipsis>
           longtext longtext longtext longtext longtext longtext longtext
-        </yc-editable-text>
+        </sue-editable-text>
       </template>
-      <yc-input-password v-model:value="model.password" />
-    </yc-form-item>
-  </yc-form>
+      <sue-input-password v-model:value="model.password" />
+    </sue-form-item>
+  </sue-form>
 </template>

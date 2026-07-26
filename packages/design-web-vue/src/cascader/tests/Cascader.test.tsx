@@ -41,72 +41,72 @@ describe('cascader', () => {
     const wrapper = mount(Cascader, {
       props: { options },
     })
-    expect(wrapper.find('.yc-select').exists()).toBe(true)
-    expect(wrapper.find('.yc-cascader').exists()).toBe(true)
-    expect(wrapper.find('.yc-select-single').exists()).toBe(true)
+    expect(wrapper.find('.sue-select').exists()).toBe(true)
+    expect(wrapper.find('.sue-cascader').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-single').exists()).toBe(true)
   })
 
   it('should support placeholder', () => {
     const wrapper = mount(Cascader, {
       props: { options, placeholder: 'Please select' },
     })
-    expect(wrapper.find('.yc-select-placeholder').text()).toBe('Please select')
+    expect(wrapper.find('.sue-select-placeholder').text()).toBe('Please select')
   })
 
   it('should support disabled', () => {
     const wrapper = mount(Cascader, {
       props: { options, disabled: true },
     })
-    expect(wrapper.find('.yc-select-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-disabled').exists()).toBe(true)
   })
 
   it('should support size large', () => {
     const wrapper = mount(Cascader, {
       props: { options, size: 'large' },
     })
-    expect(wrapper.find('.yc-select-lg').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-lg').exists()).toBe(true)
   })
 
   it('should support size small', () => {
     const wrapper = mount(Cascader, {
       props: { options, size: 'small' },
     })
-    expect(wrapper.find('.yc-select-sm').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-sm').exists()).toBe(true)
   })
 
   it('should support status error', () => {
     const wrapper = mount(Cascader, {
       props: { options, status: 'error' },
     })
-    expect(wrapper.find('.yc-select-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-error').exists()).toBe(true)
   })
 
   it('should support status warning', () => {
     const wrapper = mount(Cascader, {
       props: { options, status: 'warning' },
     })
-    expect(wrapper.find('.yc-select-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-warning').exists()).toBe(true)
   })
 
   it('should support variant outlined by default', () => {
     const wrapper = mount(Cascader, {
       props: { options },
     })
-    expect(wrapper.find('.yc-select-outlined').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-outlined').exists()).toBe(true)
   })
 
   it('should support variant filled', () => {
     const wrapper = mount(Cascader, {
       props: { options, variant: 'filled' },
     })
-    expect(wrapper.find('.yc-select-filled').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-filled').exists()).toBe(true)
   })
 
   it('should support variant borderless', () => {
     const wrapper = mount(Cascader, {
       props: { options, variant: 'borderless' },
     })
-    expect(wrapper.find('.yc-select-borderless').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-borderless').exists()).toBe(true)
   })
 
   // ============ Dropdown tests ============
@@ -118,10 +118,10 @@ describe('cascader', () => {
     })
     await nextTick()
 
-    const dropdown = document.querySelector('.yc-cascader-dropdown')
+    const dropdown = document.querySelector('.sue-cascader-dropdown')
     expect(dropdown).toBeTruthy()
 
-    const menuItems = document.querySelectorAll('.yc-cascader-menu-item')
+    const menuItems = document.querySelectorAll('.sue-cascader-menu-item')
     expect(menuItems.length).toBeGreaterThan(0)
 
     await wrapper.setProps({ open: false })
@@ -136,7 +136,7 @@ describe('cascader', () => {
     })
     await nextTick()
 
-    const menuItems = document.querySelectorAll('.yc-cascader-menu-item')
+    const menuItems = document.querySelectorAll('.sue-cascader-menu-item')
     expect(menuItems.length).toBe(2)
     expect(menuItems[0].textContent).toContain('Zhejiang')
     expect(menuItems[1].textContent).toContain('Jiangsu')
@@ -156,7 +156,7 @@ describe('cascader', () => {
       },
     })
     // Single select shows value in selection content area
-    const text = wrapper.find('.yc-select').text()
+    const text = wrapper.find('.sue-select').text()
     expect(text).toContain('West Lake')
   })
 
@@ -173,7 +173,7 @@ describe('cascader', () => {
     })
 
     await nextTick()
-    const menuItems = document.querySelectorAll('.yc-cascader-menu-item')
+    const menuItems = document.querySelectorAll('.sue-cascader-menu-item')
     ;(menuItems[0] as HTMLElement).click()
     await nextTick()
 
@@ -197,7 +197,7 @@ describe('cascader', () => {
     })
     await nextTick()
 
-    const menuItems = document.querySelectorAll('.yc-cascader-menu-item')
+    const menuItems = document.querySelectorAll('.sue-cascader-menu-item')
     ;(menuItems[0] as HTMLElement).click()
     await nextTick()
 
@@ -217,7 +217,7 @@ describe('cascader', () => {
       },
     })
 
-    await wrapper.find('.yc-select').trigger('mousedown')
+    await wrapper.find('.sue-select').trigger('mousedown')
     await nextTick()
 
     expect(onOpenChange).toHaveBeenCalled()
@@ -232,7 +232,7 @@ describe('cascader', () => {
         value: ['zhejiang', 'hangzhou', 'xihu'],
       },
     })
-    expect(wrapper.find('.yc-select-clear').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-clear').exists()).toBe(true)
   })
 
   it('should hide clear when allowClear is false', () => {
@@ -243,7 +243,7 @@ describe('cascader', () => {
         allowClear: false,
       },
     })
-    expect(wrapper.find('.yc-select-clear').exists()).toBe(false)
+    expect(wrapper.find('.sue-select-clear').exists()).toBe(false)
   })
 
   // ============ Multiple mode tests ============
@@ -255,7 +255,7 @@ describe('cascader', () => {
         multiple: true,
       },
     })
-    expect(wrapper.find('.yc-select-multiple').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-multiple').exists()).toBe(true)
   })
 
   it('should render tags in multiple mode', () => {
@@ -266,7 +266,7 @@ describe('cascader', () => {
         value: [['zhejiang', 'hangzhou', 'xihu']],
       },
     })
-    const items = wrapper.findAll('.yc-select-selection-item')
+    const items = wrapper.findAll('.sue-select-selection-item')
     expect(items.length).toBeGreaterThan(0)
   })
 
@@ -279,7 +279,7 @@ describe('cascader', () => {
         default: () => h(Cascader, { options }),
       },
     })
-    expect(wrapper.find('.yc-select-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-rtl').exists()).toBe(true)
   })
 
   it('should render rtl dropdown class', async () => {
@@ -292,7 +292,7 @@ describe('cascader', () => {
     })
     await nextTick()
 
-    const dropdown = document.querySelector('.yc-cascader-dropdown-rtl')
+    const dropdown = document.querySelector('.sue-cascader-dropdown-rtl')
     expect(dropdown).toBeTruthy()
 
     await nextTick()
@@ -316,14 +316,14 @@ describe('cascader', () => {
     const wrapper = mount(CascaderPanel, {
       props: { options },
     })
-    expect(wrapper.find('.yc-cascader-panel').exists()).toBe(true)
+    expect(wrapper.find('.sue-cascader-panel').exists()).toBe(true)
   })
 
   it('should render CascaderPanel with options', () => {
     const wrapper = mount(CascaderPanel, {
       props: { options },
     })
-    const menuItems = wrapper.findAll('.yc-cascader-menu-item')
+    const menuItems = wrapper.findAll('.sue-cascader-menu-item')
     expect(menuItems.length).toBe(2)
     expect(menuItems[0].text()).toContain('Zhejiang')
   })
@@ -332,8 +332,8 @@ describe('cascader', () => {
     const wrapper = mount(CascaderPanel, {
       props: { options, multiple: true },
     })
-    expect(wrapper.find('.yc-cascader-panel').exists()).toBe(true)
-    expect(wrapper.find('.yc-cascader-checkbox').exists()).toBe(true)
+    expect(wrapper.find('.sue-cascader-panel').exists()).toBe(true)
+    expect(wrapper.find('.sue-cascader-checkbox').exists()).toBe(true)
   })
 
   it('should support Cascader.Panel static property', () => {

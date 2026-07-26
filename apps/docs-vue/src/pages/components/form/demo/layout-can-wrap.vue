@@ -17,7 +17,7 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="wrap"
     :model="model"
     :label-col="{ flex: '110px' }"
@@ -27,22 +27,22 @@ const model = reactive({
     :colon="false"
     style="max-width: 600px"
   >
-    <yc-form-item label="Normal label" name="username" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
+    <sue-form-item label="Normal label" name="username" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
 
-    <yc-form-item label="A super long label text" name="password" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.password" />
-    </yc-form-item>
+    <sue-form-item label="A super long label text" name="password" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.password" />
+    </sue-form-item>
 
-    <yc-form-item label="A super long label text" name="password1">
-      <yc-input v-model:value="model.password1" />
-    </yc-form-item>
+    <sue-form-item label="A super long label text" name="password1">
+      <sue-input v-model:value="model.password1" />
+    </sue-form-item>
 
-    <yc-form-item label=" ">
-      <yc-button type="primary" html-type="submit">
+    <sue-form-item label=" ">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

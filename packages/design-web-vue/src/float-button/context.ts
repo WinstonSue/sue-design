@@ -27,7 +27,7 @@ export const GroupContextProvider = defineComponent<{
     return () => slots.default?.()
   },
   {
-    name: 'YcFloatButtonGroupContextProvider',
+    name: 'SueFloatButtonGroupContextProvider',
     inheritAttrs: false,
     props: ['value'],
   },

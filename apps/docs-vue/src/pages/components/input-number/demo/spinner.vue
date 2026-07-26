@@ -18,8 +18,8 @@ const value2 = ref(3)
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-input-number
+  <sue-flex vertical gap="middle">
+    <sue-input-number
       v-model:value="value1"
       mode="spinner"
       :min="1"
@@ -28,7 +28,7 @@ const value2 = ref(3)
       style="width: 150px;"
       @change="onChange"
     />
-    <yc-input-number
+    <sue-input-number
       v-model:value="value2"
       mode="spinner"
       variant="filled"
@@ -38,5 +38,5 @@ const value2 = ref(3)
       style="width: 150px;"
       @change="onChange"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

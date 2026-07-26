@@ -7,7 +7,7 @@ Setting `destroyOnHidden` to control whether destroy dom node of tooltip when hi
 </docs>
 
 <template>
-  <yc-tooltip destroy-on-hidden title="prompt text">
+  <sue-tooltip destroy-on-hidden title="prompt text">
     <span>Dom will destroyed when Tooltip close</span>
-  </yc-tooltip>
+  </sue-tooltip>
 </template>

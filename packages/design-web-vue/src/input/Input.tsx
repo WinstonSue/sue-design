@@ -397,7 +397,7 @@ const InternalInput = defineComponent<
     }
   },
   {
-    name: 'YcInput',
+    name: 'SueInput',
     inheritAttrs: false,
   },
 )

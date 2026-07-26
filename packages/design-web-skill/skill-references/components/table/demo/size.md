@@ -33,9 +33,9 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-divider>Medium size table</yc-divider>
-  <yc-table :columns="columns" :data-source="dataSource" size="medium" />
-  <yc-divider>Small size table</yc-divider>
-  <yc-table :columns="columns" :data-source="dataSource" size="small" />
+  <sue-divider>Medium size table</sue-divider>
+  <sue-table :columns="columns" :data-source="dataSource" size="medium" />
+  <sue-divider>Small size table</sue-divider>
+  <sue-table :columns="columns" :data-source="dataSource" size="small" />
 </template>
 ```

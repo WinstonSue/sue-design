@@ -881,7 +881,7 @@ const InternalTable = defineComponent<
     }
   },
   {
-    name: 'YcInternalTable',
+    name: 'SueInternalTable',
     inheritAttrs: false,
   },
 )

@@ -38,19 +38,19 @@ const items: TabsProps['items'] = [
 
 <template>
   <div>
-    <yc-space>
-      <yc-switch
+    <sue-space>
+      <sue-switch
         v-model:checked="inkBar"
         checked-children="inkBar"
         un-checked-children="inkBar"
       />
-      <yc-switch
+      <sue-switch
         v-model:checked="tabPane"
         checked-children="tabPane"
         un-checked-children="tabPane"
       />
-    </yc-space>
+    </sue-space>
 
-    <yc-tabs :animated="{ inkBar, tabPane }" :items="items" />
+    <sue-tabs :animated="{ inkBar, tabPane }" :items="items" />
   </div>
 </template>

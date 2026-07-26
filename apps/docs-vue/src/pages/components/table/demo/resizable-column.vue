@@ -186,7 +186,7 @@ const components = {
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     bordered
     :components="components"
     :columns="mergedColumns"
@@ -197,7 +197,7 @@ const components = {
         <a>Delete</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style>

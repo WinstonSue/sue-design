@@ -56,40 +56,40 @@ function handleButtonColorChange(color: Color) {
 
 <template>
   <div>
-    <yc-config-provider :theme="themeConfig">
-      <yc-space>
-        <yc-input />
-        <yc-button type="primary">
+    <sue-config-provider :theme="themeConfig">
+      <sue-space>
+        <sue-input />
+        <sue-button type="primary">
           Button
-        </yc-button>
-      </yc-space>
-    </yc-config-provider>
-    <yc-divider />
-    <yc-form
+        </sue-button>
+      </sue-space>
+    </sue-config-provider>
+    <sue-divider />
+    <sue-form
       :model="formState"
       name="theme"
       :label-col="{ span: 4 }"
       :wrapper-col="{ span: 20 }"
     >
-      <yc-form-item name="colorPrimary" label="Primary Color">
-        <yc-color-picker :value="formState.colorPrimary" @change-complete="handlePrimaryChange" />
-      </yc-form-item>
-      <yc-form-item name="borderRadius" label="Border Radius">
-        <yc-input-number v-model:value="formState.borderRadius" />
-      </yc-form-item>
-      <yc-form-item label="Button">
-        <yc-form-item :name="['Button', 'algorithm']" label="algorithm" :label-col="{ span: 6 }">
-          <yc-switch v-model:checked="formState.Button!.algorithm" />
-        </yc-form-item>
-        <yc-form-item :name="['Button', 'colorPrimary']" label="Primary Color" :label-col="{ span: 6 }">
-          <yc-color-picker :value="formState.Button?.colorPrimary" @change-complete="handleButtonColorChange" />
-        </yc-form-item>
-      </yc-form-item>
-      <yc-form-item name="submit" :wrapper-col="{ offset: 4, span: 20 }">
-        <yc-button type="primary">
+      <sue-form-item name="colorPrimary" label="Primary Color">
+        <sue-color-picker :value="formState.colorPrimary" @change-complete="handlePrimaryChange" />
+      </sue-form-item>
+      <sue-form-item name="borderRadius" label="Border Radius">
+        <sue-input-number v-model:value="formState.borderRadius" />
+      </sue-form-item>
+      <sue-form-item label="Button">
+        <sue-form-item :name="['Button', 'algorithm']" label="algorithm" :label-col="{ span: 6 }">
+          <sue-switch v-model:checked="formState.Button!.algorithm" />
+        </sue-form-item>
+        <sue-form-item :name="['Button', 'colorPrimary']" label="Primary Color" :label-col="{ span: 6 }">
+          <sue-color-picker :value="formState.Button?.colorPrimary" @change-complete="handleButtonColorChange" />
+        </sue-form-item>
+      </sue-form-item>
+      <sue-form-item name="submit" :wrapper-col="{ offset: 4, span: 20 }">
+        <sue-button type="primary">
           Submit
-        </yc-button>
-      </yc-form-item>
-    </yc-form>
+        </sue-button>
+      </sue-form-item>
+    </sue-form>
   </div>
 </template>

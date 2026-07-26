@@ -42,17 +42,17 @@ const classesFn: CheckboxProps['classes'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-checkbox :styles="stylesObject">
+  <sue-flex vertical gap="middle">
+    <sue-checkbox :styles="stylesObject">
       Object styles
-    </yc-checkbox>
-    <yc-checkbox
+    </sue-checkbox>
+    <sue-checkbox
       v-model:checked="checked"
       :classes="classesFn"
     >
       Function classes
-    </yc-checkbox>
-  </yc-flex>
+    </sue-checkbox>
+  </sue-flex>
 </template>
 
 <style>

@@ -12,10 +12,10 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    expect(wrapper.find('.yc-btn').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn-variant-solid').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn-sm').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn-block').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-variant-solid').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-sm').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-block').exists()).toBe(true)
     expect(wrapper.text()).toBe('Submit')
   })
 
@@ -26,7 +26,7 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('passes icon and loadingIcon slots to Button', async () => {
@@ -46,12 +46,12 @@ describe('ButtonLoading', () => {
     ))
 
     expect(wrapper.find('.anticon-search').exists()).toBe(true)
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(wrapper.find('.custom-loading').exists()).toBe(true)
 
     resolve()
     await flushPromises()
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('enters loading while returned promise is pending and exits after resolve', async () => {
@@ -65,13 +65,13 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onClick).toHaveBeenCalledTimes(1)
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(true)
 
     resolve()
     await flushPromises()
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('ignores repeated clicks while loading', async () => {
@@ -85,8 +85,8 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    await wrapper.find('.yc-btn').trigger('click')
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onClick).toHaveBeenCalledTimes(1)
 
     resolve()
@@ -104,12 +104,12 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    await wrapper.find('.yc-btn').trigger('click')
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(true)
+    await wrapper.find('.sue-btn').trigger('click')
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(true)
 
     reject()
     await flushPromises()
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('does not keep loading for synchronous handlers', async () => {
@@ -120,9 +120,9 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onClick).toHaveBeenCalledTimes(1)
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('supports Button.Loading namespace access', () => {

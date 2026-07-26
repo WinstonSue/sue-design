@@ -9,8 +9,8 @@ describe('notification PurePanel slot support', () => {
       props: { title: h('span', { class: 'from-prop' }, 'P') },
       slots: { title: () => h('span', { class: 'from-slot' }, 'S') },
     })
-    expect(wrapper.find('.yc-notification-notice-title .from-slot').exists()).toBe(true)
-    expect(wrapper.find('.yc-notification-notice-title .from-prop').exists()).toBe(false)
+    expect(wrapper.find('.sue-notification-notice-title .from-slot').exists()).toBe(true)
+    expect(wrapper.find('.sue-notification-notice-title .from-prop').exists()).toBe(false)
   })
 
   it('renders description from slot when both slot and prop are provided', () => {
@@ -21,8 +21,8 @@ describe('notification PurePanel slot support', () => {
       },
       slots: { description: () => h('span', { class: 'from-slot' }, 'S') },
     })
-    expect(wrapper.find('.yc-notification-notice-description .from-slot').exists()).toBe(true)
-    expect(wrapper.find('.yc-notification-notice-description .from-prop').exists()).toBe(false)
+    expect(wrapper.find('.sue-notification-notice-description .from-slot').exists()).toBe(true)
+    expect(wrapper.find('.sue-notification-notice-description .from-prop').exists()).toBe(false)
   })
 
   it('renders icon from slot when both slot and prop are provided', () => {
@@ -41,13 +41,13 @@ describe('notification PurePanel slot support', () => {
     const wrapper = mount(PurePanel, {
       props: { title: 'PropOnly' },
     })
-    expect(wrapper.find('.yc-notification-notice-title').text()).toBe('PropOnly')
+    expect(wrapper.find('.sue-notification-notice-title').text()).toBe('PropOnly')
   })
 
   it('falls back to the description prop when no slot is provided', () => {
     const wrapper = mount(PurePanel, {
       props: { title: 'Title', description: 'DescPropOnly' },
     })
-    expect(wrapper.find('.yc-notification-notice-description').text()).toBe('DescPropOnly')
+    expect(wrapper.find('.sue-notification-notice-description').text()).toBe('DescPropOnly')
   })
 })

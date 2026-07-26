@@ -34,12 +34,12 @@ function onClose() {
 </script>
 
 <template>
-  <yc-space wrap>
+  <sue-space wrap>
     <template v-for="item in drawerList" :key="item.type">
-      <yc-button @click="showDrawer(item.type)">
+      <sue-button @click="showDrawer(item.type)">
         {{ item.title }}
-      </yc-button>
-      <yc-drawer
+      </sue-button>
+      <sue-drawer
         :open="open === item.type"
         title="Drawer blur"
         placement="right"
@@ -49,7 +49,7 @@ function onClose() {
         <p>Some contents...</p>
         <p>Some contents...</p>
         <p>Some contents...</p>
-      </yc-drawer>
+      </sue-drawer>
     </template>
-  </yc-space>
+  </sue-space>
 </template>

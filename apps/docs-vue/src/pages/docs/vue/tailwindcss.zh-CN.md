@@ -2,13 +2,13 @@
 title: Tailwind CSS
 ---
 
-首先需要在 `App.vue` 的入口处增加一层 `yc-app` 包裹，确保组件运行时有父级样式容器：
+首先需要在 `App.vue` 的入口处增加一层 `sue-app` 包裹，确保组件运行时有父级样式容器：
 
 ```vue
 <template>
-  <yc-app>
+  <sue-app>
     <router-view />
-  </yc-app>
+  </sue-app>
 </template>
 ```
 
@@ -64,7 +64,7 @@ Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/
 | 入口 | 工具类示例 | 适用场景 |
 | --- | --- | --- |
 | `theme.css`（经典） | `bg-primary`、`p-lg`、`text-lg`、`shadow-card` | 现有项目；接受 antdv token 直接占用 Tailwind 原生 utility |
-| `compat.css`（**推荐**） | `bg-ant-primary`、`p-ant-lg`、`text-ant-lg`、`shadow-ant-card`（再加可选的 `yc-bg-primary` 等前缀简写） | 新项目；避免与 Tailwind 内置 token / 业务自定义 token 冲突 |
+| `compat.css`（**推荐**） | `bg-ant-primary`、`p-ant-lg`、`text-ant-lg`、`shadow-ant-card`（再加可选的 `sue-bg-primary` 等前缀简写） | 新项目；避免与 Tailwind 内置 token / 业务自定义 token 冲突 |
 
 > 详细背景参考 [css-plugin Issue #7 (RFC)]。
 
@@ -108,7 +108,7 @@ const compatCss = generateCompatThemeCSS({
 
 - `antPrefix`：@sue/design-web-vue CSS 变量前缀（对应 `ConfigProvider` 的 `prefixCls`）
 - `tokenPrefix`：注入 Tailwind v4 theme token 的命名空间，例如 `--color-ant-primary`、`--padding-ant-lg`、`--text-ant-lg`。同时会生成 `@utility p-ant-lg { padding: var(--padding-ant-lg) }` 这类安全的方向性 utility，避免覆盖 Tailwind 原生 `p-*`
-- `prefix`：额外的前缀 utility 写法（如 `yc-bg-primary`、`yc-p-lg`）。这些 utility 直接绑定到 antdv 变量，不依赖 `tokenPrefix`
+- `prefix`：额外的前缀 utility 写法（如 `sue-bg-primary`、`sue-p-lg`）。这些 utility 直接绑定到 antdv 变量，不依赖 `tokenPrefix`
 - `allowPrefixedUtilities`：是否生成上述前缀 utility。关闭后仅保留 `@theme inline` 中的 namespace token
 
 ## Tailwind CSS v3
@@ -162,8 +162,8 @@ export default {
   </div>
 
   <!-- compat.css 还会额外发出 a-* 前缀简写 -->
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
-    <h1 class="yc-text-h1">前缀简写</h1>
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
+    <h1 class="sue-text-h1">前缀简写</h1>
   </div>
 </template>
 ```
@@ -172,12 +172,12 @@ export default {
 
 | 类别 | 经典 `theme.css` | 推荐 `compat.css` | 简写 |
 | --- | --- | --- | --- |
-| 颜色 | `bg-primary`、`text-blue-5` | `bg-ant-primary`、`text-ant-blue-5` | `yc-bg-primary`、`yc-c-primary` |
-| Padding | `p-lg`、`px-sm` | `p-ant-lg`、`px-ant-sm` | `yc-p-lg`、`yc-px-sm` |
-| Margin | `m-lg`、`my-sm` | `m-ant-lg`、`my-ant-sm` | `yc-m-lg`、`yc-my-sm` |
-| Radius | `rounded-lg` | `rounded-ant-lg` | `yc-rounded-lg`、`yc-rd-lg` |
-| Font size | `text-h1` | `text-ant-h1` | `yc-text-h1` |
-| Shadow | `shadow-card` | `shadow-ant-card` | `yc-shadow-card` |
+| 颜色 | `bg-primary`、`text-blue-5` | `bg-ant-primary`、`text-ant-blue-5` | `sue-bg-primary`、`sue-c-primary` |
+| Padding | `p-lg`、`px-sm` | `p-ant-lg`、`px-ant-sm` | `sue-p-lg`、`sue-px-sm` |
+| Margin | `m-lg`、`my-sm` | `m-ant-lg`、`my-ant-sm` | `sue-m-lg`、`sue-my-sm` |
+| Radius | `rounded-lg` | `rounded-ant-lg` | `sue-rounded-lg`、`sue-rd-lg` |
+| Font size | `text-h1` | `text-ant-h1` | `sue-text-h1` |
+| Shadow | `shadow-card` | `shadow-ant-card` | `sue-shadow-card` |
 
 ## 常用类名示例
 

@@ -36,15 +36,15 @@ function handleSelect(data: string) {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-auto-complete
+  <sue-flex vertical gap="middle">
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       placeholder="input here"
       :show-search="{ onSearch: handleSearch }"
       @select="handleSelect"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       v-model:value="value"
       :options="anotherOptions"
       style="width: 200px"
@@ -52,6 +52,6 @@ function handleSelect(data: string) {
       :show-search="{ onSearch: handleAnotherSearch }"
       @select="handleSelect"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

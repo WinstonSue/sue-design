@@ -16,12 +16,12 @@ function showNotification() {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button type="primary" @click="showMessage">
+  <sue-space wrap>
+    <sue-button type="primary" @click="showMessage">
       Message for only one
-    </yc-button>
-    <yc-button type="primary" @click="showNotification">
+    </sue-button>
+    <sue-button type="primary" @click="showNotification">
       Notification for bottomLeft
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

@@ -29,48 +29,48 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
-    <yc-splitter
+  <sue-flex vertical gap="large">
+    <sue-splitter
       style="height: 200px"
       root-class="shadow-secondary"
       :styles="stylesObject"
     >
-      <yc-splitter-panel>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="color: #000">
+      <sue-splitter-panel>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="color: #000">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="color: #000">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="color: #000">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-    <yc-splitter
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+    <sue-splitter
       style="height: 200px"
       root-class="shadow-secondary"
       :styles="stylesFn"
     >
-      <yc-splitter-panel>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5">
+      <sue-splitter-panel>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-  </yc-flex>
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+  </sue-flex>
 </template>
 
 <style scoped>

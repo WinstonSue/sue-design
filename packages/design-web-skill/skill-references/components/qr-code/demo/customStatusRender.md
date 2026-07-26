@@ -14,33 +14,33 @@ const value = 'https://@sue/design-web-vue.com'
 </script>
 
 <template>
-  <yc-flex gap="middle" wrap>
-    <yc-qrcode :value="value" status="loading">
+  <sue-flex gap="middle" wrap>
+    <sue-qrcode :value="value" status="loading">
       <template #statusRender="info">
         <template v-if="info.status === 'loading'">
-          <yc-space direction="vertical">
-            <yc-spin />
+          <sue-space direction="vertical">
+            <sue-spin />
             <p>Loading...</p>
-          </yc-space>
+          </sue-space>
         </template>
       </template>
-    </yc-qrcode>
-    <yc-qrcode :value="value" status="expired" @refresh="() => console.log('refresh')">
+    </sue-qrcode>
+    <sue-qrcode :value="value" status="expired" @refresh="() => console.log('refresh')">
       <template #statusRender="info">
         <template v-if="info.status === 'expired'">
           <div>
             <CloseCircleFilled style="color: red" /> {{ info?.locale?.expired }}
             <p>
-              <yc-button type="link" @click="info?.onRefresh">
+              <sue-button type="link" @click="info?.onRefresh">
                 <ReloadOutlined /> {{ info?.locale?.refresh }}
-              </yc-button>
+              </sue-button>
             </p>
           </div>
         </template>
       </template>
-    </yc-qrcode>
+    </sue-qrcode>
 
-    <yc-qrcode :value="value" status="scanned">
+    <sue-qrcode :value="value" status="scanned">
       <template #statusRender="info">
         <template v-if="info.status === 'scanned'">
           <div>
@@ -48,7 +48,7 @@ const value = 'https://@sue/design-web-vue.com'
           </div>
         </template>
       </template>
-    </yc-qrcode>
-  </yc-flex>
+    </sue-qrcode>
+  </sue-flex>
 </template>
 ```

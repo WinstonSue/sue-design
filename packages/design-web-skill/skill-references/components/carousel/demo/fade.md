@@ -8,7 +8,7 @@ Slides use fade for transition.
 
 ```vue
 <template>
-  <yc-carousel effect="fade">
+  <sue-carousel effect="fade">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -29,6 +29,6 @@ Slides use fade for transition.
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>
 ```

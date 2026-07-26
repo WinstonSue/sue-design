@@ -361,7 +361,7 @@ const ConfigProvider = defineComponent<
     }
   },
   {
-    name: 'YcConfigProvider',
+    name: 'SueConfigProvider',
     inheritAttrs: false,
   },
 )

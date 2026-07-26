@@ -150,7 +150,7 @@ const Rate = defineComponent<
     }
   },
   {
-    name: 'YcRate',
+    name: 'SueRate',
     inheritAttrs: false,
   },
 )

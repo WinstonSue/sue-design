@@ -189,7 +189,7 @@ const Card = defineComponent<
       }
       const cover = getSlotPropsFnRun(slots, props, 'cover')
 
-      const isContainGrid = children.some(child => isVNode(child) && (child.type as any)?.name === 'YcCardGrid')
+      const isContainGrid = children.some(child => isVNode(child) && (child.type as any)?.name === 'SueCardGrid')
 
       const loadingBlock = (
         <Skeleton loading active paragraph={{ rows: 4 }} title={false}>
@@ -331,7 +331,7 @@ const Card = defineComponent<
   },
   {
     inheritAttrs: false,
-    name: 'YcCard',
+    name: 'SueCard',
   },
 )
 

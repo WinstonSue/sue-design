@@ -85,14 +85,14 @@ function changeTheme(value: boolean) {
 </script>
 
 <template>
-  <yc-switch :checked="mode === 'vertical'" @change="changeMode" />
+  <sue-switch :checked="mode === 'vertical'" @change="changeMode" />
   Change Mode
-  <yc-divider type="vertical" />
-  <yc-switch :checked="theme === 'dark'" @change="changeTheme" />
+  <sue-divider type="vertical" />
+  <sue-switch :checked="theme === 'dark'" @change="changeTheme" />
   Change Style
   <br>
   <br>
-  <yc-menu
+  <sue-menu
     style="width: 256px"
     :default-selected-keys="['1']"
     :default-open-keys="['sub1']"

@@ -8,9 +8,9 @@ Add status to Cascader with `status`, which could be `error` or `warning`.
 
 ```vue
 <template>
-  <yc-space vertical>
-    <yc-cascader status="error" placeholder="Error" />
-    <yc-cascader status="warning" multiple placeholder="Warning multiple" />
-  </yc-space>
+  <sue-space vertical>
+    <sue-cascader status="error" placeholder="Error" />
+    <sue-cascader status="warning" multiple placeholder="Warning multiple" />
+  </sue-space>
 </template>
 ```

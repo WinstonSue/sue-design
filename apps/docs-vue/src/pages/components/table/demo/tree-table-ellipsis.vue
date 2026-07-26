@@ -100,11 +100,11 @@ const columns = computed<TableProps['columns']>(() => [
 </script>
 
 <template>
-  <yc-space align="center" style="margin-bottom: 16px">
+  <sue-space align="center" style="margin-bottom: 16px">
     Fixed first column:
-    <yc-switch v-model:checked="fixed" />
-  </yc-space>
-  <yc-table
+    <sue-switch v-model:checked="fixed" />
+  </sue-space>
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :row-selection="{ columnWidth: 100 }"

@@ -9,24 +9,24 @@ Display title in different levels.
 ```vue
 <template>
   <div>
-    <yc-editable-text :level="1">
+    <sue-editable-text :level="1">
       h1. Antdv Next
-    </yc-editable-text>
-    <yc-editable-text :level="2">
+    </sue-editable-text>
+    <sue-editable-text :level="2">
       h2. Antdv Next
-    </yc-editable-text>
-    <yc-editable-text :level="3">
+    </sue-editable-text>
+    <sue-editable-text :level="3">
       h3. Antdv Next
-    </yc-editable-text>
-    <yc-editable-text :level="4">
+    </sue-editable-text>
+    <sue-editable-text :level="4">
       h4. Antdv Next
-    </yc-editable-text>
-    <yc-editable-text :level="5">
+    </sue-editable-text>
+    <sue-editable-text :level="5">
       h5. Antdv Next
-    </yc-editable-text>
-    <yc-editable-text :level="6">
+    </sue-editable-text>
+    <sue-editable-text :level="6">
       h6. Antdv Next
-    </yc-editable-text>
+    </sue-editable-text>
   </div>
 </template>
 ```

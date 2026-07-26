@@ -22,45 +22,45 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form name="login" :model="model" style="max-width: 360px" @finish="handleFinish">
-    <yc-form-item
+  <sue-form name="login" :model="model" style="max-width: 360px" @finish="handleFinish">
+    <sue-form-item
       name="username"
       :rules="[{ required: true, message: 'Please input your Username!' }]"
     >
-      <yc-input v-model:value="model.username" placeholder="Username">
+      <sue-input v-model:value="model.username" placeholder="Username">
         <template #prefix>
           <UserOutlined />
         </template>
-      </yc-input>
-    </yc-form-item>
-    <yc-form-item
+      </sue-input>
+    </sue-form-item>
+    <sue-form-item
       name="password"
       :rules="[{ required: true, message: 'Please input your Password!' }]"
     >
-      <yc-input v-model:value="model.password" type="password" placeholder="Password">
+      <sue-input v-model:value="model.password" type="password" placeholder="Password">
         <template #prefix>
           <LockOutlined />
         </template>
-      </yc-input>
-    </yc-form-item>
-    <yc-form-item>
-      <yc-flex justify="space-between" align="center">
-        <yc-form-item name="remember" no-style>
-          <yc-checkbox v-model:checked="model.remember">
+      </sue-input>
+    </sue-form-item>
+    <sue-form-item>
+      <sue-flex justify="space-between" align="center">
+        <sue-form-item name="remember" no-style>
+          <sue-checkbox v-model:checked="model.remember">
             Remember me
-          </yc-checkbox>
-        </yc-form-item>
+          </sue-checkbox>
+        </sue-form-item>
         <a href="">
           Forgot password
         </a>
-      </yc-flex>
-    </yc-form-item>
+      </sue-flex>
+    </sue-form-item>
 
-    <yc-form-item>
-      <yc-button block type="primary" html-type="submit">
+    <sue-form-item>
+      <sue-button block type="primary" html-type="submit">
         Log in
-      </yc-button>
+      </sue-button>
       or <a href="">Register now!</a>
-    </yc-form-item>
-  </yc-form>
+    </sue-form-item>
+  </sue-form>
 </template>

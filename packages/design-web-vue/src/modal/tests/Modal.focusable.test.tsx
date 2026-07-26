@@ -27,7 +27,7 @@ describe('modal focusable ConfigProvider', () => {
     await waitFakeTimer()
 
     // Just confirm the modal mounts without error; deep focus-trap behavior is exercised by vc-dialog.
-    expect(document.querySelector('.yc-modal')).toBeTruthy()
+    expect(document.querySelector('.sue-modal')).toBeTruthy()
     wrapper.unmount()
   })
 
@@ -44,7 +44,7 @@ describe('modal focusable ConfigProvider', () => {
     await nextTick()
     await waitFakeTimer()
 
-    expect(document.querySelector('.yc-modal')).toBeTruthy()
+    expect(document.querySelector('.sue-modal')).toBeTruthy()
     wrapper.unmount()
   })
 })
@@ -64,7 +64,7 @@ describe('drawer focusable ConfigProvider', () => {
     await nextTick()
     await waitFakeTimer()
 
-    expect(document.querySelector('.yc-drawer')).toBeTruthy()
+    expect(document.querySelector('.sue-drawer')).toBeTruthy()
     wrapper.unmount()
   })
 })

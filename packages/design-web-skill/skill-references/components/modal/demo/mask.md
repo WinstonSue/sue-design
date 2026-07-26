@@ -31,17 +31,17 @@ function showNoMask() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-button @click="showBlur">
+  <sue-space>
+    <sue-button @click="showBlur">
       blur
-    </yc-button>
-    <yc-button @click="showDimmed">
+    </sue-button>
+    <sue-button @click="showDimmed">
       Dimmed mask
-    </yc-button>
-    <yc-button @click="showNoMask">
+    </sue-button>
+    <sue-button @click="showNoMask">
       No mask
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
   <ContextHolder />
 </template>
 ```

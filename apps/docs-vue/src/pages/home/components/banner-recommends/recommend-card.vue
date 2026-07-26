@@ -76,7 +76,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <yc-badge-ribbon
+  <sue-badge-ribbon
     v-if="isHot"
     text="HOT"
     color="red"
@@ -97,16 +97,16 @@ onBeforeUnmount(() => {
       @keydown.enter="handleCardKeydown"
       @keydown.space="handleCardKeydown"
     >
-      <yc-editable-text :level="5" class="antdv-home-recommend-title">
+      <sue-editable-text :level="5" class="antdv-home-recommend-title">
         {{ item.title }}
-      </yc-editable-text>
-      <yc-editable-paragraph type="secondary" class="antdv-home-recommend-description">
+      </sue-editable-text>
+      <sue-editable-paragraph type="secondary" class="antdv-home-recommend-description">
         {{ item.description }}
-      </yc-editable-paragraph>
-      <yc-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
-        <yc-editable-text class="antdv-home-recommend-date">
+      </sue-editable-paragraph>
+      <sue-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
+        <sue-editable-text class="antdv-home-recommend-date">
           {{ item.date }}
-        </yc-editable-text>
+        </sue-editable-text>
         <img
           v-if="icon?.href"
           :src="icon.href"
@@ -114,9 +114,9 @@ onBeforeUnmount(() => {
           draggable="false"
           class="antdv-home-recommend-source"
         >
-      </yc-flex>
+      </sue-flex>
     </a>
-  </yc-badge-ribbon>
+  </sue-badge-ribbon>
 
   <a
     v-else
@@ -134,16 +134,16 @@ onBeforeUnmount(() => {
     @keydown.enter="handleCardKeydown"
     @keydown.space="handleCardKeydown"
   >
-    <yc-editable-text :level="5" class="antdv-home-recommend-title">
+    <sue-editable-text :level="5" class="antdv-home-recommend-title">
       {{ item.title }}
-    </yc-editable-text>
-    <yc-editable-paragraph type="secondary" class="antdv-home-recommend-description">
+    </sue-editable-text>
+    <sue-editable-paragraph type="secondary" class="antdv-home-recommend-description">
       {{ item.description }}
-    </yc-editable-paragraph>
-    <yc-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
-      <yc-editable-text class="antdv-home-recommend-date">
+    </sue-editable-paragraph>
+    <sue-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
+      <sue-editable-text class="antdv-home-recommend-date">
         {{ item.date }}
-      </yc-editable-text>
+      </sue-editable-text>
       <img
         v-if="icon?.href"
         :src="icon.href"
@@ -151,7 +151,7 @@ onBeforeUnmount(() => {
         draggable="false"
         class="antdv-home-recommend-source"
       >
-    </yc-flex>
+    </sue-flex>
   </a>
 </template>
 
@@ -162,32 +162,32 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: stretch;
   min-height: 178px;
-  padding-block: var(--yc-padding-md);
-  padding-inline: var(--yc-padding-lg);
+  padding-block: var(--sue-padding-md);
+  padding-inline: var(--sue-padding-lg);
   position: relative;
   box-sizing: border-box;
   text-align: start;
   text-decoration: none;
   color: inherit;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 30%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 30%, transparent);
   backdrop-filter: blur(8px);
-  border: var(--yc-line-width) solid var(--yc-color-border-secondary);
-  border-radius: var(--yc-border-radius-lg);
-  transition: all var(--yc-motion-duration-slow);
+  border: var(--sue-line-width) solid var(--sue-color-border-secondary);
+  border-radius: var(--sue-border-radius-lg);
+  transition: all var(--sue-motion-duration-slow);
 }
 
 .antdv-home-recommend-card::before {
   content: '';
   position: absolute;
-  inset: calc(var(--yc-line-width) * -1);
+  inset: calc(var(--sue-line-width) * -1);
   padding: 1px;
   border-radius: inherit;
   opacity: 0;
   pointer-events: none;
   background: radial-gradient(
     circle 150px at var(--mouse-x, 0) var(--mouse-y, 0),
-    var(--yc-color-primary-border-hover),
-    var(--yc-color-border-secondary)
+    var(--sue-color-primary-border-hover),
+    var(--sue-color-border-secondary)
   );
 
   -webkit-mask:
@@ -205,7 +205,7 @@ onBeforeUnmount(() => {
 
 .antdv-home-recommend-card:hover {
   color: inherit;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 90%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 90%, transparent);
   backdrop-filter: blur(0);
 }
 
@@ -214,12 +214,12 @@ onBeforeUnmount(() => {
 }
 
 .antdv-home-recommend-title {
-  margin-block: 0 var(--yc-margin-xs) !important;
+  margin-block: 0 var(--sue-margin-xs) !important;
 }
 
 .antdv-home-recommend-description {
   flex: auto;
-  margin-bottom: var(--yc-margin-md) !important;
+  margin-bottom: var(--sue-margin-md) !important;
 }
 
 .antdv-home-recommend-footer {
@@ -227,11 +227,11 @@ onBeforeUnmount(() => {
 }
 
 .antdv-home-recommend-date {
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
 }
 
 .antdv-home-recommend-source {
-  height: var(--yc-font-size);
+  height: var(--sue-font-size);
   max-width: 96px;
   object-fit: contain;
 }

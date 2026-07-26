@@ -13,7 +13,7 @@ const value = ref([20, 80])
 </script>
 
 <template>
-  <yc-slider
+  <sue-slider
     v-model:value="value"
     :range="{ editable: true, minCount: 1, maxCount: 5 }"
   />

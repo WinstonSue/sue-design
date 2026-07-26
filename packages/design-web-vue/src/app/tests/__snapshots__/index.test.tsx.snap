@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`app > single 1`] = `
-"<div class="yc-app css-var-root">
+"<div class="sue-app css-var-root">
   <!---->
   <!---->
   <div>Hello World</div>

@@ -27,23 +27,23 @@ describe('progress.Semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-progress')
+    const root = wrapper.find('.sue-progress')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('margin: 10px')
 
-    const body = wrapper.find('.yc-progress-body')
+    const body = wrapper.find('.sue-progress-body')
     expect(body.classes()).toContain('custom-body')
     expect(body.attributes('style')).toContain('padding: 4px')
 
-    const rail = wrapper.find('.yc-progress-rail')
+    const rail = wrapper.find('.sue-progress-rail')
     expect(rail.classes()).toContain('custom-rail')
     expect(rail.attributes('style')).toContain('opacity: 0.5')
 
-    const track = wrapper.find('.yc-progress-track')
+    const track = wrapper.find('.sue-progress-track')
     expect(track.classes()).toContain('custom-track')
     expect(track.attributes('style')).toContain('opacity: 0.8')
 
-    const indicator = wrapper.find('.yc-progress-indicator')
+    const indicator = wrapper.find('.sue-progress-indicator')
     expect(indicator.classes()).toContain('custom-indicator')
     expect(indicator.attributes('style')).toContain('font-size: 16px')
   })
@@ -75,16 +75,16 @@ describe('progress.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-progress')
+    const root = wrapper.find('.sue-progress')
     expect(root.classes()).toContain('error-progress')
 
-    const indicator = wrapper.find('.yc-progress-indicator')
+    const indicator = wrapper.find('.sue-progress-indicator')
     expect(indicator.classes()).toContain('error-indicator')
 
     await wrapper.setProps({ status: 'active' })
 
-    expect(wrapper.find('.yc-progress').classes()).toContain('normal-progress')
-    expect(wrapper.find('.yc-progress-indicator').classes()).toContain('normal-indicator')
+    expect(wrapper.find('.sue-progress').classes()).toContain('normal-progress')
+    expect(wrapper.find('.sue-progress-indicator').classes()).toContain('normal-indicator')
   })
 
   it('should merge classNames from ConfigProvider', () => {
@@ -107,7 +107,7 @@ describe('progress.Semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-progress')
+    const root = wrapper.find('.sue-progress')
     // Both provider and component classNames should be merged
     expect(root.classes()).toContain('provider-root')
     expect(root.classes()).toContain('comp-root')
@@ -115,11 +115,11 @@ describe('progress.Semantic', () => {
     expect(root.attributes('style')).toContain('color: red')
     expect(root.attributes('style')).toContain('margin: 5px')
 
-    const indicator = wrapper.find('.yc-progress-indicator')
+    const indicator = wrapper.find('.sue-progress-indicator')
     expect(indicator.classes()).toContain('provider-indicator')
     expect(indicator.attributes('style')).toContain('color: blue')
 
-    const body = wrapper.find('.yc-progress-body')
+    const body = wrapper.find('.sue-progress-body')
     expect(body.classes()).toContain('comp-body')
     expect(body.attributes('style')).toContain('padding: 2px')
   })

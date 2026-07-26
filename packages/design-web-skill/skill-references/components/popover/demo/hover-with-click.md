@@ -34,7 +34,7 @@ function handleClickChange(value: boolean) {
 </script>
 
 <template>
-  <yc-popover
+  <sue-popover
     title="Hover title"
     trigger="hover"
     :open="hovered"
@@ -44,7 +44,7 @@ function handleClickChange(value: boolean) {
     <template #content>
       <div>This is hover content.</div>
     </template>
-    <yc-popover
+    <sue-popover
       title="Click title"
       trigger="click"
       :open="clicked"
@@ -56,8 +56,8 @@ function handleClickChange(value: boolean) {
           <a href="" @click.prevent="hide">Close</a>
         </div>
       </template>
-      <yc-button>Hover and click</yc-button>
-    </yc-popover>
-  </yc-popover>
+      <sue-button>Hover and click</sue-button>
+    </sue-popover>
+  </sue-popover>
 </template>
 ```

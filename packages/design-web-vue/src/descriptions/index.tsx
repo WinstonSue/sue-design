@@ -273,7 +273,7 @@ const Descriptions = defineComponent<
     }
   },
   {
-    name: 'YcDescriptions',
+    name: 'SueDescriptions',
     inheritAttrs: false,
   },
 )

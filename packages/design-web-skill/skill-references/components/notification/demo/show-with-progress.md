@@ -25,13 +25,13 @@ function openNotification(pauseOnHover: boolean) {
 
 <template>
   <ContextHolder />
-  <yc-space>
-    <yc-button type="primary" @click="openNotification(true)">
+  <sue-space>
+    <sue-button type="primary" @click="openNotification(true)">
       Pause on hover
-    </yc-button>
-    <yc-button type="primary" @click="openNotification(false)">
+    </sue-button>
+    <sue-button type="primary" @click="openNotification(false)">
       Don't pause on hover
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

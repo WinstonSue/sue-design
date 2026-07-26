@@ -64,55 +64,55 @@ const stylesCardMeta = {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-card
+  <sue-flex gap="middle">
+    <sue-card
       title="Object Card"
       :classes="classes"
       :styles="stylesCard"
       variant="borderless"
     >
       <template #extra>
-        <yc-button type="link">
+        <sue-button type="link">
           More
-        </yc-button>
+        </sue-button>
       </template>
       <template #actions>
         <HeartOutlined key="heart" style="color: #ff6b6b" />
         <ShareAltOutlined key="share" style="color: #4ecdc4" />
         <EditOutlined key="edit" style="color: #45b7d1" />
       </template>
-      <yc-card-meta title="Object Card Meta title" description="This is the description">
+      <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
         </template>
-      </yc-card-meta>
-    </yc-card>
-    <yc-card
+      </sue-card-meta>
+    </sue-card>
+    <sue-card
       title="Function Card"
       :classes="classes"
       :styles="stylesCardFn"
     >
       <template #extra>
-        <yc-button type="link" :styles="{ root: { color: '#A7AAE1' } }">
+        <sue-button type="link" :styles="{ root: { color: '#A7AAE1' } }">
           More
-        </yc-button>
+        </sue-button>
       </template>
       <template #actions>
         <HeartOutlined key="heart" style="color: #ff6b6b" />
         <ShareAltOutlined key="share" style="color: #4ecdc4" />
         <EditOutlined key="edit" style="color: #45b7d1" />
       </template>
-      <yc-card-meta
+      <sue-card-meta
         title="Function Card Meta title"
         description="This is the description"
         :styles="stylesCardMeta"
       >
         <template #avatar>
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
         </template>
-      </yc-card-meta>
-    </yc-card>
-  </yc-flex>
+      </sue-card-meta>
+    </sue-card>
+  </sue-flex>
 </template>
 
 <style scoped>

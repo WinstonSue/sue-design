@@ -74,7 +74,7 @@ describe('editable text copy', () => {
             },
           })
 
-          const copyBtn = wrapper.find('.yc-editable-text-copy')
+          const copyBtn = wrapper.find('.sue-editable-text-copy')
 
           if (iconClassNames[0] !== undefined) {
             expect(wrapper.find(iconClassNames[0]).exists()).toBe(true)
@@ -90,7 +90,7 @@ describe('editable text copy', () => {
 
           if (tooltipTexts[0] !== undefined) {
             await waitFor(() => {
-              expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe(
+              expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe(
                 tooltipTexts[0],
               )
             })
@@ -98,7 +98,7 @@ describe('editable text copy', () => {
 
           if (tooltipLength !== undefined) {
             await waitFor(() => {
-              expect(document.querySelectorAll('.yc-tooltip-container').length).toBe(
+              expect(document.querySelectorAll('.sue-tooltip-container').length).toBe(
                 tooltipLength,
               )
             })
@@ -118,7 +118,7 @@ describe('editable text copy', () => {
           if (tooltipTexts[1] !== undefined) {
             const expectedInner = tooltipTexts[1]
             await waitFor(() => {
-              const content = document.querySelector('.yc-tooltip-container')?.textContent
+              const content = document.querySelector('.sue-tooltip-container')?.textContent
               if (expectedInner === '') {
                 expect(content || '').toBe('')
               }
@@ -129,7 +129,7 @@ describe('editable text copy', () => {
           }
 
           if (iconTexts[1] !== undefined) {
-            expect(wrapper.findAll('.yc-editable-text-copy')[0]!.element.textContent).toBe(
+            expect(wrapper.findAll('.sue-editable-text-copy')[0]!.element.textContent).toBe(
               iconTexts[1],
             )
           }
@@ -267,7 +267,7 @@ describe('editable text copy', () => {
           )
         },
       })
-      await wrapper.find('.yc-editable-text-copy').trigger('click')
+      await wrapper.find('.sue-editable-text-copy').trigger('click')
       expect(onDivClick).not.toHaveBeenCalled()
     })
 
@@ -285,7 +285,7 @@ describe('editable text copy', () => {
           default: () => 'test copy',
         },
       })
-      await wrapper.find('.yc-editable-text-copy').trigger('click')
+      await wrapper.find('.sue-editable-text-copy').trigger('click')
     })
 
     it('copy to clipboard', async () => {
@@ -308,7 +308,7 @@ describe('editable text copy', () => {
         },
       })
       const wrapper = mount(Test)
-      const copyBtn = wrapper.find('.yc-editable-text-copy')
+      const copyBtn = wrapper.find('.sue-editable-text-copy')
       await copyBtn.trigger('click')
       expect(copyMock.mock.calls![0]![0]).toEqual(originText)
       await waitFakeTimer(100, 6)
@@ -331,7 +331,7 @@ describe('editable text copy', () => {
           default: () => 'test copy',
         },
       })
-      await wrapper.find('.yc-editable-text-copy').trigger('click')
+      await wrapper.find('.sue-editable-text-copy').trigger('click')
       expect(wrapper.find('.anticon-loading').exists()).toBeTruthy()
       await waitFakeTimer()
       expect(copyMock.mock.calls![0]![0]).toEqual('Request text')
@@ -380,7 +380,7 @@ describe('editable text copy', () => {
 
     await wrapper.setProps({ copyable: { text: 'Light' } })
 
-    await wrapper.find('.yc-editable-text-copy').trigger('click')
+    await wrapper.find('.sue-editable-text-copy').trigger('click')
     expect(copyMock.mock.calls![0]![0]).toBe('Light')
   })
 
@@ -389,10 +389,10 @@ describe('editable text copy', () => {
       props: { component: 'p' },
       slots: { default: () => 'test' },
     })
-    expect(wrapper.find('.yc-editable-text-copy').exists()).toBeFalsy()
+    expect(wrapper.find('.sue-editable-text-copy').exists()).toBeFalsy()
 
     await wrapper.setProps({ copyable: true })
-    expect(wrapper.find('.yc-editable-text-copy').exists()).toBeTruthy()
+    expect(wrapper.find('.sue-editable-text-copy').exists()).toBeTruthy()
   })
 
   it('tabIndex of copy button', () => {
@@ -403,7 +403,7 @@ describe('editable text copy', () => {
       },
       slots: { default: () => 'test' },
     })
-    expect(wrapper.find('.yc-editable-text-copy').attributes('tabindex')).toBe('-1')
+    expect(wrapper.find('.sue-editable-text-copy').attributes('tabindex')).toBe('-1')
   })
 
   it('locale text for button tooltip', async () => {
@@ -416,17 +416,17 @@ describe('editable text copy', () => {
       slots: { default: () => 'test' },
     })
 
-    await wrapper.find('.yc-editable-text-copy').trigger('mouseenter')
+    await wrapper.find('.sue-editable-text-copy').trigger('mouseenter')
 
     await waitFor(() => {
-      expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe('Copy')
+      expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe('Copy')
     })
 
-    await wrapper.find('.yc-editable-text-copy').trigger('click')
+    await wrapper.find('.sue-editable-text-copy').trigger('click')
     await waitFakeTimer(16, 5)
 
     await waitFor(() => {
-      expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe('Copied')
+      expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe('Copied')
     })
 
     wrapper.unmount()
@@ -445,7 +445,7 @@ describe('editable text copy', () => {
         default: () => [bamboo, little],
       },
     })
-    await wrapper.find('.yc-editable-text-copy').trigger('click')
+    await wrapper.find('.sue-editable-text-copy').trigger('click')
 
     // Check copy content
     expect(copyMock.mock.calls![0]![0]).toBe(`${bamboo}${little}`)

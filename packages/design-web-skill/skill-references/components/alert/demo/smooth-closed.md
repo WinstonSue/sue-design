@@ -18,7 +18,7 @@ function handleAfterClose() {
 </script>
 
 <template>
-  <yc-alert
+  <sue-alert
     v-if="visible"
     title="Alert Message Text"
     type="success"
@@ -26,6 +26,6 @@ function handleAfterClose() {
     :after-close="handleAfterClose"
   />
   <p>click the close button to see the effect</p>
-  <yc-switch v-model:checked="visible" :disabled="visible" />
+  <sue-switch v-model:checked="visible" :disabled="visible" />
 </template>
 ```

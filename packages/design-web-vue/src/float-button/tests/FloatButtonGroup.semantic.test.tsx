@@ -21,11 +21,11 @@ describe('floatButtonGroup.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-float-btn-group')
+    const rootEl = wrapper.find('.sue-float-btn-group')
     expect(rootEl.classes()).toContain('custom-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')
 
-    const listEl = wrapper.find('.yc-float-btn-group-list')
+    const listEl = wrapper.find('.sue-float-btn-group-list')
     expect(listEl.classes()).toContain('custom-list')
     expect(listEl.attributes('style')).toContain('padding: 5px')
   })
@@ -50,15 +50,15 @@ describe('floatButtonGroup.Semantic', () => {
     })
 
     // item classNames are passed via context to child FloatButton's root
-    const btn = wrapper.find('.yc-float-btn')
+    const btn = wrapper.find('.sue-float-btn')
     expect(btn.classes()).toContain('custom-item')
     expect(btn.attributes('style')).toContain('margin: 2px')
 
-    const icon = wrapper.find('.yc-float-btn-icon')
+    const icon = wrapper.find('.sue-float-btn-icon')
     expect(icon.classes()).toContain('custom-item-icon')
     expect(icon.attributes('style')).toContain('font-size: 20px')
 
-    const content = wrapper.find('.yc-float-btn-content')
+    const content = wrapper.find('.sue-float-btn-content')
     expect(content.classes()).toContain('custom-item-content')
     expect(content.attributes('style')).toContain('padding: 3px')
   })
@@ -75,8 +75,8 @@ describe('floatButtonGroup.Semantic', () => {
       },
     })
 
-    // rootClass is applied to the same element as yc-float-btn
-    const triggerEl = wrapper.find('.yc-float-btn-group-trigger')
+    // rootClass is applied to the same element as sue-float-btn
+    const triggerEl = wrapper.find('.sue-float-btn-group-trigger')
     expect(triggerEl.exists()).toBe(true)
     expect(triggerEl.classes()).toContain('custom-trigger')
   })
@@ -101,12 +101,12 @@ describe('floatButtonGroup.Semantic', () => {
       },
     })
 
-    const triggerEl = wrapper.find('.yc-float-btn-group-trigger')
-    const triggerIcon = triggerEl.find('.yc-float-btn-icon')
+    const triggerEl = wrapper.find('.sue-float-btn-group-trigger')
+    const triggerIcon = triggerEl.find('.sue-float-btn-icon')
     expect(triggerIcon.classes()).toContain('custom-trigger-icon')
     expect(triggerIcon.attributes('style')).toContain('font-size: 24px')
 
-    const triggerContent = triggerEl.find('.yc-float-btn-content')
+    const triggerContent = triggerEl.find('.sue-float-btn-content')
     expect(triggerContent.classes()).toContain('custom-trigger-content')
     expect(triggerContent.attributes('style')).toContain('color: blue')
   })
@@ -130,10 +130,10 @@ describe('floatButtonGroup.Semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-float-btn-group').classes()).toContain('circle-group')
+    expect(wrapper.find('.sue-float-btn-group').classes()).toContain('circle-group')
 
     await wrapper.setProps({ shape: 'square' })
-    expect(wrapper.find('.yc-float-btn-group').classes()).toContain('square-group')
+    expect(wrapper.find('.sue-float-btn-group').classes()).toContain('square-group')
   })
 
   it('should merge context and component classNames and styles', () => {
@@ -156,13 +156,13 @@ describe('floatButtonGroup.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-float-btn-group')
+    const rootEl = wrapper.find('.sue-float-btn-group')
     expect(rootEl.classes()).toContain('context-root')
     expect(rootEl.classes()).toContain('component-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')
     expect(rootEl.attributes('style')).toContain('padding: 5px')
 
-    const listEl = wrapper.find('.yc-float-btn-group-list')
+    const listEl = wrapper.find('.sue-float-btn-group-list')
     expect(listEl.classes()).toContain('context-list')
   })
 })

@@ -15,7 +15,7 @@ const valueRange = ref([20, 50])
 </script>
 
 <template>
-  <yc-slider v-model:value="value" :reverse="reverse" />
-  <yc-slider v-model:value="valueRange" range :reverse="reverse" />
-  Reversed: <yc-switch v-model:checked="reverse" size="small" />
+  <sue-slider v-model:value="value" :reverse="reverse" />
+  <sue-slider v-model:value="valueRange" range :reverse="reverse" />
+  Reversed: <sue-switch v-model:checked="reverse" size="small" />
 </template>

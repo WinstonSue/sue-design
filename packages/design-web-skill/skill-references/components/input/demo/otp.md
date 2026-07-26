@@ -18,49 +18,49 @@ function onInput(value: string) {
 </script>
 
 <template>
-  <yc-flex gap="middle" align="flex-start" vertical>
-    <yc-editable-text :level="5">
+  <sue-flex gap="middle" align="flex-start" vertical>
+    <sue-editable-text :level="5">
       With formatter (Upcase)
-    </yc-editable-text>
-    <yc-input-otp :formatter="(str: string) => str.toUpperCase()" @change="onChange" @input="onInput" />
+    </sue-editable-text>
+    <sue-input-otp :formatter="(str: string) => str.toUpperCase()" @change="onChange" @input="onInput" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With Disabled
-    </yc-editable-text>
-    <yc-input-otp disabled @change="onChange" @input="onInput" />
+    </sue-editable-text>
+    <sue-input-otp disabled @change="onChange" @input="onInput" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With Length (8)
-    </yc-editable-text>
-    <yc-input-otp :length="8" @change="onChange" @input="onInput" />
+    </sue-editable-text>
+    <sue-input-otp :length="8" @change="onChange" @input="onInput" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With variant
-    </yc-editable-text>
-    <yc-input-otp variant="filled" @change="onChange" @input="onInput" />
+    </sue-editable-text>
+    <sue-input-otp variant="filled" @change="onChange" @input="onInput" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With custom display character
-    </yc-editable-text>
-    <yc-input-otp mask="🔒" @change="onChange" @input="onInput" />
+    </sue-editable-text>
+    <sue-input-otp mask="🔒" @change="onChange" @input="onInput" />
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With custom ReactNode separator
-    </yc-editable-text>
-    <yc-input-otp @change="onChange" @input="onInput">
+    </sue-editable-text>
+    <sue-input-otp @change="onChange" @input="onInput">
       <template #separator>
         <span>/</span>
       </template>
-    </yc-input-otp>
+    </sue-input-otp>
 
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       With custom function separator
-    </yc-editable-text>
-    <yc-input-otp @change="onChange" @input="onInput">
+    </sue-editable-text>
+    <sue-input-otp @change="onChange" @input="onInput">
       <template #separator="{ index }">
         <span :style="{ color: index & 1 ? 'red' : 'blue' }">—</span>
       </template>
-    </yc-input-otp>
-  </yc-flex>
+    </sue-input-otp>
+  </sue-flex>
 </template>
 ```

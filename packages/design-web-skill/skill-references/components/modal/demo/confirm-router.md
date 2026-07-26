@@ -41,8 +41,8 @@ function showConfirm() {
 </script>
 
 <template>
-  <yc-button @click="showConfirm">
+  <sue-button @click="showConfirm">
     Confirm
-  </yc-button>
+  </sue-button>
 </template>
 ```

@@ -90,8 +90,8 @@ demo:
 
 ### 注意
 
-- `<yc-modal />` 默认关闭后状态不会自动清空，如果希望每次打开都是新内容，请设置 `destroyOnHidden`。
-- `<yc-modal />` 和 Form 一起配合使用时，设置 `destroyOnHidden` 也不会在 Modal 关闭时销毁表单字段数据，需要设置 `<yc-form :preserve="false" />`。
+- `<sue-modal />` 默认关闭后状态不会自动清空，如果希望每次打开都是新内容，请设置 `destroyOnHidden`。
+- `<sue-modal />` 和 Form 一起配合使用时，设置 `destroyOnHidden` 也不会在 Modal 关闭时销毁表单字段数据，需要设置 `<sue-form :preserve="false" />`。
 - `Modal.method()` RTL 模式仅支持 hooks 用法。
 
 ### Modal.open() {#modal-open}

@@ -18,7 +18,7 @@ describe('table filter', () => {
     vi.clearAllTimers()
     vi.useRealTimers()
     // Clean up portal dropdowns
-    document.querySelectorAll('.yc-dropdown').forEach(el => el.remove())
+    document.querySelectorAll('.sue-dropdown').forEach(el => el.remove())
   })
 
   it('should render filter icon when column has filters', () => {
@@ -38,7 +38,7 @@ describe('table filter', () => {
       props: { columns, dataSource: data, pagination: false },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-table-filter-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-filter-trigger').exists()).toBe(true)
     wrapper.unmount()
   })
 
@@ -101,7 +101,7 @@ describe('table filter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-filter-trigger.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-filter-trigger.active').exists()).toBe(true)
   })
 
   it('should not highlight filter icon when no filter active', () => {
@@ -119,7 +119,7 @@ describe('table filter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-filter-trigger.active').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-filter-trigger.active').exists()).toBe(false)
   })
 
   it('should support custom filterDropdown slot', () => {
@@ -138,7 +138,7 @@ describe('table filter', () => {
       },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-table-filter-trigger').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-filter-trigger').exists()).toBe(true)
     wrapper.unmount()
   })
 

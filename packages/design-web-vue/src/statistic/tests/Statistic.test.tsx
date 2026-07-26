@@ -14,37 +14,37 @@ describe('statistic', () => {
   // ============= Basic rendering =============
   it('should render correctly with default props', () => {
     const wrapper = mount(Statistic)
-    expect(wrapper.find('.yc-statistic').exists()).toBe(true)
-    expect(wrapper.find('.yc-statistic-content').exists()).toBe(true)
-    expect(wrapper.find('.yc-statistic-content-value').exists()).toBe(true)
+    expect(wrapper.find('.sue-statistic').exists()).toBe(true)
+    expect(wrapper.find('.sue-statistic-content').exists()).toBe(true)
+    expect(wrapper.find('.sue-statistic-content-value').exists()).toBe(true)
   })
 
   // ============= Number formatting =============
   describe('number formatting', () => {
     it('should format integer value with default group separator', () => {
       const wrapper = mount(Statistic, { props: { value: 1128 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('1,128')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('1,128')
     })
 
     it('should format decimal value', () => {
       const wrapper = mount(Statistic, { props: { value: 11.28 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('11')
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('.28')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('11')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('.28')
     })
 
     it('should apply precision to pad decimals', () => {
       const wrapper = mount(Statistic, { props: { value: 11.2, precision: 3 } })
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('.200')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('.200')
     })
 
     it('should apply precision to truncate decimals', () => {
       const wrapper = mount(Statistic, { props: { value: 11.289, precision: 2 } })
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('.28')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('.28')
     })
 
     it('should remove decimals with precision 0', () => {
       const wrapper = mount(Statistic, { props: { value: 11.28, precision: 0 } })
-      expect(wrapper.find('.yc-statistic-content-value-decimal').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content-value-decimal').exists()).toBe(false)
     })
 
     it('should handle negative precision like precision 0', () => {
@@ -55,63 +55,63 @@ describe('statistic', () => {
       ]
       cases.forEach(([precision, value, expected]) => {
         const wrapper = mount(Statistic, { props: { value, precision } })
-        expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe(expected)
-        expect(wrapper.find('.yc-statistic-content-value-decimal').exists()).toBe(false)
+        expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe(expected)
+        expect(wrapper.find('.sue-statistic-content-value-decimal').exists()).toBe(false)
       })
     })
 
     it('should treat "-" as non-number', () => {
       const wrapper = mount(Statistic, { props: { value: '-' } })
-      expect(wrapper.find('.yc-statistic-content-value').text()).toBe('-')
+      expect(wrapper.find('.sue-statistic-content-value').text()).toBe('-')
     })
 
     it('should show raw string for non-number value', () => {
       const wrapper = mount(Statistic, { props: { value: 'bamboo' } })
-      expect(wrapper.find('.yc-statistic-content-value').text()).toBe('bamboo')
+      expect(wrapper.find('.sue-statistic-content-value').text()).toBe('bamboo')
     })
 
     it('should use custom formatter', () => {
       const formatter = vi.fn(() => '93')
       const wrapper = mount(Statistic, { props: { value: 1128, formatter } })
       expect(formatter).toHaveBeenCalledWith(1128)
-      expect(wrapper.find('.yc-statistic-content-value').text()).toBe('93')
+      expect(wrapper.find('.sue-statistic-content-value').text()).toBe('93')
     })
 
     it('should use custom groupSeparator', () => {
       const wrapper = mount(Statistic, { props: { value: 1128, groupSeparator: '__' } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('1__128')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('1__128')
     })
 
     it('should use custom decimalSeparator', () => {
       const wrapper = mount(Statistic, { props: { value: 11.28, decimalSeparator: '--' } })
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('--28')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('--28')
     })
 
     it('should support negative number', () => {
       const wrapper = mount(Statistic, { props: { value: -112893.12345, precision: 2 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('-112,893')
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('.12')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('-112,893')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('.12')
     })
 
     it('should format large numbers with group separator', () => {
       const wrapper = mount(Statistic, { props: { value: 1234567890 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('1,234,567,890')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('1,234,567,890')
     })
 
     it('should disable group separator with empty string', () => {
       const wrapper = mount(Statistic, { props: { value: 1128, groupSeparator: '' } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('1128')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('1128')
     })
 
     it('should render value 0 by default', () => {
       const wrapper = mount(Statistic, { props: { value: 0 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('0')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('0')
     })
 
     it('should handle decimal-only value like .5', () => {
       const wrapper = mount(Statistic, { props: { value: 0.5 } })
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('0')
-      expect(wrapper.find('.yc-statistic-content-value-decimal').text()).toBe('.5')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('0')
+      expect(wrapper.find('.sue-statistic-content-value-decimal').text()).toBe('.5')
     })
   })
 
@@ -119,21 +119,21 @@ describe('statistic', () => {
   describe('title', () => {
     it('should render title from prop', () => {
       const wrapper = mount(Statistic, { props: { title: 'Active Users' } })
-      expect(wrapper.find('.yc-statistic-header').exists()).toBe(true)
-      expect(wrapper.find('.yc-statistic-title').text()).toBe('Active Users')
+      expect(wrapper.find('.sue-statistic-header').exists()).toBe(true)
+      expect(wrapper.find('.sue-statistic-title').text()).toBe('Active Users')
     })
 
     it('should render title from slot', () => {
       const wrapper = mount(Statistic, {
         slots: { title: () => 'Slot Title' },
       })
-      expect(wrapper.find('.yc-statistic-title').text()).toBe('Slot Title')
+      expect(wrapper.find('.sue-statistic-title').text()).toBe('Slot Title')
     })
 
     it('should not render header when no title', () => {
       const wrapper = mount(Statistic, { props: { value: 100 } })
-      expect(wrapper.find('.yc-statistic-header').exists()).toBe(false)
-      expect(wrapper.find('.yc-statistic-title').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-header').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-title').exists()).toBe(false)
     })
   })
 
@@ -141,19 +141,19 @@ describe('statistic', () => {
   describe('prefix', () => {
     it('should render prefix from prop', () => {
       const wrapper = mount(Statistic, { props: { prefix: '$' } })
-      expect(wrapper.find('.yc-statistic-content-prefix').text()).toBe('$')
+      expect(wrapper.find('.sue-statistic-content-prefix').text()).toBe('$')
     })
 
     it('should render prefix from slot', () => {
       const wrapper = mount(Statistic, {
         slots: { prefix: () => <span class="icon">P</span> },
       })
-      expect(wrapper.find('.yc-statistic-content-prefix .icon').exists()).toBe(true)
+      expect(wrapper.find('.sue-statistic-content-prefix .icon').exists()).toBe(true)
     })
 
     it('should not render prefix when absent', () => {
       const wrapper = mount(Statistic, { props: { value: 100 } })
-      expect(wrapper.find('.yc-statistic-content-prefix').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content-prefix').exists()).toBe(false)
     })
   })
 
@@ -161,19 +161,19 @@ describe('statistic', () => {
   describe('suffix', () => {
     it('should render suffix from prop', () => {
       const wrapper = mount(Statistic, { props: { suffix: '%' } })
-      expect(wrapper.find('.yc-statistic-content-suffix').text()).toBe('%')
+      expect(wrapper.find('.sue-statistic-content-suffix').text()).toBe('%')
     })
 
     it('should render suffix from slot', () => {
       const wrapper = mount(Statistic, {
         slots: { suffix: () => 'units' },
       })
-      expect(wrapper.find('.yc-statistic-content-suffix').text()).toBe('units')
+      expect(wrapper.find('.sue-statistic-content-suffix').text()).toBe('units')
     })
 
     it('should not render suffix when absent', () => {
       const wrapper = mount(Statistic, { props: { value: 100 } })
-      expect(wrapper.find('.yc-statistic-content-suffix').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content-suffix').exists()).toBe(false)
     })
   })
 
@@ -183,15 +183,15 @@ describe('statistic', () => {
       const wrapper = mount(Statistic, {
         props: { title: 'Active Users', value: 112112, loading: true },
       })
-      expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
     })
 
     it('should show content when not loading', () => {
       const wrapper = mount(Statistic, {
         props: { title: 'Active Users', value: 112112, loading: false },
       })
-      expect(wrapper.find('.yc-skeleton').exists()).toBe(false)
-      expect(wrapper.find('.yc-statistic-content').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content').exists()).toBe(true)
     })
 
     it('should toggle loading state dynamically', async () => {
@@ -199,12 +199,12 @@ describe('statistic', () => {
       const wrapper = mount(() => (
         <Statistic title="Users" value={100} loading={loading.value} />
       ))
-      expect(wrapper.find('.yc-skeleton').exists()).toBe(false)
-      expect(wrapper.find('.yc-statistic-content').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content').exists()).toBe(true)
 
       loading.value = true
       await nextTick()
-      expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
     })
   })
 
@@ -213,7 +213,7 @@ describe('statistic', () => {
     const valueRender = (node: any) => <div class="custom-value">{node}</div>
     const wrapper = mount(Statistic, { props: { value: 100, valueRender } })
     expect(wrapper.find('.custom-value').exists()).toBe(true)
-    expect(wrapper.find('.yc-statistic-content-value').exists()).toBe(true)
+    expect(wrapper.find('.sue-statistic-content-value').exists()).toBe(true)
   })
 
   // ============= valueStyle =============
@@ -221,13 +221,13 @@ describe('statistic', () => {
     const wrapper = mount(Statistic, {
       props: { value: 100, valueStyle: { color: 'rgb(255, 0, 0)' } },
     })
-    expect(wrapper.find('.yc-statistic-content').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-statistic-content').attributes('style')).toContain('color: rgb(255, 0, 0)')
   })
 
   // ============= rootClass =============
   it('should apply rootClass to root element', () => {
     const wrapper = mount(Statistic, { props: { rootClass: 'my-root' } })
-    expect(wrapper.find('.yc-statistic').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('my-root')
   })
 
   // ============= Events =============
@@ -235,14 +235,14 @@ describe('statistic', () => {
     it('should emit mouseenter', async () => {
       const onMouseenter = vi.fn()
       const wrapper = mount(Statistic, { props: { onMouseenter } })
-      await wrapper.find('.yc-statistic').trigger('mouseenter')
+      await wrapper.find('.sue-statistic').trigger('mouseenter')
       expect(onMouseenter).toHaveBeenCalled()
     })
 
     it('should emit mouseleave', async () => {
       const onMouseleave = vi.fn()
       const wrapper = mount(Statistic, { props: { onMouseleave } })
-      await wrapper.find('.yc-statistic').trigger('mouseleave')
+      await wrapper.find('.sue-statistic').trigger('mouseleave')
       expect(onMouseleave).toHaveBeenCalled()
     })
   })
@@ -251,27 +251,27 @@ describe('statistic', () => {
   describe('attrs passthrough', () => {
     it('should pass data-* attributes', () => {
       const wrapper = mount(() => <Statistic data-testid="stat" value={100} />)
-      expect(wrapper.find('.yc-statistic').attributes('data-testid')).toBe('stat')
+      expect(wrapper.find('.sue-statistic').attributes('data-testid')).toBe('stat')
     })
 
     it('should pass aria-* attributes', () => {
       const wrapper = mount(() => <Statistic aria-label="statistic" value={100} />)
-      expect(wrapper.find('.yc-statistic').attributes('aria-label')).toBe('statistic')
+      expect(wrapper.find('.sue-statistic').attributes('aria-label')).toBe('statistic')
     })
 
     it('should pass role attribute', () => {
       const wrapper = mount(() => <Statistic role="status" value={100} />)
-      expect(wrapper.find('.yc-statistic').attributes('role')).toBe('status')
+      expect(wrapper.find('.sue-statistic').attributes('role')).toBe('status')
     })
 
     it('should pass style to root element', () => {
       const wrapper = mount(() => <Statistic style={{ color: 'red' }} value={100} />)
-      expect(wrapper.find('.yc-statistic').attributes('style')).toContain('color: red')
+      expect(wrapper.find('.sue-statistic').attributes('style')).toContain('color: red')
     })
 
     it('should pass class to root element', () => {
       const wrapper = mount(() => <Statistic class="extra-cls" value={100} />)
-      expect(wrapper.find('.yc-statistic').classes()).toContain('extra-cls')
+      expect(wrapper.find('.sue-statistic').classes()).toContain('extra-cls')
     })
   })
 
@@ -297,13 +297,13 @@ describe('statistic', () => {
           },
         },
       })
-      expect(wrapper.find('.yc-statistic').classes()).toContain('c-root')
-      expect(wrapper.find('.yc-statistic-header').classes()).toContain('c-header')
-      expect(wrapper.find('.yc-statistic-title').classes()).toContain('c-title')
-      expect(wrapper.find('.yc-statistic-content').classes()).toContain('c-content')
-      expect(wrapper.find('.yc-statistic-content-prefix').classes()).toContain('c-prefix')
-      expect(wrapper.find('.yc-statistic-content-suffix').classes()).toContain('c-suffix')
-      expect(wrapper.find('.yc-statistic').attributes('style')).toContain('color: rgb(255, 0, 0)')
+      expect(wrapper.find('.sue-statistic').classes()).toContain('c-root')
+      expect(wrapper.find('.sue-statistic-header').classes()).toContain('c-header')
+      expect(wrapper.find('.sue-statistic-title').classes()).toContain('c-title')
+      expect(wrapper.find('.sue-statistic-content').classes()).toContain('c-content')
+      expect(wrapper.find('.sue-statistic-content-prefix').classes()).toContain('c-prefix')
+      expect(wrapper.find('.sue-statistic-content-suffix').classes()).toContain('c-suffix')
+      expect(wrapper.find('.sue-statistic').attributes('style')).toContain('color: rgb(255, 0, 0)')
     })
   })
 
@@ -315,7 +315,7 @@ describe('statistic', () => {
           <Statistic value={100} />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-statistic-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-statistic-rtl').exists()).toBe(true)
     })
 
     it('should apply custom prefixCls', () => {
@@ -338,8 +338,8 @@ describe('statistic', () => {
           <Statistic value={100} />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-statistic').classes()).toContain('cp-root')
-      expect(wrapper.find('.yc-statistic').attributes('style')).toContain('font-size: 20px')
+      expect(wrapper.find('.sue-statistic').classes()).toContain('cp-root')
+      expect(wrapper.find('.sue-statistic').attributes('style')).toContain('font-size: 20px')
     })
   })
 
@@ -348,31 +348,31 @@ describe('statistic', () => {
     it('should update when value changes', async () => {
       const value = ref(100)
       const wrapper = mount(() => <Statistic value={value.value} />)
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('100')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('100')
 
       value.value = 200
       await nextTick()
-      expect(wrapper.find('.yc-statistic-content-value-int').text()).toBe('200')
+      expect(wrapper.find('.sue-statistic-content-value-int').text()).toBe('200')
     })
 
     it('should update when title changes', async () => {
       const title = ref('Old Title')
       const wrapper = mount(() => <Statistic title={title.value} value={100} />)
-      expect(wrapper.find('.yc-statistic-title').text()).toBe('Old Title')
+      expect(wrapper.find('.sue-statistic-title').text()).toBe('Old Title')
 
       title.value = 'New Title'
       await nextTick()
-      expect(wrapper.find('.yc-statistic-title').text()).toBe('New Title')
+      expect(wrapper.find('.sue-statistic-title').text()).toBe('New Title')
     })
 
     it('should show/hide prefix dynamically', async () => {
       const prefix = ref<string | undefined>('$')
       const wrapper = mount(() => <Statistic prefix={prefix.value} value={100} />)
-      expect(wrapper.find('.yc-statistic-content-prefix').exists()).toBe(true)
+      expect(wrapper.find('.sue-statistic-content-prefix').exists()).toBe(true)
 
       prefix.value = undefined
       await nextTick()
-      expect(wrapper.find('.yc-statistic-content-prefix').exists()).toBe(false)
+      expect(wrapper.find('.sue-statistic-content-prefix').exists()).toBe(false)
     })
   })
 
@@ -417,7 +417,7 @@ describe('statistic', () => {
       await nextTick()
       await flushPromises()
 
-      const text = wrapper.find('.yc-statistic-content-value').text()
+      const text = wrapper.find('.sue-statistic-content-value').text()
       expect(text).toBe('00:00:10')
     })
 
@@ -453,7 +453,7 @@ describe('statistic', () => {
       await nextTick()
       await flushPromises()
 
-      const text = wrapper.find('.yc-statistic-content-value').text()
+      const text = wrapper.find('.sue-statistic-content-value').text()
       expect(text).toBe('00:30:00')
     })
 
@@ -483,7 +483,7 @@ describe('statistic', () => {
       await nextTick()
       await flushPromises()
 
-      const text = wrapper.find('.yc-statistic-content-value').text()
+      const text = wrapper.find('.sue-statistic-content-value').text()
       expect(text).toContain('天')
       expect(text).toMatch(/2天/)
     })
@@ -507,8 +507,8 @@ describe('statistic', () => {
       })
       await nextTick()
 
-      expect(wrapper.find('.yc-statistic-title').text()).toBe('Timer Title')
-      expect(wrapper.find('.yc-statistic-content-suffix').text()).toBe('left')
+      expect(wrapper.find('.sue-statistic-title').text()).toBe('Timer Title')
+      expect(wrapper.find('.sue-statistic-content-suffix').text()).toBe('left')
     })
   })
 

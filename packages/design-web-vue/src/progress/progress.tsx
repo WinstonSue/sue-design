@@ -347,7 +347,7 @@ const Progress = defineComponent<
     }
   },
   {
-    name: 'YcProgress',
+    name: 'SueProgress',
     inheritAttrs: false,
   },
 )

@@ -33,6 +33,6 @@ const items = [
 </script>
 
 <template>
-  <yc-collapse :items="items" :bordered="false" :default-active-key="['1']" />
+  <sue-collapse :items="items" :bordered="false" :default-active-key="['1']" />
 </template>
 ```

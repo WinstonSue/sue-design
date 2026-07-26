@@ -24,18 +24,18 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-space :classes="classes">
+      <sue-space :classes="classes">
         <template #separator>
-          <yc-divider vertical />
+          <sue-divider vertical />
         </template>
-        <yc-button type="primary">
+        <sue-button type="primary">
           Primary
-        </yc-button>
-        <yc-button>Default</yc-button>
-        <yc-button type="dashed">
+        </sue-button>
+        <sue-button>Default</sue-button>
+        <sue-button type="dashed">
           Dashed
-        </yc-button>
-      </yc-space>
+        </sue-button>
+      </sue-space>
     </template>
   </SemanticPreview>
 </template>

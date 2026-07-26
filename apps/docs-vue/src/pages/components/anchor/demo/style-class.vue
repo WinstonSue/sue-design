@@ -48,14 +48,14 @@ const items: NonNullable<AnchorProps['items']> = [
 </script>
 
 <template>
-  <yc-row>
-    <yc-col :span="16">
+  <sue-row>
+    <sue-col :span="16">
       <div id="part-1" style="height: 100vh; background: rgba(255, 0, 0, 0.08)" />
       <div id="part-2" style="height: 100vh; background: rgba(0, 255, 0, 0.08)" />
       <div id="part-3" style="height: 100vh; background: rgba(0, 0, 255, 0.08)" />
-    </yc-col>
-    <yc-col :span="8">
-      <yc-anchor replace :items="items" :styles="stylesFn" :classes="classesObject" />
-    </yc-col>
-  </yc-row>
+    </sue-col>
+    <sue-col :span="8">
+      <sue-anchor replace :items="items" :styles="stylesFn" :classes="classesObject" />
+    </sue-col>
+  </sue-row>
 </template>

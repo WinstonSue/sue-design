@@ -11,7 +11,7 @@ const getCurrentAnchor = () => '#anchor-demo-static'
 </script>
 
 <template>
-  <yc-anchor
+  <sue-anchor
     :affix="false"
     :get-current-anchor="getCurrentAnchor"
     :items="[

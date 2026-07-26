@@ -31,21 +31,21 @@ const label = computed(() => `${checked.value ? 'Checked' : 'Unchecked'}-${disab
 
 <template>
   <p style="margin-bottom: 20px">
-    <yc-checkbox
+    <sue-checkbox
       :checked="checked"
       :disabled="disabled"
       @change="onChange"
     >
       {{ label }}
-    </yc-checkbox>
+    </sue-checkbox>
   </p>
   <p>
-    <yc-button type="primary" size="small" @click="toggleChecked">
+    <sue-button type="primary" size="small" @click="toggleChecked">
       {{ !checked ? 'Check' : 'Uncheck' }}
-    </yc-button>
-    <yc-button style="margin: 0 10px" type="primary" size="small" @click="toggleDisable">
+    </sue-button>
+    <sue-button style="margin: 0 10px" type="primary" size="small" @click="toggleDisable">
       {{ !disabled ? 'Disable' : 'Enable' }}
-    </yc-button>
+    </sue-button>
   </p>
 </template>
 ```

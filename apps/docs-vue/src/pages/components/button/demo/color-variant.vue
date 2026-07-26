@@ -13,130 +13,130 @@ const { xl } = useResponsive()
 </script>
 
 <template>
-  <yc-config-provider :component-size="xl ? 'medium' : 'small'">
-    <yc-flex vertical gap="small">
-      <yc-flex gap="small" wrap>
-        <yc-button color="default" variant="solid">
+  <sue-config-provider :component-size="xl ? 'medium' : 'small'">
+    <sue-flex vertical gap="small">
+      <sue-flex gap="small" wrap>
+        <sue-button color="default" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="default" variant="outlined">
+        </sue-button>
+        <sue-button color="default" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="default" variant="dashed">
+        </sue-button>
+        <sue-button color="default" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="default" variant="filled">
+        </sue-button>
+        <sue-button color="default" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="default" variant="text">
+        </sue-button>
+        <sue-button color="default" variant="text">
           Text
-        </yc-button>
-        <yc-button color="default" variant="link">
+        </sue-button>
+        <sue-button color="default" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-      <yc-flex gap="small" wrap>
-        <yc-button color="primary" variant="solid">
+        </sue-button>
+      </sue-flex>
+      <sue-flex gap="small" wrap>
+        <sue-button color="primary" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="primary" variant="outlined">
+        </sue-button>
+        <sue-button color="primary" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="primary" variant="dashed">
+        </sue-button>
+        <sue-button color="primary" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="primary" variant="filled">
+        </sue-button>
+        <sue-button color="primary" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="primary" variant="text">
+        </sue-button>
+        <sue-button color="primary" variant="text">
           Text
-        </yc-button>
-        <yc-button color="primary" variant="link">
+        </sue-button>
+        <sue-button color="primary" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-      <yc-flex gap="small" wrap>
-        <yc-button color="danger" variant="solid">
+        </sue-button>
+      </sue-flex>
+      <sue-flex gap="small" wrap>
+        <sue-button color="danger" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="danger" variant="outlined">
+        </sue-button>
+        <sue-button color="danger" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="danger" variant="dashed">
+        </sue-button>
+        <sue-button color="danger" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="danger" variant="filled">
+        </sue-button>
+        <sue-button color="danger" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="danger" variant="text">
+        </sue-button>
+        <sue-button color="danger" variant="text">
           Text
-        </yc-button>
-        <yc-button color="danger" variant="link">
+        </sue-button>
+        <sue-button color="danger" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-      <yc-flex gap="small" wrap>
-        <yc-button color="magenta" variant="solid">
+        </sue-button>
+      </sue-flex>
+      <sue-flex gap="small" wrap>
+        <sue-button color="magenta" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="magenta" variant="outlined">
+        </sue-button>
+        <sue-button color="magenta" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="magenta" variant="dashed">
+        </sue-button>
+        <sue-button color="magenta" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="magenta" variant="filled">
+        </sue-button>
+        <sue-button color="magenta" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="magenta" variant="text">
+        </sue-button>
+        <sue-button color="magenta" variant="text">
           Text
-        </yc-button>
-        <yc-button color="magenta" variant="link">
+        </sue-button>
+        <sue-button color="magenta" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-      <yc-flex gap="small" wrap>
-        <yc-button color="purple" variant="solid">
+        </sue-button>
+      </sue-flex>
+      <sue-flex gap="small" wrap>
+        <sue-button color="purple" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="purple" variant="outlined">
+        </sue-button>
+        <sue-button color="purple" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="purple" variant="dashed">
+        </sue-button>
+        <sue-button color="purple" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="purple" variant="filled">
+        </sue-button>
+        <sue-button color="purple" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="purple" variant="text">
+        </sue-button>
+        <sue-button color="purple" variant="text">
           Text
-        </yc-button>
-        <yc-button color="purple" variant="link">
+        </sue-button>
+        <sue-button color="purple" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-      <yc-flex gap="small" wrap>
-        <yc-button color="cyan" variant="solid">
+        </sue-button>
+      </sue-flex>
+      <sue-flex gap="small" wrap>
+        <sue-button color="cyan" variant="solid">
           Solid
-        </yc-button>
-        <yc-button color="cyan" variant="outlined">
+        </sue-button>
+        <sue-button color="cyan" variant="outlined">
           Outlined
-        </yc-button>
-        <yc-button color="cyan" variant="dashed">
+        </sue-button>
+        <sue-button color="cyan" variant="dashed">
           Dashed
-        </yc-button>
-        <yc-button color="cyan" variant="filled">
+        </sue-button>
+        <sue-button color="cyan" variant="filled">
           Filled
-        </yc-button>
-        <yc-button color="cyan" variant="text">
+        </sue-button>
+        <sue-button color="cyan" variant="text">
           Text
-        </yc-button>
-        <yc-button color="cyan" variant="link">
+        </sue-button>
+        <sue-button color="cyan" variant="link">
           Link
-        </yc-button>
-      </yc-flex>
-    </yc-flex>
-  </yc-config-provider>
+        </sue-button>
+      </sue-flex>
+    </sue-flex>
+  </sue-config-provider>
 </template>
 
 <style scoped>

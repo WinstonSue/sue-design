@@ -10,7 +10,7 @@ demo:
 ---
 ## When To Use {#when-to-use}
 
-- Provide reset styles based on `.yc-app` element.
+- Provide reset styles based on `.sue-app` element.
 - You could use static methods of `message/notification/Modal` form `useApp` without writing `contextHolder` manually.
 
 ## Examples {#examples}
@@ -23,11 +23,11 @@ demo:
 ```html
 <!-- myPage.vue -->
 <template>
-  <yc-space>
-    <yc-button type="primary" @click="showMessage">Open message</yc-button>
-    <yc-button type="primary" @click="showModal">Open modal</yc-button>
-    <yc-button type="primary" @click="showNotification">Open notification</yc-button>
-  </yc-space>
+  <sue-space>
+    <sue-button type="primary" @click="showMessage">Open message</sue-button>
+    <sue-button type="primary" @click="showModal">Open modal</sue-button>
+    <sue-button type="primary" @click="showNotification">Open notification</sue-button>
+  </sue-space>
 </template>
 
 <script setup lang="ts">
@@ -76,14 +76,14 @@ demo:
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button type="primary" @click="showMessage">
+  <sue-space wrap>
+    <sue-button type="primary" @click="showMessage">
       Message for only one
-    </yc-button>
-    <yc-button type="primary" @click="showNotification">
+    </sue-button>
+    <sue-button type="primary" @click="showNotification">
       Notification for bottomLeft
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 
 ```
@@ -99,12 +99,12 @@ Note: App.useApp must be available under App.
 #### Embedded usage scenarios (if not necessary, try not to do nesting)
 
 ```html
-<yc-app>
-  <yc-space>
+<sue-app>
+  <sue-space>
     ...
-    <yc-app>...</yc-app>
-  </yc-space>
-</yc-app>
+    <sue-app>...</sue-app>
+  </sue-space>
+</sue-app>
 ```
 
 #### Sequence with ConfigProvider
@@ -112,9 +112,9 @@ Note: App.useApp must be available under App.
 The App component can only use the token in the `ConfigProvider`, if you need to use the Token, the ConfigProvider and the App component must appear in pairs.
 
 ```html
-<yc-config-provider theme="{{ ... }}">
-  <yc-app>...</yc-app>
-</yc-config-provider>
+<sue-config-provider theme="{{ ... }}">
+  <sue-app>...</sue-app>
+</sue-config-provider>
 ```
 
 ## API
@@ -136,6 +136,6 @@ Common props ref：[Common props](/docs/vue/common-props)
 
 ## FAQ
 
-### CSS Var doesn't work inside `<yc-app :component="false">` {#faq-css-var-component-false}
+### CSS Var doesn't work inside `<sue-app :component="false">` {#faq-css-var-component-false}
 
 Make sure the App `component` is a valid html tag, so when you're turning on CSS variables, there's a container to hold the CSS class name. If not set, it defaults to the `div` tag. If set to `false`, no additional DOM nodes will be created, and no default styles will be provided.

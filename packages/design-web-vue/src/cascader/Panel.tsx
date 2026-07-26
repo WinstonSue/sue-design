@@ -148,7 +148,7 @@ const CascaderPanel = defineComponent<
     }
   },
   {
-    name: 'YcCascaderPanel',
+    name: 'SueCascaderPanel',
     inheritAttrs: false,
   },
 )

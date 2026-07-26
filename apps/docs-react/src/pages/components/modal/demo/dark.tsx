@@ -1,24 +1,7 @@
 import React, { useState } from 'react';
 import { ClockCircleOutlined, DownOutlined } from '@ant-design/icons';
-import {
-  Anchor,
-  Badge,
-  Button,
-  Calendar,
-  Card,
-  Collapse,
-  DatePicker,
-  Dropdown,
-  Modal,
-  Slider,
-  Switch,
-  Table,
-  Tabs,
-  Timeline,
-  Transfer,
-  Tree,
-  Typography,
-} from '@sue/design-web-react';
+import { Anchor, Badge, Button, Calendar, Card, Collapse, DatePicker, Dropdown, Modal, Slider, Switch, Table, Tabs, Timeline, Transfer, Tree } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { TableProps, TransferProps } from '@sue/design-web-react';
 import type { TransferKey } from '@sue/design-web-react/transfer/interface';
 import dayjs from 'dayjs';

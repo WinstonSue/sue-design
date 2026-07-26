@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import type Icon from '@ant-design/icons';
 import { LikeOutlined, MessageOutlined, StarOutlined } from '@ant-design/icons';
-import { Avatar, List, Skeleton, Switch } from '@sue/design-web-react';
+import { Avatar, Skeleton, Switch } from '@sue/design-web-react';
+import List from '@/components/docs-list';
 
 interface IconTextProps {
   icon: typeof Icon;

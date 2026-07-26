@@ -13,59 +13,59 @@ async function flushTour() {
 }
 
 function queryTour() {
-  return document.querySelector<HTMLElement>('.yc-tour')
+  return document.querySelector<HTMLElement>('.sue-tour')
 }
 
 function queryPanel() {
-  return document.querySelector<HTMLElement>('.yc-tour-panel')
+  return document.querySelector<HTMLElement>('.sue-tour-panel')
 }
 
 function queryTitle() {
-  return document.querySelector<HTMLElement>('.yc-tour-title')
+  return document.querySelector<HTMLElement>('.sue-tour-title')
 }
 
 function queryDescription() {
-  return document.querySelector<HTMLElement>('.yc-tour-description')
+  return document.querySelector<HTMLElement>('.sue-tour-description')
 }
 
 function queryCover() {
-  return document.querySelector<HTMLElement>('.yc-tour-cover')
+  return document.querySelector<HTMLElement>('.sue-tour-cover')
 }
 
 function queryHeader() {
-  return document.querySelector<HTMLElement>('.yc-tour-header')
+  return document.querySelector<HTMLElement>('.sue-tour-header')
 }
 
 function queryClose() {
-  return document.querySelector<HTMLElement>('.yc-tour-close')
+  return document.querySelector<HTMLElement>('.sue-tour-close')
 }
 
 function queryIndicators() {
-  return document.querySelector<HTMLElement>('.yc-tour-indicators')
+  return document.querySelector<HTMLElement>('.sue-tour-indicators')
 }
 
 function queryAllIndicators() {
-  return document.querySelectorAll<HTMLElement>('.yc-tour-indicator')
+  return document.querySelectorAll<HTMLElement>('.sue-tour-indicator')
 }
 
 function queryPrevBtn() {
-  return document.querySelector<HTMLElement>('.yc-tour-prev-btn')
+  return document.querySelector<HTMLElement>('.sue-tour-prev-btn')
 }
 
 function queryNextBtn() {
-  return document.querySelector<HTMLElement>('.yc-tour-next-btn')
+  return document.querySelector<HTMLElement>('.sue-tour-next-btn')
 }
 
 function querySection() {
-  return document.querySelector<HTMLElement>('.yc-tour-section')
+  return document.querySelector<HTMLElement>('.sue-tour-section')
 }
 
 function queryFooter() {
-  return document.querySelector<HTMLElement>('.yc-tour-footer')
+  return document.querySelector<HTMLElement>('.sue-tour-footer')
 }
 
 function queryActions() {
-  return document.querySelector<HTMLElement>('.yc-tour-actions')
+  return document.querySelector<HTMLElement>('.sue-tour-actions')
 }
 
 describe('tour', () => {
@@ -149,7 +149,7 @@ describe('tour', () => {
 
     const panel = queryPanel()
     expect(panel).toBeTruthy()
-    expect(panel?.closest('.yc-tour-primary')).toBeTruthy()
+    expect(panel?.closest('.sue-tour-primary')).toBeTruthy()
   })
 
   it('should not apply primary class for default type', async () => {
@@ -165,7 +165,7 @@ describe('tour', () => {
 
     const panel = queryPanel()
     expect(panel).toBeTruthy()
-    expect(panel?.closest('.yc-tour-primary')).toBeFalsy()
+    expect(panel?.closest('.sue-tour-primary')).toBeFalsy()
   })
 
   it('should support step-level type override', async () => {
@@ -183,14 +183,14 @@ describe('tour', () => {
     await flushTour()
 
     // First step: default type (no primary class)
-    expect(queryPanel()?.closest('.yc-tour-primary')).toBeFalsy()
+    expect(queryPanel()?.closest('.sue-tour-primary')).toBeFalsy()
 
     // Navigate to second step
     queryNextBtn()?.click()
     await flushTour()
 
     // Second step: primary type override
-    expect(queryPanel()?.closest('.yc-tour-primary')).toBeTruthy()
+    expect(queryPanel()?.closest('.sue-tour-primary')).toBeTruthy()
   })
 
   // =================== Navigation ===================
@@ -449,16 +449,16 @@ describe('tour', () => {
     await flushTour()
 
     const indicators = queryAllIndicators()
-    expect(indicators[0]?.classList.contains('yc-tour-indicator-active')).toBe(true)
-    expect(indicators[1]?.classList.contains('yc-tour-indicator-active')).toBe(false)
+    expect(indicators[0]?.classList.contains('sue-tour-indicator-active')).toBe(true)
+    expect(indicators[1]?.classList.contains('sue-tour-indicator-active')).toBe(false)
 
     // Navigate
     queryNextBtn()?.click()
     await flushTour()
 
     const updatedIndicators = queryAllIndicators()
-    expect(updatedIndicators[0]?.classList.contains('yc-tour-indicator-active')).toBe(false)
-    expect(updatedIndicators[1]?.classList.contains('yc-tour-indicator-active')).toBe(true)
+    expect(updatedIndicators[0]?.classList.contains('sue-tour-indicator-active')).toBe(false)
+    expect(updatedIndicators[1]?.classList.contains('sue-tour-indicator-active')).toBe(true)
   })
 
   it('should not show indicators for single step', async () => {
@@ -829,7 +829,7 @@ describe('tour', () => {
     await flushTour()
 
     expect(queryClose()).toBeTruthy()
-    expect(document.querySelector('.yc-tour-close-icon')).toBeTruthy()
+    expect(document.querySelector('.sue-tour-close-icon')).toBeTruthy()
   })
 
   it('should render close button by default (VcTour default)', async () => {
@@ -941,7 +941,7 @@ describe('tour', () => {
     await flushTour()
 
     expect(queryTitle()?.textContent).toBe('Step 2')
-    expect(queryPanel()?.closest('.yc-tour-primary')).toBeTruthy()
+    expect(queryPanel()?.closest('.sue-tour-primary')).toBeTruthy()
   })
 
   // =================== First step / Last step button logic ===================
@@ -1004,7 +1004,7 @@ describe('tour', () => {
     await flushTour()
 
     const nextBtn = queryNextBtn()
-    expect(nextBtn?.classList.contains('yc-btn-primary')).toBe(true)
+    expect(nextBtn?.classList.contains('sue-btn-primary')).toBe(true)
   })
 
   it('should use default button for Next in primary type tour', async () => {
@@ -1019,7 +1019,7 @@ describe('tour', () => {
     await flushTour()
 
     const nextBtn = queryNextBtn()
-    expect(nextBtn?.classList.contains('yc-btn-default')).toBe(true)
+    expect(nextBtn?.classList.contains('sue-btn-default')).toBe(true)
   })
 
   it('should use ghost style for Previous button in primary type', async () => {
@@ -1037,7 +1037,7 @@ describe('tour', () => {
     await flushTour()
 
     const prevBtn = queryPrevBtn()
-    expect(prevBtn?.classList.contains('yc-btn-background-ghost')).toBe(true)
+    expect(prevBtn?.classList.contains('sue-btn-background-ghost')).toBe(true)
   })
 
   // =================== RTL ===================
@@ -1054,7 +1054,7 @@ describe('tour', () => {
     await flushTour()
 
     const tourRoot = queryTour()
-    expect(tourRoot?.classList.contains('yc-tour-rtl')).toBe(true)
+    expect(tourRoot?.classList.contains('sue-tour-rtl')).toBe(true)
   })
 
   // =================== rootClass ===================

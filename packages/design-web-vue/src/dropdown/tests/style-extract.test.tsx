@@ -31,7 +31,7 @@ describe('dropdown style extract', () => {
   it('preserves link color inside menu item label when item has extra content', async () => {
     const styleText = await extractDropdownStyle()
 
-    expect(styleText).toContain('>.yc-dropdown-menu-item-label>a')
+    expect(styleText).toContain('>.sue-dropdown-menu-item-label>a')
     expect(styleText).toContain('color:inherit;')
   })
 })

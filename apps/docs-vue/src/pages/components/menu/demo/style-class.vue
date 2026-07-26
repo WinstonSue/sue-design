@@ -53,10 +53,10 @@ const stylesFn: MenuProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-menu :classes="classes" :items="items" :styles="styles" />
-    <yc-menu mode="inline" :classes="classes" :items="items" :styles="stylesFn" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-menu :classes="classes" :items="items" :styles="styles" />
+    <sue-menu mode="inline" :classes="classes" :items="items" :styles="stylesFn" />
+  </sue-flex>
 </template>
 
 <style module>

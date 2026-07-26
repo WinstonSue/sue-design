@@ -34,7 +34,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :pagination="{ pageSize: 50 }"

@@ -172,7 +172,7 @@ Menu will render fully item in flex layout and then collapse it. You need tell f
 ```html
 <div style="display: flex;">
   <div style="flex: none;">Some Content</div>
-  <yc-menu style="min-width: 0; flex: auto;" />
+  <sue-menu style="min-width: 0; flex: auto;" />
 </div>
 ```
 

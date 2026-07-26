@@ -20,41 +20,41 @@ const options = [
 </script>
 
 <template>
-  <yc-flex vertical :gap="20">
-    <yc-flex :gap="5">
+  <sue-flex vertical :gap="20">
+    <sue-flex :gap="5">
       <p>ShowCollapsibleIcon:</p>
-      <yc-radio-group v-model:value="showIconMode" :options="options" />
-    </yc-flex>
-    <yc-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
-      <yc-splitter-panel
+      <sue-radio-group v-model:value="showIconMode" :options="options" />
+    </sue-flex>
+    <sue-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
+      <sue-splitter-panel
         :collapsible="{ start: true, end: true, showCollapsibleIcon: showIconMode }"
         min="20%"
       >
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel
         :collapsible="{ start: true, end: true, showCollapsibleIcon: showIconMode }"
       >
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel
         :collapsible="{ start: true, end: true, showCollapsibleIcon: showIconMode }"
       >
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Third
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-  </yc-flex>
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+  </sue-flex>
 </template>
 ```

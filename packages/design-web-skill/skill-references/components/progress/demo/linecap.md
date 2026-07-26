@@ -8,12 +8,12 @@ By setting `strokeLinecap="butt"`, you can change the linecaps from `round` to `
 
 ```vue
 <template>
-  <yc-flex vertical gap="small">
-    <yc-progress stroke-linecap="butt" :percent="75" />
-    <yc-flex wrap gap="small">
-      <yc-progress stroke-linecap="butt" type="circle" :percent="75" />
-      <yc-progress stroke-linecap="butt" type="dashboard" :percent="75" />
-    </yc-flex>
-  </yc-flex>
+  <sue-flex vertical gap="small">
+    <sue-progress stroke-linecap="butt" :percent="75" />
+    <sue-flex wrap gap="small">
+      <sue-progress stroke-linecap="butt" type="circle" :percent="75" />
+      <sue-progress stroke-linecap="butt" type="dashboard" :percent="75" />
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

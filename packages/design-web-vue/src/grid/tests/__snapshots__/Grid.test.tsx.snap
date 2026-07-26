@@ -2,7 +2,7 @@
 
 exports[`grid > col > should match snapshot 1`] = `
 <div
-  class="yc-col yc-col-12 yc-col-order-3 yc-col-offset-6 yc-col-push-2 yc-col-pull-1 css-var-root"
+  class="sue-col sue-col-12 sue-col-order-3 sue-col-offset-6 sue-col-push-2 sue-col-pull-1 css-var-root"
   style="flex: 1 1 auto;"
 >
   
@@ -13,12 +13,12 @@ exports[`grid > col > should match snapshot 1`] = `
 
 exports[`grid > row + Col integration > should match integration snapshot 1`] = `
 <div
-  class="yc-row yc-row-space-between yc-row-top css-var-root"
+  class="sue-row sue-row-space-between sue-row-top css-var-root"
   style="margin-left: -8px; margin-right: -8px; row-gap: 24px;"
 >
   
   <div
-    class="yc-col yc-col-xs-24 yc-col-sm-12 yc-col-md-8 css-var-root"
+    class="sue-col sue-col-xs-24 sue-col-sm-12 sue-col-md-8 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     
@@ -26,7 +26,7 @@ exports[`grid > row + Col integration > should match integration snapshot 1`] = 
     
   </div>
   <div
-    class="yc-col yc-col-offset-8 yc-col-xs-24 yc-col-sm-12 yc-col-md-8 css-var-root"
+    class="sue-col sue-col-offset-8 sue-col-xs-24 sue-col-sm-12 sue-col-md-8 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     
@@ -39,12 +39,12 @@ exports[`grid > row + Col integration > should match integration snapshot 1`] = 
 
 exports[`grid > row > should match snapshot 1`] = `
 <div
-  class="yc-row yc-row-center yc-row-middle css-var-root"
+  class="sue-row sue-row-center sue-row-middle css-var-root"
   style="margin-left: -8px; margin-right: -8px; row-gap: 24px;"
 >
   
   <div
-    class="yc-col yc-col-6 css-var-root"
+    class="sue-col sue-col-6 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     
@@ -52,7 +52,7 @@ exports[`grid > row > should match snapshot 1`] = `
     
   </div>
   <div
-    class="yc-col yc-col-6 css-var-root"
+    class="sue-col sue-col-6 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     
@@ -60,7 +60,7 @@ exports[`grid > row > should match snapshot 1`] = `
     
   </div>
   <div
-    class="yc-col yc-col-6 css-var-root"
+    class="sue-col sue-col-6 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     
@@ -68,7 +68,7 @@ exports[`grid > row > should match snapshot 1`] = `
     
   </div>
   <div
-    class="yc-col yc-col-6 css-var-root"
+    class="sue-col sue-col-6 css-var-root"
     style="padding-left: 8px; padding-right: 8px;"
   >
     

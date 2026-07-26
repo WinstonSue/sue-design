@@ -314,7 +314,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <yc-config-provider :theme="{ algorithm: theme.defaultAlgorithm }">
+  <sue-config-provider :theme="{ algorithm: theme.defaultAlgorithm }">
     <Group
       id="flexible"
       :title="t('homePage.theme.themeTitle')"
@@ -323,7 +323,7 @@ onBeforeUnmount(() => {
       :background-prefetch-list="backgroundPrefetchList"
       :title-color="activeTheme?.bgImgDark ? '#fff' : undefined"
     >
-      <yc-flex v-if="!isMobile" :class="styles.container" gap="large">
+      <sue-flex v-if="!isMobile" :class="styles.container" gap="large">
         <div style="display: flex;">
           <div :class="styles.list" role="tablist" aria-label="Theme selection">
             <div
@@ -343,8 +343,8 @@ onBeforeUnmount(() => {
             >
               <div :class="styles.listItemContent">
                 <span>{{ item.name }}</span>
-                <yc-tooltip :title="t('homePage.theme.copyTheme')">
-                  <yc-button
+                <sue-tooltip :title="t('homePage.theme.copyTheme')">
+                  <sue-button
                     type="text"
                     size="small"
                     :class="[styles.copyButton, {
@@ -358,8 +358,8 @@ onBeforeUnmount(() => {
                       <CheckOutlined v-if="copiedName === item.name" />
                       <CopyOutlined v-else />
                     </template>
-                  </yc-button>
-                </yc-tooltip>
+                  </sue-button>
+                </sue-tooltip>
               </div>
             </div>
           </div>
@@ -371,7 +371,7 @@ onBeforeUnmount(() => {
           :class-name="styles.componentsBlock"
           :container-class-name="styles.componentsBlockContainer"
         />
-      </yc-flex>
+      </sue-flex>
 
       <div v-else :class="styles.mobileContainer">
         <div :class="styles.mobileSelector" role="tablist" aria-label="Theme selection">
@@ -401,5 +401,5 @@ onBeforeUnmount(() => {
         />
       </div>
     </Group>
-  </yc-config-provider>
+  </sue-config-provider>
 </template>

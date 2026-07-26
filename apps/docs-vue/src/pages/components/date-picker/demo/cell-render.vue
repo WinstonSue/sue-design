@@ -17,22 +17,22 @@ const highlightStyle = {
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker>
+  <sue-space vertical :size="12">
+    <sue-date-picker>
       <template #cellRender="{ current, info }">
         <component :is="info.originNode" v-if="info.type !== 'date'" />
         <div v-else class="ant-picker-cell-inner" :style="current.date() === 1 ? highlightStyle : {}">
           {{ current.date() }}
         </div>
       </template>
-    </yc-date-picker>
-    <yc-range-picker>
+    </sue-date-picker>
+    <sue-range-picker>
       <template #cellRender="{ current, info }">
         <component :is="info.originNode" v-if="info.type !== 'date'" />
         <div v-else class="ant-picker-cell-inner" :style="current.date() === 1 ? highlightStyle : {}">
           {{ current.date() }}
         </div>
       </template>
-    </yc-range-picker>
-  </yc-space>
+    </sue-range-picker>
+  </sue-space>
 </template>

@@ -18,7 +18,7 @@ When you need context information (such as the content configured by ConfigProvi
 :::
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: '#00b96b',
@@ -27,11 +27,11 @@ When you need context information (such as the content configured by ConfigProvi
       },
     }"
   >
-    <yc-space>
-      <yc-button type="primary">Primary</yc-button>
-      <yc-button>Default</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-button type="primary">Primary</sue-button>
+      <sue-button>Default</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -57,18 +57,18 @@ You can switch algorithms by modifying the `algorithm` property of `theme` in Co
 
 ```stackblitz {title="Use Preset Algorithms"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       algorithm: theme.darkAlgorithm,
       // Or combine algorithms:
       // algorithm: [theme.darkAlgorithm, theme.compactAlgorithm],
     }"
   >
-    <yc-space>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 <script setup lang="ts">
@@ -86,7 +86,7 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
 
 ```stackblitz {title="Customize Component Token"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Button: {
@@ -100,16 +100,16 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
       },
     }"
   >
-    <yc-space>
+    <sue-space>
       <div style="font-size: 14px">Enable algorithm: </div>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 
-  <yc-divider />
+  <sue-divider />
 
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Button: {
@@ -121,12 +121,12 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
       },
     }"
   >
-    <yc-space>
+    <sue-space>
       <div style="font-size: 14px">Disable algorithm: </div>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -136,25 +136,25 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
 
 ```stackblitz {title="Disable Motion"}
 <template>
-  <yc-row :gutter="[24, 24]">
-    <yc-col :span="24">
-      <yc-flex gap="small">
-        <yc-checkbox :checked="checked">Checkbox</yc-checkbox>
-        <yc-radio :checked="checked">Radio</yc-radio>
-        <yc-switch :checked="checked" />
-      </yc-flex>
-    </yc-col>
+  <sue-row :gutter="[24, 24]">
+    <sue-col :span="24">
+      <sue-flex gap="small">
+        <sue-checkbox :checked="checked">Checkbox</sue-checkbox>
+        <sue-radio :checked="checked">Radio</sue-radio>
+        <sue-switch :checked="checked" />
+      </sue-flex>
+    </sue-col>
 
-    <yc-col :span="24">
-      <yc-config-provider :theme="{ token: { motion: false } }">
-        <yc-flex gap="small">
-          <yc-checkbox :checked="checked">Checkbox</yc-checkbox>
-          <yc-radio :checked="checked">Radio</yc-radio>
-          <yc-switch :checked="checked" />
-        </yc-flex>
-      </yc-config-provider>
-    </yc-col>
-  </yc-row>
+    <sue-col :span="24">
+      <sue-config-provider :theme="{ token: { motion: false } }">
+        <sue-flex gap="small">
+          <sue-checkbox :checked="checked">Checkbox</sue-checkbox>
+          <sue-radio :checked="checked">Radio</sue-radio>
+          <sue-switch :checked="checked" />
+        </sue-flex>
+      </sue-config-provider>
+    </sue-col>
+  </sue-row>
 </template>
 
 <script setup lang="ts">
@@ -189,19 +189,19 @@ Import the style file in `main.ts`:
 
 ```ts
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 ```
 
 Configure the theme in `App.vue`:
 ```vue
 <template>
-  <yc-config-provider :theme="{ zeroRuntime: true }">
+  <sue-config-provider :theme="{ zeroRuntime: true }">
     <MyApp />
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 ```
 
-`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/yc.css` contains all component styles, but does not include hashed className.
+`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className.
 
 ### Switch Themes Dynamically
 
@@ -209,23 +209,23 @@ Dynamically switching themes is very simple for users. You can dynamically switc
 
 ```stackblitz {title="Switch Themes Dynamically"}
 <template>
-  <yc-color-picker
+  <sue-color-picker
     show-text
     v-model:value="primary"
   />
-  <yc-divider />
-  <yc-config-provider
+  <sue-divider />
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: typeof primary === 'string' ? primary : primary?.toHexString()
       },
     }"
   >
-    <yc-space>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 <script setup lang="ts">
@@ -239,27 +239,27 @@ const primary = ref('#1677ff')
 
 ```stackblitz {title="Nested Theme"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: '#1677ff',
       },
     }"
   >
-    <yc-space>
-      <yc-button type="primary">Theme 1</yc-button>
+    <sue-space>
+      <sue-button type="primary">Theme 1</sue-button>
 
-      <yc-config-provider
+      <sue-config-provider
         :theme="{
           token: {
             colorPrimary: '#00b96b',
           },
         }"
       >
-        <yc-button type="primary">Theme 2</yc-button>
-      </yc-config-provider>
-    </yc-space>
-  </yc-config-provider>
+        <sue-button type="primary">Theme 2</sue-button>
+      </sue-config-provider>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 ```
@@ -314,11 +314,11 @@ export default defineConfig({
 
 Please install the `unocss` extension in `vscode` or `webstorm` for better hints.
 
-By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@sue/design-web-vue` tokens, you can use the `yc-` prefix for class names:
+By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@sue/design-web-vue` tokens, you can use the `sue-` prefix for class names:
 
 ```vue
 <template>
-  <div class="yc-c-primary">
+  <div class="sue-c-primary">
   </div>
   <div class="c-primary">
   </div>
@@ -403,7 +403,7 @@ const theme = {
 ### cssVar 
 | Property | Description | Type | Default              | Version |
 | --- | --- | --- |----------------------| --- |
-| prefix | Prefix of CSS variables, same as `prefixCls` configured on ConfigProvider by default | string | `yc`                 |  |
+| prefix | Prefix of CSS variables, same as `prefixCls` configured on ConfigProvider by default | string | `sue`                 |  |
 | key | Unique key for current theme, filled with `useId` by default | string | `useId` in Vue 3 |  |
 
 ### SeedToken

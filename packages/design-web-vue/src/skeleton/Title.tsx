@@ -22,7 +22,7 @@ const Title = defineComponent<SkeletonTitleProps>(
     }
   },
   {
-    name: 'YcSkeletonTitle',
+    name: 'SueSkeletonTitle',
     inheritAttrs: false,
   },
 )

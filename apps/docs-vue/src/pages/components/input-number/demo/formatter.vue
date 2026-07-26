@@ -36,14 +36,14 @@ const value2 = ref(100)
 </script>
 
 <template>
-  <yc-space>
-    <yc-input-number
+  <sue-space>
+    <sue-input-number
       v-model:value="value1"
       :formatter="formatter"
       :parser="parser"
       @change="onChange"
     />
-    <yc-input-number
+    <sue-input-number
       v-model:value="value2"
       :min="0"
       :max="100"
@@ -51,5 +51,5 @@ const value2 = ref(100)
       :parser="percentParser"
       @change="onChange"
     />
-  </yc-space>
+  </sue-space>
 </template>

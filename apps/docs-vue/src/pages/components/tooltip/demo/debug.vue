@@ -13,21 +13,21 @@ const zeroWidthEle = h('div')
 </script>
 
 <template>
-  <yc-flex vertical :gap="72" align="flex-start">
+  <sue-flex vertical :gap="72" align="flex-start">
     <span />
-    <yc-tooltip
+    <sue-tooltip
       open
       title="Thanks for using antd. Have a nice day !"
       :arrow="{ pointAtCenter: true }"
       placement="topLeft"
     >
-      <yc-button>Point at center</yc-button>
-    </yc-tooltip>
-    <yc-tooltip open :title="zeroWidthEle" placement="topLeft">
-      <yc-button>Min Width</yc-button>
-    </yc-tooltip>
-    <yc-tooltip open :title="zeroWidthEle" placement="top">
-      <yc-button>Min Width</yc-button>
-    </yc-tooltip>
-  </yc-flex>
+      <sue-button>Point at center</sue-button>
+    </sue-tooltip>
+    <sue-tooltip open :title="zeroWidthEle" placement="topLeft">
+      <sue-button>Min Width</sue-button>
+    </sue-tooltip>
+    <sue-tooltip open :title="zeroWidthEle" placement="top">
+      <sue-button>Min Width</sue-button>
+    </sue-tooltip>
+  </sue-flex>
 </template>

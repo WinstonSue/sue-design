@@ -2,40 +2,40 @@
 
 exports[`timeline > should render correct snapshot 1`] = `
 <ol
-  class="yc-timeline-css-var css-var-root yc-timeline yc-timeline-outlined yc-timeline-layout-alternate"
+  class="sue-timeline-css-var css-var-root sue-timeline sue-timeline-outlined sue-timeline-layout-alternate"
 >
   
   <li
-    class="yc-timeline-item yc-timeline-item-finish yc-timeline-item-color-green yc-timeline-item-placement-start"
+    class="sue-timeline-item sue-timeline-item-finish sue-timeline-item-color-green sue-timeline-item-placement-start"
   >
     <div
-      class="yc-timeline-item-wrapper"
+      class="sue-timeline-item-wrapper"
     >
       <div
-        class="yc-timeline-item-icon"
+        class="sue-timeline-item-icon"
       >
         <span
-          class="yc-timeline-item-icon-dot"
+          class="sue-timeline-item-icon-dot"
         />
       </div>
       <div
-        class="yc-timeline-item-section"
+        class="sue-timeline-item-section"
       >
         <div
-          class="yc-timeline-item-header"
+          class="sue-timeline-item-header"
         >
           <div
-            class="yc-timeline-item-title"
+            class="sue-timeline-item-title"
           >
             2024-01-01
           </div>
           <!---->
           <div
-            class="yc-timeline-item-rail yc-timeline-item-rail-finish"
+            class="sue-timeline-item-rail sue-timeline-item-rail-finish"
           />
         </div>
         <div
-          class="yc-timeline-item-content"
+          class="sue-timeline-item-content"
         >
           Created
         </div>
@@ -43,36 +43,36 @@ exports[`timeline > should render correct snapshot 1`] = `
     </div>
   </li>
   <li
-    class="yc-timeline-item yc-timeline-item-finish yc-timeline-item-color-blue yc-timeline-item-placement-start"
+    class="sue-timeline-item sue-timeline-item-finish sue-timeline-item-color-blue sue-timeline-item-placement-start"
   >
     <div
-      class="yc-timeline-item-wrapper"
+      class="sue-timeline-item-wrapper"
     >
       <div
-        class="yc-timeline-item-icon"
+        class="sue-timeline-item-icon"
       >
         <span
-          class="yc-timeline-item-icon-dot"
+          class="sue-timeline-item-icon-dot"
         />
       </div>
       <div
-        class="yc-timeline-item-section"
+        class="sue-timeline-item-section"
       >
         <div
-          class="yc-timeline-item-header"
+          class="sue-timeline-item-header"
         >
           <div
-            class="yc-timeline-item-title"
+            class="sue-timeline-item-title"
           >
             2024-01-02
           </div>
           <!---->
           <div
-            class="yc-timeline-item-rail yc-timeline-item-rail-process"
+            class="sue-timeline-item-rail sue-timeline-item-rail-process"
           />
         </div>
         <div
-          class="yc-timeline-item-content"
+          class="sue-timeline-item-content"
         >
           In progress
         </div>
@@ -80,13 +80,13 @@ exports[`timeline > should render correct snapshot 1`] = `
     </div>
   </li>
   <li
-    class="yc-timeline-item yc-timeline-item-process yc-timeline-item-active yc-timeline-item-custom yc-timeline-item-placement-start"
+    class="sue-timeline-item sue-timeline-item-process sue-timeline-item-active sue-timeline-item-custom sue-timeline-item-placement-start"
   >
     <div
-      class="yc-timeline-item-wrapper"
+      class="sue-timeline-item-wrapper"
     >
       <div
-        class="yc-timeline-item-icon"
+        class="sue-timeline-item-icon"
       >
         <span
           aria-label="loading"
@@ -110,13 +110,13 @@ exports[`timeline > should render correct snapshot 1`] = `
         </span>
       </div>
       <div
-        class="yc-timeline-item-section"
+        class="sue-timeline-item-section"
       >
         <div
-          class="yc-timeline-item-header"
+          class="sue-timeline-item-header"
         >
           <div
-            class="yc-timeline-item-title"
+            class="sue-timeline-item-title"
           >
             2024-01-03
           </div>
@@ -124,7 +124,7 @@ exports[`timeline > should render correct snapshot 1`] = `
           <!---->
         </div>
         <div
-          class="yc-timeline-item-content"
+          class="sue-timeline-item-content"
         >
           Pending
         </div>

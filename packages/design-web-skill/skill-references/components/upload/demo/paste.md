@@ -26,7 +26,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     name="file"
     pastable
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
@@ -35,12 +35,12 @@ const handleChange: UploadEmits['change'] = (info) => {
     }"
     @change="handleChange"
   >
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Paste or click to upload
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

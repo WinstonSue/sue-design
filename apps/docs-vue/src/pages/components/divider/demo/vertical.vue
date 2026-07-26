@@ -8,8 +8,8 @@ Use `orientation="vertical"` make it vertical.
 
 <template>
   Text
-  <yc-divider orientation="vertical" />
+  <sue-divider orientation="vertical" />
   <a href="#">Link</a>
-  <yc-divider orientation="vertical" />
+  <sue-divider orientation="vertical" />
   <a href="#">Link</a>
 </template>

@@ -356,7 +356,7 @@ const InternalCheckbox = defineComponent<
     }
   },
   {
-    name: 'YcCheckbox',
+    name: 'SueCheckbox',
     inheritAttrs: false,
   },
 )

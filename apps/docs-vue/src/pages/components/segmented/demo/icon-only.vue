@@ -21,10 +21,10 @@ const options2 = [
 </script>
 
 <template>
-  <yc-segmented :options="options" />
+  <sue-segmented :options="options" />
   <br>
   <br>
-  <yc-segmented :options="options2">
+  <sue-segmented :options="options2">
     <template #iconRender="{ value }">
       <template v-if="value === 'List'">
         <BarsOutlined />
@@ -33,5 +33,5 @@ const options2 = [
         <AppstoreOutlined />
       </template>
     </template>
-  </yc-segmented>
+  </sue-segmented>
 </template>

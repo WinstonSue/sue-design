@@ -25,5 +25,5 @@ const items: TabsProps['items'] = icons.map((Icon, i) => {
 </script>
 
 <template>
-  <yc-tabs default-active-key="2" :items="items" />
+  <sue-tabs default-active-key="2" :items="items" />
 </template>

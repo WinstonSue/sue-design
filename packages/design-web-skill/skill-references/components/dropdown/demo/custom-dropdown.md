@@ -50,23 +50,23 @@ const menuStyle = {
 </script>
 
 <template>
-  <yc-dropdown :menu="{ items }">
+  <sue-dropdown :menu="{ items }">
     <template #popupRender="menu">
       <div :style="contentStyle">
         <component :is="menu" :style="menuStyle" />
-        <yc-divider style="margin: 0" />
-        <yc-space style="padding: 8px">
-          <yc-button type="primary">
+        <sue-divider style="margin: 0" />
+        <sue-space style="padding: 8px">
+          <sue-button type="primary">
             Click me!
-          </yc-button>
-        </yc-space>
+          </sue-button>
+        </sue-space>
       </div>
     </template>
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Hover me
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
     <template #labelRender="item">
       <template v-if="item && ['1', '2', '3'].includes(item.key as string)">
@@ -75,6 +75,6 @@ const menuStyle = {
         </a>
       </template>
     </template>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>
 ```

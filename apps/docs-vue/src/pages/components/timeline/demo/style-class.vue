@@ -48,10 +48,10 @@ const items = [
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-timeline :items="items" orientation="horizontal" :styles="styles" :classes="classes" />
-    <yc-timeline :items="items" orientation="vertical" :styles="stylesFn" :classes="classes" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-timeline :items="items" orientation="horizontal" :styles="styles" :classes="classes" />
+    <sue-timeline :items="items" orientation="vertical" :styles="stylesFn" :classes="classes" />
+  </sue-flex>
 </template>
 
 <style scoped>

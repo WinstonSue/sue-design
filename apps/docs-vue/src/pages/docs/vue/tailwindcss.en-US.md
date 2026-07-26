@@ -2,13 +2,13 @@
 title: Tailwind CSS
 ---
 
-Before anything else, wrap the `App.vue` entry with `yc-app` so the runtime has a parent style container:
+Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has a parent style container:
 
 ```vue
 <template>
-  <yc-app>
+  <sue-app>
     <router-view />
-  </yc-app>
+  </sue-app>
 </template>
 ```
 
@@ -64,7 +64,7 @@ Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.
 | Entry | Utility example | When to use |
 | --- | --- | --- |
 | `theme.css` (classic) | `bg-primary`, `p-lg`, `text-lg`, `shadow-card` | Existing projects; accept antdv tokens occupying Tailwind's native utility namespace |
-| `compat.css` (**recommended**) | `bg-ant-primary`, `p-ant-lg`, `text-ant-lg`, `shadow-ant-card` (plus optional `yc-bg-primary` etc. shortcuts) | New projects; avoid clashes with Tailwind built-in tokens or project-level custom tokens |
+| `compat.css` (**recommended**) | `bg-ant-primary`, `p-ant-lg`, `text-ant-lg`, `shadow-ant-card` (plus optional `sue-bg-primary` etc. shortcuts) | New projects; avoid clashes with Tailwind built-in tokens or project-level custom tokens |
 
 > For the design rationale, see [css-plugin Issue #7 (RFC)].
 
@@ -108,7 +108,7 @@ const compatCss = generateCompatThemeCSS({
 
 - `antPrefix`: the @sue/design-web-vue CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
 - `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-ant-primary`, `--padding-ant-lg`, `--text-ant-lg`. Also emits `@utility p-ant-lg { padding: var(--padding-ant-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
-- `prefix`: extra prefixed utility shortcuts (e.g. `yc-bg-primary`, `yc-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
+- `prefix`: extra prefixed utility shortcuts (e.g. `sue-bg-primary`, `sue-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
 - `allowPrefixedUtilities`: toggle the prefixed shortcuts. Disable it to keep only the namespaced tokens in `@theme inline`
 
 ## Tailwind CSS v3
@@ -162,8 +162,8 @@ export default {
   </div>
 
   <!-- compat.css also emits a-* prefixed shortcuts -->
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
-    <h1 class="yc-text-h1">Prefixed shortcut</h1>
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
+    <h1 class="sue-text-h1">Prefixed shortcut</h1>
   </div>
 </template>
 ```
@@ -172,12 +172,12 @@ export default {
 
 | Category | Classic `theme.css` | Recommended `compat.css` | Shortcut |
 | --- | --- | --- | --- |
-| Color | `bg-primary`, `text-blue-5` | `bg-ant-primary`, `text-ant-blue-5` | `yc-bg-primary`, `yc-c-primary` |
-| Padding | `p-lg`, `px-sm` | `p-ant-lg`, `px-ant-sm` | `yc-p-lg`, `yc-px-sm` |
-| Margin | `m-lg`, `my-sm` | `m-ant-lg`, `my-ant-sm` | `yc-m-lg`, `yc-my-sm` |
-| Radius | `rounded-lg` | `rounded-ant-lg` | `yc-rounded-lg`, `yc-rd-lg` |
-| Font size | `text-h1` | `text-ant-h1` | `yc-text-h1` |
-| Shadow | `shadow-card` | `shadow-ant-card` | `yc-shadow-card` |
+| Color | `bg-primary`, `text-blue-5` | `bg-ant-primary`, `text-ant-blue-5` | `sue-bg-primary`, `sue-c-primary` |
+| Padding | `p-lg`, `px-sm` | `p-ant-lg`, `px-ant-sm` | `sue-p-lg`, `sue-px-sm` |
+| Margin | `m-lg`, `my-sm` | `m-ant-lg`, `my-ant-sm` | `sue-m-lg`, `sue-my-sm` |
+| Radius | `rounded-lg` | `rounded-ant-lg` | `sue-rounded-lg`, `sue-rd-lg` |
+| Font size | `text-h1` | `text-ant-h1` | `sue-text-h1` |
+| Shadow | `shadow-card` | `shadow-ant-card` | `sue-shadow-card` |
 
 ## Common Utility Reference
 

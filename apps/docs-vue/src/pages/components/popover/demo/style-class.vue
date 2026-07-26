@@ -50,26 +50,26 @@ const stylesFn: PopoverProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-popover
+  <sue-flex gap="middle">
+    <sue-popover
       content="Object text"
       :classes="classes"
       :styles="stylesObject"
       :arrow="false"
     >
-      <yc-button>Object Style</yc-button>
-    </yc-popover>
-    <yc-popover
+      <sue-button>Object Style</sue-button>
+    </sue-popover>
+    <sue-popover
       content="Function text"
       :classes="classes"
       :styles="stylesFn"
       :arrow="false"
     >
-      <yc-button type="primary">
+      <sue-button type="primary">
         Function Style
-      </yc-button>
-    </yc-popover>
-  </yc-flex>
+      </sue-button>
+    </sue-popover>
+  </sue-flex>
 </template>
 
 <style>

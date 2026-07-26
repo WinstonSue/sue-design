@@ -34,9 +34,9 @@ const CompoundedButton = Button as CompoundedComponent
 CompoundedButton.Loading = ButtonLoading
 
 ;(CompoundedButton as any).install = (app: App) => {
-  app.component(Button.name ?? 'YcButton', CompoundedButton)
-  app.component(ButtonLoading.name ?? 'YcButtonLoading', ButtonLoading)
-  app.component(ButtonGroupConfirm.name ?? 'YcButtonGroupConfirm', ButtonGroupConfirm)
+  app.component(Button.name ?? 'SueButton', CompoundedButton)
+  app.component(ButtonLoading.name ?? 'SueButtonLoading', ButtonLoading)
+  app.component(ButtonGroupConfirm.name ?? 'SueButtonGroupConfirm', ButtonGroupConfirm)
 }
 
 export { ButtonGroup, ButtonLoading }

@@ -21,24 +21,24 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-time-picker
+  <sue-space vertical :size="12">
+    <sue-time-picker
       :default-open-value="defaultOpenValue"
       @change="onChange"
     >
       <template #suffixIcon>
         <SmileOutlined />
       </template>
-    </yc-time-picker>
-    <yc-time-picker>
+    </sue-time-picker>
+    <sue-time-picker>
       <template #prefix>
         <SmileOutlined />
       </template>
-    </yc-time-picker>
-    <yc-time-range-picker>
+    </sue-time-picker>
+    <sue-time-range-picker>
       <template #prefix>
         <SmileOutlined />
       </template>
-    </yc-time-range-picker>
-  </yc-space>
+    </sue-time-range-picker>
+  </sue-space>
 </template>

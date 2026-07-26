@@ -17,5 +17,5 @@ function onChange(checked: boolean) {
 </script>
 
 <template>
-  <yc-switch v-model:checked="checked" @change="onChange" />
+  <sue-switch v-model:checked="checked" @change="onChange" />
 </template>

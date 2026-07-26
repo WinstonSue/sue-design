@@ -30,7 +30,7 @@ const { token } = theme.useToken()
       :style="{ paddingBlock: `${token?.marginFarSM ?? 80}px` }"
     >
       <div class="antdv-home-group-typography-wrapper text-center">
-        <yc-editable-text
+        <sue-editable-text
           :id="id"
           :level="1"
           :style="{
@@ -41,15 +41,15 @@ const { token } = theme.useToken()
           }"
         >
           {{ title }}
-        </yc-editable-text>
-        <yc-editable-paragraph
+        </sue-editable-text>
+        <sue-editable-paragraph
           :style="{
             color: titleColor,
             marginBottom: `${token?.marginFarXS ?? 48}px`,
           }"
         >
           {{ description }}
-        </yc-editable-paragraph>
+        </sue-editable-paragraph>
       </div>
 
       <div :class="{ 'antdv-home-group-margin-style': !collapse }">
@@ -65,7 +65,7 @@ const { token } = theme.useToken()
 <style>
 .antdv-home-group-container {
   position: relative;
-  transition: all var(--yc-motion-duration-slow);
+  transition: all var(--sue-motion-duration-slow);
   background-size: cover;
   background-position: 50% 0%;
   background-repeat: no-repeat;
@@ -90,12 +90,12 @@ const { token } = theme.useToken()
   max-width: 1208px;
   margin-inline: auto;
   box-sizing: border-box;
-  padding-inline: var(--yc-margin-xxl);
+  padding-inline: var(--sue-margin-xxl);
 }
 
 .antdv-home-group-without-children {
   min-height: 300px;
-  border-radius: var(--yc-border-radius-lg);
+  border-radius: var(--sue-border-radius-lg);
   background-color: #e9e9e9;
 }
 </style>

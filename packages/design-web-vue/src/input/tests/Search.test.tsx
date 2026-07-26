@@ -11,7 +11,7 @@ describe('search', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(Search)
-    expect(wrapper.find('.yc-input-search').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-search').exists()).toBe(true)
   })
 
   it('should support v-model:value', async () => {
@@ -49,7 +49,7 @@ describe('search', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-input-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-disabled').exists()).toBe(true)
   })
 
   it('should support enterButton', () => {
@@ -58,8 +58,8 @@ describe('search', () => {
         enterButton: true,
       },
     })
-    expect(wrapper.find('.yc-input-search-with-button').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-search-with-button').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn').exists()).toBe(true)
   })
 
   it('should support enterButton with custom text', () => {
@@ -68,7 +68,7 @@ describe('search', () => {
         enterButton: 'Search',
       },
     })
-    expect(wrapper.find('.yc-btn').text()).toBe('Search')
+    expect(wrapper.find('.sue-btn').text()).toBe('Search')
   })
 
   it('should support onSearch event', async () => {
@@ -80,7 +80,7 @@ describe('search', () => {
       },
     })
 
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onSearch).toHaveBeenCalledWith('test', expect.anything(), expect.anything())
   })
 
@@ -104,19 +104,19 @@ describe('search', () => {
         enterButton: true,
       },
     })
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(Search, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-input-search-large').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-input-search-large').exists()).toBe(true)
 
     const wrapperSmall = mount(Search, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-input-search-small').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-input-search-small').exists()).toBe(true)
   })
 
   it('should support allowClear', async () => {
@@ -126,7 +126,7 @@ describe('search', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-input-clear-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-clear-icon').exists()).toBe(true)
   })
 
   it('should trigger onSearch with source=clear when cleared', async () => {
@@ -142,7 +142,7 @@ describe('search', () => {
       />
     ))
 
-    await wrapper.find('.yc-input-clear-icon').trigger('click')
+    await wrapper.find('.sue-input-clear-icon').trigger('click')
     expect(onClear).toHaveBeenCalled()
     expect(onSearch).toHaveBeenCalledTimes(1)
     expect(onSearch).toHaveBeenCalledWith('', expect.anything(), { source: 'clear' })

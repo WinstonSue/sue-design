@@ -120,14 +120,14 @@ function getDataIndex(column: any): DataIndex | null {
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource">
+  <sue-table :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ filtered }">
       <SearchOutlined :style="{ color: filtered ? '#1677ff' : undefined }" />
     </template>
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if="getDataIndex(column)">
         <div class="p-8px" @keydown.stop>
-          <yc-input
+          <sue-input
             ref="searchInput"
             class="mb-8px block"
             :placeholder="`Search111 ${getDataIndex(column)}`"
@@ -135,41 +135,41 @@ function getDataIndex(column: any): DataIndex | null {
             @update:value="value => setSelectedKeys(value ? [String(value)] : [])"
             @keydown.enter="handleSearch(selectedKeys as string[], confirm, getDataIndex(column)!)"
           />
-          <yc-space>
-            <yc-button
+          <sue-space>
+            <sue-button
               type="primary"
               size="small"
               style="width: 90px"
               @click="handleSearch(selectedKeys as string[], confirm, getDataIndex(column)!)"
             >
               Search
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               size="small"
               style="width: 90px"
               @click="handleReset(clearFilters)"
             >
               Reset
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               type="link"
               size="small"
               @click="() => { confirm({ closeDropdown: false }); searchText = String(selectedKeys[0] || ''); searchedColumn = getDataIndex(column)! }"
             >
               Filter
-            </yc-button>
-            <yc-button
+            </sue-button>
+            <sue-button
               type="link"
               size="small"
               @click="close?.()"
             >
               Close
-            </yc-button>
-          </yc-space>
+            </sue-button>
+          </sue-space>
         </div>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style>

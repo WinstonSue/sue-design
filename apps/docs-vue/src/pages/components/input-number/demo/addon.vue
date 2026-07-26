@@ -13,7 +13,7 @@ const value1 = ref(100)
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-input-number v-model:value="value1" addon-before="+" addon-after="$" />
-  </yc-space>
+  <sue-space vertical>
+    <sue-input-number v-model:value="value1" addon-before="+" addon-after="$" />
+  </sue-space>
 </template>

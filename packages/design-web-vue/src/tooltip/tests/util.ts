@@ -1,11 +1,11 @@
 export function isTooltipOpen() {
-  const tooltipEle = document.querySelector('.yc-tooltip')
+  const tooltipEle = document.querySelector('.sue-tooltip')
   if (!tooltipEle) {
     return false
   }
 
   const ele = tooltipEle as HTMLElement
-  if (ele.classList.contains('yc-tooltip-hidden')) {
+  if (ele.classList.contains('sue-tooltip-hidden')) {
     return false
   }
 

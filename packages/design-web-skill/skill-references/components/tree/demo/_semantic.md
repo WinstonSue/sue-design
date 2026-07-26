@@ -39,7 +39,7 @@ const treeData = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-tree
+      <sue-tree
         show-icon
         default-expand-all
         :default-selected-keys="['0-0-0']"
@@ -49,7 +49,7 @@ const treeData = [
         <template #switcherIcon>
           <DownOutlined />
         </template>
-      </yc-tree>
+      </sue-tree>
     </template>
   </SemanticPreview>
 </template>

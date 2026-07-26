@@ -16,11 +16,11 @@ const container = shallowRef()
 <template>
   <div ref="container" style="width: 100%;height: 100px;overflow: auto;box-shadow: 0 0 0 1px #1677ff;scrollbar-width: thin;scrollbar-gutter: stable">
     <div style="width: 100%;height: 1000px">
-      <yc-affix :target="() => container">
-        <yc-button type="primary">
+      <sue-affix :target="() => container">
+        <sue-button type="primary">
           Fixed at the top of container
-        </yc-button>
-      </yc-affix>
+        </sue-button>
+      </sue-affix>
     </div>
   </div>
 </template>

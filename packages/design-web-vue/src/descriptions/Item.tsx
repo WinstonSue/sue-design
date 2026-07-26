@@ -33,7 +33,7 @@ const DescriptionsItem = defineComponent<
     return () => null
   },
   {
-    name: 'YcDescriptionsItem',
+    name: 'SueDescriptionsItem',
     inheritAttrs: false,
   },
 )

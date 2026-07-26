@@ -71,13 +71,13 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 </script>
 
 <template>
-  <yc-space align="center" style="margin-bottom: 16px">
+  <sue-space align="center" style="margin-bottom: 16px">
     CheckStrictly:
-    <yc-switch v-model:checked="checkStrictly" />
+    <sue-switch v-model:checked="checkStrictly" />
     preserveSelectedRowKeys:
-    <yc-switch v-model:checked="preserveSelectedRowKeys" />
-  </yc-space>
-  <yc-table
+    <sue-switch v-model:checked="preserveSelectedRowKeys" />
+  </sue-space>
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :row-selection="rowSelection"

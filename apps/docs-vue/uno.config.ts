@@ -24,9 +24,9 @@ export default defineConfig({
       warn: true,
     }),
     presetAntd({
-      prefix: 'yc',
-      antPrefix: 'yc',
-      tokenPrefix: 'yc',
+      prefix: 'sue',
+      antPrefix: 'sue',
+      tokenPrefix: 'sue',
       allowUnprefixed: false,
     }),
   ],

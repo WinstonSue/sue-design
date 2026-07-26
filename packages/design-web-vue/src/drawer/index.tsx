@@ -321,7 +321,7 @@ const Drawer = defineComponent<
   },
   {
     inheritAttrs: false,
-    name: 'YcDrawer',
+    name: 'SueDrawer',
   },
 )
 

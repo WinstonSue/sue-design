@@ -17,23 +17,23 @@ const placement = shallowRef<PlacementType>('topLeft')
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-radio-group v-model:value="placement">
-      <yc-radio-button value="topLeft">
+  <sue-space vertical :size="12">
+    <sue-radio-group v-model:value="placement">
+      <sue-radio-button value="topLeft">
         topLeft
-      </yc-radio-button>
-      <yc-radio-button value="topRight">
+      </sue-radio-button>
+      <sue-radio-button value="topRight">
         topRight
-      </yc-radio-button>
-      <yc-radio-button value="bottomLeft">
+      </sue-radio-button>
+      <sue-radio-button value="bottomLeft">
         bottomLeft
-      </yc-radio-button>
-      <yc-radio-button value="bottomRight">
+      </sue-radio-button>
+      <sue-radio-button value="bottomRight">
         bottomRight
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-date-picker :placement="placement" />
-    <yc-range-picker :placement="placement" />
-  </yc-space>
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-date-picker :placement="placement" />
+    <sue-range-picker :placement="placement" />
+  </sue-space>
 </template>
 ```

@@ -1,5 +1,6 @@
 import React from 'react';
-import { Form, Input, Typography } from '@sue/design-web-react';
+import { Form, Input } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => (
   <Form

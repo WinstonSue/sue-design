@@ -14,7 +14,7 @@ const tabList = [
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Card: {
@@ -35,7 +35,7 @@ const tabList = [
       },
     }"
   >
-    <yc-card title="Card title" extra="More" :tab-list="tabList">
+    <sue-card title="Card title" extra="More" :tab-list="tabList">
       <template #actions>
         <SettingOutlined key="setting" />
         <EditOutlined key="edit" />
@@ -44,14 +44,14 @@ const tabList = [
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-    <yc-card size="small" title="Small size card" style="width: 300px">
+    </sue-card>
+    <sue-card size="small" title="Small size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-  </yc-config-provider>
+    </sue-card>
+  </sue-config-provider>
 </template>

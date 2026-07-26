@@ -14,10 +14,10 @@ const defaultValue = dayjs('12:08:23', 'HH:mm:ss')
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-time-picker :default-value="defaultValue" size="large" />
-    <yc-time-picker :default-value="defaultValue" />
-    <yc-time-picker :default-value="defaultValue" size="small" />
-  </yc-space>
+  <sue-space wrap>
+    <sue-time-picker :default-value="defaultValue" size="large" />
+    <sue-time-picker :default-value="defaultValue" />
+    <sue-time-picker :default-value="defaultValue" size="small" />
+  </sue-space>
 </template>
 ```

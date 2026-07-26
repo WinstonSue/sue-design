@@ -8,7 +8,7 @@ Do not change state when page is scrolling.
 
 ```vue
 <template>
-  <yc-anchor
+  <sue-anchor
     :affix="false"
     :items="[
       {

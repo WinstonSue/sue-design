@@ -40,13 +40,13 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-dropdown :menu="{ items }">
+  <sue-dropdown :menu="{ items }">
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Hover me
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>
 ```

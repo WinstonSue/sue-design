@@ -66,7 +66,7 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     :tree-data="treeData"
     style="width: 100%"
@@ -88,6 +88,6 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
         <b style="color: #08c">leaf11</b>
       </template>
     </template>
-  </yc-tree-select>
+  </sue-tree-select>
   {{ value }}
 </template>

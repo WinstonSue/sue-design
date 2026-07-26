@@ -15,14 +15,14 @@ const value = ref('')
 
 <template>
   <div>
-    <yc-textarea placeholder="Autosize height based on content lines" auto-size />
+    <sue-textarea placeholder="Autosize height based on content lines" auto-size />
     <div style="margin: 24px 0;" />
-    <yc-textarea
+    <sue-textarea
       placeholder="Autosize height with minimum and maximum number of lines"
       :auto-size="{ minRows: 2, maxRows: 6 }"
     />
     <div style="margin: 24px 0;" />
-    <yc-textarea
+    <sue-textarea
       v-model:value="value"
       placeholder="Controlled autosize"
       :auto-size="{ minRows: 3, maxRows: 5 }"

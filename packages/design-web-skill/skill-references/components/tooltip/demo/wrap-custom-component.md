@@ -20,8 +20,8 @@ const ComponentWithEvents = defineComponent({
 </script>
 
 <template>
-  <yc-tooltip title="prompt text">
+  <sue-tooltip title="prompt text">
     <ComponentWithEvents />
-  </yc-tooltip>
+  </sue-tooltip>
 </template>
 ```

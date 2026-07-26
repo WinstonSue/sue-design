@@ -90,7 +90,7 @@ function formatValue(value: any): string {
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     bordered
     :columns="columns"
     :data-source="data"
@@ -129,5 +129,5 @@ function formatValue(value: any): string {
         </template>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

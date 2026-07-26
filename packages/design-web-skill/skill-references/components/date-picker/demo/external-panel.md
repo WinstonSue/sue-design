@@ -22,8 +22,8 @@ const rangeDropdownOpen = ref(false)
 const rangePanelOpen = ref(false)
 const rangeValue = ref<[Dayjs, Dayjs] | null>([dayjs(), dayjs().add(1, 'day')])
 
-const DatePicker = resolveComponent('yc-date-picker') as any
-const RangePicker = resolveComponent('yc-range-picker') as any
+const DatePicker = resolveComponent('sue-date-picker') as any
+const RangePicker = resolveComponent('sue-range-picker') as any
 
 const dateMenuItems = computed<MenuItemType[]>(() => [
   {
@@ -178,7 +178,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
       <div style="margin-bottom: 12px;">
         DatePicker
       </div>
-      <yc-dropdown
+      <sue-dropdown
         arrow
         :open="dateDropdownOpen"
         :menu="dateMenu"
@@ -187,19 +187,19 @@ function handleRangeOpenChange(nextOpen: boolean) {
         @open-change="handleDateOpenChange"
       >
         <a @click.prevent>
-          <yc-space>
+          <sue-space>
             <span>{{ dateValue?.format('YYYY-MM-DD') }}</span>
             <DownOutlined />
-          </yc-space>
+          </sue-space>
         </a>
-      </yc-dropdown>
+      </sue-dropdown>
     </div>
 
     <div>
       <div style="margin-bottom: 12px;">
         RangePicker
       </div>
-      <yc-dropdown
+      <sue-dropdown
         arrow
         :open="rangeDropdownOpen"
         :menu="rangeMenu"
@@ -208,7 +208,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
         @open-change="handleRangeOpenChange"
       >
         <a @click.prevent>
-          <yc-space>
+          <sue-space>
             <span>
               {{
                 rangeValue
@@ -217,9 +217,9 @@ function handleRangeOpenChange(nextOpen: boolean) {
               }}
             </span>
             <DownOutlined />
-          </yc-space>
+          </sue-space>
         </a>
-      </yc-dropdown>
+      </sue-dropdown>
     </div>
   </div>
 </template>

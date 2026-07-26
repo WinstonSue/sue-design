@@ -73,7 +73,7 @@ function handleSearch(search: string) {
 </script>
 
 <template>
-  <yc-mentions
+  <sue-mentions
     style="width: 100%"
     :loading="loading"
     :options="options"
@@ -83,7 +83,7 @@ function handleSearch(search: string) {
       <img :draggable="false" :src="option.label as string" :alt="option.value">
       <span>{{ option.value }}</span>
     </template>
-  </yc-mentions>
+  </sue-mentions>
 </template>
 
 <style>

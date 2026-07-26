@@ -12,32 +12,32 @@ import { UploadOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space direction="vertical" style="width: 100%" size="large">
-    <yc-upload
+  <sue-space direction="vertical" style="width: 100%" size="large">
+    <sue-upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
       list-type="picture"
       :max-count="1"
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Upload (Max: 1)
-      </yc-button>
-    </yc-upload>
-    <yc-upload
+      </sue-button>
+    </sue-upload>
+    <sue-upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
       list-type="picture"
       :max-count="3"
       multiple
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Upload (Max: 3)
-      </yc-button>
-    </yc-upload>
-  </yc-space>
+      </sue-button>
+    </sue-upload>
+  </sue-space>
 </template>
 ```

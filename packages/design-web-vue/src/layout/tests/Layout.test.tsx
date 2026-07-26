@@ -25,25 +25,25 @@ describe('layout', () => {
   it('should render div for layout', () => {
     const wrapper = mount(Layout)
     expect(wrapper.element.tagName).toBe('DIV')
-    expect(wrapper.find('.yc-layout').exists()).toBe(true)
+    expect(wrapper.find('.sue-layout').exists()).toBe(true)
   })
 
   it('should render header tag', () => {
     const wrapper = mount(LayoutHeader)
     expect(wrapper.element.tagName).toBe('HEADER')
-    expect(wrapper.find('.yc-layout-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-layout-header').exists()).toBe(true)
   })
 
   it('should render footer tag', () => {
     const wrapper = mount(LayoutFooter)
     expect(wrapper.element.tagName).toBe('FOOTER')
-    expect(wrapper.find('.yc-layout-footer').exists()).toBe(true)
+    expect(wrapper.find('.sue-layout-footer').exists()).toBe(true)
   })
 
   it('should render main tag for content', () => {
     const wrapper = mount(LayoutContent)
     expect(wrapper.element.tagName).toBe('MAIN')
-    expect(wrapper.find('.yc-layout-content').exists()).toBe(true)
+    expect(wrapper.find('.sue-layout-content').exists()).toBe(true)
   })
 
   describe('has-sider detection', () => {
@@ -54,7 +54,7 @@ describe('layout', () => {
           <LayoutContent>Content</LayoutContent>
         </Layout>
       ))
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
     })
 
     it('should detect sider inside nested div via context', async () => {
@@ -66,21 +66,21 @@ describe('layout', () => {
       ))
       // sider registers via context (addSider), re-render is async
       await nextTick()
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
     })
 
     it('should not have has-sider without sider', () => {
       const wrapper = mount(() => (
         <Layout><LayoutContent>Content</LayoutContent></Layout>
       ))
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(false)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(false)
     })
 
     it('should force has-sider with hasSider prop', () => {
       const wrapper = mount(() => (
         <Layout hasSider><LayoutContent>Content</LayoutContent></Layout>
       ))
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
     })
 
     it('should force no has-sider with hasSider=false even with sider', () => {
@@ -90,7 +90,7 @@ describe('layout', () => {
           <LayoutContent>Content</LayoutContent>
         </Layout>
       ))
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(false)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(false)
     })
 
     it('should remove has-sider when all siders unmount', async () => {
@@ -103,34 +103,34 @@ describe('layout', () => {
           <LayoutContent>C</LayoutContent>
         </Layout>
       ))
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
 
       show1.value = false
       await nextTick()
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
 
       show2.value = false
       await nextTick()
-      expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(false)
+      expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(false)
     })
   })
 
   it('should support rootClass', () => {
     const wrapper = mount(Layout, { props: { rootClass: 'my-root' } })
-    expect(wrapper.find('.yc-layout').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-layout').classes()).toContain('my-root')
   })
 
   describe('attrs passthrough', () => {
     it('should pass style and class on layout', () => {
       const wrapper = mount(() => <Layout class="custom-cls" style={{ color: 'red' }} />)
-      const el = wrapper.find('.yc-layout')
+      const el = wrapper.find('.sue-layout')
       expect(el.classes()).toContain('custom-cls')
       expect(el.attributes('style')).toContain('color: red')
     })
 
     it('should not duplicate custom class on layout', () => {
       const wrapper = mount(() => <Layout class="custom-cls" />)
-      expect(countClassName(wrapper.find('.yc-layout').attributes('class'), 'custom-cls')).toBe(1)
+      expect(countClassName(wrapper.find('.sue-layout').attributes('class'), 'custom-cls')).toBe(1)
     })
 
     it('should pass data attributes on layout', () => {
@@ -201,7 +201,7 @@ describe('layout', () => {
       const wrapper = mount(() => (
         <ConfigProvider direction="rtl"><Layout /></ConfigProvider>
       ))
-      expect(wrapper.find('.yc-layout-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-rtl').exists()).toBe(true)
     })
   })
 
@@ -213,14 +213,14 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-dark').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-dark').exists()).toBe(true)
       })
 
       it('should support light theme', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider theme="light">Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-light').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-light').exists()).toBe(true)
       })
     })
 
@@ -229,21 +229,21 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 200px')
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 200px')
       })
 
       it('should support custom number width', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider width={300}>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 300px')
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 300px')
       })
 
       it('should support percentage width', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider width="50%">Sider</LayoutSider></Layout>
         ))
-        const style = wrapper.find('.yc-layout-sider').attributes('style')!
+        const style = wrapper.find('.sue-layout-sider').attributes('style')!
         expect(style).toContain('width: 50%')
         expect(style).toContain('flex: 0 0 50%')
       })
@@ -252,7 +252,7 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider width="300">Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 300px')
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 300px')
       })
     })
 
@@ -261,8 +261,8 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider collapsible>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-trigger').exists()).toBe(false)
-        expect(wrapper.find('.yc-layout-sider-has-trigger').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-trigger').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-has-trigger').exists()).toBe(false)
       })
 
       it('should render trigger with trigger slot', () => {
@@ -273,8 +273,8 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-trigger').exists()).toBe(true)
-        expect(wrapper.find('.yc-layout-sider-has-trigger').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-trigger').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-has-trigger').exists()).toBe(true)
         expect(wrapper.find('.my-trigger').exists()).toBe(true)
       })
 
@@ -286,12 +286,12 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(false)
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 200px')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 200px')
 
-        await wrapper.find('.yc-layout-sider-trigger').trigger('click')
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(true)
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 80px')
+        await wrapper.find('.sue-layout-sider-trigger').trigger('click')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 80px')
       })
 
       it('should emit collapse and update:collapsed on trigger click', async () => {
@@ -303,7 +303,7 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        await wrapper.find('.yc-layout-sider-trigger').trigger('click')
+        await wrapper.find('.sue-layout-sider-trigger').trigger('click')
         expect(onCollapse).toHaveBeenCalledWith(true, 'clickTrigger')
 
         const sider = wrapper.findComponent(LayoutSider)
@@ -318,8 +318,8 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-trigger').exists()).toBe(false)
-        expect(wrapper.find('.yc-layout-sider-has-trigger').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-trigger').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-has-trigger').exists()).toBe(false)
       })
     })
 
@@ -328,8 +328,8 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider collapsed>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(true)
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 80px')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 80px')
       })
 
       it('should not toggle internally in controlled mode', async () => {
@@ -340,8 +340,8 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        await wrapper.find('.yc-layout-sider-trigger').trigger('click')
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(false)
+        await wrapper.find('.sue-layout-sider-trigger').trigger('click')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(false)
       })
 
       it('should not reapply defaultCollapsed when controlled collapsed becomes undefined', async () => {
@@ -354,12 +354,12 @@ describe('layout', () => {
           </Layout>
         ))
 
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(false)
 
         state.value = {}
         await nextTick()
 
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(false)
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(false)
       })
     })
 
@@ -367,7 +367,7 @@ describe('layout', () => {
       const wrapper = mount(() => (
         <Layout><LayoutSider defaultCollapsed>Sider</LayoutSider></Layout>
       ))
-      expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(true)
     })
 
     describe('collapsed width', () => {
@@ -375,14 +375,14 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider collapsed>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 80px')
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 80px')
       })
 
       it('should support custom collapsedWidth', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider collapsed collapsedWidth={60}>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider').attributes('style')).toContain('width: 60px')
+        expect(wrapper.find('.sue-layout-sider').attributes('style')).toContain('width: 60px')
       })
     })
 
@@ -391,7 +391,7 @@ describe('layout', () => {
         const wrapper = mount(() => (
           <Layout><LayoutSider collapsed collapsedWidth={0}>Sider</LayoutSider></Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-zero-width').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-zero-width').exists()).toBe(true)
       })
 
       it('should show zero-width trigger with trigger slot', () => {
@@ -402,7 +402,7 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-zero-width-trigger').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-zero-width-trigger').exists()).toBe(true)
       })
 
       it('should toggle on zero-width trigger click', async () => {
@@ -413,12 +413,12 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        await wrapper.find('.yc-layout-sider-zero-width-trigger').trigger('click')
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(true)
-        expect(wrapper.find('.yc-layout-sider-zero-width').exists()).toBe(true)
+        await wrapper.find('.sue-layout-sider-zero-width-trigger').trigger('click')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-zero-width').exists()).toBe(true)
 
-        await wrapper.find('.yc-layout-sider-zero-width-trigger').trigger('click')
-        expect(wrapper.find('.yc-layout-sider-collapsed').exists()).toBe(false)
+        await wrapper.find('.sue-layout-sider-zero-width-trigger').trigger('click')
+        expect(wrapper.find('.sue-layout-sider-collapsed').exists()).toBe(false)
       })
 
       it('should apply zeroWidthTriggerStyle', () => {
@@ -430,7 +430,7 @@ describe('layout', () => {
           </Layout>
         ))
         expect(
-          wrapper.find('.yc-layout-sider-zero-width-trigger').attributes('style'),
+          wrapper.find('.sue-layout-sider-zero-width-trigger').attributes('style'),
         ).toContain('background: rgb(255, 0, 0)')
       })
     })
@@ -444,7 +444,7 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-zero-width-trigger-right').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-zero-width-trigger-right').exists()).toBe(true)
       })
 
       it('should default to left direction', () => {
@@ -455,7 +455,7 @@ describe('layout', () => {
             </LayoutSider>
           </Layout>
         ))
-        expect(wrapper.find('.yc-layout-sider-zero-width-trigger-left').exists()).toBe(true)
+        expect(wrapper.find('.sue-layout-sider-zero-width-trigger-left').exists()).toBe(true)
       })
     })
 
@@ -530,7 +530,7 @@ describe('layout', () => {
           <LayoutSider><span class="inner">Hi</span></LayoutSider>
         </Layout>
       ))
-      expect(wrapper.find('.yc-layout-sider-children .inner').exists()).toBe(true)
+      expect(wrapper.find('.sue-layout-sider-children .inner').exists()).toBe(true)
     })
   })
 
@@ -539,11 +539,11 @@ describe('layout', () => {
     const wrapper = mount(() => (
       <Layout hasSider={hasSider.value}><LayoutContent>C</LayoutContent></Layout>
     ))
-    expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(false)
+    expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(false)
 
     hasSider.value = true
     await nextTick()
-    expect(wrapper.find('.yc-layout-has-sider').exists()).toBe(true)
+    expect(wrapper.find('.sue-layout-has-sider').exists()).toBe(true)
   })
 
   it('should render correct snapshot', () => {

@@ -42,37 +42,37 @@ describe('time-picker.semantic', () => {
     await nextTick()
 
     // Root
-    const root = wrapper.find('.yc-picker')
+    const root = wrapper.find('.sue-picker')
     expect(root.classes()).toContain('tp-root')
     expect((root.element as HTMLElement).style.backgroundColor).toBe('rgb(255, 0, 0)')
 
     // Prefix
-    const prefix = wrapper.find('.yc-picker-prefix')
+    const prefix = wrapper.find('.sue-picker-prefix')
     expect(prefix.classes()).toContain('tp-prefix')
     expect((prefix.element as HTMLElement).style.color).toBe('rgb(0, 128, 0)')
 
     // Input
-    const input = wrapper.find('.yc-picker-input input')
+    const input = wrapper.find('.sue-picker-input input')
     expect(input.classes()).toContain('tp-input')
     expect((input.element as HTMLInputElement).style.color).toBe('rgb(0, 0, 255)')
 
     // Suffix
-    const suffix = wrapper.find('.yc-picker-suffix')
+    const suffix = wrapper.find('.sue-picker-suffix')
     expect(suffix.classes()).toContain('tp-suffix')
     expect((suffix.element as HTMLElement).style.fontSize).toBe('20px')
 
     // Popup
-    const popup = document.querySelector('.yc-picker-dropdown') as HTMLElement | null
+    const popup = document.querySelector('.sue-picker-dropdown') as HTMLElement | null
     expect(popup).toBeTruthy()
     expect(popup?.classList.contains('tp-popup-root')).toBe(true)
     expect(popup?.style.backgroundColor).toBe('rgb(200, 200, 200)')
 
     // Popup content
-    const content = document.querySelector('.yc-picker-content')
+    const content = document.querySelector('.sue-picker-content')
     expect(content?.classList.contains('tp-popup-content')).toBe(true)
 
     // Popup item
-    const item = document.querySelector('.yc-picker-time-panel-cell')
+    const item = document.querySelector('.sue-picker-time-panel-cell')
     expect(item?.classList.contains('tp-popup-item')).toBe(true)
 
     await wrapper.setProps({ open: false })
@@ -102,11 +102,11 @@ describe('time-picker.semantic', () => {
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-picker')
+    const root = wrapper.find('.sue-picker')
     expect(root.classes()).toContain('tp-enabled-root')
     expect((root.element as HTMLElement).style.fontSize).toBe('18px')
 
-    const suffix = wrapper.find('.yc-picker-suffix')
+    const suffix = wrapper.find('.sue-picker-suffix')
     expect(suffix.classes()).toContain('tp-size-large')
   })
 
@@ -126,7 +126,7 @@ describe('time-picker.semantic', () => {
       </ConfigProvider>
     ))
 
-    const root = wrapper.find('.yc-picker')
+    const root = wrapper.find('.sue-picker')
     expect(root.classes()).toContain('ctx-root')
     expect(root.classes()).toContain('comp-root')
     expect((root.element as HTMLElement).style.margin).toBe('1px')
@@ -151,11 +151,11 @@ describe('time-picker.semantic', () => {
     })
     await nextTick()
 
-    expect(wrapper.find('.yc-picker-range').classes()).toContain('range-root')
-    expect((wrapper.find('.yc-picker-range').element as HTMLElement).style.borderWidth).toBe('2px')
-    expect(wrapper.findAll('.yc-picker-input input')[0]?.classes()).toContain('range-input')
+    expect(wrapper.find('.sue-picker-range').classes()).toContain('range-root')
+    expect((wrapper.find('.sue-picker-range').element as HTMLElement).style.borderWidth).toBe('2px')
+    expect(wrapper.findAll('.sue-picker-input input')[0]?.classes()).toContain('range-input')
 
-    const popup = document.querySelector('.yc-picker-dropdown') as HTMLElement | null
+    const popup = document.querySelector('.sue-picker-dropdown') as HTMLElement | null
     expect(popup?.classList.contains('range-popup-root')).toBe(true)
 
     await wrapper.setProps({ open: false })

@@ -25,7 +25,7 @@ function handleChange(val: { value: string, label: string }) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     label-in-value
     style="width: 120px"

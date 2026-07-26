@@ -34,55 +34,55 @@ function enterLoading(index: number) {
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-space-compact>
-      <yc-button type="primary" loading>
+  <sue-space direction="vertical">
+    <sue-space-compact>
+      <sue-button type="primary" loading>
         Submit
-      </yc-button>
-      <yc-dropdown :menu="{ items }">
-        <yc-button type="primary">
+      </sue-button>
+      <sue-dropdown :menu="{ items }">
+        <sue-button type="primary">
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-    <yc-space-compact size="small">
-      <yc-button type="primary" loading>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+    <sue-space-compact size="small">
+      <sue-button type="primary" loading>
         Submit
-      </yc-button>
-      <yc-dropdown :menu="{ items }">
-        <yc-button type="primary">
+      </sue-button>
+      <sue-dropdown :menu="{ items }">
+        <sue-button type="primary">
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-button type="primary" :loading="loadings[0]" @click="enterLoading(0)">
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-button type="primary" :loading="loadings[0]" @click="enterLoading(0)">
         Submit
-      </yc-button>
-      <yc-dropdown :menu="{ items }">
-        <yc-button type="primary">
+      </sue-button>
+      <sue-dropdown :menu="{ items }">
+        <sue-button type="primary">
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-button :loading="loadings[1]" @click="enterLoading(1)">
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-button :loading="loadings[1]" @click="enterLoading(1)">
         Submit
-      </yc-button>
-      <yc-dropdown :menu="{ items }">
-        <yc-button>
+      </sue-button>
+      <sue-dropdown :menu="{ items }">
+        <sue-button>
           <template #icon>
             <DownOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-  </yc-space>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+  </sue-space>
 </template>
 ```

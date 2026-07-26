@@ -56,7 +56,7 @@ function handleSelect(value: string) {
 </script>
 
 <template>
-  <yc-auto-complete
+  <sue-auto-complete
     :popup-match-select-width="252"
     style="width: 300px"
     :options="options"
@@ -64,6 +64,6 @@ function handleSelect(value: string) {
     :show-search="{ onSearch: handleSearch }"
     @select="handleSelect"
   >
-    <yc-input-search size="large" placeholder="input here" enter-button />
-  </yc-auto-complete>
+    <sue-input-search size="large" placeholder="input here" enter-button />
+  </sue-auto-complete>
 </template>

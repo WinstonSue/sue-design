@@ -35,14 +35,14 @@ function handleCreate(values: Values) {
 </script>
 
 <template>
-  <yc-space direction="vertical" style="width: 100%">
-    <yc-button type="primary" @click="open = true">
+  <sue-space direction="vertical" style="width: 100%">
+    <sue-button type="primary" @click="open = true">
       New Collection
-    </yc-button>
+    </sue-button>
     <pre>{{ JSON.stringify(formValues, null, 2) }}</pre>
-  </yc-space>
+  </sue-space>
 
-  <yc-modal
+  <sue-modal
     v-model:open="open"
     title="Create a new collection"
     ok-text="Create"
@@ -51,7 +51,7 @@ function handleCreate(values: Values) {
     @cancel="open = false"
     @ok="formRef?.submit?.()"
   >
-    <yc-form
+    <sue-form
       ref="formRef"
       layout="vertical"
       name="form_in_modal"
@@ -59,27 +59,27 @@ function handleCreate(values: Values) {
       clear-on-destroy
       @finish="handleCreate"
     >
-      <yc-form-item
+      <sue-form-item
         name="title"
         label="Title"
         :rules="[{ required: true, message: 'Please input the title of collection!' }]"
       >
-        <yc-input v-model:value="model.title" />
-      </yc-form-item>
-      <yc-form-item name="description" label="Description">
-        <yc-textarea v-model:value="model.description" />
-      </yc-form-item>
-      <yc-form-item name="modifier" class="collection-create-form_last-form-item">
-        <yc-radio-group v-model:value="model.modifier">
-          <yc-radio value="public">
+        <sue-input v-model:value="model.title" />
+      </sue-form-item>
+      <sue-form-item name="description" label="Description">
+        <sue-textarea v-model:value="model.description" />
+      </sue-form-item>
+      <sue-form-item name="modifier" class="collection-create-form_last-form-item">
+        <sue-radio-group v-model:value="model.modifier">
+          <sue-radio value="public">
             Public
-          </yc-radio>
-          <yc-radio value="private">
+          </sue-radio>
+          <sue-radio value="private">
             Private
-          </yc-radio>
-        </yc-radio-group>
-      </yc-form-item>
-    </yc-form>
-  </yc-modal>
+          </sue-radio>
+        </sue-radio-group>
+      </sue-form-item>
+    </sue-form>
+  </sue-modal>
 </template>
 ```

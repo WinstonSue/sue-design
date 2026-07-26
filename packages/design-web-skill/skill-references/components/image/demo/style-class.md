@@ -38,9 +38,9 @@ const previewImageStyles = {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-image v-bind="sharedProps" :styles="imageStyles" />
-    <yc-image v-bind="sharedProps" :styles="previewImageStyles" :preview="{ open: false }" />
-  </yc-flex>
+  <sue-flex gap="middle">
+    <sue-image v-bind="sharedProps" :styles="imageStyles" />
+    <sue-image v-bind="sharedProps" :styles="previewImageStyles" :preview="{ open: false }" />
+  </sue-flex>
 </template>
 ```

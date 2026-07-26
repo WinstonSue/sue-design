@@ -14,39 +14,39 @@ const ellipsis = ref(true)
 </script>
 
 <template>
-  <yc-switch v-model:checked="ellipsis" />
+  <sue-switch v-model:checked="ellipsis" />
 
-  <yc-editable-paragraph :ellipsis="ellipsis">
+  <sue-editable-paragraph :ellipsis="ellipsis">
     Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team.
-  </yc-editable-paragraph>
+  </sue-editable-paragraph>
 
-  <yc-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
+  <sue-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
     Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team. Ant
     Design, a design language for background applications, is refined by Ant UED Team.
-  </yc-editable-paragraph>
+  </sue-editable-paragraph>
 
-  <yc-editable-text
+  <sue-editable-text
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
     Antdv Next, a design language for background applications, is refined by Ant UED Team.
-  </yc-editable-text>
+  </sue-editable-text>
 
-  <yc-editable-text
+  <sue-editable-text
     code
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
     Antdv Next, a design language for background applications, is refined by Ant UED Team.
-  </yc-editable-text>
+  </sue-editable-text>
 </template>
 ```

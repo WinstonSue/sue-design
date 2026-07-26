@@ -8,62 +8,62 @@ Custom action.
 
 ```vue
 <template>
-  <yc-alert
+  <sue-alert
     title="Success Tips"
     type="success"
     show-icon
     closable
   >
     <template #action>
-      <yc-button type="text" size="small">
+      <sue-button type="text" size="small">
         UNDO
-      </yc-button>
+      </sue-button>
     </template>
-  </yc-alert>
+  </sue-alert>
   <br>
-  <yc-alert
+  <sue-alert
     title="Error Text"
     show-icon
     description="Error Description Error Description Error Description Error Description"
     type="error"
   >
     <template #action>
-      <yc-button size="small" danger>
+      <sue-button size="small" danger>
         Detail
-      </yc-button>
+      </sue-button>
     </template>
-  </yc-alert>
+  </sue-alert>
   <br>
-  <yc-alert
+  <sue-alert
     title="Warning Text"
     type="warning"
     closable
   >
     <template #action>
-      <yc-space>
-        <yc-button size="small" type="text">
+      <sue-space>
+        <sue-button size="small" type="text">
           Done
-        </yc-button>
-      </yc-space>
+        </sue-button>
+      </sue-space>
     </template>
-  </yc-alert>
+  </sue-alert>
   <br>
-  <yc-alert
+  <sue-alert
     title="Info Text"
     description="Info Description Info Description Info Description Info Description"
     type="info"
     closable
   >
     <template #action>
-      <yc-space direction="vertical">
-        <yc-button size="small" type="primary">
+      <sue-space direction="vertical">
+        <sue-button size="small" type="primary">
           Accept
-        </yc-button>
-        <yc-button size="small" danger ghost>
+        </sue-button>
+        <sue-button size="small" danger ghost>
           Decline
-        </yc-button>
-      </yc-space>
+        </sue-button>
+      </sue-space>
     </template>
-  </yc-alert>
+  </sue-alert>
 </template>
 ```

@@ -73,15 +73,15 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*HdS6Q5vUCDcAAA
 ## API
 
 ```html
-<yc-layout>
-  <yc-layout-header>header</yc-layout-header>
-  <yc-layout>
-    <yc-layout-sider>left sidebar</yc-layout-sider>
-    <yc-layout-content>main content</yc-layout-content>
-    <yc-layout-sider>right sidebar</yc-layout-sider>
-  </yc-layout>
-  <yc-layout-footer>footer</yc-layout-footer>
-</yc-layout>
+<sue-layout>
+  <sue-layout-header>header</sue-layout-header>
+  <sue-layout>
+    <sue-layout-sider>left sidebar</sue-layout-sider>
+    <sue-layout-content>main content</sue-layout-content>
+    <sue-layout-sider>right sidebar</sue-layout-sider>
+  </sue-layout>
+  <sue-layout-footer>footer</sue-layout-footer>
+</sue-layout>
 ```
 
 ### Layout

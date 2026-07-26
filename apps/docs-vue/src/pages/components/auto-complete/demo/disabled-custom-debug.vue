@@ -10,11 +10,11 @@ Disabled custom input debug.
 </script>
 
 <template>
-  <yc-flex :gap="12" wrap>
-    <yc-input disabled placeholder="Regular Input" />
-    <yc-auto-complete disabled>
-      <yc-textarea disabled />
-    </yc-auto-complete>
-    <yc-select disabled :options="[]" />
-  </yc-flex>
+  <sue-flex :gap="12" wrap>
+    <sue-input disabled placeholder="Regular Input" />
+    <sue-auto-complete disabled>
+      <sue-textarea disabled />
+    </sue-auto-complete>
+    <sue-select disabled :options="[]" />
+  </sue-flex>
 </template>

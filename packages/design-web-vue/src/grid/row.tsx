@@ -131,7 +131,7 @@ const Row = defineComponent<RowProps>(
     }
   },
   {
-    name: 'YcRow',
+    name: 'SueRow',
     inheritAttrs: false,
   },
 )

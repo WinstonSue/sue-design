@@ -19,18 +19,18 @@ function cancel() {
 </script>
 
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-flex gap="small" wrap>
-      <yc-button-group-confirm :on-confirm="delay" :on-cancel="cancel" />
-      <yc-button-group-confirm
+  <sue-flex gap="small" vertical>
+    <sue-flex gap="small" wrap>
+      <sue-button-group-confirm :on-confirm="delay" :on-cancel="cancel" />
+      <sue-button-group-confirm
         confirm-text="Save"
         cancel-text="Back"
         :on-confirm="delay"
         :on-cancel="cancel"
       />
-    </yc-flex>
-    <yc-flex gap="small" wrap>
-      <yc-button-group-confirm
+    </sue-flex>
+    <sue-flex gap="small" wrap>
+      <sue-button-group-confirm
         size="small"
         confirm-text="Delete"
         :on-confirm="delay"
@@ -38,7 +38,7 @@ function cancel() {
         :confirm-props="{ danger: true }"
         :cancel-props="{ type: 'dashed' }"
       />
-      <yc-button-group-confirm
+      <sue-button-group-confirm
         size="large"
         confirm-text="Publish"
         cancel-text="Draft"
@@ -47,6 +47,6 @@ function cancel() {
         :confirm-props="{ color: 'green', variant: 'solid' }"
         :cancel-props="{ type: 'text' }"
       />
-    </yc-flex>
-  </yc-flex>
+    </sue-flex>
+  </sue-flex>
 </template>

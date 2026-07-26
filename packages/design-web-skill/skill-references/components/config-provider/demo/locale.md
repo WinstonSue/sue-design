@@ -125,17 +125,17 @@ function confirm() {
 <template>
   <div style="margin-bottom: 16px;">
     <span style="margin-inline-end: 16px;">Change locale of components:</span>
-    <yc-radio-group v-model:value="localeName">
-      <yc-radio-button value="en-US">
+    <sue-radio-group v-model:value="localeName">
+      <sue-radio-button value="en-US">
         English
-      </yc-radio-button>
-      <yc-radio-button value="zh-CN">
+      </sue-radio-button>
+      <sue-radio-button value="zh-CN">
         中文
-      </yc-radio-button>
-    </yc-radio-group>
+      </sue-radio-button>
+    </sue-radio-group>
   </div>
-  <yc-config-provider :locale="locale">
-    <yc-space
+  <sue-config-provider :locale="locale">
+    <sue-space
       vertical
       :size="[0, 16]"
       :style="{
@@ -144,90 +144,90 @@ function confirm() {
         borderTop: `1px solid ${token.colorBorder}`,
       }"
     >
-      <yc-pagination :default-current="1" :total="50" show-size-changer />
-      <yc-space wrap>
-        <yc-select show-search style="width: 200px" :options="selectOptions" />
-        <yc-date-picker />
-        <yc-time-picker />
-        <yc-range-picker />
-      </yc-space>
-      <yc-space wrap>
-        <yc-button type="primary" @click="showModal">
+      <sue-pagination :default-current="1" :total="50" show-size-changer />
+      <sue-space wrap>
+        <sue-select show-search style="width: 200px" :options="selectOptions" />
+        <sue-date-picker />
+        <sue-time-picker />
+        <sue-range-picker />
+      </sue-space>
+      <sue-space wrap>
+        <sue-button type="primary" @click="showModal">
           Show Modal
-        </yc-button>
-        <yc-button @click="info">
+        </sue-button>
+        <sue-button @click="info">
           Show info
-        </yc-button>
-        <yc-button @click="confirm">
+        </sue-button>
+        <sue-button @click="confirm">
           Show confirm
-        </yc-button>
-        <yc-popconfirm title="Question?">
+        </sue-button>
+        <sue-popconfirm title="Question?">
           <a href="#">Click to confirm</a>
-        </yc-popconfirm>
-      </yc-space>
-      <yc-transfer :data-source="[]" show-search :target-keys="[]" />
+        </sue-popconfirm>
+      </sue-space>
+      <sue-transfer :data-source="[]" show-search :target-keys="[]" />
       <div :style="{ width: '320px', border: `1px solid ${token.colorBorder}`, borderRadius: '8px' }">
-        <yc-calendar :fullscreen="false" :value="dayjs()" />
+        <sue-calendar :fullscreen="false" :value="dayjs()" />
       </div>
-      <yc-form
+      <sue-form
         :model="formState"
         auto-complete="off"
         :label-col="{ sm: { span: 4 } }"
         :wrapper-col="{ span: 6 }"
       >
-        <yc-form-item label="Username" name="username" :rules="[{ required: true }]">
-          <yc-input v-model:value="formState.username" :style="{ width: '200px' }" />
-        </yc-form-item>
-        <yc-form-item
+        <sue-form-item label="Username" name="username" :rules="[{ required: true }]">
+          <sue-input v-model:value="formState.username" :style="{ width: '200px' }" />
+        </sue-form-item>
+        <sue-form-item
           label="Age"
           name="age"
           :rules="[{ type: 'number', min: 0, max: 99 }]"
         >
-          <yc-input-number v-model:value="formState.age" :style="{ width: '200px' }" />
-        </yc-form-item>
-        <yc-form-item :wrapper-col="{ offset: 2, span: 6 }">
-          <yc-button type="primary" html-type="submit">
+          <sue-input-number v-model:value="formState.age" :style="{ width: '200px' }" />
+        </sue-form-item>
+        <sue-form-item :wrapper-col="{ offset: 2, span: 6 }">
+          <sue-button type="primary" html-type="submit">
             Submit
-          </yc-button>
-        </yc-form-item>
-      </yc-form>
-      <yc-table :data-source="[]" :columns="columns" />
-      <yc-modal v-model:open="open" title="Locale Modal" @cancel="hideModal">
+          </sue-button>
+        </sue-form-item>
+      </sue-form>
+      <sue-table :data-source="[]" :columns="columns" />
+      <sue-modal v-model:open="open" title="Locale Modal" @cancel="hideModal">
         <p>Locale Modal</p>
-      </yc-modal>
-      <yc-space wrap :size="80">
-        <yc-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
-        <yc-image
+      </sue-modal>
+      <sue-space wrap :size="80">
+        <sue-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
+        <sue-image
           :width="160"
           src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
         />
-      </yc-space>
-      <yc-upload v-model:file-list="fileList" list-type="picture-card">
+      </sue-space>
+      <sue-upload v-model:file-list="fileList" list-type="picture-card">
         <div style="padding: 8px 0">
           Upload
         </div>
-      </yc-upload>
-      <yc-divider title-placement="start">
+      </sue-upload>
+      <sue-divider title-placement="start">
         Tour
-      </yc-divider>
-      <yc-button type="primary" @click="tourOpen = true">
+      </sue-divider>
+      <sue-button type="primary" @click="tourOpen = true">
         Begin Tour
-      </yc-button>
-      <yc-space>
-        <yc-button ref="tourRef1">
+      </sue-button>
+      <sue-space>
+        <sue-button ref="tourRef1">
           Upload
-        </yc-button>
-        <yc-button ref="tourRef2" type="primary">
+        </sue-button>
+        <sue-button ref="tourRef2" type="primary">
           Save
-        </yc-button>
-        <yc-button ref="tourRef3">
+        </sue-button>
+        <sue-button ref="tourRef3">
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-space>
-      <yc-tour v-model:open="tourOpen" :steps="steps" />
-    </yc-space>
-  </yc-config-provider>
+        </sue-button>
+      </sue-space>
+      <sue-tour v-model:open="tourOpen" :steps="steps" />
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```

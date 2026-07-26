@@ -24,7 +24,7 @@ const semantics = computed(() => [
   >
     <template #default="{ classes }">
       <div style="width: 100%">
-        <yc-input
+        <sue-input
           default-value="Hello, Antdv-Next"
           show-count
           allow-clear
@@ -36,7 +36,7 @@ const semantics = computed(() => [
           <template #suffix>
             <EditOutlined />
           </template>
-        </yc-input>
+        </sue-input>
       </div>
     </template>
   </SemanticPreview>

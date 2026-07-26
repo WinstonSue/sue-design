@@ -22,5 +22,5 @@ const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => 
 </script>
 
 <template>
-  <yc-pagination :total="500" :item-render="itemRender" />
+  <sue-pagination :total="500" :item-render="itemRender" />
 </template>

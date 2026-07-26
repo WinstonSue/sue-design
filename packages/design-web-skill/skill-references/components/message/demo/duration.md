@@ -23,8 +23,8 @@ function success() {
 
 <template>
   <ContextHolder />
-  <yc-button @click="success">
+  <sue-button @click="success">
     Customized display duration
-  </yc-button>
+  </sue-button>
 </template>
 ```

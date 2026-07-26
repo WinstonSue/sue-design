@@ -49,8 +49,8 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
 </script>
 
 <template>
-  <yc-flex vertical gap="small">
-    <yc-table
+  <sue-flex vertical gap="small">
+    <sue-table
       bordered
       class="custom-summary-table"
       :columns="columns"
@@ -58,36 +58,36 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
       :pagination="false"
     >
       <template #summary="pageData">
-        <yc-table-summary>
-          <yc-table-summary-row>
-            <yc-table-summary-cell :index="0">
+        <sue-table-summary>
+          <sue-table-summary-row>
+            <sue-table-summary-cell :index="0">
               Total
-            </yc-table-summary-cell>
-            <yc-table-summary-cell :index="1">
-              <yc-editable-text type="danger">
+            </sue-table-summary-cell>
+            <sue-table-summary-cell :index="1">
+              <sue-editable-text type="danger">
                 {{ pageData.reduce((sum, item) => sum + item.borrow, 0) }}
-              </yc-editable-text>
-            </yc-table-summary-cell>
-            <yc-table-summary-cell :index="2">
-              <yc-editable-text>
+              </sue-editable-text>
+            </sue-table-summary-cell>
+            <sue-table-summary-cell :index="2">
+              <sue-editable-text>
                 {{ pageData.reduce((sum, item) => sum + item.repayment, 0) }}
-              </yc-editable-text>
-            </yc-table-summary-cell>
-          </yc-table-summary-row>
-          <yc-table-summary-row>
-            <yc-table-summary-cell :index="0">
+              </sue-editable-text>
+            </sue-table-summary-cell>
+          </sue-table-summary-row>
+          <sue-table-summary-row>
+            <sue-table-summary-cell :index="0">
               Balance
-            </yc-table-summary-cell>
-            <yc-table-summary-cell :index="1" :col-span="2">
-              <yc-editable-text type="danger">
+            </sue-table-summary-cell>
+            <sue-table-summary-cell :index="1" :col-span="2">
+              <sue-editable-text type="danger">
                 {{ pageData.reduce((sum, item) => sum + item.borrow - item.repayment, 0) }}
-              </yc-editable-text>
-            </yc-table-summary-cell>
-          </yc-table-summary-row>
-        </yc-table-summary>
+              </sue-editable-text>
+            </sue-table-summary-cell>
+          </sue-table-summary-row>
+        </sue-table-summary>
       </template>
-    </yc-table>
-    <yc-table
+    </sue-table>
+    <sue-table
       bordered
       class="custom-summary-table"
       :columns="fixedColumns"
@@ -96,24 +96,24 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
       :scroll="{ x: 2000, y: 500 }"
     >
       <template #summary>
-        <yc-table-summary fixed>
-          <yc-table-summary-row>
-            <yc-table-summary-cell :index="0">
+        <sue-table-summary fixed>
+          <sue-table-summary-row>
+            <sue-table-summary-cell :index="0">
               Summary
-            </yc-table-summary-cell>
-            <yc-table-summary-cell :index="1">
+            </sue-table-summary-cell>
+            <sue-table-summary-cell :index="1">
               This is a summary content
-            </yc-table-summary-cell>
-          </yc-table-summary-row>
-        </yc-table-summary>
+            </sue-table-summary-cell>
+          </sue-table-summary-row>
+        </sue-table-summary>
       </template>
-    </yc-table>
-  </yc-flex>
+    </sue-table>
+  </sue-flex>
 </template>
 
 <style>
-.custom-summary-table .yc-table-body,
-.custom-summary-table .yc-table-content {
+.custom-summary-table .sue-table-body,
+.custom-summary-table .sue-table-content {
   scrollbar-width: thin;
   scrollbar-color: #eaeaea transparent;
 }

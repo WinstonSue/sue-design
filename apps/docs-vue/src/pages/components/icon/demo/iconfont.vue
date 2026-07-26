@@ -15,9 +15,9 @@ const IconFont = createFromIconfontCN({
 </script>
 
 <template>
-  <yc-space>
+  <sue-space>
     <IconFont type="icon-tuichu" />
     <IconFont type="icon-facebook" style="color: '#1877F2'" />
     <IconFont type="icon-twitter" />
-  </yc-space>
+  </sue-space>
 </template>

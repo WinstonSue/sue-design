@@ -55,7 +55,7 @@ const SkeletonAvatar = defineComponent<SkeletonAvatarProps>(
     }
   },
   {
-    name: 'YcSkeletonAvatar',
+    name: 'SueSkeletonAvatar',
     inheritAttrs: false,
   },
 )

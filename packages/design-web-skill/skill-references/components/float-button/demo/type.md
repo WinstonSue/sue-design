@@ -12,15 +12,15 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-float-button type="primary" style="inset-inline-end: 24px;">
+  <sue-float-button type="primary" style="inset-inline-end: 24px;">
     <template #icon>
       <QuestionCircleOutlined />
     </template>
-  </yc-float-button>
-  <yc-float-button type="default" style="inset-inline-end: 94px;">
+  </sue-float-button>
+  <sue-float-button type="default" style="inset-inline-end: 94px;">
     <template #icon>
       <QuestionCircleOutlined />
     </template>
-  </yc-float-button>
+  </sue-float-button>
 </template>
 ```

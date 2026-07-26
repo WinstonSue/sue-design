@@ -169,7 +169,7 @@ const demoStyle = computed(() => {
   }
   if (background) {
     if (background === 'grey') {
-      styles.backgroundColor = 'var(--yc-color-bg-layout)'
+      styles.backgroundColor = 'var(--sue-color-bg-layout)'
     }
   }
   return styles
@@ -188,10 +188,10 @@ const cls = computed(() => {
     cls.push('border-primary')
   }
   if (simplify) {
-    cls.push('yc-doc-demo-box-simplify')
+    cls.push('sue-doc-demo-box-simplify')
   }
   if (debug) {
-    cls.push('yc-doc-demo-box-debug')
+    cls.push('sue-doc-demo-box-debug')
   }
   return cls
 })
@@ -199,19 +199,19 @@ const cls = computed(() => {
 </script>
 
 <template>
-  <section v-if="!hidden" :id="id" class="yc-doc-demo-box border-solid border-color-split border-1px" :class="cls">
+  <section v-if="!hidden" :id="id" class="sue-doc-demo-box border-solid border-color-split border-1px" :class="cls">
     <template v-if="simplify">
-      <section class="vp-raw yc-doc-demo-box-demo">
+      <section class="vp-raw sue-doc-demo-box-demo">
         <component :is="component" v-if="demo?.component" />
       </section>
     </template>
     <template v-else>
       <!-- Preview area: always visible, shows live-compiled or original component -->
-      <section v-if="!iframe" class="vp-raw yc-doc-demo-box-demo" :style="demoStyle">
+      <section v-if="!iframe" class="vp-raw sue-doc-demo-box-demo" :style="demoStyle">
         <Suspense>
           <component :is="liveComponent || component" v-if="liveComponent || demo?.component" />
           <template #fallback>
-            <yc-skeleton active :paragraph="{ rows: 5 }" />
+            <sue-skeleton active :paragraph="{ rows: 5 }" />
           </template>
         </Suspense>
       </section>
@@ -219,12 +219,12 @@ const cls = computed(() => {
         <CodeIframe :src="id" :height="iframe" />
       </template>
       <!-- Compile error hint -->
-      <div v-if="compileError && showCode" class="yc-doc-demo-box-compile-error">
+      <div v-if="compileError && showCode" class="sue-doc-demo-box-compile-error">
         <pre>{{ compileError }}</pre>
       </div>
       <!-- Meta: title, description, actions -->
-      <section class="yc-doc-demo-box-meta markdown">
-        <div class="yc-doc-demo-box-title">
+      <section class="sue-doc-demo-box-meta markdown">
+        <div class="sue-doc-demo-box-title">
           <a ref="titleRef" :href="`#${id}`" @click="handleScroll">
             <slot />
           </a>
@@ -232,46 +232,46 @@ const cls = computed(() => {
             <EditOutlined class="color-text-tertiary" />
           </a>
         </div>
-        <div v-if="description" class="pt-18px pb-24px px-12px yc-doc-demo-box-meta-description">
+        <div v-if="description" class="pt-18px pb-24px px-12px sue-doc-demo-box-meta-description">
           <div v-html="description" />
         </div>
-        <yc-flex class="yc-doc-demo-box-actions " wrap gap="middle">
-          <a class="yc-doc-demo-box-code-action" @click="handleStackBlitz">
-            <yc-tooltip :title="t('ui.codeDemo.action.stackblitz')">
+        <sue-flex class="sue-doc-demo-box-actions " wrap gap="middle">
+          <a class="sue-doc-demo-box-code-action" @click="handleStackBlitz">
+            <sue-tooltip :title="t('ui.codeDemo.action.stackblitz')">
               <ThunderboltOutlined />
-            </yc-tooltip>
+            </sue-tooltip>
           </a>
-          <a class="yc-doc-demo-box-code-action" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
-            <yc-tooltip :title="t('ui.codeDemo.action.externalLink')">
+          <a class="sue-doc-demo-box-code-action" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
+            <sue-tooltip :title="t('ui.codeDemo.action.externalLink')">
               <ExternalLink />
-            </yc-tooltip>
+            </sue-tooltip>
           </a>
-          <div class="yc-doc-demo-box-expand-icon yc-doc-demo-box-code-action" @click="handleShowCode">
-            <yc-tooltip :title="t(`ui.codeDemo.action.${showCode ? 'expandedCode' : 'expandCode'}`)">
+          <div class="sue-doc-demo-box-expand-icon sue-doc-demo-box-code-action" @click="handleShowCode">
+            <sue-tooltip :title="t(`ui.codeDemo.action.${showCode ? 'expandedCode' : 'expandCode'}`)">
               <ExpandIcon :expanded="showCode" />
-            </yc-tooltip>
+            </sue-tooltip>
           </div>
-        </yc-flex>
+        </sue-flex>
       </section>
       <!-- Code editor (only when expanded) -->
       <template v-if="showCode">
-        <div class="yc-doc-demo-box-code-tabs">
-          <yc-tabs
+        <div class="sue-doc-demo-box-code-tabs">
+          <sue-tabs
             v-model:active-key="activeCodeType"
             centered
             size="small"
           >
-            <yc-tab-pane key="ts" :tab="t('ui.codeDemo.type.typescript')" />
-            <yc-tab-pane key="js" :tab="t('ui.codeDemo.type.javascript')" />
-          </yc-tabs>
+            <sue-tab-pane key="ts" :tab="t('ui.codeDemo.type.typescript')" />
+            <sue-tab-pane key="js" :tab="t('ui.codeDemo.type.javascript')" />
+          </sue-tabs>
         </div>
-        <div class="yc-doc-demo-box-code">
-          <yc-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
-            <div class="yc-doc-demo-box-code-copy" :class="copied ? 'yc-doc-demo-box-code-copied' : ''" @click="copy()">
+        <div class="sue-doc-demo-box-code">
+          <sue-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
+            <div class="sue-doc-demo-box-code-copy" :class="copied ? 'sue-doc-demo-box-code-copied' : ''" @click="copy()">
               <CopyOutlined v-if="!copied" />
               <CheckOutlined v-else />
             </div>
-          </yc-tooltip>
+          </sue-tooltip>
           <SandpackProvider
             template="vite-vue-ts"
             :files="sandpackFiles"
@@ -285,7 +285,7 @@ const cls = computed(() => {
           </SandpackProvider>
         </div>
         <!-- Collapse button at bottom -->
-        <div class="yc-doc-demo-box-collapse-btn" @click="handleShowCode">
+        <div class="sue-doc-demo-box-collapse-btn" @click="handleShowCode">
           <ExpandIcon :expanded="showCode" />
           <span>{{ t('ui.codeDemo.action.expandedCode') }}</span>
         </div>
@@ -295,7 +295,7 @@ const cls = computed(() => {
 </template>
 
 <style lang="less" scoped>
-.yc-doc-demo-box {
+.sue-doc-demo-box {
   @apply bg-container;
 
   break-inside: avoid;
@@ -318,15 +318,15 @@ const cls = computed(() => {
     @apply bg-container;
     padding: 42px 24px 50px;
     border-radius: 8px 8px 0 0;
-    border-bottom: 1px solid var(--yc-color-split);
+    border-bottom: 1px solid var(--sue-color-split);
   }
 
   &-compile-error {
     padding: 8px 16px;
-    background: var(--yc-color-error-bg);
-    border-top: 1px solid var(--yc-color-error-border);
+    background: var(--sue-color-error-bg);
+    border-top: 1px solid var(--sue-color-error-border);
     font-size: 12px;
-    color: var(--yc-color-error);
+    color: var(--sue-color-error);
     overflow: auto;
     max-height: 120px;
 
@@ -343,7 +343,7 @@ const cls = computed(() => {
     border: none;
     background: transparent;
 
-    .yc-doc-demo-box-demo {
+    .sue-doc-demo-box-demo {
       padding: 0;
       border-bottom: 0;
       background: transparent;
@@ -365,7 +365,7 @@ const cls = computed(() => {
 
   &-title {
     @apply ml-16px;
-    background-color: var(--yc-color-bg-container);
+    background-color: var(--sue-color-bg-container);
     position: absolute;
     top: -16px;
     padding: 1px 8px;
@@ -381,11 +381,11 @@ const cls = computed(() => {
     display: flex;
     justify-content: center;
     padding: 12px 0;
-    border-top: 1px dashed var(--yc-color-split);
+    border-top: 1px dashed var(--sue-color-split);
     opacity: 0.7;
     transition: opacity 0.3s;
 
-    .yc-doc-demo-box-code-action {
+    .sue-doc-demo-box-code-action {
       position: relative;
       display: flex;
       align-items: center;
@@ -403,14 +403,14 @@ const cls = computed(() => {
     justify-content: center;
     gap: 6px;
     padding: 10px 0;
-    border-top: 1px dashed var(--yc-color-split);
+    border-top: 1px dashed var(--sue-color-split);
     cursor: pointer;
-    color: var(--yc-color-text-secondary);
+    color: var(--sue-color-text-secondary);
     font-size: 13px;
     transition: color 0.2s;
 
     &:hover {
-      color: var(--yc-color-primary);
+      color: var(--sue-color-primary);
     }
   }
 
@@ -464,9 +464,9 @@ const cls = computed(() => {
     }
 
     &-tabs {
-      border-top: 1px dashed var(--yc-color-split);
+      border-top: 1px dashed var(--sue-color-split);
 
-      :deep(.yc-tabs-nav) {
+      :deep(.sue-tabs-nav) {
         @apply mb-0;
       }
     }
@@ -476,12 +476,12 @@ const cls = computed(() => {
       right: 10px;
       top: 10px;
       cursor: pointer;
-      color: var(--yc-color-icon);
+      color: var(--sue-color-icon);
       z-index: 10;
     }
 
     &-copied {
-      color: var(--yc-color-success);
+      color: var(--sue-color-success);
     }
   }
 }

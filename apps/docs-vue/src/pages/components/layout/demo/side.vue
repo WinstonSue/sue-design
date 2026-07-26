@@ -63,24 +63,24 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-layout class="side-layout">
-    <yc-layout-sider v-model:collapsed="collapsed" collapsible>
+  <sue-layout class="side-layout">
+    <sue-layout-sider v-model:collapsed="collapsed" collapsible>
       <template #trigger>
         <RightOutlined v-if="collapsed" />
         <LeftOutlined v-else />
       </template>
       <div class="demo-logo-vertical" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="inline"
         :default-selected-keys="['1']"
         :items="items"
       />
-    </yc-layout-sider>
-    <yc-layout>
-      <yc-layout-header class="side-header" :style="{ background: token.colorBgContainer }" />
-      <yc-layout-content class="side-content">
-        <yc-breadcrumb class="side-breadcrumb" :items="breadcrumbItems" />
+    </sue-layout-sider>
+    <sue-layout>
+      <sue-layout-header class="side-header" :style="{ background: token.colorBgContainer }" />
+      <sue-layout-content class="side-content">
+        <sue-breadcrumb class="side-breadcrumb" :items="breadcrumbItems" />
         <div
           class="side-content-box"
           :style="{
@@ -90,12 +90,12 @@ const breadcrumbItems: BreadcrumbItemType[] = [
         >
           Bill is a cat.
         </div>
-      </yc-layout-content>
-      <yc-layout-footer class="side-footer">
+      </sue-layout-content>
+      <sue-layout-footer class="side-footer">
         Antdv Next ©{{ year }} Created by Ant UED
-      </yc-layout-footer>
-    </yc-layout>
-  </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
+  </sue-layout>
 </template>
 
 <style scoped>

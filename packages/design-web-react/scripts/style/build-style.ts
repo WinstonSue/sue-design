@@ -7,7 +7,7 @@ const packageRoot = path.resolve(__dirname, '../..')
 
 /**
  * Extract via vitest so @ant-design/* / @rc-component/* CJS packages are inlined
- * (same deps.inline as unit tests). Output: dist/yc.css
+ * (same deps.inline as unit tests). Output: dist/sue.css
  */
 async function buildStyle() {
   await new Promise<void>((resolve, reject) => {

@@ -2,31 +2,31 @@
 
 exports[`descriptions > matches snapshot with basic props 1`] = `
 <div
-  class="yc-descriptions yc-descriptions-bordered css-var-root"
+  class="sue-descriptions sue-descriptions-bordered css-var-root"
 >
   <div
-    class="yc-descriptions-header"
+    class="sue-descriptions-header"
   >
     <div
-      class="yc-descriptions-title"
+      class="sue-descriptions-title"
     >
       User Info
     </div>
     <!---->
   </div>
   <div
-    class="yc-descriptions-view"
+    class="sue-descriptions-view"
   >
     <table>
       <tbody>
         
         <tr
-          class="yc-descriptions-row"
+          class="sue-descriptions-row"
         >
           
           
           <th
-            class="yc-descriptions-item-label"
+            class="sue-descriptions-item-label"
             colspan="1"
           >
             <span>
@@ -35,7 +35,7 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
             <!---->
           </th>
           <td
-            class="yc-descriptions-item-content"
+            class="sue-descriptions-item-content"
             colspan="1"
           >
             <!---->
@@ -46,7 +46,7 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
           
           
           <th
-            class="yc-descriptions-item-label"
+            class="sue-descriptions-item-label"
             colspan="1"
           >
             <span>
@@ -55,7 +55,7 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
             <!---->
           </th>
           <td
-            class="yc-descriptions-item-content"
+            class="sue-descriptions-item-content"
             colspan="1"
           >
             <!---->
@@ -67,12 +67,12 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
           
         </tr>
         <tr
-          class="yc-descriptions-row"
+          class="sue-descriptions-row"
         >
           
           
           <th
-            class="yc-descriptions-item-label"
+            class="sue-descriptions-item-label"
             colspan="1"
           >
             <span>
@@ -81,7 +81,7 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
             <!---->
           </th>
           <td
-            class="yc-descriptions-item-content"
+            class="sue-descriptions-item-content"
             colspan="3"
           >
             <!---->
@@ -101,29 +101,29 @@ exports[`descriptions > matches snapshot with basic props 1`] = `
 
 exports[`descriptions > matches snapshot with vertical layout 1`] = `
 <div
-  class="yc-descriptions css-var-root"
+  class="sue-descriptions css-var-root"
 >
   <!---->
   <div
-    class="yc-descriptions-view"
+    class="sue-descriptions-view"
   >
     <table>
       <tbody>
         
         
         <tr
-          class="yc-descriptions-row"
+          class="sue-descriptions-row"
         >
           
           <th
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <span
-                class="yc-descriptions-item-label"
+                class="sue-descriptions-item-label"
               >
                 Product
               </span>
@@ -131,14 +131,14 @@ exports[`descriptions > matches snapshot with vertical layout 1`] = `
             </div>
           </th>
           <th
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <span
-                class="yc-descriptions-item-label"
+                class="sue-descriptions-item-label"
               >
                 Billing
               </span>
@@ -146,14 +146,14 @@ exports[`descriptions > matches snapshot with vertical layout 1`] = `
             </div>
           </th>
           <th
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <span
-                class="yc-descriptions-item-label"
+                class="sue-descriptions-item-label"
               >
                 Time
               </span>
@@ -163,49 +163,49 @@ exports[`descriptions > matches snapshot with vertical layout 1`] = `
           
         </tr>
         <tr
-          class="yc-descriptions-row"
+          class="sue-descriptions-row"
         >
           
           <td
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <!---->
               <span
-                class="yc-descriptions-item-content"
+                class="sue-descriptions-item-content"
               >
                 Cloud Database
               </span>
             </div>
           </td>
           <td
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <!---->
               <span
-                class="yc-descriptions-item-content"
+                class="sue-descriptions-item-content"
               >
                 Prepaid
               </span>
             </div>
           </td>
           <td
-            class="yc-descriptions-item"
+            class="sue-descriptions-item"
             colspan="1"
           >
             <div
-              class="yc-descriptions-item-container"
+              class="sue-descriptions-item-container"
             >
               <!---->
               <span
-                class="yc-descriptions-item-content"
+                class="sue-descriptions-item-content"
               >
                 18:00:00
               </span>

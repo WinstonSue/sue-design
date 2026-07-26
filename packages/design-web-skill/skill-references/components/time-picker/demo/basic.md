@@ -22,7 +22,7 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-time-picker
+  <sue-time-picker
     v-model:value="value"
     @change="onChange"
   />

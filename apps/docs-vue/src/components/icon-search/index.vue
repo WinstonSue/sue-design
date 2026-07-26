@@ -9,13 +9,13 @@ const IconSearch = defineAsyncComponent(() => import('./IconSearch.vue'))
     <template #fallback>
       <div>
         <div class="search-wrapper">
-          <yc-skeleton-button active style="width: 100%; height: 40px" />
-          <yc-skeleton-input active style="width: 100%; height: 40px" />
+          <sue-skeleton-button active style="width: 100%; height: 40px" />
+          <sue-skeleton-input active style="width: 100%; height: 40px" />
         </div>
-        <yc-skeleton-button active style="margin: 28px 0 10px; width: 100px" />
+        <sue-skeleton-button active style="margin: 28px 0 10px; width: 100px" />
         <div class="fallback-wrapper">
           <div v-for="i in 24" :key="i" class="skeleton-wrapper">
-            <yc-skeleton-node active style="height: 110px; width: 100%" />
+            <sue-skeleton-node active style="height: 110px; width: 100%" />
           </div>
         </div>
       </div>

@@ -29,16 +29,16 @@ watch(
 </script>
 
 <template>
-  <yc-form layout="vertical" :model="model" style="max-width: 600px">
-    <yc-form-item name="username" label="Username">
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
-    <yc-form-item name="age" label="Age">
-      <yc-input-number v-model:value="model.age" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item label="Watched Values">
+  <sue-form layout="vertical" :model="model" style="max-width: 600px">
+    <sue-form-item name="username" label="Username">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
+    <sue-form-item name="age" label="Age">
+      <sue-input-number v-model:value="model.age" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item label="Watched Values">
       <pre style="margin: 0">{{ JSON.stringify(watched, null, 2) }}</pre>
-    </yc-form-item>
-  </yc-form>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

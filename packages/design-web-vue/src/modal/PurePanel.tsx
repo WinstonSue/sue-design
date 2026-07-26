@@ -130,7 +130,7 @@ const PurePanel = defineComponent<
     }
   },
   {
-    name: 'YcModalPurePanel',
+    name: 'SueModalPurePanel',
     inheritAttrs: false,
   },
 )

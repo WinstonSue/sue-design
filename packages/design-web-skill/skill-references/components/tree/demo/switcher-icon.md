@@ -71,7 +71,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     v-model:expanded-keys="expandedKeys"
     show-line
     :tree-data="treeData"
@@ -80,6 +80,6 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
     <template #switcherIcon>
       <DownOutlined />
     </template>
-  </yc-tree>
+  </sue-tree>
 </template>
 ```

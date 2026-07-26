@@ -22,22 +22,22 @@ function decline() {
 </script>
 
 <template>
-  <yc-flex vertical gap="small">
-    <yc-flex vertical gap="small">
-      <yc-progress :percent="percent" type="line" />
-      <yc-progress :percent="percent" type="circle" />
-    </yc-flex>
-    <yc-space-compact>
-      <yc-button @click="decline">
+  <sue-flex vertical gap="small">
+    <sue-flex vertical gap="small">
+      <sue-progress :percent="percent" type="line" />
+      <sue-progress :percent="percent" type="circle" />
+    </sue-flex>
+    <sue-space-compact>
+      <sue-button @click="decline">
         <template #icon>
           <MinusOutlined />
         </template>
-      </yc-button>
-      <yc-button @click="increase">
+      </sue-button>
+      <sue-button @click="increase">
         <template #icon>
           <PlusOutlined />
         </template>
-      </yc-button>
-    </yc-space-compact>
-  </yc-flex>
+      </sue-button>
+    </sue-space-compact>
+  </sue-flex>
 </template>

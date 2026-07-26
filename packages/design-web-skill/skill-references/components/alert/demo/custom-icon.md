@@ -15,17 +15,17 @@ const icon = () => h(SmileOutlined)
 </script>
 
 <template>
-  <yc-alert :icon="icon" title="showIcon = false" type="success" />
+  <sue-alert :icon="icon" title="showIcon = false" type="success" />
   <br>
-  <yc-alert :icon="icon" title="Success Tips" type="success" show-icon />
+  <sue-alert :icon="icon" title="Success Tips" type="success" show-icon />
   <br>
-  <yc-alert :icon="icon" title="Informational Notes" type="info" show-icon />
+  <sue-alert :icon="icon" title="Informational Notes" type="info" show-icon />
   <br>
-  <yc-alert :icon="icon" title="Warning" type="warning" show-icon />
+  <sue-alert :icon="icon" title="Warning" type="warning" show-icon />
   <br>
-  <yc-alert :icon="icon" title="Error" type="error" show-icon />
+  <sue-alert :icon="icon" title="Error" type="error" show-icon />
   <br>
-  <yc-alert
+  <sue-alert
     :icon="icon"
     title="Success Tips"
     description="Detailed description and advice about successful copywriting."
@@ -33,7 +33,7 @@ const icon = () => h(SmileOutlined)
     show-icon
   />
   <br>
-  <yc-alert
+  <sue-alert
     :icon="icon"
     title="Informational Notes"
     description="Additional description and information about copywriting."
@@ -41,7 +41,7 @@ const icon = () => h(SmileOutlined)
     show-icon
   />
   <br>
-  <yc-alert
+  <sue-alert
     :icon="icon"
     title="Warning"
     description="This is a warning notice about copywriting."
@@ -49,7 +49,7 @@ const icon = () => h(SmileOutlined)
     show-icon
   />
   <br>
-  <yc-alert
+  <sue-alert
     :icon="icon"
     title="Error"
     description="This is an error message about copywriting."

@@ -26,14 +26,14 @@ describe('input-number style extract', () => {
   it('prevents hover and active styles on disabled handlers', async () => {
     const styleText = await extractInputNumberStyle()
 
-    expect(styleText).toContain(':active:not(.yc-input-number-action-up-disabled):not(.yc-input-number-action-down-disabled)')
-    expect(styleText).toContain(':hover:not(.yc-input-number-action-up-disabled):not(.yc-input-number-action-down-disabled)')
-    expect(styleText).toContain('.yc-input-number-action.yc-input-number-action-up-disabled')
+    expect(styleText).toContain(':active:not(.sue-input-number-action-up-disabled):not(.sue-input-number-action-down-disabled)')
+    expect(styleText).toContain(':hover:not(.sue-input-number-action-up-disabled):not(.sue-input-number-action-down-disabled)')
+    expect(styleText).toContain('.sue-input-number-action.sue-input-number-action-up-disabled')
   })
 
   it('removes the inner input border radius', async () => {
     const styleText = await extractInputNumberStyle()
 
-    expect(styleText).toMatch(/\.yc-input-number \.yc-input-number-input\{[^}]*border-radius:0;/)
+    expect(styleText).toMatch(/\.sue-input-number \.sue-input-number-input\{[^}]*border-radius:0;/)
   })
 })

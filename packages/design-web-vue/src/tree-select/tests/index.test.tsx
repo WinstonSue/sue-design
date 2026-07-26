@@ -88,7 +88,7 @@ describe('tree-select', () => {
       await nextTick()
 
       expect(
-        document.querySelector('.yc-select-tree-treenode .bamboo'),
+        document.querySelector('.sue-select-tree-treenode .bamboo'),
       ).toBeTruthy()
 
       open.value = false
@@ -104,7 +104,7 @@ describe('tree-select', () => {
     }, { attachTo: document.body })
 
     await nextTick()
-    expect(document.querySelector('.yc-select-empty')?.textContent).toBe('notFoundContent')
+    expect(document.querySelector('.sue-select-empty')?.textContent).toBe('notFoundContent')
 
     open.value = false
     await nextTick()
@@ -149,11 +149,11 @@ describe('tree-select', () => {
       />,
     )
 
-    const selectRoot = wrapper.find('.yc-tree-select')
-    const prefix = wrapper.find('.yc-select-prefix')
-    const content = wrapper.find('.yc-select-content')
-    const suffix = wrapper.find('.yc-select-suffix')
-    const input = wrapper.find('.yc-select-input')
+    const selectRoot = wrapper.find('.sue-tree-select')
+    const prefix = wrapper.find('.sue-select-prefix')
+    const content = wrapper.find('.sue-select-content')
+    const suffix = wrapper.find('.sue-select-suffix')
+    const input = wrapper.find('.sue-select-input')
 
     expect(selectRoot.classes()).toContain(customClassNames.root)
     expect(prefix.classes()).toContain(customClassNames.prefix)
@@ -194,7 +194,7 @@ describe('tree-select', () => {
       />,
     )
 
-    const placeholder = wrapper.find('.yc-select-placeholder')
+    const placeholder = wrapper.find('.sue-select-placeholder')
 
     expect(placeholder.classes()).toContain(customClassNames.placeholder)
     expect((placeholder.element as HTMLElement).style.color).toBe(
@@ -260,11 +260,11 @@ describe('tree-select', () => {
     )
     await nextTick()
 
-    const selectedItem = wrapper.find('.yc-select-selection-item')
-    const itemContent = wrapper.find('.yc-select-selection-item-content')
-    const itemRemove = wrapper.find('.yc-select-selection-item-remove')
+    const selectedItem = wrapper.find('.sue-select-selection-item')
+    const itemContent = wrapper.find('.sue-select-selection-item-content')
+    const itemRemove = wrapper.find('.sue-select-selection-item-remove')
     const popup = document.querySelector(
-      '.yc-tree-select-dropdown',
+      '.sue-tree-select-dropdown',
     ) as HTMLElement
 
     expect(popup.classList.contains(customClassNames.popup.root)).toBeTruthy()
@@ -285,7 +285,7 @@ describe('tree-select', () => {
     )
 
     const itemTitle = document.querySelector(
-      '.yc-select-tree-title',
+      '.sue-select-tree-title',
     ) as HTMLElement
     if (itemTitle) {
       expect(
@@ -339,7 +339,7 @@ describe('tree-select', () => {
     await nextTick()
 
     const compactButton = wrapper.find('.test-button')
-    const popupElement = document.querySelector('.yc-select-dropdown')
+    const popupElement = document.querySelector('.sue-select-dropdown')
     // selector should have compact
     expect(compactButton.exists()).toBeTruthy()
     expect(compactButton.classes().join(' ')).toContain('compact')
@@ -464,10 +464,10 @@ describe('tree-select', () => {
     await nextTick()
 
     // 触发focus
-    const select = wrapper.find('.yc-tree-select')
+    const select = wrapper.find('.sue-tree-select')
     await select.trigger('focus')
 
-    const formSelect = formWrapper.find('.yc-tree-select')
+    const formSelect = formWrapper.find('.sue-tree-select')
     await formSelect.trigger('focus')
 
     // 确保控制台没有警告
@@ -478,10 +478,10 @@ describe('tree-select', () => {
     expect(handleFormFocus).toHaveBeenCalled()
     // 确保正确渲染
     expect(
-      wrapper.find('.yc-select-dropdown'),
+      wrapper.find('.sue-select-dropdown'),
     ).toBeTruthy()
     expect(
-      formWrapper.find('.yc-select-dropdown'),
+      formWrapper.find('.sue-select-dropdown'),
     ).toBeTruthy()
     // 清理
     await nextTick()

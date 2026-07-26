@@ -8,6 +8,6 @@ Simplest Skeleton usage.
 
 ```vue
 <template>
-  <yc-skeleton />
+  <sue-skeleton />
 </template>
 ```

@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`carousel > should match snapshot - basic 1`] = `
-"<div class="yc-carousel css-var-root">
+"<div class="sue-carousel css-var-root">
   <div class="slick-slider slick-initialized" dir="ltr">
     <!---->
     <div class="slick-list">
@@ -44,7 +44,7 @@ exports[`carousel > should match snapshot - basic 1`] = `
 `;
 
 exports[`carousel > should match snapshot - vertical 1`] = `
-"<div class="yc-carousel yc-carousel-vertical css-var-root">
+"<div class="sue-carousel sue-carousel-vertical css-var-root">
   <div class="slick-slider slick-vertical slick-initialized" dir="ltr">
     <!---->
     <div class="slick-list">
@@ -81,7 +81,7 @@ exports[`carousel > should match snapshot - vertical 1`] = `
 `;
 
 exports[`carousel > should match snapshot - with dots and dotPlacement 1`] = `
-"<div class="yc-carousel css-var-root">
+"<div class="sue-carousel css-var-root">
   <div class="slick-slider slick-initialized" dir="ltr">
     <!---->
     <div class="slick-list">

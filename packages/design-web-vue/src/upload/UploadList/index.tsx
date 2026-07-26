@@ -6,6 +6,7 @@ import { getTransitionGroupProps } from '../../_util/core/utils/transition'
 import { cloneVNode, computed, defineComponent, getCurrentInstance, isVNode, onMounted, shallowRef, TransitionGroup, watch } from 'vue'
 import { resolveStyleOrClass } from '../../_util/hooks'
 import Button from '../../button'
+import { defaultPrefixCls } from '../../config-provider/context'
 import { isImageUrl, previewImage } from '../utils'
 
 import ListItem from './ListItem'
@@ -49,7 +50,7 @@ const UploadList = defineComponent<
     const isPictureCardOrCircle = computed(() => ['picture-card', 'picture-circle'].includes(listType.value))
     const isPictureType = computed(() => listType.value.startsWith('picture'))
 
-    const prefixCls = computed(() => props.prefixCls ?? 'yc-upload')
+    const prefixCls = computed(() => props.prefixCls ?? `${defaultPrefixCls}-upload`)
     const mergedPreviewFile = computed(() => props.previewFile ?? previewImage)
     const mergedIsImageUrl = computed(() => props.isImageUrl ?? isImageUrl)
 

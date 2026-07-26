@@ -20,13 +20,13 @@ function handleExpand(_: MouseEvent, info: { expanded: boolean }) {
 </script>
 
 <template>
-  <yc-flex :gap="16" vertical>
-    <yc-flex :gap="16" align="center">
-      <yc-switch v-model:checked="expanded" style="flex: none;" />
-      <yc-slider v-model:value="rows" :min="1" :max="20" style="flex: auto;" />
-    </yc-flex>
+  <sue-flex :gap="16" vertical>
+    <sue-flex :gap="16" align="center">
+      <sue-switch v-model:checked="expanded" style="flex: none;" />
+      <sue-slider v-model:value="rows" :min="1" :max="20" style="flex: auto;" />
+    </sue-flex>
 
-    <yc-editable-paragraph
+    <sue-editable-paragraph
       :ellipsis="{
         rows,
         expandable: 'collapsible',
@@ -36,6 +36,6 @@ function handleExpand(_: MouseEvent, info: { expanded: boolean }) {
       copyable
     >
       {{ text }}
-    </yc-editable-paragraph>
-  </yc-flex>
+    </sue-editable-paragraph>
+  </sue-flex>
 </template>

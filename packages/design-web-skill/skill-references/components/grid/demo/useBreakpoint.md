@@ -19,9 +19,9 @@ const screenKeys = computed(() => Object.entries(screens.value ?? {}).filter(scr
   Current break point:
   <div class="gap-2 inline-flex">
     <template v-for="item in screenKeys" :key="item[0]">
-      <yc-tag color="blue">
+      <sue-tag color="blue">
         {{ item[0] }}
-      </yc-tag>
+      </sue-tag>
     </template>
   </div>
 </template>

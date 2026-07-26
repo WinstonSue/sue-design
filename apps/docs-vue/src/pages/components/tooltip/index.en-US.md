@@ -60,7 +60,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | title | The text shown in the tooltip | VueNode | - | - |
 | overlay | Legacy alias of `title` | VueNode | - | - |
 | openClass | Class added to child when tooltip is open | string | - | - |
-| unique | Enable unique display inside `YcUniqueProvider`/ConfigProvider | boolean | - | - |
+| unique | Enable unique display inside `SueUniqueProvider`/ConfigProvider | boolean | - | - |
 
 ### Events
 
@@ -91,16 +91,16 @@ Note: After configuration, properties like `getPopupContainer`, `arrow` etc. wil
 
 ```vue
 <template>
-  <yc-config-provider :tooltip="{ unique: true }">
-    <yc-space>
-      <yc-tooltip title="First tooltip">
-        <yc-button>Button 1</yc-button>
-      </yc-tooltip>
-      <yc-tooltip title="Second tooltip">
-        <yc-button>Button 2</yc-button>
-      </yc-tooltip>
-    </yc-space>
-  </yc-config-provider>
+  <sue-config-provider :tooltip="{ unique: true }">
+    <sue-space>
+      <sue-tooltip title="First tooltip">
+        <sue-button>Button 1</sue-button>
+      </sue-tooltip>
+      <sue-tooltip title="Second tooltip">
+        <sue-button>Button 2</sue-button>
+      </sue-tooltip>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -127,7 +127,7 @@ Please refer to
 Tooltip will cache content when it is closed to avoid flicker when content is updated:
 
 ```vue
-<yc-tooltip :open="user" :title="user?.name" />
+<sue-tooltip :open="user" :title="user?.name" />
 ```
 
 <div>
@@ -137,7 +137,7 @@ Tooltip will cache content when it is closed to avoid flicker when content is up
 If need update content when close, you can set `fresh` property ([#44830]):
 
 ```vue
-<yc-tooltip :open="user" :title="user?.name" fresh />
+<sue-tooltip :open="user" :title="user?.name" fresh />
 ```
 
 <div>

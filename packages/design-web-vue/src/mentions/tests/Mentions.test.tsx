@@ -40,7 +40,7 @@ describe('mentions', () => {
       props: { options: defaultOptions },
     })
     expect(wrapper.find('textarea').exists()).toBe(true)
-    expect(document.querySelector('.yc-mentions')).toBeTruthy()
+    expect(document.querySelector('.sue-mentions')).toBeTruthy()
   })
 
   // === Size ===
@@ -51,8 +51,8 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions, size: 'small' },
       })
-      const root = document.querySelector('.yc-mentions')
-      expect(root?.className).toContain('yc-mentions-sm')
+      const root = document.querySelector('.sue-mentions')
+      expect(root?.className).toContain('sue-mentions-sm')
     })
 
     it('renders large size', () => {
@@ -60,8 +60,8 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions, size: 'large' },
       })
-      const root = document.querySelector('.yc-mentions')
-      expect(root?.className).toContain('yc-mentions-lg')
+      const root = document.querySelector('.sue-mentions')
+      expect(root?.className).toContain('sue-mentions-lg')
     })
 
     it('renders default size without sm/lg class', () => {
@@ -69,9 +69,9 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions },
       })
-      const root = document.querySelector('.yc-mentions')
-      expect(root?.className).not.toContain('yc-mentions-sm')
-      expect(root?.className).not.toContain('yc-mentions-lg')
+      const root = document.querySelector('.sue-mentions')
+      expect(root?.className).not.toContain('sue-mentions-sm')
+      expect(root?.className).not.toContain('sue-mentions-lg')
     })
   })
 
@@ -83,7 +83,7 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions },
       })
-      expect(document.querySelector('.yc-mentions-outlined')).toBeTruthy()
+      expect(document.querySelector('.sue-mentions-outlined')).toBeTruthy()
     })
 
     it.each(['filled', 'borderless', 'underlined'] as const)(
@@ -93,7 +93,7 @@ describe('mentions', () => {
           attachTo: document.body,
           props: { options: defaultOptions, variant },
         })
-        expect(document.querySelector(`.yc-mentions-${variant}`)).toBeTruthy()
+        expect(document.querySelector(`.sue-mentions-${variant}`)).toBeTruthy()
       },
     )
   })
@@ -108,7 +108,7 @@ describe('mentions', () => {
           attachTo: document.body,
           props: { options: defaultOptions, status },
         })
-        expect(document.querySelector(`.yc-mentions-status-${status}`)).toBeTruthy()
+        expect(document.querySelector(`.sue-mentions-status-${status}`)).toBeTruthy()
       },
     )
   })
@@ -121,7 +121,7 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions, disabled: true },
       })
-      expect(document.querySelector('.yc-mentions-disabled')).toBeTruthy()
+      expect(document.querySelector('.sue-mentions-disabled')).toBeTruthy()
       expect(document.querySelector('textarea')?.disabled).toBe(true)
     })
 
@@ -173,11 +173,11 @@ describe('mentions', () => {
       const textarea = document.querySelector('textarea')!
       textarea.dispatchEvent(new FocusEvent('focus'))
       await flushMentionsTimer()
-      expect(document.querySelector('.yc-mentions-focused')).toBeTruthy()
+      expect(document.querySelector('.sue-mentions-focused')).toBeTruthy()
 
       textarea.dispatchEvent(new FocusEvent('blur'))
       await flushMentionsTimer()
-      expect(document.querySelector('.yc-mentions-focused')).toBeFalsy()
+      expect(document.querySelector('.sue-mentions-focused')).toBeFalsy()
     })
   })
 
@@ -256,7 +256,7 @@ describe('mentions', () => {
         props: { options: defaultOptions, allowClear: true, value: 'test' },
       })
       await flushMentionsTimer()
-      expect(document.querySelector('.yc-mentions-clear-icon')).toBeTruthy()
+      expect(document.querySelector('.sue-mentions-clear-icon')).toBeTruthy()
     })
 
     it('does not show clear button when allowClear is false', () => {
@@ -264,7 +264,7 @@ describe('mentions', () => {
         attachTo: document.body,
         props: { options: defaultOptions, value: 'test' },
       })
-      expect(document.querySelector('.yc-mentions-clear-icon')).toBeFalsy()
+      expect(document.querySelector('.sue-mentions-clear-icon')).toBeFalsy()
     })
 
     it('clears value on clear click', async () => {
@@ -273,7 +273,7 @@ describe('mentions', () => {
         props: { options: defaultOptions, allowClear: true, value: 'test' },
       })
       await flushMentionsTimer()
-      const clearIcon = document.querySelector('.yc-mentions-clear-icon')
+      const clearIcon = document.querySelector('.sue-mentions-clear-icon')
       expect(clearIcon).toBeTruthy()
       clearIcon!.dispatchEvent(new MouseEvent('click', { bubbles: true }))
       await flushMentionsTimer()
@@ -384,7 +384,7 @@ describe('mentions', () => {
       attachTo: document.body,
       props: { options: defaultOptions, rootClass: 'my-mentions' },
     })
-    const root = document.querySelector('.yc-mentions')
+    const root = document.querySelector('.sue-mentions')
     expect(root?.className).toContain('my-mentions')
   })
 
@@ -400,7 +400,7 @@ describe('mentions', () => {
         )
       },
     }, { attachTo: document.body })
-    expect(document.querySelector('.yc-mentions-rtl')).toBeTruthy()
+    expect(document.querySelector('.sue-mentions-rtl')).toBeTruthy()
   })
 
   // === ConfigProvider ===
@@ -429,8 +429,8 @@ describe('mentions', () => {
           )
         },
       }, { attachTo: document.body })
-      const allElements = document.querySelectorAll('[class*="yc-mentions"]')
-      const hasSmClass = Array.from(allElements).some(el => el.className.includes('yc-mentions-sm'))
+      const allElements = document.querySelectorAll('[class*="sue-mentions"]')
+      const hasSmClass = Array.from(allElements).some(el => el.className.includes('sue-mentions-sm'))
       expect(hasSmClass).toBe(true)
     })
   })
@@ -526,11 +526,11 @@ describe('mentions', () => {
       attachTo: document.body,
       props: { options: defaultOptions, size: 'small' },
     })
-    expect(document.querySelector('.yc-mentions')?.className).toContain('yc-mentions-sm')
+    expect(document.querySelector('.sue-mentions')?.className).toContain('sue-mentions-sm')
 
     await wrapper.setProps({ size: 'large' })
-    expect(document.querySelector('.yc-mentions')?.className).not.toContain('yc-mentions-sm')
-    expect(document.querySelector('.yc-mentions')?.className).toContain('yc-mentions-lg')
+    expect(document.querySelector('.sue-mentions')?.className).not.toContain('sue-mentions-sm')
+    expect(document.querySelector('.sue-mentions')?.className).toContain('sue-mentions-lg')
   })
 
   it('updates disabled dynamically', async () => {
@@ -542,7 +542,7 @@ describe('mentions', () => {
 
     await wrapper.setProps({ disabled: true })
     expect(document.querySelector('textarea')?.disabled).toBe(true)
-    expect(document.querySelector('.yc-mentions-disabled')).toBeTruthy()
+    expect(document.querySelector('.sue-mentions-disabled')).toBeTruthy()
   })
 
   it('updates variant dynamically', async () => {
@@ -550,11 +550,11 @@ describe('mentions', () => {
       attachTo: document.body,
       props: { options: defaultOptions, variant: 'outlined' },
     })
-    expect(document.querySelector('.yc-mentions-outlined')).toBeTruthy()
+    expect(document.querySelector('.sue-mentions-outlined')).toBeTruthy()
 
     await wrapper.setProps({ variant: 'filled' })
-    expect(document.querySelector('.yc-mentions-outlined')).toBeFalsy()
-    expect(document.querySelector('.yc-mentions-filled')).toBeTruthy()
+    expect(document.querySelector('.sue-mentions-outlined')).toBeFalsy()
+    expect(document.querySelector('.sue-mentions-filled')).toBeTruthy()
   })
 
   // === Snapshot ===

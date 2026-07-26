@@ -8,29 +8,29 @@ A relevant icon will make information clearer and more friendly.
 
 ```vue
 <template>
-  <yc-alert title="Success Tips" type="success" show-icon />
+  <sue-alert title="Success Tips" type="success" show-icon />
   <br>
-  <yc-alert title="Informational Notes" type="info" show-icon />
+  <sue-alert title="Informational Notes" type="info" show-icon />
   <br>
-  <yc-alert title="Warning" type="warning" show-icon closable />
+  <sue-alert title="Warning" type="warning" show-icon closable />
   <br>
-  <yc-alert title="Error" type="error" show-icon />
+  <sue-alert title="Error" type="error" show-icon />
   <br>
-  <yc-alert
+  <sue-alert
     title="Success Tips"
     description="Detailed description and advice about successful copywriting."
     type="success"
     show-icon
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Informational Notes"
     description="Additional description and information about copywriting."
     type="info"
     show-icon
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Warning"
     description="This is a warning notice about copywriting."
     type="warning"
@@ -38,7 +38,7 @@ A relevant icon will make information clearer and more friendly.
     closable
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Error"
     description="This is an error message about copywriting."
     type="error"

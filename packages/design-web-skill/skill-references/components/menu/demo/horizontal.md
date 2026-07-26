@@ -70,7 +70,7 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-menu
+  <sue-menu
     :selected-keys="[current]"
     mode="horizontal"
     :items="items"

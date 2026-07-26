@@ -50,19 +50,19 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     :before-upload="beforeUpload"
     :on-remove="handleRemove"
     :file-list="fileList"
   >
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Select File
-    </yc-button>
-  </yc-upload>
-  <yc-button
+    </sue-button>
+  </sue-upload>
+  <sue-button
     type="primary"
     :disabled="fileList.length === 0"
     :loading="uploading"
@@ -70,6 +70,6 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
     @click="handleUpload"
   >
     {{ uploading ? 'Uploading' : 'Start Upload' }}
-  </yc-button>
+  </sue-button>
 </template>
 ```

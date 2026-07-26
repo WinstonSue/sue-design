@@ -28,8 +28,8 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-column-sorter').exists()).toBe(true)
-    expect(wrapper.find('.yc-table-column-has-sorters').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-has-sorters').exists()).toBe(true)
   })
 
   it('should sort data when clicking sorter column header', async () => {
@@ -42,7 +42,7 @@ describe('table sorter', () => {
     })
 
     // Click header to sort ascending
-    await wrapper.find('.yc-table-column-has-sorters').trigger('click')
+    await wrapper.find('.sue-table-column-has-sorters').trigger('click')
     await nextTick()
     expect(onChange).toHaveBeenCalled()
 
@@ -62,23 +62,23 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false, onChange },
     })
-    const header = wrapper.find('.yc-table-column-has-sorters')
+    const header = wrapper.find('.sue-table-column-has-sorters')
 
     // Click 1: ascend
     await header.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-up.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-up.active').exists()).toBe(true)
 
     // Click 2: descend
     await header.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(true)
 
     // Click 3: cancel sort
     await header.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-up.active').exists()).toBe(false)
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-column-sorter-up.active').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(false)
   })
 
   it('should support controlled sortOrder', async () => {
@@ -96,13 +96,13 @@ describe('table sorter', () => {
       <Table columns={columns()} dataSource={data} pagination={false} />
     ))
 
-    expect(wrapper.find('.yc-table-column-sorter-up.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-up.active').exists()).toBe(true)
     let cells = wrapper.findAll('tbody tr td')
     expect(cells[0]!.text()).toBe('18')
 
     sortOrder.value = 'descend'
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(true)
     cells = wrapper.findAll('tbody tr td')
     expect(cells[0]!.text()).toBe('42')
   })
@@ -120,7 +120,7 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(true)
     const cells = wrapper.findAll('tbody tr td')
     expect(cells[0]!.text()).toBe('42')
   })
@@ -139,17 +139,17 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    const header = wrapper.find('.yc-table-column-has-sorters')
+    const header = wrapper.find('.sue-table-column-has-sorters')
 
     // Click 1: descend (only direction)
     await header.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(true)
 
     // Click 2: cancel
     await header.trigger('click')
     await nextTick()
-    expect(wrapper.find('.yc-table-column-sorter-down.active').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-column-sorter-down.active').exists()).toBe(false)
   })
 
   it('should support sorter with boolean true', () => {
@@ -160,7 +160,7 @@ describe('table sorter', () => {
       props: { columns, dataSource: data, pagination: false },
     })
     // sorter=true shows icon but no sort function
-    expect(wrapper.find('.yc-table-column-sorter').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sorter').exists()).toBe(true)
   })
 
   it('should support multiple column sorter', async () => {
@@ -182,11 +182,11 @@ describe('table sorter', () => {
       props: { columns, dataSource: data, pagination: false },
     })
     // Both columns should have sorter icons
-    const sorters = wrapper.findAll('.yc-table-column-sorter')
+    const sorters = wrapper.findAll('.sue-table-column-sorter')
     expect(sorters.length).toBe(2)
   })
 
-  it('should apply yc-table-column-sort class to sorted column', async () => {
+  it('should apply sue-table-column-sort class to sorted column', async () => {
     const columns = [
       {
         title: 'Age',
@@ -199,7 +199,7 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-column-sort').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-column-sort').exists()).toBe(true)
   })
 
   it('should emit onChange with sorter info', async () => {
@@ -215,7 +215,7 @@ describe('table sorter', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false, onChange },
     })
-    await wrapper.find('.yc-table-column-has-sorters').trigger('click')
+    await wrapper.find('.sue-table-column-has-sorters').trigger('click')
     await nextTick()
 
     expect(onChange).toHaveBeenCalledTimes(1)

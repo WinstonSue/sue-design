@@ -17,33 +17,33 @@ function onChange(checkedValues: any[]) {
 </script>
 
 <template>
-  <yc-checkbox-group v-model:value="value" style="width: 100%" @change="onChange">
-    <yc-row>
-      <yc-col :span="8">
-        <yc-checkbox value="A">
+  <sue-checkbox-group v-model:value="value" style="width: 100%" @change="onChange">
+    <sue-row>
+      <sue-col :span="8">
+        <sue-checkbox value="A">
           A
-        </yc-checkbox>
-      </yc-col>
-      <yc-col :span="8">
-        <yc-checkbox value="B">
+        </sue-checkbox>
+      </sue-col>
+      <sue-col :span="8">
+        <sue-checkbox value="B">
           B
-        </yc-checkbox>
-      </yc-col>
-      <yc-col :span="8">
-        <yc-checkbox value="C">
+        </sue-checkbox>
+      </sue-col>
+      <sue-col :span="8">
+        <sue-checkbox value="C">
           C
-        </yc-checkbox>
-      </yc-col>
-      <yc-col :span="8">
-        <yc-checkbox value="D">
+        </sue-checkbox>
+      </sue-col>
+      <sue-col :span="8">
+        <sue-checkbox value="D">
           D
-        </yc-checkbox>
-      </yc-col>
-      <yc-col :span="8">
-        <yc-checkbox value="E">
+        </sue-checkbox>
+      </sue-col>
+      <sue-col :span="8">
+        <sue-checkbox value="E">
           E
-        </yc-checkbox>
-      </yc-col>
-    </yc-row>
-  </yc-checkbox-group>
+        </sue-checkbox>
+      </sue-col>
+    </sue-row>
+  </sue-checkbox-group>
 </template>

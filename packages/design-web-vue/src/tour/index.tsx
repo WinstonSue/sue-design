@@ -201,7 +201,7 @@ const Tour = defineComponent<
     }
   },
   {
-    name: 'YcTour',
+    name: 'SueTour',
     inheritAttrs: false,
   },
 )

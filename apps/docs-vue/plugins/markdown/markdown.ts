@@ -28,14 +28,14 @@ import { preWrapperPlugin } from './plugins/pre-wrapper'
 import { stackblitzPlugin } from './plugins/stackblitz'
 import { tablePlugin } from './plugins/table'
 
-export function loadShiki(md: MarkdownItAsync, cls: string = 'yc-doc-code') {
+export function loadShiki(md: MarkdownItAsync, cls: string = 'sue-doc-code') {
   md.use(fromAsyncCodeToHtml(codeToHtml, {
     themes: {
       light: 'vitesse-light',
       dark: 'vitesse-dark',
     },
     defaultColor: false,
-    cssVariablePrefix: '--yc-doc-',
+    cssVariablePrefix: '--sue-doc-',
     transformers: [
       // transformerTwoslash(),
       transformerMetaHighlight(),

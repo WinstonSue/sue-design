@@ -526,7 +526,7 @@ const Tree = defineComponent<
     }
   },
   {
-    name: 'YcTree',
+    name: 'SueTree',
     inheritAttrs: false,
   },
 )

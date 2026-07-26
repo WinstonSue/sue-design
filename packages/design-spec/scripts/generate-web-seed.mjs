@@ -63,12 +63,12 @@ function renderTokensCss() {
   for (const [key, value] of Object.entries(tokens.seedTokens)) {
     if (typeof value === "boolean") continue;
     const cssName = key.replace(/([A-Z])/g, "-$1").toLowerCase();
-    lines.push(`  --yc-seed-${cssName}: ${value};`);
+    lines.push(`  --sue-seed-${cssName}: ${value};`);
   }
   for (const [key, value] of Object.entries(tokens.aliasTokens ?? {})) {
     if (typeof value !== "string" && typeof value !== "number") continue;
     const cssName = key.replace(/([A-Z])/g, "-$1").toLowerCase();
-    lines.push(`  --yc-${cssName}: ${value};`);
+    lines.push(`  --sue-${cssName}: ${value};`);
   }
   lines.push("}");
   lines.push("");

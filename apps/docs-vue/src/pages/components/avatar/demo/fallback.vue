@@ -10,12 +10,12 @@ When the image does not exist, if `src` is a VNode, it will try to fall back to 
 </script>
 
 <template>
-  <yc-space>
-    <yc-avatar shape="circle" src="http://abc.com/not-exist.jpg">
+  <sue-space>
+    <sue-avatar shape="circle" src="http://abc.com/not-exist.jpg">
       A
-    </yc-avatar>
-    <yc-avatar shape="circle" src="http://abc.com/not-exist.jpg">
+    </sue-avatar>
+    <sue-avatar shape="circle" src="http://abc.com/not-exist.jpg">
       ABC
-    </yc-avatar>
-  </yc-space>
+    </sue-avatar>
+  </sue-space>
 </template>

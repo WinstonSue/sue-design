@@ -191,7 +191,7 @@ const QRCode = defineComponent<
     }
   },
   {
-    name: 'YcQrcode',
+    name: 'SueQrcode',
     inheritAttrs: false,
   },
 )

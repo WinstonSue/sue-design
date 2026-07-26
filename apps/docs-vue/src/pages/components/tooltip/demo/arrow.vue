@@ -24,59 +24,59 @@ const mergedArrow = computed<TooltipProps['arrow']>(() => {
 </script>
 
 <template>
-  <yc-config-provider :button="{ style: { width: `${buttonWidth}px`, margin: '4px' } }">
-    <yc-segmented
+  <sue-config-provider :button="{ style: { width: `${buttonWidth}px`, margin: '4px' } }">
+    <sue-segmented
       v-model:value="arrow"
       :options="['Show', 'Hide', 'Center']"
       style="margin-bottom: 24px"
     />
-    <yc-flex vertical justify="center" align="center" class="demo">
-      <yc-flex justify="center" align="center" style="white-space: nowrap">
-        <yc-tooltip placement="topLeft" title="prompt text" :arrow="mergedArrow">
-          <yc-button>TL</yc-button>
-        </yc-tooltip>
-        <yc-tooltip placement="top" title="prompt text" :arrow="mergedArrow">
-          <yc-button>Top</yc-button>
-        </yc-tooltip>
-        <yc-tooltip placement="topRight" title="prompt text" :arrow="mergedArrow">
-          <yc-button>TR</yc-button>
-        </yc-tooltip>
-      </yc-flex>
-      <yc-flex :style="{ width: `${buttonWidth * 5 + 32}px` }" justify="space-between" align="center">
-        <yc-flex align="center" vertical>
-          <yc-tooltip placement="leftTop" title="prompt text" :arrow="mergedArrow">
-            <yc-button>LT</yc-button>
-          </yc-tooltip>
-          <yc-tooltip placement="left" title="prompt text" :arrow="mergedArrow">
-            <yc-button>Left</yc-button>
-          </yc-tooltip>
-          <yc-tooltip placement="leftBottom" title="prompt text" :arrow="mergedArrow">
-            <yc-button>LB</yc-button>
-          </yc-tooltip>
-        </yc-flex>
-        <yc-flex align="center" vertical>
-          <yc-tooltip placement="rightTop" title="prompt text" :arrow="mergedArrow">
-            <yc-button>RT</yc-button>
-          </yc-tooltip>
-          <yc-tooltip placement="right" title="prompt text" :arrow="mergedArrow">
-            <yc-button>Right</yc-button>
-          </yc-tooltip>
-          <yc-tooltip placement="rightBottom" title="prompt text" :arrow="mergedArrow">
-            <yc-button>RB</yc-button>
-          </yc-tooltip>
-        </yc-flex>
-      </yc-flex>
-      <yc-flex justify="center" align="center" style="white-space: nowrap">
-        <yc-tooltip placement="bottomLeft" title="prompt text" :arrow="mergedArrow">
-          <yc-button>BL</yc-button>
-        </yc-tooltip>
-        <yc-tooltip placement="bottom" title="prompt text" :arrow="mergedArrow">
-          <yc-button>Bottom</yc-button>
-        </yc-tooltip>
-        <yc-tooltip placement="bottomRight" title="prompt text" :arrow="mergedArrow">
-          <yc-button>BR</yc-button>
-        </yc-tooltip>
-      </yc-flex>
-    </yc-flex>
-  </yc-config-provider>
+    <sue-flex vertical justify="center" align="center" class="demo">
+      <sue-flex justify="center" align="center" style="white-space: nowrap">
+        <sue-tooltip placement="topLeft" title="prompt text" :arrow="mergedArrow">
+          <sue-button>TL</sue-button>
+        </sue-tooltip>
+        <sue-tooltip placement="top" title="prompt text" :arrow="mergedArrow">
+          <sue-button>Top</sue-button>
+        </sue-tooltip>
+        <sue-tooltip placement="topRight" title="prompt text" :arrow="mergedArrow">
+          <sue-button>TR</sue-button>
+        </sue-tooltip>
+      </sue-flex>
+      <sue-flex :style="{ width: `${buttonWidth * 5 + 32}px` }" justify="space-between" align="center">
+        <sue-flex align="center" vertical>
+          <sue-tooltip placement="leftTop" title="prompt text" :arrow="mergedArrow">
+            <sue-button>LT</sue-button>
+          </sue-tooltip>
+          <sue-tooltip placement="left" title="prompt text" :arrow="mergedArrow">
+            <sue-button>Left</sue-button>
+          </sue-tooltip>
+          <sue-tooltip placement="leftBottom" title="prompt text" :arrow="mergedArrow">
+            <sue-button>LB</sue-button>
+          </sue-tooltip>
+        </sue-flex>
+        <sue-flex align="center" vertical>
+          <sue-tooltip placement="rightTop" title="prompt text" :arrow="mergedArrow">
+            <sue-button>RT</sue-button>
+          </sue-tooltip>
+          <sue-tooltip placement="right" title="prompt text" :arrow="mergedArrow">
+            <sue-button>Right</sue-button>
+          </sue-tooltip>
+          <sue-tooltip placement="rightBottom" title="prompt text" :arrow="mergedArrow">
+            <sue-button>RB</sue-button>
+          </sue-tooltip>
+        </sue-flex>
+      </sue-flex>
+      <sue-flex justify="center" align="center" style="white-space: nowrap">
+        <sue-tooltip placement="bottomLeft" title="prompt text" :arrow="mergedArrow">
+          <sue-button>BL</sue-button>
+        </sue-tooltip>
+        <sue-tooltip placement="bottom" title="prompt text" :arrow="mergedArrow">
+          <sue-button>Bottom</sue-button>
+        </sue-tooltip>
+        <sue-tooltip placement="bottomRight" title="prompt text" :arrow="mergedArrow">
+          <sue-button>BR</sue-button>
+        </sue-tooltip>
+      </sue-flex>
+    </sue-flex>
+  </sue-config-provider>
 </template>

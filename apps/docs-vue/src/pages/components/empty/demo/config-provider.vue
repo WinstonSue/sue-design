@@ -33,30 +33,30 @@ const renderTransferItem = (item: any) => item.title
 </script>
 
 <template>
-  <yc-switch
+  <sue-switch
     v-model:checked="customize"
     checked-children="customize"
     un-checked-children="default"
   />
-  <yc-divider />
-  <yc-config-provider :render-empty="customize ? renderEmpty : undefined">
-    <yc-space vertical style="width: 100%">
+  <sue-divider />
+  <sue-config-provider :render-empty="customize ? renderEmpty : undefined">
+    <sue-space vertical style="width: 100%">
       <h4>Select</h4>
-      <yc-select :style="controlStyle" />
+      <sue-select :style="controlStyle" />
       <h4>TreeSelect</h4>
-      <yc-tree-select :style="controlStyle" :tree-data="[]" />
+      <sue-tree-select :style="controlStyle" :tree-data="[]" />
       <h4>Cascader</h4>
-      <yc-cascader :style="controlStyle" :options="[]" show-search />
+      <sue-cascader :style="controlStyle" :options="[]" show-search />
       <h4>Transfer</h4>
-      <yc-transfer :data-source="[]" :target-keys="[]" :render="renderTransferItem" />
+      <sue-transfer :data-source="[]" :target-keys="[]" :render="renderTransferItem" />
       <h4>Table</h4>
-      <yc-table style="margin-top: 8px" :columns="columns" :data-source="[]" />
-    </yc-space>
+      <sue-table style="margin-top: 8px" :columns="columns" :data-source="[]" />
+    </sue-space>
     <!--    <template #renderEmpty> -->
     <!--      <div style="text-align: center"> -->
     <!--        <SmileOutlined style="font-size: 20px" /> -->
     <!--        <p>Data Not Found</p> -->
     <!--      </div> -->
     <!--    </template> -->
-  </yc-config-provider>
+  </sue-config-provider>
 </template>

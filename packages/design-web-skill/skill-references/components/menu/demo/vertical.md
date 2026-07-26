@@ -73,7 +73,7 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-menu
+  <sue-menu
     style="width: 256px"
     mode="vertical"
     :items="items"

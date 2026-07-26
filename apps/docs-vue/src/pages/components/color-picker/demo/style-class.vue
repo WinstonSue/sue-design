@@ -37,21 +37,21 @@ function stylesFn(info: any) {
 </script>
 
 <template>
-  <yc-space size="medium" wrap>
-    <yc-color-picker
+  <sue-space size="medium" wrap>
+    <sue-color-picker
       v-model:value="color"
       :classes="classes"
       :styles="stylesObject"
       :arrow="false"
     />
-    <yc-color-picker
+    <sue-color-picker
       v-model:value="colorLarge"
       size="large"
       :classes="classes"
       :styles="stylesFn"
       :arrow="false"
     />
-  </yc-space>
+  </sue-space>
 </template>
 
 <style>

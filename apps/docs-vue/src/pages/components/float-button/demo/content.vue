@@ -15,7 +15,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-float-button
+  <sue-float-button
     shape="square"
     content="HELP INFO"
     style="inset-inline-end: 24px;"
@@ -23,13 +23,13 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     <template #icon>
       <FileTextOutlined />
     </template>
-  </yc-float-button>
-  <yc-float-button
+  </sue-float-button>
+  <sue-float-button
     shape="square"
     content="HELP INFO"
     style="inset-inline-end: 94px;"
   />
-  <yc-float-button
+  <sue-float-button
     shape="square"
     content="HELP"
     style="inset-inline-end: 164px;"
@@ -37,5 +37,5 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     <template #icon>
       <FileTextOutlined />
     </template>
-  </yc-float-button>
+  </sue-float-button>
 </template>

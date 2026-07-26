@@ -219,7 +219,7 @@ const CalendarHeader = defineComponent<CalendarHeaderProps<any>>(
     }
   },
   {
-    name: 'YcCalendarHeader',
+    name: 'SueCalendarHeader',
   },
 )
 

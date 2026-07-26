@@ -7,7 +7,7 @@ Click the image to zoom in.
 </docs>
 
 <template>
-  <yc-image
+  <sue-image
     :width="200"
     alt="basic"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"

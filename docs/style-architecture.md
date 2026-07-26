@@ -5,7 +5,7 @@
 | Layer | Package | Responsibility |
 |-------|---------|----------------|
 | Spec SSOT | `@sue/design-spec` | `seedTokens` / alias docs, `reset.css`, optional `tokens.css` |
-| Web implementation | `@sue/design-web-vue` / `@sue/design-web-react` | CSS-in-JS component styles + `dist/yc.css` extract |
+| Web implementation | `@sue/design-web-vue` / `@sue/design-web-react` | CSS-in-JS component styles + `dist/sue.css` extract |
 | Consumers | `apps/docs-*`, business apps | Import package paths only; never commit generated CSS |
 
 ```text
@@ -16,9 +16,9 @@
         │
         ├── seedTokens.generated.ts → design-web-vue / design-web-react seed.ts
         │
-@sue/design-web-*  build:style → dist/yc.css
+@sue/design-web-*  build:style → dist/sue.css
         │
-apps / business → import reset + (optional) yc.css
+apps / business → import reset + (optional) sue.css
 ```
 
 ## Consumer contract
@@ -33,13 +33,13 @@ import '@sue/design-spec/reset.css'
 **zeroRuntime / static CSS**
 
 ```css
-@layer reset, yc;
+@layer reset, sue;
 @import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-vue/dist/yc.css" layer(yc);
-/* or @sue/design-web-react/dist/yc.css */
+@import "@sue/design-web-vue/dist/sue.css" layer(sue);
+/* or @sue/design-web-react/dist/sue.css */
 ```
 
-- Vue and React each ship their own `dist/yc.css` (same filename, **not** shared content).
+- Vue and React each ship their own `dist/sue.css` (same filename, **not** shared content).
 - Do not mix the two framework CSS files.
 - `antd.css` and package-local `dist/reset.css` are removed; use the paths above.
 
@@ -48,18 +48,18 @@ import '@sue/design-spec/reset.css'
 ```bash
 pnpm --filter @sue/design-spec run generate:web-seed   # seed + tokens.css
 pnpm --filter @sue/design-spec run design-spec:validate # assets + seed drift check
-pnpm --filter @sue/design-web-vue run build:style       # dist/yc.css
-pnpm --filter @sue/design-web-react run build:style     # dist/yc.css (vitest extract)
+pnpm --filter @sue/design-web-vue run build:style       # dist/sue.css
+pnpm --filter @sue/design-web-react run build:style     # dist/sue.css (vitest extract)
 ```
 
-Docs apps run `build:style` in `predev` / `prebuild` so `dist/yc.css` exists before Vite starts.
+Docs apps run `build:style` in `predev` / `prebuild` so `dist/sue.css` exists before Vite starts.
 
 ## Semver
 
 | Change | Package bump |
 |--------|----------------|
 | reset / seedTokens / tokens.css | `@sue/design-spec` |
-| Component style / `yc.css` content | corresponding `@sue/design-web-*` |
+| Component style / `sue.css` content | corresponding `@sue/design-web-*` |
 | Remove `antd.css` / `dist/reset.css` paths | major (already applied in this migration) |
 
 ## Token flow

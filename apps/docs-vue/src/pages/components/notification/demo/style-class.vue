@@ -79,12 +79,12 @@ function openError() {
 
 <template>
   <ContextHolder />
-  <yc-space>
-    <yc-button type="primary" @click="openDefault">
+  <sue-space>
+    <sue-button type="primary" @click="openDefault">
       Default Notification
-    </yc-button>
-    <yc-button @click="openError">
+    </sue-button>
+    <sue-button @click="openError">
       Error Notification
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

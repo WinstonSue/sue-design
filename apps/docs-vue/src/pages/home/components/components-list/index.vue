@@ -50,8 +50,8 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
 </script>
 
 <template>
-  <yc-flex justify="center" class="antdv-components-list">
-    <yc-flex align="stretch" gap="large">
+  <sue-flex justify="center" class="antdv-components-list">
+    <sue-flex align="stretch" gap="large">
       <!-- DatePicker -->
       <ComponentItem title="DatePicker" type="new" :index="0">
         <DatePickerPanel
@@ -74,7 +74,7 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
 
       <!-- FloatButton -->
       <ComponentItem title="FloatButton" type="new" :index="2">
-        <yc-flex align="center" gap="large">
+        <sue-flex align="center" gap="large">
           <FloatButtonPanel
             shape="square"
             :items="floatButtonItems"
@@ -83,7 +83,7 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
           <FloatButtonPanel
             :items="floatButtonItems"
           />
-        </yc-flex>
+        </sue-flex>
       </ComponentItem>
 
       <!-- Splitter -->
@@ -98,19 +98,19 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
           }"
         >
           <SplitterPanel default-size="40%" min="20%" max="70%">
-            <yc-flex justify="center" align="center" style="height: 100%;">
-              <yc-editable-text type="secondary" :level="5" style="white-space: nowrap;">
+            <sue-flex justify="center" align="center" style="height: 100%;">
+              <sue-editable-text type="secondary" :level="5" style="white-space: nowrap;">
                 First
-              </yc-editable-text>
-            </yc-flex>
+              </sue-editable-text>
+            </sue-flex>
           </SplitterPanel>
 
           <SplitterPanel>
-            <yc-flex justify="center" align="center" style="height: 100%;">
-              <yc-editable-text type="secondary" :level="5" style="white-space: nowrap;">
+            <sue-flex justify="center" align="center" style="height: 100%;">
+              <sue-editable-text type="secondary" :level="5" style="white-space: nowrap;">
                 Second
-              </yc-editable-text>
-            </yc-flex>
+              </sue-editable-text>
+            </sue-flex>
           </SplitterPanel>
         </Splitter>
       </ComponentItem>
@@ -130,8 +130,8 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
           </template>
         </Masonry>
       </ComponentItem>
-    </yc-flex>
-  </yc-flex>
+    </sue-flex>
+  </sue-flex>
 </template>
 
 <style>

@@ -158,7 +158,7 @@ const BackTop = defineComponent<
     }
   },
   {
-    name: 'YcFloatBackTop',
+    name: 'SueFloatBackTop',
     inheritAttrs: false,
   },
 )

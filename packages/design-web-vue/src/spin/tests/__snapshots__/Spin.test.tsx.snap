@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`spin > should match snapshot (basic spinning) 1`] = `
-"<div class="yc-spin yc-spin-spinning yc-spin-section css-var-root" aria-live="polite" aria-busy="true"><span class="yc-spin-dot-holder"><span class="yc-spin-dot yc-spin-dot-spin"><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i></span></span>
+"<div class="sue-spin sue-spin-spinning sue-spin-section css-var-root" aria-live="polite" aria-busy="true"><span class="sue-spin-dot-holder"><span class="sue-spin-dot sue-spin-dot-spin"><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i></span></span>
   <!---->
   <!---->
   <!---->
@@ -9,8 +9,8 @@ exports[`spin > should match snapshot (basic spinning) 1`] = `
 `;
 
 exports[`spin > should match snapshot (fullscreen) 1`] = `
-"<div class="yc-spin yc-spin-spinning yc-spin-fullscreen css-var-root" aria-live="polite" aria-busy="true">
-  <div class="yc-spin-section"><span class="yc-spin-dot-holder"><span class="yc-spin-dot yc-spin-dot-spin"><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i></span></span>
+"<div class="sue-spin sue-spin-spinning sue-spin-fullscreen css-var-root" aria-live="polite" aria-busy="true">
+  <div class="sue-spin-section"><span class="sue-spin-dot-holder"><span class="sue-spin-dot sue-spin-dot-spin"><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i></span></span>
     <!---->
     <!---->
   </div>
@@ -19,21 +19,21 @@ exports[`spin > should match snapshot (fullscreen) 1`] = `
 `;
 
 exports[`spin > should match snapshot (nested mode) 1`] = `
-"<div class="yc-spin yc-spin-spinning css-var-root" aria-live="polite" aria-busy="true">
-  <div class="yc-spin-section"><span class="yc-spin-dot-holder"><span class="yc-spin-dot yc-spin-dot-spin"><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i></span></span>
+"<div class="sue-spin sue-spin-spinning css-var-root" aria-live="polite" aria-busy="true">
+  <div class="sue-spin-section"><span class="sue-spin-dot-holder"><span class="sue-spin-dot sue-spin-dot-spin"><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i></span></span>
     <!---->
     <!---->
   </div>
-  <div class="yc-spin-container">
+  <div class="sue-spin-container">
     <div>Content</div>
   </div>
 </div>"
 `;
 
 exports[`spin > should match snapshot (with description) 1`] = `
-"<div class="yc-spin yc-spin-spinning yc-spin-section css-var-root" aria-live="polite" aria-busy="true"><span class="yc-spin-dot-holder"><span class="yc-spin-dot yc-spin-dot-spin"><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i><i class="yc-spin-dot-item"></i></span></span>
+"<div class="sue-spin sue-spin-spinning sue-spin-section css-var-root" aria-live="polite" aria-busy="true"><span class="sue-spin-dot-holder"><span class="sue-spin-dot sue-spin-dot-spin"><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i><i class="sue-spin-dot-item"></i></span></span>
   <!---->
-  <div class="yc-spin-description">Loading...</div>
+  <div class="sue-spin-description">Loading...</div>
   <!---->
 </div>"
 `;

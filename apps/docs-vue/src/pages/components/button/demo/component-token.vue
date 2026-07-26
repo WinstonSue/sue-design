@@ -1,6 +1,6 @@
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-config-provider
+  <sue-flex gap="small" vertical>
+    <sue-config-provider
       :theme="{
         components: {
           Button: {
@@ -21,61 +21,61 @@
         },
       }"
     >
-      <yc-flex wrap gap="small">
-        <yc-button type="text">
+      <sue-flex wrap gap="small">
+        <sue-button type="text">
           TEXT
-        </yc-button>
-        <yc-button type="primary">
+        </sue-button>
+        <sue-button type="primary">
           CONTAINED
-        </yc-button>
-        <yc-button>OUTLINED</yc-button>
-      </yc-flex>
-      <yc-flex wrap gap="small">
-        <yc-button type="text" disabled>
+        </sue-button>
+        <sue-button>OUTLINED</sue-button>
+      </sue-flex>
+      <sue-flex wrap gap="small">
+        <sue-button type="text" disabled>
           TEXT
-        </yc-button>
-        <yc-button type="primary" disabled>
+        </sue-button>
+        <sue-button type="primary" disabled>
           CONTAINED
-        </yc-button>
-        <yc-button disabled>
+        </sue-button>
+        <sue-button disabled>
           OUTLINED
-        </yc-button>
-      </yc-flex>
-      <yc-flex wrap gap="small">
-        <yc-button type="text" size="small">
+        </sue-button>
+      </sue-flex>
+      <sue-flex wrap gap="small">
+        <sue-button type="text" size="small">
           TEXT
-        </yc-button>
-        <yc-button type="primary" size="small">
+        </sue-button>
+        <sue-button type="primary" size="small">
           CONTAINED
-        </yc-button>
-        <yc-button size="small">
+        </sue-button>
+        <sue-button size="small">
           OUTLINED
-        </yc-button>
-      </yc-flex>
-    </yc-config-provider>
-    <yc-config-provider
+        </sue-button>
+      </sue-flex>
+    </sue-config-provider>
+    <sue-config-provider
       :theme="{
         token: {
           colorPrimary: '#FF0000',
         },
       }"
     >
-      <yc-flex gap="small" wrap>
-        <yc-button type="text">
+      <sue-flex gap="small" wrap>
+        <sue-button type="text">
           Text
-        </yc-button>
-        <yc-button type="link">
+        </sue-button>
+        <sue-button type="link">
           Link
-        </yc-button>
-        <yc-button color="primary" variant="text">
+        </sue-button>
+        <sue-button color="primary" variant="text">
           Primary Text
-        </yc-button>
-        <yc-button color="primary" variant="link">
+        </sue-button>
+        <sue-button color="primary" variant="link">
           Primary Link
-        </yc-button>
-      </yc-flex>
-    </yc-config-provider>
-    <yc-config-provider
+        </sue-button>
+      </sue-flex>
+    </sue-config-provider>
+    <sue-config-provider
       :theme="{
         components: {
           Button: {
@@ -86,24 +86,24 @@
         },
       }"
     >
-      <yc-flex gap="small" vertical align="start">
-        <yc-button>Default Button</yc-button>
-        <yc-button shape="round">
+      <sue-flex gap="small" vertical align="start">
+        <sue-button>Default Button</sue-button>
+        <sue-button shape="round">
           Default Button
-        </yc-button>
-        <yc-button size="large">
+        </sue-button>
+        <sue-button size="large">
           Default Button
-        </yc-button>
-        <yc-button shape="round" size="large">
+        </sue-button>
+        <sue-button shape="round" size="large">
           Default Button
-        </yc-button>
-        <yc-button size="small">
+        </sue-button>
+        <sue-button size="small">
           Default Button
-        </yc-button>
-        <yc-button shape="round" size="small">
+        </sue-button>
+        <sue-button shape="round" size="small">
           Default Button
-        </yc-button>
-      </yc-flex>
-    </yc-config-provider>
-  </yc-flex>
+        </sue-button>
+      </sue-flex>
+    </sue-config-provider>
+  </sue-flex>
 </template>

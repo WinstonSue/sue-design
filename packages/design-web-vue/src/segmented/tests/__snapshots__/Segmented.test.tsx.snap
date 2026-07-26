@@ -4,13 +4,13 @@ exports[`segmented > should render empty segmented 1`] = `
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented css-var-root css-var-root"
+  class="sue-segmented css-var-root css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
@@ -24,58 +24,58 @@ exports[`segmented > should render segmented with mixed options 1`] = `
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented css-var-root css-var-root"
+  class="sue-segmented css-var-root css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Daily"
       >
         Daily
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Weekly"
       >
         Weekly
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Monthly"
       >
         Monthly
@@ -90,58 +90,58 @@ exports[`segmented > should render segmented with string options 1`] = `
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented css-var-root css-var-root"
+  class="sue-segmented css-var-root css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Daily"
       >
         Daily
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Weekly"
       >
         Weekly
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Monthly"
       >
         Monthly
@@ -156,58 +156,58 @@ exports[`segmented > snapshot > should match snapshot with block and size 1`] = 
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented yc-segmented-block yc-segmented-sm css-var-root yc-segmented-block yc-segmented-sm css-var-root"
+  class="sue-segmented sue-segmented-block sue-segmented-sm css-var-root sue-segmented-block sue-segmented-sm css-var-root"
   role="radiogroup"
   size="small"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="A"
       >
         A
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="B"
       >
         B
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="C"
       >
         C
@@ -222,32 +222,32 @@ exports[`segmented > snapshot > should match snapshot with icon options 1`] = `
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented css-var-root css-var-root"
+  class="sue-segmented css-var-root css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         
         <span
-          class="yc-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             class="icon-list"
@@ -262,19 +262,19 @@ exports[`segmented > snapshot > should match snapshot with icon options 1`] = `
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         
         <span
-          class="yc-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             class="icon-grid"
@@ -297,43 +297,43 @@ exports[`segmented > snapshot > should match snapshot with round shape 1`] = `
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented yc-segmented-shape-round css-var-root yc-segmented-shape-round css-var-root"
+  class="sue-segmented sue-segmented-shape-round css-var-root sue-segmented-shape-round css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="A"
       >
         A
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="B"
       >
         B
@@ -348,59 +348,59 @@ exports[`segmented > snapshot > should match snapshot with various options 1`] =
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="yc-segmented css-var-root css-var-root"
+  class="sue-segmented css-var-root css-var-root"
   role="radiogroup"
   size="medium"
   tabindex="0"
 >
   <div
-    class="yc-segmented-group"
+    class="sue-segmented-group"
     style="gap: 4px;"
   >
     <!---->
     
     <label
-      class="yc-segmented-item yc-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Daily"
       >
         Daily
       </div>
     </label>
     <label
-      class="yc-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Weekly"
       >
         Weekly
       </div>
     </label>
     <label
-      class="yc-segmented-item yc-segmented-item-disabled yc-segmented-item"
+      class="sue-segmented-item sue-segmented-item-disabled sue-segmented-item"
     >
       <input
-        class="yc-segmented-item-input"
+        class="sue-segmented-item-input"
         disabled=""
         name="v-0"
         type="radio"
       />
       <div
-        class="yc-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Monthly"
       >
         Monthly

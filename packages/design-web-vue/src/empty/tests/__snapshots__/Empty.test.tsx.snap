@@ -2,10 +2,10 @@
 
 exports[`empty > rTL direction > should render correct snapshot in RTL 1`] = `
 <div
-  class="css-var-root yc-empty yc-empty-rtl"
+  class="css-var-root sue-empty sue-empty-rtl"
 >
   <div
-    class="yc-empty-image"
+    class="sue-empty-image"
   >
     <svg
       height="152"
@@ -65,7 +65,7 @@ exports[`empty > rTL direction > should render correct snapshot in RTL 1`] = `
     </svg>
   </div>
   <div
-    class="yc-empty-description"
+    class="sue-empty-description"
   >
     No data
   </div>
@@ -75,10 +75,10 @@ exports[`empty > rTL direction > should render correct snapshot in RTL 1`] = `
 
 exports[`empty > should render correct snapshot 1`] = `
 <div
-  class="css-var-root yc-empty yc-empty-normal"
+  class="css-var-root sue-empty sue-empty-normal"
 >
   <div
-    class="yc-empty-image"
+    class="sue-empty-image"
   >
     <svg
       height="41"
@@ -117,12 +117,12 @@ exports[`empty > should render correct snapshot 1`] = `
     </svg>
   </div>
   <div
-    class="yc-empty-description"
+    class="sue-empty-description"
   >
     Nothing here
   </div>
   <div
-    class="yc-empty-footer"
+    class="sue-empty-footer"
   >
     
     <button>

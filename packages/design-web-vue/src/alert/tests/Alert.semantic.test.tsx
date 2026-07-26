@@ -32,7 +32,7 @@ describe('alert.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-alert')
+    const rootElement = wrapper.find('.sue-alert')
     expect(rootElement.classes()).toContain('error-alert')
     // rgb(255, 247, 230) is #fff7e6
     expect(rootElement.attributes('style')).toContain('background-color: rgb(255, 247, 230)')
@@ -41,7 +41,7 @@ describe('alert.Semantic', () => {
       type: 'success',
     })
 
-    const updatedRootElement = wrapper.find('.yc-alert')
+    const updatedRootElement = wrapper.find('.sue-alert')
     expect(updatedRootElement.classes()).toContain('default-alert')
     // rgb(246, 255, 237) is #f6ffed
     expect(updatedRootElement.attributes('style')).toContain('background-color: rgb(246, 255, 237)')
@@ -84,9 +84,9 @@ describe('alert.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-alert')
-    const iconElement = wrapper.find('.yc-alert-icon')
-    const titleElement = wrapper.find('.yc-alert-title')
+    const rootElement = wrapper.find('.sue-alert')
+    const iconElement = wrapper.find('.sue-alert-icon')
+    const titleElement = wrapper.find('.sue-alert-title')
 
     // Check merged classNames
     expect(rootElement.classes()).toContain('context-root')

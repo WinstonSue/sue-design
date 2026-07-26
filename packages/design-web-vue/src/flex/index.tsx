@@ -70,7 +70,7 @@ const Flex = defineComponent<FlexProps, EmptyEmit, string, SlotsType<FlexSlots>>
   },
   {
     inheritAttrs: false,
-    name: 'YcFlex',
+    name: 'SueFlex',
   },
 )
 

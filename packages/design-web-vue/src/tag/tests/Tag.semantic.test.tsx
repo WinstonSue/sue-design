@@ -5,7 +5,7 @@ import Tag from '..'
 import ConfigProvider from '../../config-provider'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-tag'
+const prefixCls = 'sue-tag'
 
 describe('tag.semantic', () => {
   // ===================== Object form =====================

@@ -22,7 +22,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-skeleton avatar :paragraph="{ rows: 4 }" :classes="classes" />
+      <sue-skeleton avatar :paragraph="{ rows: 4 }" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

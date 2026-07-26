@@ -252,7 +252,7 @@ const Avatar = defineComponent<
     }
   },
   {
-    name: 'YcAvatar',
+    name: 'SueAvatar',
     inheritAttrs: false,
   },
 )

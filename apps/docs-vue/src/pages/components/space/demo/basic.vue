@@ -11,24 +11,24 @@ import { UploadOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space>
+  <sue-space>
     Space
-    <yc-button type="primary">
+    <sue-button type="primary">
       Button
-    </yc-button>
-    <yc-upload>
-      <yc-button>
+    </sue-button>
+    <sue-upload>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Click to Upload
-      </yc-button>
-    </yc-upload>
+      </sue-button>
+    </sue-upload>
 
-    <yc-popconfirm title="Are you sure delete this task?" ok-text="Yes" cancel-text="No">
-      <yc-button>
+    <sue-popconfirm title="Are you sure delete this task?" ok-text="Yes" cancel-text="No">
+      <sue-button>
         Confirm
-      </yc-button>
-    </yc-popconfirm>
-  </yc-space>
+      </sue-button>
+    </sue-popconfirm>
+  </sue-space>
 </template>

@@ -43,7 +43,7 @@ export default defineNuxtConfig({
 
 ```vue
 <template>
-  <yc-button type="primary">Primary</yc-button>
+  <sue-button type="primary">Primary</sue-button>
   <HomeOutlined />
 </template>
 ```
@@ -66,7 +66,7 @@ export default defineNuxtConfig({
 export default defineNuxtConfig({
   css: [
     '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/yc.css',
+    '@sue/design-web-vue/dist/sue.css',
   ],
 })
 ```

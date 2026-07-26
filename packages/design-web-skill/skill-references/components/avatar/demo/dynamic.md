@@ -32,27 +32,27 @@ function changeGap() {
 
 <template>
   <div>
-    <yc-avatar
+    <sue-avatar
       :style="{ backgroundColor: color, verticalAlign: 'middle' }"
       size="large"
       :gap="gap"
     >
       {{ user }}
-    </yc-avatar>
-    <yc-button
+    </sue-avatar>
+    <sue-button
       size="small"
       style="margin: 0 16px; vertical-align: middle;"
       @click="changeUser"
     >
       ChangeUser
-    </yc-button>
-    <yc-button
+    </sue-button>
+    <sue-button
       size="small"
       style="vertical-align: middle;"
       @click="changeGap"
     >
       changeGap
-    </yc-button>
+    </sue-button>
   </div>
 </template>
 ```

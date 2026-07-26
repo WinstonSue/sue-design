@@ -39,14 +39,14 @@ const stylesFn: ButtonProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex gap="small">
-    <yc-button type="default" :classes="classes" :styles="stylesObject">
+  <sue-flex gap="small">
+    <sue-button type="default" :classes="classes" :styles="stylesObject">
       Object
-    </yc-button>
-    <yc-button type="primary" :classes="classes" :styles="stylesFn">
+    </sue-button>
+    <sue-button type="primary" :classes="classes" :styles="stylesFn">
       Function
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 
 <style>

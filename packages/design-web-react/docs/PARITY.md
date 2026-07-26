@@ -77,8 +77,8 @@ SSOT: [`@sue/design-web-vue`](../../design-web-vue) Vue package (`src/components
 
 | Item | Status |
 |------|--------|
-| prefix `yc` | aligned |
-| Static `yc.css` full extract | aligned — `pnpm build:style` extracts via vitest (CJS inline); skips date/time/calendar (Node `@rc-component/picker` ESM gaps). Output: `dist/yc.css` only |
+| prefix `sue` | aligned |
+| Static `sue.css` full extract | aligned — `pnpm build:style` extracts via vitest (CJS inline); skips date/time/calendar (Node `@rc-component/picker` ESM gaps). Output: `dist/sue.css` only |
 | `@sue/cssinjs` migration | intentional-skip for now — vitest alias ready; runtime still `@ant-design/cssinjs` (follow-up) |
 | Shrink List/Result/Steps/Typography/Grid from barrel | aligned |
 | docs-react menu / EditableText / ButtonGroup demos | aligned |

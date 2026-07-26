@@ -95,7 +95,7 @@ describe('editable-text.Ellipsis', () => {
     })
 
     HTMLElement.prototype.getBoundingClientRect = function () {
-      const isMeasure = this.classList.contains('yc-editable-text-css-ellipsis-content-measure')
+      const isMeasure = this.classList.contains('sue-editable-text-css-ellipsis-content-measure')
 
       if (useTooltipRect) {
         if (isMeasure) {
@@ -124,7 +124,7 @@ describe('editable-text.Ellipsis', () => {
       if (isMeasure && this.parentElement) {
         const parent = this.parentElement
         const html = parent.innerHTML.replace(/<[^>]*>/g, '')
-        const isSingleLine = parent.classList.contains('yc-editable-text-ellipsis-single-line')
+        const isSingleLine = parent.classList.contains('sue-editable-text-ellipsis-single-line')
 
         if (isSingleLine) {
           const width = html.length * 10
@@ -158,7 +158,7 @@ describe('editable-text.Ellipsis', () => {
       }
 
       const { WebkitLineClamp } = this.style as any
-      const isSingleLine = this.classList.contains('yc-editable-text-ellipsis-single-line')
+      const isSingleLine = this.classList.contains('sue-editable-text-ellipsis-single-line')
 
       let height = LINE_HEIGHT
 
@@ -241,7 +241,7 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.text()).toContain('...')
@@ -251,7 +251,7 @@ describe('editable-text.Ellipsis', () => {
     await wrapper.setProps({
       ellipsis: { rows: 2, onEllipsis },
     })
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
     expect(wrapper.text()).toContain('...')
     expect(onEllipsis).not.toHaveBeenCalled()
@@ -259,7 +259,7 @@ describe('editable-text.Ellipsis', () => {
     await wrapper.setProps({
       ellipsis: { rows: 99, onEllipsis },
     })
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
     expect(wrapper.find('p').text()).toEqual(fullStr)
     expect(onEllipsis).toHaveBeenCalledWith(false)
@@ -277,8 +277,8 @@ describe('editable-text.Ellipsis', () => {
     await nextTick()
     await waitFakeTimer(0, 1)
 
-    expect(wrapper.findAll('.yc-editable-text-ellipsis-multiple-line').length).toBeGreaterThan(0)
-    const lineClamp = wrapper.find('.yc-editable-text-ellipsis-multiple-line').element
+    expect(wrapper.findAll('.sue-editable-text-ellipsis-multiple-line').length).toBeGreaterThan(0)
+    const lineClamp = wrapper.find('.sue-editable-text-ellipsis-multiple-line').element
     expect((lineClamp as HTMLDivElement).style.webkitLineClamp).toEqual('2')
   })
 
@@ -302,7 +302,7 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => parenthesesStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.text()).toContain('...')
@@ -321,7 +321,7 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.find('p').text()).toContain('...')
@@ -339,7 +339,7 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.find('p').text()).toContain('...')
@@ -348,7 +348,7 @@ describe('editable-text.Ellipsis', () => {
     await wrapper.setProps({
       ellipsis: { rows: 2, suffix },
     })
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
     expect(wrapper.find('p').text()).toContain('...')
     expect(wrapper.find('p').text()).toContain(suffix)
@@ -356,7 +356,7 @@ describe('editable-text.Ellipsis', () => {
     await wrapper.setProps({
       ellipsis: { rows: 99, suffix },
     })
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
     expect(wrapper.find('p').text()).toEqual(fullStr + suffix)
   })
@@ -377,7 +377,7 @@ describe('editable-text.Ellipsis', () => {
       },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.text()).toContain('...')
@@ -396,10 +396,10 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
 
-    await wrapper.find('.yc-editable-text-expand').trigger('click')
+    await wrapper.find('.sue-editable-text-expand').trigger('click')
     expect(onExpand).toHaveBeenCalled()
     expect(wrapper.find('p').text()).toEqual(fullStr)
   })
@@ -417,18 +417,18 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitEllipsisMeasure()
 
     expect(wrapper.find('p').text()).toContain('...')
-    expect(wrapper.find('.yc-editable-text-expand').text()).toEqual('OpenIt')
+    expect(wrapper.find('.sue-editable-text-expand').text()).toEqual('OpenIt')
 
-    await wrapper.find('.yc-editable-text-expand').trigger('click')
+    await wrapper.find('.sue-editable-text-expand').trigger('click')
     expect(wrapper.find('p').text()).toEqual(`${fullStr}CloseIt`)
 
-    await wrapper.find('.yc-editable-text-collapse').trigger('click')
+    await wrapper.find('.sue-editable-text-collapse').trigger('click')
     expect(wrapper.find('p').text()).toContain('...')
-    expect(wrapper.find('.yc-editable-text-expand').text()).toEqual('OpenIt')
+    expect(wrapper.find('.sue-editable-text-expand').text()).toEqual('OpenIt')
   })
 
   it('should have custom expand style', async () => {
@@ -442,10 +442,10 @@ describe('editable-text.Ellipsis', () => {
       slots: { default: () => fullStr },
     })
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
 
-    expect(wrapper.find('.yc-editable-text-expand').text()).toEqual('more')
+    expect(wrapper.find('.sue-editable-text-expand').text()).toEqual('more')
   })
 
   describe('native css ellipsis', () => {
@@ -458,7 +458,7 @@ describe('editable-text.Ellipsis', () => {
       })
       await nextTick()
       await waitFakeTimer(0, 1)
-      expect(wrapper.find('.yc-editable-text-ellipsis-single-line').exists()).toBe(true)
+      expect(wrapper.find('.sue-editable-text-ellipsis-single-line').exists()).toBe(true)
     })
 
     it('tooltip should recheck on parent visible change', async () => {
@@ -498,7 +498,7 @@ describe('editable-text.Ellipsis', () => {
 
       // Trigger visible should trigger recheck
       let getOffsetParent = false
-      Object.defineProperty(wrapper.find('.yc-editable-text').element, 'offsetParent', {
+      Object.defineProperty(wrapper.find('.sue-editable-text').element, 'offsetParent', {
         get: () => {
           getOffsetParent = true
           return document.body
@@ -524,7 +524,7 @@ describe('editable-text.Ellipsis', () => {
       })
       await nextTick()
       await waitFakeTimer(0, 1)
-      expect(wrapper.find('.yc-editable-text-ellipsis-single-line').exists()).toBe(true)
+      expect(wrapper.find('.sue-editable-text-ellipsis-single-line').exists()).toBe(true)
     })
   })
 
@@ -538,24 +538,24 @@ describe('editable-text.Ellipsis', () => {
         },
         slots: { default: () => fullStr },
       })
-      await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+      await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
       await waitFakeTimer()
       return wrapper
     }
 
     it('boolean', async () => {
       const wrapper = await getWrapper(true)
-      await wrapper.find('.yc-editable-text').trigger('mouseenter')
+      await wrapper.find('.sue-editable-text').trigger('mouseenter')
       await waitFor(() => {
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
     })
 
     it('customize', async () => {
       const wrapper = await getWrapper('Bamboo is Light')
-      await wrapper.find('.yc-editable-text').trigger('mouseenter')
+      await wrapper.find('.sue-editable-text').trigger('mouseenter')
       await waitFor(() => {
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
     })
 
@@ -563,9 +563,9 @@ describe('editable-text.Ellipsis', () => {
       const wrapper = await getWrapper({
         title: 'This is tooltip',
       })
-      await wrapper.find('.yc-editable-text').trigger('mouseenter')
+      await wrapper.find('.sue-editable-text').trigger('mouseenter')
       await waitFor(() => {
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
     })
 
@@ -573,9 +573,9 @@ describe('editable-text.Ellipsis', () => {
       const wrapper = await getWrapper({
         title: true,
       })
-      await wrapper.find('.yc-editable-text').trigger('mouseenter')
+      await wrapper.find('.sue-editable-text').trigger('mouseenter')
       await waitFor(() => {
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
     })
 
@@ -583,10 +583,10 @@ describe('editable-text.Ellipsis', () => {
       const wrapper = await getWrapper(
         h('div', { class: 'tooltip-class-name' }, 'title'),
       )
-      await wrapper.find('.yc-editable-text').trigger('mouseenter')
+      await wrapper.find('.sue-editable-text').trigger('mouseenter')
       await waitFor(() => {
         expect(document.querySelector('.tooltip-class-name')).toBeTruthy()
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
     })
 
@@ -599,10 +599,10 @@ describe('editable-text.Ellipsis', () => {
         const wrapper = await getWrapper({
           title: true,
         })
-        await wrapper.find('.yc-editable-text').trigger('mouseenter')
+        await wrapper.find('.sue-editable-text').trigger('mouseenter')
         await waitFakeTimer()
 
-        expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+        expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
       })
 
       it('should not show', async () => {
@@ -613,10 +613,10 @@ describe('editable-text.Ellipsis', () => {
         const wrapper = await getWrapper({
           title: true,
         })
-        await wrapper.find('.yc-editable-text').trigger('mouseenter')
+        await wrapper.find('.sue-editable-text').trigger('mouseenter')
         await waitFakeTimer()
 
-        expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+        expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
       })
     })
   })
@@ -629,7 +629,7 @@ describe('editable-text.Ellipsis', () => {
         ellipsis: { expandable: true },
       },
     })
-    expect(titleWrapper.find('.yc-editable-text').attributes('aria-label')).toEqual('bamboo')
+    expect(titleWrapper.find('.sue-editable-text').attributes('aria-label')).toEqual('bamboo')
 
     const tooltipWrapper = mount(Base, {
       props: {
@@ -637,7 +637,7 @@ describe('editable-text.Ellipsis', () => {
         ellipsis: { expandable: true, tooltip: 'little' },
       },
     })
-    expect(tooltipWrapper.find('.yc-editable-text').attributes('aria-label')).toEqual('little')
+    expect(tooltipWrapper.find('.sue-editable-text').attributes('aria-label')).toEqual('little')
   })
 
   it('should display tooltip if line clamp', async () => {
@@ -661,12 +661,12 @@ describe('editable-text.Ellipsis', () => {
       },
       slots: { default: () => 'Ant Design, a design language for background applications, is refined by Ant UED Team.' },
     })
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
 
-    await wrapper.find('.yc-editable-text').trigger('mouseenter')
+    await wrapper.find('.sue-editable-text').trigger('mouseenter')
     await waitFor(() => {
-      expect(document.querySelector('.yc-tooltip-container')).not.toBeNull()
+      expect(document.querySelector('.sue-tooltip-container')).not.toBeNull()
     })
   })
 
@@ -709,12 +709,12 @@ describe('editable-text.Ellipsis', () => {
     containerRect = getDynamicRect(false)
     measureRect = { left: dynamicWidth, top: 0 }
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
 
-    await wrapper.find('.yc-editable-text').trigger('mouseenter')
+    await wrapper.find('.sue-editable-text').trigger('mouseenter')
     await waitFakeTimer()
-    expect(document.querySelector('.yc-tooltip-container')).toBeTruthy()
+    expect(document.querySelector('.sue-tooltip-container')).toBeTruthy()
   })
 
   it('not force single line if expanded', async () => {
@@ -733,14 +733,14 @@ describe('editable-text.Ellipsis', () => {
       )
     }))
 
-    await triggerEditableTextResize(wrapper.find('.yc-editable-text').element)
+    await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
 
-    expect(wrapper.find('.yc-editable-text-expand').exists()).toBe(true)
+    expect(wrapper.find('.sue-editable-text-expand').exists()).toBe(true)
 
     await wrapper.find('button').trigger('click')
 
-    expect(wrapper.find('.yc-editable-text-collapse').exists()).toBe(true)
+    expect(wrapper.find('.sue-editable-text-collapse').exists()).toBe(true)
   })
 
   it('no dead loop', () => {
@@ -785,27 +785,27 @@ describe('editable-text.Ellipsis', () => {
 
     const baseWrapper = wrapper.findComponent(Base)
     const editableText = baseWrapper.exists()
-      ? baseWrapper.find('.yc-editable-text')
-      : wrapper.find('.yc-editable-text')
+      ? baseWrapper.find('.sue-editable-text')
+      : wrapper.find('.sue-editable-text')
     if (!editableText.exists())
       return
     await triggerEditableTextResize(editableText.element)
     await waitFakeTimer()
-    const expandButton = wrapper.find('.yc-editable-text-expand')
+    const expandButton = wrapper.find('.sue-editable-text-expand')
     expect(expandButton.text()).toBe('Expand')
 
     await wrapper.find('button').trigger('click')
     await nextTick()
     const baseWrapperAfter = wrapper.findComponent(Base)
     const editableTextAfter = baseWrapperAfter.exists()
-      ? baseWrapperAfter.find('.yc-editable-text')
-      : wrapper.find('.yc-editable-text')
+      ? baseWrapperAfter.find('.sue-editable-text')
+      : wrapper.find('.sue-editable-text')
     if (editableTextAfter.exists()) {
       await triggerEditableTextResize(editableTextAfter.element)
       await waitFakeTimer()
     }
 
-    const expandButtonCN = wrapper.find('.yc-editable-text-expand')
+    const expandButtonCN = wrapper.find('.sue-editable-text-expand')
     expect(expandButtonCN.text()).toBe('展开')
   })
 })

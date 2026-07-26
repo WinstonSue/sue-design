@@ -34,6 +34,6 @@ const items: DescriptionsItemType[] = [
 </script>
 
 <template>
-  <yc-descriptions title="User Info" :items="items" bordered />
+  <sue-descriptions title="User Info" :items="items" bordered />
 </template>
 ```

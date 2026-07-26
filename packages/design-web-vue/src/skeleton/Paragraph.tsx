@@ -42,7 +42,7 @@ const Paragraph = defineComponent<SkeletonParagraphProps>(
     }
   },
   {
-    name: 'YcSkeletonParagraph',
+    name: 'SueSkeletonParagraph',
     inheritAttrs: false,
   },
 )

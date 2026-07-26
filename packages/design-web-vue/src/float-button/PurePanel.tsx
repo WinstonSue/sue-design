@@ -48,7 +48,7 @@ const PureFloatButton = defineComponent<PureFloatButtonProps>(
     }
   },
   {
-    name: 'YcFloatButtonPure',
+    name: 'SueFloatButtonPure',
     inheritAttrs: false,
   },
 )
@@ -95,7 +95,7 @@ const PurePanel = defineComponent<PurePanelProps>(
     }
   },
   {
-    name: 'YcFloatButtonPurePanel',
+    name: 'SueFloatButtonPurePanel',
     inheritAttrs: false,
   },
 )

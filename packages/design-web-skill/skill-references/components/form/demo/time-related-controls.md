@@ -39,7 +39,7 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="time_related_controls"
     :model="model"
     :label-col="{ xs: { span: 24 }, sm: { span: 8 } }"
@@ -47,29 +47,29 @@ function handleFinish(values: any) {
     style="max-width: 600px"
     @finish="handleFinish"
   >
-    <yc-form-item name="datePicker" label="DatePicker" :rules="itemRules">
-      <yc-date-picker v-model:value="model.datePicker" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item name="dateTimePicker" label="DatePicker[showTime]" :rules="itemRules">
-      <yc-date-picker v-model:value="model.dateTimePicker" show-time format="YYYY-MM-DD HH:mm:ss" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item name="monthPicker" label="MonthPicker" :rules="itemRules">
-      <yc-date-picker v-model:value="model.monthPicker" picker="month" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item name="rangePicker" label="RangePicker" :rules="rangeRules">
-      <yc-range-picker v-model:value="model.rangePicker" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item name="rangeTimePicker" label="RangePicker[showTime]" :rules="rangeRules">
-      <yc-range-picker v-model:value="model.rangeTimePicker" show-time format="YYYY-MM-DD HH:mm:ss" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item name="timePicker" label="TimePicker" :rules="itemRules">
-      <yc-time-picker v-model:value="model.timePicker" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-button type="primary" html-type="submit">
+    <sue-form-item name="datePicker" label="DatePicker" :rules="itemRules">
+      <sue-date-picker v-model:value="model.datePicker" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item name="dateTimePicker" label="DatePicker[showTime]" :rules="itemRules">
+      <sue-date-picker v-model:value="model.dateTimePicker" show-time format="YYYY-MM-DD HH:mm:ss" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item name="monthPicker" label="MonthPicker" :rules="itemRules">
+      <sue-date-picker v-model:value="model.monthPicker" picker="month" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item name="rangePicker" label="RangePicker" :rules="rangeRules">
+      <sue-range-picker v-model:value="model.rangePicker" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item name="rangeTimePicker" label="RangePicker[showTime]" :rules="rangeRules">
+      <sue-range-picker v-model:value="model.rangeTimePicker" show-time format="YYYY-MM-DD HH:mm:ss" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item name="timePicker" label="TimePicker" :rules="itemRules">
+      <sue-time-picker v-model:value="model.timePicker" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

@@ -2,7 +2,7 @@
 
 exports[`flex > should render correct snapshot 1`] = `
 <div
-  class="yc-flex css-var-root yc-flex-wrap-wrap yc-flex-align-center yc-flex-justify-center yc-flex-gap-small"
+  class="sue-flex css-var-root sue-flex-wrap-wrap sue-flex-align-center sue-flex-justify-center sue-flex-gap-small"
 >
   <div>
     1

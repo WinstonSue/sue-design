@@ -1,5 +1,6 @@
 import React from 'react';
-import { Flex, Timeline, Typography } from '@sue/design-web-react';
+import { Flex, Timeline } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { TimelineProps } from '@sue/design-web-react';
 
 const items: TimelineProps['items'] = [

@@ -11,11 +11,11 @@ const internalOptions: SegmentedOptions = ['Avatar', 'Button', 'Input', 'Image',
 const element = ref<SkeletonElement>('Avatar')
 
 const componentMap: Record<SkeletonElement, string> = {
-  Avatar: 'yc-skeleton-avatar',
-  Button: 'yc-skeleton-button',
-  Input: 'yc-skeleton-input',
-  Image: 'yc-skeleton-image',
-  Node: 'yc-skeleton-node',
+  Avatar: 'sue-skeleton-avatar',
+  Button: 'sue-skeleton-button',
+  Input: 'sue-skeleton-input',
+  Image: 'sue-skeleton-image',
+  Node: 'sue-skeleton-node',
 }
 
 const { t } = useComponentLocale(locales)
@@ -35,13 +35,13 @@ const currentComponent = computed(() => componentMap[element.value])
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex vertical :style="{ width: 'fit-content', marginInlineEnd: 'auto' }">
-        <yc-segmented v-model:value="element" :options="internalOptions" />
-        <yc-divider title-placement="start" plain>
+      <sue-flex vertical :style="{ width: 'fit-content', marginInlineEnd: 'auto' }">
+        <sue-segmented v-model:value="element" :options="internalOptions" />
+        <sue-divider title-placement="start" plain>
           {{ t('element.preview') }}
-        </yc-divider>
+        </sue-divider>
         <component :is="currentComponent" :classes="classes" />
-      </yc-flex>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

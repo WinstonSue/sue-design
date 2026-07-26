@@ -108,7 +108,7 @@ const onDrop: TreeEmits['drop'] = (info) => {
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     v-model:expanded-keys="expandedKeys"
     class="draggable-tree"
     draggable

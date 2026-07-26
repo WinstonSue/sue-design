@@ -19,11 +19,11 @@ const IconFont = createFromIconfontCN({
 </script>
 
 <template>
-  <yc-space>
+  <sue-space>
     <IconFont type="icon-javascript" />
     <IconFont type="icon-java" />
     <IconFont type="icon-shoppingcart" />
     <IconFont type="icon-python" />
-  </yc-space>
+  </sue-space>
 </template>
 ```

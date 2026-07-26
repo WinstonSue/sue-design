@@ -69,10 +69,10 @@ const stylesFn: CollapseProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-collapse :items="items" :classes="classes" :styles="stylesObject" :default-active-key="['1']" />
-    <yc-collapse :items="items" :classes="classes" :styles="stylesFn" size="large" :default-active-key="['2']" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-collapse :items="items" :classes="classes" :styles="stylesObject" :default-active-key="['1']" />
+    <sue-collapse :items="items" :classes="classes" :styles="stylesFn" size="large" :default-active-key="['2']" />
+  </sue-flex>
 </template>
 
 <style>

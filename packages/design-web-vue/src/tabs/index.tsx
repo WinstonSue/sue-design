@@ -396,7 +396,7 @@ const InternalTabs = defineComponent<
     }
   },
   {
-    name: 'YcTabs',
+    name: 'SueTabs',
     inheritAttrs: false,
   },
 )

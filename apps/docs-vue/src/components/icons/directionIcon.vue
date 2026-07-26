@@ -15,7 +15,7 @@ const svgStyle = computed(() => ({
 </script>
 
 <template>
-  <span role="img" class="ycicon" v-bind="$attrs">
+  <span role="img" class="sueicon" v-bind="$attrs">
     <svg
       viewBox="0 0 20 20"
       width="20"

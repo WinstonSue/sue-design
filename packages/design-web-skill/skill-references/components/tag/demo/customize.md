@@ -12,16 +12,16 @@ import { CloseCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-flex gap="small" align="center" wrap>
-    <yc-tag closable close-icon="关闭">
+  <sue-flex gap="small" align="center" wrap>
+    <sue-tag closable close-icon="关闭">
       Tag 1
-    </yc-tag>
-    <yc-tag closable>
+    </sue-tag>
+    <sue-tag closable>
       Tag 2
       <template #closeIcon>
         <CloseCircleOutlined />
       </template>
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 </template>
 ```

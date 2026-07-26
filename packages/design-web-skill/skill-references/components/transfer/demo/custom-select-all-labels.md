@@ -38,7 +38,7 @@ const handleChange: TransferEmits['change'] = (newTargetKeys) => {
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     :data-source="mockData"
     :render="(item: RecordType) => item.title"

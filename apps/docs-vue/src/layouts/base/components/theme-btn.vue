@@ -111,16 +111,16 @@ function handleMenuClick(info: { key: string, domEvent: MouseEvent }) {
 </script>
 
 <template>
-  <yc-dropdown
+  <sue-dropdown
     :menu="{ items: themeMenuItems }"
     :trigger="['hover']"
     placement="bottomRight"
     @menu-click="handleMenuClick"
   >
-    <yc-button type="text" class="text-16px">
+    <sue-button type="text" class="text-16px">
       <template #icon>
         <ThemeIcon />
       </template>
-    </yc-button>
-  </yc-dropdown>
+    </sue-button>
+  </sue-dropdown>
 </template>

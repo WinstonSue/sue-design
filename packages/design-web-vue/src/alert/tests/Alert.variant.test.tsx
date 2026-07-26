@@ -7,16 +7,16 @@ import { mount } from '/@tests/utils'
 describe('alert variant', () => {
   it('defaults to outlined when no variant is provided', () => {
     const wrapper = mount(Alert, { props: { type: 'success', title: 'hi' } })
-    const root = wrapper.find('.yc-alert').element as HTMLElement
-    expect(root.classList.contains('yc-alert-outlined')).toBe(true)
-    expect(root.classList.contains('yc-alert-filled')).toBe(false)
+    const root = wrapper.find('.sue-alert').element as HTMLElement
+    expect(root.classList.contains('sue-alert-outlined')).toBe(true)
+    expect(root.classList.contains('sue-alert-filled')).toBe(false)
   })
 
   it('applies variant prop to the root class', () => {
     const wrapper = mount(Alert, { props: { type: 'success', variant: 'filled', title: 'hi' } })
-    const root = wrapper.find('.yc-alert').element as HTMLElement
-    expect(root.classList.contains('yc-alert-filled')).toBe(true)
-    expect(root.classList.contains('yc-alert-outlined')).toBe(false)
+    const root = wrapper.find('.sue-alert').element as HTMLElement
+    expect(root.classList.contains('sue-alert-filled')).toBe(true)
+    expect(root.classList.contains('sue-alert-outlined')).toBe(false)
   })
 
   it('reads variant from ConfigProvider alert config', () => {
@@ -25,8 +25,8 @@ describe('alert variant', () => {
         default: () => h(Alert as any, { type: 'info', title: 'hello' }),
       }),
     })
-    const root = wrapper.find('.yc-alert').element as HTMLElement
-    expect(root.classList.contains('yc-alert-filled')).toBe(true)
+    const root = wrapper.find('.sue-alert').element as HTMLElement
+    expect(root.classList.contains('sue-alert-filled')).toBe(true)
   })
 
   it('component variant prop wins over ConfigProvider variant', () => {
@@ -35,8 +35,8 @@ describe('alert variant', () => {
         default: () => h(Alert as any, { type: 'info', variant: 'outlined', title: 'hello' }),
       }),
     })
-    const root = wrapper.find('.yc-alert').element as HTMLElement
-    expect(root.classList.contains('yc-alert-outlined')).toBe(true)
-    expect(root.classList.contains('yc-alert-filled')).toBe(false)
+    const root = wrapper.find('.sue-alert').element as HTMLElement
+    expect(root.classList.contains('sue-alert-outlined')).toBe(true)
+    expect(root.classList.contains('sue-alert-filled')).toBe(false)
   })
 })

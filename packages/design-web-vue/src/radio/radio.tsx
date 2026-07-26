@@ -204,7 +204,7 @@ const InternalRadio = defineComponent<
     }
   },
   {
-    name: 'YcRadio',
+    name: 'SueRadio',
     inheritAttrs: false,
   },
 )

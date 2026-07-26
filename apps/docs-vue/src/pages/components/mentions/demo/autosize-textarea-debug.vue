@@ -34,19 +34,19 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
-    <yc-mentions
+  <sue-flex vertical gap="large">
+    <sue-mentions
       placeholder="can resize"
       :options="options"
       @change="handleChange"
       @select="handleSelect"
     />
-    <yc-mentions
+    <sue-mentions
       placeholder="disable resize"
       :options="options"
       :style="{ resize: 'none' }"
       @change="handleChange"
       @select="handleSelect"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

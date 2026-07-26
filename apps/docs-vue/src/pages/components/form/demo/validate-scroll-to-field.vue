@@ -21,7 +21,7 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     :model="model"
     :scroll-to-first-error="{ behavior: 'instant', block: 'end', focus: true }"
@@ -29,16 +29,16 @@ const model = reactive({
     :label-col="{ span: 6 }"
     :wrapper-col="{ span: 14 }"
   >
-    <yc-form-item>
-      <yc-button @click="() => formRef?.scrollToField?.('bio')">
+    <sue-form-item>
+      <sue-button @click="() => formRef?.scrollToField?.('bio')">
         Scroll to Bio
-      </yc-button>
-    </yc-form-item>
-    <yc-form-item name="username" label="Username" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
-    <yc-form-item label="Occupation" name="occupation">
-      <yc-select
+      </sue-button>
+    </sue-form-item>
+    <sue-form-item name="username" label="Username" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
+    <sue-form-item label="Occupation" name="occupation">
+      <sue-select
         v-model:value="model.occupation"
         class="w-full" :options="[
           { label: 'Designer', value: 'designer' },
@@ -46,22 +46,22 @@ const model = reactive({
           { label: 'Product Manager', value: 'product-manager' },
         ]"
       />
-    </yc-form-item>
-    <yc-form-item label="Motto" name="motto">
-      <yc-textarea v-model:value="model.motto" :rows="4" />
-    </yc-form-item>
-    <yc-form-item label="Bio" name="bio" :rules="[{ required: true }]">
-      <yc-textarea v-model:value="model.bio" :rows="6" />
-    </yc-form-item>
-    <yc-form-item>
-      <yc-flex gap="small">
-        <yc-button type="primary" html-type="submit">
+    </sue-form-item>
+    <sue-form-item label="Motto" name="motto">
+      <sue-textarea v-model:value="model.motto" :rows="4" />
+    </sue-form-item>
+    <sue-form-item label="Bio" name="bio" :rules="[{ required: true }]">
+      <sue-textarea v-model:value="model.bio" :rows="6" />
+    </sue-form-item>
+    <sue-form-item>
+      <sue-flex gap="small">
+        <sue-button type="primary" html-type="submit">
           Submit
-        </yc-button>
-        <yc-button danger @click="() => formRef?.resetFields?.()">
+        </sue-button>
+        <sue-button danger @click="() => formRef?.resetFields?.()">
           Reset
-        </yc-button>
-      </yc-flex>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-flex>
+    </sue-form-item>
+  </sue-form>
 </template>

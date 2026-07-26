@@ -45,31 +45,31 @@ const tabItems = [
 </script>
 
 <template>
-  <yc-radio-group v-model:value="componentSize">
-    <yc-radio-button value="small">
+  <sue-radio-group v-model:value="componentSize">
+    <sue-radio-button value="small">
       Small
-    </yc-radio-button>
-    <yc-radio-button value="medium">
+    </sue-radio-button>
+    <sue-radio-button value="medium">
       Medium
-    </yc-radio-button>
-    <yc-radio-button value="large">
+    </sue-radio-button>
+    <sue-radio-button value="large">
       Large
-    </yc-radio-button>
-  </yc-radio-group>
-  <yc-divider />
-  <yc-config-provider :component-size="componentSize">
-    <yc-space vertical :size="[0, 16]" style="width: 100%">
-      <yc-input />
-      <yc-tabs default-active-key="1" :items="tabItems" />
-      <yc-input-search allow-clear />
-      <yc-textarea allow-clear />
-      <yc-select default-value="demo" :options="[{ value: 'demo' }]" />
-      <yc-date-picker />
-      <yc-range-picker />
-      <yc-button>Button</yc-button>
-      <yc-card title="Card">
-        <yc-table :columns="columns" :data-source="dataSource" />
-      </yc-card>
-    </yc-space>
-  </yc-config-provider>
+    </sue-radio-button>
+  </sue-radio-group>
+  <sue-divider />
+  <sue-config-provider :component-size="componentSize">
+    <sue-space vertical :size="[0, 16]" style="width: 100%">
+      <sue-input />
+      <sue-tabs default-active-key="1" :items="tabItems" />
+      <sue-input-search allow-clear />
+      <sue-textarea allow-clear />
+      <sue-select default-value="demo" :options="[{ value: 'demo' }]" />
+      <sue-date-picker />
+      <sue-range-picker />
+      <sue-button>Button</sue-button>
+      <sue-card title="Card">
+        <sue-table :columns="columns" :data-source="dataSource" />
+      </sue-card>
+    </sue-space>
+  </sue-config-provider>
 </template>

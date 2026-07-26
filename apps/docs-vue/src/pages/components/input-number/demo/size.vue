@@ -19,9 +19,9 @@ const value3 = ref(3)
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-input-number v-model:value="value1" size="large" :min="1" :max="100000" @change="onChange" />
-    <yc-input-number v-model:value="value2" :min="1" :max="100000" @change="onChange" />
-    <yc-input-number v-model:value="value3" size="small" :min="1" :max="100000" @change="onChange" />
-  </yc-space>
+  <sue-space wrap>
+    <sue-input-number v-model:value="value1" size="large" :min="1" :max="100000" @change="onChange" />
+    <sue-input-number v-model:value="value2" :min="1" :max="100000" @change="onChange" />
+    <sue-input-number v-model:value="value3" size="small" :min="1" :max="100000" @change="onChange" />
+  </sue-space>
 </template>

@@ -69,10 +69,10 @@ const value = computed(() => {
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', height: '200px' }">
         <div :style="{ display: 'flex', justifyContent: 'center', marginBottom: '12px' }">
-          <yc-segmented v-model:value="mode" :options="['single', 'multiple']" />
+          <sue-segmented v-model:value="mode" :options="['single', 'multiple']" />
         </div>
         <div :style="{ display: 'flex', flexDirection: 'column', gap: '12px' }">
-          <yc-cascader
+          <sue-cascader
             prefix="prefix"
             :style="{ width: '300px' }"
             :options="options"

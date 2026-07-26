@@ -34,7 +34,7 @@ export default defineConfig(
         lib: {
           entry: 'components/index.with-locales.tsx',
           formats: [format],
-          ...(isUmd ? { name: 'YcDesignWebReact' } : {}),
+          ...(isUmd ? { name: 'SueDesignWebReact' } : {}),
           fileName: () =>
             isUmd ? 'design-web-react-with-locales.js' : 'design-web-react-with-locales.esm.js',
         },

@@ -8,7 +8,7 @@ Timing of scrolling to the next card/picture.
 
 ```vue
 <template>
-  <yc-carousel autoplay>
+  <sue-carousel autoplay>
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -29,6 +29,6 @@ Timing of scrolling to the next card/picture.
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>
 ```

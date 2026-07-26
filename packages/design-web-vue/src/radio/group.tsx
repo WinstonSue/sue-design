@@ -175,7 +175,7 @@ const RadioGroup = defineComponent<
     }
   },
   {
-    name: 'YcRadioGroup',
+    name: 'SueRadioGroup',
     inheritAttrs: false,
   },
 )

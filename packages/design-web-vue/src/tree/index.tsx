@@ -41,7 +41,7 @@ Tree.TreeNode = TreeNode
 ;(Tree as any).install = (app: App) => {
   app.component(Tree.name, Tree)
   app.component(DirectoryTree.name, DirectoryTree)
-  app.component('YcTreeOption', TreeNode)
+  app.component('SueTreeOption', TreeNode)
 }
 export {
   DirectoryTree,

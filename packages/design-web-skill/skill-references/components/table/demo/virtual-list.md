@@ -155,34 +155,34 @@ function scrollToIndex() {
 
 <template>
   <div style="padding: 64px">
-    <yc-space direction="vertical" style="width: 100%">
-      <yc-space wrap>
-        <yc-switch
+    <sue-space direction="vertical" style="width: 100%">
+      <sue-space wrap>
+        <sue-switch
           v-model:checked="bordered"
           checked-children="Bordered"
           un-checked-children="Bordered"
         />
-        <yc-switch
+        <sue-switch
           v-model:checked="fixed"
           checked-children="Fixed"
           un-checked-children="Fixed"
         />
-        <yc-switch
+        <sue-switch
           v-model:checked="expanded"
           checked-children="Expandable"
           un-checked-children="Expandable"
         />
-        <yc-switch
+        <sue-switch
           v-model:checked="empty"
           checked-children="Empty"
           un-checked-children="Empty"
         />
-        <yc-segmented v-model:value="count" :options="countOptions" />
-        <yc-button v-if="data.length >= 999" @click="scrollToIndex">
+        <sue-segmented v-model:value="count" :options="countOptions" />
+        <sue-button v-if="data.length >= 999" @click="scrollToIndex">
           Scroll To index 999
-        </yc-button>
-      </yc-space>
-      <yc-table
+        </sue-button>
+      </sue-space>
+      <sue-table
         ref="tableRef"
         virtual
         :bordered="bordered"
@@ -196,10 +196,10 @@ function scrollToIndex() {
       >
         <template #bodyCell="{ column }">
           <template v-if="column.key === 'action'">
-            <yc-space>
+            <sue-space>
               <a>Action1</a>
               <a>Action2</a>
-            </yc-space>
+            </sue-space>
           </template>
         </template>
         <template v-if="expanded" #expandedRowRender="{ record }">
@@ -207,8 +207,8 @@ function scrollToIndex() {
             🎉 Expanded {{ record.address1 }}
           </p>
         </template>
-      </yc-table>
-    </yc-space>
+      </sue-table>
+    </sue-space>
   </div>
 </template>
 ```

@@ -54,7 +54,7 @@ describe('tooltip.Unique', () => {
 
     await waitFakeTimer(100, 2)
 
-    expect(document.querySelector('.yc-tooltip-unique-container')).toBeTruthy()
+    expect(document.querySelector('.sue-tooltip-unique-container')).toBeTruthy()
     expect(() => {
       tooltipRef.value?.forceAlign()
     }).not.toThrow()

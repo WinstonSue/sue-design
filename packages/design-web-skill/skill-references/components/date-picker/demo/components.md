@@ -54,10 +54,10 @@ const MyDatePanel = defineComponent({
     }
 
     return () => {
-      const Flex = resolveComponent('yc-flex') as any
-      const Slider = resolveComponent('yc-slider') as any
-      const Title = resolveComponent('yc-editable-text') as any
-      const Button = resolveComponent('yc-button') as any
+      const Flex = resolveComponent('sue-flex') as any
+      const Slider = resolveComponent('sue-slider') as any
+      const Title = resolveComponent('sue-editable-text') as any
+      const Button = resolveComponent('sue-button') as any
 
       return h(
         Flex,
@@ -89,12 +89,12 @@ function handleChange(date: any, dateString: string | string[]) {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-date-picker
+  <sue-space vertical>
+    <sue-date-picker
       :show-now="false"
       :components="{ date: MyDatePanel }"
       @change="handleChange"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

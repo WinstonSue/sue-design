@@ -22,15 +22,15 @@ function handleClose() {
 </script>
 
 <template>
-  <yc-time-picker
+  <sue-time-picker
     :open="open"
     @open-change="handleOpenChange"
   >
     <template #renderExtraFooter>
-      <yc-button size="small" type="primary" @click="handleClose">
+      <sue-button size="small" type="primary" @click="handleClose">
         OK
-      </yc-button>
+      </sue-button>
     </template>
-  </yc-time-picker>
+  </sue-time-picker>
 </template>
 ```

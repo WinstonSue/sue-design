@@ -8,6 +8,6 @@ Basic Usage.
 
 ```vue
 <template>
-  <yc-color-picker default-value="#1677ff" />
+  <sue-color-picker default-value="#1677ff" />
 </template>
 ```

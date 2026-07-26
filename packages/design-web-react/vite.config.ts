@@ -24,7 +24,7 @@ export default defineConfig({
     emptyOutDir: false,
     lib: {
       entry: 'components/index.ts',
-      name: 'YcDesignWebReact',
+      name: 'SueDesignWebReact',
       fileName: () => 'design-web-react.js',
       formats: ['umd'],
     },

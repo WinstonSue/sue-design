@@ -27,18 +27,18 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex
+      <sue-flex
         vertical
         gap="middle"
         align="start"
         :style="{ width: '100%', alignSelf: 'flex-start' }"
       >
-        <yc-switch
+        <sue-switch
           v-model:checked="editing"
           checked-children="Editing"
           un-checked-children="Editing"
         />
-        <yc-editable-paragraph
+        <sue-editable-paragraph
           copyable
           :editable="{ editing }"
           :ellipsis="{ rows: 2, expandable: true }"
@@ -49,8 +49,8 @@ const semantics = computed(() => [
           It aims to uniform the user interface specs for internal background projects, lower the
           unnecessary cost of design differences and implementation and liberate the resources of
           design and front-end development.
-        </yc-editable-paragraph>
-      </yc-flex>
+        </sue-editable-paragraph>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

@@ -130,7 +130,7 @@ export default defineComponent<
     }
   },
   {
-    name: 'YcColorTrigger',
+    name: 'SueColorTrigger',
     inheritAttrs: false,
   },
 )

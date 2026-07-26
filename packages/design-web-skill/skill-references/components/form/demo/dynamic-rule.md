@@ -34,35 +34,35 @@ async function handleCheck() {
 </script>
 
 <template>
-  <yc-form ref="formRef" name="dynamic_rule" :model="model" style="max-width: 600px">
-    <yc-form-item
+  <sue-form ref="formRef" name="dynamic_rule" :model="model" style="max-width: 600px">
+    <sue-form-item
       :label-col="{ span: 4 }"
       :wrapper-col="{ span: 8 }"
       name="username"
       label="Name"
       :rules="[{ required: true, message: 'Please input your name' }]"
     >
-      <yc-input v-model:value="model.username" placeholder="Please input your name" />
-    </yc-form-item>
-    <yc-form-item
+      <sue-input v-model:value="model.username" placeholder="Please input your name" />
+    </sue-form-item>
+    <sue-form-item
       :label-col="{ span: 4 }"
       :wrapper-col="{ span: 8 }"
       name="nickname"
       label="Nickname"
       :rules="[{ required: checkNick, message: 'Please input your nickname' }]"
     >
-      <yc-input v-model:value="model.nickname" placeholder="Please input your nickname" />
-    </yc-form-item>
-    <yc-form-item :label-col="{ span: 4 }" :wrapper-col="{ span: 8, offset: 4 }">
-      <yc-checkbox v-model:checked="checkNick">
+      <sue-input v-model:value="model.nickname" placeholder="Please input your nickname" />
+    </sue-form-item>
+    <sue-form-item :label-col="{ span: 4 }" :wrapper-col="{ span: 8, offset: 4 }">
+      <sue-checkbox v-model:checked="checkNick">
         Nickname is required
-      </yc-checkbox>
-    </yc-form-item>
-    <yc-form-item :label-col="{ span: 4 }" :wrapper-col="{ span: 8, offset: 4 }">
-      <yc-button type="primary" @click="handleCheck">
+      </sue-checkbox>
+    </sue-form-item>
+    <sue-form-item :label-col="{ span: 4 }" :wrapper-col="{ span: 8, offset: 4 }">
+      <sue-button type="primary" @click="handleCheck">
         Check
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

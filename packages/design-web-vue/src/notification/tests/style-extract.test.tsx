@@ -34,8 +34,8 @@ describe('notification style extract', () => {
     // `margin-top: 0` on description like in the original yc-design#57821 fix.
     // The closable + (description-only) padding rules are what actually keep
     // the description from running under the close button.
-    expect(styleText).toContain('.yc-notification .yc-notification-notice-description{')
-    expect(styleText).toContain('.yc-notification .yc-notification-notice-closable .yc-notification-notice-description{padding-inline-end:var(--yc-padding-lg);}')
-    expect(styleText).toContain('.yc-notification .yc-notification-notice-closable .yc-notification-notice-title+.yc-notification-notice-description{padding-inline-end:0;}')
+    expect(styleText).toContain('.sue-notification .sue-notification-notice-description{')
+    expect(styleText).toContain('.sue-notification .sue-notification-notice-closable .sue-notification-notice-description{padding-inline-end:var(--sue-padding-lg);}')
+    expect(styleText).toContain('.sue-notification .sue-notification-notice-closable .sue-notification-notice-title+.sue-notification-notice-description{padding-inline-end:0;}')
   })
 })

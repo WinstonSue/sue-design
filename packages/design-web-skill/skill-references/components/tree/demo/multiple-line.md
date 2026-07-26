@@ -55,7 +55,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     v-model:expanded-keys="expandedKeys"
     v-model:selected-keys="selectedKeys"
     v-model:checked-keys="checkedKeys"
@@ -70,6 +70,6 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
         <span style="color: #1677ff">sss</span>
       </template>
     </template>
-  </yc-tree>
+  </sue-tree>
 </template>
 ```

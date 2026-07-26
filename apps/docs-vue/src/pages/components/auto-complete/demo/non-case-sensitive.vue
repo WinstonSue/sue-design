@@ -21,7 +21,7 @@ const showSearch = {
 </script>
 
 <template>
-  <yc-auto-complete
+  <sue-auto-complete
     style="width: 200px"
     :options="options"
     placeholder="try to type `b`"

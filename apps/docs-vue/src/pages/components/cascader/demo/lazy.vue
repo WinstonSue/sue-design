@@ -60,7 +60,7 @@ function loadData(selectedOptions: Option[]) {
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     :load-data="loadData"
     change-on-select

@@ -5,7 +5,7 @@ Use these variables through `theme.components.DatePicker`. This document lists d
 This directory reuses the `DatePicker` component theme configuration.
 
 ```vue
-<yc-config-provider
+<sue-config-provider
   :theme="{
     token: {
       // Global token configuration
@@ -18,7 +18,7 @@ This directory reuses the `DatePicker` component theme configuration.
   }"
 >
   ...
-</yc-config-provider>
+</sue-config-provider>
 ```
 
 ## Token List

@@ -130,7 +130,7 @@ const CardMeta = defineComponent<
     }
   },
   {
-    name: 'YcCardMeta',
+    name: 'SueCardMeta',
     inheritAttrs: false,
   },
 )

@@ -96,4 +96,4 @@ npx @sue/design-web-skill --path ~/.codex/skills
 - `@sue/design-spec` 是规范事实源，禁止写入下游实现字段。
 - Figma 规则和 Web 映射是下游对齐规则，分别放在对应 skill 包内。
 - 上游组件源码变化通过映射资产升级与校验命令引入，保持规范层接口稳定。
-- 静态样式：`reset` / seed token 出自 `@sue/design-spec`；全量组件 CSS 为各 web 包 `dist/yc.css`。消费方（含 docs）只引包路径，详见 [docs/style-architecture.md](docs/style-architecture.md)。
+- 静态样式：`reset` / seed token 出自 `@sue/design-spec`；全量组件 CSS 为各 web 包 `dist/sue.css`。消费方（含 docs）只引包路径，详见 [docs/style-architecture.md](docs/style-architecture.md)。

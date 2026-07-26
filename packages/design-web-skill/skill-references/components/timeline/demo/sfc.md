@@ -13,19 +13,19 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
 
 <template>
   <div>
-    <yc-timeline>
-      <yc-timeline-item>
+    <sue-timeline>
+      <sue-timeline-item>
         测试
-      </yc-timeline-item>
-      <yc-timeline-item color="red">
+      </sue-timeline-item>
+      <sue-timeline-item color="red">
         <div class="c-primary">
           测试
         </div>
         <template #icon>
           <ClockCircleFilled />
         </template>
-      </yc-timeline-item>
-    </yc-timeline>
+      </sue-timeline-item>
+    </sue-timeline>
   </div>
 </template>
 ```

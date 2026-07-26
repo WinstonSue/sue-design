@@ -16,40 +16,40 @@ const customizeSize = ref(0)
 </script>
 
 <template>
-  <yc-radio-group v-model:value="size">
-    <yc-radio value="small">
+  <sue-radio-group v-model:value="size">
+    <sue-radio value="small">
       Small
-    </yc-radio>
-    <yc-radio value="medium">
+    </sue-radio>
+    <sue-radio value="medium">
       Middle
-    </yc-radio>
-    <yc-radio value="large">
+    </sue-radio>
+    <sue-radio value="large">
       Large
-    </yc-radio>
-    <yc-radio value="customize">
+    </sue-radio>
+    <sue-radio value="customize">
       Customize
-    </yc-radio>
-  </yc-radio-group>
+    </sue-radio>
+  </sue-radio-group>
 
   <br>
   <br>
 
   <template v-if="size === 'customize'">
-    <yc-slider v-model:value="customizeSize" />
+    <sue-slider v-model:value="customizeSize" />
     <br>
   </template>
 
-  <yc-space :size="size === 'customize' ? customizeSize : size">
-    <yc-button type="primary">
+  <sue-space :size="size === 'customize' ? customizeSize : size">
+    <sue-button type="primary">
       Primary
-    </yc-button>
-    <yc-button>Default</yc-button>
-    <yc-button type="dashed">
+    </sue-button>
+    <sue-button>Default</sue-button>
+    <sue-button type="dashed">
       Dashed
-    </yc-button>
-    <yc-button type="link">
+    </sue-button>
+    <sue-button type="link">
       Link
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

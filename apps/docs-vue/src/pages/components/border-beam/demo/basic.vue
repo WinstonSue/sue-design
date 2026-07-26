@@ -8,10 +8,10 @@ Basic usage. Wrap any container with `BorderBeam` to add a continuous decorative
 
 <template>
   <div :style="{ width: '360px' }">
-    <yc-border-beam>
-      <yc-card title="Workspace overview">
+    <sue-border-beam>
+      <sue-card title="Workspace overview">
         Review task status, deployment health, and recent automation activity in one panel.
-      </yc-card>
-    </yc-border-beam>
+      </sue-card>
+    </sue-border-beam>
   </div>
 </template>

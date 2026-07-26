@@ -42,16 +42,16 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
 </script>
 
 <template>
-  <yc-dropdown
+  <sue-dropdown
     :menu="{ items, onClick: handleMenuClick }"
     :open="open"
     @open-change="handleOpenChange"
   >
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Hover me
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>

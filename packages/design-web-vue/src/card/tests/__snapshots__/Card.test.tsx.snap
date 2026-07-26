@@ -1,36 +1,36 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`card > should match snapshot - basic 1`] = `
-"<div class="yc-card yc-card-bordered css-var-root">
-  <div class="yc-card-head">
-    <div class="yc-card-head-wrapper">
-      <div class="yc-card-head-title">Card Title</div>
-      <div class="yc-card-extra">Extra</div>
+"<div class="sue-card sue-card-bordered css-var-root">
+  <div class="sue-card-head">
+    <div class="sue-card-head-wrapper">
+      <div class="sue-card-head-title">Card Title</div>
+      <div class="sue-card-extra">Extra</div>
     </div>
     <!---->
   </div>
   <!---->
-  <div class="yc-card-body">Card content</div>
+  <div class="sue-card-body">Card content</div>
   <!---->
 </div>"
 `;
 
 exports[`card > should match snapshot - loading 1`] = `
-"<div class="yc-card yc-card-loading yc-card-bordered css-var-root">
-  <div class="yc-card-head">
-    <div class="yc-card-head-wrapper">
-      <div class="yc-card-head-title">Card Title</div>
+"<div class="sue-card sue-card-loading sue-card-bordered css-var-root">
+  <div class="sue-card-head">
+    <div class="sue-card-head-wrapper">
+      <div class="sue-card-head-title">Card Title</div>
       <!---->
     </div>
     <!---->
   </div>
   <!---->
-  <div class="yc-card-body">
-    <div class="yc-skeleton yc-skeleton-active css-var-root">
+  <div class="sue-card-body">
+    <div class="sue-skeleton sue-skeleton-active css-var-root">
       <!---->
-      <div class="yc-skeleton-section">
+      <div class="sue-skeleton-section">
         <!---->
-        <ul class="yc-skeleton-paragraph">
+        <ul class="sue-skeleton-paragraph">
           <li></li>
           <li></li>
           <li></li>
@@ -44,48 +44,48 @@ exports[`card > should match snapshot - loading 1`] = `
 `;
 
 exports[`card > should match snapshot - small size inner type 1`] = `
-"<div class="yc-card yc-card-bordered yc-card-small yc-card-type-inner css-var-root">
-  <div class="yc-card-head">
-    <div class="yc-card-head-wrapper">
-      <div class="yc-card-head-title">Card Title</div>
+"<div class="sue-card sue-card-bordered sue-card-small sue-card-type-inner css-var-root">
+  <div class="sue-card-head">
+    <div class="sue-card-head-wrapper">
+      <div class="sue-card-head-title">Card Title</div>
       <!---->
     </div>
     <!---->
   </div>
   <!---->
-  <div class="yc-card-body">Card content</div>
+  <div class="sue-card-body">Card content</div>
   <!---->
 </div>"
 `;
 
 exports[`card > should match snapshot - with Card.Grid 1`] = `
-"<div class="yc-card yc-card-bordered yc-card-contain-grid css-var-root">
-  <div class="yc-card-head">
-    <div class="yc-card-head-wrapper">
-      <div class="yc-card-head-title">Card Title</div>
+"<div class="sue-card sue-card-bordered sue-card-contain-grid css-var-root">
+  <div class="sue-card-head">
+    <div class="sue-card-head-wrapper">
+      <div class="sue-card-head-title">Card Title</div>
       <!---->
     </div>
     <!---->
   </div>
   <!---->
-  <div class="yc-card-body">
-    <div class="yc-card-grid yc-card-grid-hoverable">Grid 1</div>
-    <div class="yc-card-grid yc-card-grid-hoverable">Grid 2</div>
+  <div class="sue-card-body">
+    <div class="sue-card-grid sue-card-grid-hoverable">Grid 1</div>
+    <div class="sue-card-grid sue-card-grid-hoverable">Grid 2</div>
   </div>
   <!---->
 </div>"
 `;
 
 exports[`card > should match snapshot - with Card.Meta 1`] = `
-"<div class="yc-card yc-card-bordered css-var-root">
+"<div class="sue-card sue-card-bordered css-var-root">
   <!---->
   <!---->
-  <div class="yc-card-body">
-    <div class="yc-card-meta">
-      <div class="yc-card-meta-avatar"><span>A</span></div>
-      <div class="yc-card-meta-section">
-        <div class="yc-card-meta-title">Meta Title</div>
-        <div class="yc-card-meta-description">Meta Description</div>
+  <div class="sue-card-body">
+    <div class="sue-card-meta">
+      <div class="sue-card-meta-avatar"><span>A</span></div>
+      <div class="sue-card-meta-section">
+        <div class="sue-card-meta-title">Meta Title</div>
+        <div class="sue-card-meta-description">Meta Description</div>
       </div>
     </div>
   </div>
@@ -94,17 +94,17 @@ exports[`card > should match snapshot - with Card.Meta 1`] = `
 `;
 
 exports[`card > should match snapshot - with cover and actions 1`] = `
-"<div class="yc-card yc-card-bordered css-var-root">
-  <div class="yc-card-head">
-    <div class="yc-card-head-wrapper">
-      <div class="yc-card-head-title">Card Title</div>
+"<div class="sue-card sue-card-bordered css-var-root">
+  <div class="sue-card-head">
+    <div class="sue-card-head-wrapper">
+      <div class="sue-card-head-title">Card Title</div>
       <!---->
     </div>
     <!---->
   </div>
-  <div class="yc-card-cover"><img src="test.jpg" alt="cover"></div>
-  <div class="yc-card-body">Card content</div>
-  <ul class="yc-card-actions">
+  <div class="sue-card-cover"><img src="test.jpg" alt="cover"></div>
+  <div class="sue-card-body">Card content</div>
+  <ul class="sue-card-actions">
     <li style="width: 50%;"><span><span>Action1</span></span></li>
     <li style="width: 50%;"><span><span>Action2</span></span></li>
   </ul>

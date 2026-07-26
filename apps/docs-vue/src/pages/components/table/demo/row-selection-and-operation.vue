@@ -58,15 +58,15 @@ const hasSelected = computed(() => selectedRowKeys.value.length > 0)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-flex align="center" gap="middle">
-      <yc-button type="primary" :disabled="!hasSelected" :loading="loading" @click="start">
+  <sue-flex gap="middle" vertical>
+    <sue-flex align="center" gap="middle">
+      <sue-button type="primary" :disabled="!hasSelected" :loading="loading" @click="start">
         Reload
-      </yc-button>
+      </sue-button>
       <span v-if="hasSelected">
         Selected {{ selectedRowKeys.length }} items
       </span>
-    </yc-flex>
-    <yc-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection" />
-  </yc-flex>
+    </sue-flex>
+    <sue-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection" />
+  </sue-flex>
 </template>

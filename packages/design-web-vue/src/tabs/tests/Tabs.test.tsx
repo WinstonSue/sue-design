@@ -28,7 +28,7 @@ describe('tabs', () => {
         props: { items: defaultItems },
         attachTo: document.body,
       })
-      const tabs = document.querySelectorAll('.yc-tabs-tab')
+      const tabs = document.querySelectorAll('.sue-tabs-tab')
       expect(tabs.length).toBe(3)
       expect(tabs[0]?.textContent).toContain('Tab 1')
       expect(tabs[1]?.textContent).toContain('Tab 2')
@@ -41,7 +41,7 @@ describe('tabs', () => {
         props: { items: defaultItems, defaultActiveKey: '2' },
         attachTo: document.body,
       })
-      const activeTab = document.querySelector('.yc-tabs-tab-active')
+      const activeTab = document.querySelector('.sue-tabs-tab-active')
       expect(activeTab?.textContent).toContain('Tab 2')
       wrapper.unmount()
     })
@@ -51,7 +51,7 @@ describe('tabs', () => {
         props: { items: defaultItems, activeKey: '3' },
         attachTo: document.body,
       })
-      const activeTab = document.querySelector('.yc-tabs-tab-active')
+      const activeTab = document.querySelector('.sue-tabs-tab-active')
       expect(activeTab?.textContent).toContain('Tab 3')
       wrapper.unmount()
     })
@@ -61,7 +61,7 @@ describe('tabs', () => {
         props: { items: defaultItems, defaultActiveKey: '1' },
         attachTo: document.body,
       })
-      const content = document.querySelector('.yc-tabs-tabpane-active')
+      const content = document.querySelector('.sue-tabs-tabpane-active')
       expect(content?.textContent).toContain('Content 1')
       wrapper.unmount()
     })
@@ -71,7 +71,7 @@ describe('tabs', () => {
         props: { items: [] },
         attachTo: document.body,
       })
-      expect(document.querySelectorAll('.yc-tabs-tab').length).toBe(0)
+      expect(document.querySelectorAll('.sue-tabs-tab').length).toBe(0)
       wrapper.unmount()
     })
   })
@@ -83,10 +83,10 @@ describe('tabs', () => {
         props: { items: defaultItems },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       // line type has no special class like -card
-      expect(root?.classList.contains('yc-tabs-card')).toBe(false)
-      expect(root?.classList.contains('yc-tabs-editable-card')).toBe(false)
+      expect(root?.classList.contains('sue-tabs-card')).toBe(false)
+      expect(root?.classList.contains('sue-tabs-editable-card')).toBe(false)
       wrapper.unmount()
     })
 
@@ -95,8 +95,8 @@ describe('tabs', () => {
         props: { items: defaultItems, type: 'card' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-card')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-card')).toBe(true)
       wrapper.unmount()
     })
 
@@ -105,10 +105,10 @@ describe('tabs', () => {
         props: { items: defaultItems, type: 'editable-card' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-card')).toBe(true)
-      expect(root?.classList.contains('yc-tabs-editable-card')).toBe(true)
-      const addBtn = document.querySelector('.yc-tabs-nav-add')
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-card')).toBe(true)
+      expect(root?.classList.contains('sue-tabs-editable-card')).toBe(true)
+      const addBtn = document.querySelector('.sue-tabs-nav-add')
       expect(addBtn).toBeTruthy()
       wrapper.unmount()
     })
@@ -118,7 +118,7 @@ describe('tabs', () => {
         props: { items: defaultItems, type: 'editable-card', hideAdd: true },
         attachTo: document.body,
       })
-      const addBtn = document.querySelector('.yc-tabs-nav-add')
+      const addBtn = document.querySelector('.sue-tabs-nav-add')
       expect(addBtn).toBeFalsy()
       wrapper.unmount()
     })
@@ -131,8 +131,8 @@ describe('tabs', () => {
         props: { items: defaultItems, size: 'small' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-small')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-small')).toBe(true)
       wrapper.unmount()
     })
 
@@ -141,8 +141,8 @@ describe('tabs', () => {
         props: { items: defaultItems, size: 'large' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-large')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-large')).toBe(true)
       wrapper.unmount()
     })
 
@@ -156,8 +156,8 @@ describe('tabs', () => {
           )
         },
       }, { attachTo: document.body })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-small')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-small')).toBe(true)
       wrapper.unmount()
     })
 
@@ -166,9 +166,9 @@ describe('tabs', () => {
         props: { items: defaultItems, size: 'medium' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-small')).toBe(false)
-      expect(root?.classList.contains('yc-tabs-large')).toBe(false)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-small')).toBe(false)
+      expect(root?.classList.contains('sue-tabs-large')).toBe(false)
       wrapper.unmount()
     })
   })
@@ -179,8 +179,8 @@ describe('tabs', () => {
       props: { items: defaultItems, centered: true },
       attachTo: document.body,
     })
-    const root = document.querySelector('.yc-tabs')
-    expect(root?.classList.contains('yc-tabs-centered')).toBe(true)
+    const root = document.querySelector('.sue-tabs')
+    expect(root?.classList.contains('sue-tabs-centered')).toBe(true)
     wrapper.unmount()
   })
 
@@ -191,8 +191,8 @@ describe('tabs', () => {
         props: { items: defaultItems },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-top')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-top')).toBe(true)
       wrapper.unmount()
     })
 
@@ -201,8 +201,8 @@ describe('tabs', () => {
         props: { items: defaultItems, tabPlacement: 'bottom' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-bottom')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-bottom')).toBe(true)
       wrapper.unmount()
     })
 
@@ -211,8 +211,8 @@ describe('tabs', () => {
         props: { items: defaultItems, tabPlacement: 'start' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-left')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-left')).toBe(true)
       wrapper.unmount()
     })
 
@@ -221,8 +221,8 @@ describe('tabs', () => {
         props: { items: defaultItems, tabPlacement: 'end' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-right')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-right')).toBe(true)
       wrapper.unmount()
     })
 
@@ -236,8 +236,8 @@ describe('tabs', () => {
           )
         },
       }, { attachTo: document.body })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-right')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-right')).toBe(true)
       wrapper.unmount()
     })
 
@@ -251,8 +251,8 @@ describe('tabs', () => {
           )
         },
       }, { attachTo: document.body })
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-left')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-left')).toBe(true)
       wrapper.unmount()
     })
 
@@ -266,7 +266,7 @@ describe('tabs', () => {
         props: { items: defaultItems, type: 'editable-card', onEdit },
         attachTo: document.body,
       })
-      const addBtn = document.querySelector('.yc-tabs-nav-add')!
+      const addBtn = document.querySelector('.sue-tabs-nav-add')!
       await (addBtn as HTMLElement).click()
       await nextTick()
       expect(onEdit).toHaveBeenCalled()
@@ -280,7 +280,7 @@ describe('tabs', () => {
         props: { items: defaultItems, type: 'editable-card', onEdit },
         attachTo: document.body,
       })
-      const closeBtn = document.querySelector('.yc-tabs-tab-remove')!
+      const closeBtn = document.querySelector('.sue-tabs-tab-remove')!
       await (closeBtn as HTMLElement).click()
       await nextTick()
       expect(onEdit).toHaveBeenCalled()
@@ -297,11 +297,11 @@ describe('tabs', () => {
         props: { items, type: 'editable-card' },
         attachTo: document.body,
       })
-      const tabs = document.querySelectorAll('.yc-tabs-tab')
+      const tabs = document.querySelectorAll('.sue-tabs-tab')
       // first tab should not have remove button
-      expect(tabs[0]?.querySelector('.yc-tabs-tab-remove')).toBeFalsy()
+      expect(tabs[0]?.querySelector('.sue-tabs-tab-remove')).toBeFalsy()
       // second tab should have it
-      expect(tabs[1]?.querySelector('.yc-tabs-tab-remove')).toBeTruthy()
+      expect(tabs[1]?.querySelector('.sue-tabs-tab-remove')).toBeTruthy()
       wrapper.unmount()
     })
   })
@@ -319,7 +319,7 @@ describe('tabs', () => {
         },
         attachTo: document.body,
       })
-      const tabs = document.querySelectorAll('.yc-tabs-tab')
+      const tabs = document.querySelectorAll('.sue-tabs-tab')
       await (tabs[1] as HTMLElement).click()
       await nextTick()
       expect(onChange).toHaveBeenCalledWith('2')
@@ -333,7 +333,7 @@ describe('tabs', () => {
         props: { items: defaultItems, onTabClick },
         attachTo: document.body,
       })
-      const tab = document.querySelector('.yc-tabs-tab')!
+      const tab = document.querySelector('.sue-tabs-tab')!
       await (tab as HTMLElement).click()
       await nextTick()
       expect(onTabClick).toHaveBeenCalled()
@@ -351,8 +351,8 @@ describe('tabs', () => {
       props: { items },
       attachTo: document.body,
     })
-    const tabs = document.querySelectorAll('.yc-tabs-tab')
-    expect(tabs[1]?.classList.contains('yc-tabs-tab-disabled')).toBe(true)
+    const tabs = document.querySelectorAll('.sue-tabs-tab')
+    expect(tabs[1]?.classList.contains('sue-tabs-tab-disabled')).toBe(true)
     wrapper.unmount()
   })
 
@@ -363,9 +363,9 @@ describe('tabs', () => {
         props: { items: defaultItems, animated: false },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       // When animation is disabled, there should be no animated class
-      expect(root?.querySelector('.yc-tabs-ink-bar-animated')).toBeFalsy()
+      expect(root?.querySelector('.sue-tabs-ink-bar-animated')).toBeFalsy()
       wrapper.unmount()
     })
 
@@ -374,8 +374,8 @@ describe('tabs', () => {
         props: { items: defaultItems, animated: true },
         attachTo: document.body,
       })
-      const inkBar = document.querySelector('.yc-tabs-ink-bar')
-      expect(inkBar?.classList.contains('yc-tabs-ink-bar-animated')).toBe(true)
+      const inkBar = document.querySelector('.sue-tabs-ink-bar')
+      expect(inkBar?.classList.contains('sue-tabs-ink-bar-animated')).toBe(true)
       wrapper.unmount()
     })
 
@@ -384,8 +384,8 @@ describe('tabs', () => {
         props: { items: defaultItems, animated: { inkBar: false, tabPane: true } },
         attachTo: document.body,
       })
-      const inkBar = document.querySelector('.yc-tabs-ink-bar')
-      expect(inkBar?.classList.contains('yc-tabs-ink-bar-animated')).toBe(false)
+      const inkBar = document.querySelector('.sue-tabs-ink-bar')
+      expect(inkBar?.classList.contains('sue-tabs-ink-bar-animated')).toBe(false)
       wrapper.unmount()
     })
   })
@@ -398,7 +398,7 @@ describe('tabs', () => {
         attachTo: document.body,
       })
       // indicator is passed to the internal tabs core; just verify it renders
-      expect(document.querySelector('.yc-tabs-ink-bar')).toBeTruthy()
+      expect(document.querySelector('.sue-tabs-ink-bar')).toBeTruthy()
       wrapper.unmount()
     })
 
@@ -407,7 +407,7 @@ describe('tabs', () => {
         props: { items: defaultItems, indicator: { align: 'center' } },
         attachTo: document.body,
       })
-      expect(document.querySelector('.yc-tabs')).toBeTruthy()
+      expect(document.querySelector('.sue-tabs')).toBeTruthy()
       wrapper.unmount()
     })
 
@@ -422,7 +422,7 @@ describe('tabs', () => {
         },
       }, { attachTo: document.body })
       // ConfigProvider indicator is merged and passed to VcTabs
-      expect(document.querySelector('.yc-tabs-ink-bar')).toBeTruthy()
+      expect(document.querySelector('.sue-tabs-ink-bar')).toBeTruthy()
       wrapper.unmount()
     })
 
@@ -436,7 +436,7 @@ describe('tabs', () => {
           )
         },
       }, { attachTo: document.body })
-      expect(document.querySelector('.yc-tabs-ink-bar')).toBeTruthy()
+      expect(document.querySelector('.sue-tabs-ink-bar')).toBeTruthy()
       wrapper.unmount()
     })
   })
@@ -449,7 +449,7 @@ describe('tabs', () => {
         attachTo: document.body,
       })
       // only the active tabpane should be in the DOM
-      const panes = document.querySelectorAll('.yc-tabs-tabpane')
+      const panes = document.querySelectorAll('.sue-tabs-tabpane')
       const visiblePanes = Array.from(panes).filter(p => p.textContent?.trim())
       expect(visiblePanes.length).toBe(1)
       wrapper.unmount()
@@ -467,7 +467,7 @@ describe('tabs', () => {
         },
         attachTo: document.body,
       })
-      const addBtn = document.querySelector('.yc-tabs-nav-add')
+      const addBtn = document.querySelector('.sue-tabs-nav-add')
       expect(addBtn?.querySelector('.custom-add')).toBeTruthy()
       wrapper.unmount()
     })
@@ -550,7 +550,7 @@ describe('tabs', () => {
       })
       // When tabBarExtraContent prop is set, the slot is ignored (L381-383)
       expect(document.querySelector('.right-extra')).toBeFalsy()
-      const navWrap = document.querySelector('.yc-tabs-nav')
+      const navWrap = document.querySelector('.sue-tabs-nav')
       expect(navWrap?.textContent).toContain('prop extra')
       wrapper.unmount()
     })
@@ -656,7 +656,7 @@ describe('tabs', () => {
         props: { items: defaultItems, tabBarGutter: 16 },
         attachTo: document.body,
       })
-      expect(document.querySelector('.yc-tabs')).toBeTruthy()
+      expect(document.querySelector('.sue-tabs')).toBeTruthy()
       wrapper.unmount()
     })
   })
@@ -669,7 +669,7 @@ describe('tabs', () => {
         attrs: { class: 'custom-class' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('custom-class')).toBe(true)
       wrapper.unmount()
     })
@@ -680,7 +680,7 @@ describe('tabs', () => {
         attrs: { style: { color: 'red' } },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs') as HTMLElement
+      const root = document.querySelector('.sue-tabs') as HTMLElement
       expect(root?.style.color).toBe('red')
       wrapper.unmount()
     })
@@ -691,7 +691,7 @@ describe('tabs', () => {
         attrs: { 'data-testid': 'my-tabs' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.getAttribute('data-testid')).toBe('my-tabs')
       wrapper.unmount()
     })
@@ -701,7 +701,7 @@ describe('tabs', () => {
         props: { items: defaultItems, rootClass: 'root-cls' },
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('root-cls')).toBe(true)
       wrapper.unmount()
     })
@@ -719,7 +719,7 @@ describe('tabs', () => {
           )
         },
       }, { attachTo: document.body })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       // VcTabs handles RTL via direction prop
       expect(root).toBeTruthy()
       wrapper.unmount()
@@ -790,8 +790,8 @@ describe('tabs', () => {
         },
       }, { attachTo: document.body })
       // start → right in RTL
-      const root = document.querySelector('.yc-tabs')
-      expect(root?.classList.contains('yc-tabs-right')).toBe(true)
+      const root = document.querySelector('.sue-tabs')
+      expect(root?.classList.contains('sue-tabs-right')).toBe(true)
       wrapper.unmount()
     })
   })
@@ -804,7 +804,7 @@ describe('tabs', () => {
     })
     // When tabPane animation is enabled, tabPaneMotion should be configured
     // Verify it renders correctly without errors
-    expect(document.querySelector('.yc-tabs')).toBeTruthy()
+    expect(document.querySelector('.sue-tabs')).toBeTruthy()
     wrapper.unmount()
   })
 

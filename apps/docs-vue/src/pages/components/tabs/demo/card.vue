@@ -24,5 +24,5 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 </script>
 
 <template>
-  <yc-tabs default-active-key="1" type="card" :items="items" @change="onChange" />
+  <sue-tabs default-active-key="1" type="card" :items="items" @change="onChange" />
 </template>

@@ -82,22 +82,22 @@ function tagColor(tag: string) {
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource">
+  <sue-table :columns="columns" :data-source="dataSource">
     <template #bodyCell="{ column, record }">
       <template v-if="column.key === 'tags'">
-        <yc-space size="small" wrap>
-          <yc-tag v-for="tag in record.tags" :key="tag" :color="tagColor(tag)">
+        <sue-space size="small" wrap>
+          <sue-tag v-for="tag in record.tags" :key="tag" :color="tagColor(tag)">
             {{ tag.toUpperCase() }}
-          </yc-tag>
-        </yc-space>
+          </sue-tag>
+        </sue-space>
       </template>
       <template v-else-if="column.key === 'action'">
-        <yc-space size="medium">
+        <sue-space size="medium">
           <a>Invite {{ record.name }}</a>
           <a>Delete</a>
-        </yc-space>
+        </sue-space>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 ```

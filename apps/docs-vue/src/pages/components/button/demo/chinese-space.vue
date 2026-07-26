@@ -7,12 +7,12 @@ We add a space between two Chinese characters by default, which can be removed b
 </docs>
 
 <template>
-  <yc-flex gap="small" wrap>
-    <yc-button type="primary" :auto-insert-space="false">
+  <sue-flex gap="small" wrap>
+    <sue-button type="primary" :auto-insert-space="false">
       确定
-    </yc-button>
-    <yc-button type="primary" auto-insert-space>
+    </sue-button>
+    <sue-button type="primary" auto-insert-space>
       确定
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>

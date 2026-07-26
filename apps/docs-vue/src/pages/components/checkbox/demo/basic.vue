@@ -13,7 +13,7 @@ const checked = shallowRef(false)
 </script>
 
 <template>
-  <yc-checkbox v-model:checked="checked">
+  <sue-checkbox v-model:checked="checked">
     Checkbox
-  </yc-checkbox>
+  </sue-checkbox>
 </template>

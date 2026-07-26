@@ -33,7 +33,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-info .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-info .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Hello Info')
 
@@ -49,7 +49,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-success .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-success .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Success!')
 
@@ -65,7 +65,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-error .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-error .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Error!')
 
@@ -81,7 +81,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-warning .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-warning .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Warning!')
 
@@ -97,7 +97,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-loading .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-loading .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Loading...')
 
@@ -151,7 +151,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    let notices = document.querySelectorAll('.yc-message-notice')
+    let notices = document.querySelectorAll('.sue-message-notice')
     expect(notices.length).toBe(1)
     expect(notices[0].textContent).toContain('First')
 
@@ -159,7 +159,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    notices = document.querySelectorAll('.yc-message-notice')
+    notices = document.querySelectorAll('.sue-message-notice')
     expect(notices.length).toBe(1)
     expect(notices[0].textContent).toContain('Updated')
 
@@ -199,7 +199,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    let notice = document.querySelector('.yc-message-notice')
+    let notice = document.querySelector('.sue-message-notice')
     expect(notice).toBeTruthy()
 
     getApi().destroy('destroy-key')
@@ -207,7 +207,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    notice = document.querySelector('.yc-message-notice')
+    notice = document.querySelector('.sue-message-notice')
     expect(notice).toBeNull()
 
     wrapper.unmount()
@@ -223,7 +223,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    let notices = document.querySelectorAll('.yc-message-notice')
+    let notices = document.querySelectorAll('.sue-message-notice')
     expect(notices.length).toBe(2)
 
     getApi().destroy()
@@ -231,7 +231,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    notices = document.querySelectorAll('.yc-message-notice')
+    notices = document.querySelectorAll('.sue-message-notice')
     expect(notices.length).toBe(0)
 
     wrapper.unmount()
@@ -247,7 +247,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-warning .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-warning .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Open API')
 
@@ -264,7 +264,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const content = document.querySelector('.yc-message-notice-error .yc-message-notice-title')
+    const content = document.querySelector('.sue-message-notice-error .sue-message-notice-title')
     expect(content).toBeTruthy()
     expect(content?.textContent).toContain('Object Form Error')
 
@@ -282,7 +282,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const notice = document.querySelector('.yc-message-notice')
+    const notice = document.querySelector('.sue-message-notice')
     expect(notice).toBeTruthy()
     expect(notice?.textContent).toContain('Quick')
 
@@ -301,7 +301,7 @@ describe('message', () => {
     await nextTick()
     await nextTick()
 
-    const notices = document.querySelectorAll('.yc-message-notice')
+    const notices = document.querySelectorAll('.sue-message-notice')
     expect(notices.length).toBe(3)
 
     wrapper.unmount()
@@ -313,7 +313,7 @@ describe('message', () => {
       props: { type: 'info', content: 'Snapshot Content' } as any,
       attachTo: document.body,
     })
-    const notice = document.querySelector('.yc-message-notice')
+    const notice = document.querySelector('.sue-message-notice')
     expect(notice?.innerHTML).toMatchSnapshot()
     wrapper.unmount()
   })

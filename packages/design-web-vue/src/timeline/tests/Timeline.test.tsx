@@ -21,20 +21,20 @@ describe('timeline', () => {
         ]}
       />
     ))
-    expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(3)
+    expect(wrapper.findAll('li.sue-timeline-item')).toHaveLength(3)
   })
 
   it('should render as ol element', () => {
     const wrapper = mount(() => (
       <Timeline items={[{ content: 'item' }]} />
     ))
-    expect(wrapper.find('ol.yc-timeline').exists()).toBe(true)
+    expect(wrapper.find('ol.sue-timeline').exists()).toBe(true)
   })
 
   it('should render empty timeline without items', () => {
     const wrapper = mount(() => <Timeline />)
-    expect(wrapper.find('.yc-timeline').exists()).toBe(true)
-    expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(0)
+    expect(wrapper.find('.sue-timeline').exists()).toBe(true)
+    expect(wrapper.findAll('li.sue-timeline-item')).toHaveLength(0)
   })
 
   it('should render loading state on item', () => {
@@ -44,7 +44,7 @@ describe('timeline', () => {
       />
     ))
 
-    expect(wrapper.find('li.yc-timeline-item').classes()).toContain('yc-timeline-item-process')
+    expect(wrapper.find('li.sue-timeline-item').classes()).toContain('sue-timeline-item-process')
     expect(wrapper.find('.anticon-loading').exists()).toBe(true)
   })
 
@@ -57,8 +57,8 @@ describe('timeline', () => {
         ]}
       />
     ))
-    expect(wrapper.find('.yc-timeline-item-title').text()).toBe('2024-01-01')
-    expect(wrapper.find('.yc-timeline-item-content').text()).toBe('Created')
+    expect(wrapper.find('.sue-timeline-item-title').text()).toBe('2024-01-01')
+    expect(wrapper.find('.sue-timeline-item-content').text()).toBe('Created')
   })
 
   it('should prefer title over label', () => {
@@ -69,7 +69,7 @@ describe('timeline', () => {
         ]}
       />
     ))
-    expect(wrapper.find('.yc-timeline-item-title').text()).toBe('title-text')
+    expect(wrapper.find('.sue-timeline-item-title').text()).toBe('title-text')
   })
 
   it('should render content field', () => {
@@ -80,13 +80,13 @@ describe('timeline', () => {
         ]}
       />
     ))
-    expect(wrapper.find('.yc-timeline-item-content').text()).toBe('content-text')
+    expect(wrapper.find('.sue-timeline-item-content').text()).toBe('content-text')
   })
 
   // ============================ Reverse ============================
   describe('reverse', () => {
     const getTextContents = (wrapper: ReturnType<typeof mount>) =>
-      wrapper.findAll('.yc-timeline-item-content').map(el => el.text())
+      wrapper.findAll('.sue-timeline-item-content').map(el => el.text())
 
     it('should render items in order when reverse is false', () => {
       const wrapper = mount(() => (
@@ -123,21 +123,21 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-start').exists()).toBe(true)
     })
 
     it('should support mode="start"', () => {
       const wrapper = mount(() => (
         <Timeline mode="start" items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-start').exists()).toBe(true)
     })
 
     it('should support mode="end"', () => {
       const wrapper = mount(() => (
         <Timeline mode="end" items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-end').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-end').exists()).toBe(true)
     })
 
     it('should alternate placement in alternate mode', () => {
@@ -151,10 +151,10 @@ describe('timeline', () => {
           ]}
         />
       ))
-      const items = wrapper.findAll('li.yc-timeline-item')
-      expect(items[0].classes()).toContain('yc-timeline-item-placement-start')
-      expect(items[1].classes()).toContain('yc-timeline-item-placement-end')
-      expect(items[2].classes()).toContain('yc-timeline-item-placement-start')
+      const items = wrapper.findAll('li.sue-timeline-item')
+      expect(items[0].classes()).toContain('sue-timeline-item-placement-start')
+      expect(items[1].classes()).toContain('sue-timeline-item-placement-end')
+      expect(items[2].classes()).toContain('sue-timeline-item-placement-start')
     })
 
   })
@@ -165,14 +165,14 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item', placement: 'end' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-end').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-end').exists()).toBe(true)
     })
 
     it('should support item placement="start"', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item', placement: 'start' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-start').exists()).toBe(true)
     })
 
   })
@@ -186,8 +186,8 @@ describe('timeline', () => {
         const wrapper = mount(() => (
           <Timeline items={[{ content: 'item', color }]} />
         ))
-        expect(wrapper.find('.yc-timeline-item').classes()).toContain(
-          `yc-timeline-item-color-${color}`,
+        expect(wrapper.find('.sue-timeline-item').classes()).toContain(
+          `sue-timeline-item-color-${color}`,
         )
       })
     })
@@ -196,8 +196,8 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item', color: '#ff0000' }]} />
       ))
-      const item = wrapper.find('li.yc-timeline-item')
-      expect(item.classes()).not.toContain('yc-timeline-item-color-#ff0000')
+      const item = wrapper.find('li.sue-timeline-item')
+      expect(item.classes()).not.toContain('sue-timeline-item-color-#ff0000')
       expect(item.attributes('style')).toBeTruthy()
     })
 
@@ -205,8 +205,8 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item', color: 'rgb(255, 0, 0)' }]} />
       ))
-      const item = wrapper.find('li.yc-timeline-item')
-      expect(item.classes()).not.toContain('yc-timeline-item-color-rgb(255, 0, 0)')
+      const item = wrapper.find('li.sue-timeline-item')
+      expect(item.classes()).not.toContain('sue-timeline-item-color-rgb(255, 0, 0)')
     })
   })
 
@@ -215,16 +215,16 @@ describe('timeline', () => {
     const wrapper = mount(() => (
       <Timeline items={[{ content: 'item', loading: true }]} />
     ))
-    const item = wrapper.find('li.yc-timeline-item')
-    expect(item.classes()).toContain('yc-timeline-item-process')
+    const item = wrapper.find('li.sue-timeline-item')
+    expect(item.classes()).toContain('sue-timeline-item-process')
   })
 
   it('should apply finish status when loading is false', () => {
     const wrapper = mount(() => (
       <Timeline items={[{ content: 'item', loading: false }]} />
     ))
-    const item = wrapper.find('li.yc-timeline-item')
-    expect(item.classes()).toContain('yc-timeline-item-finish')
+    const item = wrapper.find('li.sue-timeline-item')
+    expect(item.classes()).toContain('sue-timeline-item-finish')
   })
 
   // ============================ Icon ============================
@@ -260,14 +260,14 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-horizontal').exists()).toBe(false)
+      expect(wrapper.find('.sue-timeline-horizontal').exists()).toBe(false)
     })
 
     it('should support horizontal orientation', () => {
       const wrapper = mount(() => (
         <Timeline orientation="horizontal" items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-horizontal').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-horizontal').exists()).toBe(true)
     })
   })
 
@@ -277,7 +277,7 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline mode="alternate" items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-layout-alternate').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-layout-alternate').exists()).toBe(true)
     })
 
     it('should add layout-alternate class when vertical item has title', () => {
@@ -286,14 +286,14 @@ describe('timeline', () => {
           items={[{ content: 'item', title: 'title' }]}
         />
       ))
-      expect(wrapper.find('.yc-timeline-layout-alternate').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-layout-alternate').exists()).toBe(true)
     })
 
     it('should not add layout-alternate class when no title and not alternate', () => {
       const wrapper = mount(() => (
         <Timeline items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-layout-alternate').exists()).toBe(false)
+      expect(wrapper.find('.sue-timeline-layout-alternate').exists()).toBe(false)
     })
   })
 
@@ -303,7 +303,7 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline titleSpan={8} items={[{ content: 'item' }]} />
       ))
-      const style = wrapper.find('.yc-timeline').attributes('style') || ''
+      const style = wrapper.find('.sue-timeline').attributes('style') || ''
       expect(style).toContain('8')
     })
 
@@ -311,7 +311,7 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline titleSpan="30%" items={[{ content: 'item' }]} />
       ))
-      const style = wrapper.find('.yc-timeline').attributes('style') || ''
+      const style = wrapper.find('.sue-timeline').attributes('style') || ''
       expect(style).toContain('30%')
     })
 
@@ -319,7 +319,7 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline mode="alternate" titleSpan={8} items={[{ content: 'item' }]} />
       ))
-      const style = wrapper.find('.yc-timeline').attributes('style') || ''
+      const style = wrapper.find('.sue-timeline').attributes('style') || ''
       // In alternate mode, titleSpan should not add the head-span variable
       expect(style).not.toContain('head-span')
     })
@@ -339,7 +339,7 @@ describe('timeline', () => {
         items={[{ content: 'item', style: { backgroundColor: 'red' } }]}
       />
     ))
-    const item = wrapper.find('li.yc-timeline-item')
+    const item = wrapper.find('li.sue-timeline-item')
     expect(item.attributes('style')).toContain('background-color: red')
   })
 
@@ -349,7 +349,7 @@ describe('timeline', () => {
       <Timeline items={[{ content: 'item' }]} />
     ))
     // Timeline renders with variant, verify no error and renders
-    expect(wrapper.find('.yc-timeline').exists()).toBe(true)
+    expect(wrapper.find('.sue-timeline').exists()).toBe(true)
   })
 
   // ============================ Attrs passthrough ============================
@@ -360,14 +360,14 @@ describe('timeline', () => {
         items={[{ content: 'item' }]}
       />
     ))
-    expect(wrapper.find('.yc-timeline').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-timeline').attributes('style')).toContain('color: red')
   })
 
   it('should pass class to root element', () => {
     const wrapper = mount(() => (
       <Timeline class="custom-timeline" items={[{ content: 'item' }]} />
     ))
-    expect(wrapper.find('.yc-timeline').classes()).toContain('custom-timeline')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('custom-timeline')
   })
 
   it('should pass data attributes', () => {
@@ -387,7 +387,7 @@ describe('timeline', () => {
           <Timeline items={[{ content: 'item' }]} />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-timeline').attributes('style')).toContain('color: rgb(0, 128, 0)')
+      expect(wrapper.find('.sue-timeline').attributes('style')).toContain('color: rgb(0, 128, 0)')
     })
 
     it('should apply configProvider timeline class', () => {
@@ -398,7 +398,7 @@ describe('timeline', () => {
           <Timeline items={[{ content: 'item' }]} />
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-timeline').classes()).toContain('cp-timeline')
+      expect(wrapper.find('.sue-timeline').classes()).toContain('cp-timeline')
     })
 
     it('should merge configProvider style with attrs style', () => {
@@ -412,7 +412,7 @@ describe('timeline', () => {
           />
         </ConfigProvider>
       ))
-      const style = wrapper.find('.yc-timeline').attributes('style') || ''
+      const style = wrapper.find('.sue-timeline').attributes('style') || ''
       expect(style).toContain('background-color: rgb(0, 0, 255)')
       expect(style).toContain('color: rgb(255, 0, 0)')
     })
@@ -425,7 +425,7 @@ describe('timeline', () => {
         <Timeline items={[{ content: 'item' }]} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-timeline-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-timeline-rtl').exists()).toBe(true)
   })
 
   // Note: dotRender/labelRender/contentRender slots are declared in TimelineSlots
@@ -438,11 +438,11 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline items={items.value} />
       ))
-      expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(1)
+      expect(wrapper.findAll('li.sue-timeline-item')).toHaveLength(1)
 
       items.value = [{ content: 'one' }, { content: 'two' }]
       await nextTick()
-      expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(2)
+      expect(wrapper.findAll('li.sue-timeline-item')).toHaveLength(2)
     })
 
     it('should update when mode changes', async () => {
@@ -450,11 +450,11 @@ describe('timeline', () => {
       const wrapper = mount(() => (
         <Timeline mode={mode.value} items={[{ content: 'item' }]} />
       ))
-      expect(wrapper.find('.yc-timeline-item-placement-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-start').exists()).toBe(true)
 
       mode.value = 'end'
       await nextTick()
-      expect(wrapper.find('.yc-timeline-item-placement-end').exists()).toBe(true)
+      expect(wrapper.find('.sue-timeline-item-placement-end').exists()).toBe(true)
     })
 
     it('should update when reverse changes', async () => {
@@ -468,7 +468,7 @@ describe('timeline', () => {
           ]}
         />
       ))
-      const getTexts = () => wrapper.findAll('.yc-timeline-item-content').map(el => el.text())
+      const getTexts = () => wrapper.findAll('.sue-timeline-item-content').map(el => el.text())
       expect(getTexts()).toEqual(['first', 'last'])
 
       reverse.value = true

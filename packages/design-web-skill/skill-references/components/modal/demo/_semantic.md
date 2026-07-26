@@ -32,7 +32,7 @@ const divRef = ref<HTMLDivElement | null>(null)
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', inset: 0 }">
-        <yc-modal
+        <sue-modal
           title="Title"
           open
           :get-container="() => divRef!"
@@ -45,7 +45,7 @@ const divRef = ref<HTMLDivElement | null>(null)
           :classes="classes"
         >
           <p>Some contents...</p>
-        </yc-modal>
+        </sue-modal>
       </div>
     </template>
   </SemanticPreview>

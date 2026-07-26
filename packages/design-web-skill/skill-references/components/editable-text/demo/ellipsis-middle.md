@@ -18,8 +18,8 @@ const suffix = computed(() => children.slice(-suffixCount).trim())
 </script>
 
 <template>
-  <yc-editable-text style="max-width: 100%;" :ellipsis="{ suffix }">
+  <sue-editable-text style="max-width: 100%;" :ellipsis="{ suffix }">
     {{ start }}
-  </yc-editable-text>
+  </sue-editable-text>
 </template>
 ```

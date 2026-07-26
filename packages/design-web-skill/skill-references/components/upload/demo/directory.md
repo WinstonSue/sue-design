@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-You can select and upload a whole directory. [Can still select files when uploading a folder in Safari?](#can-still-select-files-when-uploading-yc-folder-in-safari)
+You can select and upload a whole directory. [Can still select files when uploading a folder in Safari?](#can-still-select-files-when-uploading-sue-folder-in-safari)
 
 ## Source
 
@@ -12,13 +12,13 @@ import { UploadOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
-    <yc-button>
+  <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Upload Directory
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

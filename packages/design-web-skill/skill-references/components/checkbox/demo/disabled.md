@@ -16,10 +16,10 @@ const checked3 = ref(true)
 </script>
 
 <template>
-  <yc-checkbox v-model:checked="checked1" disabled />
+  <sue-checkbox v-model:checked="checked1" disabled />
   <br>
-  <yc-checkbox v-model:checked="checked2" disabled indeterminate />
+  <sue-checkbox v-model:checked="checked2" disabled indeterminate />
   <br>
-  <yc-checkbox v-model:checked="checked3" disabled />
+  <sue-checkbox v-model:checked="checked3" disabled />
 </template>
 ```

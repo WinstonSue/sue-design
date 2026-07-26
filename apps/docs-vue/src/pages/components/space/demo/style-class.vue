@@ -57,15 +57,15 @@ const stylesFn: SpaceProps['styles'] = (info) => {
 
 <template>
   <div>
-    <yc-space :styles="stylesObject" :classes="classNamesObject" separator="•">
-      <yc-button>Styled Button 1</yc-button>
-      <yc-button>Styled Button 2</yc-button>
-      <yc-button>Styled Button 3</yc-button>
-    </yc-space>
-    <yc-space size="large" :styles="stylesFn" :classes="classNamesFn">
-      <yc-button>Large Space Button 1</yc-button>
-      <yc-button>Large Space Button 2</yc-button>
-      <yc-button>Large Space Button 3</yc-button>
-    </yc-space>
+    <sue-space :styles="stylesObject" :classes="classNamesObject" separator="•">
+      <sue-button>Styled Button 1</sue-button>
+      <sue-button>Styled Button 2</sue-button>
+      <sue-button>Styled Button 3</sue-button>
+    </sue-space>
+    <sue-space size="large" :styles="stylesFn" :classes="classNamesFn">
+      <sue-button>Large Space Button 1</sue-button>
+      <sue-button>Large Space Button 2</sue-button>
+      <sue-button>Large Space Button 3</sue-button>
+    </sue-space>
   </div>
 </template>

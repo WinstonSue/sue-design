@@ -14,25 +14,25 @@ const rangeValue = shallowRef<[string | null, string | null] | null>(['2026-02-0
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-space>
-      <yc-date-picker
+  <sue-space vertical :size="12">
+    <sue-space>
+      <sue-date-picker
         v-model:value="singleValue"
         value-format="YYYY-MM-DD"
         format="YYYY-MM-DD"
         allow-clear
       />
       <span>value: {{ singleValue ?? 'null' }}</span>
-    </yc-space>
+    </sue-space>
 
-    <yc-space>
-      <yc-range-picker
+    <sue-space>
+      <sue-range-picker
         v-model:value="rangeValue"
         value-format="YYYY-MM-DD"
         format="YYYY-MM-DD"
         allow-clear
       />
       <span>value: {{ rangeValue ? `${rangeValue[0]} ~ ${rangeValue[1]}` : 'null' }}</span>
-    </yc-space>
-  </yc-space>
+    </sue-space>
+  </sue-space>
 </template>

@@ -350,7 +350,7 @@ const Timeline = defineComponent<
     }
   },
   {
-    name: 'YcTimeline',
+    name: 'SueTimeline',
     inheritAttrs: false,
   },
 )

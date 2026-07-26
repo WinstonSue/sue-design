@@ -23,7 +23,7 @@ describe('skeleton.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-skeleton')
+    const root = wrapper.find('.sue-skeleton')
     expect(root.classes()).toContain('root-class-prop')
     expect(root.classes()).toContain('root-class-attr')
     expect(root.attributes('style')).toContain('padding: 8px')
@@ -84,25 +84,25 @@ describe('skeleton.semantic', () => {
     expect(stylesFn).toHaveBeenCalled()
 
     // inactive branch
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('fn-root-inactive')
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('color: rgb(0, 0, 255)')
-    expect(wrapper.find('.yc-skeleton-header').classes()).toContain('fn-header-inactive')
-    expect(wrapper.find('.yc-skeleton-section').classes()).toContain('fn-section-inactive')
-    expect(wrapper.find('.yc-skeleton-avatar').classes()).toContain('fn-avatar-inactive')
-    expect(wrapper.find('.yc-skeleton-title').classes()).toContain('fn-title-inactive')
-    expect(wrapper.find('.yc-skeleton-paragraph').classes()).toContain('fn-paragraph-inactive')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('fn-root-inactive')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('color: rgb(0, 0, 255)')
+    expect(wrapper.find('.sue-skeleton-header').classes()).toContain('fn-header-inactive')
+    expect(wrapper.find('.sue-skeleton-section').classes()).toContain('fn-section-inactive')
+    expect(wrapper.find('.sue-skeleton-avatar').classes()).toContain('fn-avatar-inactive')
+    expect(wrapper.find('.sue-skeleton-title').classes()).toContain('fn-title-inactive')
+    expect(wrapper.find('.sue-skeleton-paragraph').classes()).toContain('fn-paragraph-inactive')
 
     // switch to active
     active.value = true
     await nextTick()
 
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('fn-root-active')
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('color: rgb(255, 0, 0)')
-    expect(wrapper.find('.yc-skeleton-header').classes()).toContain('fn-header-active')
-    expect(wrapper.find('.yc-skeleton-section').classes()).toContain('fn-section-active')
-    expect(wrapper.find('.yc-skeleton-avatar').classes()).toContain('fn-avatar-active')
-    expect(wrapper.find('.yc-skeleton-title').classes()).toContain('fn-title-active')
-    expect(wrapper.find('.yc-skeleton-paragraph').classes()).toContain('fn-paragraph-active')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('fn-root-active')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-skeleton-header').classes()).toContain('fn-header-active')
+    expect(wrapper.find('.sue-skeleton-section').classes()).toContain('fn-section-active')
+    expect(wrapper.find('.sue-skeleton-avatar').classes()).toContain('fn-avatar-active')
+    expect(wrapper.find('.sue-skeleton-title').classes()).toContain('fn-title-active')
+    expect(wrapper.find('.sue-skeleton-paragraph').classes()).toContain('fn-paragraph-active')
   })
 
   // ==================== Object form ====================
@@ -130,23 +130,23 @@ describe('skeleton.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('padding: 10px')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('padding: 10px')
 
-    expect(wrapper.find('.yc-skeleton-header').classes()).toContain('obj-header')
-    expect(wrapper.find('.yc-skeleton-header').attributes('style')).toContain('padding: 11px')
+    expect(wrapper.find('.sue-skeleton-header').classes()).toContain('obj-header')
+    expect(wrapper.find('.sue-skeleton-header').attributes('style')).toContain('padding: 11px')
 
-    expect(wrapper.find('.yc-skeleton-section').classes()).toContain('obj-section')
-    expect(wrapper.find('.yc-skeleton-section').attributes('style')).toContain('padding: 12px')
+    expect(wrapper.find('.sue-skeleton-section').classes()).toContain('obj-section')
+    expect(wrapper.find('.sue-skeleton-section').attributes('style')).toContain('padding: 12px')
 
-    expect(wrapper.find('.yc-skeleton-avatar').classes()).toContain('obj-avatar')
-    expect(wrapper.find('.yc-skeleton-avatar').attributes('style')).toContain('padding: 13px')
+    expect(wrapper.find('.sue-skeleton-avatar').classes()).toContain('obj-avatar')
+    expect(wrapper.find('.sue-skeleton-avatar').attributes('style')).toContain('padding: 13px')
 
-    expect(wrapper.find('.yc-skeleton-title').classes()).toContain('obj-title')
-    expect(wrapper.find('.yc-skeleton-title').attributes('style')).toContain('padding: 14px')
+    expect(wrapper.find('.sue-skeleton-title').classes()).toContain('obj-title')
+    expect(wrapper.find('.sue-skeleton-title').attributes('style')).toContain('padding: 14px')
 
-    expect(wrapper.find('.yc-skeleton-paragraph').classes()).toContain('obj-paragraph')
-    expect(wrapper.find('.yc-skeleton-paragraph').attributes('style')).toContain('padding: 15px')
+    expect(wrapper.find('.sue-skeleton-paragraph').classes()).toContain('obj-paragraph')
+    expect(wrapper.find('.sue-skeleton-paragraph').attributes('style')).toContain('padding: 15px')
   })
 
   it('should merge semantic styles with attrs on title and paragraph nodes', () => {
@@ -161,8 +161,8 @@ describe('skeleton.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-skeleton-title').attributes('style')).toContain('padding: 16px')
-    expect(wrapper.find('.yc-skeleton-paragraph').attributes('style')).toContain('padding: 17px')
+    expect(wrapper.find('.sue-skeleton-title').attributes('style')).toContain('padding: 16px')
+    expect(wrapper.find('.sue-skeleton-paragraph').attributes('style')).toContain('padding: 17px')
   })
 
   // ==================== Absent elements ====================
@@ -179,9 +179,9 @@ describe('skeleton.semantic', () => {
       },
     })
     // root still gets class
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('obj-root')
     // header and avatar don't exist, no error
-    expect(wrapper.find('.yc-skeleton-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-header').exists()).toBe(false)
   })
 
   it('should not break when title and paragraph are absent', () => {
@@ -197,8 +197,8 @@ describe('skeleton.semantic', () => {
         },
       },
     })
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-skeleton-section').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-skeleton-section').exists()).toBe(false)
   })
 
   // ==================== Styles function form ====================
@@ -216,7 +216,7 @@ describe('skeleton.semantic', () => {
     })
 
     expect(stylesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('background: rgb(200, 200, 200)')
-    expect(wrapper.find('.yc-skeleton-section').attributes('style')).toContain('background: rgb(100, 100, 100)')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('background: rgb(200, 200, 200)')
+    expect(wrapper.find('.sue-skeleton-section').attributes('style')).toContain('background: rgb(100, 100, 100)')
   })
 })

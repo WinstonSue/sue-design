@@ -24,24 +24,24 @@ const variantOptions = [
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     :model="model"
     layout="vertical"
     :variant="model.variant as any"
     style="max-width: 600px"
   >
-    <yc-form-item label="Variant" name="variant">
-      <yc-radio-group v-model:value="model.variant">
-        <yc-radio-button v-for="item in variantOptions" :key="item.value" :value="item.value">
+    <sue-form-item label="Variant" name="variant">
+      <sue-radio-group v-model:value="model.variant">
+        <sue-radio-button v-for="item in variantOptions" :key="item.value" :value="item.value">
           {{ item.label }}
-        </yc-radio-button>
-      </yc-radio-group>
-    </yc-form-item>
-    <yc-form-item label="Username" name="username" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.username" placeholder="username" />
-    </yc-form-item>
-    <yc-form-item label="Password" name="password" :rules="[{ required: true }]">
-      <yc-input-password v-model:value="model.password" placeholder="password" />
-    </yc-form-item>
-  </yc-form>
+        </sue-radio-button>
+      </sue-radio-group>
+    </sue-form-item>
+    <sue-form-item label="Username" name="username" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.username" placeholder="username" />
+    </sue-form-item>
+    <sue-form-item label="Password" name="password" :rules="[{ required: true }]">
+      <sue-input-password v-model:value="model.password" placeholder="password" />
+    </sue-form-item>
+  </sue-form>
 </template>

@@ -82,32 +82,32 @@ const options = [
 </script>
 
 <template>
-  <yc-auto-complete
+  <sue-auto-complete
     :classes="{ popup: { root: 'certain-category-search-dropdown' } }"
     :popup-match-select-width="500"
     style="width: 250px"
     placeholder="input here"
     :options="options"
   >
-    <yc-input-search size="large" placeholder="input here" />
-  </yc-auto-complete>
+    <sue-input-search size="large" placeholder="input here" />
+  </sue-auto-complete>
 </template>
 
 <style>
-.certain-category-search-dropdown .yc-select-item-group {
+.certain-category-search-dropdown .sue-select-item-group {
   color: #666;
   font-weight: bold;
 }
 
-.certain-category-search-dropdown .yc-select-item-group:not(:last-child) {
+.certain-category-search-dropdown .sue-select-item-group:not(:last-child) {
   border-bottom: 1px solid #f6f6f6;
 }
 
-.certain-category-search-dropdown .yc-select-item-option-grouped {
+.certain-category-search-dropdown .sue-select-item-option-grouped {
   padding-inline-start: 16px;
 }
 
-.certain-category-search-dropdown .yc-select-item-option.show-all {
+.certain-category-search-dropdown .sue-select-item-option.show-all {
   text-align: center;
   cursor: default;
 }

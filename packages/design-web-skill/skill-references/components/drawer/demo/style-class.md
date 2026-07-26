@@ -41,16 +41,16 @@ const stylesFn: DrawerProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-button @click="open = true">
+  <sue-flex gap="middle">
+    <sue-button @click="open = true">
       Object Style
-    </yc-button>
-    <yc-button type="primary" @click="openFn = true">
+    </sue-button>
+    <sue-button type="primary" @click="openFn = true">
       Function Style
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 
-  <yc-drawer
+  <sue-drawer
     v-model:open="open"
     title="Custom Style Drawer"
     :classes="classes"
@@ -60,9 +60,9 @@ const stylesFn: DrawerProps['styles'] = (info) => {
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-drawer>
+  </sue-drawer>
 
-  <yc-drawer
+  <sue-drawer
     v-model:open="openFn"
     title="Custom Function Drawer"
     :classes="classes"
@@ -72,7 +72,7 @@ const stylesFn: DrawerProps['styles'] = (info) => {
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>
 
 <style scoped>

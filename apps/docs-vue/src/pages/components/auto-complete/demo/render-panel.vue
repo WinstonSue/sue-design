@@ -23,13 +23,13 @@ const options = [
 </script>
 
 <template>
-  <yc-flex vertical align="start" gap="small">
-    <yc-switch v-model:checked="open" />
+  <sue-flex vertical align="start" gap="small">
+    <sue-switch v-model:checked="open" />
     <InternalAutoComplete
       default-value="lucy"
       style="width: 120px"
       :open="open"
       :options="options"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

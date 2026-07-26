@@ -1,5 +1,6 @@
 import React from 'react';
-import { Card, Divider, Flex, Masonry, Typography } from '@sue/design-web-react';
+import { Card, Divider, Flex, Masonry } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 import type { GetProp, MasonryProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 import type { MasonryItemType } from '@sue/design-web-react/masonry/MasonryItem';

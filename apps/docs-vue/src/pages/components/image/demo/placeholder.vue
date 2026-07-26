@@ -17,22 +17,22 @@ function setRandom() {
 </script>
 
 <template>
-  <yc-space :size="12">
-    <yc-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
+  <sue-space :size="12">
+    <sue-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
       <template #placeholder>
-        <yc-image
+        <sue-image
           :preview="false"
           alt="placeholder image"
           src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
           :width="200"
         />
       </template>
-    </yc-image>
-    <yc-button
+    </sue-image>
+    <sue-button
       type="primary"
       @click="setRandom"
     >
       Reload
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

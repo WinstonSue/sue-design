@@ -14,9 +14,9 @@ const text = ref('https://www.@sue/design-web-vue.com')
 </script>
 
 <template>
-  <yc-space direction="vertical" align="center">
-    <yc-qrcode :value="text || '-'" />
-    <yc-input v-model:value="text" placeholder="-" :maxlength="60" />
-  </yc-space>
+  <sue-space direction="vertical" align="center">
+    <sue-qrcode :value="text || '-'" />
+    <sue-input v-model:value="text" placeholder="-" :maxlength="60" />
+  </sue-space>
 </template>
 ```

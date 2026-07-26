@@ -30,17 +30,17 @@ Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优�
 <template>
   <!-- `hashPriority` 默认为 `low`，配置为 `high` 后， -->
   <!-- 会移除 `:where` 选择器封装 -->
-  <yc-style-provider hash-priority="high">
+  <sue-style-provider hash-priority="high">
     <MyApp />
-  </yc-style-provider>
+  </sue-style-provider>
 </template>
 ```
 
 切换后，样式将从 `:where` 切换为类选择器：
 
 ```diff
---  :where(.css-bAMboO).yc-btn {
-++  .css-bAMboO.yc-btn {
+--  :where(.css-bAMboO).sue-btn {
+++  .css-bAMboO.sue-btn {
       color: #fff;
     }
 ```
@@ -77,16 +77,16 @@ import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
 
 <template>
   <!--  `transformers` 提供预处理功能将样式进行转换 -->
-  <yc-style-provider :transformers="[legacyLogicalPropertiesTransformer]">
+  <sue-style-provider :transformers="[legacyLogicalPropertiesTransformer]">
     <MyApp />
-  </yc-style-provider>
+  </sue-style-provider>
 </template>
 ```
 
 切换后，样式将降级 CSS 逻辑属性：
 
 ```diff
-.yc-modal-root {
+.sue-modal-root {
 -- inset: 0;
 ++ top: 0;
 ++ right: 0;
@@ -109,9 +109,9 @@ import { autoPrefixTransformer } from '@sue/cssinjs'
 </script>
 
 <template>
-  <yc-style-provider :transformers="[autoPrefixTransformer]">
+  <sue-style-provider :transformers="[autoPrefixTransformer]">
     <MyApp />
-  </yc-style-provider>
+  </sue-style-provider>
 </template>
 ```
 
@@ -139,11 +139,11 @@ Antdv Next 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权
 
 ```vue
 <template>
-  <yc-style-provider layer>
-    <yc-config-provider>
+  <sue-style-provider layer>
+    <sue-config-provider>
       <MyApp />
-    </yc-config-provider>
-  </yc-style-provider>
+    </sue-config-provider>
+  </sue-style-provider>
 </template>
 ```
 
@@ -151,7 +151,7 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```diff
 ++  @layer antd {
-      :where(.css-bAMboO).yc-btn {
+      :where(.css-bAMboO).sue-btn {
         color: #fff;
       }
 ++  }
@@ -159,21 +159,21 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ⚠️ zeroRuntime 场景注意事项
 
-当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `yc.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `yc.css` 也被放入同一 layer（例如 `layer(yc)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
 
 ```css
 /* global.css / app.css */
 @layer theme, base, antd, components, utilities;
 
-/* zeroRuntime 输出的 yc.css 需要手动指定 layer */
-@import url(yc.css) layer(yc);
+/* zeroRuntime 输出的 sue.css 需要手动指定 layer */
+@import url(sue.css) layer(sue);
 ```
 
 如果无法使用 `@import ... layer` 语法，也可以在构建阶段将其包裹：
 
 ```css
 @layer antd {
-  /* yc.css 内容 */
+  /* sue.css 内容 */
 }
 ```
 
@@ -191,9 +191,9 @@ const px2rem = px2remTransformer({
 </script>
 
 <template>
-  <yc-style-provider :transformers="[px2rem]">
+  <sue-style-provider :transformers="[px2rem]">
     <MyApp />
-  </yc-style-provider>
+  </sue-style-provider>
 </template>
 ```
 
@@ -259,11 +259,11 @@ render(
 
 ```vue
 <template>
-  <yc-style-provider layer>
-    <yc-config-provider>
+  <sue-style-provider layer>
+    <sue-config-provider>
       <MyApp />
-    </yc-config-provider>
-  </yc-style-provider>
+    </sue-config-provider>
+  </sue-style-provider>
 </template>
 ```
 
@@ -295,25 +295,25 @@ render(
 @import 'tailwindcss';
 ```
 
-### reset.css 和 yc.css
+### reset.css 和 sue.css
 
-如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `yc.css`，也必须为其添加 `layer(yc)` 以保持层级一致：
+如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
 
 ```css
-/* reset.css 和 yc.css 都需要指定 layer */
+/* reset.css 和 sue.css 都需要指定 layer */
 @layer reset, antd;
 
 /* reset 样式 */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
 /* antd 样式 */
-@import url(yc.css) layer(yc);
+@import url(sue.css) layer(sue);
 ```
 
 这样写可以确保：
 
 - `reset.css` 不会覆盖被降权的 antd 样式
-- `yc.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
+- `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
 - 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
 
 ### 其他 CSS-in-JS 库

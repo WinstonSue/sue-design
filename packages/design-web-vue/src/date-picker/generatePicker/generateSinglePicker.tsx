@@ -84,7 +84,7 @@ function generatePicker<DateType extends AnyObject = AnyObject>(generateConfig: 
   const getPicker = <P extends DatePickerProps>(picker?: PickerMode, displayName?: string) => {
     const pickerType = displayName === TIMEPICKER ? 'timePicker' : 'datePicker'
 
-    const name = displayName ? `Yc${displayName}` : 'YcDatePicker'
+    const name = displayName ? `Sue${displayName}` : 'SueDatePicker'
 
     return defineComponent<
       InternalPickerProps<DateType>,

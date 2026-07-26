@@ -8,10 +8,10 @@ A small `Spin` is used for loading text, medium sized `Spin` for loading a card-
 
 ```vue
 <template>
-  <yc-flex align="center" gap="middle">
-    <yc-spin size="small" />
-    <yc-spin />
-    <yc-spin size="large" />
-  </yc-flex>
+  <sue-flex align="center" gap="middle">
+    <sue-spin size="small" />
+    <sue-spin />
+    <sue-spin size="large" />
+  </sue-flex>
 </template>
 ```

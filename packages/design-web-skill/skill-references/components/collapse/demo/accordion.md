@@ -36,6 +36,6 @@ const items = [
 </script>
 
 <template>
-  <yc-collapse accordion :items="items" />
+  <sue-collapse accordion :items="items" />
 </template>
 ```

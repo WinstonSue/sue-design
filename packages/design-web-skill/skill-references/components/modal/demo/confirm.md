@@ -80,19 +80,19 @@ function showPropsConfirm() {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button @click="showConfirm">
+  <sue-space wrap>
+    <sue-button @click="showConfirm">
       Confirm
-    </yc-button>
-    <yc-button @click="showPromiseConfirm">
+    </sue-button>
+    <sue-button @click="showPromiseConfirm">
       With Confirm
-    </yc-button>
-    <yc-button type="dashed" @click="showDeleteConfirm">
+    </sue-button>
+    <sue-button type="dashed" @click="showDeleteConfirm">
       Delete
-    </yc-button>
-    <yc-button type="dashed" @click="showPropsConfirm">
+    </sue-button>
+    <sue-button type="dashed" @click="showPropsConfirm">
       With extra props
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

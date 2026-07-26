@@ -21,11 +21,11 @@ const semantics = computed(() => [
     >
       <template #default="{ classes }">
         <div style="width: 100%;">
-          <yc-badge-ribbon text="Hippies" color="magenta" :classes="classes">
-            <yc-card title="Pushes open the window" size="small">
+          <sue-badge-ribbon text="Hippies" color="magenta" :classes="classes">
+            <sue-card title="Pushes open the window" size="small">
               and raises the spyglass.
-            </yc-card>
-          </yc-badge-ribbon>
+            </sue-card>
+          </sue-badge-ribbon>
         </div>
       </template>
     </SemanticPreview>

@@ -356,7 +356,7 @@ const Modal = defineComponent<
     }
   },
   {
-    name: 'YcModal',
+    name: 'SueModal',
     inheritAttrs: false,
   },
 )

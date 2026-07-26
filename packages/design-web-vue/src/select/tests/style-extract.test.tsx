@@ -36,8 +36,8 @@ describe('select style extract', () => {
 
   it('keeps active option style after selected option style', async () => {
     const styleText = await extractSelectStyle()
-    const selectedIndex = styleText.indexOf('.yc-select-item-option-selected:not(.yc-select-item-option-disabled)')
-    const activeIndex = styleText.indexOf('.yc-select-item-option-active:not(.yc-select-item-option-disabled)')
+    const selectedIndex = styleText.indexOf('.sue-select-item-option-selected:not(.sue-select-item-option-disabled)')
+    const activeIndex = styleText.indexOf('.sue-select-item-option-active:not(.sue-select-item-option-disabled)')
 
     expect(selectedIndex).toBeGreaterThan(-1)
     expect(activeIndex).toBeGreaterThan(selectedIndex)
@@ -46,8 +46,8 @@ describe('select style extract', () => {
   it('restores arrow content gap and search label hiding styles', async () => {
     const styleText = await extractSelectStyle()
 
-    expect(styleText).toContain('margin-inline-end:max(calc(var(--yc-select-show-arrow-padding-inline-end) - var(--yc-font-size-icon)),0px);')
-    expect(styleText).toContain('.yc-select-content-has-search-value >:not(.yc-select-input)')
+    expect(styleText).toContain('margin-inline-end:max(calc(var(--sue-select-show-arrow-padding-inline-end) - var(--sue-font-size-icon)),0px);')
+    expect(styleText).toContain('.sue-select-content-has-search-value >:not(.sue-select-input)')
     expect(styleText).toContain('opacity:0;')
   })
 
@@ -55,13 +55,13 @@ describe('select style extract', () => {
     const styleText = await extractSelectStyle()
 
     expect(styleText).toContain('font-family:')
-    expect(styleText).toContain('--yc-select-border-color:var(--yc-color-error-border-hover)')
-    expect(styleText).toContain('--yc-select-color:var(--yc-color-error-text)')
+    expect(styleText).toContain('--sue-select-border-color:var(--sue-color-error-border-hover)')
+    expect(styleText).toContain('--sue-select-color:var(--sue-color-error-text)')
   })
 
   it('aligns prefix text with select content line height', async () => {
     const styleText = await extractSelectStyle()
 
-    expect(styleText).toMatch(/\.yc-select \.yc-select-prefix\{[^}]*display:inline-flex;[^}]*align-items:center;[^}]*line-height:var\(--yc-select-line-height\);[^}]*white-space:nowrap;/)
+    expect(styleText).toMatch(/\.sue-select \.sue-select-prefix\{[^}]*display:inline-flex;[^}]*align-items:center;[^}]*line-height:var\(--sue-select-line-height\);[^}]*white-space:nowrap;/)
   })
 })

@@ -58,7 +58,7 @@ const displayRender = (labels: string[]) => labels[labels.length - 1]
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     expand-trigger="hover"
     :display-render="displayRender"

@@ -10,112 +10,112 @@ Child elements are aligned in the parent by `start`, `center`, `end`, `space-bet
 
 ```vue
 <template>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element align left
-  </yc-divider>
-  <yc-row justify="start">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="start">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element align center
-  </yc-divider>
-  <yc-row justify="center">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="center">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element align right
-  </yc-divider>
-  <yc-row justify="end">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="end">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element monospaced arrangement
-  </yc-divider>
-  <yc-row justify="space-between">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="space-between">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element align full
-  </yc-divider>
-  <yc-row justify="space-around">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="space-around">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     sub-element align evenly
-  </yc-divider>
-  <yc-row justify="space-evenly">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="space-evenly">
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       col-4
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 ```

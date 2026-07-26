@@ -9,40 +9,40 @@ Set alignment.
 <template>
   <div class="flex flex-wrap items-start">
     <div class="flex-none my-2 mx-1 p-1 border border-solid border-[#40a9ff]">
-      <yc-space align="center">
+      <sue-space align="center">
         center
-        <yc-button type="primary">
+        <sue-button type="primary">
           Primary
-        </yc-button>
+        </sue-button>
         <span class="inline-block pt-8 px-2 pb-4 bg-[rgba(150,150,150,0.2)]">Block</span>
-      </yc-space>
+      </sue-space>
     </div>
     <div class="flex-none my-2 mx-1 p-1 border border-solid border-[#40a9ff]">
-      <yc-space align="start">
+      <sue-space align="start">
         start
-        <yc-button type="primary">
+        <sue-button type="primary">
           Primary
-        </yc-button>
+        </sue-button>
         <span class="inline-block pt-8 px-2 pb-4 bg-[rgba(150,150,150,0.2)]">Block</span>
-      </yc-space>
+      </sue-space>
     </div>
     <div class="flex-none my-2 mx-1 p-1 border border-solid border-[#40a9ff]">
-      <yc-space align="end">
+      <sue-space align="end">
         end
-        <yc-button type="primary">
+        <sue-button type="primary">
           Primary
-        </yc-button>
+        </sue-button>
         <span class="inline-block pt-8 px-2 pb-4 bg-[rgba(150,150,150,0.2)]">Block</span>
-      </yc-space>
+      </sue-space>
     </div>
     <div class="flex-none my-2 mx-1 p-1 border border-solid border-[#40a9ff]">
-      <yc-space align="baseline">
+      <sue-space align="baseline">
         baseline
-        <yc-button type="primary">
+        <sue-button type="primary">
           Primary
-        </yc-button>
+        </sue-button>
         <span class="inline-block pt-8 px-2 pb-4 bg-[rgba(150,150,150,0.2)]">Block</span>
-      </yc-space>
+      </sue-space>
     </div>
   </div>
 </template>

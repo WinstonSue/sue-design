@@ -3,7 +3,7 @@ import initCollapseMotion from '../motion'
 
 describe('collapse motion', () => {
   it('tolerates missing elements in transition hooks', () => {
-    const motion = initCollapseMotion('yc')
+    const motion = initCollapseMotion('sue')
 
     expect(() => {
       motion.onEnter?.(null as any)

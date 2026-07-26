@@ -8,11 +8,11 @@ Add status to DatePicker with `status`, which could be `error` or `warning`.
 
 ```vue
 <template>
-  <yc-space vertical style="width: 100%;">
-    <yc-date-picker status="error" style="width: 100%;" />
-    <yc-date-picker status="warning" style="width: 100%;" />
-    <yc-range-picker status="error" style="width: 100%;" />
-    <yc-range-picker status="warning" style="width: 100%;" />
-  </yc-space>
+  <sue-space vertical style="width: 100%;">
+    <sue-date-picker status="error" style="width: 100%;" />
+    <sue-date-picker status="warning" style="width: 100%;" />
+    <sue-range-picker status="error" style="width: 100%;" />
+    <sue-range-picker status="warning" style="width: 100%;" />
+  </sue-space>
 </template>
 ```

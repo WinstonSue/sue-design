@@ -250,9 +250,9 @@ const validateMessages = {
 
 ```vue
 <template>
-  <yc-form :validate-messages="validateMessages">
+  <sue-form :validate-messages="validateMessages">
     ...
-  </yc-form>
+  </sue-form>
 </template>
 ```
 
@@ -260,9 +260,9 @@ ConfigProvider 也支持统一配置校验文案：
 
 ```vue
 <template>
-  <yc-config-provider :form="{ validateMessages }">
-    <yc-form />
-  </yc-config-provider>
+  <sue-config-provider :form="{ validateMessages }">
+    <sue-form />
+  </sue-config-provider>
 </template>
 ```
 

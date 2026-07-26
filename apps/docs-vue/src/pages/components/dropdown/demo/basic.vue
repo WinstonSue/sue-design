@@ -40,12 +40,12 @@ const href: Record<string, string> = {
 </script>
 
 <template>
-  <yc-dropdown :menu="{ items }">
+  <sue-dropdown :menu="{ items }">
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Hover me
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
     <template #labelRender="item">
       <template v-if="item && ['1', '2', '3'].includes(item.key as string)">
@@ -54,5 +54,5 @@ const href: Record<string, string> = {
         </a>
       </template>
     </template>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>

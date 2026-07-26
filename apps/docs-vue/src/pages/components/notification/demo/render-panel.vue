@@ -11,9 +11,9 @@ const InternalPanel = notification._InternalPanelDoNotUseOrYouWillBeFired
     type="success"
   >
     <template #actions>
-      <yc-button type="primary" size="small">
+      <sue-button type="primary" size="small">
         My Button
-      </yc-button>
+      </sue-button>
     </template>
   </InternalPanel>
 </template>

@@ -118,14 +118,14 @@ const items: BreadcrumbProps['items'] = [
 </script>
 
 <template>
-  <yc-breadcrumb :items="items">
+  <sue-breadcrumb :items="items">
     <template #itemRender="{ route, paths }">
       <RouterLink v-if="paths.length > 0" :to="`/${paths.join('/')}`">
         {{ route.title }}
       </RouterLink>
       <span v-else>{{ route.title }}</span>
     </template>
-  </yc-breadcrumb>
+  </sue-breadcrumb>
 </template>
 ```
 

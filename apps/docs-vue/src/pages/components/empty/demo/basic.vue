@@ -7,5 +7,5 @@ Basic empty state.
 </docs>
 
 <template>
-  <yc-empty />
+  <sue-empty />
 </template>

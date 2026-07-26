@@ -33,7 +33,7 @@ const marks = {
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Slider: {
@@ -57,16 +57,16 @@ const marks = {
       },
     }"
   >
-    <yc-slider v-model:value="value" disabled />
-    <yc-slider v-model:value="valueRange" :range="{ draggableTrack: true }" />
+    <sue-slider v-model:value="value" disabled />
+    <sue-slider v-model:value="valueRange" :range="{ draggableTrack: true }" />
     <div :style="style">
-      <yc-slider v-model:value="valueVertical" vertical />
+      <sue-slider v-model:value="valueVertical" vertical />
     </div>
     <div :style="style">
-      <yc-slider v-model:value="valueVerticalRange" vertical range :step="10" />
+      <sue-slider v-model:value="valueVerticalRange" vertical range :step="10" />
     </div>
     <div :style="style">
-      <yc-slider v-model:value="valueVerticalMarks" vertical range :marks="marks" />
+      <sue-slider v-model:value="valueVerticalMarks" vertical range :marks="marks" />
     </div>
-  </yc-config-provider>
+  </sue-config-provider>
 </template>

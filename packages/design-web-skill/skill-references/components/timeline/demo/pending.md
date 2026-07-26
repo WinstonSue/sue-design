@@ -34,11 +34,11 @@ const items = [
 </script>
 
 <template>
-  <yc-flex vertical gap="middle" align="flex-start">
-    <yc-timeline :reverse="reverse" :items="items" />
-    <yc-button type="primary" @click="handleClick">
+  <sue-flex vertical gap="middle" align="flex-start">
+    <sue-timeline :reverse="reverse" :items="items" />
+    <sue-button type="primary" @click="handleClick">
       Toggle Reverse
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

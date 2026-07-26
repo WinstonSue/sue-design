@@ -790,14 +790,14 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.yc-masonry')).toHaveClass('bamboo');
-    expect(container.querySelector('.yc-masonry')).toHaveClass('light');
-    expect(container.querySelector('.yc-masonry-item')).toHaveClass('little');
-    expect(container.querySelector('.yc-masonry')).toHaveStyle({
+    expect(container.querySelector('.sue-masonry')).toHaveClass('bamboo');
+    expect(container.querySelector('.sue-masonry')).toHaveClass('light');
+    expect(container.querySelector('.sue-masonry-item')).toHaveClass('little');
+    expect(container.querySelector('.sue-masonry')).toHaveStyle({
       color: 'rgb(255, 0, 0)',
       background: 'rgb(0, 255, 0)',
     });
-    expect(container.querySelector('.yc-masonry-item')).toHaveStyle({
+    expect(container.querySelector('.sue-masonry-item')).toHaveStyle({
       background: 'rgb(0, 0, 255)',
     });
   });

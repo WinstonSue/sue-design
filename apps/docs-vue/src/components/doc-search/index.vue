@@ -449,60 +449,60 @@ watch(
 </script>
 
 <template>
-  <div ref="wrapperRef" class="yc-doc-search-bar-container">
-    <SearchIcon class="yc-doc-search-bar-svg" />
+  <div ref="wrapperRef" class="sue-doc-search-bar-container">
+    <SearchIcon class="sue-doc-search-bar-svg" />
     <input
       :value="searchValue"
-      class="yc-doc-search-bar-input"
+      class="sue-doc-search-bar-input"
       :placeholder="t('ui.docSearch.placeholder')"
       @input="handleInput(($event.target as HTMLInputElement).value)"
       @focus="handleFocus"
       @keydown="handleKeydown"
     >
-    <div v-if="open" class="yc-doc-search-panel">
-      <div v-if="loading" class="yc-doc-search-panel-state">
-        <yc-spin size="small" />
+    <div v-if="open" class="sue-doc-search-panel">
+      <div v-if="loading" class="sue-doc-search-panel-state">
+        <sue-spin size="small" />
         <span>{{ t('ui.docSearch.loadingText') }}</span>
       </div>
-      <div v-else-if="!results.length" class="yc-doc-search-panel-state">
+      <div v-else-if="!results.length" class="sue-doc-search-panel-state">
         <span>{{ t('ui.docSearch.emptyText') }}</span>
       </div>
-      <div v-else class="yc-doc-search-panel-list">
+      <div v-else class="sue-doc-search-panel-list">
         <div
           v-for="group in groupedResults"
           :key="group.key"
-          class="yc-doc-search-panel-group"
+          class="sue-doc-search-panel-group"
         >
-          <div class="yc-doc-search-panel-group-title">
+          <div class="sue-doc-search-panel-group-title">
             {{ group.title }}
           </div>
-          <ul class="yc-doc-search-panel-group-list">
+          <ul class="sue-doc-search-panel-group-list">
             <li
               v-for="item in group.items"
               :key="String(item.id)"
               :ref="(el) => setItemRef(el as any, getItemIndex(item))"
-              class="yc-doc-search-panel-item"
+              class="sue-doc-search-panel-item"
               :class="{ 'is-active': activeIndex === getItemIndex(item) }"
               @click="handleSelect(item)"
               @mouseenter="setActiveIndex(getItemIndex(item))"
             >
-              <div class="yc-doc-search-panel-item-inner">
-                <div class="yc-doc-search-panel-icon">
+              <div class="sue-doc-search-panel-item-inner">
+                <div class="sue-doc-search-panel-icon">
                   <component :is="resolveSectionIcon(item.section)" />
                 </div>
-                <div class="yc-doc-search-panel-content">
-                  <div class="yc-doc-search-panel-title">
+                <div class="sue-doc-search-panel-content">
+                  <div class="sue-doc-search-panel-title">
                     <span
                       v-for="(part, index) in getHighlightParts(item.title, searchValue)"
                       :key="index"
-                      :class="part.highlight ? 'yc-doc-search-panel-highlight' : ''"
+                      :class="part.highlight ? 'sue-doc-search-panel-highlight' : ''"
                     >{{ part.text }}</span>
                   </div>
-                  <div v-if="item.description" class="yc-doc-search-panel-desc">
+                  <div v-if="item.description" class="sue-doc-search-panel-desc">
                     <span
                       v-for="(part, index) in getHighlightParts(item.description, searchValue)"
                       :key="index"
-                      :class="part.highlight ? 'yc-doc-search-panel-highlight' : ''"
+                      :class="part.highlight ? 'sue-doc-search-panel-highlight' : ''"
                     >{{ part.text }}</span>
                   </div>
                 </div>
@@ -516,7 +516,7 @@ watch(
 </template>
 
 <style scoped>
-.yc-doc-search-bar-container {
+.sue-doc-search-bar-container {
   position: relative;
   display: flex;
   align-items: center;
@@ -524,7 +524,7 @@ watch(
   height: 100%;
 }
 
-.yc-doc-search-panel {
+.sue-doc-search-panel {
   position: absolute;
   top: calc(100% + 12px);
   inset-inline-start: 0;
@@ -533,42 +533,42 @@ watch(
   max-height: 420px;
   overflow: auto;
   border-radius: 12px;
-  background: var(--yc-color-bg-elevated);
-  box-shadow: var(--yc-box-shadow-secondary);
-  border: 1px solid var(--yc-color-split);
+  background: var(--sue-color-bg-elevated);
+  box-shadow: var(--sue-box-shadow-secondary);
+  border: 1px solid var(--sue-color-split);
   padding: 8px;
   z-index: 1001;
 }
 
-.yc-doc-search-panel-state {
+.sue-doc-search-panel-state {
   display: flex;
   align-items: center;
   gap: 8px;
   padding: 12px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   font-size: 12px;
 }
 
-.yc-doc-search-panel-list {
+.sue-doc-search-panel-list {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.yc-doc-search-panel-group-title {
+.sue-doc-search-panel-group-title {
   font-size: 12px;
   font-weight: 600;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   padding: 4px 8px;
 }
 
-.yc-doc-search-panel-group-list {
+.sue-doc-search-panel-group-list {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.yc-doc-search-panel-item {
+.sue-doc-search-panel-item {
   padding: 12px 8px;
   border-radius: 10px;
   cursor: pointer;
@@ -576,47 +576,47 @@ watch(
   position: relative;
 }
 
-.yc-doc-search-panel-item:hover,
-.yc-doc-search-panel-item.is-active {
-  background: var(--yc-color-fill-tertiary);
+.sue-doc-search-panel-item:hover,
+.sue-doc-search-panel-item.is-active {
+  background: var(--sue-color-fill-tertiary);
 }
 
-.yc-doc-search-panel-item:not(:last-child)::after {
+.sue-doc-search-panel-item:not(:last-child)::after {
   content: '';
   position: absolute;
   inset-inline-start: 48px;
   inset-inline-end: 8px;
   bottom: 0;
-  border-bottom: 1px dashed var(--yc-color-split);
+  border-bottom: 1px dashed var(--sue-color-split);
 }
 
-.yc-doc-search-panel-item-inner {
+.sue-doc-search-panel-item-inner {
   display: flex;
   gap: 12px;
   align-items: center;
 }
 
-.yc-doc-search-panel-icon {
+.sue-doc-search-panel-icon {
   width: 28px;
   height: 28px;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--yc-color-text-secondary);
-  background: var(--yc-color-fill-quaternary);
+  color: var(--sue-color-text-secondary);
+  background: var(--sue-color-fill-quaternary);
   flex-shrink: 0;
 }
 
-.yc-doc-search-panel-content {
+.sue-doc-search-panel-content {
   flex: 1;
   min-width: 0;
 }
 
-.yc-doc-search-panel-title {
+.sue-doc-search-panel-title {
   font-size: 14px;
   font-weight: 600;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   line-height: 1.4;
   display: -webkit-box;
   -webkit-line-clamp: 1;
@@ -624,10 +624,10 @@ watch(
   overflow: hidden;
 }
 
-.yc-doc-search-panel-desc {
+.sue-doc-search-panel-desc {
   margin-top: 6px;
   font-size: 12px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   line-height: 1.5;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -635,13 +635,13 @@ watch(
   overflow: hidden;
 }
 
-.yc-doc-search-panel-highlight {
-  background: var(--yc-color-warning-bg);
+.sue-doc-search-panel-highlight {
+  background: var(--sue-color-warning-bg);
   border-radius: 2px;
   padding: 0 2px;
 }
 
-.dark .yc-doc-search-panel-highlight {
+.dark .sue-doc-search-panel-highlight {
   background: rgba(255, 183, 0, 0.2);
 }
 </style>

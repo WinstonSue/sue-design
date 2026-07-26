@@ -11,8 +11,8 @@ const columns = Array.from({ length: 10 }, (_, index) => index)
 </script>
 
 <template>
-  <yc-row>
-    <yc-col
+  <sue-row>
+    <sue-col
       v-for="index in columns"
       :key="`col-${index}`"
       :xs="{ flex: '100%' }"
@@ -23,8 +23,8 @@ const columns = Array.from({ length: 10 }, (_, index) => index)
       class="flex-col"
     >
       Col
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style scoped>

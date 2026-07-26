@@ -87,8 +87,8 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-cascader
+  <sue-flex vertical gap="middle">
+    <sue-cascader
       :options="options"
       :classes="classes"
       :styles="stylesObject"
@@ -96,7 +96,7 @@ const onChange: CascaderEmits['change'] = (value) => {
       prefix="🏠"
       @change="onChange"
     />
-    <yc-cascader
+    <sue-cascader
       :options="options"
       :classes="classes"
       :styles="stylesFn"
@@ -105,7 +105,7 @@ const onChange: CascaderEmits['change'] = (value) => {
       prefix="✅"
       @change="onChange"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

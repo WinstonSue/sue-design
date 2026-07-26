@@ -13,5 +13,5 @@ const value = ref([20, 50])
 </script>
 
 <template>
-  <yc-slider v-model:value="value" :range="{ draggableTrack: true }" />
+  <sue-slider v-model:value="value" :range="{ draggableTrack: true }" />
 </template>

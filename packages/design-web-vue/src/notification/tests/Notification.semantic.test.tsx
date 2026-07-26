@@ -42,22 +42,22 @@ describe('notification.semantic', () => {
       })
 
       // root
-      const root = document.querySelector('.yc-notification-notice-pure-panel')
+      const root = document.querySelector('.sue-notification-notice-pure-panel')
       expect(root?.classList.contains('custom-root')).toBe(true)
       expect((root as HTMLElement)?.style.margin).toBe('10px')
 
       // title
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.classList.contains('custom-title')).toBe(true)
       expect((title as HTMLElement)?.style.fontWeight).toBe('bold')
 
       // description
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc?.classList.contains('custom-desc')).toBe(true)
       expect((desc as HTMLElement)?.style.color).toBe('gray')
 
       // icon
-      const icon = document.querySelector('.yc-notification-notice-icon')
+      const icon = document.querySelector('.sue-notification-notice-icon')
       expect(icon?.classList.contains('custom-icon')).toBe(true)
       expect((icon as HTMLElement)?.style.fontSize).toBe('20px')
 
@@ -83,13 +83,13 @@ describe('notification.semantic', () => {
 
       expect(classesFn).toHaveBeenCalled()
 
-      const root = document.querySelector('.yc-notification-notice-pure-panel')
+      const root = document.querySelector('.sue-notification-notice-pure-panel')
       expect(root?.classList.contains('fn-root')).toBe(true)
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.classList.contains('fn-title')).toBe(true)
 
-      const icon = document.querySelector('.yc-notification-notice-icon')
+      const icon = document.querySelector('.sue-notification-notice-icon')
       expect(icon?.classList.contains('fn-icon')).toBe(true)
 
       wrapper.unmount()
@@ -112,10 +112,10 @@ describe('notification.semantic', () => {
 
       expect(stylesFn).toHaveBeenCalled()
 
-      const root = document.querySelector('.yc-notification-notice-pure-panel')
+      const root = document.querySelector('.sue-notification-notice-pure-panel')
       expect((root as HTMLElement)?.style.padding).toBe('5px')
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect((title as HTMLElement)?.style.color).toBe('blue')
 
       wrapper.unmount()
@@ -137,7 +137,7 @@ describe('notification.semantic', () => {
         attachTo: document.body,
       })
 
-      const actions = document.querySelector('.yc-notification-notice-actions')
+      const actions = document.querySelector('.sue-notification-notice-actions')
       expect(actions?.classList.contains('custom-actions')).toBe(true)
       expect((actions as HTMLElement)?.style.background).toBe('yellow')
 
@@ -168,19 +168,19 @@ describe('notification.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-notification-notice-pure-panel')
+      const root = document.querySelector('.sue-notification-notice-pure-panel')
       expect(root?.classList.contains('provider-root')).toBe(true)
       expect(root?.classList.contains('comp-root')).toBe(true)
       expect((root as HTMLElement)?.style.color).toBe('blue')
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.classList.contains('provider-title')).toBe(true)
 
-      const icon = document.querySelector('.yc-notification-notice-icon')
+      const icon = document.querySelector('.sue-notification-notice-icon')
       expect(icon?.classList.contains('provider-icon')).toBe(true)
 
       // Notice element should have provider class
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice?.classList.contains('provider-cls')).toBe(true)
 
       wrapper.unmount()
@@ -205,11 +205,11 @@ describe('notification.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-notification-notice-pure-panel')
+      const root = document.querySelector('.sue-notification-notice-pure-panel')
       expect((root as HTMLElement)?.style.padding).toBe('10px')
       expect((root as HTMLElement)?.style.margin).toBe('5px')
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect((desc as HTMLElement)?.style.color).toBe('green')
 
       wrapper.unmount()
@@ -233,7 +233,7 @@ describe('notification.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       // Both should be present (merged)
       expect(title?.classList.contains('provider-title')).toBe(true)
       expect(title?.classList.contains('comp-title')).toBe(true)
@@ -275,18 +275,18 @@ describe('notification.semantic', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice?.classList.contains('api-root')).toBe(true)
       expect((notice as HTMLElement)?.style.margin).toBe('8px')
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.classList.contains('api-title')).toBe(true)
       expect((title as HTMLElement)?.style.color).toBe('navy')
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc?.classList.contains('api-desc')).toBe(true)
 
-      const icon = document.querySelector('.yc-notification-notice-icon')
+      const icon = document.querySelector('.sue-notification-notice-icon')
       expect(icon?.classList.contains('api-icon')).toBe(true)
 
       wrapper.unmount()
@@ -312,10 +312,10 @@ describe('notification.semantic', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice?.classList.contains('open-root')).toBe(true)
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.classList.contains('open-title')).toBe(true)
 
       wrapper.unmount()
@@ -344,12 +344,12 @@ describe('notification.semantic', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       // Both hook-level and open-level classes should be merged
       expect(notice?.classList.contains('hook-root')).toBe(true)
       expect(notice?.classList.contains('open-root')).toBe(true)
 
-      const icon = document.querySelector('.yc-notification-notice-icon')
+      const icon = document.querySelector('.sue-notification-notice-icon')
       expect(icon?.classList.contains('hook-icon')).toBe(true)
 
       wrapper.unmount()

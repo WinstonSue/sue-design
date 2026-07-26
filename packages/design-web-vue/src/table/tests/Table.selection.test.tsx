@@ -34,7 +34,7 @@ describe('table row selection', () => {
         rowSelection: {},
       },
     })
-    expect(wrapper.find('.yc-table-selection-column').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection-column').exists()).toBe(true)
     expect(wrapper.findAll('input[type="checkbox"]').length).toBeGreaterThan(0)
   })
 
@@ -62,8 +62,8 @@ describe('table row selection', () => {
     ))
     // First row should have selected class
     const rows = wrapper.findAll('tbody tr')
-    expect(rows[0]!.classes().join(' ')).toContain('yc-table-row-selected')
-    expect(rows[1]!.classes().join(' ')).not.toContain('yc-table-row-selected')
+    expect(rows[0]!.classes().join(' ')).toContain('sue-table-row-selected')
+    expect(rows[1]!.classes().join(' ')).not.toContain('sue-table-row-selected')
   })
 
   it('should call onChange when selection changes', async () => {
@@ -120,7 +120,7 @@ describe('table row selection', () => {
         rowSelection: { defaultSelectedRowKeys: ['1', '2'] },
       },
     })
-    const selectedRows = wrapper.findAll('tbody tr.yc-table-row-selected')
+    const selectedRows = wrapper.findAll('tbody tr.sue-table-row-selected')
     expect(selectedRows).toHaveLength(2)
   })
 
@@ -163,7 +163,7 @@ describe('table row selection', () => {
         scroll: { x: 1000 },
       },
     })
-    expect(wrapper.find('.yc-table-selection-column').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection-column').exists()).toBe(true)
   })
 
   it('should support columnWidth', () => {
@@ -175,7 +175,7 @@ describe('table row selection', () => {
         rowSelection: { columnWidth: 60 },
       },
     })
-    expect(wrapper.find('.yc-table-selection-column').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection-column').exists()).toBe(true)
   })
 
   it('should use theme selectionColumnWidth by default for rowSelection', async () => {
@@ -200,7 +200,7 @@ describe('table row selection', () => {
 
     await nextTick()
 
-    const selectionCol = wrapper.find('.yc-table-selection-col')
+    const selectionCol = wrapper.find('.sue-table-selection-col')
     expect(selectionCol.exists()).toBe(true)
     expect(selectionCol.attributes('style') || selectionCol.attributes('width')).toContain('80')
   })
@@ -224,7 +224,7 @@ describe('table row selection', () => {
         rowSelection: { checkStrictly: false },
       },
     })
-    expect(wrapper.find('.yc-table-selection-column').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection-column').exists()).toBe(true)
   })
 
   it('should support preserveSelectedRowKeys', async () => {
@@ -241,14 +241,14 @@ describe('table row selection', () => {
         }}
       />
     ))
-    expect(wrapper.findAll('tbody tr.yc-table-row-selected')).toHaveLength(1)
+    expect(wrapper.findAll('tbody tr.sue-table-row-selected')).toHaveLength(1)
 
     // Remove the selected row from data
     ds.value = data.filter(d => d.key !== '1')
     await nextTick()
     // With preserveSelectedRowKeys, the key is still in selectedRowKeys
     // but no row matches, so 0 selected rows visible
-    expect(wrapper.findAll('tbody tr.yc-table-row-selected')).toHaveLength(0)
+    expect(wrapper.findAll('tbody tr.sue-table-row-selected')).toHaveLength(0)
   })
 
   it('should render selection dropdown when selections is true', () => {
@@ -262,7 +262,7 @@ describe('table row selection', () => {
       attachTo: document.body,
     })
     // When selections is set, header shows a dropdown arrow for select all/invert/none
-    expect(wrapper.find('.yc-table-selection').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection').exists()).toBe(true)
     wrapper.unmount()
   })
 
@@ -280,7 +280,7 @@ describe('table row selection', () => {
       },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-table-selection').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-selection').exists()).toBe(true)
     wrapper.unmount()
   })
 

@@ -7,5 +7,5 @@ Basic pagination.
 </docs>
 
 <template>
-  <yc-pagination :default-current="1" :total="50" />
+  <sue-pagination :default-current="1" :total="50" />
 </template>

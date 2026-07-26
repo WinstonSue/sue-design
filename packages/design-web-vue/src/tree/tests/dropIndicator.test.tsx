@@ -9,7 +9,7 @@ describe('dropIndicatorRender', () => {
         dropPosition: 1,
         dropLevelOffset: 0,
         indent: 24,
-        prefixCls: 'yc',
+        prefixCls: 'sue',
         direction: 'ltr',
       }),
     })
@@ -22,7 +22,7 @@ describe('dropIndicatorRender', () => {
         dropPosition: 0,
         dropLevelOffset: 0,
         indent: 24,
-        prefixCls: 'yc',
+        prefixCls: 'sue',
         direction: 'ltr',
       }),
     })
@@ -38,7 +38,7 @@ describe('dropIndicatorRender', () => {
         dropPosition: -1,
         dropLevelOffset: 0,
         indent: 24,
-        prefixCls: 'yc',
+        prefixCls: 'sue',
         direction: 'ltr',
       }),
     })
@@ -51,7 +51,7 @@ describe('dropIndicatorRender', () => {
         dropPosition: -1,
         dropLevelOffset: 2,
         indent: 24,
-        prefixCls: 'yc',
+        prefixCls: 'sue',
         direction: 'ltr',
       }),
     })
@@ -66,7 +66,7 @@ describe('dropIndicatorRender', () => {
         dropPosition: -1,
         dropLevelOffset: 2,
         indent: 24,
-        prefixCls: 'yc',
+        prefixCls: 'sue',
         direction: 'rtl',
       }),
     })

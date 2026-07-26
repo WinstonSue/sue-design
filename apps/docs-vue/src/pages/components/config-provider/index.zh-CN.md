@@ -18,9 +18,9 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 
 ```vue
 <template>
-  <yc-config-provider direction="rtl">
+  <sue-config-provider direction="rtl">
     <App />
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 ```
 
@@ -30,9 +30,9 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 
 ```vue
 <template>
-  <yc-config-provider :csp="{ nonce: 'YourNonceCode' }">
-    <yc-button>My Button</yc-button>
-  </yc-config-provider>
+  <sue-config-provider :csp="{ nonce: 'YourNonceCode' }">
+    <sue-button>My Button</sue-button>
+  </sue-config-provider>
 </template>
 ```
 
@@ -62,11 +62,11 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 | direction | 设置文本展示方向。 [示例](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | 弹出框（Select, Tooltip, Menu 等等）渲染父节点，默认渲染到 body 上。 | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | 配置 Affix、Anchor 滚动监听容器。 | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
-| iconPrefixCls | 设置图标统一样式前缀 | string | `ycicon` | - |
+| iconPrefixCls | 设置图标统一样式前缀 | string | `sueicon` | - |
 | locale | 语言包配置，语言包可到 [antd/locale](http://unpkg.com/antd/locale/) 目录下寻找 | Locale | - | - |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。`false` 时会关闭虚拟滚动 | boolean \| number | - | - |
 | popupOverflow | Select 类组件弹层展示逻辑，默认为可视区域滚动，可配置成滚动区域滚动 | `viewport` \| `scroll` | `viewport` | - |
-| prefixCls | 设置统一样式前缀 | string | `yc` | - |
+| prefixCls | 设置统一样式前缀 | string | `sue` | - |
 | renderEmpty | 自定义组件空状态。参考 [空状态](/components/empty-cn) | (componentName?: string) => VueNode | - | - |
 | theme | 设置主题，参考 [定制主题](/docs/vue/customize-theme) | ThemeConfig | - | - |
 | variant | 设置全局输入组件形态变体 | `outlined` \| `filled` \| `borderless` \| `underlined` | - | - |
@@ -90,8 +90,8 @@ ConfigProvider.config({
   holderRender: children => h(
     ConfigProvider,
     {
-      prefixCls: 'yc',
-      iconPrefixCls: 'ycicon',
+      prefixCls: 'sue',
+      iconPrefixCls: 'sueicon',
       theme: { token: { colorPrimary: 'red' } },
     },
      => h(App, null,  => children),

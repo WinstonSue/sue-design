@@ -22,35 +22,35 @@ function handleReset() {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-splitter
+  <sue-flex vertical gap="middle">
+    <sue-splitter
       style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)"
       @resize="handleResize"
     >
-      <yc-splitter-panel :size="sizes[0]" :resizable="enabled">
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+      <sue-splitter-panel :size="sizes[0]" :resizable="enabled">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel :size="sizes[1]">
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel :size="sizes[1]">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-    <yc-flex gap="middle" justify="space-between">
-      <yc-switch
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+    <sue-flex gap="middle" justify="space-between">
+      <sue-switch
         v-model:checked="enabled"
         checked-children="Enabled"
         un-checked-children="Disabled"
       />
-      <yc-button @click="handleReset">
+      <sue-button @click="handleReset">
         Reset
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

@@ -8,6 +8,6 @@ Hide default description.
 
 ```vue
 <template>
-  <yc-empty :description="false" />
+  <sue-empty :description="false" />
 </template>
 ```

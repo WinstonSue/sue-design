@@ -10,7 +10,7 @@ vi.mock('../../_util/copy', () => ({
   default: vi.fn().mockResolvedValue(undefined),
 }))
 
-const prefixCls = 'yc-editable-text'
+const prefixCls = 'sue-editable-text'
 
 describe('editable-text wrappers', () => {
   const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => {})
@@ -92,7 +92,7 @@ describe('editable-text wrappers', () => {
         slots: { default: () => 'text' },
       })
       const classes = wrapper.find(`.${prefixCls}`).classes()
-      expect(classes.some((c: string) => c.match(/yc-editable-text-(secondary|success|warning|danger)/))).toBe(false)
+      expect(classes.some((c: string) => c.match(/sue-editable-text-(secondary|success|warning|danger)/))).toBe(false)
     })
 
     it('disabled should add disabled class', () => {
@@ -168,8 +168,8 @@ describe('editable-text wrappers', () => {
     it('should install text and paragraph components', () => {
       const component = vi.fn()
       ;(EditableText as any).install({ component })
-      expect(component).toHaveBeenCalledWith('YcEditableText', EditableText)
-      expect(component).toHaveBeenCalledWith('YcEditableParagraph', EditableParagraph)
+      expect(component).toHaveBeenCalledWith('SueEditableText', EditableText)
+      expect(component).toHaveBeenCalledWith('SueEditableParagraph', EditableParagraph)
     })
   })
 })

@@ -16,17 +16,17 @@ function toggleDisabled() {
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-space>
-      <yc-radio :checked="false" :disabled="disabled">
+  <sue-space direction="vertical">
+    <sue-space>
+      <sue-radio :checked="false" :disabled="disabled">
         Disabled
-      </yc-radio>
-      <yc-radio :checked="true" :disabled="disabled">
+      </sue-radio>
+      <sue-radio :checked="true" :disabled="disabled">
         Disabled
-      </yc-radio>
-    </yc-space>
-    <yc-button type="primary" @click="toggleDisabled">
+      </sue-radio>
+    </sue-space>
+    <sue-button type="primary" @click="toggleDisabled">
       Toggle disabled
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

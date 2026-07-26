@@ -1,12 +1,12 @@
 :root {
-  --yc-doc-dark: #f8f8f2;
-  --yc-doc-light: #282a36;
+  --sue-doc-dark: #f8f8f2;
+  --sue-doc-light: #282a36;
 }
 
-.dark .yc-doc-code span {
-  color: var(--yc-doc-dark, inherit);
+.dark .sue-doc-code span {
+  color: var(--sue-doc-dark, inherit);
 }
 
-html:not(.dark) .yc-doc-code span {
-  color: var(--yc-doc-light, inherit);
+html:not(.dark) .sue-doc-code span {
+  color: var(--sue-doc-light, inherit);
 }

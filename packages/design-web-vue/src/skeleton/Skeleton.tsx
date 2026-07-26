@@ -265,7 +265,7 @@ const Skeleton = defineComponent<SkeletonProps, EmptyEmit, string, SlotsType<Ske
     }
   },
   {
-    name: 'YcSkeleton',
+    name: 'SueSkeleton',
     inheritAttrs: false,
   },
 )

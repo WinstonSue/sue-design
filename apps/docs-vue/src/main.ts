@@ -15,7 +15,7 @@ import ComponentTokenTable from './components/token/component-token-table.vue'
 import TokenTable from './components/token/token-table.vue'
 import './assets/styles/index.css'
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 import 'uno.css'
 
 const app = createApp(App)

@@ -406,7 +406,7 @@ const Slider = defineComponent<
     }
   },
   {
-    name: 'YcSlider',
+    name: 'SueSlider',
     inheritAttrs: false,
   },
 )

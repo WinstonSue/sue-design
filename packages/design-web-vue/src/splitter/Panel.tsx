@@ -34,7 +34,7 @@ export const InternalPanel = defineComponent<InternalPanelProps>(
     }
   },
   {
-    name: 'YcSplitterPanel',
+    name: 'SueSplitterPanel',
     inheritAttrs: false,
   },
 )
@@ -42,7 +42,7 @@ export const InternalPanel = defineComponent<InternalPanelProps>(
 const Panel = defineComponent<PanelProps>(
   () => () => null,
   {
-    name: 'YcSplitterPanel',
+    name: 'SueSplitterPanel',
   },
 )
 

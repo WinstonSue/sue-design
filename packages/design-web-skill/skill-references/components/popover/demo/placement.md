@@ -19,55 +19,55 @@ const buttonWidth = 80
 </script>
 
 <template>
-  <yc-config-provider :button="{ style: { width: `${buttonWidth}px`, margin: '4px' } }">
-    <yc-flex vertical justify="center" align="center" class="demo">
-      <yc-flex justify="center" align="center" style="white-space: nowrap">
-        <yc-popover placement="topLeft" :title="title" :content="content">
-          <yc-button>TL</yc-button>
-        </yc-popover>
-        <yc-popover placement="top" :title="title" :content="content">
-          <yc-button>Top</yc-button>
-        </yc-popover>
-        <yc-popover placement="topRight" :title="title" :content="content">
-          <yc-button>TR</yc-button>
-        </yc-popover>
-      </yc-flex>
-      <yc-flex :style="{ width: `${buttonWidth * 5 + 32}px` }" justify="space-between" align="center">
-        <yc-flex align="center" vertical>
-          <yc-popover placement="leftTop" :title="title" :content="content">
-            <yc-button>LT</yc-button>
-          </yc-popover>
-          <yc-popover placement="left" :title="title" :content="content">
-            <yc-button>Left</yc-button>
-          </yc-popover>
-          <yc-popover placement="leftBottom" :title="title" :content="content">
-            <yc-button>LB</yc-button>
-          </yc-popover>
-        </yc-flex>
-        <yc-flex align="center" vertical>
-          <yc-popover placement="rightTop" :title="title" :content="content">
-            <yc-button>RT</yc-button>
-          </yc-popover>
-          <yc-popover placement="right" :title="title" :content="content">
-            <yc-button>Right</yc-button>
-          </yc-popover>
-          <yc-popover placement="rightBottom" :title="title" :content="content">
-            <yc-button>RB</yc-button>
-          </yc-popover>
-        </yc-flex>
-      </yc-flex>
-      <yc-flex justify="center" align="center" style="white-space: nowrap">
-        <yc-popover placement="bottomLeft" :title="title" :content="content">
-          <yc-button>BL</yc-button>
-        </yc-popover>
-        <yc-popover placement="bottom" :title="title" :content="content">
-          <yc-button>Bottom</yc-button>
-        </yc-popover>
-        <yc-popover placement="bottomRight" :title="title" :content="content">
-          <yc-button>BR</yc-button>
-        </yc-popover>
-      </yc-flex>
-    </yc-flex>
-  </yc-config-provider>
+  <sue-config-provider :button="{ style: { width: `${buttonWidth}px`, margin: '4px' } }">
+    <sue-flex vertical justify="center" align="center" class="demo">
+      <sue-flex justify="center" align="center" style="white-space: nowrap">
+        <sue-popover placement="topLeft" :title="title" :content="content">
+          <sue-button>TL</sue-button>
+        </sue-popover>
+        <sue-popover placement="top" :title="title" :content="content">
+          <sue-button>Top</sue-button>
+        </sue-popover>
+        <sue-popover placement="topRight" :title="title" :content="content">
+          <sue-button>TR</sue-button>
+        </sue-popover>
+      </sue-flex>
+      <sue-flex :style="{ width: `${buttonWidth * 5 + 32}px` }" justify="space-between" align="center">
+        <sue-flex align="center" vertical>
+          <sue-popover placement="leftTop" :title="title" :content="content">
+            <sue-button>LT</sue-button>
+          </sue-popover>
+          <sue-popover placement="left" :title="title" :content="content">
+            <sue-button>Left</sue-button>
+          </sue-popover>
+          <sue-popover placement="leftBottom" :title="title" :content="content">
+            <sue-button>LB</sue-button>
+          </sue-popover>
+        </sue-flex>
+        <sue-flex align="center" vertical>
+          <sue-popover placement="rightTop" :title="title" :content="content">
+            <sue-button>RT</sue-button>
+          </sue-popover>
+          <sue-popover placement="right" :title="title" :content="content">
+            <sue-button>Right</sue-button>
+          </sue-popover>
+          <sue-popover placement="rightBottom" :title="title" :content="content">
+            <sue-button>RB</sue-button>
+          </sue-popover>
+        </sue-flex>
+      </sue-flex>
+      <sue-flex justify="center" align="center" style="white-space: nowrap">
+        <sue-popover placement="bottomLeft" :title="title" :content="content">
+          <sue-button>BL</sue-button>
+        </sue-popover>
+        <sue-popover placement="bottom" :title="title" :content="content">
+          <sue-button>Bottom</sue-button>
+        </sue-popover>
+        <sue-popover placement="bottomRight" :title="title" :content="content">
+          <sue-button>BR</sue-button>
+        </sue-popover>
+      </sue-flex>
+    </sue-flex>
+  </sue-config-provider>
 </template>
 ```

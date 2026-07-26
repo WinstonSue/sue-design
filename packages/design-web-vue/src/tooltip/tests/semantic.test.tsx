@@ -60,8 +60,8 @@ describe('tooltip.Semantic', () => {
 
     await flushTooltipTimer()
 
-    const tooltipElement = document.querySelector<HTMLElement>('.yc-tooltip')
-    const tooltipContainer = document.querySelector<HTMLElement>('.yc-tooltip-container')
+    const tooltipElement = document.querySelector<HTMLElement>('.sue-tooltip')
+    const tooltipContainer = document.querySelector<HTMLElement>('.sue-tooltip-container')
 
     expect(tooltipElement).not.toBeNull()
     expect(tooltipContainer).not.toBeNull()
@@ -103,8 +103,8 @@ describe('tooltip.Semantic', () => {
 
     await flushTooltipTimer()
 
-    const tooltipElement = document.querySelector<HTMLElement>('.yc-tooltip')
-    const tooltipContainer = document.querySelector<HTMLElement>('.yc-tooltip-container')
+    const tooltipElement = document.querySelector<HTMLElement>('.sue-tooltip')
+    const tooltipContainer = document.querySelector<HTMLElement>('.sue-tooltip-container')
 
     expect(tooltipElement).not.toBeNull()
     expect(tooltipContainer).not.toBeNull()

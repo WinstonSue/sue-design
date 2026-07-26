@@ -26,11 +26,11 @@ const value = ref(3)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-rate v-model:value="value" :tooltips="desc" />
+  <sue-flex gap="middle" vertical>
+    <sue-rate v-model:value="value" :tooltips="desc" />
     <template v-if="value">
       <span>{{ getDescTitle(value, desc) }}</span>
     </template>
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

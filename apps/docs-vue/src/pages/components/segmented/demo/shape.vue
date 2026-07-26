@@ -18,12 +18,12 @@ const iconObj: Record<string, any> = {
 </script>
 
 <template>
-  <yc-flex gap="small" align="flex-start" vertical>
-    <yc-segmented v-model:value="size" :options="['small', 'medium', 'large']" />
-    <yc-segmented :options="[{ value: 'light' }, { value: 'dark' }]" :size="size" shape="round">
+  <sue-flex gap="small" align="flex-start" vertical>
+    <sue-segmented v-model:value="size" :options="['small', 'medium', 'large']" />
+    <sue-segmented :options="[{ value: 'light' }, { value: 'dark' }]" :size="size" shape="round">
       <template #iconRender="{ value }">
         <component :is="iconObj[value]" v-if="iconObj[value]" />
       </template>
-    </yc-segmented>
-  </yc-flex>
+    </sue-segmented>
+  </sue-flex>
 </template>

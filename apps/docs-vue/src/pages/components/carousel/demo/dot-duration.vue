@@ -7,7 +7,7 @@ Show progress of dots.
 </docs>
 
 <template>
-  <yc-carousel :autoplay="{ dotDuration: true }" :autoplay-speed="5000">
+  <sue-carousel :autoplay="{ dotDuration: true }" :autoplay-speed="5000">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -28,5 +28,5 @@ Show progress of dots.
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>

@@ -24,7 +24,7 @@ function openNotification() {
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Notification: {
@@ -34,10 +34,10 @@ function openNotification() {
     }"
   >
     <ContextHolder />
-    <yc-button class="linear-gradient-button" type="primary" @click="openNotification">
+    <sue-button class="linear-gradient-button" type="primary" @click="openNotification">
       Show custom progress color
-    </yc-button>
-  </yc-config-provider>
+    </sue-button>
+  </sue-config-provider>
 </template>
 
 <style>

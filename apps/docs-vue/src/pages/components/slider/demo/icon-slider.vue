@@ -27,7 +27,7 @@ const nextColorCls = computed(() => (value.value >= mid.value ? 'icon-wrapper-ac
 <template>
   <div class="icon-wrapper">
     <FrownOutlined :class="preColorCls" />
-    <yc-slider v-model:value="value" :min="min" :max="max" />
+    <sue-slider v-model:value="value" :min="min" :max="max" />
     <SmileOutlined :class="nextColorCls" />
   </div>
 </template>
@@ -38,7 +38,7 @@ const nextColorCls = computed(() => (value.value >= mid.value ? 'icon-wrapper-ac
   padding: 0 30px;
 }
 
-.icon-wrapper .ycicon {
+.icon-wrapper .sueicon {
   position: absolute;
   top: -2px;
   width: 16px;
@@ -52,11 +52,11 @@ const nextColorCls = computed(() => (value.value >= mid.value ? 'icon-wrapper-ac
   color: rgba(0, 0, 0, 0.45);
 }
 
-.icon-wrapper .ycicon:first-child {
+.icon-wrapper .sueicon:first-child {
   inset-inline-start: 0;
 }
 
-.icon-wrapper .ycicon:last-child {
+.icon-wrapper .sueicon:last-child {
   inset-inline-end: 0;
 }
 </style>

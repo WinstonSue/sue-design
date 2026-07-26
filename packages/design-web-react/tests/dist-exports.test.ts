@@ -10,8 +10,8 @@ describe('dist exports', () => {
   it('has renamed bundle and style files', () => {
     expect(fs.existsSync(path.join(distDir, 'index.js'))).toBe(true)
     expect(fs.existsSync(path.join(distDir, 'design-web-react.esm.js'))).toBe(true)
-    expect(fs.existsSync(path.join(distDir, 'yc.css'))).toBe(true)
-    const css = fs.readFileSync(path.join(distDir, 'yc.css'), 'utf8')
-    expect(css).toMatch(/\.yc-/)
+    expect(fs.existsSync(path.join(distDir, 'sue.css'))).toBe(true)
+    const css = fs.readFileSync(path.join(distDir, 'sue.css'), 'utf8')
+    expect(css).toMatch(/\.sue-/)
   })
 })

@@ -21,7 +21,7 @@ function getIcon(source: string) {
 </script>
 
 <template>
-  <yc-carousel v-if="isMobile" class="antdv-home-recommends-carousel">
+  <sue-carousel v-if="isMobile" class="antdv-home-recommends-carousel">
     <div
       v-for="(item, index) in recommends"
       :key="`mobile-${item.href}`"
@@ -33,7 +33,7 @@ function getIcon(source: string) {
         card-class="antdv-home-recommends-slider-item"
       />
     </div>
-  </yc-carousel>
+  </sue-carousel>
 
   <div v-else class="antdv-home-recommends-container">
     <RecommendCard
@@ -54,17 +54,17 @@ function getIcon(source: string) {
   min-height: 178px;
   margin-inline: auto;
   box-sizing: border-box;
-  column-gap: calc(var(--yc-padding-md) * 2);
+  column-gap: calc(var(--sue-padding-md) * 2);
   align-items: stretch;
   text-align: start;
 }
 
 .antdv-home-recommends-container > :deep(*) {
-  width: calc((100% - calc(var(--yc-margin-xxl) * 2)) / 3);
+  width: calc((100% - calc(var(--sue-margin-xxl) * 2)) / 3);
 }
 
 .antdv-home-recommends-slider-item {
-  margin: 0 var(--yc-margin);
+  margin: 0 var(--sue-margin);
 }
 
 .antdv-home-recommends-carousel {

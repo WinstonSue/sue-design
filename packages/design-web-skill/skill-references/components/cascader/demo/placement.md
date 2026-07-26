@@ -57,22 +57,22 @@ const options: Option[] = [
 </script>
 
 <template>
-  <yc-radio-group v-model:value="placement">
-    <yc-radio-button value="topLeft">
+  <sue-radio-group v-model:value="placement">
+    <sue-radio-button value="topLeft">
       topLeft
-    </yc-radio-button>
-    <yc-radio-button value="topRight">
+    </sue-radio-button>
+    <sue-radio-button value="topRight">
       topRight
-    </yc-radio-button>
-    <yc-radio-button value="bottomLeft">
+    </sue-radio-button>
+    <sue-radio-button value="bottomLeft">
       bottomLeft
-    </yc-radio-button>
-    <yc-radio-button value="bottomRight">
+    </sue-radio-button>
+    <sue-radio-button value="bottomRight">
       bottomRight
-    </yc-radio-button>
-  </yc-radio-group>
+    </sue-radio-button>
+  </sue-radio-group>
   <br>
   <br>
-  <yc-cascader :options="options" placeholder="Please select" :placement="placement" />
+  <sue-cascader :options="options" placeholder="Please select" :placement="placement" />
 </template>
 ```

@@ -19,63 +19,63 @@ const size = ref<SizeType>('large')
 </script>
 
 <template>
-  <yc-radio-group v-model:value="size">
-    <yc-radio-button value="large">
+  <sue-radio-group v-model:value="size">
+    <sue-radio-button value="large">
       Large
-    </yc-radio-button>
-    <yc-radio-button value="medium">
+    </sue-radio-button>
+    <sue-radio-button value="medium">
       Medium
-    </yc-radio-button>
-    <yc-radio-button value="small">
+    </sue-radio-button>
+    <sue-radio-button value="small">
       Small
-    </yc-radio-button>
-  </yc-radio-group>
-  <yc-divider title-placement="start" plain>
+    </sue-radio-button>
+  </sue-radio-group>
+  <sue-divider title-placement="start" plain>
     Preview
-  </yc-divider>
-  <yc-flex gap="small" align="flex-start" vertical>
-    <yc-flex gap="small" wrap>
-      <yc-button type="primary" :size="size">
+  </sue-divider>
+  <sue-flex gap="small" align="flex-start" vertical>
+    <sue-flex gap="small" wrap>
+      <sue-button type="primary" :size="size">
         Primary
-      </yc-button>
-      <yc-button :size="size">
+      </sue-button>
+      <sue-button :size="size">
         Default
-      </yc-button>
-      <yc-button type="dashed" :size="size">
+      </sue-button>
+      <sue-button type="dashed" :size="size">
         Dashed
-      </yc-button>
-    </yc-flex>
-    <yc-button type="link" :size="size">
+      </sue-button>
+    </sue-flex>
+    <sue-button type="link" :size="size">
       Link
-    </yc-button>
-    <yc-flex gap="small" wrap>
-      <yc-button type="primary" :size="size">
+    </sue-button>
+    <sue-flex gap="small" wrap>
+      <sue-button type="primary" :size="size">
         <template #icon>
           <DownloadOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" shape="circle" :size="size">
+      </sue-button>
+      <sue-button type="primary" shape="circle" :size="size">
         <template #icon>
           <DownloadOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" shape="round" :size="size">
+      </sue-button>
+      <sue-button type="primary" shape="round" :size="size">
         <template #icon>
           <DownloadOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" shape="round" :size="size">
-        <template #icon>
-          <DownloadOutlined />
-        </template>
-        Download
-      </yc-button>
-      <yc-button type="primary" :size="size">
+      </sue-button>
+      <sue-button type="primary" shape="round" :size="size">
         <template #icon>
           <DownloadOutlined />
         </template>
         Download
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+      <sue-button type="primary" :size="size">
+        <template #icon>
+          <DownloadOutlined />
+        </template>
+        Download
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

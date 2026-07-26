@@ -65,24 +65,24 @@ function actionsRender(originNode: any, info: { current: number, total: number }
 </script>
 
 <template>
-  <yc-button type="primary" @click="open = true">
+  <sue-button type="primary" @click="open = true">
     Begin Tour
-  </yc-button>
-  <yc-divider />
-  <yc-space>
-    <yc-button ref="ref1">
+  </sue-button>
+  <sue-divider />
+  <sue-space>
+    <sue-button ref="ref1">
       Upload
-    </yc-button>
-    <yc-button ref="ref2" type="primary">
+    </sue-button>
+    <sue-button ref="ref2" type="primary">
       Save
-    </yc-button>
-    <yc-button ref="ref3">
+    </sue-button>
+    <sue-button ref="ref3">
       <template #icon>
         <EllipsisOutlined />
       </template>
-    </yc-button>
-  </yc-space>
-  <yc-tour
+    </sue-button>
+  </sue-space>
+  <sue-tour
     v-model:open="open"
     :steps="steps"
     :actions-render="actionsRender"

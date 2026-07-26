@@ -37,26 +37,26 @@ function handleFill() {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     layout="vertical"
     :model="model"
     @finish="handleFinish"
     @finish-failed="handleFinishFailed"
   >
-    <yc-form-item name="url" label="URL" :rules="rules">
-      <yc-input v-model:value="model.url" placeholder="input placeholder" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-space>
-        <yc-button type="primary" html-type="submit">
+    <sue-form-item name="url" label="URL" :rules="rules">
+      <sue-input v-model:value="model.url" placeholder="input placeholder" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-space>
+        <sue-button type="primary" html-type="submit">
           Submit
-        </yc-button>
-        <yc-button html-type="button" @click="handleFill">
+        </sue-button>
+        <sue-button html-type="button" @click="handleFill">
           Fill
-        </yc-button>
-      </yc-space>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-space>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

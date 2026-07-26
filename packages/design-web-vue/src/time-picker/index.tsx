@@ -169,7 +169,7 @@ const RangePicker = defineComponent<
     }
   },
   {
-    name: 'YcTimeRangePicker',
+    name: 'SueTimeRangePicker',
     inheritAttrs: false,
   },
 )
@@ -357,7 +357,7 @@ const TimePicker = defineComponent<
     }
   },
   {
-    name: 'YcTimePicker',
+    name: 'SueTimePicker',
     inheritAttrs: false,
   },
 )

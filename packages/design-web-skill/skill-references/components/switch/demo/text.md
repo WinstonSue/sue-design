@@ -17,17 +17,17 @@ const checked2 = shallowRef(true)
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-switch v-model:checked="checked" checked-children="开启" un-checked-children="关闭" />
-    <yc-switch v-model:checked="checked1" checked-children="1" un-checked-children="0" />
-    <yc-switch v-model:checked="checked2">
+  <sue-space vertical>
+    <sue-switch v-model:checked="checked" checked-children="开启" un-checked-children="关闭" />
+    <sue-switch v-model:checked="checked1" checked-children="1" un-checked-children="0" />
+    <sue-switch v-model:checked="checked2">
       <template #checkedChildren>
         <CheckOutlined />
       </template>
       <template #unCheckedChildren>
         <CloseOutlined />
       </template>
-    </yc-switch>
-  </yc-space>
+    </sue-switch>
+  </sue-space>
 </template>
 ```

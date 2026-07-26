@@ -30,9 +30,9 @@ const theme = {
 </script>
 
 <template>
-  <yc-config-provider :theme="theme">
-    <yc-space>
-      <yc-switch v-model:checked="checked" />
-    </yc-space>
-  </yc-config-provider>
+  <sue-config-provider :theme="theme">
+    <sue-space>
+      <sue-switch v-model:checked="checked" />
+    </sue-space>
+  </sue-config-provider>
 </template>

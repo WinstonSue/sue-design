@@ -44,7 +44,7 @@ function handleChange(val: string[]) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     mode="multiple"
     style="width: 100%"
@@ -53,12 +53,12 @@ function handleChange(val: string[]) {
     @change="handleChange"
   >
     <template #optionRender="{ option }">
-      <yc-space>
+      <sue-space>
         <span role="img" :aria-label="option.data.label">
           {{ option.data.emoji }}
         </span>
         {{ option.data.desc }}
-      </yc-space>
+      </sue-space>
     </template>
-  </yc-select>
+  </sue-select>
 </template>

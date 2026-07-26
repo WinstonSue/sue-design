@@ -31,27 +31,27 @@ describe('divider.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-divider')
+    const root = wrapper.find('.sue-divider')
     expect(root.classes()).toContain('dashed-root')
     expect(root.attributes('style')).toContain('color: rgb(255, 0, 0)')
 
-    const railStart = wrapper.find('.yc-divider-rail-start')
+    const railStart = wrapper.find('.sue-divider-rail-start')
     expect(railStart.classes()).toContain('dashed-rail')
 
-    const content = wrapper.find('.yc-divider-inner-text')
+    const content = wrapper.find('.sue-divider-inner-text')
     expect(content.classes()).toContain('dashed-content')
 
     // Update props — function should return different values
     await wrapper.setProps({ dashed: false })
 
-    const updatedRoot = wrapper.find('.yc-divider')
+    const updatedRoot = wrapper.find('.sue-divider')
     expect(updatedRoot.classes()).toContain('default-root')
     expect(updatedRoot.attributes('style')).toContain('color: rgb(0, 0, 255)')
 
-    const updatedRailStart = wrapper.find('.yc-divider-rail-start')
+    const updatedRailStart = wrapper.find('.sue-divider-rail-start')
     expect(updatedRailStart.classes()).toContain('default-rail')
 
-    const updatedContent = wrapper.find('.yc-divider-inner-text')
+    const updatedContent = wrapper.find('.sue-divider-inner-text')
     expect(updatedContent.classes()).toContain('default-content')
   })
 
@@ -75,12 +75,12 @@ describe('divider.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-divider')
+    const root = wrapper.find('.sue-divider')
     expect(root.classes()).toContain('fn-root')
     // When no children, rail class and style are applied to root
     expect(root.classes()).toContain('fn-rail')
     expect(root.attributes('style')).toContain('border-color: rgb(0, 128, 0)')
-    expect(wrapper.find('.yc-divider-rail-start').exists()).toBe(false)
+    expect(wrapper.find('.sue-divider-rail-start').exists()).toBe(false)
   })
 
   it('should apply object classNames and styles to all semantic elements', () => {
@@ -101,21 +101,21 @@ describe('divider.Semantic', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-divider')
+    const root = wrapper.find('.sue-divider')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('padding: 5px')
 
     // rail (with children → applied to rail-start and rail-end)
-    const railStart = wrapper.find('.yc-divider-rail-start')
+    const railStart = wrapper.find('.sue-divider-rail-start')
     expect(railStart.classes()).toContain('custom-rail')
     expect(railStart.attributes('style')).toContain('border-color: rgb(0, 128, 0)')
 
-    const railEnd = wrapper.find('.yc-divider-rail-end')
+    const railEnd = wrapper.find('.sue-divider-rail-end')
     expect(railEnd.classes()).toContain('custom-rail')
     expect(railEnd.attributes('style')).toContain('border-color: rgb(0, 128, 0)')
 
     // content
-    const content = wrapper.find('.yc-divider-inner-text')
+    const content = wrapper.find('.sue-divider-inner-text')
     expect(content.classes()).toContain('custom-content')
     expect(content.attributes('style')).toContain('font-weight: bold')
   })
@@ -133,9 +133,9 @@ describe('divider.Semantic', () => {
       slots: { default: () => 'Text' },
     })
 
-    expect(wrapper.find('.yc-divider').classes()).toContain('normal-root')
+    expect(wrapper.find('.sue-divider').classes()).toContain('normal-root')
 
     await wrapper.setProps({ plain: true })
-    expect(wrapper.find('.yc-divider').classes()).toContain('plain-root')
+    expect(wrapper.find('.sue-divider').classes()).toContain('plain-root')
   })
 })

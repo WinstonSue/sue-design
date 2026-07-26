@@ -97,7 +97,7 @@ const SubMenu = defineComponent<
     }
   },
   {
-    name: 'YcSubMenu',
+    name: 'SueSubMenu',
     inheritAttrs: false,
   },
 )

@@ -18,30 +18,30 @@ function delay() {
 </script>
 
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-flex gap="small" wrap>
-      <yc-button-loading type="primary" :on-click="delay">
+  <sue-flex gap="small" vertical>
+    <sue-flex gap="small" wrap>
+      <sue-button-loading type="primary" :on-click="delay">
         Submit
-      </yc-button-loading>
-      <yc-button-loading danger :on-click="delay">
+      </sue-button-loading>
+      <sue-button-loading danger :on-click="delay">
         Delete
-      </yc-button-loading>
-      <yc-button-loading type="primary" :on-click="delay">
+      </sue-button-loading>
+      <sue-button-loading type="primary" :on-click="delay">
         <template #icon>
           <UploadOutlined />
         </template>
         Upload
-      </yc-button-loading>
-      <yc-button-loading type="primary" :on-click="delay">
+      </sue-button-loading>
+      <sue-button-loading type="primary" :on-click="delay">
         Custom Loading
         <template #loadingIcon>
           <SyncOutlined spin />
         </template>
-      </yc-button-loading>
-    </yc-flex>
-    <yc-button-loading block type="primary" :on-click="delay">
+      </sue-button-loading>
+    </sue-flex>
+    <sue-button-loading block type="primary" :on-click="delay">
       Block Submit
-    </yc-button-loading>
-  </yc-flex>
+    </sue-button-loading>
+  </sue-flex>
 </template>
 ```

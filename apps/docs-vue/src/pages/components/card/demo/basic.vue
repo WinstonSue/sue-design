@@ -7,22 +7,22 @@ A basic card containing a title, content and an extra corner content. Supports t
 </docs>
 
 <template>
-  <yc-space vertical :size="16">
-    <yc-card title="Default size card" style="width: 300px">
+  <sue-space vertical :size="16">
+    <sue-card title="Default size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-    <yc-card size="small" title="Small size card" style="width: 300px">
+    </sue-card>
+    <sue-card size="small" title="Small size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-  </yc-space>
+    </sue-card>
+  </sue-space>
 </template>

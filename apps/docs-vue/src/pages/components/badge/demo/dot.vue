@@ -11,12 +11,12 @@ import { NotificationOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space>
-    <yc-badge dot>
+  <sue-space>
+    <sue-badge dot>
       <NotificationOutlined style="font-size: 16px" />
-    </yc-badge>
-    <yc-badge dot>
+    </sue-badge>
+    <sue-badge dot>
       <a href="#">Link something</a>
-    </yc-badge>
-  </yc-space>
+    </sue-badge>
+  </sue-space>
 </template>

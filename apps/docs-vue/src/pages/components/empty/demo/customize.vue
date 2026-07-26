@@ -7,15 +7,15 @@ Customize description and extra content.
 </docs>
 
 <template>
-  <yc-empty
+  <sue-empty
     :styles="{ image: { height: '60px' } }"
     image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
   >
     <template #description>
       Customize <a href="#API">Description</a>
     </template>
-    <yc-button type="primary">
+    <sue-button type="primary">
       Create Now
-    </yc-button>
-  </yc-empty>
+    </sue-button>
+  </sue-empty>
 </template>

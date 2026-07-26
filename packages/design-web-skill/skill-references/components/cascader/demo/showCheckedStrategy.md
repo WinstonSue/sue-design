@@ -68,7 +68,7 @@ const value1 = shallowRef([['bamboo']])
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     v-model:value="value"
     style="width: 100%"
     :options="options"
@@ -79,7 +79,7 @@ const value1 = shallowRef([['bamboo']])
   />
   <br>
   <br>
-  <yc-cascader
+  <sue-cascader
     v-model:value="value1"
     style="width: 100%"
     :options="options"

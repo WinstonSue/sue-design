@@ -14,11 +14,11 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
 
 <template>
-  <yc-space direction="vertical" size="medium" style="width: 100%">
-    <yc-pagination size="small" :total="50" />
-    <yc-pagination size="small" :total="50" show-size-changer show-quick-jumper />
-    <yc-pagination size="small" :total="50" :show-total="showTotal" />
-    <yc-pagination
+  <sue-space direction="vertical" size="medium" style="width: 100%">
+    <sue-pagination size="small" :total="50" />
+    <sue-pagination size="small" :total="50" show-size-changer show-quick-jumper />
+    <sue-pagination size="small" :total="50" :show-total="showTotal" />
+    <sue-pagination
       size="small"
       :total="50"
       disabled
@@ -26,6 +26,6 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
       show-size-changer
       show-quick-jumper
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

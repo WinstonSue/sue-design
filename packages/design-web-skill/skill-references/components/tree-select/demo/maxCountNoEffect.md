@@ -56,7 +56,7 @@ const value = ref<string[]>([])
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     tree-checkable
     :show-checked-strategy="SHOW_PARENT"
@@ -69,6 +69,6 @@ const value = ref<string[]>([])
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
       <DownOutlined />
     </template>
-  </yc-tree-select>
+  </sue-tree-select>
 </template>
 ```

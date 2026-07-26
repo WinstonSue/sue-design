@@ -31,7 +31,7 @@ describe('transfer style extract', () => {
   it('keeps disabled remove buttons in disabled colors', async () => {
     const styleText = await extractTransferStyle()
 
-    expect(styleText).toContain('.yc-transfer-list-content-item-remove:disabled')
+    expect(styleText).toContain('.sue-transfer-list-content-item-remove:disabled')
     expect(styleText).toContain('cursor:not-allowed')
   })
 })

@@ -30,8 +30,8 @@ export const fadeOut = new Keyframes('antFadeOut', {
  *
  * @param token - Object containing design tokens and CSS class prefix
  * @param sameLevel - Controls CSS selector nesting behavior:
- *   - `false` (default): Generates descendant selectors like `.yc-fade-enter`, `.yc-fade-appear`
- *   - `true`: Generates same-level selectors with `&` prefix like `&.yc-fade-enter`, `&.yc-fade-appear`
+ *   - `false` (default): Generates descendant selectors like `.sue-fade-enter`, `.sue-fade-appear`
+ *   - `true`: Generates same-level selectors with `&` prefix like `&.sue-fade-enter`, `&.sue-fade-appear`
  *   Use `true` when the motion classes are applied to the same element as the parent selector,
  *   Use `false` when the motion classes are applied to child elements
  * @returns CSS interpolation object containing fade motion styles
@@ -40,11 +40,11 @@ export const fadeOut = new Keyframes('antFadeOut', {
  * ```ts
  * // For child elements (default behavior)
  * const fadeStyles = initFadeMotion(token);
- * // Generates: .parent .yc-fade-enter { ... }
+ * // Generates: .parent .sue-fade-enter { ... }
  *
  * // For same element
  * const sameLevelFadeStyles = initFadeMotion(token, true);
- * // Generates: .parent.yc-fade-enter { ... }
+ * // Generates: .parent.sue-fade-enter { ... }
  * ```
  */
 export function initFadeMotion(token: TokenWithCommonCls<AliasToken>, sameLevel = false): CSSInterpolation {

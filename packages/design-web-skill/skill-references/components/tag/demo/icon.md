@@ -19,40 +19,40 @@ function handleChange(index: number, value: boolean) {
 </script>
 
 <template>
-  <yc-divider title-placement="start">
+  <sue-divider title-placement="start">
     Tag with icon
-  </yc-divider>
-  <yc-flex gap="small" wrap align="center">
-    <yc-tag color="#55acee">
+  </sue-divider>
+  <sue-flex gap="small" wrap align="center">
+    <sue-tag color="#55acee">
       <template #icon>
         <TwitterOutlined />
       </template>
       Twitter
-    </yc-tag>
-    <yc-tag color="#cd201f">
+    </sue-tag>
+    <sue-tag color="#cd201f">
       <template #icon>
         <YoutubeOutlined />
       </template>
       Youtube
-    </yc-tag>
-    <yc-tag color="#3b5999">
+    </sue-tag>
+    <sue-tag color="#3b5999">
       <template #icon>
         <FacebookOutlined />
       </template>
       Facebook
-    </yc-tag>
-    <yc-tag color="#55acee">
+    </sue-tag>
+    <sue-tag color="#55acee">
       <template #icon>
         <LinkedinOutlined />
       </template>
       LinkedIn
-    </yc-tag>
-  </yc-flex>
-  <yc-divider title-placement="start">
+    </sue-tag>
+  </sue-flex>
+  <sue-divider title-placement="start">
     CheckableTag with icon
-  </yc-divider>
-  <yc-flex gap="small" wrap align="center">
-    <yc-checkable-tag
+  </sue-divider>
+  <sue-flex gap="small" wrap align="center">
+    <sue-checkable-tag
       :checked="checked[0]"
       @change="(value: boolean) => handleChange(0, value)"
     >
@@ -60,8 +60,8 @@ function handleChange(index: number, value: boolean) {
         <TwitterOutlined />
       </template>
       Twitter
-    </yc-checkable-tag>
-    <yc-checkable-tag
+    </sue-checkable-tag>
+    <sue-checkable-tag
       :checked="checked[1]"
       @change="(value: boolean) => handleChange(1, value)"
     >
@@ -69,8 +69,8 @@ function handleChange(index: number, value: boolean) {
         <YoutubeOutlined />
       </template>
       Youtube
-    </yc-checkable-tag>
-    <yc-checkable-tag
+    </sue-checkable-tag>
+    <sue-checkable-tag
       :checked="checked[2]"
       @change="(value: boolean) => handleChange(2, value)"
     >
@@ -78,8 +78,8 @@ function handleChange(index: number, value: boolean) {
         <FacebookOutlined />
       </template>
       Facebook
-    </yc-checkable-tag>
-    <yc-checkable-tag
+    </sue-checkable-tag>
+    <sue-checkable-tag
       :checked="checked[3]"
       @change="(value: boolean) => handleChange(3, value)"
     >
@@ -87,7 +87,7 @@ function handleChange(index: number, value: boolean) {
         <LinkedinOutlined />
       </template>
       LinkedIn
-    </yc-checkable-tag>
-  </yc-flex>
+    </sue-checkable-tag>
+  </sue-flex>
 </template>
 ```

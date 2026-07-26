@@ -21,8 +21,8 @@ const classes: ScrollbarProps['classes'] = {
 const styles: ScrollbarProps['styles'] = info => ({
   root: {
     backgroundColor: info.props.visibilityY === 'always'
-      ? 'color-mix(in srgb, var(--yc-color-info-bg), white 30%)'
-      : 'var(--yc-color-bg-container)',
+      ? 'color-mix(in srgb, var(--sue-color-info-bg), white 30%)'
+      : 'var(--sue-color-bg-container)',
   },
   container: {
     paddingInlineEnd: '8px',
@@ -31,20 +31,20 @@ const styles: ScrollbarProps['styles'] = info => ({
 </script>
 
 <template>
-  <yc-scrollbar
+  <sue-scrollbar
     visibility-y="always"
     style="height: 220px; border-radius: 14px;"
     :classes="classes"
     :styles="styles"
   >
     <div style="padding: 16px;">
-      <yc-flex vertical gap="small">
-        <yc-card v-for="index in 6" :key="index" size="small">
+      <sue-flex vertical gap="small">
+        <sue-card v-for="index in 6" :key="index" size="small">
           Semantic block {{ index }}
-        </yc-card>
-      </yc-flex>
+        </sue-card>
+      </sue-flex>
     </div>
-  </yc-scrollbar>
+  </sue-scrollbar>
 </template>
 
 <style>

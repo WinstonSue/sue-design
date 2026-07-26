@@ -24,7 +24,7 @@ function filterOption(input: string, option: { label?: string }) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     show-search
     :filter-option="filterOption"

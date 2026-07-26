@@ -49,7 +49,7 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
 
 <template>
   <div>
-    <yc-transfer
+    <sue-transfer
       v-model:target-keys="targetKeys"
       :data-source="mockData"
       :render="(item: RecordType) => item.title"
@@ -57,7 +57,7 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
       pagination
       @change="handleChange"
     />
-    <yc-switch
+    <sue-switch
       v-model:checked="oneWay"
       checked-children="one way"
       un-checked-children="one way"

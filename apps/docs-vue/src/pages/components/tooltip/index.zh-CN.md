@@ -60,7 +60,7 @@ demo:
 | title | 提示文字 | VueNode | - | - |
 | overlay | `title` 的兼容别名 | VueNode | - | - |
 | openClass | 气泡显示时附加在子元素上的 class | string | - | - |
-| unique | 在 `YcUniqueProvider`/ConfigProvider 中启用唯一显示 | boolean | - | - |
+| unique | 在 `SueUniqueProvider`/ConfigProvider 中启用唯一显示 | boolean | - | - |
 
 ### 事件 {#events}
 
@@ -91,16 +91,16 @@ demo:
 
 ```vue
 <template>
-  <yc-config-provider :tooltip="{ unique: true }">
-    <yc-space>
-      <yc-tooltip title="第一个提示">
-        <yc-button>按钮 1</yc-button>
-      </yc-tooltip>
-      <yc-tooltip title="第二个提示">
-        <yc-button>按钮 2</yc-button>
-      </yc-tooltip>
-    </yc-space>
-  </yc-config-provider>
+  <sue-config-provider :tooltip="{ unique: true }">
+    <sue-space>
+      <sue-tooltip title="第一个提示">
+        <sue-button>按钮 1</sue-button>
+      </sue-tooltip>
+      <sue-tooltip title="第二个提示">
+        <sue-button>按钮 2</sue-button>
+      </sue-tooltip>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -127,7 +127,7 @@ demo:
 Tooltip 默认在关闭时会缓存内容，以防止内容更新时出现闪烁：
 
 ```vue
-<yc-tooltip :open="user" :title="user?.name" />
+<sue-tooltip :open="user" :title="user?.name" />
 ```
 
 <div>
@@ -137,7 +137,7 @@ Tooltip 默认在关闭时会缓存内容，以防止内容更新时出现闪烁
 如果需要在关闭时也更新内容，可以设置 `fresh` 属性（例如 [#44830] 中的场景）：
 
 ```vue
-<yc-tooltip :open="user" :title="user?.name" fresh />
+<sue-tooltip :open="user" :title="user?.name" fresh />
 ```
 
 <div>

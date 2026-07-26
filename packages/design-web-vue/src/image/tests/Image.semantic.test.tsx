@@ -19,7 +19,7 @@ describe('image.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-image')
+    const rootEl = wrapper.find('.sue-image')
     expect(rootEl.classes()).toContain('custom-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')
 
@@ -27,7 +27,7 @@ describe('image.Semantic', () => {
     expect(imgEl.classes()).toContain('custom-image')
     expect(imgEl.attributes('style')).toContain('border-radius: 8px')
 
-    const coverEl = wrapper.find('.yc-image-cover')
+    const coverEl = wrapper.find('.sue-image-cover')
     expect(coverEl.classes()).toContain('custom-cover')
   })
 
@@ -47,10 +47,10 @@ describe('image.Semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-image').classes()).toContain('fn-default')
+    expect(wrapper.find('.sue-image').classes()).toContain('fn-default')
 
     await wrapper.setProps({ rootClass: 'special' })
-    expect(wrapper.find('.yc-image').classes()).toContain('fn-special')
+    expect(wrapper.find('.sue-image').classes()).toContain('fn-special')
   })
 
   it('should merge context and component classNames and styles', () => {
@@ -72,7 +72,7 @@ describe('image.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-image')
+    const rootEl = wrapper.find('.sue-image')
     expect(rootEl.classes()).toContain('context-root')
     expect(rootEl.classes()).toContain('component-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')

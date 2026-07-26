@@ -39,6 +39,6 @@ const items: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-breadcrumb separator="" :items="items" />
+  <sue-breadcrumb separator="" :items="items" />
 </template>
 ```

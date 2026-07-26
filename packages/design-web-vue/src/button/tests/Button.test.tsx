@@ -14,17 +14,17 @@ describe('button', () => {
         default: () => 'Button',
       },
     })
-    expect(wrapper.find('.yc-btn').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn').exists()).toBe(true)
     expect(wrapper.text()).toBe('Button')
   })
 
   it('should render all type variants with correct classes', () => {
     const typeMap: Record<string, string> = {
-      primary: 'yc-btn-variant-solid',
-      default: 'yc-btn-variant-outlined',
-      dashed: 'yc-btn-variant-dashed',
-      link: 'yc-btn-variant-link',
-      text: 'yc-btn-variant-text',
+      primary: 'sue-btn-variant-solid',
+      default: 'sue-btn-variant-outlined',
+      dashed: 'sue-btn-variant-dashed',
+      link: 'sue-btn-variant-link',
+      text: 'sue-btn-variant-text',
     }
     Object.entries(typeMap).forEach(([type, expectedClass]) => {
       const wrapper = mount(Button, {
@@ -43,14 +43,14 @@ describe('button', () => {
         slots: { default: () => size },
       })
       if (size === 'large') {
-        expect(wrapper.find('.yc-btn-lg').exists()).toBe(true)
+        expect(wrapper.find('.sue-btn-lg').exists()).toBe(true)
       }
       else if (size === 'small') {
-        expect(wrapper.find('.yc-btn-sm').exists()).toBe(true)
+        expect(wrapper.find('.sue-btn-sm').exists()).toBe(true)
       }
       else {
-        expect(wrapper.find('.yc-btn-lg').exists()).toBe(false)
-        expect(wrapper.find('.yc-btn-sm').exists()).toBe(false)
+        expect(wrapper.find('.sue-btn-lg').exists()).toBe(false)
+        expect(wrapper.find('.sue-btn-sm').exists()).toBe(false)
       }
     })
   })
@@ -61,8 +61,8 @@ describe('button', () => {
       props: { disabled: true, onClick },
       slots: { default: () => 'Disabled' },
     })
-    expect(wrapper.find('.yc-btn').attributes('disabled')).toBeDefined()
-    wrapper.find('.yc-btn').trigger('click')
+    expect(wrapper.find('.sue-btn').attributes('disabled')).toBeDefined()
+    wrapper.find('.sue-btn').trigger('click')
     expect(onClick).not.toHaveBeenCalled()
   })
 
@@ -71,7 +71,7 @@ describe('button', () => {
       props: { loading: true },
       slots: { default: () => 'Loading' },
     })
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(true)
   })
 
   it('should render custom loading icon via slot', () => {
@@ -92,7 +92,7 @@ describe('button', () => {
     })
 
     expect(wrapper.html()).toContain('enterfromclass=')
-    expect(wrapper.html()).toContain('yc-btn-loading-icon-motion-enter-start')
+    expect(wrapper.html()).toContain('sue-btn-loading-icon-motion-enter-start')
   })
 
   it('should handle icon placement end with loading state', () => {
@@ -103,8 +103,8 @@ describe('button', () => {
       },
       slots: { default: () => 'Loading' },
     })
-    expect(wrapper.find('.yc-btn-icon-end').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-icon-end').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(true)
   })
 
   it('should not show loading immediately with delay', () => {
@@ -112,7 +112,7 @@ describe('button', () => {
       <Button loading={{ delay: 200 }}>Loading</Button>
     ))
     // With delay, loading class should not appear immediately
-    expect(wrapper.find('.yc-btn-loading').exists()).toBe(false)
+    expect(wrapper.find('.sue-btn-loading').exists()).toBe(false)
   })
 
   it('should auto focus when autoFocus is true', () => {
@@ -153,7 +153,7 @@ describe('button', () => {
       },
       slots: { default: () => 'Search' },
     })
-    expect(wrapper.find('.yc-btn-icon-end').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-icon-end').exists()).toBe(true)
   })
 
   it('should render circle shape', () => {
@@ -163,7 +163,7 @@ describe('button', () => {
         icon: h(SearchOutlined),
       },
     })
-    expect(wrapper.find('.yc-btn-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-circle').exists()).toBe(true)
   })
 
   it('should render round shape', () => {
@@ -171,7 +171,7 @@ describe('button', () => {
       props: { shape: 'round' },
       slots: { default: () => 'Round' },
     })
-    expect(wrapper.find('.yc-btn-round').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-round').exists()).toBe(true)
   })
 
   it('should render block button', () => {
@@ -179,7 +179,7 @@ describe('button', () => {
       props: { block: true },
       slots: { default: () => 'Block' },
     })
-    expect(wrapper.find('.yc-btn-block').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-block').exists()).toBe(true)
   })
 
   it('should render ghost button', () => {
@@ -187,7 +187,7 @@ describe('button', () => {
       props: { ghost: true, type: 'primary' },
       slots: { default: () => 'Ghost' },
     })
-    expect(wrapper.find('.yc-btn-background-ghost').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-background-ghost').exists()).toBe(true)
   })
 
   it('should render danger button', () => {
@@ -195,7 +195,7 @@ describe('button', () => {
       props: { danger: true },
       slots: { default: () => 'Danger' },
     })
-    expect(wrapper.find('.yc-btn-dangerous').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-dangerous').exists()).toBe(true)
   })
 
   it('should render as anchor when href is provided', () => {
@@ -222,7 +222,7 @@ describe('button', () => {
       props: { onClick },
       slots: { default: () => 'Click' },
     })
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onClick).toHaveBeenCalled()
   })
 
@@ -232,7 +232,7 @@ describe('button', () => {
       props: { loading: true, onClick },
       slots: { default: () => 'Loading' },
     })
-    await wrapper.find('.yc-btn').trigger('click')
+    await wrapper.find('.sue-btn').trigger('click')
     expect(onClick).not.toHaveBeenCalled()
   })
 
@@ -241,8 +241,8 @@ describe('button', () => {
       props: { color: 'danger', variant: 'solid' },
       slots: { default: () => 'Danger Solid' },
     })
-    expect(wrapper.find('.yc-btn-color-dangerous').exists()).toBe(true)
-    expect(wrapper.find('.yc-btn-variant-solid').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-color-dangerous').exists()).toBe(true)
+    expect(wrapper.find('.sue-btn-variant-solid').exists()).toBe(true)
   })
 
   it('should support data attributes', () => {

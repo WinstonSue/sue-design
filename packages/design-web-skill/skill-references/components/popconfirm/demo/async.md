@@ -32,7 +32,7 @@ function handleCancel() {
 </script>
 
 <template>
-  <yc-popconfirm
+  <sue-popconfirm
     title="Title"
     description="Open Popconfirm with async logic"
     :open="open"
@@ -40,9 +40,9 @@ function handleCancel() {
     @confirm="handleOk"
     @cancel="handleCancel"
   >
-    <yc-button type="primary" @click="showPopconfirm">
+    <sue-button type="primary" @click="showPopconfirm">
       Open Popconfirm with async logic
-    </yc-button>
-  </yc-popconfirm>
+    </sue-button>
+  </sue-popconfirm>
 </template>
 ```

@@ -39,7 +39,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="dynamic_form_complex"
     :model="model"
     :label-col="{ span: 6 }"
@@ -47,7 +47,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
     style="max-width: 600px"
   >
     <div style="display: flex; row-gap: 16px; flex-direction: column">
-      <yc-card
+      <sue-card
         v-for="(item, index) in model.items"
         :key="`item-${index}`"
         size="small"
@@ -58,42 +58,42 @@ function removeSubItem(itemIndex: number, subIndex: number) {
           <CloseOutlined @click="removeItem(index)" />
         </template>
 
-        <yc-form-item :name="['items', index, 'name']" label="Name">
-          <yc-input v-model:value="item.name" />
-        </yc-form-item>
+        <sue-form-item :name="['items', index, 'name']" label="Name">
+          <sue-input v-model:value="item.name" />
+        </sue-form-item>
 
-        <yc-form-item label="List">
+        <sue-form-item label="List">
           <div style="display: flex; flex-direction: column; row-gap: 16px">
-            <yc-space
+            <sue-space
               v-for="(subItem, subIndex) in item.list"
               :key="`sub-${index}-${subIndex}`"
               align="baseline"
             >
-              <yc-form-item no-style :name="['items', index, 'list', subIndex, 'first']">
-                <yc-input v-model:value="subItem.first" placeholder="first" />
-              </yc-form-item>
-              <yc-form-item no-style :name="['items', index, 'list', subIndex, 'second']">
-                <yc-input v-model:value="subItem.second" placeholder="second" />
-              </yc-form-item>
+              <sue-form-item no-style :name="['items', index, 'list', subIndex, 'first']">
+                <sue-input v-model:value="subItem.first" placeholder="first" />
+              </sue-form-item>
+              <sue-form-item no-style :name="['items', index, 'list', subIndex, 'second']">
+                <sue-input v-model:value="subItem.second" placeholder="second" />
+              </sue-form-item>
               <CloseOutlined @click="removeSubItem(index, subIndex)" />
-            </yc-space>
-            <yc-button type="dashed" block @click="addSubItem(index)">
+            </sue-space>
+            <sue-button type="dashed" block @click="addSubItem(index)">
               + Add Sub Item
-            </yc-button>
+            </sue-button>
           </div>
-        </yc-form-item>
-      </yc-card>
+        </sue-form-item>
+      </sue-card>
 
-      <yc-button type="dashed" block @click="addItem">
+      <sue-button type="dashed" block @click="addItem">
         + Add Item
-      </yc-button>
+      </sue-button>
     </div>
 
-    <yc-form-item no-style>
+    <sue-form-item no-style>
       <div>
         <pre>{{ JSON.stringify(model, null, 2) }}</pre>
       </div>
-    </yc-form-item>
-  </yc-form>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

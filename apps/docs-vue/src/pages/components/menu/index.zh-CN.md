@@ -173,7 +173,7 @@ Menu 初始化时会先全部渲染，然后根据宽度裁剪内容。当处于
 ```html
 <div style="display: flex;">
   <div style="flex: none;">Some Content</div>
-  <yc-menu style="min-width: 0; flex: auto;" />
+  <sue-menu style="min-width: 0; flex: auto;" />
 </div>
 ```
 

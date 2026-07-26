@@ -38,9 +38,9 @@ InternalTable.install = (app: App) => {
   app.component(Table.name, Table)
   app.component(Column.name, Column)
   app.component(ColumnGroup.name, ColumnGroup)
-  app.component('YcTableSummary', Summary)
-  app.component('YcTableSummaryRow', SummaryRow)
-  app.component('YcTableSummaryCell', SummaryCell)
+  app.component('SueTableSummary', Summary)
+  app.component('SueTableSummaryRow', SummaryRow)
+  app.component('SueTableSummaryCell', SummaryCell)
   return app
 }
 

@@ -27,27 +27,27 @@ function handleClick() {
 </script>
 
 <template>
-  <yc-flex gap="small" align="center" wrap>
-    <yc-tag @click="handleClick">
+  <sue-flex gap="small" align="center" wrap>
+    <sue-tag @click="handleClick">
       Tag 1
-    </yc-tag>
+    </sue-tag>
 
-    <yc-tag>
+    <sue-tag>
       <a href="" target="_blank" rel="noopener noreferrer">
         Link
       </a>
-    </yc-tag>
-    <yc-tag close-icon @close="preventDefault">
+    </sue-tag>
+    <sue-tag close-icon @close="preventDefault">
       Prevent Default
-    </yc-tag>
-    <yc-tag v-if="tag2" @close="handleCloseTag2">
+    </sue-tag>
+    <sue-tag v-if="tag2" @close="handleCloseTag2">
       <template #closeIcon>
         <CloseCircleOutlined />
       </template>
       Tag 2
-    </yc-tag>
+    </sue-tag>
 
-    <yc-tag
+    <sue-tag
       v-if="tag3"
       :closable="{
         'aria-label': 'Close Button',
@@ -58,6 +58,6 @@ function handleClick() {
         <DeleteOutlined />
       </template>
       Tag 3
-    </yc-tag>
-  </yc-flex>
+    </sue-tag>
+  </sue-flex>
 </template>

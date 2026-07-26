@@ -26,6 +26,6 @@ describe('spin style extract', () => {
   it('centers the indicator when full spin renders as the root section', async () => {
     const styleText = await extractSpinStyle()
 
-    expect(styleText).toContain('.yc-spin-full.yc-spin-section{justify-content:center;}')
+    expect(styleText).toContain('.sue-spin-full.sue-spin-section{justify-content:center;}')
   })
 })

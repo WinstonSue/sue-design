@@ -28,21 +28,21 @@ const minMaxValue = shallowRef(dayjs('2019-09-03', dateFormat))
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker v-model:value="disabledDateValue" disabled />
-    <yc-date-picker v-model:value="disabledMonthValue" picker="month" disabled />
-    <yc-range-picker
+  <sue-space vertical :size="12">
+    <sue-date-picker v-model:value="disabledDateValue" disabled />
+    <sue-date-picker v-model:value="disabledMonthValue" picker="month" disabled />
+    <sue-range-picker
       v-model:value="disabledRangeValue"
       disabled
     />
-    <yc-range-picker
+    <sue-range-picker
       v-model:value="partiallyDisabledRangeValue"
       :disabled="[false, true]"
     />
-    <yc-date-picker
+    <sue-date-picker
       v-model:value="minMaxValue"
       :min-date="dayjs('2019-06-01', dateFormat)"
       :max-date="dayjs('2020-06-30', dateFormat)"
     />
-  </yc-space>
+  </sue-space>
 </template>

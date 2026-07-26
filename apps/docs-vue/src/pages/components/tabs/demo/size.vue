@@ -77,31 +77,31 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 
 <template>
   <div>
-    <yc-radio-group v-model:value="size" style="margin-bottom: 16px;">
-      <yc-radio-button value="small">
+    <sue-radio-group v-model:value="size" style="margin-bottom: 16px;">
+      <sue-radio-button value="small">
         Small
-      </yc-radio-button>
-      <yc-radio-button value="medium">
+      </sue-radio-button>
+      <sue-radio-button value="medium">
         Middle
-      </yc-radio-button>
-      <yc-radio-button value="large">
+      </sue-radio-button>
+      <sue-radio-button value="large">
         Large
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-tabs
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-tabs
       default-active-key="1"
       :size="size"
       style="margin-bottom: 32px;"
       :items="staticItems"
     />
-    <yc-tabs
+    <sue-tabs
       default-active-key="1"
       type="card"
       :size="size"
       style="margin-bottom: 32px;"
       :items="cardItems"
     />
-    <yc-tabs
+    <sue-tabs
       v-model:active-key="activeKey"
       type="editable-card"
       :size="size"

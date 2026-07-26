@@ -1,34 +1,34 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`tabs > matches snapshot 1`] = `
-"<div class="yc-tabs yc-tabs-top css-var-root yc-tabs-css-var">
-  <div class="yc-tabs-nav" role="tablist" aria-orientation="horizontal">
+"<div class="sue-tabs sue-tabs-top css-var-root sue-tabs-css-var">
+  <div class="sue-tabs-nav" role="tablist" aria-orientation="horizontal">
     <!--v-if-->
-    <div class="yc-tabs-nav-wrap">
-      <div class="yc-tabs-nav-list" style="transform: translate(0px, 0px);">
-        <div data-node-key="1" class="yc-tabs-tab yc-tabs-tab-active">
-          <div role="tab" aria-selected="true" class="yc-tabs-tab-btn" tabindex="0"><span>Tab 1</span></div>
+    <div class="sue-tabs-nav-wrap">
+      <div class="sue-tabs-nav-list" style="transform: translate(0px, 0px);">
+        <div data-node-key="1" class="sue-tabs-tab sue-tabs-tab-active">
+          <div role="tab" aria-selected="true" class="sue-tabs-tab-btn" tabindex="0"><span>Tab 1</span></div>
         </div>
-        <div data-node-key="2" class="yc-tabs-tab">
-          <div role="tab" aria-selected="false" class="yc-tabs-tab-btn" tabindex="-1"><span>Tab 2</span></div>
+        <div data-node-key="2" class="sue-tabs-tab">
+          <div role="tab" aria-selected="false" class="sue-tabs-tab-btn" tabindex="-1"><span>Tab 2</span></div>
         </div>
-        <div data-node-key="3" class="yc-tabs-tab">
-          <div role="tab" aria-selected="false" class="yc-tabs-tab-btn" tabindex="-1"><span>Tab 3</span></div>
+        <div data-node-key="3" class="sue-tabs-tab">
+          <div role="tab" aria-selected="false" class="sue-tabs-tab-btn" tabindex="-1"><span>Tab 3</span></div>
         </div>
         <!--v-if-->
-        <div class="yc-tabs-ink-bar yc-tabs-ink-bar-animated"></div>
+        <div class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"></div>
       </div>
     </div>
-    <div class="yc-tabs-nav-operations yc-tabs-nav-operations-hidden"><button id="null-more" type="button" class="yc-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><span role="img" aria-label="ellipsis" class="anticon anticon-ellipsis"><svg focusable="false" data-icon="ellipsis" width="1em" height="1em" fill="currentColor" aria-hidden="true" viewBox="64 64 896 896"><path d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"></path></svg><!----></span></button>
+    <div class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"><button id="null-more" type="button" class="sue-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><span role="img" aria-label="ellipsis" class="anticon anticon-ellipsis"><svg focusable="false" data-icon="ellipsis" width="1em" height="1em" fill="currentColor" aria-hidden="true" viewBox="64 64 896 896"><path d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"></path></svg><!----></span></button>
       <!---->
       <!--v-if-->
     </div>
     <!--v-if-->
   </div>
-  <div class="yc-tabs-content-holder" rtl="false" mobile="false">
-    <div class="yc-tabs-content yc-tabs-content-top">
+  <div class="sue-tabs-content-holder" rtl="false" mobile="false">
+    <div class="sue-tabs-content sue-tabs-content-top">
       <!--v-if-->
-      <div role="tabpanel" tabindex="0" aria-hidden="false" class="yc-tabs-tabpane yc-tabs-tabpane-active">Content 1</div>
+      <div role="tabpanel" tabindex="0" aria-hidden="false" class="sue-tabs-tabpane sue-tabs-tabpane-active">Content 1</div>
       <!--v-if-->
       <!--v-if-->
       <!--v-if-->

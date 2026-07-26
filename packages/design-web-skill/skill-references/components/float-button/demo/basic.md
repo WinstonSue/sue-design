@@ -8,6 +8,6 @@ The most basic usage.
 
 ```vue
 <template>
-  <yc-float-button @click="() => console.log('onClick')" />
+  <sue-float-button @click="() => console.log('onClick')" />
 </template>
 ```

@@ -17,9 +17,9 @@ describe('upload.Dragger', () => {
       slots: { default: () => <div /> },
     })
 
-    // .yc-upload-drag-container is inside VcUpload.
-    // Events bubble up to .yc-upload-drag (handled by Upload.tsx)
-    const container = wrapper.find('.yc-upload-drag-container')
+    // .sue-upload-drag-container is inside VcUpload.
+    // Events bubble up to .sue-upload-drag (handled by Upload.tsx)
+    const container = wrapper.find('.sue-upload-drag-container')
 
     // Note: dataTransfer in event init might be tricky in some envs, but let's try
     const event = {
@@ -30,8 +30,8 @@ describe('upload.Dragger', () => {
     vi.runAllTimers()
     await wrapper.vm.$nextTick()
 
-    const dragEl = wrapper.find('.yc-upload-drag')
-    expect(dragEl.classes()).toContain('yc-upload-drag-hover')
+    const dragEl = wrapper.find('.sue-upload-drag')
+    expect(dragEl.classes()).toContain('sue-upload-drag-hover')
 
     vi.useRealTimers()
   })
@@ -43,7 +43,7 @@ describe('upload.Dragger', () => {
       slots: { default: () => <div /> },
     })
 
-    const container = wrapper.find('.yc-upload-drag-container')
+    const container = wrapper.find('.sue-upload-drag-container')
 
     const event = {
       dataTransfer: {

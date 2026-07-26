@@ -26,18 +26,18 @@ function onShowStatic() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-switch
+  <sue-space>
+    <sue-switch
       :style="{ position: 'relative', zIndex: isModalOpen ? 4000 : 0 }"
       checked-children="Open"
       un-checked-children="Close"
       :checked="isModalOpen"
       @change="(open: any) => isModalOpen = open"
     />
-    <yc-button @click="onShowStatic">
+    <sue-button @click="onShowStatic">
       Static
-    </yc-button>
-    <yc-modal
+    </sue-button>
+    <sue-modal
       title="Basic Modal"
       :open="isModalOpen"
       destroy-on-hidden
@@ -50,8 +50,8 @@ function onShowStatic() {
       }"
       @cancel="() => isModalOpen = false"
     >
-      <yc-select open value="1" :options="options" />
-      <yc-modal
+      <sue-select open value="1" :options="options" />
+      <sue-modal
         title="Nested Modal"
         :open="isModalOpen"
         destroy-on-hidden
@@ -69,9 +69,9 @@ function onShowStatic() {
         }"
         @cancel="() => isModalOpen = false"
       >
-        <yc-select open value="1" :options="options" />
+        <sue-select open value="1" :options="options" />
 
-        <yc-modal
+        <sue-modal
           title="Nested Modal"
           :open="isModalOpen"
           destroy-on-hidden
@@ -89,8 +89,8 @@ function onShowStatic() {
           }"
           @cancel="() => isModalOpen = false"
         >
-          <yc-space wrap>
-            <yc-button
+          <sue-space wrap>
+            <sue-button
               @click="() => {
                 Modal.confirm({
                   title: 'Are you OK?',
@@ -99,9 +99,9 @@ function onShowStatic() {
               }"
             >
               Static Confirm
-            </yc-button>
+            </sue-button>
 
-            <yc-button
+            <sue-button
               @click="() => {
                 message.success('Hello World');
                 notification.success({
@@ -110,9 +110,9 @@ function onShowStatic() {
               }"
             >
               Static Message, Notification
-            </yc-button>
+            </sue-button>
 
-            <yc-button
+            <sue-button
               @click="() => {
                 messageApi.success('Hello World');
                 notificationApi.success({
@@ -121,13 +121,13 @@ function onShowStatic() {
               }"
             >
               Hook Message, Notification
-            </yc-button>
-            <yc-select open value="1" :options="options" />
-          </yc-space>
-        </yc-modal>
-      </yc-modal>
-    </yc-modal>
+            </sue-button>
+            <sue-select open value="1" :options="options" />
+          </sue-space>
+        </sue-modal>
+      </sue-modal>
+    </sue-modal>
     <messageContextHolder />
     <notificationContextHolder />
-  </yc-space>
+  </sue-space>
 </template>

@@ -18,5 +18,5 @@ const items = [
 </script>
 
 <template>
-  <yc-breadcrumb :items="items" />
+  <sue-breadcrumb :items="items" />
 </template>

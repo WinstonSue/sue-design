@@ -65,11 +65,11 @@ describe('color-picker semantic', () => {
     })
     await flushColorPickerTimer()
 
-    const root = document.querySelector<HTMLElement>('.yc-color-picker-trigger')
-    const body = document.querySelector<HTMLElement>('.yc-color-picker-color-block')
-    const content = document.querySelector<HTMLElement>('.yc-color-picker-color-block-inner')
-    const description = document.querySelector<HTMLElement>('.yc-color-picker-trigger-text')
-    const popup = document.querySelector<HTMLElement>('.yc-color-picker')
+    const root = document.querySelector<HTMLElement>('.sue-color-picker-trigger')
+    const body = document.querySelector<HTMLElement>('.sue-color-picker-color-block')
+    const content = document.querySelector<HTMLElement>('.sue-color-picker-color-block-inner')
+    const description = document.querySelector<HTMLElement>('.sue-color-picker-trigger-text')
+    const popup = document.querySelector<HTMLElement>('.sue-color-picker')
 
     expect(root).toHaveClass('test-root')
     expect(body).toHaveClass('test-body')
@@ -106,7 +106,7 @@ describe('color-picker semantic', () => {
     })
     await flushColorPickerTimer()
 
-    const root = wrapper.find('.yc-color-picker-trigger')
+    const root = wrapper.find('.sue-color-picker-trigger')
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
     expect(root.classes()).toContain('fn-enabled')
@@ -114,11 +114,11 @@ describe('color-picker semantic', () => {
 
     await wrapper.setProps({ disabled: true })
     await nextTick()
-    expect(wrapper.find('.yc-color-picker-trigger').classes()).toContain('fn-disabled')
+    expect(wrapper.find('.sue-color-picker-trigger').classes()).toContain('fn-disabled')
 
     await wrapper.setProps({ disabled: false, size: 'large' })
     await nextTick()
-    expect(wrapper.find('.yc-color-picker-trigger').element.getAttribute('style')).toContain(
+    expect(wrapper.find('.sue-color-picker-trigger').element.getAttribute('style')).toContain(
       'font-size: 16px',
     )
   })
@@ -150,8 +150,8 @@ describe('color-picker semantic', () => {
     }, { attachTo: document.body })
     await flushColorPickerTimer()
 
-    const root = document.querySelector<HTMLElement>('.yc-color-picker-trigger')
-    const popup = document.querySelector<HTMLElement>('.yc-color-picker')
+    const root = document.querySelector<HTMLElement>('.sue-color-picker-trigger')
+    const popup = document.querySelector<HTMLElement>('.sue-color-picker')
 
     expect(root).toHaveClass('cp-root')
     expect(root).toHaveClass('comp-root')

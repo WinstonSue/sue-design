@@ -29,11 +29,11 @@ const value4 = shallowRef('Apple')
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-radio-group v-model:value="value1" :options="plainOptions" />
-    <yc-radio-group v-model:value="value2" :options="optionsWithDisabled" />
+  <sue-flex vertical gap="middle">
+    <sue-radio-group v-model:value="value1" :options="plainOptions" />
+    <sue-radio-group v-model:value="value2" :options="optionsWithDisabled" />
     <br>
-    <yc-radio-group v-model:value="value3" :options="options" option-type="button" />
-    <yc-radio-group v-model:value="value4" :options="optionsWithDisabled" option-type="button" button-style="solid" />
-  </yc-flex>
+    <sue-radio-group v-model:value="value3" :options="options" option-type="button" />
+    <sue-radio-group v-model:value="value4" :options="optionsWithDisabled" option-type="button" button-style="solid" />
+  </sue-flex>
 </template>

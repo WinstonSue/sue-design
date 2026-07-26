@@ -11,47 +11,47 @@ Use ribbon badge.
 </script>
 
 <template>
-  <yc-space vertical size="medium" style="width: 100%">
-    <yc-badge-ribbon text="Hippies">
-      <yc-card title="Pushes open the window" size="small">
+  <sue-space vertical size="medium" style="width: 100%">
+    <sue-badge-ribbon text="Hippies">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="magenta">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="magenta">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="red">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="red">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="cyan">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="cyan">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="green">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="green">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="purple">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="purple">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="volcano">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="volcano">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-    <yc-badge-ribbon text="Hippies" color="magenta">
-      <yc-card title="Pushes open the window" size="small">
+      </sue-card>
+    </sue-badge-ribbon>
+    <sue-badge-ribbon text="Hippies" color="magenta">
+      <sue-card title="Pushes open the window" size="small">
         and raises the spyglass.
-      </yc-card>
-    </yc-badge-ribbon>
-  </yc-space>
+      </sue-card>
+    </sue-badge-ribbon>
+  </sue-space>
 </template>
 ```

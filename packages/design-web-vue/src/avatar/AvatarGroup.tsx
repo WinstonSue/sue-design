@@ -103,7 +103,7 @@ const AvatarGroup = defineComponent<AvatarGroupProps>(
     }
   },
   {
-    name: 'YcAvatarGroup',
+    name: 'SueAvatarGroup',
     inheritAttrs: false,
   },
 )

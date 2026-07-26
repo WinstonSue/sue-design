@@ -65,7 +65,7 @@ const Menu = defineComponent<
     }
   },
   {
-    name: 'YcMenu',
+    name: 'SueMenu',
     inheritAttrs: false,
   },
 )

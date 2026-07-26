@@ -173,13 +173,13 @@ module.exports = {
 如果无法避免使用静态方法，可以在 App 组件下立刻使用任一一个 icon 组件，以规避静态方法对样式的影响。
 
 ```diff
-<yc-style-provider layer>
-  <yc-config-provider>
-    <yc-app>
+<sue-style-provider layer>
+  <sue-config-provider>
+    <sue-app>
 +     {/* any icon */}
 +     <RightOutlined />
       {/* your pages */}
-    </yc-app>
-  </yc-config-provider>
-</yc-style-provider>
+    </sue-app>
+  </sue-config-provider>
+</sue-style-provider>
 ```

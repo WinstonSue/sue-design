@@ -32,7 +32,7 @@ function isThenable(value: unknown): value is PromiseLike<unknown> {
 }
 
 export const ButtonGroupConfirm = defineComponent({
-  name: 'YcButtonGroupConfirm',
+  name: 'SueButtonGroupConfirm',
   inheritAttrs: false,
   props: {
     onConfirm: {

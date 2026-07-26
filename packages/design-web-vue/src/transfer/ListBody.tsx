@@ -147,7 +147,7 @@ const TransferListBody = defineComponent<
     }
   },
   {
-    name: 'YcTransferListBody',
+    name: 'SueTransferListBody',
     inheritAttrs: false,
   },
 )

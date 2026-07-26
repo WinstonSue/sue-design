@@ -46,26 +46,26 @@ function handleChange(_: any, dateStr: string | string[]) {
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-editable-text :level="4" style="margin: 0;" title="no, it's not">
+  <sue-space vertical :size="12">
+    <sue-editable-text :level="4" style="margin: 0;" title="no, it's not">
       By locale props
-    </yc-editable-text>
-    <yc-date-picker v-model:value="localeDateValue" :locale="buddhistLocale" @change="handleChange" />
-    <yc-date-picker
+    </sue-editable-text>
+    <sue-date-picker v-model:value="localeDateValue" :locale="buddhistLocale" @change="handleChange" />
+    <sue-date-picker
       v-model:value="localeDateTimeValue"
       show-time
       :locale="buddhistLocale"
       @change="handleChange"
     />
 
-    <yc-editable-text :level="4" style="margin: 0;">
+    <sue-editable-text :level="4" style="margin: 0;">
       By ConfigProvider
-    </yc-editable-text>
-    <yc-config-provider :locale="globalBuddhistLocale">
-      <yc-space vertical :size="12">
-        <yc-date-picker v-model:value="providerDateValue" @change="handleChange" />
-        <yc-date-picker v-model:value="providerDateTimeValue" show-time @change="handleChange" />
-      </yc-space>
-    </yc-config-provider>
-  </yc-space>
+    </sue-editable-text>
+    <sue-config-provider :locale="globalBuddhistLocale">
+      <sue-space vertical :size="12">
+        <sue-date-picker v-model:value="providerDateValue" @change="handleChange" />
+        <sue-date-picker v-model:value="providerDateTimeValue" show-time @change="handleChange" />
+      </sue-space>
+    </sue-config-provider>
+  </sue-space>
 </template>

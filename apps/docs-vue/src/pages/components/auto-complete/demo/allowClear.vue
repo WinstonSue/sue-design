@@ -28,20 +28,20 @@ const clearIcon = h(CloseSquareFilled)
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-auto-complete
+  <sue-flex vertical gap="middle">
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       :show-search="{ onSearch: handleSearch }"
       placeholder="UnClearable"
       :allow-clear="false"
     />
-    <yc-auto-complete
+    <sue-auto-complete
       :options="options"
       style="width: 200px"
       :show-search="{ onSearch: handleSearch }"
       placeholder="Customized clear icon"
       :allow-clear="{ clearIcon }"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

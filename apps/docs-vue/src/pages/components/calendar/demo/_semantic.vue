@@ -22,7 +22,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-calendar :classes="classes" />
+      <sue-calendar :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

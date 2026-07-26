@@ -44,32 +44,32 @@ describe('cascader semantic DOM', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-select')
+    const rootElement = wrapper.find('.sue-select')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-cascader')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-select-prefix')
+    const prefixElement = wrapper.find('.sue-select-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
 
     // input
-    const inputElement = wrapper.find('.yc-select-input')
+    const inputElement = wrapper.find('.sue-select-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
 
     // content
-    const contentElement = wrapper.find('.yc-select-content')
+    const contentElement = wrapper.find('.sue-select-content')
     expect(contentElement.exists()).toBe(true)
     expect(contentElement.classes()).toContain('custom-content')
 
     // clear
-    const clearElement = wrapper.find('.yc-select-clear')
+    const clearElement = wrapper.find('.sue-select-clear')
     expect(clearElement.exists()).toBe(true)
     expect(clearElement.classes()).toContain('custom-clear')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-select-suffix')
+    const suffixElement = wrapper.find('.sue-select-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
   })
@@ -101,36 +101,36 @@ describe('cascader semantic DOM', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-select')
+    const root = wrapper.find('.sue-select')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('padding: 10px')
 
     // prefix
-    const prefix = wrapper.find('.yc-select-prefix')
+    const prefix = wrapper.find('.sue-select-prefix')
     expect(prefix.exists()).toBe(true)
     expect(prefix.classes()).toContain('custom-prefix')
     expect(prefix.attributes('style')).toContain('margin-right: 8px')
 
     // suffix
-    const suffix = wrapper.find('.yc-select-suffix')
+    const suffix = wrapper.find('.sue-select-suffix')
     expect(suffix.exists()).toBe(true)
     expect(suffix.classes()).toContain('custom-suffix')
     expect(suffix.attributes('style')).toContain('width: 20px')
 
     // input
-    const input = wrapper.find('.yc-select-input')
+    const input = wrapper.find('.sue-select-input')
     expect(input.exists()).toBe(true)
     expect(input.classes()).toContain('custom-input')
     expect(input.attributes('style')).toContain('line-height: 1.5')
 
     // content
-    const content = wrapper.find('.yc-select-content')
+    const content = wrapper.find('.sue-select-content')
     expect(content.exists()).toBe(true)
     expect(content.classes()).toContain('custom-content')
     expect(content.attributes('style')).toContain('min-height: 32px')
 
     // clear
-    const clear = wrapper.find('.yc-select-clear')
+    const clear = wrapper.find('.sue-select-clear')
     expect(clear.exists()).toBe(true)
     expect(clear.classes()).toContain('custom-clear')
     expect(clear.attributes('style')).toContain('font-size: 16px')
@@ -150,7 +150,7 @@ describe('cascader semantic DOM', () => {
       },
     })
 
-    const placeholder = wrapper.find('.yc-select-placeholder')
+    const placeholder = wrapper.find('.sue-select-placeholder')
     expect(placeholder.exists()).toBe(true)
     expect(placeholder.classes()).toContain('custom-placeholder')
     expect(placeholder.attributes('style')).toContain('color: rgb(153, 153, 153)')
@@ -181,21 +181,21 @@ describe('cascader semantic DOM', () => {
     await nextTick()
 
     // popup.root
-    const popup = document.querySelector('.yc-cascader-dropdown')
+    const popup = document.querySelector('.sue-cascader-dropdown')
     expect(popup).toBeTruthy()
     expect(popup?.classList.contains('custom-popup-root')).toBe(true)
     const popupStyle = (popup as HTMLElement)?.style
     expect(popupStyle?.maxHeight).toBe('200px')
 
     // popup.list
-    const list = document.querySelector('.yc-cascader-menu')
+    const list = document.querySelector('.sue-cascader-menu')
     expect(list).toBeTruthy()
     expect(list?.classList.contains('custom-popup-list')).toBe(true)
     const listStyle = (list as HTMLElement)?.style
     expect(listStyle?.padding).toBe('8px')
 
     // popup.listItem
-    const listItems = document.querySelectorAll('.yc-cascader-menu-item')
+    const listItems = document.querySelectorAll('.sue-cascader-menu-item')
     expect(listItems.length).toBeGreaterThan(0)
     listItems.forEach((item) => {
       expect(item.classList.contains('custom-popup-listItem')).toBe(true)
@@ -229,19 +229,19 @@ describe('cascader semantic DOM', () => {
     await nextTick()
 
     // item
-    const item = wrapper.find('.yc-select-selection-item')
+    const item = wrapper.find('.sue-select-selection-item')
     expect(item.exists()).toBe(true)
     expect(item.classes()).toContain('custom-item')
     expect(item.attributes('style')).toContain('background-color: rgb(240, 240, 240)')
 
     // itemContent
-    const itemContent = wrapper.find('.yc-select-selection-item-content')
+    const itemContent = wrapper.find('.sue-select-selection-item-content')
     expect(itemContent.exists()).toBe(true)
     expect(itemContent.classes()).toContain('custom-item-content')
     expect(itemContent.attributes('style')).toContain('font-weight: bold')
 
     // itemRemove
-    const itemRemove = wrapper.find('.yc-select-selection-item-remove')
+    const itemRemove = wrapper.find('.sue-select-selection-item-remove')
     expect(itemRemove.exists()).toBe(true)
     expect(itemRemove.classes()).toContain('custom-item-remove')
     expect(itemRemove.attributes('style')).toContain('color: red')

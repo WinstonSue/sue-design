@@ -30,7 +30,7 @@ const options = [
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', height: '200px' }">
-        <yc-mentions
+        <sue-mentions
           placement="bottom"
           :style="{ width: '100%' }"
           value="Hi, @"

@@ -121,7 +121,7 @@ onBeforeUnmount(() => {
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: var(--yc-color-bg-container);
+  background: var(--sue-color-bg-container);
 }
 
 .antdv-home-preview-banner-luminous-bubble {

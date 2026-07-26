@@ -18,9 +18,9 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-badge :count="5" :classes="classes">
-        <yc-avatar shape="square" size="large" />
-      </yc-badge>
+      <sue-badge :count="5" :classes="classes">
+        <sue-avatar shape="square" size="large" />
+      </sue-badge>
     </template>
   </SemanticPreview>
 </template>

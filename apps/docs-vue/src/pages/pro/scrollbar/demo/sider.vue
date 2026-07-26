@@ -47,30 +47,30 @@ const items = [
 
 <template>
   <div style="display: grid; grid-template-columns: 280px 1fr; gap: 16px;">
-    <yc-scrollbar
+    <sue-scrollbar
       visibility-y="always"
-      style="height: 360px; border: 1px solid var(--yc-color-border); border-radius: 14px; background: var(--yc-color-bg-container);"
+      style="height: 360px; border: 1px solid var(--sue-color-border); border-radius: 14px; background: var(--sue-color-bg-container);"
     >
       <div style="padding: 12px;">
         <div style="padding: 4px 4px 12px;">
-          <yc-editable-text type="secondary">
+          <sue-editable-text type="secondary">
             Pro navigation
-          </yc-editable-text>
+          </sue-editable-text>
         </div>
-        <yc-menu mode="inline" :items="items" :default-open-keys="['workspace', 'automation', 'system']" />
+        <sue-menu mode="inline" :items="items" :default-open-keys="['workspace', 'automation', 'system']" />
       </div>
-    </yc-scrollbar>
+    </sue-scrollbar>
 
-    <yc-card title="Panel Preview" style="height: 360px;">
-      <yc-flex vertical gap="middle">
-        <yc-alert
+    <sue-card title="Panel Preview" style="height: 360px;">
+      <sue-flex vertical gap="middle">
+        <sue-alert
           show-icon
           type="info"
           message="This demo keeps the site layout untouched."
           description="Scrollbar only handles the dense sider area inside the component itself."
         />
-        <yc-skeleton active :paragraph="{ rows: 4 }" />
-      </yc-flex>
-    </yc-card>
+        <sue-skeleton active :paragraph="{ rows: 4 }" />
+      </sue-flex>
+    </sue-card>
   </div>
 </template>

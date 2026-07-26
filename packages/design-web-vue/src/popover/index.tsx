@@ -210,7 +210,7 @@ const InternalPopover = defineComponent<
     }
   },
   {
-    name: 'YcPopover',
+    name: 'SuePopover',
     inheritAttrs: false,
   },
 )

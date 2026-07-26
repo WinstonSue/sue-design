@@ -18,13 +18,13 @@ const year = shallowRef()
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-range-picker v-model:value="date" />
-    <yc-range-picker v-model:value="date" show-time />
-    <yc-range-picker v-model:value="week" picker="week" />
-    <yc-range-picker v-model:value="month" picker="month" />
-    <yc-range-picker v-model:value="quarter" picker="quarter" />
-    <yc-range-picker
+  <sue-space vertical :size="12">
+    <sue-range-picker v-model:value="date" />
+    <sue-range-picker v-model:value="date" show-time />
+    <sue-range-picker v-model:value="week" picker="week" />
+    <sue-range-picker v-model:value="month" picker="month" />
+    <sue-range-picker v-model:value="quarter" picker="quarter" />
+    <sue-range-picker
       :id="{ start: 'startInput', end: 'endInput' }"
       v-model:value="year"
       picker="year"
@@ -35,6 +35,6 @@ const year = shallowRef()
         console.log('Blur:', info.range)
       }"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

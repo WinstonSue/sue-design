@@ -24,7 +24,7 @@ function cancel(e?: MouseEvent) {
 
 <template>
   <ContextHolder />
-  <yc-popconfirm
+  <sue-popconfirm
     title="Delete the task"
     description="Are you sure to delete this task?"
     ok-text="Yes"
@@ -32,8 +32,8 @@ function cancel(e?: MouseEvent) {
     @confirm="confirm"
     @cancel="cancel"
   >
-    <yc-button danger>
+    <sue-button danger>
       Delete
-    </yc-button>
-  </yc-popconfirm>
+    </sue-button>
+  </sue-popconfirm>
 </template>

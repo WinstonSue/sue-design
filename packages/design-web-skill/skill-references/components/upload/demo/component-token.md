@@ -42,7 +42,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Upload: {
@@ -51,18 +51,18 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       },
     }"
   >
-    <yc-upload
+    <sue-upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
       :default-file-list="defaultFileList"
       @change="handleChange"
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Upload
-      </yc-button>
-    </yc-upload>
-  </yc-config-provider>
+      </sue-button>
+    </sue-upload>
+  </sue-config-provider>
 </template>
 ```

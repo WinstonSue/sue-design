@@ -52,12 +52,12 @@ describe('directory Tree', () => {
       const onExpand = vi.fn()
       const wrapper = mountDirectoryTree({ onExpand })
 
-      await wrapper.find('.yc-tree-node-content-wrapper').trigger('click')
+      await wrapper.find('.sue-tree-node-content-wrapper').trigger('click')
       await waitFakeTimer(0, 1)
       expect(onExpand).toHaveBeenCalledWith(['0-0'], expect.anything())
       onExpand.mockReset()
 
-      await wrapper.find('.yc-tree-node-content-wrapper').trigger('click')
+      await wrapper.find('.sue-tree-node-content-wrapper').trigger('click')
       await waitFakeTimer(0, 1)
       expect(onExpand).toHaveBeenCalledWith([], expect.anything())
       wrapper.unmount()
@@ -67,12 +67,12 @@ describe('directory Tree', () => {
       const onExpand = vi.fn()
       const wrapper = mountDirectoryTree({ expandAction: 'doubleClick', onExpand })
 
-      await wrapper.find('.yc-tree-node-content-wrapper').trigger('dblclick')
+      await wrapper.find('.sue-tree-node-content-wrapper').trigger('dblclick')
       await waitFakeTimer(0, 1)
       expect(onExpand).toHaveBeenCalledWith(['0-0'], expect.anything())
       onExpand.mockReset()
 
-      await wrapper.find('.yc-tree-node-content-wrapper').trigger('dblclick')
+      await wrapper.find('.sue-tree-node-content-wrapper').trigger('dblclick')
       await waitFakeTimer(0, 1)
       expect(onExpand).toHaveBeenCalledWith([], expect.anything())
       wrapper.unmount()
@@ -100,7 +100,7 @@ describe('directory Tree', () => {
       it('click', async () => {
         const wrapper = mount(StateDirTree, { props: { expandAction: 'click' } })
 
-        await wrapper.find('.yc-tree-node-content-wrapper').trigger('click')
+        await wrapper.find('.sue-tree-node-content-wrapper').trigger('click')
         await waitFakeTimer(0, 1)
         expect(wrapper.html()).toMatchSnapshot()
         wrapper.unmount()
@@ -109,7 +109,7 @@ describe('directory Tree', () => {
       it('doubleClick', async () => {
         const wrapper = mount(StateDirTree, { props: { expandAction: 'doubleClick' } })
 
-        await wrapper.find('.yc-tree-node-content-wrapper').trigger('dblclick')
+        await wrapper.find('.sue-tree-node-content-wrapper').trigger('dblclick')
         await waitFakeTimer(0, 1)
         expect(wrapper.html()).toMatchSnapshot()
         wrapper.unmount()
@@ -140,19 +140,19 @@ describe('directory Tree', () => {
     })
     await waitFakeTimer(0, 1)
 
-    const nodes = wrapper.findAll('.yc-tree-node-content-wrapper')
+    const nodes = wrapper.findAll('.sue-tree-node-content-wrapper')
     expect(nodes).toHaveLength(4)
-    expect(wrapper.findAll('.yc-tree-node-selected')).toHaveLength(0)
+    expect(wrapper.findAll('.sue-tree-node-selected')).toHaveLength(0)
 
     await nodes[2]!.trigger('click')
     await waitFakeTimer(0, 1)
     await nodes[0]!.trigger('click', { shiftKey: true })
     await waitFakeTimer(0, 1)
 
-    expect(nodes[0]!.classes()).toContain('yc-tree-node-selected')
-    expect(nodes[1]!.classes()).toContain('yc-tree-node-selected')
-    expect(nodes[2]!.classes()).toContain('yc-tree-node-selected')
-    expect(nodes[3]!.classes()).not.toContain('yc-tree-node-selected')
+    expect(nodes[0]!.classes()).toContain('sue-tree-node-selected')
+    expect(nodes[1]!.classes()).toContain('sue-tree-node-selected')
+    expect(nodes[2]!.classes()).toContain('sue-tree-node-selected')
+    expect(nodes[3]!.classes()).not.toContain('sue-tree-node-selected')
     wrapper.unmount()
   })
 
@@ -245,7 +245,7 @@ describe('directory Tree', () => {
     })
     await waitFakeTimer(0, 1)
 
-    const nodes = wrapper.findAll('.yc-tree-node-content-wrapper')
+    const nodes = wrapper.findAll('.sue-tree-node-content-wrapper')
 
     await nodes[0]!.trigger('click')
     await waitFakeTimer(0, 1)
@@ -277,7 +277,7 @@ describe('directory Tree', () => {
   it('onDoubleClick', async () => {
     const onDoubleClick = vi.fn()
     const wrapper = mountDirectoryTree({ onDoubleClick })
-    await wrapper.find('.yc-tree-node-content-wrapper').trigger('dblclick')
+    await wrapper.find('.sue-tree-node-content-wrapper').trigger('dblclick')
     await waitFakeTimer(0, 1)
     expect(onDoubleClick).toHaveBeenCalled()
     wrapper.unmount()
@@ -287,7 +287,7 @@ describe('directory Tree', () => {
     const onExpand = vi.fn()
     const onSelect = vi.fn()
     const wrapper = mountDirectoryTree({ onExpand, onSelect })
-    await wrapper.find('.yc-tree-node-content-wrapper').trigger('click', { ctrlKey: true })
+    await wrapper.find('.sue-tree-node-content-wrapper').trigger('click', { ctrlKey: true })
     await waitFakeTimer(0, 1)
     expect(onExpand).not.toHaveBeenCalled()
     expect(onSelect).toHaveBeenCalledWith(
@@ -326,7 +326,7 @@ describe('directory Tree', () => {
     })
     await waitFakeTimer(0, 1)
 
-    const nodeList = wrapper.findAll('.yc-tree-node-content-wrapper')
+    const nodeList = wrapper.findAll('.sue-tree-node-content-wrapper')
     await nodeList[nodeList.length - 1]!.trigger('click')
     await waitFakeTimer(0, 1)
     expect(onExpand).not.toHaveBeenCalled()
@@ -380,9 +380,9 @@ describe('directory Tree', () => {
     })
     await waitFakeTimer(0, 1)
 
-    expect(wrapper.findAll('.yc-tree-node-content-wrapper-open')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-tree-node-content-wrapper-open')).toHaveLength(2)
 
-    await wrapper.findAll('.yc-tree-node-content-wrapper')[0]!.trigger('click')
+    await wrapper.findAll('.sue-tree-node-content-wrapper')[0]!.trigger('click')
     await waitFakeTimer(0, 1)
     expect(onSelect.mock.calls[0]![1].selectedNodes.length).toBe(1)
     wrapper.unmount()

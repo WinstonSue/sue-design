@@ -14,5 +14,5 @@ const defaultValue = [dayjs('12:08:23', 'HH:mm:ss'), dayjs('12:08:23', 'HH:mm:ss
 </script>
 
 <template>
-  <yc-time-range-picker :default-value="defaultValue" :format="format" />
+  <sue-time-range-picker :default-value="defaultValue" :format="format" />
 </template>

@@ -8,7 +8,7 @@ Load failed to display image placeholder.
 
 ```vue
 <template>
-  <yc-image
+  <sue-image
     alt="basic image"
     :width="200"
     :height="200"

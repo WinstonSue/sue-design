@@ -53,37 +53,37 @@ function customItemIcons({ errors }: { errors?: string[] }) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="custom-feedback-icons"
     :model="model"
     style="max-width: 600px"
     :feedback-icons="feedbackIcons"
   >
-    <yc-form-item
+    <sue-form-item
       name="test1"
       label="Test"
       :rules="[{ required: true, type: 'email' }, { min: 10 }]"
       help=""
       has-feedback
     >
-      <yc-input v-model:value="model.test1" />
-    </yc-form-item>
-    <yc-form-item
+      <sue-input v-model:value="model.test1" />
+    </sue-form-item>
+    <sue-form-item
       name="test2"
       label="Test"
       :rules="[{ required: true, type: 'email' }, { min: 10 }]"
       help=""
       :has-feedback="{ icons: customItemIcons }"
     >
-      <yc-input v-model:value="model.test2" />
-    </yc-form-item>
-    <yc-form-item
+      <sue-input v-model:value="model.test2" />
+    </sue-form-item>
+    <sue-form-item
       name="test3"
       label="Test"
       has-feedback
       validate-status="success"
     >
-      <yc-mentions
+      <sue-mentions
         v-model:value="model.test3"
         allow-clear
         :options="[
@@ -91,11 +91,11 @@ function customItemIcons({ errors }: { errors?: string[] }) {
           { value: 'mention2', label: 'mention2' },
         ]"
       />
-    </yc-form-item>
-    <yc-form-item>
-      <yc-button html-type="submit">
+    </sue-form-item>
+    <sue-form-item>
+      <sue-button html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

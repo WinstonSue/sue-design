@@ -18,14 +18,14 @@ function togglePrefix() {
 </script>
 
 <template>
-  <yc-button style="margin-bottom: 12px" type="primary" @click="togglePrefix">
+  <sue-button style="margin-bottom: 12px" type="primary" @click="togglePrefix">
     toggle prefixCls
-  </yc-button>
+  </sue-button>
   <br>
-  <yc-config-provider :prefix-cls="prefixCls" icon-prefix-cls="bamboo">
+  <sue-config-provider :prefix-cls="prefixCls" icon-prefix-cls="bamboo">
     <SmileOutlined />
-    <yc-select style="width: 120px" />
-    <yc-radio>test</yc-radio>
-    <yc-checkbox>test</yc-checkbox>
-  </yc-config-provider>
+    <sue-select style="width: 120px" />
+    <sue-radio>test</sue-radio>
+    <sue-checkbox>test</sue-checkbox>
+  </sue-config-provider>
 </template>

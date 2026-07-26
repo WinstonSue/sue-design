@@ -49,14 +49,14 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <yc-flex align="center" gap="middle">
-    <yc-switch
+  <sue-flex align="center" gap="middle">
+    <sue-switch
       v-model:checked="auto"
       checked-children="Auto"
       un-checked-children="Auto"
     />
-    <yc-spin :percent="mergedPercent" size="small" />
-    <yc-spin :percent="mergedPercent" />
-    <yc-spin :percent="mergedPercent" size="large" />
-  </yc-flex>
+    <sue-spin :percent="mergedPercent" size="small" />
+    <sue-spin :percent="mergedPercent" />
+    <sue-spin :percent="mergedPercent" size="large" />
+  </sue-flex>
 </template>

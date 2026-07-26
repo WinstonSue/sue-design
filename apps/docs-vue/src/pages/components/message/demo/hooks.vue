@@ -18,7 +18,7 @@ function info() {
 
 <template>
   <ContextHolder />
-  <yc-button type="primary" @click="info">
+  <sue-button type="primary" @click="info">
     Display normal message
-  </yc-button>
+  </sue-button>
 </template>

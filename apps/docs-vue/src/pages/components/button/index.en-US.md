@@ -152,9 +152,9 @@ Type is essentially syntactic sugar for colors and variants. It internally provi
 
 ```vue
 <template>
-  <yc-button type="primary">
+  <sue-button type="primary">
     click
-  </yc-button>
+  </sue-button>
 </template>
 ```
 
@@ -162,9 +162,9 @@ Equivalent
 
 ```vue
 <template>
-  <yc-button color="primary" variant="solid">
+  <sue-button color="primary" variant="solid">
     click
-  </yc-button>
+  </sue-button>
 </template>
 ```
 
@@ -174,8 +174,8 @@ If you don't need this feature, you can set `disabled` of `wave` in [ConfigProvi
 
 ```vue
 <template>
-  <yc-config-provider :wave="{ disabled: true }">
-    <yc-button>click</yc-button>
-  </yc-config-provider>
+  <sue-config-provider :wave="{ disabled: true }">
+    <sue-button>click</sue-button>
+  </sue-config-provider>
 </template>
 ```

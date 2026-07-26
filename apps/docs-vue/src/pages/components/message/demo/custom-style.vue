@@ -25,7 +25,7 @@ function success() {
 
 <template>
   <ContextHolder />
-  <yc-button @click="success">
+  <sue-button @click="success">
     Customized style
-  </yc-button>
+  </sue-button>
 </template>

@@ -21,7 +21,7 @@ const SplitterDemo = defineComponent<{ items?: PanelProps[] } & SplitterProps>((
 })
 
 async function resizeSplitter(wrapper: ReturnType<typeof mount>) {
-  const splitter = wrapper.element.querySelector('.yc-splitter') as HTMLElement
+  const splitter = wrapper.element.querySelector('.sue-splitter') as HTMLElement
   _rs?.([{ target: splitter } as any])
   triggerResize(splitter)
   await nextTick()
@@ -53,13 +53,13 @@ describe('splitter.Semantic', () => {
       }),
     })
 
-    expect(wrapper.find('.yc-splitter').classes()).toContain('custom-root-horizontal')
+    expect(wrapper.find('.sue-splitter').classes()).toContain('custom-root-horizontal')
 
-    wrapper.findAll('.yc-splitter-panel').forEach((panel) => {
+    wrapper.findAll('.sue-splitter-panel').forEach((panel) => {
       expect(panel.classes()).toContain('custom-panel')
     })
 
-    expect(wrapper.find('.yc-splitter-bar-dragger').classes()).toContain('custom-dragger')
+    expect(wrapper.find('.sue-splitter-bar-dragger').classes()).toContain('custom-dragger')
   })
 
   it('should support styles as function', async () => {
@@ -88,15 +88,15 @@ describe('splitter.Semantic', () => {
       }),
     })
 
-    expect(wrapper.find('.yc-splitter').element).toHaveStyle({
+    expect(wrapper.find('.sue-splitter').element).toHaveStyle({
       backgroundColor: 'rgba(0, 0, 255, 0.5)',
     })
 
-    wrapper.findAll('.yc-splitter-panel').forEach((panel) => {
+    wrapper.findAll('.sue-splitter-panel').forEach((panel) => {
       expect(panel.element).toHaveStyle({ padding: '10px' })
     })
 
-    expect(wrapper.find('.yc-splitter-bar-dragger').element).toHaveStyle({ width: '8px' })
+    expect(wrapper.find('.sue-splitter-bar-dragger').element).toHaveStyle({ width: '8px' })
   })
 
   it('should support both function and object classes/styles', async () => {
@@ -123,11 +123,11 @@ describe('splitter.Semantic', () => {
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const splitter = wrapper.find('.yc-splitter')
+    const splitter = wrapper.find('.sue-splitter')
     expect(splitter.classes()).toContain('fn-root')
     expect(splitter.attributes('style')).toContain('color: rgb(255, 0, 0)')
 
-    wrapper.findAll('.yc-splitter-panel').forEach((panel) => {
+    wrapper.findAll('.sue-splitter-panel').forEach((panel) => {
       expect(panel.classes()).toContain('fn-panel')
       expect(panel.attributes('style')).toContain('margin: 5px')
     })
@@ -151,6 +151,6 @@ describe('splitter.Semantic', () => {
     await resizeSplitter(wrapper)
 
     expect(classesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-splitter-bar-dragger').classes()).toContain('custom-dragger-default')
+    expect(wrapper.find('.sue-splitter-bar-dragger').classes()).toContain('custom-dragger-default')
   })
 })

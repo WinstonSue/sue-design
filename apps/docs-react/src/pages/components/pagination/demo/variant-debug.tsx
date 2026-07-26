@@ -1,5 +1,6 @@
 import React from 'react';
-import { ConfigProvider, Flex, Pagination, Typography } from '@sue/design-web-react';
+import { ConfigProvider, Flex, Pagination } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const variants = ['outlined', 'filled', 'borderless', 'underlined'] as const;
 

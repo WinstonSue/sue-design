@@ -55,7 +55,7 @@ const expandIcon: CollapseProps['expandIcon'] = (panelProps) => {
 </script>
 
 <template>
-  <yc-collapse
+  <sue-collapse
     :items="items"
     :bordered="false"
     :default-active-key="['1']"

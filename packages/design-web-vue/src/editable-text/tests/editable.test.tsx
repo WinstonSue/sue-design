@@ -63,7 +63,7 @@ describe('editable-text.Editable', () => {
       },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
     const textarea = wrapper.find('textarea')
     expect(textarea.exists()).toBe(true)
     expect((textarea.element as HTMLTextAreaElement).value).toEqual(fullStr + suffix)
@@ -82,7 +82,7 @@ describe('editable-text.Editable', () => {
       },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
     const textarea = wrapper.find('textarea')
     expect(textarea.exists()).toBe(true)
     expect((textarea.element as HTMLTextAreaElement).value).toEqual(fullStr)
@@ -96,12 +96,12 @@ describe('editable-text.Editable', () => {
       slots: { default: () => 'Bamboo' },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
 
-    const editContent = wrapper.find('.yc-editable-text-edit-content')
-    expect(editContent.classes()).toContain('yc-editable-text-edit-content-borderless')
-    expect(editContent.classes()).not.toContain('yc-editable-text-edit-content-bordered')
-    expect(wrapper.find('.yc-editable-text-edit-content-confirm').exists()).toBe(false)
+    const editContent = wrapper.find('.sue-editable-text-edit-content')
+    expect(editContent.classes()).toContain('sue-editable-text-edit-content-borderless')
+    expect(editContent.classes()).not.toContain('sue-editable-text-edit-content-bordered')
+    expect(wrapper.find('.sue-editable-text-edit-content-confirm').exists()).toBe(false)
   })
 
   it('should support editable bordered state', async () => {
@@ -112,11 +112,11 @@ describe('editable-text.Editable', () => {
       slots: { default: () => 'Bamboo' },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
 
-    const editContent = wrapper.find('.yc-editable-text-edit-content')
-    expect(editContent.classes()).toContain('yc-editable-text-edit-content-bordered')
-    expect(editContent.classes()).not.toContain('yc-editable-text-edit-content-borderless')
+    const editContent = wrapper.find('.sue-editable-text-edit-content')
+    expect(editContent.classes()).toContain('sue-editable-text-edit-content-bordered')
+    expect(editContent.classes()).not.toContain('sue-editable-text-edit-content-borderless')
   })
 
   it('should support explicit editable borderless state', async () => {
@@ -127,11 +127,11 @@ describe('editable-text.Editable', () => {
       slots: { default: () => 'Bamboo' },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
 
-    const editContent = wrapper.find('.yc-editable-text-edit-content')
-    expect(editContent.classes()).toContain('yc-editable-text-edit-content-borderless')
-    expect(editContent.classes()).not.toContain('yc-editable-text-edit-content-bordered')
+    const editContent = wrapper.find('.sue-editable-text-edit-content')
+    expect(editContent.classes()).toContain('sue-editable-text-edit-content-borderless')
+    expect(editContent.classes()).not.toContain('sue-editable-text-edit-content-bordered')
   })
 
   it('dynamic set editable', async () => {
@@ -143,12 +143,12 @@ describe('editable-text.Editable', () => {
         default: () => 'test',
       },
     })
-    expect(wrapper.find('.yc-editable-text-edit').exists()).toBe(false)
+    expect(wrapper.find('.sue-editable-text-edit').exists()).toBe(false)
 
     await wrapper.setProps({
       editable: true,
     })
-    expect(wrapper.find('.yc-editable-text-edit').exists()).toBe(true)
+    expect(wrapper.find('.sue-editable-text-edit').exists()).toBe(true)
   })
 
   it('tabIndex of edit button', async () => {
@@ -160,12 +160,12 @@ describe('editable-text.Editable', () => {
         default: () => 'test',
       },
     })
-    expect(wrapper.find('.yc-editable-text-edit').exists()).toBe(false)
+    expect(wrapper.find('.sue-editable-text-edit').exists()).toBe(false)
 
     await wrapper.setProps({
       editable: { tabIndex: -1 },
     })
-    expect(wrapper.find('.yc-editable-text-edit').attributes('tabindex')).toBe('-1')
+    expect(wrapper.find('.sue-editable-text-edit').attributes('tabindex')).toBe('-1')
   })
 
   it('should trigger onStart', async () => {
@@ -177,7 +177,7 @@ describe('editable-text.Editable', () => {
       slots: { default: () => 'Bamboo' },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
     expect(onStart).toHaveBeenCalled()
     expect(wrapper.find('textarea').exists()).toBe(true)
   })
@@ -191,7 +191,7 @@ describe('editable-text.Editable', () => {
       slots: { default: () => 'Bamboo' },
     })
 
-    await wrapper.find('.yc-editable-text-edit').trigger('click')
+    await wrapper.find('.sue-editable-text-edit').trigger('click')
     const textarea = wrapper.find('textarea')
     await textarea.setValue('Bamboo2')
 

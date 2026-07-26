@@ -20,19 +20,19 @@ function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string 
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker :suffix-icon="smileIcon" @change="handleChange" />
-    <yc-date-picker :suffix-icon="smileIcon" picker="month" @change="handleChange" />
-    <yc-range-picker :suffix-icon="smileIcon" @change="handleChange" />
-    <yc-date-picker :suffix-icon="smileIcon" picker="week" @change="handleChange" />
-    <yc-date-picker suffix-icon="ab" @change="handleChange" />
-    <yc-date-picker suffix-icon="ab" picker="month" @change="handleChange" />
-    <yc-range-picker suffix-icon="ab" @change="handleChange" />
-    <yc-date-picker suffix-icon="ab" picker="week" @change="handleChange" />
-    <yc-date-picker :prefix="smileIcon" picker="week" @change="handleChange" />
-    <yc-date-picker prefix="Event Period" picker="week" @change="handleChange" />
-    <yc-range-picker :prefix="smileIcon" picker="week" @change="handleChange" />
-    <yc-range-picker prefix="Event Period" picker="week" @change="handleChange" />
-  </yc-space>
+  <sue-space vertical :size="12">
+    <sue-date-picker :suffix-icon="smileIcon" @change="handleChange" />
+    <sue-date-picker :suffix-icon="smileIcon" picker="month" @change="handleChange" />
+    <sue-range-picker :suffix-icon="smileIcon" @change="handleChange" />
+    <sue-date-picker :suffix-icon="smileIcon" picker="week" @change="handleChange" />
+    <sue-date-picker suffix-icon="ab" @change="handleChange" />
+    <sue-date-picker suffix-icon="ab" picker="month" @change="handleChange" />
+    <sue-range-picker suffix-icon="ab" @change="handleChange" />
+    <sue-date-picker suffix-icon="ab" picker="week" @change="handleChange" />
+    <sue-date-picker :prefix="smileIcon" picker="week" @change="handleChange" />
+    <sue-date-picker prefix="Event Period" picker="week" @change="handleChange" />
+    <sue-range-picker :prefix="smileIcon" picker="week" @change="handleChange" />
+    <sue-range-picker prefix="Event Period" picker="week" @change="handleChange" />
+  </sue-space>
 </template>
 ```

@@ -8,7 +8,7 @@ Setting the `tooltip` property shows the FloatButton with a tooltip.
 
 ```vue
 <template>
-  <yc-float-button
+  <sue-float-button
     style="inset-block-end: 108px;"
     :tooltip="{
       title: 'Since 5.25.0+',
@@ -16,10 +16,10 @@ Setting the `tooltip` property shows the FloatButton with a tooltip.
       placement: 'top',
     }"
   />
-  <yc-float-button>
+  <sue-float-button>
     <template #tooltip>
       <div>Documents</div>
     </template>
-  </yc-float-button>
+  </sue-float-button>
 </template>
 ```

@@ -63,12 +63,27 @@ async function syncComponent(name: string) {
     for (const file of demos) {
       if (!/\.(tsx|ts|jsx|js)$/.test(file))
         continue
-      if (file.startsWith('_'))
+      // Skip private demos except Semantic DOM (_semantic*)
+      if (file.startsWith('_') && !file.startsWith('_semantic'))
         continue
       await copyFile(
         path.join(demoSrc, file),
         path.join(destDir, 'demo', file),
-        transformDemo,
+        (raw) => {
+          let out = transformDemo(raw)
+          if (file.startsWith('_semantic')) {
+            out = out
+              .replace(
+                /from ['"][^'"]*SemanticPreview['"]/g,
+                'from \'@/components/SemanticPreview\'',
+              )
+              .replace(
+                /from ['"][^'"]*useLocale['"]/g,
+                'from \'@/hooks/useLocale\'',
+              )
+          }
+          return out
+        },
       )
     }
   }

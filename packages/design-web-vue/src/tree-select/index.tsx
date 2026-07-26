@@ -560,7 +560,7 @@ const InternalTreeSelect = defineComponent<
     }
   },
   {
-    name: 'YcTreeSelect',
+    name: 'SueTreeSelect',
     inheritAttrs: false,
   },
 )
@@ -582,7 +582,7 @@ TreeSelect.SHOW_CHILD = SHOW_CHILD
 
 TreeSelect.install = (app: App) => {
   app.component(TreeSelect.name, TreeSelect)
-  app.component('YcTreeSelectOption', TreeSelectNode)
+  app.component('SueTreeSelectOption', TreeSelectNode)
   return app
 }
 

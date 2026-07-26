@@ -10,12 +10,12 @@ Set size of numeral Badge.
 </script>
 
 <template>
-  <yc-space size="medium">
-    <yc-badge size="medium" :count="5">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge size="small" :count="5">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-  </yc-space>
+  <sue-space size="medium">
+    <sue-badge size="medium" :count="5">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge size="small" :count="5">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+  </sue-space>
 </template>

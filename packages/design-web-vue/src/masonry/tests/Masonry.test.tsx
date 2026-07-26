@@ -51,7 +51,7 @@ function createMediaQueryList(query: string, matches: boolean): MediaQueryList {
 }
 
 async function resizeMasonry() {
-  const el = document.body.querySelector('.yc-masonry')
+  const el = document.body.querySelector('.sue-masonry')
   if (el) {
     await triggerResize(el)
   }
@@ -95,13 +95,13 @@ describe('masonry', () => {
   it('should render correctly with default props', async () => {
     const wrapper = renderMasonry()
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').exists()).toBe(true)
+    expect(wrapper.find('.sue-masonry').exists()).toBe(true)
   })
 
   it('should render items', async () => {
     const wrapper = renderMasonry()
     await resizeMasonry()
-    const items = wrapper.findAll('.yc-masonry-item')
+    const items = wrapper.findAll('.sue-masonry-item')
     expect(items.length).toBe(5)
   })
 
@@ -131,13 +131,13 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(4)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(4)
   })
 
   it('should support columns as number', async () => {
     const wrapper = renderMasonry({ columns: 2 })
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(5)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(5)
   })
 
   it('should support responsive columns object', async () => {
@@ -169,7 +169,7 @@ describe('masonry', () => {
     ))
     await resizeMasonry()
     // sm matches → columnCount = 2, width calc uses / 2
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.attributes('style')).toContain('/ 2)')
   })
 
@@ -193,7 +193,7 @@ describe('masonry', () => {
     ))
     await resizeMasonry()
     // no breakpoint matches → columns.xs = 4
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.attributes('style')).toContain('/ 4)')
   })
 
@@ -217,15 +217,15 @@ describe('masonry', () => {
     ))
     await resizeMasonry()
     // no breakpoint matches, no xs → fallback to 1
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.attributes('style')).toContain('/ 1)')
   })
 
   it('should handle empty items', async () => {
     const wrapper = mount(() => <Masonry />)
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(0)
+    expect(wrapper.find('.sue-masonry').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(0)
   })
 
   it('should support gutter as number', async () => {
@@ -246,7 +246,7 @@ describe('masonry', () => {
     ))
     await resizeMasonry()
     // gutter=16: horizontalGutter=16, verticalGutter fallback to 16
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.attributes('style')).toContain('16px')
   })
 
@@ -267,7 +267,7 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     // horizontalGutter=8 appears in width calc
     expect(item.attributes('style')).toContain('8px')
   })
@@ -275,13 +275,13 @@ describe('masonry', () => {
   it('should support fresh prop for item resize observer', async () => {
     const wrapper = renderMasonry({ fresh: true })
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').exists()).toBe(true)
+    expect(wrapper.find('.sue-masonry').exists()).toBe(true)
   })
 
   it('should not attach item resize observer when fresh is falsy', async () => {
     const wrapper = renderMasonry({ fresh: false })
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').exists()).toBe(true)
+    expect(wrapper.find('.sue-masonry').exists()).toBe(true)
   })
 
   // ==================== Slots ====================
@@ -378,7 +378,7 @@ describe('masonry', () => {
       <Masonry style={{ color: 'red' }} />
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-masonry').attributes('style')).toContain('color: red')
   })
 
   it('should pass class to root element', async () => {
@@ -386,7 +386,7 @@ describe('masonry', () => {
       <Masonry class="custom-class" />
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').classes()).toContain('custom-class')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('custom-class')
   })
 
   it('should pass data attributes to root element', async () => {
@@ -404,7 +404,7 @@ describe('masonry', () => {
       <Masonry rootClass="custom-root" />
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').classes()).toContain('custom-root')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('custom-root')
   })
 
   // ==================== Semantic classes/styles ====================
@@ -427,9 +427,9 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').classes()).toContain('c-root')
-    expect(wrapper.find('.yc-masonry-item').classes()).toContain('c-item')
-    expect(wrapper.find('.yc-masonry-item').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-masonry-item').classes()).toContain('c-item')
+    expect(wrapper.find('.sue-masonry-item').attributes('style')).toContain('color: rgb(255, 0, 0)')
   })
 
   // ==================== Item class and style ====================
@@ -452,7 +452,7 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.classes()).toContain('item-custom')
   })
 
@@ -472,7 +472,7 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry-item').exists()).toBe(true)
+    expect(wrapper.find('.sue-masonry-item').exists()).toBe(true)
   })
 
   // ==================== RTL ====================
@@ -484,7 +484,7 @@ describe('masonry', () => {
       </ConfigProvider>
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-masonry-rtl').exists()).toBe(true)
   })
 
   it('should not add rtl class when direction is ltr', async () => {
@@ -494,7 +494,7 @@ describe('masonry', () => {
       </ConfigProvider>
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry-rtl').exists()).toBe(false)
+    expect(wrapper.find('.sue-masonry-rtl').exists()).toBe(false)
   })
 
   // ==================== ConfigProvider Integration ====================
@@ -517,7 +517,7 @@ describe('masonry', () => {
       </ConfigProvider>
     ))
     await resizeMasonry()
-    const root = wrapper.find('.yc-masonry')
+    const root = wrapper.find('.sue-masonry')
     expect(root.classes()).toContain('cp-cls')
     expect(root.attributes('style')).toContain('border: 1px solid red')
   })
@@ -545,9 +545,9 @@ describe('masonry', () => {
       </ConfigProvider>
     ))
     await resizeMasonry()
-    expect(wrapper.find('.yc-masonry').classes()).toContain('cp-root')
-    expect(wrapper.find('.yc-masonry-item').classes()).toContain('cp-item')
-    expect(wrapper.find('.yc-masonry-item').attributes('style')).toContain('color: rgb(0, 128, 0)')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('cp-root')
+    expect(wrapper.find('.sue-masonry-item').classes()).toContain('cp-item')
+    expect(wrapper.find('.sue-masonry-item').attributes('style')).toContain('color: rgb(0, 128, 0)')
   })
 
   // ==================== Dynamic Props ====================
@@ -568,12 +568,12 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(2)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(2)
 
     items.value = createItems([100, 200, 300])
     await nextTick()
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(3)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(3)
   })
 
   it('should update when columns change', async () => {
@@ -593,12 +593,12 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(3)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(3)
 
     columns.value = 2
     await nextTick()
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(3)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(3)
   })
 
   // ==================== MasonryItem ====================
@@ -606,10 +606,10 @@ describe('masonry', () => {
   it('should render item with correct prefix class', async () => {
     const wrapper = renderMasonry()
     await resizeMasonry()
-    const items = wrapper.findAll('.yc-masonry-item')
+    const items = wrapper.findAll('.sue-masonry-item')
     expect(items.length).toBeGreaterThan(0)
     items.forEach((item) => {
-      expect(item.classes()).toContain('yc-masonry-item')
+      expect(item.classes()).toContain('sue-masonry-item')
     })
   })
 
@@ -635,7 +635,7 @@ describe('masonry', () => {
       </div>
     ))
     await resizeMasonry()
-    expect(wrapper.findAll('.yc-masonry-item').length).toBe(3)
+    expect(wrapper.findAll('.sue-masonry-item').length).toBe(3)
   })
 
   // ==================== Expose ====================
@@ -669,7 +669,7 @@ describe('masonry', () => {
     await resizeMasonry()
     // 2 columns, items [100, 200]: col0=100, col1=200
     // totalHeight = max(100, 200) - 0 = 200
-    const masonryStyle = wrapper.find('.yc-masonry').attributes('style')
+    const masonryStyle = wrapper.find('.sue-masonry').attributes('style')
     expect(masonryStyle).toContain('height: 200px')
   })
 

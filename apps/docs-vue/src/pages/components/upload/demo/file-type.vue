@@ -114,7 +114,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     v-model:file-list="fileList"
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
     list-type="picture-card"
@@ -130,8 +130,8 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
         </div>
       </button>
     </template>
-  </yc-upload>
-  <yc-image
+  </sue-upload>
+  <sue-image
     v-if="previewImage"
     :styles="{ root: { display: 'none' } }"
     :preview="{

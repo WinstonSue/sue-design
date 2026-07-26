@@ -15,22 +15,22 @@ const value = ref()
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-input v-model:value="value" size="large" placeholder="large size">
+  <sue-flex vertical gap="middle">
+    <sue-input v-model:value="value" size="large" placeholder="large size">
       <template #prefix>
         <UserOutlined />
       </template>
-    </yc-input>
-    <yc-input v-model:value="value" placeholder="medium size">
+    </sue-input>
+    <sue-input v-model:value="value" placeholder="medium size">
       <template #prefix>
         <UserOutlined />
       </template>
-    </yc-input>
-    <yc-input v-model:value="value" size="small" placeholder="small size">
+    </sue-input>
+    <sue-input v-model:value="value" size="small" placeholder="small size">
       <template #prefix>
         <UserOutlined />
       </template>
-    </yc-input>
-  </yc-flex>
+    </sue-input>
+  </sue-flex>
 </template>
 ```

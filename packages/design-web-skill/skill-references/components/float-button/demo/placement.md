@@ -46,9 +46,9 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
 </script>
 
 <template>
-  <yc-flex justify="space-evenly" align="center" :style="wrapperStyle">
+  <sue-flex justify="space-evenly" align="center" :style="wrapperStyle">
     <div :style="boxStyle">
-      <yc-float-button-group
+      <sue-float-button-group
         v-for="(placement, i) in placements"
         :key="placement"
         trigger="click"
@@ -62,14 +62,14 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
         <template #icon>
           <component :is="icons[i]" />
         </template>
-        <yc-float-button />
-        <yc-float-button>
+        <sue-float-button />
+        <sue-float-button>
           <template #icon>
             <CommentOutlined />
           </template>
-        </yc-float-button>
-      </yc-float-button-group>
+        </sue-float-button>
+      </sue-float-button-group>
     </div>
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

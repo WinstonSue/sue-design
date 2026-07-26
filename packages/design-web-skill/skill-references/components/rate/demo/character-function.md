@@ -23,9 +23,9 @@ const value2 = ref(3)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-rate v-model:value="value" :character="({ index = 0 }) => index + 1" />
-    <yc-rate v-model:value="value2" :character="({ index = 0 }) => customIcons[index + 1]" />
-  </yc-flex>
+  <sue-flex gap="middle" vertical>
+    <sue-rate v-model:value="value" :character="({ index = 0 }) => index + 1" />
+    <sue-rate v-model:value="value2" :character="({ index = 0 }) => customIcons[index + 1]" />
+  </sue-flex>
 </template>
 ```

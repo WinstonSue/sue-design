@@ -14,6 +14,6 @@ const value = ref('Weekly')
 </script>
 
 <template>
-  <yc-segmented v-model:value="value" :options="['Daily', 'Weekly', 'Monthly', 'Quarterly', 'Yearly']" name="group" />
+  <sue-segmented v-model:value="value" :options="['Daily', 'Weekly', 'Monthly', 'Quarterly', 'Yearly']" name="group" />
 </template>
 ```

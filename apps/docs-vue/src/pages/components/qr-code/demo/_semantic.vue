@@ -18,7 +18,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-qrcode value="https://ant.design" status="loading" :classes="classes" />
+      <sue-qrcode value="https://ant.design" status="loading" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

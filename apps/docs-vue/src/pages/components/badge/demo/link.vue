@@ -11,8 +11,8 @@ The badge can be wrapped with `a` tag to make it linkable.
 
 <template>
   <a href="#">
-    <yc-badge :count="5">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
+    <sue-badge :count="5">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
   </a>
 </template>

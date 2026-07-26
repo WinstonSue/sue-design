@@ -14,8 +14,8 @@ const open = ref(true)
 </script>
 
 <template>
-  <yc-switch v-model:checked="open" style="margin: 16px;" />
-  <yc-float-button-group
+  <sue-switch v-model:checked="open" style="margin: 16px;" />
+  <sue-float-button-group
     :open="open"
     trigger="click"
     style="inset-inline-end: 24px;"
@@ -23,15 +23,15 @@ const open = ref(true)
     <template #icon>
       <CustomerServiceOutlined />
     </template>
-    <yc-float-button />
-    <yc-float-button />
-    <yc-float-button>
+    <sue-float-button />
+    <sue-float-button />
+    <sue-float-button>
       <template #icon>
         <CommentOutlined />
       </template>
-    </yc-float-button>
-  </yc-float-button-group>
-  <yc-float-button-group
+    </sue-float-button>
+  </sue-float-button-group>
+  <sue-float-button-group
     :open="open"
     shape="square"
     trigger="click"
@@ -40,12 +40,12 @@ const open = ref(true)
     <template #icon>
       <CustomerServiceOutlined />
     </template>
-    <yc-float-button />
-    <yc-float-button />
-    <yc-float-button>
+    <sue-float-button />
+    <sue-float-button />
+    <sue-float-button>
       <template #icon>
         <CommentOutlined />
       </template>
-    </yc-float-button>
-  </yc-float-button-group>
+    </sue-float-button>
+  </sue-float-button-group>
 </template>

@@ -288,7 +288,7 @@ const Watermark = defineComponent<WatermarkProps>(
     }
   },
   {
-    name: 'YcWatermark',
+    name: 'SueWatermark',
     inheritAttrs: false,
   },
 )

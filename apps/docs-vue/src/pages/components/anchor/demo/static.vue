@@ -7,7 +7,7 @@ Do not change state when page is scrolling.
 </docs>
 
 <template>
-  <yc-anchor
+  <sue-anchor
     :affix="false"
     :items="[
       {

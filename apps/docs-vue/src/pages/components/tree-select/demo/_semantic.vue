@@ -74,10 +74,10 @@ const treeData = [
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', height: '200px' }">
         <div :style="{ display: 'flex', justifyContent: 'center', marginBottom: '12px' }">
-          <yc-segmented v-model:value="mode" :options="['single', 'multiple']" @change="handleResetValue" />
+          <sue-segmented v-model:value="mode" :options="['single', 'multiple']" @change="handleResetValue" />
         </div>
 
-        <yc-tree-select
+        <sue-tree-select
           v-model:value="treeValue"
           prefix="prefix"
           :style="{ width: '300px' }"

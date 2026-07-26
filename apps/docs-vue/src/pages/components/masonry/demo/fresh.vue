@@ -62,7 +62,7 @@ const heights = [150, 50, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 60, 50, 8
 </script>
 
 <template>
-  <yc-masonry
+  <sue-masonry
     fresh
     :columns="4"
     :gutter="16"
@@ -71,5 +71,5 @@ const heights = [150, 50, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 60, 50, 8
     <template #itemRender="{ data, index }">
       <RandomHeightCard :index="index" :default-height="data" />
     </template>
-  </yc-masonry>
+  </sue-masonry>
 </template>

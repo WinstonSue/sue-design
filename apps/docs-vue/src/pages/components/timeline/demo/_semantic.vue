@@ -32,7 +32,7 @@ const items = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-timeline :items="items" :classes="classes" />
+      <sue-timeline :items="items" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

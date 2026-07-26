@@ -11,8 +11,8 @@ const sponsorLocale = computed(() => appStore.locale === 'zh-CN' ? 'cn' : 'en')
 </script>
 
 <template>
-  <div v-if="headerSponsors.length" class="yc-doc-sponsors-nav" aria-label="Sponsors">
-    <yc-popover
+  <div v-if="headerSponsors.length" class="sue-doc-sponsors-nav" aria-label="Sponsors">
+    <sue-popover
       v-for="sponsor in headerSponsors"
       :key="sponsor.name"
       placement="bottomRight"
@@ -27,59 +27,59 @@ const sponsorLocale = computed(() => appStore.locale === 'zh-CN' ? 'cn' : 'en')
         :href="getSponsorUrl(sponsor, sponsorLocale)"
         target="_blank"
         rel="noreferrer"
-        class="yc-doc-sponsors-nav-link"
+        class="sue-doc-sponsors-nav-link"
       >
         <img
           :src="sponsor.logo"
           :alt="sponsor.name"
-          class="yc-doc-sponsors-nav-avatar"
+          class="sue-doc-sponsors-nav-avatar"
           draggable="false"
         >
       </a>
-    </yc-popover>
+    </sue-popover>
   </div>
 </template>
 
 <style scoped>
-.yc-doc-sponsors-nav {
+.sue-doc-sponsors-nav {
   display: flex;
   align-items: center;
   margin-inline: 8px 12px;
 }
 
-.yc-doc-sponsors-nav-link {
+.sue-doc-sponsors-nav-link {
   position: relative;
   z-index: 0;
   display: block;
   margin-inline-start: -6px;
-  border: 2px solid var(--yc-color-bg-layout);
+  border: 2px solid var(--sue-color-bg-layout);
   border-radius: 50%;
 }
 
-.yc-doc-sponsors-nav-link:first-child {
+.sue-doc-sponsors-nav-link:first-child {
   margin-inline-start: 0;
 }
 
-.yc-doc-sponsors-nav-link:hover,
-.yc-doc-sponsors-nav-link:focus-within {
+.sue-doc-sponsors-nav-link:hover,
+.sue-doc-sponsors-nav-link:focus-within {
   z-index: 1;
 }
 
-.yc-doc-sponsors-nav-avatar {
+.sue-doc-sponsors-nav-avatar {
   display: block;
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--yc-color-bg-container);
+  background: var(--sue-color-bg-container);
   object-fit: contain;
   opacity: 0.5;
   transition:
-    transform var(--yc-motion-duration-fast),
-    opacity var(--yc-motion-duration-slow);
+    transform var(--sue-motion-duration-fast),
+    opacity var(--sue-motion-duration-slow);
 }
 
-.yc-doc-sponsors-nav-link:hover .yc-doc-sponsors-nav-avatar,
-.yc-doc-sponsors-nav-link:focus-within .yc-doc-sponsors-nav-avatar {
+.sue-doc-sponsors-nav-link:hover .sue-doc-sponsors-nav-avatar,
+.sue-doc-sponsors-nav-link:focus-within .sue-doc-sponsors-nav-avatar {
   opacity: 1;
   transform: translateY(-2px);
 }

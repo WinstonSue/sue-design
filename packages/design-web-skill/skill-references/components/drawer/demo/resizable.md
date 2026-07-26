@@ -31,18 +31,18 @@ function onResize(newSize: number | string) {
 </script>
 
 <template>
-  <yc-space style="margin-bottom: 16px">
-    <yc-radio-group
+  <sue-space style="margin-bottom: 16px">
+    <sue-radio-group
       v-model:value="placement"
       :options="['top', 'right', 'bottom', 'left'].map((pos) => ({ label: pos, value: pos }))"
       @change="onChange"
     />
-    <yc-button type="primary" @click="() => open = true">
+    <sue-button type="primary" @click="() => open = true">
       Open Drawer
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
   <div>Current size: {{ size }}px</div>
-  <yc-drawer
+  <sue-drawer
     v-model:open="open"
     title="Resizable Drawer"
     :placement="placement"
@@ -54,6 +54,6 @@ function onResize(newSize: number | string) {
   >
     <p>Drag the edge to resize the drawer</p>
     <p>Current size: {{ size }}px</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>
 ```

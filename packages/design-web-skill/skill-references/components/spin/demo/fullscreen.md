@@ -32,10 +32,10 @@ function showLoader() {
 
 <template>
   <div>
-    <yc-button @click="showLoader">
+    <sue-button @click="showLoader">
       Show fullscreen
-    </yc-button>
-    <yc-spin :spinning="spinning" :percent="percent" fullscreen />
+    </sue-button>
+    <sue-spin :spinning="spinning" :percent="percent" fullscreen />
   </div>
 </template>
 ```

@@ -14,41 +14,41 @@ const loading = ref(true)
 </script>
 
 <template>
-  <yc-flex gap="middle" align="start" vertical>
-    <yc-switch :checked="!loading" @change="(checked: boolean) => loading = !checked" />
-    <yc-card :loading="loading" style="min-width: 300px">
+  <sue-flex gap="middle" align="start" vertical>
+    <sue-switch :checked="!loading" @change="(checked: boolean) => loading = !checked" />
+    <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
         <EditOutlined key="edit" />
         <SettingOutlined key="setting" />
         <EllipsisOutlined key="ellipsis" />
       </template>
-      <yc-card-meta title="Card title">
+      <sue-card-meta title="Card title">
         <template #avatar>
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
         </template>
         <template #description>
           <p>This is the description</p>
           <p>This is the description</p>
         </template>
-      </yc-card-meta>
-    </yc-card>
-    <yc-card :loading="loading" style="min-width: 300px">
+      </sue-card-meta>
+    </sue-card>
+    <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
         <EditOutlined key="edit" />
         <SettingOutlined key="setting" />
         <EllipsisOutlined key="ellipsis" />
       </template>
-      <yc-card-meta title="Card title">
+      <sue-card-meta title="Card title">
         <template #avatar>
-          <yc-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
         </template>
         <template #description>
           <p>This is the description</p>
           <p>This is the description</p>
         </template>
-      </yc-card-meta>
-    </yc-card>
-  </yc-flex>
+      </sue-card-meta>
+    </sue-card>
+  </sue-flex>
 </template>
 
 <style scoped>

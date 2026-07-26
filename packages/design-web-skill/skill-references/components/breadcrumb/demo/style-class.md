@@ -39,20 +39,20 @@ const items = [
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-breadcrumb
+  <sue-flex vertical gap="middle">
+    <sue-breadcrumb
       :classes="classesObject"
       :items="items.slice(0, 2)"
       :styles="stylesObject"
       aria-label="Breadcrumb with Object"
     />
-    <yc-breadcrumb
+    <sue-breadcrumb
       :classes="classesObject"
       :items="items"
       :styles="stylesFn"
       aria-label="Breadcrumb with Function"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

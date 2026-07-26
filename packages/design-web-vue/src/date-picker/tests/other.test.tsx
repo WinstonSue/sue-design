@@ -73,8 +73,8 @@ describe('date-picker.other', () => {
     })
     await nextTick()
 
-    expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
-    expect(document.querySelector('.yc-picker-month-panel')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-month-panel')).toBeTruthy()
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -91,8 +91,8 @@ describe('date-picker.other', () => {
     })
     await nextTick()
 
-    expect(document.querySelector('.yc-picker-dropdown')).toBeTruthy()
-    expect(document.querySelector('.yc-picker-week-panel')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-dropdown')).toBeTruthy()
+    expect(document.querySelector('.sue-picker-week-panel')).toBeTruthy()
 
     await wrapper.setProps({ open: false })
     await nextTick()

@@ -7,5 +7,5 @@ Simplest Skeleton usage.
 </docs>
 
 <template>
-  <yc-skeleton />
+  <sue-skeleton />
 </template>

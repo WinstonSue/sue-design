@@ -24,8 +24,8 @@ describe('qrcode.Semantic', () => {
       },
     })
 
-    const QRCodeElement = wrapper.find('.yc-qrcode')
-    const QRCodeCoverElement = wrapper.find('.yc-qrcode-cover')
+    const QRCodeElement = wrapper.find('.sue-qrcode')
+    const QRCodeCoverElement = wrapper.find('.sue-qrcode-cover')
 
     // check classNames
     expect(QRCodeElement.classes()).toContain('custom-root')
@@ -63,8 +63,8 @@ describe('qrcode.Semantic', () => {
       },
     })
 
-    const qrcode = wrapper.find('.yc-qrcode')
-    const cover = wrapper.find('.yc-qrcode-cover')
+    const qrcode = wrapper.find('.sue-qrcode')
+    const cover = wrapper.find('.sue-qrcode-cover')
 
     expect(qrcode.classes()).toContain('svg-qrcode')
     expect(cover.classes()).toContain('cover-expired')

@@ -27,7 +27,7 @@ Antdv Next 设计规范和技术上支持灵活的样式定制，以满足业务
 
 ```stackblitz {title="修改主题变量"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: '#00b96b',
@@ -36,11 +36,11 @@ Antdv Next 设计规范和技术上支持灵活的样式定制，以满足业务
       },
     }"
   >
-    <yc-space>
-      <yc-button type="primary">Primary</yc-button>
-      <yc-button>Default</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-button type="primary">Primary</sue-button>
+      <sue-button>Default</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -66,18 +66,18 @@ Antdv Next 设计规范和技术上支持灵活的样式定制，以满足业务
 
 ```stackblitz {title="使用预设算法"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       algorithm: theme.darkAlgorithm,
       // 或者组合算法：
       // algorithm: [theme.darkAlgorithm, theme.compactAlgorithm],
     }"
   >
-    <yc-space>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 <script setup lang="ts">
@@ -97,7 +97,7 @@ import { theme } from '@sue/design-web-vue'
 
 ```stackblitz {title="修改组件变量"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Button: {
@@ -111,16 +111,16 @@ import { theme } from '@sue/design-web-vue'
       },
     }"
   >
-    <yc-space>
+    <sue-space>
       <div style="font-size: 14px">开启算法：</div>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 
-  <yc-divider />
+  <sue-divider />
 
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Button: {
@@ -132,12 +132,12 @@ import { theme } from '@sue/design-web-vue'
       },
     }"
   >
-    <yc-space>
+    <sue-space>
       <div style="font-size: 14px">禁用算法：</div>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 ```
 
@@ -147,25 +147,25 @@ import { theme } from '@sue/design-web-vue'
 
 ```stackblitz {title="禁用动画"}
 <template>
-  <yc-row :gutter="[24, 24]">
-    <yc-col :span="24">
-      <yc-flex gap="small">
-        <yc-checkbox :checked="checked">Checkbox</yc-checkbox>
-        <yc-radio :checked="checked">Radio</yc-radio>
-        <yc-switch :checked="checked" />
-      </yc-flex>
-    </yc-col>
+  <sue-row :gutter="[24, 24]">
+    <sue-col :span="24">
+      <sue-flex gap="small">
+        <sue-checkbox :checked="checked">Checkbox</sue-checkbox>
+        <sue-radio :checked="checked">Radio</sue-radio>
+        <sue-switch :checked="checked" />
+      </sue-flex>
+    </sue-col>
 
-    <yc-col :span="24">
-      <yc-config-provider :theme="{ token: { motion: false } }">
-        <yc-flex gap="small">
-          <yc-checkbox :checked="checked">Checkbox</yc-checkbox>
-          <yc-radio :checked="checked">Radio</yc-radio>
-          <yc-switch :checked="checked" />
-        </yc-flex>
-      </yc-config-provider>
-    </yc-col>
-  </yc-row>
+    <sue-col :span="24">
+      <sue-config-provider :theme="{ token: { motion: false } }">
+        <sue-flex gap="small">
+          <sue-checkbox :checked="checked">Checkbox</sue-checkbox>
+          <sue-radio :checked="checked">Radio</sue-radio>
+          <sue-switch :checked="checked" />
+        </sue-flex>
+      </sue-config-provider>
+    </sue-col>
+  </sue-row>
 </template>
 
 <script setup lang="ts">
@@ -201,19 +201,19 @@ onBeforeUnmount(() => {
 
 ```ts
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 ```
 
 在`App.vue`中配置主题：
 ```vue
 <template>
-  <yc-config-provider :theme="{ zeroRuntime: true }">
+  <sue-config-provider :theme="{ zeroRuntime: true }">
     <MyApp />
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 ```
 
-`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/yc.css` 包含所有组件样式，但不包含 hashed class。
+`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。
 
 ### 动态切换
 
@@ -221,23 +221,23 @@ import '@sue/design-web-vue/dist/yc.css'
 
 ```stackblitz {title="动态切换主题"}
 <template>
-  <yc-color-picker
+  <sue-color-picker
     show-text
     v-model:value="primary"
   />
-  <yc-divider />
-  <yc-config-provider
+  <sue-divider />
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: typeof primary === 'string' ? primary : primary?.toHexString()
       },
     }"
   >
-    <yc-space>
-      <yc-input placeholder="Please Input" />
-      <yc-button type="primary">Submit</yc-button>
-    </yc-space>
-  </yc-config-provider>
+    <sue-space>
+      <sue-input placeholder="Please Input" />
+      <sue-button type="primary">Submit</sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 <script setup lang="ts">
@@ -253,27 +253,27 @@ const primary = ref('#1677ff')
 
 ```stackblitz {title="局部主题"}
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       token: {
         colorPrimary: '#1677ff',
       },
     }"
   >
-    <yc-space>
-      <yc-button type="primary">Theme 1</yc-button>
+    <sue-space>
+      <sue-button type="primary">Theme 1</sue-button>
 
-      <yc-config-provider
+      <sue-config-provider
         :theme="{
           token: {
             colorPrimary: '#00b96b',
           },
         }"
       >
-        <yc-button type="primary">Theme 2</yc-button>
-      </yc-config-provider>
-    </yc-space>
-  </yc-config-provider>
+        <sue-button type="primary">Theme 2</sue-button>
+      </sue-config-provider>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 ```
@@ -340,7 +340,7 @@ export default defineConfig({
 
 ```vue
 <template>
-  <div class="yc-c-primary">
+  <div class="sue-c-primary">
     使用 Design Token 原子化 CSS
   </div>
   <div class="c-primary">

@@ -14,16 +14,16 @@ describe('skeleton', () => {
 
   it('should render skeleton by default (loading undefined)', () => {
     const wrapper = mount(Skeleton)
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
     // default: title=true, paragraph=true, avatar=false
-    expect(wrapper.find('.yc-skeleton-title').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-paragraph').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-title').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-paragraph').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-header').exists()).toBe(false)
   })
 
   it('should render skeleton when loading=true', () => {
     const wrapper = mount(Skeleton, { props: { loading: true } })
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
   })
 
   it('should render children when loading=false', () => {
@@ -31,7 +31,7 @@ describe('skeleton', () => {
       props: { loading: false },
       slots: { default: () => h('div', { class: 'content' }, 'loaded') },
     })
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(false)
     expect(wrapper.find('.content').text()).toBe('loaded')
   })
 
@@ -52,19 +52,19 @@ describe('skeleton', () => {
 
   it('should render active class', () => {
     const wrapper = mount(Skeleton, { props: { active: true } })
-    expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
   })
 
   it('should not render active class when not set', () => {
     const wrapper = mount(Skeleton)
-    expect(wrapper.find('.yc-skeleton-active').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-active').exists()).toBe(false)
   })
 
   // ==================== round ====================
 
   it('should render round class', () => {
     const wrapper = mount(Skeleton, { props: { round: true } })
-    expect(wrapper.find('.yc-skeleton-round').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-round').exists()).toBe(true)
   })
 
   // ==================== avatar ====================
@@ -72,36 +72,36 @@ describe('skeleton', () => {
   describe('avatar', () => {
     it('should render avatar when avatar=true', () => {
       const wrapper = mount(Skeleton, { props: { avatar: true } })
-      expect(wrapper.find('.yc-skeleton-header').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-with-avatar').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-header').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-with-avatar').exists()).toBe(true)
     })
 
     it('should not render avatar when avatar=false', () => {
       const wrapper = mount(Skeleton, { props: { avatar: false } })
-      expect(wrapper.find('.yc-skeleton-header').exists()).toBe(false)
-      expect(wrapper.find('.yc-skeleton-with-avatar').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-header').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-with-avatar').exists()).toBe(false)
     })
 
     it('should render square avatar when hasTitle && !hasParagraph', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: true, title: true, paragraph: false },
       })
-      expect(wrapper.find('.yc-skeleton-avatar-square').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-square').exists()).toBe(true)
     })
 
     it('should render circle avatar by default', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: true, title: true, paragraph: true },
       })
-      expect(wrapper.find('.yc-skeleton-avatar-circle').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-circle').exists()).toBe(true)
     })
 
     it('should accept avatar object props', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: { size: 'small', shape: 'square' } },
       })
-      expect(wrapper.find('.yc-skeleton-avatar-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-avatar-square').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-square').exists()).toBe(true)
     })
 
     it('should render avatar with numeric size', () => {
@@ -109,7 +109,7 @@ describe('skeleton', () => {
         props: { avatar: { size: 48 } },
       })
       // Element renders <span> with inline size style
-      const el = wrapper.find('.yc-skeleton-avatar')
+      const el = wrapper.find('.sue-skeleton-avatar')
       expect(el.attributes('style')).toContain('line-height: 48px')
     })
   })
@@ -119,19 +119,19 @@ describe('skeleton', () => {
   describe('title', () => {
     it('should render title by default', () => {
       const wrapper = mount(Skeleton)
-      expect(wrapper.find('.yc-skeleton-title').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-title').exists()).toBe(true)
     })
 
     it('should not render title when title=false', () => {
       const wrapper = mount(Skeleton, { props: { title: false } })
-      expect(wrapper.find('.yc-skeleton-title').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-title').exists()).toBe(false)
     })
 
     it('should accept title width', () => {
       const wrapper = mount(Skeleton, {
         props: { title: { width: '93%' } },
       })
-      expect(wrapper.find('.yc-skeleton-title').attributes('style')).toContain('width: 93%')
+      expect(wrapper.find('.sue-skeleton-title').attributes('style')).toContain('width: 93%')
     })
 
     it('should have default width 38% when no avatar and has paragraph', () => {
@@ -139,7 +139,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: false, title: true, paragraph: true },
       })
-      expect(wrapper.find('.yc-skeleton-title').attributes('style')).toContain('width: 38%')
+      expect(wrapper.find('.sue-skeleton-title').attributes('style')).toContain('width: 38%')
     })
 
     it('should have default width 50% when has avatar and paragraph', () => {
@@ -147,7 +147,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: true, title: true, paragraph: true },
       })
-      expect(wrapper.find('.yc-skeleton-title').attributes('style')).toContain('width: 50%')
+      expect(wrapper.find('.sue-skeleton-title').attributes('style')).toContain('width: 50%')
     })
 
     it('should have no default width when has avatar but no paragraph', () => {
@@ -155,7 +155,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: true, title: true, paragraph: false },
       })
-      const style = wrapper.find('.yc-skeleton-title').attributes('style') || ''
+      const style = wrapper.find('.sue-skeleton-title').attributes('style') || ''
       expect(style).not.toContain('width')
     })
   })
@@ -165,26 +165,26 @@ describe('skeleton', () => {
   describe('paragraph', () => {
     it('should render paragraph by default', () => {
       const wrapper = mount(Skeleton)
-      expect(wrapper.find('.yc-skeleton-paragraph').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-paragraph').exists()).toBe(true)
     })
 
     it('should not render paragraph when paragraph=false', () => {
       const wrapper = mount(Skeleton, { props: { paragraph: false } })
-      expect(wrapper.find('.yc-skeleton-paragraph').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-paragraph').exists()).toBe(false)
     })
 
     it('should render custom rows', () => {
       const wrapper = mount(Skeleton, {
         props: { paragraph: { rows: 5 } },
       })
-      expect(wrapper.findAll('.yc-skeleton-paragraph > li').length).toBe(5)
+      expect(wrapper.findAll('.sue-skeleton-paragraph > li').length).toBe(5)
     })
 
     it('should render width on last row (string)', () => {
       const wrapper = mount(Skeleton, {
         props: { paragraph: { width: '80%' } },
       })
-      const rows = wrapper.findAll('.yc-skeleton-paragraph > li')
+      const rows = wrapper.findAll('.sue-skeleton-paragraph > li')
       const lastRow = rows[rows.length - 1]
       expect(lastRow.attributes('style')).toContain('width: 80%')
     })
@@ -193,7 +193,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { paragraph: { width: ['28%', '93%'], rows: 2 } },
       })
-      const rows = wrapper.findAll('.yc-skeleton-paragraph > li')
+      const rows = wrapper.findAll('.sue-skeleton-paragraph > li')
       expect(rows[0].attributes('style')).toContain('width: 28%')
       expect(rows[1].attributes('style')).toContain('width: 93%')
     })
@@ -203,7 +203,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: false, title: true, paragraph: true },
       })
-      expect(wrapper.findAll('.yc-skeleton-paragraph > li').length).toBe(3)
+      expect(wrapper.findAll('.sue-skeleton-paragraph > li').length).toBe(3)
     })
 
     it('should default to 2 rows when has avatar', () => {
@@ -211,7 +211,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: true, title: true, paragraph: true },
       })
-      expect(wrapper.findAll('.yc-skeleton-paragraph > li').length).toBe(2)
+      expect(wrapper.findAll('.sue-skeleton-paragraph > li').length).toBe(2)
     })
 
     it('should default width 61% when no avatar or no title', () => {
@@ -219,7 +219,7 @@ describe('skeleton', () => {
       const wrapper = mount(Skeleton, {
         props: { avatar: false, title: true, paragraph: true },
       })
-      const rows = wrapper.findAll('.yc-skeleton-paragraph > li')
+      const rows = wrapper.findAll('.sue-skeleton-paragraph > li')
       const lastRow = rows[rows.length - 1]
       expect(lastRow.attributes('style')).toContain('width: 61%')
     })
@@ -231,25 +231,25 @@ describe('skeleton', () => {
     const wrapper = mount(Skeleton, {
       props: { avatar: false, paragraph: false },
     })
-    expect(wrapper.find('.yc-skeleton-title').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-paragraph').exists()).toBe(false)
-    expect(wrapper.find('.yc-skeleton-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-title').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-paragraph').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-header').exists()).toBe(false)
   })
 
   it('should render nothing visible when title=false, paragraph=false, avatar=false', () => {
     const wrapper = mount(Skeleton, {
       props: { avatar: false, title: false, paragraph: false },
     })
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-header').exists()).toBe(false)
-    expect(wrapper.find('.yc-skeleton-section').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-section').exists()).toBe(false)
   })
 
   // ==================== attrs passthrough ====================
 
   it('should pass style to root', () => {
     const wrapper = mount(() => <Skeleton style={{ background: 'blue' }} />)
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('background: blue')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('background: blue')
   })
 
   it('should pass data-* attributes', () => {
@@ -261,7 +261,7 @@ describe('skeleton', () => {
 
   it('should support rootClass', () => {
     const wrapper = mount(Skeleton, { props: { rootClass: 'my-skeleton' } })
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('my-skeleton')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('my-skeleton')
   })
 
   // ==================== semantic classes/styles (object form, basic) ====================
@@ -283,13 +283,13 @@ describe('skeleton', () => {
         },
       },
     })
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('c-root')
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('color: rgb(255, 0, 0)')
-    expect(wrapper.find('.yc-skeleton-header').classes()).toContain('c-header')
-    expect(wrapper.find('.yc-skeleton-section').classes()).toContain('c-section')
-    expect(wrapper.find('.yc-skeleton-avatar').classes()).toContain('c-avatar')
-    expect(wrapper.find('.yc-skeleton-title').classes()).toContain('c-title')
-    expect(wrapper.find('.yc-skeleton-paragraph').classes()).toContain('c-paragraph')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-skeleton-header').classes()).toContain('c-header')
+    expect(wrapper.find('.sue-skeleton-section').classes()).toContain('c-section')
+    expect(wrapper.find('.sue-skeleton-avatar').classes()).toContain('c-avatar')
+    expect(wrapper.find('.sue-skeleton-title').classes()).toContain('c-title')
+    expect(wrapper.find('.sue-skeleton-paragraph').classes()).toContain('c-paragraph')
   })
 
   // ==================== ConfigProvider ====================
@@ -305,8 +305,8 @@ describe('skeleton', () => {
         <Skeleton />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-skeleton').classes()).toContain('cp-root')
-    expect(wrapper.find('.yc-skeleton').attributes('style')).toContain('color: rgb(0, 128, 0)')
+    expect(wrapper.find('.sue-skeleton').classes()).toContain('cp-root')
+    expect(wrapper.find('.sue-skeleton').attributes('style')).toContain('color: rgb(0, 128, 0)')
   })
 
   // ==================== rtl ====================
@@ -317,7 +317,7 @@ describe('skeleton', () => {
         <Skeleton />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-skeleton-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-rtl').exists()).toBe(true)
   })
 
   // ==================== dynamic props ====================
@@ -329,23 +329,23 @@ describe('skeleton', () => {
         <div class="real-content">Content</div>
       </Skeleton>
     ))
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(true)
     expect(wrapper.find('.real-content').exists()).toBe(false)
 
     loading.value = false
     await nextTick()
-    expect(wrapper.find('.yc-skeleton').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton').exists()).toBe(false)
     expect(wrapper.find('.real-content').text()).toBe('Content')
   })
 
   it('should update active prop dynamically', async () => {
     const active = ref(false)
     const wrapper = mount(() => <Skeleton active={active.value} />)
-    expect(wrapper.find('.yc-skeleton-active').exists()).toBe(false)
+    expect(wrapper.find('.sue-skeleton-active').exists()).toBe(false)
 
     active.value = true
     await nextTick()
-    expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
   })
 
   // ==================== Skeleton.Button ====================
@@ -353,50 +353,50 @@ describe('skeleton', () => {
   describe('skeleton.Button', () => {
     it('should render button skeleton', () => {
       const wrapper = mount(Skeleton.Button)
-      expect(wrapper.find('.yc-skeleton-button').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-button').exists()).toBe(true)
     })
 
     it('should render active class', () => {
       const wrapper = mount(Skeleton.Button, { props: { active: true } })
-      expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
     })
 
     it('should render block class', () => {
       const wrapper = mount(Skeleton.Button, { props: { block: true } })
-      expect(wrapper.find('.yc-skeleton-block').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-block').exists()).toBe(true)
     })
 
     it('should render size classes', () => {
       const small = mount(Skeleton.Button, { props: { size: 'small' } })
-      expect(small.find('.yc-skeleton-button-sm').exists()).toBe(true)
+      expect(small.find('.sue-skeleton-button-sm').exists()).toBe(true)
 
       const large = mount(Skeleton.Button, { props: { size: 'large' } })
-      expect(large.find('.yc-skeleton-button-lg').exists()).toBe(true)
+      expect(large.find('.sue-skeleton-button-lg').exists()).toBe(true)
 
       const medium = mount(Skeleton.Button, { props: { size: 'medium' } })
-      expect(medium.find('.yc-skeleton-button-sm').exists()).toBe(false)
-      expect(medium.find('.yc-skeleton-button-lg').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-button-sm').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-button-lg').exists()).toBe(false)
     })
 
     it('should render shape classes', () => {
       const circle = mount(Skeleton.Button, { props: { shape: 'circle' } })
-      expect(circle.find('.yc-skeleton-button-circle').exists()).toBe(true)
+      expect(circle.find('.sue-skeleton-button-circle').exists()).toBe(true)
 
       const round = mount(Skeleton.Button, { props: { shape: 'round' } })
-      expect(round.find('.yc-skeleton-button-round').exists()).toBe(true)
+      expect(round.find('.sue-skeleton-button-round').exists()).toBe(true)
 
       const square = mount(Skeleton.Button, { props: { shape: 'square' } })
-      expect(square.find('.yc-skeleton-button-square').exists()).toBe(true)
+      expect(square.find('.sue-skeleton-button-square').exists()).toBe(true)
     })
 
     it('should pass rootClass', () => {
       const wrapper = mount(Skeleton.Button, { props: { rootClass: 'my-btn' } })
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('my-btn')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('my-btn')
     })
 
     it('should pass attrs.class to root', () => {
       const wrapper = mount(() => <Skeleton.Button class="custom-btn" />)
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('custom-btn')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('custom-btn')
     })
   })
 
@@ -405,43 +405,43 @@ describe('skeleton', () => {
   describe('skeleton.Avatar', () => {
     it('should render avatar skeleton', () => {
       const wrapper = mount(Skeleton.Avatar)
-      expect(wrapper.find('.yc-skeleton-avatar').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar').exists()).toBe(true)
     })
 
     it('should render active class', () => {
       const wrapper = mount(Skeleton.Avatar, { props: { active: true } })
-      expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
     })
 
     it('should render size classes', () => {
       const small = mount(Skeleton.Avatar, { props: { size: 'small' } })
-      expect(small.find('.yc-skeleton-avatar-sm').exists()).toBe(true)
+      expect(small.find('.sue-skeleton-avatar-sm').exists()).toBe(true)
 
       const large = mount(Skeleton.Avatar, { props: { size: 'large' } })
-      expect(large.find('.yc-skeleton-avatar-lg').exists()).toBe(true)
+      expect(large.find('.sue-skeleton-avatar-lg').exists()).toBe(true)
 
       const medium = mount(Skeleton.Avatar, { props: { size: 'medium' } })
-      expect(medium.find('.yc-skeleton-avatar-sm').exists()).toBe(false)
-      expect(medium.find('.yc-skeleton-avatar-lg').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-avatar-sm').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-avatar-lg').exists()).toBe(false)
     })
 
     it('should render numeric size as inline style', () => {
       const wrapper = mount(Skeleton.Avatar, { props: { size: 20 } })
-      const el = wrapper.find('.yc-skeleton-avatar')
+      const el = wrapper.find('.sue-skeleton-avatar')
       expect(el.attributes('style')).toContain('line-height: 20px')
     })
 
     it('should render shape classes', () => {
       const circle = mount(Skeleton.Avatar, { props: { shape: 'circle' } })
-      expect(circle.find('.yc-skeleton-avatar-circle').exists()).toBe(true)
+      expect(circle.find('.sue-skeleton-avatar-circle').exists()).toBe(true)
 
       const square = mount(Skeleton.Avatar, { props: { shape: 'square' } })
-      expect(square.find('.yc-skeleton-avatar-square').exists()).toBe(true)
+      expect(square.find('.sue-skeleton-avatar-square').exists()).toBe(true)
     })
 
     it('should pass rootClass', () => {
       const wrapper = mount(Skeleton.Avatar, { props: { rootClass: 'my-avatar' } })
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('my-avatar')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('my-avatar')
     })
   })
 
@@ -450,34 +450,34 @@ describe('skeleton', () => {
   describe('skeleton.Input', () => {
     it('should render input skeleton', () => {
       const wrapper = mount(Skeleton.Input)
-      expect(wrapper.find('.yc-skeleton-input').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-input').exists()).toBe(true)
     })
 
     it('should render active class', () => {
       const wrapper = mount(Skeleton.Input, { props: { active: true } })
-      expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
     })
 
     it('should render block class', () => {
       const wrapper = mount(Skeleton.Input, { props: { block: true } })
-      expect(wrapper.find('.yc-skeleton-block').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-block').exists()).toBe(true)
     })
 
     it('should render size classes', () => {
       const small = mount(Skeleton.Input, { props: { size: 'small' } })
-      expect(small.find('.yc-skeleton-input-sm').exists()).toBe(true)
+      expect(small.find('.sue-skeleton-input-sm').exists()).toBe(true)
 
       const large = mount(Skeleton.Input, { props: { size: 'large' } })
-      expect(large.find('.yc-skeleton-input-lg').exists()).toBe(true)
+      expect(large.find('.sue-skeleton-input-lg').exists()).toBe(true)
 
       const medium = mount(Skeleton.Input, { props: { size: 'medium' } })
-      expect(medium.find('.yc-skeleton-input-sm').exists()).toBe(false)
-      expect(medium.find('.yc-skeleton-input-lg').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-input-sm').exists()).toBe(false)
+      expect(medium.find('.sue-skeleton-input-lg').exists()).toBe(false)
     })
 
     it('should pass rootClass', () => {
       const wrapper = mount(Skeleton.Input, { props: { rootClass: 'my-input' } })
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('my-input')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('my-input')
     })
   })
 
@@ -496,16 +496,16 @@ describe('skeleton', () => {
         </ConfigProvider>
       ))
 
-      expect(wrapper.find('.yc-skeleton-avatar-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-button-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-input-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-button-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-input-sm').exists()).toBe(true)
 
       componentSize.value = 'large'
       await nextTick()
 
-      expect(wrapper.find('.yc-skeleton-avatar-lg').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-button-lg').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-input-lg').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-lg').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-button-lg').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-input-lg').exists()).toBe(true)
     })
 
     it('should let explicit size override componentSize', () => {
@@ -519,12 +519,12 @@ describe('skeleton', () => {
         </ConfigProvider>
       ))
 
-      expect(wrapper.find('.yc-skeleton-avatar-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-button-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-input-sm').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-avatar-lg').exists()).toBe(false)
-      expect(wrapper.find('.yc-skeleton-button-lg').exists()).toBe(false)
-      expect(wrapper.find('.yc-skeleton-input-lg').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-avatar-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-button-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-input-sm').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-avatar-lg').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-button-lg').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-input-lg').exists()).toBe(false)
     })
   })
 
@@ -556,19 +556,19 @@ describe('skeleton', () => {
   describe('skeleton.Image', () => {
     it('should render image skeleton with svg', () => {
       const wrapper = mount(Skeleton.Image)
-      expect(wrapper.find('.yc-skeleton-image').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-image-svg').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-image-path').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-image').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-image-svg').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-image-path').exists()).toBe(true)
     })
 
-    it('should not render yc-skeleton-node when using Image', () => {
+    it('should not render sue-skeleton-node when using Image', () => {
       const wrapper = mount(Skeleton.Image)
-      expect(wrapper.find('.yc-skeleton-node').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-node').exists()).toBe(false)
     })
 
     it('should pass attrs.class to root', () => {
       const wrapper = mount(() => <Skeleton.Image class="custom-image" />)
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('custom-image')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('custom-image')
     })
   })
 
@@ -577,13 +577,13 @@ describe('skeleton', () => {
   describe('skeleton.Node', () => {
     it('should render node skeleton with default class', () => {
       const wrapper = mount(Skeleton.Node)
-      expect(wrapper.find('.yc-skeleton-node').exists()).toBe(true)
-      expect(wrapper.find('.yc-skeleton-image').exists()).toBe(false)
+      expect(wrapper.find('.sue-skeleton-node').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-image').exists()).toBe(false)
     })
 
     it('should render active class', () => {
       const wrapper = mount(Skeleton.Node, { props: { active: true } })
-      expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
+      expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
     })
 
     it('should render custom children via slot', () => {
@@ -595,18 +595,18 @@ describe('skeleton', () => {
 
     it('should pass attrs.class to root', () => {
       const wrapper = mount(() => <Skeleton.Node class="custom-node" />)
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('custom-node')
-      expect(wrapper.find('.yc-skeleton-node').classes()).not.toContain('custom-node')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('custom-node')
+      expect(wrapper.find('.sue-skeleton-node').classes()).not.toContain('custom-node')
     })
 
     it('should pass rootClass', () => {
       const wrapper = mount(Skeleton.Node, { props: { rootClass: 'my-node' } })
-      expect(wrapper.find('.yc-skeleton').classes()).toContain('my-node')
+      expect(wrapper.find('.sue-skeleton').classes()).toContain('my-node')
     })
 
     it('should pass style to inner node div', () => {
       const wrapper = mount(() => <Skeleton.Node style={{ background: 'red' }} />)
-      expect(wrapper.find('.yc-skeleton-node').attributes('style')).toContain('background: red')
+      expect(wrapper.find('.sue-skeleton-node').attributes('style')).toContain('background: red')
     })
   })
 

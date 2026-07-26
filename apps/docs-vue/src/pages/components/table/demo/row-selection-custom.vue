@@ -67,5 +67,5 @@ const rowSelection = computed<TableRowSelection>(() => ({
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection" />
+  <sue-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection" />
 </template>

@@ -15,11 +15,11 @@ const cards = [
 </script>
 
 <template>
-  <yc-row :gutter="[16, 16]">
-    <yc-col v-for="item in cards" :key="item.title" :span="24">
-      <yc-card :title="item.title" size="small">
-        <yc-scrollbar
-          style="height: 160px; border-radius: 10px; background: color-mix(in srgb, var(--yc-color-fill-tertiary), transparent 10%);"
+  <sue-row :gutter="[16, 16]">
+    <sue-col v-for="item in cards" :key="item.title" :span="24">
+      <sue-card :title="item.title" size="small">
+        <sue-scrollbar
+          style="height: 160px; border-radius: 10px; background: color-mix(in srgb, var(--sue-color-fill-tertiary), transparent 10%);"
           :visibility="item.visibility as any"
           :visibility-x="item.visibilityX as any"
           :visibility-y="item.visibilityY as any"
@@ -29,15 +29,15 @@ const cards = [
             <div
               v-for="index in 8"
               :key="index"
-              style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-width: 480px; padding: 10px 0; border-bottom: 1px dashed var(--yc-color-border-secondary);"
+              style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-width: 480px; padding: 10px 0; border-bottom: 1px dashed var(--sue-color-border-secondary);"
             >
               <span>Task {{ index }}</span>
               <span>Scrollable row content {{ index }}</span>
-              <yc-tag>{{ item.title }}</yc-tag>
+              <sue-tag>{{ item.title }}</sue-tag>
             </div>
           </div>
-        </yc-scrollbar>
-      </yc-card>
-    </yc-col>
-  </yc-row>
+        </sue-scrollbar>
+      </sue-card>
+    </sue-col>
+  </sue-row>
 </template>

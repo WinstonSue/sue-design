@@ -145,9 +145,9 @@ function openDrawer() {
 
 <template>
   <ContextHolder />
-  <yc-button @click="openDrawer">
+  <sue-button @click="openDrawer">
     Open
-  </yc-button>
+  </sue-button>
 </template>
 ```
 

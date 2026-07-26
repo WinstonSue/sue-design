@@ -18,10 +18,10 @@ const customAllowClear = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions v-model:value="value" allow-clear />
-    <yc-mentions v-model:value="value" :allow-clear="customAllowClear" />
-    <yc-mentions v-model:value="value" allow-clear :rows="3" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-mentions v-model:value="value" allow-clear />
+    <sue-mentions v-model:value="value" :allow-clear="customAllowClear" />
+    <sue-mentions v-model:value="value" allow-clear :rows="3" />
+  </sue-flex>
 </template>
 ```

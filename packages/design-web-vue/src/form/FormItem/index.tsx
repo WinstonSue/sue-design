@@ -621,7 +621,7 @@ const InternalFormItem = defineComponent<
     }
   },
   {
-    name: 'YcFormItem',
+    name: 'SueFormItem',
     inheritAttrs: false,
   },
 )

@@ -13,28 +13,28 @@ function onClose(e: MouseEvent) {
 </script>
 
 <template>
-  <yc-alert
+  <sue-alert
     title="Warning Title"
     type="warning"
     :closable="{ 'aria-label': 'close' }"
     @close="onClose"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Success Title"
     type="success"
     :closable="{ 'aria-label': 'close' }"
     @close="onClose"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Info Title"
     type="info"
     :closable="{ 'aria-label': 'close' }"
     @close="onClose"
   />
   <br>
-  <yc-alert
+  <sue-alert
     title="Error Title"
     type="error"
     :closable="{ 'aria-label': 'close' }"

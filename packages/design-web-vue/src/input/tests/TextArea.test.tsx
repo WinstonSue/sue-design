@@ -11,7 +11,7 @@ describe('textArea', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(TextArea)
-    expect(wrapper.find('.yc-input').exists()).toBe(true)
+    expect(wrapper.find('.sue-input').exists()).toBe(true)
     expect(wrapper.find('textarea').exists()).toBe(true)
   })
 
@@ -50,7 +50,7 @@ describe('textArea', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-input-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-disabled').exists()).toBe(true)
     expect(wrapper.find('textarea').attributes('disabled')).toBeDefined()
   })
 
@@ -70,7 +70,7 @@ describe('textArea', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-input-clear-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-clear-icon').exists()).toBe(true)
   })
 
   it('should support status prop', () => {
@@ -79,7 +79,7 @@ describe('textArea', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-input-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-error').exists()).toBe(true)
   })
 
   it('should support warning status', () => {
@@ -88,19 +88,19 @@ describe('textArea', () => {
         status: 'warning',
       },
     })
-    expect(wrapper.find('.yc-input-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-status-warning').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(TextArea, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-input-lg').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-input-lg').exists()).toBe(true)
 
     const wrapperSmall = mount(TextArea, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-input-sm').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-input-sm').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -154,17 +154,17 @@ describe('textArea', () => {
     const wrapperOutlined = mount(TextArea, {
       props: { variant: 'outlined' },
     })
-    expect(wrapperOutlined.find('.yc-input-outlined').exists()).toBe(true)
+    expect(wrapperOutlined.find('.sue-input-outlined').exists()).toBe(true)
 
     const wrapperFilled = mount(TextArea, {
       props: { variant: 'filled' },
     })
-    expect(wrapperFilled.find('.yc-input-filled').exists()).toBe(true)
+    expect(wrapperFilled.find('.sue-input-filled').exists()).toBe(true)
 
     const wrapperBorderless = mount(TextArea, {
       props: { variant: 'borderless' },
     })
-    expect(wrapperBorderless.find('.yc-input-borderless').exists()).toBe(true)
+    expect(wrapperBorderless.find('.sue-input-borderless').exists()).toBe(true)
   })
 
   it('should support rows prop', () => {
@@ -193,7 +193,7 @@ describe('textArea', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-input-textarea-show-count').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-textarea-show-count').exists()).toBe(true)
   })
 
   it('should support autoSize', () => {

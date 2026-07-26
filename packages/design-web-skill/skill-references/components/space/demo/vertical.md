@@ -8,19 +8,19 @@ Vertical spacing between adjacent components.
 
 ```vue
 <template>
-  <yc-space orientation="vertical" size="medium" style="display: flex;">
-    <yc-card title="Card" size="small">
+  <sue-space orientation="vertical" size="medium" style="display: flex;">
+    <sue-card title="Card" size="small">
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-    <yc-card title="Card" size="small">
+    </sue-card>
+    <sue-card title="Card" size="small">
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-    <yc-card title="Card" size="small">
+    </sue-card>
+    <sue-card title="Card" size="small">
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
-  </yc-space>
+    </sue-card>
+  </sue-space>
 </template>
 ```

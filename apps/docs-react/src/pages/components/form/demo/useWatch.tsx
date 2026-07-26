@@ -1,5 +1,6 @@
 import React from 'react';
-import { Form, Input, InputNumber, Typography } from '@sue/design-web-react';
+import { Form, Input, InputNumber } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const Demo: React.FC = () => {
   const [form] = Form.useForm<{ name: string; age: number }>();

@@ -29,7 +29,7 @@ const divRef = ref<HTMLDivElement | null>(null)
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', marginTop: '60px' }">
-        <yc-popover
+        <sue-popover
           open
           placement="top"
           title="Hello"

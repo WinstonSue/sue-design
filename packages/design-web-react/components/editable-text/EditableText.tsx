@@ -49,6 +49,6 @@ const EditableText = React.forwardRef<HTMLElement, EditableTextProps>((props, re
   );
 });
 
-EditableText.displayName = 'YcEditableText';
+EditableText.displayName = 'SueEditableText';
 
 export default EditableText;

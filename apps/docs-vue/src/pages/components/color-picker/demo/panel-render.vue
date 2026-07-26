@@ -34,10 +34,10 @@ const presets = computed<any[]>(() => genPresets({
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-space>
+  <sue-space vertical>
+    <sue-space>
       <span>Add title:</span>
-      <yc-color-picker v-model:value="color">
+      <sue-color-picker v-model:value="color">
         <template #panelRender="{ panel }">
           <div class="custom-panel">
             <div style="font-size: 12px;color: rgba(0,0,0,.88);line-height: 20px;margin-bottom: 8px">
@@ -46,29 +46,29 @@ const presets = computed<any[]>(() => genPresets({
             <component :is="panel" />
           </div>
         </template>
-      </yc-color-picker>
-    </yc-space>
-    <yc-space>
+      </sue-color-picker>
+    </sue-space>
+    <sue-space>
       <span>Horizontal layout:</span>
-      <yc-color-picker
+      <sue-color-picker
         v-model:value="layoutColor"
         :styles="{ popupOverlayInner: { width: '480px' } }"
         :presets="presets"
       >
         <template #panelRender="{ extra: { components } }">
-          <yc-row justify="space-between" :wrap="false">
-            <yc-col :span="12">
+          <sue-row justify="space-between" :wrap="false">
+            <sue-col :span="12">
               <component :is="components.Presets" />
-            </yc-col>
-            <yc-divider vertical style="height: auto" />
-            <yc-col flex="auto">
+            </sue-col>
+            <sue-divider vertical style="height: auto" />
+            <sue-col flex="auto">
               <component :is="components.Picker" />
-            </yc-col>
-          </yc-row>
+            </sue-col>
+          </sue-row>
         </template>
-      </yc-color-picker>
-    </yc-space>
-  </yc-space>
+      </sue-color-picker>
+    </sue-space>
+  </sue-space>
 </template>
 
 <style>

@@ -33,8 +33,8 @@ function openDrawer() {
 
 <template>
   <ContextHolder />
-  <yc-button type="primary" @click="openDrawer">
+  <sue-button type="primary" @click="openDrawer">
     Open with hooks
-  </yc-button>
+  </sue-button>
 </template>
 ```

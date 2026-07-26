@@ -26,19 +26,19 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-layout>
-    <yc-layout-header class="demo-header">
+  <sue-layout>
+    <sue-layout-header class="demo-header">
       <div class="demo-logo" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="horizontal"
         :default-selected-keys="['2']"
         :items="items"
         class="demo-menu"
       />
-    </yc-layout-header>
-    <yc-layout-content class="demo-content">
-      <yc-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
+    </sue-layout-header>
+    <sue-layout-content class="demo-content">
+      <sue-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
       <div
         class="demo-content-box"
         :style="{
@@ -48,11 +48,11 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       >
         Content
       </div>
-    </yc-layout-content>
-    <yc-layout-footer class="demo-footer">
+    </sue-layout-content>
+    <sue-layout-footer class="demo-footer">
       Antdv Next ©{{ year }} Created by Ant UED
-    </yc-layout-footer>
-  </yc-layout>
+    </sue-layout-footer>
+  </sue-layout>
 </template>
 
 <style scoped>

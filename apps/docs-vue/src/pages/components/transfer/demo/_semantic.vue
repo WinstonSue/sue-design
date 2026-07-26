@@ -34,7 +34,7 @@ const mockData = Array.from({ length: 20 }).map((_, i) => ({
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-transfer
+      <sue-transfer
         show-search
         :titles="['Source', 'Target']"
         :data-source="mockData"
@@ -51,7 +51,7 @@ const mockData = Array.from({ length: 20 }).map((_, i) => ({
             Custom Footer
           </div>
         </template>
-      </yc-transfer>
+      </sue-transfer>
     </template>
   </SemanticPreview>
 </template>

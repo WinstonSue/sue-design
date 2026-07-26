@@ -26,9 +26,9 @@ describe('date-picker style extract', () => {
   it('uses affix color variables for status prefix icons', async () => {
     const styleText = await extractDatePickerStyle()
 
-    expect(styleText).toContain('--yc-date-picker-affix-color:inherit;')
-    expect(styleText).toContain('color:var(--yc-date-picker-affix-color);')
-    expect(styleText).toContain('--yc-date-picker-affix-color:var(--yc-color-error-affix);')
-    expect(styleText).toContain('--yc-date-picker-affix-color:var(--yc-color-warning-affix);')
+    expect(styleText).toContain('--sue-date-picker-affix-color:inherit;')
+    expect(styleText).toContain('color:var(--sue-date-picker-affix-color);')
+    expect(styleText).toContain('--sue-date-picker-affix-color:var(--sue-color-error-affix);')
+    expect(styleText).toContain('--sue-date-picker-affix-color:var(--sue-color-warning-affix);')
   })
 })

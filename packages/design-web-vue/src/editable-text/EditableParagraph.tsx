@@ -59,7 +59,7 @@ const EditableParagraph = defineComponent<
     }
   },
   {
-    name: 'YcEditableParagraph',
+    name: 'SueEditableParagraph',
     inheritAttrs: false,
   },
 )

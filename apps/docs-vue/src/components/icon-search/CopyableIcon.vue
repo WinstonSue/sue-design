@@ -65,10 +65,10 @@ async function handleClick() {
     @click="handleClick"
   >
     <component :is="iconComponent" />
-    <span class="ycicon-cls">
-      <yc-badge :dot="isNew">
+    <span class="sueicon-cls">
+      <sue-badge :dot="isNew">
         {{ name }}
-      </yc-badge>
+      </sue-badge>
     </span>
   </li>
 </template>
@@ -112,7 +112,7 @@ async function handleClick() {
   transform: scale(1.3);
 }
 
-.icon-item:hover :deep(.yc-badge) {
+.icon-item:hover :deep(.sue-badge) {
   color: #fff;
 }
 
@@ -143,7 +143,7 @@ async function handleClick() {
   opacity: 1;
 }
 
-.ycicon-cls {
+.sueicon-cls {
   display: block;
   font-family: 'Lucida Console', Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
   white-space: nowrap;
@@ -151,7 +151,7 @@ async function handleClick() {
   transform: scale(0.8);
 }
 
-.ycicon-cls :deep(.yc-badge) {
+.sueicon-cls :deep(.sue-badge) {
   transition: color 0.3s ease-in-out;
 }
 </style>

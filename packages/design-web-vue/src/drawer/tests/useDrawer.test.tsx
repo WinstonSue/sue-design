@@ -57,7 +57,7 @@ describe('drawer.useDrawer', () => {
     })
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('Hook Drawer')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Hook Drawer')
     expect(document.querySelector('.hook-drawer-content')?.textContent).toBe('Content')
 
     wrapper.unmount()
@@ -76,12 +76,12 @@ describe('drawer.useDrawer', () => {
     })
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('Destroy Drawer')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Destroy Drawer')
 
     instance.destroy()
     await waitFakeTimer(50, 20)
 
-    expect(document.querySelector('.yc-drawer-title')).toBeNull()
+    expect(document.querySelector('.sue-drawer-title')).toBeNull()
 
     wrapper.unmount()
   })
@@ -100,7 +100,7 @@ describe('drawer.useDrawer', () => {
     })
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('After')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('After')
     expect(document.querySelector('.drawer-before')).toBeNull()
     expect(document.querySelector('.drawer-after')?.textContent).toBe('After content')
 
@@ -122,7 +122,7 @@ describe('drawer.useDrawer', () => {
     }))
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('Functional After')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Functional After')
     expect(document.querySelector('.functional-after')?.textContent).toBe('After content')
 
     wrapper.unmount()
@@ -144,11 +144,11 @@ describe('drawer.useDrawer', () => {
     })
     await waitDrawerRender()
 
-    ;(document.querySelector('.yc-drawer-close') as HTMLButtonElement).click()
+    ;(document.querySelector('.sue-drawer-close') as HTMLButtonElement).click()
     await waitFakeTimer(50, 20)
 
     expect(onClose).toHaveBeenCalledTimes(1)
-    expect(document.querySelector('.yc-drawer-title')).toBeNull()
+    expect(document.querySelector('.sue-drawer-title')).toBeNull()
 
     wrapper.unmount()
   })
@@ -175,7 +175,7 @@ describe('drawer.useDrawer', () => {
 
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('Static Drawer')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Static Drawer')
     expect(document.querySelector('.static-drawer-before')?.textContent).toBe('Before content')
 
     instance.update({
@@ -184,14 +184,14 @@ describe('drawer.useDrawer', () => {
     })
     await waitDrawerRender()
 
-    expect(document.querySelector('.yc-drawer-title')?.textContent).toBe('Updated Static Drawer')
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Updated Static Drawer')
     expect(document.querySelector('.static-drawer-before')).toBeNull()
     expect(document.querySelector('.static-drawer-after')?.textContent).toBe('After content')
 
     instance.destroy()
     await waitFakeTimer(500, 20)
 
-    expect(document.querySelector('.yc-drawer-title')).toBeNull()
+    expect(document.querySelector('.sue-drawer-title')).toBeNull()
   })
 
   it('Drawer.open supports holderRender config', async () => {

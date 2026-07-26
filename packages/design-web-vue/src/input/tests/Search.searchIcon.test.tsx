@@ -7,7 +7,7 @@ describe('input.Search searchIcon', () => {
   it('renders the default SearchOutlined when enterButton is boolean and no searchIcon is supplied', () => {
     const wrapper = mount(Input.Search, { props: { enterButton: true } })
     // SearchOutlined renders an <svg> inside the search button.
-    const trigger = wrapper.find('.yc-input-search-btn')
+    const trigger = wrapper.find('.sue-input-search-btn')
     expect(trigger.exists()).toBe(true)
     expect(trigger.find('svg').exists()).toBe(true)
   })
@@ -16,8 +16,8 @@ describe('input.Search searchIcon', () => {
     const wrapper = mount(Input.Search, {
       props: { enterButton: true, searchIcon: h('span', { class: 'custom-search-icon' }, '🔍') },
     })
-    expect(wrapper.find('.yc-input-search-btn .custom-search-icon').exists()).toBe(true)
-    expect(wrapper.find('.yc-input-search-btn .custom-search-icon').text()).toBe('🔍')
+    expect(wrapper.find('.sue-input-search-btn .custom-search-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-search-btn .custom-search-icon').text()).toBe('🔍')
   })
 
   it('does not render an icon when enterButton is a non-boolean node', () => {
@@ -33,7 +33,7 @@ describe('input.Search searchIcon', () => {
       props: { enterButton: true, searchIcon: h('span', { class: 'from-prop' }, 'P') },
       slots: { searchIcon: () => h('span', { class: 'from-slot' }, 'S') },
     })
-    expect(wrapper.find('.yc-input-search-btn .from-slot').exists()).toBe(true)
-    expect(wrapper.find('.yc-input-search-btn .from-prop').exists()).toBe(false)
+    expect(wrapper.find('.sue-input-search-btn .from-slot').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-search-btn .from-prop').exists()).toBe(false)
   })
 })

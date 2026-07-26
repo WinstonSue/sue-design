@@ -34,6 +34,6 @@ const Simple = defineComponent(() => {
     )
   }
 }, {
-  name: 'YcEmptySimple',
+  name: 'SueEmptySimple',
 })
 export default Simple

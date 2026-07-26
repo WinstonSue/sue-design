@@ -49,15 +49,15 @@ const sharedProps = computed<ModalProps>(() => ({
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-button @click="modalOpen = true">
+  <sue-flex gap="middle">
+    <sue-button @click="modalOpen = true">
       Open Style Modal
-    </yc-button>
-    <yc-button type="primary" @click="modalFnOpen = true">
+    </sue-button>
+    <sue-button type="primary" @click="modalFnOpen = true">
       Open Function Modal
-    </yc-button>
+    </sue-button>
 
-    <yc-modal
+    <sue-modal
       v-bind="sharedProps"
       v-model:open="modalOpen"
       title="Custom Style Modal"
@@ -85,9 +85,9 @@ const sharedProps = computed<ModalProps>(() => ({
       <div :style="lineStyle">
         🎨 Powerful theme customization in every detail.
       </div>
-    </yc-modal>
+    </sue-modal>
 
-    <yc-modal
+    <sue-modal
       v-bind="sharedProps"
       v-model:open="modalFnOpen"
       title="Custom Function Modal"
@@ -116,8 +116,8 @@ const sharedProps = computed<ModalProps>(() => ({
       <div :style="lineStyle">
         🎨 Powerful theme customization in every detail.
       </div>
-    </yc-modal>
-  </yc-flex>
+    </sue-modal>
+  </sue-flex>
 </template>
 
 <style scoped>

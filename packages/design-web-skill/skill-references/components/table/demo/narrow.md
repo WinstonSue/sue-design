@@ -33,7 +33,7 @@ const dataSource: DataType[] = Array.from({ length: 200 }).map((_, key) => ({
 
 <template>
   <div style="width: 300px">
-    <yc-table
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       size="small"

@@ -23,7 +23,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-alert
+      <sue-alert
         closable
         title="Info Text"
         show-icon
@@ -32,16 +32,16 @@ const semantics = computed(() => [
         :classes="classes"
       >
         <template #action>
-          <yc-space direction="vertical">
-            <yc-button size="small" type="primary">
+          <sue-space direction="vertical">
+            <sue-button size="small" type="primary">
               Accept
-            </yc-button>
-            <yc-button size="small" danger ghost>
+            </sue-button>
+            <sue-button size="small" danger ghost>
               Decline
-            </yc-button>
-          </yc-space>
+            </sue-button>
+          </sue-space>
         </template>
-      </yc-alert>
+      </sue-alert>
     </template>
   </SemanticPreview>
 </template>

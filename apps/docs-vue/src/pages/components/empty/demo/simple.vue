@@ -11,5 +11,5 @@ import { Empty } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-empty :image="Empty.PRESENTED_IMAGE_SIMPLE" />
+  <sue-empty :image="Empty.PRESENTED_IMAGE_SIMPLE" />
 </template>

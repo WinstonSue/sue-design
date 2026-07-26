@@ -16,27 +16,27 @@ const gridStyle: CSSProperties = {
 </script>
 
 <template>
-  <yc-card title="Card Title">
-    <yc-card-grid :style="gridStyle">
+  <sue-card title="Card Title">
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :hoverable="false" :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :hoverable="false" :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-    <yc-card-grid :style="gridStyle">
+    </sue-card-grid>
+    <sue-card-grid :style="gridStyle">
       Content
-    </yc-card-grid>
-  </yc-card>
+    </sue-card-grid>
+  </sue-card>
 </template>

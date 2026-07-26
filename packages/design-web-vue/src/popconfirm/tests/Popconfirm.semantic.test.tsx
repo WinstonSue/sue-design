@@ -32,14 +32,14 @@ describe('popconfirm.Semantic', () => {
     await nextTick()
     await nextTick()
 
-    const root = document.querySelector('.yc-popconfirm')
+    const root = document.querySelector('.sue-popconfirm')
     expect(root?.classList.contains('custom-root')).toBe(true)
 
-    const title = document.querySelector('.yc-popconfirm-title')
+    const title = document.querySelector('.sue-popconfirm-title')
     expect(title?.classList.contains('custom-title')).toBe(true)
     expect((title as HTMLElement)?.style.color).toBe('red')
 
-    const content = document.querySelector('.yc-popconfirm-description')
+    const content = document.querySelector('.sue-popconfirm-description')
     expect(content?.classList.contains('custom-content')).toBe(true)
     expect((content as HTMLElement)?.style.color).toBe('blue')
 
@@ -68,10 +68,10 @@ describe('popconfirm.Semantic', () => {
 
     expect(classNamesFn).toHaveBeenCalled()
 
-    const root = document.querySelector('.yc-popconfirm')
+    const root = document.querySelector('.sue-popconfirm')
     expect(root?.classList.contains('fn-root')).toBe(true)
 
-    const title = document.querySelector('.yc-popconfirm-title')
+    const title = document.querySelector('.sue-popconfirm-title')
     expect(title?.classList.contains('fn-title')).toBe(true)
 
     wrapper.unmount()
@@ -102,12 +102,12 @@ describe('popconfirm.Semantic', () => {
     await nextTick()
     await nextTick()
 
-    const root = document.querySelector('.yc-popconfirm')
+    const root = document.querySelector('.sue-popconfirm')
     expect(root?.classList.contains('provider-root')).toBe(true)
     expect(root?.classList.contains('comp-root')).toBe(true)
     expect(root?.classList.contains('provider-cls')).toBe(true)
 
-    const title = document.querySelector('.yc-popconfirm-title')
+    const title = document.querySelector('.sue-popconfirm-title')
     expect(title?.classList.contains('provider-title')).toBe(true)
 
     wrapper.unmount()

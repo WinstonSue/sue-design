@@ -23,26 +23,26 @@ function onClose() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-radio-group v-model:value="placement">
-      <yc-radio value="top">
+  <sue-space>
+    <sue-radio-group v-model:value="placement">
+      <sue-radio value="top">
         top
-      </yc-radio>
-      <yc-radio value="right">
+      </sue-radio>
+      <sue-radio value="right">
         right
-      </yc-radio>
-      <yc-radio value="bottom">
+      </sue-radio>
+      <sue-radio value="bottom">
         bottom
-      </yc-radio>
-      <yc-radio value="left">
+      </sue-radio>
+      <sue-radio value="left">
         left
-      </yc-radio>
-    </yc-radio-group>
-    <yc-button type="primary" @click="showDrawer">
+      </sue-radio>
+    </sue-radio-group>
+    <sue-button type="primary" @click="showDrawer">
       Open
-    </yc-button>
-  </yc-space>
-  <yc-drawer
+    </sue-button>
+  </sue-space>
+  <sue-drawer
     v-model:open="open"
     title="Basic Drawer"
     :placement="placement"
@@ -52,5 +52,5 @@ function onClose() {
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>

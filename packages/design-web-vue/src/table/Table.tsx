@@ -81,7 +81,7 @@ const Table = defineComponent<
     )
   },
   {
-    name: 'YcTable',
+    name: 'SueTable',
     inheritAttrs: false,
   },
 )

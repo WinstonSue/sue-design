@@ -77,21 +77,21 @@ const treeData: TreeSelectProps['treeData'] = [
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
-    <yc-tree-select
+  <sue-flex vertical gap="large">
+    <sue-tree-select
       :tree-data="treeData"
       :classes="classes"
       :styles="stylesObject"
       placeholder="Object"
     />
-    <yc-tree-select
+    <sue-tree-select
       :tree-data="treeData"
       :classes="classes"
       :styles="stylesFn"
       placeholder="Function"
       size="medium"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style>

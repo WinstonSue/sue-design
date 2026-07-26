@@ -32,17 +32,17 @@ const items = [
 
 <template>
   <div>
-    <yc-radio-group v-model:value="mode" :style="{ marginBottom: '20px' }">
-      <yc-radio value="start">
+    <sue-radio-group v-model:value="mode" :style="{ marginBottom: '20px' }">
+      <sue-radio value="start">
         Start
-      </yc-radio>
-      <yc-radio value="end">
+      </sue-radio>
+      <sue-radio value="end">
         End
-      </yc-radio>
-      <yc-radio value="alternate">
+      </sue-radio>
+      <sue-radio value="alternate">
         Alternate
-      </yc-radio>
-    </yc-radio-group>
-    <yc-timeline :mode="mode" :items="items" />
+      </sue-radio>
+    </sue-radio-group>
+    <sue-timeline :mode="mode" :items="items" />
   </div>
 </template>

@@ -22,39 +22,39 @@ function onClose() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showDrawer">
+  <sue-button type="primary" @click="showDrawer">
     Open
-  </yc-button>
-  <yc-drawer
+  </sue-button>
+  <sue-drawer
     v-model:open="open"
     title="Drawer with bottom actions"
     :size="480"
     @close="onClose"
   >
-    <yc-flex vertical container="full">
-      <yc-flex
+    <sue-flex vertical container="full">
+      <sue-flex
         container="fill"
         style="overflow: auto; padding: 24px;"
       >
         <p v-for="index in 20" :key="index">
           Scrollable content line {{ index }}
         </p>
-      </yc-flex>
-      <yc-flex
+      </sue-flex>
+      <sue-flex
         container="fixed"
         justify="flex-end"
-        style="padding: 8px 24px; border-top: 1px solid var(--yc-color-split);"
+        style="padding: 8px 24px; border-top: 1px solid var(--sue-color-split);"
       >
-        <yc-space>
-          <yc-button @click="onClose">
+        <sue-space>
+          <sue-button @click="onClose">
             Cancel
-          </yc-button>
-          <yc-button type="primary" @click="onClose">
+          </sue-button>
+          <sue-button type="primary" @click="onClose">
             Submit
-          </yc-button>
-        </yc-space>
-      </yc-flex>
-    </yc-flex>
-  </yc-drawer>
+          </sue-button>
+        </sue-space>
+      </sue-flex>
+    </sue-flex>
+  </sue-drawer>
 </template>
 ```

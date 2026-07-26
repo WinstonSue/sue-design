@@ -41,7 +41,7 @@ const items = computed<MenuItemType[]>(() => [
 
 <template>
   <div>
-    <yc-switch
+    <sue-switch
       :checked="menuTheme === 'dark'"
       checked-children="Dark"
       un-checked-children="Light"
@@ -49,7 +49,7 @@ const items = computed<MenuItemType[]>(() => [
     />
     <br>
     <br>
-    <yc-menu
+    <sue-menu
       style="width: 256px"
       :open-keys="['sub1']"
       :selected-keys="[current]"

@@ -13,5 +13,5 @@ export default function useHasSider(
   }
   const childNodes = Array.isArray(children) ? children : [children]
 
-  return childNodes.some((node: any) => node?.type?.name === 'YcLayoutSider')
+  return childNodes.some((node: any) => node?.type?.name === 'SueLayoutSider')
 }

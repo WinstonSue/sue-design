@@ -17,7 +17,7 @@ describe('carousel', () => {
     const wrapper = mount(Carousel, {
       slots: { default: () => createSlides() },
     })
-    expect(wrapper.find('.yc-carousel').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel').exists()).toBe(true)
     expect(wrapper.find('.slick-slider').exists()).toBe(true)
   })
 
@@ -34,7 +34,7 @@ describe('carousel', () => {
       props: { rootClass: 'custom-carousel' },
       slots: { default: () => createSlides() },
     })
-    expect(wrapper.find('.yc-carousel').classes()).toContain('custom-carousel')
+    expect(wrapper.find('.sue-carousel').classes()).toContain('custom-carousel')
   })
 
   // ============ Dots tests ============
@@ -87,7 +87,7 @@ describe('carousel', () => {
       slots: { default: () => createSlides() },
     })
     expect(wrapper.find('.slick-dots-start').exists()).toBe(true)
-    expect(wrapper.find('.yc-carousel-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel-vertical').exists()).toBe(true)
   })
 
   it('should support dotPlacement end (vertical)', () => {
@@ -96,7 +96,7 @@ describe('carousel', () => {
       slots: { default: () => createSlides() },
     })
     expect(wrapper.find('.slick-dots-end').exists()).toBe(true)
-    expect(wrapper.find('.yc-carousel-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel-vertical').exists()).toBe(true)
   })
 
   // ============ Vertical tests ============
@@ -106,7 +106,7 @@ describe('carousel', () => {
       props: { dotPlacement: 'top' },
       slots: { default: () => createSlides() },
     })
-    expect(wrapper.find('.yc-carousel-vertical').exists()).toBe(false)
+    expect(wrapper.find('.sue-carousel-vertical').exists()).toBe(false)
   })
 
   it('should not be vertical when dotPlacement is bottom', () => {
@@ -114,7 +114,7 @@ describe('carousel', () => {
       props: { dotPlacement: 'bottom' },
       slots: { default: () => createSlides() },
     })
-    expect(wrapper.find('.yc-carousel-vertical').exists()).toBe(false)
+    expect(wrapper.find('.sue-carousel-vertical').exists()).toBe(false)
   })
 
   // ============ Effect tests ============
@@ -136,7 +136,7 @@ describe('carousel', () => {
         default: () => h(Carousel, null, { default: () => createSlides() }),
       },
     })
-    expect(wrapper.find('.yc-carousel-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel-rtl').exists()).toBe(true)
   })
 
   it('should not apply rtl class when vertical prop is explicitly set', () => {
@@ -146,8 +146,8 @@ describe('carousel', () => {
         default: () => h(Carousel, { vertical: true }, { default: () => createSlides() }),
       },
     })
-    expect(wrapper.find('.yc-carousel-rtl').exists()).toBe(false)
-    expect(wrapper.find('.yc-carousel-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel-rtl').exists()).toBe(false)
+    expect(wrapper.find('.sue-carousel-vertical').exists()).toBe(true)
   })
 
   // ============ Autoplay & dotDuration tests ============
@@ -157,7 +157,7 @@ describe('carousel', () => {
       props: { autoplay: true, autoplaySpeed: 5000 },
       slots: { default: () => createSlides() },
     })
-    const style = wrapper.find('.yc-carousel').attributes('style') || ''
+    const style = wrapper.find('.sue-carousel').attributes('style') || ''
     expect(style).not.toContain('--dot-duration')
   })
 
@@ -166,7 +166,7 @@ describe('carousel', () => {
       props: { autoplay: { dotDuration: true }, autoplaySpeed: 5000 },
       slots: { default: () => createSlides() },
     })
-    const style = wrapper.find('.yc-carousel').attributes('style') || ''
+    const style = wrapper.find('.sue-carousel').attributes('style') || ''
     expect(style).toContain('--dot-duration: 5000ms')
   })
 
@@ -178,7 +178,7 @@ describe('carousel', () => {
     })
     // arrows default is false, but SlickCarousel may still render hidden arrow buttons
     // just verify the prop works
-    expect(wrapper.find('.yc-carousel').exists()).toBe(true)
+    expect(wrapper.find('.sue-carousel').exists()).toBe(true)
   })
 
   it('should support arrows prop', () => {

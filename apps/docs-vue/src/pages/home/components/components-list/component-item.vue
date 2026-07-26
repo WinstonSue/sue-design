@@ -36,14 +36,14 @@ const circleStyle = computed(() => ({
     />
 
     <!-- Title -->
-    <yc-flex align="center" gap="small">
-      <yc-editable-text :level="4" style="font-weight: normal; margin: 0;">
+    <sue-flex align="center" gap="small">
+      <sue-editable-text :level="4" style="font-weight: normal; margin: 0;">
         {{ title }}
-      </yc-editable-text>
-      <yc-tag :color="tagColor">
+      </sue-editable-text>
+      <sue-tag :color="tagColor">
         {{ tagText }}
-      </yc-tag>
-    </yc-flex>
+      </sue-tag>
+    </sue-flex>
 
     <!-- Node Content -->
     <div class="antdv-components-list-card-node-wrap">
@@ -54,10 +54,10 @@ const circleStyle = computed(() => ({
 
 <style>
 .antdv-components-list-card {
-  border-radius: var(--yc-border-radius);
+  border-radius: var(--sue-border-radius);
   border: 1px solid transparent;
   background-color: #f5f8ff;
-  padding: var(--yc-padding-xl);
+  padding: var(--sue-padding-xl);
   flex: none;
   overflow: hidden;
   position: relative;
@@ -71,8 +71,8 @@ const circleStyle = computed(() => ({
 }
 
 .antdv-components-list-card-dark {
-  border-color: var(--yc-color-border);
-  background-color: var(--yc-color-bg-container);
+  border-color: var(--sue-color-border);
+  background-color: var(--sue-color-bg-container);
 }
 
 .antdv-components-list-card-circle {
@@ -86,7 +86,7 @@ const circleStyle = computed(() => ({
 }
 
 .antdv-components-list-card-node-wrap {
-  margin-top: var(--yc-padding-lg);
+  margin-top: var(--sue-padding-lg);
   flex: auto;
   display: flex;
   align-items: center;

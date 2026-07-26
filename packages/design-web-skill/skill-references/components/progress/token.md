@@ -3,7 +3,7 @@
 Use these variables through `theme.components.Progress`. This document lists definitions only and does not include values.
 
 ```vue
-<yc-config-provider
+<sue-config-provider
   :theme="{
     token: {
       // Global token configuration
@@ -16,7 +16,7 @@ Use these variables through `theme.components.Progress`. This document lists def
   }"
 >
   ...
-</yc-config-provider>
+</sue-config-provider>
 ```
 
 ## Token List

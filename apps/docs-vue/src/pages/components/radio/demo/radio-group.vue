@@ -35,12 +35,12 @@ const val = shallowRef()
 </script>
 
 <template>
-  <yc-radio-group v-model:value="val" :options="options">
+  <sue-radio-group v-model:value="val" :options="options">
     <template #labelRender="{ item }">
-      <yc-flex gap="small" justify="center" align="center" vertical>
+      <sue-flex gap="small" justify="center" align="center" vertical>
         <component :is="iconsMap[item.value]" />
         {{ item.label }}
-      </yc-flex>
+      </sue-flex>
     </template>
-  </yc-radio-group>
+  </sue-radio-group>
 </template>

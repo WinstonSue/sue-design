@@ -30,5 +30,5 @@ for (let i = 0; i < 100; i += 1) {
 </script>
 
 <template>
-  <yc-tree default-expand-all :height="400" :tree-data="treeData" />
+  <sue-tree default-expand-all :height="400" :tree-data="treeData" />
 </template>

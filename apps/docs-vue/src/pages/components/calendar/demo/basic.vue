@@ -13,5 +13,5 @@ const value = shallowRef()
 </script>
 
 <template>
-  <yc-calendar v-model:value="value" />
+  <sue-calendar v-model:value="value" />
 </template>

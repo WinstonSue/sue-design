@@ -316,7 +316,7 @@ const InternalBadge = defineComponent<
     }
   },
   {
-    name: 'YcBadge',
+    name: 'SueBadge',
     inheritAttrs: false,
   },
 )

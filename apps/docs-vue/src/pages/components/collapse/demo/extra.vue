@@ -59,7 +59,7 @@ const items = [
 </script>
 
 <template>
-  <yc-collapse
+  <sue-collapse
     :items="items"
     :default-active-key="['1']"
     :expand-icon-placement="expandIconPlacement"
@@ -67,5 +67,5 @@ const items = [
   />
   <br>
   <span>Expand Icon Placement: </span>
-  <yc-select v-model:value="expandIconPlacement" style="margin: 0 8px" :options="placementOptions" />
+  <sue-select v-model:value="expandIconPlacement" style="margin: 0 8px" :options="placementOptions" />
 </template>

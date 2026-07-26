@@ -13,23 +13,23 @@ const selectOptions = [
 </script>
 
 <template>
-  <yc-space>
-    <yc-tooltip title="Thanks for using antd. Have a nice day !">
-      <yc-button disabled>
+  <sue-space>
+    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+      <sue-button disabled>
         Disabled
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Thanks for using antd. Have a nice day !">
-      <yc-input disabled placeholder="disabled" />
-    </yc-tooltip>
-    <yc-tooltip title="Thanks for using antd. Have a nice day !">
-      <yc-input-number disabled :value="1" />
-    </yc-tooltip>
-    <yc-tooltip title="Thanks for using antd. Have a nice day !">
-      <yc-checkbox disabled />
-    </yc-tooltip>
-    <yc-tooltip title="Thanks for using antd. Have a nice day !">
-      <yc-select disabled :options="selectOptions" :value="selectOptions[0].value" />
-    </yc-tooltip>
-  </yc-space>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+      <sue-input disabled placeholder="disabled" />
+    </sue-tooltip>
+    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+      <sue-input-number disabled :value="1" />
+    </sue-tooltip>
+    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+      <sue-checkbox disabled />
+    </sue-tooltip>
+    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+      <sue-select disabled :options="selectOptions" :value="selectOptions[0].value" />
+    </sue-tooltip>
+  </sue-space>
 </template>

@@ -191,7 +191,7 @@ const InternalSpace = defineComponent<
     }
   },
   {
-    name: 'YcSpace',
+    name: 'SueSpace',
     inheritAttrs: false,
   },
 )

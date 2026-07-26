@@ -21,19 +21,19 @@ const conicColors = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-progress :percent="99.9" :stroke-color="twoColors" />
-    <yc-progress :percent="50" status="active" :stroke-color="{ from: '#108ee9', to: '#87d068' }" />
-    <yc-flex gap="small" wrap>
-      <yc-progress type="circle" :percent="90" :stroke-color="twoColors" />
-      <yc-progress type="circle" :percent="100" :stroke-color="twoColors" />
-      <yc-progress type="circle" :percent="93" :stroke-color="conicColors" />
-    </yc-flex>
-    <yc-flex gap="small" wrap>
-      <yc-progress type="dashboard" :percent="90" :stroke-color="twoColors" />
-      <yc-progress type="dashboard" :percent="100" :stroke-color="twoColors" />
-      <yc-progress type="dashboard" :percent="93" :stroke-color="conicColors" />
-    </yc-flex>
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-progress :percent="99.9" :stroke-color="twoColors" />
+    <sue-progress :percent="50" status="active" :stroke-color="{ from: '#108ee9', to: '#87d068' }" />
+    <sue-flex gap="small" wrap>
+      <sue-progress type="circle" :percent="90" :stroke-color="twoColors" />
+      <sue-progress type="circle" :percent="100" :stroke-color="twoColors" />
+      <sue-progress type="circle" :percent="93" :stroke-color="conicColors" />
+    </sue-flex>
+    <sue-flex gap="small" wrap>
+      <sue-progress type="dashboard" :percent="90" :stroke-color="twoColors" />
+      <sue-progress type="dashboard" :percent="100" :stroke-color="twoColors" />
+      <sue-progress type="dashboard" :percent="93" :stroke-color="conicColors" />
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

@@ -16,22 +16,22 @@ const size = shallowRef<SizeType>('medium')
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-radio-group v-model:value="size">
-      <yc-radio-button value="large">
+  <sue-space vertical :size="12">
+    <sue-radio-group v-model:value="size">
+      <sue-radio-button value="large">
         Large
-      </yc-radio-button>
-      <yc-radio-button value="medium">
+      </sue-radio-button>
+      <sue-radio-button value="medium">
       medium
-    </yc-radio-button>
-      <yc-radio-button value="small">
+    </sue-radio-button>
+      <sue-radio-button value="small">
         Small
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-date-picker :size="size" />
-    <yc-date-picker :size="size" picker="month" />
-    <yc-range-picker :size="size" />
-    <yc-date-picker :size="size" picker="week" />
-  </yc-space>
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-date-picker :size="size" />
+    <sue-date-picker :size="size" picker="month" />
+    <sue-range-picker :size="size" />
+    <sue-date-picker :size="size" picker="week" />
+  </sue-space>
 </template>
 ```

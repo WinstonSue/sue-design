@@ -25,32 +25,32 @@ describe('inputNumber.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-input-number')
+    const rootElement = wrapper.find('.sue-input-number')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-input-number-prefix')
+    const prefixElement = wrapper.find('.sue-input-number-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-input-number-suffix')
+    const suffixElement = wrapper.find('.sue-input-number-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
 
     // input
-    const inputElement = wrapper.find('.yc-input-number-input')
+    const inputElement = wrapper.find('.sue-input-number-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
 
     // actions
-    const actionsElement = wrapper.find('.yc-input-number-actions')
+    const actionsElement = wrapper.find('.sue-input-number-actions')
     expect(actionsElement.exists()).toBe(true)
     expect(actionsElement.classes()).toContain('custom-actions')
 
     // action (handler buttons)
-    const actionElements = wrapper.findAll('.yc-input-number-action')
+    const actionElements = wrapper.findAll('.sue-input-number-action')
     expect(actionElements.length).toBeGreaterThan(0)
     actionElements.forEach((el) => {
       expect(el.classes()).toContain('custom-action')
@@ -83,37 +83,37 @@ describe('inputNumber.Semantic', () => {
     })
 
     // root
-    const rootElement = wrapper.find('.yc-input-number')
+    const rootElement = wrapper.find('.sue-input-number')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('padding: 10px')
 
     // prefix
-    const prefixElement = wrapper.find('.yc-input-number-prefix')
+    const prefixElement = wrapper.find('.sue-input-number-prefix')
     expect(prefixElement.exists()).toBe(true)
     expect(prefixElement.classes()).toContain('custom-prefix')
     expect(prefixElement.attributes('style')).toContain('margin-right: 8px')
 
     // suffix
-    const suffixElement = wrapper.find('.yc-input-number-suffix')
+    const suffixElement = wrapper.find('.sue-input-number-suffix')
     expect(suffixElement.exists()).toBe(true)
     expect(suffixElement.classes()).toContain('custom-suffix')
     expect(suffixElement.attributes('style')).toContain('margin-left: 8px')
 
     // input
-    const inputElement = wrapper.find('.yc-input-number-input')
+    const inputElement = wrapper.find('.sue-input-number-input')
     expect(inputElement.exists()).toBe(true)
     expect(inputElement.classes()).toContain('custom-input')
     expect(inputElement.attributes('style')).toContain('line-height: 1.5')
 
     // actions
-    const actionsElement = wrapper.find('.yc-input-number-actions')
+    const actionsElement = wrapper.find('.sue-input-number-actions')
     expect(actionsElement.exists()).toBe(true)
     expect(actionsElement.classes()).toContain('custom-actions')
     expect(actionsElement.attributes('style')).toContain('width: 24px')
 
     // action (handler buttons)
-    const actionElements = wrapper.findAll('.yc-input-number-action')
+    const actionElements = wrapper.findAll('.sue-input-number-action')
     expect(actionElements.length).toBeGreaterThan(0)
     actionElements.forEach((el) => {
       expect(el.classes()).toContain('custom-action')
@@ -137,7 +137,7 @@ describe('inputNumber.Semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    const rootElement = wrapper.find('.yc-input-number')
+    const rootElement = wrapper.find('.sue-input-number')
     expect(rootElement.classes()).toContain('large-input-number')
   })
 })

@@ -186,7 +186,7 @@ const InternalPassword = defineComponent<
     }
   },
   {
-    name: 'YcInputPassword',
+    name: 'SueInputPassword',
     inheritAttrs: false,
   },
 )

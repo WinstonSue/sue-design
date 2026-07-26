@@ -20,5 +20,5 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 </script>
 
 <template>
-  <yc-tabs centered :items="items" />
+  <sue-tabs centered :items="items" />
 </template>

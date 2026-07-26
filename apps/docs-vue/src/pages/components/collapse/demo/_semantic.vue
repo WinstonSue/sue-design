@@ -34,7 +34,7 @@ const items = computed(() => [
   >
     <template #default="{ classes }">
       <div :style="{ position: 'absolute', inset: 0, margin: `${token.marginXL}px` }">
-        <yc-collapse
+        <sue-collapse
           :items="items"
           :default-active-key="['1']"
           :classes="classes"

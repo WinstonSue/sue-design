@@ -41,20 +41,20 @@ const disabledItems = [
 </script>
 
 <template>
-  <yc-space direction="vertical" size="large" style="width: 100%">
-    <yc-collapse
+  <sue-space direction="vertical" size="large" style="width: 100%">
+    <sue-collapse
       collapsible="header"
       :default-active-key="['1']"
       :items="headerItems"
     />
-    <yc-collapse
+    <sue-collapse
       collapsible="icon"
       :default-active-key="['1']"
       :items="iconItems"
     />
-    <yc-collapse
+    <sue-collapse
       collapsible="disabled"
       :items="disabledItems"
     />
-  </yc-space>
+  </sue-space>
 </template>

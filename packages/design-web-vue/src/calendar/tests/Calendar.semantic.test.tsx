@@ -35,27 +35,27 @@ describe('calendar.Semantic', () => {
     })
 
     // root - applied directly by Calendar
-    const rootElement = wrapper.find('.yc-picker-calendar')
+    const rootElement = wrapper.find('.sue-picker-calendar')
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('margin: 10px')
 
     // header - applied directly by Calendar
-    const headerElement = wrapper.find('.yc-picker-calendar-header')
+    const headerElement = wrapper.find('.sue-picker-calendar-header')
     expect(headerElement.classes()).toContain('custom-header')
     expect(headerElement.attributes('style')).toContain('padding: 5px')
 
     // body - applied by PickerPanel's PanelBody wrapper div
-    const bodyElement = wrapper.find('.yc-picker-body')
+    const bodyElement = wrapper.find('.sue-picker-body')
     expect(bodyElement.classes()).toContain('custom-body')
     expect(bodyElement.attributes('style')).toContain('padding: 8px')
 
     // content - applied by PickerPanel's PanelBody table
-    const contentElement = wrapper.find('.yc-picker-content')
+    const contentElement = wrapper.find('.sue-picker-content')
     expect(contentElement.classes()).toContain('custom-content')
     expect(contentElement.attributes('style')).toContain('border-color: red')
 
     // item - applied by PickerPanel's PanelBody td cells
-    const itemElement = wrapper.find('.yc-picker-cell')
+    const itemElement = wrapper.find('.sue-picker-cell')
     expect(itemElement.classes()).toContain('custom-item')
     expect(itemElement.attributes('style')).toContain('color: blue')
   })
@@ -93,16 +93,16 @@ describe('calendar.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-picker-calendar')
+    const rootElement = wrapper.find('.sue-picker-calendar')
     expect(rootElement.classes()).toContain('full-calendar')
-    const bodyElement = wrapper.find('.yc-picker-body')
+    const bodyElement = wrapper.find('.sue-picker-body')
     expect(bodyElement.classes()).toContain('full-body')
 
     await wrapper.setProps({ fullscreen: false })
 
-    const updatedRootElement = wrapper.find('.yc-picker-calendar')
+    const updatedRootElement = wrapper.find('.sue-picker-calendar')
     expect(updatedRootElement.classes()).toContain('mini-calendar')
-    const updatedBodyElement = wrapper.find('.yc-picker-body')
+    const updatedBodyElement = wrapper.find('.sue-picker-body')
     expect(updatedBodyElement.classes()).toContain('mini-body')
   })
 })

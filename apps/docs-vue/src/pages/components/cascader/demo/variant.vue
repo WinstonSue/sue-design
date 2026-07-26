@@ -7,10 +7,10 @@ Variants of Cascader, there are four variants: `outlined` `filled` `borderless` 
 </docs>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-cascader placeholder="Please select" variant="borderless" />
-    <yc-cascader placeholder="Please select" variant="filled" />
-    <yc-cascader placeholder="Please select" variant="outlined" />
-    <yc-cascader placeholder="Please select" variant="underlined" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-cascader placeholder="Please select" variant="borderless" />
+    <sue-cascader placeholder="Please select" variant="filled" />
+    <sue-cascader placeholder="Please select" variant="outlined" />
+    <sue-cascader placeholder="Please select" variant="underlined" />
+  </sue-flex>
 </template>

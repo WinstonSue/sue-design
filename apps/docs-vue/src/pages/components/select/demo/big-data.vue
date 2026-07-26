@@ -23,10 +23,10 @@ const value = shallowRef(['a10', 'c12'])
 </script>
 
 <template>
-  <yc-editable-text :level="4">
+  <sue-editable-text :level="4">
     {{ options?.length }} Items
-  </yc-editable-text>
-  <yc-select v-model:value="value" mode="multiple" style="width: 100%" placeholder="Please select" :options="options" />
+  </sue-editable-text>
+  <sue-select v-model:value="value" mode="multiple" style="width: 100%" placeholder="Please select" :options="options" />
 </template>
 
 <style scoped>

@@ -77,14 +77,14 @@ const stylesFnSearch: InputSearchProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="large">
-    <yc-input :classes="classes" placeholder="Object" name="input-object" />
-    <yc-input :classes="classes" :styles="stylesFn" placeholder="Function" size="medium" name="input-fn" />
-    <yc-textarea :classes="classes" :styles="stylesFnTextArea" placeholder="Textarea" show-count name="textarea-fn" />
-    <yc-input-password :classes="classes" :styles="stylesFnPassword" placeholder="Password" size="medium" name="password-fn" />
-    <yc-input-otp :classes="classes" :styles="stylesFnOTP" size="medium" :length="6" separator="*" name="otp-fn" />
-    <yc-input-search :classes="classes" :styles="stylesFnSearch" placeholder="Search" size="large" name="search-fn" />
-  </yc-flex>
+  <sue-flex vertical gap="large">
+    <sue-input :classes="classes" placeholder="Object" name="input-object" />
+    <sue-input :classes="classes" :styles="stylesFn" placeholder="Function" size="medium" name="input-fn" />
+    <sue-textarea :classes="classes" :styles="stylesFnTextArea" placeholder="Textarea" show-count name="textarea-fn" />
+    <sue-input-password :classes="classes" :styles="stylesFnPassword" placeholder="Password" size="medium" name="password-fn" />
+    <sue-input-otp :classes="classes" :styles="stylesFnOTP" size="medium" :length="6" separator="*" name="otp-fn" />
+    <sue-input-search :classes="classes" :styles="stylesFnSearch" placeholder="Search" size="large" name="search-fn" />
+  </sue-flex>
 </template>
 
 <style scoped>

@@ -35,26 +35,26 @@ function toggleCollapsed() {
 </script>
 
 <template>
-  <yc-layout>
-    <yc-layout-sider v-model:collapsed="collapsed" collapsible>
+  <sue-layout>
+    <sue-layout-sider v-model:collapsed="collapsed" collapsible>
       <div class="demo-logo-vertical" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="inline"
         :default-selected-keys="['1']"
         :items="items"
       />
-    </yc-layout-sider>
-    <yc-layout>
-      <yc-layout-header class="custom-header" :style="{ background: token.colorBgContainer }">
-        <yc-button type="text" class="trigger-button" @click="toggleCollapsed">
+    </sue-layout-sider>
+    <sue-layout>
+      <sue-layout-header class="custom-header" :style="{ background: token.colorBgContainer }">
+        <sue-button type="text" class="trigger-button" @click="toggleCollapsed">
           <template #icon>
             <MenuUnfoldOutlined v-if="collapsed" />
             <MenuFoldOutlined v-else />
           </template>
-        </yc-button>
-      </yc-layout-header>
-      <yc-layout-content
+        </sue-button>
+      </sue-layout-header>
+      <sue-layout-content
         class="custom-content"
         :style="{
           background: token.colorBgContainer,
@@ -62,9 +62,9 @@ function toggleCollapsed() {
         }"
       >
         Content
-      </yc-layout-content>
-    </yc-layout>
-  </yc-layout>
+      </sue-layout-content>
+    </sue-layout>
+  </sue-layout>
 </template>
 
 <style scoped>

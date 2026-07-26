@@ -51,16 +51,16 @@ function onDownload() {
 </script>
 
 <template>
-  <yc-image-preview-group
+  <sue-image-preview-group
     :preview="{
       onChange: handlePreviewChange,
     }"
   >
     <template v-for="(item, index) in imageList" :key="index">
-      <yc-image :alt="`image-${index}`" :src="item" :width="200" />
+      <sue-image :alt="`image-${index}`" :src="item" :width="200" />
     </template>
     <template #actionsRender="_, { transform, actions }">
-      <yc-space :size="12" class="toolbar-wrapper">
+      <sue-space :size="12" class="toolbar-wrapper">
         <LeftOutlined :disabled="current === 0" @click="actions.onActive(-1)" />
         <RightOutlined :disabled="current === imageList.length - 1" @click="actions.onActive(1)" />
         <DownloadOutlined @click="onDownload" />
@@ -71,9 +71,9 @@ function onDownload() {
         <ZoomOutOutlined :disabled="transform.scale === 1" @click="actions.onZoomOut" />
         <ZoomInOutlined :disabled="transform.scale === 50" @click="actions.onZoomIn" />
         <UndoOutlined @click="actions.onReset" />
-      </yc-space>
+      </sue-space>
     </template>
-  </yc-image-preview-group>
+  </sue-image-preview-group>
 </template>
 
 <style scoped>
@@ -85,17 +85,17 @@ function onDownload() {
   border-radius: 100px;
 }
 
-.toolbar-wrapper .ycicon {
+.toolbar-wrapper .sueicon {
   padding: 12px;
   cursor: pointer;
 }
 
-.toolbar-wrapper .ycicon[disabled='true'] {
+.toolbar-wrapper .sueicon[disabled='true'] {
   cursor: not-allowed;
   opacity: 0.3;
 }
 
-.toolbar-wrapper .ycicon:hover {
+.toolbar-wrapper .sueicon:hover {
   opacity: 0.3;
 }
 </style>

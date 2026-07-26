@@ -38,7 +38,7 @@ const CollapsePanel = defineComponent<
     return () => null
   },
   {
-    name: 'YcCollapsePanel',
+    name: 'SueCollapsePanel',
     inheritAttrs: false,
   },
 )

@@ -140,3 +140,123 @@ body {
   color: #cf1322;
   background: #fff1f0;
 }
+
+.docs-react-route-error {
+  padding: 24px;
+  max-width: 720px;
+}
+
+.docs-react-route-error pre {
+  white-space: pre-wrap;
+  background: #fff1f0;
+  border: 1px solid #ffa39e;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.docs-react-route-error-hint {
+  color: #666;
+  font-size: 13px;
+}
+
+.docs-react-semantic {
+  margin: 16px 0 24px;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.docs-react-semantic-name {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.docs-react-semantic-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .docs-react-semantic-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.docs-react-semantic-preview {
+  min-height: 120px;
+  padding: 16px;
+  border: 1px dashed #f0f0f0;
+  border-radius: 8px;
+}
+
+.docs-react-semantic-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.docs-react-semantic-list button {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #f0f0f0;
+  border-radius: 6px;
+  background: #fff;
+  padding: 8px 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.docs-react-semantic-list button.is-active {
+  border-color: #1677ff;
+  background: #e6f4ff;
+}
+
+.docs-react-semantic-ver {
+  font-size: 12px;
+  color: #999;
+}
+
+.docs-react-semantic-desc {
+  font-size: 12px;
+  color: #666;
+}
+
+.docs-react-semantic-active {
+  outline: 2px solid #1677ff;
+  outline-offset: 2px;
+}
+
+.docs-react-token-table {
+  margin: 16px 0 24px;
+}
+
+.docs-react-token-toggle {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.docs-react-token-sample {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  overflow: auto;
+}
+
+.docs-react-token-grid {
+  width: 100%;
+  margin-bottom: 16px;
+}

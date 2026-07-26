@@ -25,39 +25,39 @@ onMounted(() => {
 </script>
 
 <template>
-  <yc-flex vertical gap="small">
-    <yc-editable-text :level="5">
+  <sue-flex vertical gap="small">
+    <sue-editable-text :level="5">
       With `getPopupContainer`
-    </yc-editable-text>
+    </sue-editable-text>
     <div ref="containerRef1" class="tooltip-overflow-container">
       <div class="tooltip-overflow-inner">
-        <yc-tooltip placement="left" title="Prompt Text" :get-popup-container="getPopupContainer">
-          <yc-button>Adjust automatically / 自动调整</yc-button>
-        </yc-tooltip>
-        <yc-tooltip
+        <sue-tooltip placement="left" title="Prompt Text" :get-popup-container="getPopupContainer">
+          <sue-button>Adjust automatically / 自动调整</sue-button>
+        </sue-tooltip>
+        <sue-tooltip
           placement="left"
           title="Prompt Text"
           :get-popup-container="getPopupContainer"
           :auto-adjust-overflow="false"
         >
-          <yc-button>Ignore / 不处理</yc-button>
-        </yc-tooltip>
+          <sue-button>Ignore / 不处理</sue-button>
+        </sue-tooltip>
       </div>
     </div>
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       Without `getPopupContainer`
-    </yc-editable-text>
+    </sue-editable-text>
     <div ref="containerRef2" class="tooltip-overflow-container">
       <div class="tooltip-overflow-inner">
-        <yc-tooltip placement="left" title="Prompt Text">
-          <yc-button>Adjust automatically / 自动调整</yc-button>
-        </yc-tooltip>
-        <yc-tooltip placement="left" title="Prompt Text" :auto-adjust-overflow="false">
-          <yc-button>Ignore / 不处理</yc-button>
-        </yc-tooltip>
+        <sue-tooltip placement="left" title="Prompt Text">
+          <sue-button>Adjust automatically / 自动调整</sue-button>
+        </sue-tooltip>
+        <sue-tooltip placement="left" title="Prompt Text" :auto-adjust-overflow="false">
+          <sue-button>Ignore / 不处理</sue-button>
+        </sue-tooltip>
       </div>
     </div>
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

@@ -50,14 +50,14 @@ describe('modal style extract', () => {
   it('uses content padding tokens for regular modal sections without changing confirm layout', async () => {
     const styleText = await extractModalStyle()
 
-    expect(styleText).toContain('.yc-modal .yc-modal-container{')
-    expect(styleText).toContain('padding:var(--yc-modal-content-padding);')
-    expect(styleText).toContain('.yc-modal .yc-modal-header{')
-    expect(styleText).toContain('padding:var(--yc-modal-header-padding);')
-    expect(styleText).toContain('.yc-modal .yc-modal-body{')
-    expect(styleText).toContain('padding:var(--yc-modal-body-padding);')
+    expect(styleText).toContain('.sue-modal .sue-modal-container{')
+    expect(styleText).toContain('padding:var(--sue-modal-content-padding);')
+    expect(styleText).toContain('.sue-modal .sue-modal-header{')
+    expect(styleText).toContain('padding:var(--sue-modal-header-padding);')
+    expect(styleText).toContain('.sue-modal .sue-modal-body{')
+    expect(styleText).toContain('padding:var(--sue-modal-body-padding);')
 
-    expect(styleText).toContain('.yc-modal-confirm.yc-modal .yc-modal-container{padding:var(--yc-padding-content-vertical-lg) var(--yc-padding-content-horizontal-lg);}')
-    expect(styleText).toContain('.yc-modal-confirm.yc-modal .yc-modal-body{padding:var(--yc-modal-confirm-body-padding);}')
+    expect(styleText).toContain('.sue-modal-confirm.sue-modal .sue-modal-container{padding:var(--sue-padding-content-vertical-lg) var(--sue-padding-content-horizontal-lg);}')
+    expect(styleText).toContain('.sue-modal-confirm.sue-modal .sue-modal-body{padding:var(--sue-modal-confirm-body-padding);}')
   })
 })

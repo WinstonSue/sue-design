@@ -39,7 +39,7 @@ describe('cascader style extract', () => {
   it('moves ellipsis styles to the content container', async () => {
     const styleText = await extractCascaderStyle()
 
-    expect(styleText).toContain('.yc-cascader-menu-item-content')
+    expect(styleText).toContain('.sue-cascader-menu-item-content')
     expect(styleText).toContain('min-width:0')
     expect(styleText).toContain('max-width:400px')
   })

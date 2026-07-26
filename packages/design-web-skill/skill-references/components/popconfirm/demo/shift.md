@@ -26,11 +26,11 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <yc-popconfirm title="Thanks for using antd. Have a nice day !" :open="open">
-      <yc-button type="primary">
+    <sue-popconfirm title="Thanks for using antd. Have a nice day !" :open="open">
+      <sue-button type="primary">
         Scroll The Window
-      </yc-button>
-    </yc-popconfirm>
+      </sue-button>
+    </sue-popconfirm>
   </div>
 </template>
 ```

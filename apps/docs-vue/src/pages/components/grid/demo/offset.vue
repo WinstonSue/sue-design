@@ -9,25 +9,25 @@
 </docs>
 
 <template>
-  <yc-row>
-    <yc-col :span="8">
+  <sue-row>
+    <sue-col :span="8">
       col-8
-    </yc-col>
-    <yc-col :span="8" :offset="8">
+    </sue-col>
+    <sue-col :span="8" :offset="8">
       col-8
-    </yc-col>
-  </yc-row>
-  <yc-row>
-    <yc-col :span="6" :offset="6">
+    </sue-col>
+  </sue-row>
+  <sue-row>
+    <sue-col :span="6" :offset="6">
       col-6 col-offset-6
-    </yc-col>
-    <yc-col :span="6" :offset="6">
+    </sue-col>
+    <sue-col :span="6" :offset="6">
       col-6 col-offset-6
-    </yc-col>
-  </yc-row>
-  <yc-row>
-    <yc-col :span="12" :offset="6">
+    </sue-col>
+  </sue-row>
+  <sue-row>
+    <sue-col :span="12" :offset="6">
       col-12 col-offset-6
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>

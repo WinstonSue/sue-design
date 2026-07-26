@@ -228,7 +228,7 @@ const Statistic = defineComponent<
     }
   },
   {
-    name: 'YcStatistic',
+    name: 'SueStatistic',
     inheritAttrs: false,
   },
 )

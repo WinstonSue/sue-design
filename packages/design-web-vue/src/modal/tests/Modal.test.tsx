@@ -27,7 +27,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    expect(document.querySelectorAll('.yc-modal-confirm-btns .yc-btn')).toHaveLength(1)
+    expect(document.querySelectorAll('.sue-modal-confirm-btns .sue-btn')).toHaveLength(1)
   })
 
   it('modal.confirm should show cancel button by default', async () => {
@@ -38,7 +38,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    expect(document.querySelectorAll('.yc-modal-confirm-btns .yc-btn')).toHaveLength(2)
+    expect(document.querySelectorAll('.sue-modal-confirm-btns .sue-btn')).toHaveLength(2)
   })
 
   it('modal.confirm should support locale from holderRender config', async () => {
@@ -57,7 +57,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    const buttons = Array.from(document.querySelectorAll('.yc-modal-confirm-btns .yc-btn'))
+    const buttons = Array.from(document.querySelectorAll('.sue-modal-confirm-btns .sue-btn'))
       .map(node => node.textContent?.replace(/\s+/g, '').trim())
 
     expect(buttons).toEqual(['取消', '确定'])
@@ -73,7 +73,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    const buttons = Array.from(document.querySelectorAll('.yc-modal-confirm-btns .yc-btn'))
+    const buttons = Array.from(document.querySelectorAll('.sue-modal-confirm-btns .sue-btn'))
       .map(node => node.textContent?.replace(/\s+/g, '').trim())
 
     expect(buttons).toEqual(['取消', '确定'])
@@ -88,7 +88,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    expect(document.querySelector('.yc-modal-confirm-btns')).toBeNull()
+    expect(document.querySelector('.sue-modal-confirm-btns')).toBeNull()
   })
 
   it('modal.confirm should support footer render function', async () => {
@@ -116,7 +116,7 @@ describe('modal static', () => {
     expect(document.querySelector('.custom-confirm-footer')).toBeTruthy()
     expect(document.querySelector('.custom-confirm-footer .origin-node')).toBeTruthy()
     expect(document.querySelector('.custom-confirm-footer')?.textContent).toContain('Custom')
-    expect(document.querySelectorAll('.custom-confirm-footer .yc-btn').length).toBeGreaterThanOrEqual(2)
+    expect(document.querySelectorAll('.custom-confirm-footer .sue-btn').length).toBeGreaterThanOrEqual(2)
   })
 
   it('modal.open should render, update and destroy regular modal', async () => {
@@ -127,7 +127,7 @@ describe('modal static', () => {
 
     await waitFakeTimer(1, 5)
 
-    expect(document.querySelector('.yc-modal-title')?.textContent).toBe('Open Modal')
+    expect(document.querySelector('.sue-modal-title')?.textContent).toBe('Open Modal')
     expect(document.querySelector('.modal-open-before')?.textContent).toBe('Before content')
 
     instance.update({
@@ -136,14 +136,14 @@ describe('modal static', () => {
     })
     await waitFakeTimer(1, 5)
 
-    expect(document.querySelector('.yc-modal-title')?.textContent).toBe('Updated Modal')
+    expect(document.querySelector('.sue-modal-title')?.textContent).toBe('Updated Modal')
     expect(document.querySelector('.modal-open-before')).toBeNull()
     expect(document.querySelector('.modal-open-after')?.textContent).toBe('After content')
 
     instance.destroy()
     await waitFakeTimer(500, 20)
 
-    expect(document.querySelector('.yc-modal-title')).toBeNull()
+    expect(document.querySelector('.sue-modal-title')).toBeNull()
   })
 
   it('modal.open should support holderRender config', async () => {
@@ -194,7 +194,7 @@ describe('modal static', () => {
 
     expect(footer).toHaveBeenCalled()
     expect(document.querySelector('.hook-confirm-footer')).toBeTruthy()
-    expect(document.querySelectorAll('.hook-confirm-footer .yc-btn')).toHaveLength(2)
+    expect(document.querySelectorAll('.hook-confirm-footer .sue-btn')).toHaveLength(2)
 
     wrapper.unmount()
   })
@@ -239,7 +239,7 @@ describe('modal integration', () => {
     await waitFakeTimer(20, 10)
 
     const popupInput = document.getElementById('modal-popover-input') as HTMLInputElement | null
-    const modalElement = document.querySelector('.yc-modal')
+    const modalElement = document.querySelector('.sue-modal')
     expect(popupInput).not.toBeNull()
     expect(modalElement?.contains(popupInput!)).toBe(false)
 
@@ -280,7 +280,7 @@ describe('modal integration', () => {
     await waitFakeTimer(20, 10)
 
     const popupInput = document.getElementById('modal-click-popover-input') as HTMLInputElement | null
-    const modalElement = document.querySelector('.yc-modal')
+    const modalElement = document.querySelector('.sue-modal')
     expect(popupInput).not.toBeNull()
     expect(modalElement?.contains(popupInput!)).toBe(false)
 
@@ -304,8 +304,8 @@ describe('modal integration', () => {
 
     await waitFakeTimer(20, 10)
 
-    expect(document.querySelector('.yc-modal')).toBeTruthy()
-    expect(document.querySelector('.yc-modal-footer')).toBeNull()
+    expect(document.querySelector('.sue-modal')).toBeTruthy()
+    expect(document.querySelector('.sue-modal-footer')).toBeNull()
 
     wrapper.unmount()
   })

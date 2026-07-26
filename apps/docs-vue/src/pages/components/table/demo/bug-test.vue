@@ -37,7 +37,7 @@ function transformCellText({ text, column, record }: any) {
 </script>
 
 <template>
-  <yc-config-provider :transform-cell-text="transformCellText">
-    <yc-table :columns="columns" :data-source="dataSource" bordered />
-  </yc-config-provider>
+  <sue-config-provider :transform-cell-text="transformCellText">
+    <sue-table :columns="columns" :data-source="dataSource" bordered />
+  </sue-config-provider>
 </template>

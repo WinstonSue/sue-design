@@ -12,37 +12,37 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :button="{
       classes: {
         root: 'linear-gradient-button',
       },
     }"
   >
-    <yc-space>
-      <yc-button type="primary" size="large">
+    <sue-space>
+      <sue-button type="primary" size="large">
         <template #icon>
           <AntDesignOutlined />
         </template>
         Gradient Button
-      </yc-button>
-      <yc-button size="large">
+      </sue-button>
+      <sue-button size="large">
         Button
-      </yc-button>
-    </yc-space>
-  </yc-config-provider>
+      </sue-button>
+    </sue-space>
+  </sue-config-provider>
 </template>
 
 <style>
-.linear-gradient-button.yc-btn-primary:not([disabled]):not(.yc-btn-dangerous) {
+.linear-gradient-button.sue-btn-primary:not([disabled]):not(.sue-btn-dangerous) {
   position: relative;
 }
 
-.linear-gradient-button.yc-btn-primary:not([disabled]):not(.yc-btn-dangerous) > span {
+.linear-gradient-button.sue-btn-primary:not([disabled]):not(.sue-btn-dangerous) > span {
   position: relative;
 }
 
-.linear-gradient-button.yc-btn-primary:not([disabled]):not(.yc-btn-dangerous)::before {
+.linear-gradient-button.sue-btn-primary:not([disabled]):not(.sue-btn-dangerous)::before {
   content: '';
   background: linear-gradient(135deg, #6253e1, #04befe);
   position: absolute;
@@ -52,7 +52,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
   border-radius: inherit;
 }
 
-.linear-gradient-button.yc-btn-primary:not([disabled]):not(.yc-btn-dangerous):hover::before {
+.linear-gradient-button.sue-btn-primary:not([disabled]):not(.sue-btn-dangerous):hover::before {
   opacity: 0;
 }
 </style>

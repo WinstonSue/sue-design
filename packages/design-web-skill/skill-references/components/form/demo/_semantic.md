@@ -39,7 +39,7 @@ onMounted(() => {
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-form
+      <sue-form
         ref="formRef"
         name="basic"
         :label-col="{ span: 8 }"
@@ -49,15 +49,15 @@ onMounted(() => {
         autocomplete="off"
         :classes="classes"
       >
-        <yc-form-item
+        <sue-form-item
           label="Username"
           name="username"
           help="Use 4 to 16 characters."
           :rules="[{ required: true, message: 'Please input your username!' }]"
         >
-          <yc-input />
-        </yc-form-item>
-        <yc-form-item
+          <sue-input />
+        </sue-form-item>
+        <sue-form-item
           label="Password"
           name="password"
           extra="Password must contain letters and numbers."
@@ -66,9 +66,9 @@ onMounted(() => {
             { min: 8, message: 'Use at least 8 characters.' },
           ]"
         >
-          <yc-input-password />
-        </yc-form-item>
-      </yc-form>
+          <sue-input-password />
+        </sue-form-item>
+      </sue-form>
     </template>
   </SemanticPreview>
 </template>

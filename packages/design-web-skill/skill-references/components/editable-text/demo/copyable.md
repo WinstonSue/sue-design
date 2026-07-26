@@ -27,21 +27,21 @@ const asyncCopyConfig = {
 </script>
 
 <template>
-  <yc-editable-paragraph copyable>
+  <sue-editable-paragraph copyable>
     This is a copyable text.
-  </yc-editable-paragraph>
-  <yc-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
+  </sue-editable-paragraph>
+  <sue-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
     Replace copy text.
-  </yc-editable-paragraph>
-  <yc-editable-paragraph :copyable="customCopyConfig">
+  </sue-editable-paragraph>
+  <sue-editable-paragraph :copyable="customCopyConfig">
     Custom Copy icon and replace tooltips text.
-  </yc-editable-paragraph>
-  <yc-editable-paragraph :copyable="{ tooltips: false }">
+  </sue-editable-paragraph>
+  <sue-editable-paragraph :copyable="{ tooltips: false }">
     Hide Copy tooltips.
-  </yc-editable-paragraph>
-  <yc-editable-paragraph :copyable="asyncCopyConfig">
+  </sue-editable-paragraph>
+  <sue-editable-paragraph :copyable="asyncCopyConfig">
     Request copy text.
-  </yc-editable-paragraph>
-  <yc-editable-text :copyable="{ text: 'text to be copied' }" />
+  </sue-editable-paragraph>
+  <sue-editable-text :copyable="{ text: 'text to be copied' }" />
 </template>
 ```

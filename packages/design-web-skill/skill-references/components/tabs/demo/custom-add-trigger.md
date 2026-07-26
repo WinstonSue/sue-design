@@ -64,11 +64,11 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 <template>
   <div>
     <div style="margin-bottom: 16px;">
-      <yc-button @click="add">
+      <sue-button @click="add">
         ADD
-      </yc-button>
+      </sue-button>
     </div>
-    <yc-tabs
+    <sue-tabs
       v-model:active-key="activeKey"
       type="editable-card"
       hide-add

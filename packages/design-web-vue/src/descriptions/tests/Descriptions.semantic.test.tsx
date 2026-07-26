@@ -31,19 +31,19 @@ describe('descriptions.Semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-descriptions')
+    const root = wrapper.find('.sue-descriptions')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('background-color: rgb(240, 240, 240)')
 
-    const header = wrapper.find('.yc-descriptions-header')
+    const header = wrapper.find('.sue-descriptions-header')
     expect(header.classes()).toContain('custom-header')
     expect(header.attributes('style')).toContain('padding: 10px')
 
-    const title = wrapper.find('.yc-descriptions-title')
+    const title = wrapper.find('.sue-descriptions-title')
     expect(title.classes()).toContain('custom-title')
     expect(title.attributes('style')).toContain('font-weight: bold')
 
-    const extra = wrapper.find('.yc-descriptions-extra')
+    const extra = wrapper.find('.sue-descriptions-extra')
     expect(extra.classes()).toContain('custom-extra')
     expect(extra.attributes('style')).toContain('color: red')
   })
@@ -62,8 +62,8 @@ describe('descriptions.Semantic', () => {
       },
     })
     // In non-bordered: label/content are in spans inside container
-    const labelSpan = wrapper.find('.yc-descriptions-item-label')
-    const contentSpan = wrapper.find('.yc-descriptions-item-content')
+    const labelSpan = wrapper.find('.sue-descriptions-item-label')
+    const contentSpan = wrapper.find('.sue-descriptions-item-content')
     expect(labelSpan.exists()).toBe(true)
     expect(contentSpan.exists()).toBe(true)
   })
@@ -96,11 +96,11 @@ describe('descriptions.Semantic', () => {
     expect(classesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-descriptions')
+    const root = wrapper.find('.sue-descriptions')
     expect(root.classes()).toContain('bordered-root')
     expect(root.attributes('style')).toContain('border: 1px solid red')
 
-    const header = wrapper.find('.yc-descriptions-header')
+    const header = wrapper.find('.sue-descriptions-header')
     expect(header.classes()).toContain('bordered-header')
   })
 
@@ -124,17 +124,17 @@ describe('descriptions.Semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-descriptions')
+    const root = wrapper.find('.sue-descriptions')
     expect(root.classes()).toContain('ctx-root')
     expect(root.classes()).toContain('comp-root')
     const rootStyle = root.attributes('style') ?? ''
     expect(rootStyle).toContain('margin: 10px')
     expect(rootStyle).toContain('padding: 5px')
 
-    const title = wrapper.find('.yc-descriptions-title')
+    const title = wrapper.find('.sue-descriptions-title')
     expect(title.classes()).toContain('ctx-title')
 
-    const header = wrapper.find('.yc-descriptions-header')
+    const header = wrapper.find('.sue-descriptions-header')
     expect(header.classes()).toContain('comp-header')
     expect(header.attributes('style')).toContain('background-color: rgb(255, 255, 0)')
   })

@@ -81,7 +81,7 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :show-sorter-tooltip="{ target: 'sorter-icon' }"

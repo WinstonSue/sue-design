@@ -52,7 +52,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 
 <template>
   <div>
-    <yc-transfer
+    <sue-transfer
       v-model:target-keys="targetKeys"
       v-model:selected-keys="selectedKeys"
       :data-source="mockData"
@@ -64,7 +64,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
       @select-change="handleSelectChange"
       @scroll="handleScroll"
     />
-    <yc-switch
+    <sue-switch
       v-model:checked="disabled"
       checked-children="disabled"
       un-checked-children="disabled"

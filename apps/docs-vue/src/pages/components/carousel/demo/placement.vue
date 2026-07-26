@@ -16,21 +16,21 @@ const dotPlacement = ref<DotPlacement>('top')
 </script>
 
 <template>
-  <yc-radio-group v-model:value="dotPlacement" style="margin-bottom: 8px">
-    <yc-radio-button value="top">
+  <sue-radio-group v-model:value="dotPlacement" style="margin-bottom: 8px">
+    <sue-radio-button value="top">
       Top
-    </yc-radio-button>
-    <yc-radio-button value="bottom">
+    </sue-radio-button>
+    <sue-radio-button value="bottom">
       Bottom
-    </yc-radio-button>
-    <yc-radio-button value="start">
+    </sue-radio-button>
+    <sue-radio-button value="start">
       Start
-    </yc-radio-button>
-    <yc-radio-button value="end">
+    </sue-radio-button>
+    <sue-radio-button value="end">
       End
-    </yc-radio-button>
-  </yc-radio-group>
-  <yc-carousel :dot-placement="dotPlacement">
+    </sue-radio-button>
+  </sue-radio-group>
+  <sue-carousel :dot-placement="dotPlacement">
     <div>
       <h3 class="custom-carousel-item">
         1
@@ -51,5 +51,5 @@ const dotPlacement = ref<DotPlacement>('top')
         4
       </h3>
     </div>
-  </yc-carousel>
+  </sue-carousel>
 </template>

@@ -34,20 +34,20 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-mentions
+  <sue-flex vertical gap="middle">
+    <sue-mentions
       default-value="@afc163"
       status="error"
       :options="options"
       @change="handleChange"
       @select="handleSelect"
     />
-    <yc-mentions
+    <sue-mentions
       default-value="@afc163"
       status="warning"
       :options="options"
       @change="handleChange"
       @select="handleSelect"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

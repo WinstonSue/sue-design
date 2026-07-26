@@ -32,5 +32,5 @@ const presets = computed(() => genPresets({
 </script>
 
 <template>
-  <yc-color-picker v-model:value="color" :presets="presets" />
+  <sue-color-picker v-model:value="color" :presets="presets" />
 </template>

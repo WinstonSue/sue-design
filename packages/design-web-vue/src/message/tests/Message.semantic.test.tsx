@@ -32,15 +32,15 @@ describe('message.Semantic', () => {
       attachTo: document.body,
     })
 
-    const root = document.querySelector('.yc-message-notice')
+    const root = document.querySelector('.sue-message-notice')
     expect(root?.classList.contains('custom-root')).toBe(true)
     expect((root as HTMLElement)?.style.margin).toBe('10px')
 
-    const icon = document.querySelector('.yc-message-notice-icon')
+    const icon = document.querySelector('.sue-message-notice-icon')
     expect(icon?.classList.contains('custom-icon')).toBe(true)
     expect((icon as HTMLElement)?.style.color).toBe('red')
 
-    const titleEl = document.querySelector('.yc-message-notice-title')
+    const titleEl = document.querySelector('.sue-message-notice-title')
     expect(titleEl).toBeTruthy()
     expect(titleEl?.classList.contains('custom-title')).toBe(true)
     expect(titleEl?.textContent).toContain('Semantic Test')
@@ -65,10 +65,10 @@ describe('message.Semantic', () => {
 
     expect(classNamesFn).toHaveBeenCalled()
 
-    const root = document.querySelector('.yc-message-notice')
+    const root = document.querySelector('.sue-message-notice')
     expect(root?.classList.contains('fn-root')).toBe(true)
 
-    const icon = document.querySelector('.yc-message-notice-icon')
+    const icon = document.querySelector('.sue-message-notice-icon')
     expect(icon?.classList.contains('fn-icon')).toBe(true)
 
     wrapper.unmount()
@@ -94,13 +94,13 @@ describe('message.Semantic', () => {
       },
     }, { attachTo: document.body })
 
-    const root = document.querySelector('.yc-message-notice')
+    const root = document.querySelector('.sue-message-notice')
     expect(root?.classList.contains('provider-root')).toBe(true)
     expect(root?.classList.contains('comp-root')).toBe(true)
     expect(root?.classList.contains('provider-cls')).toBe(true)
     expect((root as HTMLElement)?.style.color).toBe('blue')
 
-    const icon = document.querySelector('.yc-message-notice-icon')
+    const icon = document.querySelector('.sue-message-notice-icon')
     expect(icon?.classList.contains('provider-icon')).toBe(true)
 
     wrapper.unmount()

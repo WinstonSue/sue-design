@@ -14,8 +14,8 @@ describe('autoComplete', () => {
         options: [{ value: 'test' }],
       },
     })
-    expect(wrapper.find('.yc-select').exists()).toBe(true)
-    expect(wrapper.find('.yc-select-auto-complete').exists()).toBe(true)
+    expect(wrapper.find('.sue-select').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-auto-complete').exists()).toBe(true)
   })
 
   it('should support options prop', async () => {
@@ -32,7 +32,7 @@ describe('autoComplete', () => {
     })
 
     await nextTick()
-    const options = document.querySelectorAll('.yc-select-item-option')
+    const options = document.querySelectorAll('.sue-select-item-option')
     expect(options.length).toBe(3)
 
     // Close dropdown before unmounting to avoid cleanup errors
@@ -69,7 +69,7 @@ describe('autoComplete', () => {
     await wrapper.find('input').setValue('test')
     // onSelect is called when selecting from dropdown, not when typing
     // Just verify the component renders correctly with onSelect prop
-    expect(wrapper.find('.yc-select-auto-complete').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-auto-complete').exists()).toBe(true)
   })
 
   it('should trigger onChange when value changes', async () => {
@@ -109,7 +109,7 @@ describe('autoComplete', () => {
     expect(
       input.attributes('placeholder') === 'Enter text'
       || wrapper.text().includes('Enter text')
-      || wrapper.find('.yc-select-selection-placeholder').exists(),
+      || wrapper.find('.sue-select-selection-placeholder').exists(),
     ).toBe(true)
   })
 
@@ -119,7 +119,7 @@ describe('autoComplete', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-select-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-disabled').exists()).toBe(true)
     expect(wrapper.find('input').attributes('disabled')).toBeDefined()
   })
 
@@ -130,7 +130,7 @@ describe('autoComplete', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-select-clear').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-clear').exists()).toBe(true)
   })
 
   it('should trigger onClear when clear button is clicked', async () => {
@@ -143,7 +143,7 @@ describe('autoComplete', () => {
       },
     })
 
-    await wrapper.find('.yc-select-clear').trigger('mousedown')
+    await wrapper.find('.sue-select-clear').trigger('mousedown')
     expect(onClear).toHaveBeenCalled()
   })
 
@@ -153,7 +153,7 @@ describe('autoComplete', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-select-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-error').exists()).toBe(true)
   })
 
   it('should support warning status', () => {
@@ -162,7 +162,7 @@ describe('autoComplete', () => {
         status: 'warning',
       },
     })
-    expect(wrapper.find('.yc-select-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-warning').exists()).toBe(true)
   })
 
   it('should support custom input element', () => {
@@ -175,7 +175,7 @@ describe('autoComplete', () => {
       },
     })
     expect(wrapper.find('.custom-input').exists()).toBe(true)
-    expect(wrapper.find('.yc-select-customize').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-customize').exists()).toBe(true)
   })
 
   it('should preserve placeholder for custom textarea', () => {
@@ -198,7 +198,7 @@ describe('autoComplete', () => {
       },
     })
     // Option children are rendered as select options
-    expect(wrapper.find('.yc-select-auto-complete').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-auto-complete').exists()).toBe(true)
   })
 
   it('should forward labelRender slot to Select', () => {
@@ -284,7 +284,7 @@ describe('autoComplete', () => {
         data-id="12345"
       />
     ))
-    const select = wrapper.find('.yc-select')
+    const select = wrapper.find('.sue-select')
     expect(select.attributes('data-test')).toBe('test-id')
     expect(select.attributes('data-id')).toBe('12345')
   })

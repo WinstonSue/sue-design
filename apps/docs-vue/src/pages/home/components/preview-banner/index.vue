@@ -23,14 +23,14 @@ const router = useRouter()
         </p>
       </article>
 
-      <yc-flex gap="middle" class="antdv-home-preview-banner-buttons">
-        <yc-button type="primary" size="large" @click="router.push('/components/overview')">
+      <sue-flex gap="middle" class="antdv-home-preview-banner-buttons">
+        <sue-button type="primary" size="large" @click="router.push('/components/overview')">
           {{ t('home.start') }}
-        </yc-button>
-        <yc-button size="large" @click="router.push('/docs/vue/introduce')">
+        </sue-button>
+        <sue-button size="large" @click="router.push('/docs/vue/introduce')">
           {{ t('home.designLanguage') }}
-        </yc-button>
-      </yc-flex>
+        </sue-button>
+      </sue-flex>
 
       <div class="antdv-home-preview-banner-child">
         <BannerRecommends />
@@ -51,39 +51,39 @@ const router = useRouter()
   overflow: hidden;
   perspective: 800px;
   transform: translateZ(1000px);
-  row-gap: var(--yc-margin-xl);
+  row-gap: var(--sue-margin-xl);
 }
 
 .antdv-home-preview-banner-typography {
   text-align: center;
   position: relative;
   z-index: 1;
-  padding-inline: var(--yc-padding-xl);
+  padding-inline: var(--sue-padding-xl);
   text-shadow:
-    0 0 4px var(--yc-color-bg-container),
-    0 0 4px var(--yc-color-bg-container),
-    0 0 4px var(--yc-color-bg-container),
-    0 0 4px var(--yc-color-bg-container),
-    0 0 4px var(--yc-color-bg-container);
+    0 0 4px var(--sue-color-bg-container),
+    0 0 4px var(--sue-color-bg-container),
+    0 0 4px var(--sue-color-bg-container),
+    0 0 4px var(--sue-color-bg-container),
+    0 0 4px var(--sue-color-bg-container);
 }
 
 .antdv-home-preview-banner-title {
   font-weight: 900 !important;
-  font-size: calc(var(--yc-font-size-heading-1) * 2) !important;
-  line-height: var(--yc-line-height-heading-1) !important;
+  font-size: calc(var(--sue-font-size-heading-1) * 2) !important;
+  line-height: var(--sue-line-height-heading-1) !important;
 }
 
 .antdv-home-preview-banner-slogan {
-  font-size: calc(var(--yc-font-size-lg) * 1.5) !important;
+  font-size: calc(var(--sue-font-size-lg) * 1.5) !important;
   font-weight: 400 !important;
   margin-bottom: 0 !important;
-  color: var(--yc-color-text-tertiary) !important;
+  color: var(--sue-color-text-tertiary) !important;
 }
 
 .antdv-home-preview-banner-buttons {
   position: relative;
   z-index: 1;
-  margin-bottom: var(--yc-margin-xl);
+  margin-bottom: var(--sue-margin-xl);
 }
 
 .antdv-home-preview-banner-child {
@@ -99,7 +99,7 @@ const router = useRouter()
     height: auto;
     min-height: 640px;
     padding: 96px 16px 48px;
-    row-gap: var(--yc-margin-lg);
+    row-gap: var(--sue-margin-lg);
   }
 
   .antdv-home-preview-banner-typography {
@@ -111,12 +111,12 @@ const router = useRouter()
   }
 
   .antdv-home-preview-banner-slogan {
-    font-size: var(--yc-font-size-lg) !important;
+    font-size: var(--sue-font-size-lg) !important;
     line-height: 1.6 !important;
   }
 
   .antdv-home-preview-banner-buttons {
-    margin-bottom: var(--yc-margin-lg);
+    margin-bottom: var(--sue-margin-lg);
   }
 }
 </style>

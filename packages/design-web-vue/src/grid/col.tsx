@@ -149,7 +149,7 @@ const Col = defineComponent<ColProps>(
     }
   },
   {
-    name: 'YcCol',
+    name: 'SueCol',
     inheritAttrs: false,
   },
 )

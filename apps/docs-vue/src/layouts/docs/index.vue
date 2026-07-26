@@ -65,17 +65,17 @@ watch(
       <Suspense>
         <component :is="Component" :ref="setDocRef" />
         <template #fallback>
-          <yc-skeleton :paragraph="{ rows: 5 }" active />
+          <sue-skeleton :paragraph="{ rows: 5 }" active />
         </template>
       </Suspense>
     </router-view>
   </Main>
-  <yc-float-button-group :shape="scroll ? 'square' : 'circle'">
-    <yc-float-button :tooltip="tooltip">
+  <sue-float-button-group :shape="scroll ? 'square' : 'circle'">
+    <sue-float-button :tooltip="tooltip">
       <template #icon>
         <WechatOutlined />
       </template>
-    </yc-float-button>
-    <yc-float-back-top />
-  </yc-float-button-group>
+    </sue-float-button>
+    <sue-float-back-top />
+  </sue-float-button-group>
 </template>

@@ -7,41 +7,41 @@ Collapsible panel.
 </docs>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
-      <yc-splitter-panel collapsible min="20%">
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+  <sue-flex vertical gap="middle">
+    <sue-splitter style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)">
+      <sue-splitter-panel collapsible min="20%">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel collapsible>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel collapsible>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-    <yc-splitter
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+    <sue-splitter
       orientation="vertical"
       style="height: 300px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)"
     >
-      <yc-splitter-panel collapsible min="20%">
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+      <sue-splitter-panel collapsible min="20%">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel collapsible>
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel collapsible>
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
-  </yc-flex>
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
+  </sue-flex>
 </template>

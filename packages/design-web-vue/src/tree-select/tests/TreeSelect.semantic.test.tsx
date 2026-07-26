@@ -57,7 +57,7 @@ describe('treeSelect.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const treeSelectElement = wrapper.find('.yc-select')
+    const treeSelectElement = wrapper.find('.sue-select')
     expect(treeSelectElement.exists()).toBe(true)
     expect(treeSelectElement.classes()).toContain('enabled-tree-select-root')
     const style = treeSelectElement.attributes('style')

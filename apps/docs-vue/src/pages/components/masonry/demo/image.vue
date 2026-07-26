@@ -33,9 +33,9 @@ const items = imageList.map((img, index) => ({
 </script>
 
 <template>
-  <yc-masonry :columns="4" :gutter="16" :items="items">
+  <sue-masonry :columns="4" :gutter="16" :items="items">
     <template #itemRender="{ data }">
       <img :src="`${data}?w=523&auto=format`" alt="sample" style="width: 100%">
     </template>
-  </yc-masonry>
+  </sue-masonry>
 </template>

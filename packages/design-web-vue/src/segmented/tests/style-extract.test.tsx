@@ -43,9 +43,9 @@ describe('segmented style extract', () => {
   it('uses flex label layout and primary, medium-weight selected items', async () => {
     const styleText = await extractSegmentedStyle()
 
-    expect(styleText).toContain('.yc-segmented-item-label{display:flex;align-items:center;justify-content:center')
-    expect(styleText).toContain('.yc-segmented-item-selected')
-    expect(styleText).toContain('color:var(--yc-segmented-item-selected-color);font-weight:500')
-    expect(styleText).not.toContain('.yc-segmented-item-icon+*')
+    expect(styleText).toContain('.sue-segmented-item-label{display:flex;align-items:center;justify-content:center')
+    expect(styleText).toContain('.sue-segmented-item-selected')
+    expect(styleText).toContain('color:var(--sue-segmented-item-selected-color);font-weight:500')
+    expect(styleText).not.toContain('.sue-segmented-item-icon+*')
   })
 })

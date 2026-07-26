@@ -106,7 +106,7 @@ If there's no `key` in your data, you should use `rowKey` to specify the key tha
 
 ```vue
 <!--  eg. your primary key is `uid` -->
-<yc-transfer :row-key="(record) => record.uid" />
+<sue-transfer :row-key="(record) => record.uid" />
 ```
 
 ## Semantic DOM

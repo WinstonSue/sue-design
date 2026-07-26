@@ -15,6 +15,6 @@ const color = shallowRef<ColorValueType>('#1677ff')
 </script>
 
 <template>
-  <yc-color-picker v-model:value="color" allow-clear />
+  <sue-color-picker v-model:value="color" allow-clear />
 </template>
 ```

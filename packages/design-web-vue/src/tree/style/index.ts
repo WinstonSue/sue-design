@@ -3,6 +3,7 @@ import type { AliasToken, CSSUtil, FullToken, GetDefaultToken } from '../../them
 
 import { Keyframes, unit } from '@sue/cssinjs'
 import { getStyle as getCheckboxStyle } from '../../checkbox/style'
+import { defaultPrefixCls } from '../../config-provider/context'
 import { genFocusOutline, resetComponent } from '../../style'
 import { genCollapseMotion } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
@@ -60,7 +61,7 @@ export interface ComponentToken extends TreeSharedToken {
 }
 
 // ============================ Keyframes =============================
-const treeNodeFX = new Keyframes('yc-tree-node-fx-do-not-use', {
+const treeNodeFX = new Keyframes(`${defaultPrefixCls}-tree-node-fx-do-not-use`, {
   '0%': {
     opacity: 0,
   },

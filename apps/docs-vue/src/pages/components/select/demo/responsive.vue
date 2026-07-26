@@ -19,8 +19,8 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
 </script>
 
 <template>
-  <yc-space vertical style="width: 100%">
-    <yc-select
+  <sue-space vertical style="width: 100%">
+    <sue-select
       v-model:value="value"
       mode="multiple"
       style="width: 100%"
@@ -28,7 +28,7 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
       placeholder="Select Item..."
       max-tag-count="responsive"
     />
-    <yc-select
+    <sue-select
       mode="multiple"
       style="width: 100%"
       disabled
@@ -36,7 +36,7 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
       placeholder="Select Item..."
       max-tag-count="responsive"
     />
-    <yc-select
+    <sue-select
       v-model:value="value1"
       mode="multiple"
       style="width: 100%"
@@ -45,13 +45,13 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
       max-tag-count="responsive"
     >
       <template #maxTagPlaceholder="omittedValues">
-        <yc-tooltip>
+        <sue-tooltip>
           <template #title>
             {{ omittedValues.map((v: any) => v.label).join(', ') }}
           </template>
           <span>Hover Me</span>
-        </yc-tooltip>
+        </sue-tooltip>
       </template>
-    </yc-select>
-  </yc-space>
+    </sue-select>
+  </sue-space>
 </template>

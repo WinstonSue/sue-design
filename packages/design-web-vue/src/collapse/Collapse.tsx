@@ -234,7 +234,7 @@ const Collapse = defineComponent<
     }
   },
   {
-    name: 'YcCollapse',
+    name: 'SueCollapse',
     inheritAttrs: false,
   },
 )

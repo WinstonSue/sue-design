@@ -9,7 +9,7 @@ describe('inputNumber', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(InputNumber)
-    expect(wrapper.find('.yc-input-number').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number').exists()).toBe(true)
   })
 
   it('should support v-model:value', async () => {
@@ -41,7 +41,7 @@ describe('inputNumber', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-input-number-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number-disabled').exists()).toBe(true)
     expect(wrapper.find('input').attributes('disabled')).toBeDefined()
   })
 
@@ -61,7 +61,7 @@ describe('inputNumber', () => {
         max: 10,
       },
     })
-    expect(wrapper.find('.yc-input-number').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number').exists()).toBe(true)
   })
 
   it('should support step', async () => {
@@ -73,7 +73,7 @@ describe('inputNumber', () => {
       },
     })
 
-    const actionsElement = wrapper.find('.yc-input-number-actions')
+    const actionsElement = wrapper.find('.sue-input-number-actions')
     expect(actionsElement.exists()).toBe(true)
   })
 
@@ -81,41 +81,41 @@ describe('inputNumber', () => {
     const wrapperLarge = mount(InputNumber, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-input-number-lg').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-input-number-lg').exists()).toBe(true)
 
     const wrapperSmall = mount(InputNumber, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-input-number-sm').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-input-number-sm').exists()).toBe(true)
   })
 
   it('should support status prop', () => {
     const wrapperError = mount(InputNumber, {
       props: { status: 'error' },
     })
-    expect(wrapperError.find('.yc-input-number-status-error').exists()).toBe(true)
+    expect(wrapperError.find('.sue-input-number-status-error').exists()).toBe(true)
 
     const wrapperWarning = mount(InputNumber, {
       props: { status: 'warning' },
     })
-    expect(wrapperWarning.find('.yc-input-number-status-warning').exists()).toBe(true)
+    expect(wrapperWarning.find('.sue-input-number-status-warning').exists()).toBe(true)
   })
 
   it('should support variant prop', () => {
     const wrapperOutlined = mount(InputNumber, {
       props: { variant: 'outlined' },
     })
-    expect(wrapperOutlined.find('.yc-input-number-outlined').exists()).toBe(true)
+    expect(wrapperOutlined.find('.sue-input-number-outlined').exists()).toBe(true)
 
     const wrapperFilled = mount(InputNumber, {
       props: { variant: 'filled' },
     })
-    expect(wrapperFilled.find('.yc-input-number-filled').exists()).toBe(true)
+    expect(wrapperFilled.find('.sue-input-number-filled').exists()).toBe(true)
 
     const wrapperBorderless = mount(InputNumber, {
       props: { variant: 'borderless' },
     })
-    expect(wrapperBorderless.find('.yc-input-number-borderless').exists()).toBe(true)
+    expect(wrapperBorderless.find('.sue-input-number-borderless').exists()).toBe(true)
   })
 
   it('should support prefix and suffix', () => {
@@ -125,20 +125,20 @@ describe('inputNumber', () => {
         suffix: 'RMB',
       },
     })
-    expect(wrapper.find('.yc-input-number-prefix').exists()).toBe(true)
-    expect(wrapper.find('.yc-input-number-suffix').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number-prefix').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number-suffix').exists()).toBe(true)
   })
 
   it('should support controls prop', () => {
     const wrapperWithControls = mount(InputNumber, {
       props: { controls: true },
     })
-    expect(wrapperWithControls.find('.yc-input-number-actions').exists()).toBe(true)
+    expect(wrapperWithControls.find('.sue-input-number-actions').exists()).toBe(true)
 
     const wrapperWithoutControls = mount(InputNumber, {
       props: { controls: false },
     })
-    expect(wrapperWithoutControls.find('.yc-input-number-without-controls').exists()).toBe(true)
+    expect(wrapperWithoutControls.find('.sue-input-number-without-controls').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -227,7 +227,7 @@ describe('inputNumber', () => {
         keyboard: false,
       },
     })
-    expect(wrapper.find('.yc-input-number').exists()).toBe(true)
+    expect(wrapper.find('.sue-input-number').exists()).toBe(true)
   })
 
   it('should support stringMode', () => {

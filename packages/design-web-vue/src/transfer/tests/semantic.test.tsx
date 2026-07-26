@@ -24,17 +24,17 @@ describe('transfer.Semantic', () => {
     }
 
     const semanticStructure: Record<string, [selector: string, count: number]> = {
-      root: ['.yc-transfer', 1],
-      section: ['.yc-transfer-section', 2],
-      header: ['.yc-transfer-list-header', 2],
-      title: ['.yc-transfer-list-header-title', 2],
-      body: ['.yc-transfer-list-body', 2],
-      list: ['.yc-transfer-list-content', 2],
-      item: ['.yc-transfer-list-content-item', mockData.length],
-      itemIcon: ['.yc-transfer-checkbox', mockData.length],
-      itemContent: ['.yc-transfer-list-content-item-text', mockData.length],
-      footer: ['.yc-transfer-list-footer', 2],
-      actions: ['.yc-transfer-actions', 1],
+      root: ['.sue-transfer', 1],
+      section: ['.sue-transfer-section', 2],
+      header: ['.sue-transfer-list-header', 2],
+      title: ['.sue-transfer-list-header-title', 2],
+      body: ['.sue-transfer-list-body', 2],
+      list: ['.sue-transfer-list-content', 2],
+      item: ['.sue-transfer-list-content-item', mockData.length],
+      itemIcon: ['.sue-transfer-checkbox', mockData.length],
+      itemContent: ['.sue-transfer-list-content-item-text', mockData.length],
+      footer: ['.sue-transfer-list-footer', 2],
+      actions: ['.sue-transfer-actions', 1],
     }
 
     const styles = {

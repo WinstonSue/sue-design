@@ -4,7 +4,7 @@ import { h } from 'vue'
 import Segmented from '..'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-segmented'
+const prefixCls = 'sue-segmented'
 
 const iconOptions = [
   { value: 'A', label: 'A', icon: h('span', 'ic-a') },

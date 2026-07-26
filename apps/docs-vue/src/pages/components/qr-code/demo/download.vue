@@ -39,13 +39,13 @@ function downloadSvgQRCode() {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-segmented v-model:value="renderType" :options="['canvas', 'svg']" />
+  <sue-space vertical>
+    <sue-segmented v-model:value="renderType" :options="['canvas', 'svg']" />
     <div>
-      <yc-qrcode ref="qrcode" :type="renderType" value="https://ant.design" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
-      <yc-button type="primary" @click="renderType === 'canvas' ? downloadCanvasQRCode() : downloadSvgQRCode()">
+      <sue-qrcode ref="qrcode" :type="renderType" value="https://ant.design" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+      <sue-button type="primary" @click="renderType === 'canvas' ? downloadCanvasQRCode() : downloadSvgQRCode()">
         download
-      </yc-button>
+      </sue-button>
     </div>
-  </yc-space>
+  </sue-space>
 </template>

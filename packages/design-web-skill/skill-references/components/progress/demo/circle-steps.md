@@ -16,30 +16,30 @@ const stepsGap = ref(7)
 
 <template>
   <div>
-    <yc-editable-text :level="5">
+    <sue-editable-text :level="5">
       Custom count:
-    </yc-editable-text>
-    <yc-slider v-model:value="stepsCount" :min="2" :max="10" />
-    <yc-editable-text :level="5">
+    </sue-editable-text>
+    <sue-slider v-model:value="stepsCount" :min="2" :max="10" />
+    <sue-editable-text :level="5">
       Custom gap:
-    </yc-editable-text>
-    <yc-slider v-model:value="stepsGap" :step="4" :min="0" :max="40" />
-    <yc-flex wrap gap="middle" style="margin-top: 16px">
-      <yc-progress
+    </sue-editable-text>
+    <sue-slider v-model:value="stepsGap" :step="4" :min="0" :max="40" />
+    <sue-flex wrap gap="middle" style="margin-top: 16px">
+      <sue-progress
         type="dashboard"
         :steps="8"
         :percent="50"
         rail-color="rgba(0, 0, 0, 0.06)"
         :stroke-width="20"
       />
-      <yc-progress
+      <sue-progress
         type="circle"
         :percent="100"
         :steps="{ count: stepsCount, gap: stepsGap }"
         rail-color="rgba(0, 0, 0, 0.06)"
         :stroke-width="20"
       />
-    </yc-flex>
+    </sue-flex>
   </div>
 </template>
 ```

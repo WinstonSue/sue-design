@@ -42,8 +42,8 @@ const details = {
 <template>
   <footer id="footer">
     <div class="footer-wrap">
-      <yc-row>
-        <yc-col v-for="(item, key) of details" :key="key" :md="6" :sm="24" :xs="24">
+      <sue-row>
+        <sue-col v-for="(item, key) of details" :key="key" :md="6" :sm="24" :xs="24">
           <div class="footer-center">
             <h2>{{ t(`layout.footer.sections.${String(key).toLowerCase()}`) }}</h2>
             <template v-for="child in item" :key="child.name">
@@ -52,15 +52,15 @@ const details = {
               </div>
             </template>
           </div>
-        </yc-col>
-      </yc-row>
+        </sue-col>
+      </sue-row>
     </div>
     <div class="footer-bottom">
       <div class="footer-bottom-container">
         <div style="opacity: 0.4;">
           {{ t('layout.footer.madeWith') }} <span style="color: rgb(255, 255, 255);">❤</span> by
         </div>
-        <div style="color: var(--yc-color-text-secondary);">
+        <div style="color: var(--sue-color-text-secondary);">
           {{ t('layout.footer.teamName') }}
         </div>
         <a
@@ -85,7 +85,7 @@ const details = {
   position: relative;
   z-index: 8;
 
-  .yc-row {
+  .sue-row {
     text-align: center;
 
     .footer-center {
@@ -103,7 +103,7 @@ const details = {
           margin-right: 16px;
         }
 
-        > .ycicon {
+        > .sueicon {
           font-size: 16px;
           position: absolute;
           left: -22px;
@@ -156,12 +156,12 @@ const details = {
 
     .footer-bottom-beian {
       display: inline-block;
-      color: var(--yc-color-text-secondary);
+      color: var(--sue-color-text-secondary);
       text-decoration: none;
       transition: color 0.2s ease;
 
       &:hover {
-        color: var(--yc-color-text);
+        color: var(--sue-color-text);
       }
     }
   }

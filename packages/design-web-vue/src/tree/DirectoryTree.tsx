@@ -282,7 +282,7 @@ const DirectoryTree = defineComponent<
     }
   },
   {
-    name: 'YcDirectoryTree',
+    name: 'SueDirectoryTree',
     inheritAttrs: false,
   },
 )

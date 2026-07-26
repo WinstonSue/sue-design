@@ -101,17 +101,17 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
   height: 24px;
   padding: 0 10px;
   margin-bottom: 10px;
-  border: 1px solid var(--yc-color-primary-border);
+  border: 1px solid var(--sue-color-primary-border);
   border-radius: 999px;
-  background: var(--yc-color-primary-bg);
-  color: var(--yc-color-primary);
+  background: var(--sue-color-primary-bg);
+  color: var(--sue-color-primary);
   font-size: 12px;
   font-weight: 600;
 }
 
 .enterprise-sponsors h2 {
   margin: 0;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   font-size: 22px;
   font-weight: 800;
   line-height: 1.3;
@@ -120,7 +120,7 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
 .enterprise-sponsors p {
   max-width: 560px;
   margin: 8px 0 0;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   font-size: 14px;
   line-height: 1.7;
 }
@@ -151,10 +151,10 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
   gap: 12px;
   min-height: 168px;
   padding: 20px 16px;
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   border-radius: 14px;
-  background: var(--yc-color-bg-container);
-  color: var(--yc-color-text);
+  background: var(--sue-color-bg-container);
+  color: var(--sue-color-text);
   text-decoration: none;
   transition:
     border-color 0.2s ease,
@@ -163,8 +163,8 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
 }
 
 .enterprise-sponsor-card:hover {
-  border-color: var(--yc-color-primary-border-hover);
-  color: var(--yc-color-primary);
+  border-color: var(--sue-color-primary-border-hover);
+  color: var(--sue-color-primary);
   box-shadow: 0 10px 28px rgba(22, 119, 255, 0.12);
   transform: translateY(-2px);
 }
@@ -197,9 +197,9 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
   justify-content: center;
   min-height: 34px;
   padding: 0 14px;
-  border: 1px solid var(--yc-color-border);
+  border: 1px solid var(--sue-color-border);
   border-radius: 8px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
@@ -210,9 +210,9 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
 }
 
 .enterprise-sponsors-actions a:hover {
-  border-color: var(--yc-color-primary);
-  background: var(--yc-color-primary-bg);
-  color: var(--yc-color-primary);
+  border-color: var(--sue-color-primary);
+  background: var(--sue-color-primary-bg);
+  color: var(--sue-color-primary);
 }
 
 @media (max-width: 768px) {

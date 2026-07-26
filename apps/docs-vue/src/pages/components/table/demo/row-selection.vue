@@ -73,21 +73,21 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 
 <template>
   <div>
-    <yc-radio-group v-model:value="selectionType">
-      <yc-radio value="checkbox">
+    <sue-radio-group v-model:value="selectionType">
+      <sue-radio value="checkbox">
         Checkbox
-      </yc-radio>
-      <yc-radio value="radio">
+      </sue-radio>
+      <sue-radio value="radio">
         radio
-      </yc-radio>
-    </yc-radio-group>
-    <yc-divider />
-    <yc-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection">
+      </sue-radio>
+    </sue-radio-group>
+    <sue-divider />
+    <sue-table :columns="columns" :data-source="dataSource" :row-selection="rowSelection">
       <template #bodyCell="{ column, text }">
         <template v-if="column.key === 'name'">
           <a>{{ text }}</a>
         </template>
       </template>
-    </yc-table>
+    </sue-table>
   </div>
 </template>

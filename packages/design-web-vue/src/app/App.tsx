@@ -94,7 +94,7 @@ const App = defineComponent<AppProps>(
     }
   },
   {
-    name: 'YcApp',
+    name: 'SueApp',
     inheritAttrs: false,
   },
 )

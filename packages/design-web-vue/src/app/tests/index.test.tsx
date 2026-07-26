@@ -20,7 +20,7 @@ describe('app', () => {
   afterEach(() => {
     vi.clearAllTimers()
     vi.useRealTimers()
-    document.querySelectorAll('.yc-message, .yc-notification').forEach((node) => {
+    document.querySelectorAll('.sue-message, .sue-notification').forEach((node) => {
       node.parentNode?.removeChild(node)
     })
   })
@@ -87,8 +87,8 @@ describe('app', () => {
     expect(consumedConfig?.message).toStrictEqual({ maxCount: 1 })
     expect(consumedConfig?.notification).toStrictEqual({ maxCount: 2 })
 
-    expect(document.querySelectorAll('.yc-message-notice')).toHaveLength(1)
-    expect(document.querySelectorAll('.yc-notification-notice')).toHaveLength(2)
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1)
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(2)
     wrapper.unmount()
   })
 
@@ -177,8 +177,8 @@ describe('app', () => {
     await waitFakeTimer(1, 1)
 
     expect(consumedConfig?.notification).toStrictEqual(config)
-    expect(document.querySelector('.yc-notification-topRight')).toBeNull()
-    const notification = document.querySelector('.yc-notification-bottomLeft') as HTMLElement
+    expect(document.querySelector('.sue-notification-topRight')).toBeNull()
+    const notification = document.querySelector('.sue-notification-bottomLeft') as HTMLElement
     expect(notification).toBeTruthy()
     expect(notification.style.getPropertyValue('--notification-top')).toBe('100px')
     expect(notification.style.getPropertyValue('--notification-bottom')).toBe('50px')
@@ -192,7 +192,7 @@ describe('app', () => {
       </App>
     ))
 
-    expect(wrapper.find('.yc-app').classes()).toContain('test-class')
+    expect(wrapper.find('.sue-app').classes()).toContain('test-class')
     wrapper.unmount()
   })
 
@@ -203,7 +203,7 @@ describe('app', () => {
       </App>
     ))
 
-    expect(wrapper.element.querySelector('.yc-app')).toHaveStyle({ color: 'rgb(0, 0, 255)' })
+    expect(wrapper.element.querySelector('.sue-app')).toHaveStyle({ color: 'rgb(0, 0, 255)' })
     wrapper.unmount()
   })
 
@@ -224,9 +224,9 @@ describe('app', () => {
       ))
 
       await waitFakeTimer(0, 1)
-      expect(wrapper.find('.ycicon').exists()).toBe(true)
+      expect(wrapper.find('.sueicon').exists()).toBe(true)
       const dynamicStyles = Array.from(document.querySelectorAll('style[data-css-hash]'))
-      const regex = /\.ycicon\s*\{[^}]*\}/
+      const regex = /\.sueicon\s*\{[^}]*\}/
       expect(
         dynamicStyles.some((style) => {
           return regex.test(style.innerHTML)
@@ -254,7 +254,7 @@ describe('app', () => {
         </App>
       ))
 
-      expect(wrapper.find('section.yc-app').exists()).toBe(true)
+      expect(wrapper.find('section.sue-app').exists()).toBe(true)
       wrapper.unmount()
     })
 

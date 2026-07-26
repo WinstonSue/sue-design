@@ -80,7 +80,7 @@ function getLabelKey(label: string, selectedOptions: Option[] | undefined, index
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     :default-value="['zhejiang', 'hangzhou', 'xihu']"
     style="width: 100%"
@@ -107,6 +107,6 @@ function getLabelKey(label: string, selectedOptions: Option[] | undefined, index
     <template #optionRender="option">
       <span>{{ option.label }} ({{ option.value }})</span>
     </template>
-  </yc-cascader>
+  </sue-cascader>
 </template>
 ```

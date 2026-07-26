@@ -53,7 +53,7 @@ function handleFill() {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     name="control-hooks"
     :model="model"
@@ -62,33 +62,33 @@ function handleFill() {
     style="max-width: 600px"
     @finish="handleFinish"
   >
-    <yc-form-item name="note" label="Note" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.note" />
-    </yc-form-item>
-    <yc-form-item name="gender" label="Gender" :rules="[{ required: true }]">
-      <yc-select
+    <sue-form-item name="note" label="Note" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.note" />
+    </sue-form-item>
+    <sue-form-item name="gender" label="Gender" :rules="[{ required: true }]">
+      <sue-select
         v-model:value="model.gender"
         allow-clear
         placeholder="Select a option and change input text above"
         :options="genderOptions"
         @change="handleGenderChange"
       />
-    </yc-form-item>
-    <yc-form-item v-if="model.gender === 'other'" name="customizeGender" label="Customize Gender" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.customizeGender" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-space>
-        <yc-button type="primary" html-type="submit">
+    </sue-form-item>
+    <sue-form-item v-if="model.gender === 'other'" name="customizeGender" label="Customize Gender" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.customizeGender" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-space>
+        <sue-button type="primary" html-type="submit">
           Submit
-        </yc-button>
-        <yc-button html-type="button" @click="handleReset">
+        </sue-button>
+        <sue-button html-type="button" @click="handleReset">
           Reset
-        </yc-button>
-        <yc-button type="link" html-type="button" @click="handleFill">
+        </sue-button>
+        <sue-button type="link" html-type="button" @click="handleFill">
           Fill form
-        </yc-button>
-      </yc-space>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-space>
+    </sue-form-item>
+  </sue-form>
 </template>

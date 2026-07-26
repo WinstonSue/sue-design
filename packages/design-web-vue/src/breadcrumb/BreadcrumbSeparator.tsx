@@ -26,7 +26,7 @@ const BreadcrumbSeparator = defineComponent(
     }
   },
   {
-    name: 'YcBreadcrumbSeparator',
+    name: 'SueBreadcrumbSeparator',
     inheritAttrs: false,
   },
 )

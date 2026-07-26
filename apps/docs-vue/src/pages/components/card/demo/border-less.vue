@@ -8,10 +8,10 @@ A borderless card on a gray background.
 
 <template>
   <div class="w-full h-400px" style="background-color: rgb(240, 242, 245)">
-    <yc-card title="Card title" variant="borderless" style="width: 300px">
+    <sue-card title="Card title" variant="borderless" style="width: 300px">
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>
-    </yc-card>
+    </sue-card>
   </div>
 </template>

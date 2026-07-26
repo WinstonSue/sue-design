@@ -15,7 +15,7 @@ describe('qrcode test', () => {
         value: 'test',
       },
     })
-    expect(wrapper.find('.yc-qrcode canvas').exists()).toBeTruthy()
+    expect(wrapper.find('.sue-qrcode canvas').exists()).toBeTruthy()
     expect(wrapper.html()).toMatchSnapshot()
   })
 
@@ -26,7 +26,7 @@ describe('qrcode test', () => {
         icon: 'test',
       },
     })
-    expect(wrapper.find('.yc-qrcode img').exists()).toBeTruthy()
+    expect(wrapper.find('.sue-qrcode img').exists()).toBeTruthy()
   })
 
   it('support custom size', () => {
@@ -50,7 +50,7 @@ describe('qrcode test', () => {
         onRefresh: refresh,
       },
     })
-    wrapper.find('.yc-qrcode button.yc-btn-link').trigger('click')
+    wrapper.find('.sue-qrcode button.sue-btn-link').trigger('click')
     expect(refresh).toHaveBeenCalled()
   })
 
@@ -62,7 +62,7 @@ describe('qrcode test', () => {
         onClick: handleClick,
       },
     })
-    wrapper.find('.yc-qrcode').trigger('click')
+    wrapper.find('.sue-qrcode').trigger('click')
     expect(handleClick).toHaveBeenCalled()
   })
 
@@ -81,9 +81,9 @@ describe('qrcode test', () => {
       },
     })
     const wrapper = mount(Demo)
-    expect(wrapper.find('.yc-spin-spinning').exists()).toBeFalsy()
+    expect(wrapper.find('.sue-spin-spinning').exists()).toBeFalsy()
     await wrapper.find('button').trigger('click')
-    expect(wrapper.find('.yc-spin-spinning').exists()).toBeTruthy()
+    expect(wrapper.find('.sue-spin-spinning').exists()).toBeTruthy()
   })
 
   it('support bordered', () => {
@@ -93,7 +93,7 @@ describe('qrcode test', () => {
         bordered: false,
       },
     })
-    expect(wrapper.find('.yc-qrcode').classes()).toContain('yc-qrcode-borderless')
+    expect(wrapper.find('.sue-qrcode').classes()).toContain('sue-qrcode-borderless')
   })
 
   it('should console Error when icon exist && errorLevel is `L`', () => {
@@ -121,8 +121,8 @@ describe('qrcode test', () => {
         style: { width: '100%', height: '80%' },
       },
     })
-    const qrcode = wrapper.find('.yc-qrcode').element as HTMLElement
-    const canvas = wrapper.find('.yc-qrcode canvas').element as HTMLElement
+    const qrcode = wrapper.find('.sue-qrcode').element as HTMLElement
+    const canvas = wrapper.find('.sue-qrcode canvas').element as HTMLElement
     expect(qrcode.style.width).toBe('100%')
     expect(qrcode.style.height).toBe('80%')
     expect(canvas.style.width).toBe('100%')
@@ -193,7 +193,7 @@ describe('qrcode test', () => {
         'aria-label': 'Test QR Code',
       },
     })
-    const qrcodeElement = wrapper.find('.yc-qrcode canvas')
+    const qrcodeElement = wrapper.find('.sue-qrcode canvas')
     expect(qrcodeElement.attributes('aria-label')).toBe('Test QR Code')
   })
 
@@ -206,7 +206,7 @@ describe('qrcode test', () => {
       },
     })
 
-    const qrcodeElement = wrapper.find('.yc-qrcode canvas')
+    const qrcodeElement = wrapper.find('.sue-qrcode canvas')
     expect(qrcodeElement.attributes('aria-label')).toBe('Test QR Code')
     expect(qrcodeElement.attributes('title')).toBeUndefined()
   })

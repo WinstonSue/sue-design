@@ -51,25 +51,25 @@ describe('statistic.semantic', () => {
     expect(stylesFn).toHaveBeenCalled()
 
     // precision=2 branch
-    expect(wrapper.find('.yc-statistic').classes()).toContain('precision-root')
-    expect(wrapper.find('.yc-statistic-header').classes()).toContain('precision-header')
-    expect(wrapper.find('.yc-statistic-title').classes()).toContain('precision-title')
-    expect(wrapper.find('.yc-statistic-content').classes()).toContain('precision-content')
-    expect(wrapper.find('.yc-statistic-content-value').classes()).toContain('precision-value')
-    expect(wrapper.find('.yc-statistic-content-prefix').classes()).toContain('precision-prefix')
-    expect(wrapper.find('.yc-statistic-content-suffix').classes()).toContain('precision-suffix')
-    expect(wrapper.find('.yc-statistic').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('precision-root')
+    expect(wrapper.find('.sue-statistic-header').classes()).toContain('precision-header')
+    expect(wrapper.find('.sue-statistic-title').classes()).toContain('precision-title')
+    expect(wrapper.find('.sue-statistic-content').classes()).toContain('precision-content')
+    expect(wrapper.find('.sue-statistic-content-value').classes()).toContain('precision-value')
+    expect(wrapper.find('.sue-statistic-content-prefix').classes()).toContain('precision-prefix')
+    expect(wrapper.find('.sue-statistic-content-suffix').classes()).toContain('precision-suffix')
+    expect(wrapper.find('.sue-statistic').attributes('style')).toContain('color: rgb(255, 0, 0)')
 
     // Change precision → function should return different values
     await wrapper.setProps({ precision: 3 })
-    expect(wrapper.find('.yc-statistic').classes()).toContain('default-root')
-    expect(wrapper.find('.yc-statistic-header').classes()).toContain('default-header')
-    expect(wrapper.find('.yc-statistic-title').classes()).toContain('default-title')
-    expect(wrapper.find('.yc-statistic-content').classes()).toContain('default-content')
-    expect(wrapper.find('.yc-statistic-content-value').classes()).toContain('default-value')
-    expect(wrapper.find('.yc-statistic-content-prefix').classes()).toContain('default-prefix')
-    expect(wrapper.find('.yc-statistic-content-suffix').classes()).toContain('default-suffix')
-    expect(wrapper.find('.yc-statistic').attributes('style')).toContain('color: rgb(0, 0, 255)')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('default-root')
+    expect(wrapper.find('.sue-statistic-header').classes()).toContain('default-header')
+    expect(wrapper.find('.sue-statistic-title').classes()).toContain('default-title')
+    expect(wrapper.find('.sue-statistic-content').classes()).toContain('default-content')
+    expect(wrapper.find('.sue-statistic-content-value').classes()).toContain('default-value')
+    expect(wrapper.find('.sue-statistic-content-prefix').classes()).toContain('default-prefix')
+    expect(wrapper.find('.sue-statistic-content-suffix').classes()).toContain('default-suffix')
+    expect(wrapper.find('.sue-statistic').attributes('style')).toContain('color: rgb(0, 0, 255)')
   })
 
   it('should apply object classNames and styles to all semantic elements', () => {
@@ -100,26 +100,26 @@ describe('statistic.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-statistic').classes()).toContain('c-root')
-    expect(wrapper.find('.yc-statistic').attributes('style')).toContain('padding: 10px')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-statistic').attributes('style')).toContain('padding: 10px')
 
-    expect(wrapper.find('.yc-statistic-header').classes()).toContain('c-header')
-    expect(wrapper.find('.yc-statistic-header').attributes('style')).toContain('margin: 5px')
+    expect(wrapper.find('.sue-statistic-header').classes()).toContain('c-header')
+    expect(wrapper.find('.sue-statistic-header').attributes('style')).toContain('margin: 5px')
 
-    expect(wrapper.find('.yc-statistic-title').classes()).toContain('c-title')
-    expect(wrapper.find('.yc-statistic-title').attributes('style')).toContain('font-weight: bold')
+    expect(wrapper.find('.sue-statistic-title').classes()).toContain('c-title')
+    expect(wrapper.find('.sue-statistic-title').attributes('style')).toContain('font-weight: bold')
 
-    expect(wrapper.find('.yc-statistic-content').classes()).toContain('c-content')
-    expect(wrapper.find('.yc-statistic-content').attributes('style')).toContain('font-size: 20px')
+    expect(wrapper.find('.sue-statistic-content').classes()).toContain('c-content')
+    expect(wrapper.find('.sue-statistic-content').attributes('style')).toContain('font-size: 20px')
 
-    expect(wrapper.find('.yc-statistic-content-value').classes()).toContain('c-value')
-    expect(wrapper.find('.yc-statistic-content-value').attributes('style')).toContain('color: purple')
+    expect(wrapper.find('.sue-statistic-content-value').classes()).toContain('c-value')
+    expect(wrapper.find('.sue-statistic-content-value').attributes('style')).toContain('color: purple')
 
-    expect(wrapper.find('.yc-statistic-content-prefix').classes()).toContain('c-prefix')
-    expect(wrapper.find('.yc-statistic-content-prefix').attributes('style')).toContain('color: green')
+    expect(wrapper.find('.sue-statistic-content-prefix').classes()).toContain('c-prefix')
+    expect(wrapper.find('.sue-statistic-content-prefix').attributes('style')).toContain('color: green')
 
-    expect(wrapper.find('.yc-statistic-content-suffix').classes()).toContain('c-suffix')
-    expect(wrapper.find('.yc-statistic-content-suffix').attributes('style')).toContain('color: blue')
+    expect(wrapper.find('.sue-statistic-content-suffix').classes()).toContain('c-suffix')
+    expect(wrapper.find('.sue-statistic-content-suffix').attributes('style')).toContain('color: blue')
   })
 
   it('should not break when semantic elements are absent', () => {
@@ -139,14 +139,14 @@ describe('statistic.semantic', () => {
     })
 
     // Root and content still get their classes
-    expect(wrapper.find('.yc-statistic').classes()).toContain('c-root')
-    expect(wrapper.find('.yc-statistic-content').classes()).toContain('c-content')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-statistic-content').classes()).toContain('c-content')
 
     // Absent elements don't exist
-    expect(wrapper.find('.yc-statistic-header').exists()).toBe(false)
-    expect(wrapper.find('.yc-statistic-title').exists()).toBe(false)
-    expect(wrapper.find('.yc-statistic-content-prefix').exists()).toBe(false)
-    expect(wrapper.find('.yc-statistic-content-suffix').exists()).toBe(false)
+    expect(wrapper.find('.sue-statistic-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-statistic-title').exists()).toBe(false)
+    expect(wrapper.find('.sue-statistic-content-prefix').exists()).toBe(false)
+    expect(wrapper.find('.sue-statistic-content-suffix').exists()).toBe(false)
   })
 
   it('should react to classNames function when props change', async () => {
@@ -158,9 +158,9 @@ describe('statistic.semantic', () => {
       props: { value: 100, loading: false, classes: classesFn },
     })
 
-    expect(wrapper.find('.yc-statistic').classes()).toContain('normal-root')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('normal-root')
 
     await wrapper.setProps({ loading: true })
-    expect(wrapper.find('.yc-statistic').classes()).toContain('loading-root')
+    expect(wrapper.find('.sue-statistic').classes()).toContain('loading-root')
   })
 })

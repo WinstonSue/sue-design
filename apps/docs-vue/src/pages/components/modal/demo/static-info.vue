@@ -43,18 +43,18 @@ function warning() {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button @click="info">
+  <sue-space wrap>
+    <sue-button @click="info">
       Info
-    </yc-button>
-    <yc-button @click="success">
+    </sue-button>
+    <sue-button @click="success">
       Success
-    </yc-button>
-    <yc-button @click="error">
+    </sue-button>
+    <sue-button @click="error">
       Error
-    </yc-button>
-    <yc-button @click="warning">
+    </sue-button>
+    <sue-button @click="warning">
       Warning
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

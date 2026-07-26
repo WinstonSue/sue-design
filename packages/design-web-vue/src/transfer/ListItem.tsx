@@ -100,7 +100,7 @@ const ListItem = defineComponent<
     }
   },
   {
-    name: 'YcTransferListItem',
+    name: 'SueTransferListItem',
     inheritAttrs: false,
   },
 )

@@ -4,7 +4,7 @@ import type { DesignTokenProviderProps } from './context'
 import type { AliasToken, GlobalToken, SeedToken } from './interface'
 import { useCacheToken } from '@sue/cssinjs'
 import { computed } from 'vue'
-import { useConfig } from '../config-provider/context'
+import { defaultPrefixCls, useConfig } from '../config-provider/context'
 import version from '../version'
 import { defaultTheme, useDesignToken } from './context'
 import defaultSeedToken from './themes/seed'
@@ -116,7 +116,7 @@ export default function useToken(): [
   const cssVar = computed(() => {
     const cssVar = designContext.value.cssVar
     return {
-      prefix: cssVar?.prefix ?? config.value?.getPrefixCls?.() ?? 'yc',
+      prefix: cssVar?.prefix ?? config.value?.getPrefixCls?.() ?? defaultPrefixCls,
       key: cssVar?.key ?? 'css-var-root',
     }
   })

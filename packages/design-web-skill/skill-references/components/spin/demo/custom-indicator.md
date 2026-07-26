@@ -12,27 +12,27 @@ import { LoadingOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-flex align="center" gap="middle">
-    <yc-spin size="small">
+  <sue-flex align="center" gap="middle">
+    <sue-spin size="small">
       <template #indicator>
         <LoadingOutlined spin />
       </template>
-    </yc-spin>
-    <yc-spin>
+    </sue-spin>
+    <sue-spin>
       <template #indicator>
         <LoadingOutlined spin />
       </template>
-    </yc-spin>
-    <yc-spin size="large">
+    </sue-spin>
+    <sue-spin size="large">
       <template #indicator>
         <LoadingOutlined spin />
       </template>
-    </yc-spin>
-    <yc-spin>
+    </sue-spin>
+    <sue-spin>
       <template #indicator>
         <LoadingOutlined spin style="font-size: 48px" />
       </template>
-    </yc-spin>
-  </yc-flex>
+    </sue-spin>
+  </sue-flex>
 </template>
 ```

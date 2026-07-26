@@ -21,5 +21,5 @@ const items: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-breadcrumb :items="items" :params="{ id: 1 }" />
+  <sue-breadcrumb :items="items" :params="{ id: 1 }" />
 </template>

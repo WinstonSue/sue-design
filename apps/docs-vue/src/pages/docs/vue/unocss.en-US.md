@@ -2,13 +2,13 @@
 title: UnoCSS
 ---
 
-Before anything else, wrap the `App.vue` entry with `yc-app` so the runtime has a parent style container:
+Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has a parent style container:
 
 ```vue
 <template>
-  <yc-app>
+  <sue-app>
     <router-view />
-  </yc-app>
+  </sue-app>
 </template>
 ```
 
@@ -138,7 +138,7 @@ Both presets emit three parallel utility forms that can be toggled independently
 
 | Mode | Example | Control | Use when |
 | --- | --- | --- | --- |
-| **Prefixed (stable)** | `yc-bg-primary`, `yc-p-lg` | `allowPrefixedUtilities` (default `true`) | Most projects; clearly isolates antdv utilities |
+| **Prefixed (stable)** | `sue-bg-primary`, `sue-p-lg` | `allowPrefixedUtilities` (default `true`) | Most projects; clearly isolates antdv utilities |
 | **Namespace-safe (preferred replacement for the legacy bare form)** | `bg-ant-primary`, `p-ant-lg` | `tokenPrefix` (default `'ant'`, empty disables) | You want short class names without polluting UnoCSS native tokens |
 | **Legacy bare (back-compat)** | `bg-primary`, `p-lg` | `allowUnprefixed` (default `true`; will flip to `false` next major) | Existing projects only |
 
@@ -147,7 +147,7 @@ Example:
 ```vue
 <template>
   <!-- Stable prefixed API -->
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
     Prefixed
   </div>
 
@@ -185,7 +185,7 @@ export default defineConfig({
 })
 ```
 
-> `allowUnprefixed: false` only disables legacy bare classes — it **does not** rewrite theme keys. `yc-bg-primary` and `bg-ant-primary` continue to work.
+> `allowUnprefixed: false` only disables legacy bare classes — it **does not** rewrite theme keys. `sue-bg-primary` and `bg-ant-primary` continue to work.
 
 ## Spacing Tokens (aligned with antdv 1.3.0)
 
@@ -198,15 +198,15 @@ export default defineConfig({
 
 ```vue
 <template>
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
     Primary card
   </div>
 
-  <div class="yc-bg-container yc-color-text yc-px-md yc-py-sm yc-border-border yc-rounded-sm">
+  <div class="sue-bg-container sue-color-text sue-px-md sue-py-sm sue-border-border sue-rounded-sm">
     Container content
   </div>
 
-  <div class="yc-text-lg yc-color-primary yc-mt-sm">
+  <div class="sue-text-lg sue-color-primary sue-mt-sm">
     Heading text
   </div>
 </template>
@@ -226,37 +226,37 @@ Common utility groups (each has `a-*`, `*-ant-*`, and bare forms):
 
 | Prefixed | Namespace-safe | Description |
 | --- | --- | --- |
-| `yc-bg-primary` | `bg-ant-primary` | Primary background |
-| `yc-bg-container` | `bg-ant-container` | Container background |
-| `yc-bg-success-bg` | `bg-ant-success-bg` | Light success background |
-| `yc-color-primary` | `color-ant-primary` | Primary text color |
-| `yc-color-text` | `color-ant-text` | Default text color |
-| `yc-color-text-secondary` | `color-ant-text-secondary` | Secondary text |
-| `yc-border-border` | `border-ant-border` | Default border |
-| `yc-border-t-primary` | `border-t-ant-primary` | Top primary border |
+| `sue-bg-primary` | `bg-ant-primary` | Primary background |
+| `sue-bg-container` | `bg-ant-container` | Container background |
+| `sue-bg-success-bg` | `bg-ant-success-bg` | Light success background |
+| `sue-color-primary` | `color-ant-primary` | Primary text color |
+| `sue-color-text` | `color-ant-text` | Default text color |
+| `sue-color-text-secondary` | `color-ant-text-secondary` | Secondary text |
+| `sue-border-border` | `border-ant-border` | Default border |
+| `sue-border-t-primary` | `border-t-ant-primary` | Top primary border |
 
 ### Spacing and Layout
 
 | Prefixed | Namespace-safe | Description |
 | --- | --- | --- |
-| `yc-p-lg` | `p-ant-lg` | 24px padding |
-| `yc-px-md` | `px-ant-md` | 20px horizontal padding |
-| `yc-py-sm` | `py-ant-sm` | 12px vertical padding |
-| `yc-mt-sm` | `mt-ant-sm` | 12px top margin |
-| `yc-mx-lg` | `mx-ant-lg` | 24px horizontal margin |
-| `yc-my-xs` | `my-ant-xs` | 8px vertical margin |
+| `sue-p-lg` | `p-ant-lg` | 24px padding |
+| `sue-px-md` | `px-ant-md` | 20px horizontal padding |
+| `sue-py-sm` | `py-ant-sm` | 12px vertical padding |
+| `sue-mt-sm` | `mt-ant-sm` | 12px top margin |
+| `sue-mx-lg` | `mx-ant-lg` | 24px horizontal margin |
+| `sue-my-xs` | `my-ant-xs` | 8px vertical margin |
 
 ### Radius, Shadow, Typography
 
 | Prefixed | Namespace-safe | Description |
 | --- | --- | --- |
-| `yc-rounded-sm` | `rounded-ant-sm` | Small radius |
-| `yc-rounded-lg` | `rounded-ant-lg` | Large radius |
-| `yc-rounded` | `rounded-ant` | Default radius |
-| `yc-shadow-card` | `shadow-ant-card` | Card shadow |
-| `yc-shadow` | `shadow-ant` | Default shadow |
-| `yc-text-lg` | `text-ant-lg` | Large text |
-| `yc-text-h1` | `text-ant-h1` | H1 title size |
+| `sue-rounded-sm` | `rounded-ant-sm` | Small radius |
+| `sue-rounded-lg` | `rounded-ant-lg` | Large radius |
+| `sue-rounded` | `rounded-ant` | Default radius |
+| `sue-shadow-card` | `shadow-ant-card` | Card shadow |
+| `sue-shadow` | `shadow-ant` | Default shadow |
+| `sue-text-lg` | `text-ant-lg` | Large text |
+| `sue-text-h1` | `text-ant-h1` | H1 title size |
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
@@ -281,7 +281,7 @@ In practice, make sure your app is already wired with `ConfigProvider`, and comb
 ## Notes
 
 - The preset mainly customizes `m-*` / `p-*` related utilities and does not override UnoCSS global spacing behavior (`w-*`, `max-w-*`, `gap-*` keep their UnoCSS defaults).
-- The default `prefix` is `a`, so generated classes usually look like `yc-bg-primary` and `yc-p-lg`.
+- The default `prefix` is `a`, so generated classes usually look like `sue-bg-primary` and `sue-p-lg`.
 - `allowUnprefixed` defaults to `true` today but will flip to `false` in the next major. Migrate to `a-*` or `*-ant-*` writers early.
 - `allowUnprefixed: false` only disables the legacy bare form — it **does not** rewrite theme keys (`colors.primary` stays `colors.primary`).
 - The default `antPrefix` is `ant`. If you customize your CSS variable prefix, keep this option aligned.

@@ -57,7 +57,7 @@ const handleSearch: TransferEmits['search'] = (direction, value) => {
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     :data-source="mockData"
     show-search

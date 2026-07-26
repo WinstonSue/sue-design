@@ -30,23 +30,23 @@ async function handleValidateOnly() {
 </script>
 
 <template>
-  <yc-form ref="formRef" layout="vertical" :model="model" style="max-width: 600px">
-    <yc-form-item name="username" label="Username" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.username" placeholder="username" />
-    </yc-form-item>
-    <yc-form-item name="password" label="Password" :rules="[{ required: true }]">
-      <yc-input-password v-model:value="model.password" placeholder="password" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-space>
-        <yc-button type="primary" html-type="submit">
+  <sue-form ref="formRef" layout="vertical" :model="model" style="max-width: 600px">
+    <sue-form-item name="username" label="Username" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.username" placeholder="username" />
+    </sue-form-item>
+    <sue-form-item name="password" label="Password" :rules="[{ required: true }]">
+      <sue-input-password v-model:value="model.password" placeholder="password" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-space>
+        <sue-button type="primary" html-type="submit">
           Submit
-        </yc-button>
-        <yc-button html-type="button" @click="handleValidateOnly">
+        </sue-button>
+        <sue-button html-type="button" @click="handleValidateOnly">
           Validate Only
-        </yc-button>
-      </yc-space>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-space>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

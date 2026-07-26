@@ -28,11 +28,11 @@ describe('slider semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-slider').classes()).toContain('c-root')
-    expect(wrapper.find('.yc-slider-tracks').classes()).toContain('c-tracks')
-    expect(wrapper.find('.yc-slider-track').classes()).toContain('c-track')
-    expect(wrapper.find('.yc-slider-rail').classes()).toContain('c-rail')
-    expect(wrapper.find('.yc-slider-handle').classes()).toContain('c-handle')
+    expect(wrapper.find('.sue-slider').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-slider-tracks').classes()).toContain('c-tracks')
+    expect(wrapper.find('.sue-slider-track').classes()).toContain('c-track')
+    expect(wrapper.find('.sue-slider-rail').classes()).toContain('c-rail')
+    expect(wrapper.find('.sue-slider-handle').classes()).toContain('c-handle')
   })
 
   it('should apply semantic styles as object', () => {
@@ -49,10 +49,10 @@ describe('slider semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-slider').attributes('style')).toContain('padding: 10px')
-    expect(wrapper.find('.yc-slider-track').attributes('style')).toContain('background-color: rgb(255, 0, 0)')
-    expect(wrapper.find('.yc-slider-rail').attributes('style')).toContain('background-color: rgb(200, 200, 200)')
-    expect(wrapper.find('.yc-slider-handle').attributes('style')).toContain('border-color: rgb(0, 128, 0)')
+    expect(wrapper.find('.sue-slider').attributes('style')).toContain('padding: 10px')
+    expect(wrapper.find('.sue-slider-track').attributes('style')).toContain('background-color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-slider-rail').attributes('style')).toContain('background-color: rgb(200, 200, 200)')
+    expect(wrapper.find('.sue-slider-handle').attributes('style')).toContain('border-color: rgb(0, 128, 0)')
   })
 
   it('should apply semantic classes as function', () => {
@@ -68,9 +68,9 @@ describe('slider semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-slider').classes()).toContain('disabled-root')
-    expect(wrapper.find('.yc-slider-rail').classes()).toContain('fn-rail')
-    expect(wrapper.find('.yc-slider-handle').classes()).toContain('fn-handle')
+    expect(wrapper.find('.sue-slider').classes()).toContain('disabled-root')
+    expect(wrapper.find('.sue-slider-rail').classes()).toContain('fn-rail')
+    expect(wrapper.find('.sue-slider-handle').classes()).toContain('fn-handle')
   })
 
   it('should apply semantic styles as function', () => {
@@ -85,8 +85,8 @@ describe('slider semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-slider').attributes('style')).toContain('opacity: 0.5')
-    expect(wrapper.find('.yc-slider-rail').attributes('style')).toContain('height: 8px')
+    expect(wrapper.find('.sue-slider').attributes('style')).toContain('opacity: 0.5')
+    expect(wrapper.find('.sue-slider-rail').attributes('style')).toContain('height: 8px')
   })
 
   it('should apply tracks semantic style', () => {
@@ -100,6 +100,6 @@ describe('slider semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-slider-tracks').attributes('style')).toContain('opacity: 0.8')
+    expect(wrapper.find('.sue-slider-tracks').attributes('style')).toContain('opacity: 0.8')
   })
 })

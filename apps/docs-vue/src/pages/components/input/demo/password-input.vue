@@ -14,23 +14,23 @@ const passwordVisible = ref(false)
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-input-password placeholder="input password" />
-    <yc-input-password placeholder="input password">
+  <sue-space direction="vertical">
+    <sue-input-password placeholder="input password" />
+    <sue-input-password placeholder="input password">
       <template #iconRender="{ visible }">
         <EyeTwoTone v-if="visible" />
         <EyeInvisibleOutlined v-else />
       </template>
-    </yc-input-password>
-    <yc-space>
-      <yc-input-password
+    </sue-input-password>
+    <sue-space>
+      <sue-input-password
         placeholder="input password"
         :visibility-toggle="{ visible: passwordVisible, onVisibleChange: (v: boolean) => passwordVisible = v }"
       />
-      <yc-button style="width: 80px;" @click="passwordVisible = !passwordVisible">
+      <sue-button style="width: 80px;" @click="passwordVisible = !passwordVisible">
         {{ passwordVisible ? 'Hide' : 'Show' }}
-      </yc-button>
-    </yc-space>
-    <yc-input-password disabled placeholder="disabled input password" />
-  </yc-space>
+      </sue-button>
+    </sue-space>
+    <sue-input-password disabled placeholder="disabled input password" />
+  </sue-space>
 </template>

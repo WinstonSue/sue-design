@@ -8,20 +8,20 @@ Through the `type` syntactic sugar, use the preset button styles: `primary` butt
 
 ```vue
 <template>
-  <yc-flex gap="small" wrap>
-    <yc-button type="primary">
+  <sue-flex gap="small" wrap>
+    <sue-button type="primary">
       Primary Button
-    </yc-button>
-    <yc-button>Default Button</yc-button>
-    <yc-button type="dashed">
+    </sue-button>
+    <sue-button>Default Button</sue-button>
+    <sue-button type="dashed">
       Dashed Button
-    </yc-button>
-    <yc-button type="text">
+    </sue-button>
+    <sue-button type="text">
       Text Button
-    </yc-button>
-    <yc-button type="link">
+    </sue-button>
+    <sue-button type="link">
       Link Button
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

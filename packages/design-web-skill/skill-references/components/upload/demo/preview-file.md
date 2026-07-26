@@ -23,17 +23,17 @@ const previewFile: UploadProps['previewFile'] = (file) => {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     action="//jsonplaceholder.typicode.com/posts/"
     list-type="picture"
     :preview-file="previewFile"
   >
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Upload
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

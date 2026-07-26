@@ -16,30 +16,30 @@ const value3 = ref('🔥antdv')
 </script>
 
 <template>
-  <yc-flex vertical gap="16">
+  <sue-flex vertical gap="16">
     <div>
       <div>
-        <yc-editable-text :level="5">
+        <sue-editable-text :level="5">
           Exceed Max
-        </yc-editable-text>
+        </sue-editable-text>
       </div>
-      <yc-input v-model:value="value1" :count="{ show: true, max: 10 }" />
+      <sue-input v-model:value="value1" :count="{ show: true, max: 10 }" />
     </div>
     <div>
       <div>
-        <yc-editable-text :level="5">
+        <sue-editable-text :level="5">
           Exceed Max
-        </yc-editable-text>
+        </sue-editable-text>
       </div>
-      <yc-input v-model:value="value2" :count="{ show: true, strategy: (txt) => runes(txt).length }" />
+      <sue-input v-model:value="value2" :count="{ show: true, strategy: (txt) => runes(txt).length }" />
     </div>
     <div>
       <div>
-        <yc-editable-text :level="5">
+        <sue-editable-text :level="5">
           Exceed Max
-        </yc-editable-text>
+        </sue-editable-text>
       </div>
-      <yc-input
+      <sue-input
         v-model:value="value3"
         :count="{
           show: true,
@@ -49,5 +49,5 @@ const value3 = ref('🔥antdv')
         }"
       />
     </div>
-  </yc-flex>
+  </sue-flex>
 </template>

@@ -16,11 +16,11 @@ const frontmatter = computed(() => props?.frontmatter ?? pageInfo.frontmatter)
 </script>
 
 <template>
-  <yc-editable-text v-if="frontmatter && frontmatter.title" style="font-size: 32px;position: relative">
-    <yc-space>
+  <sue-editable-text v-if="frontmatter && frontmatter.title" style="font-size: 32px;position: relative">
+    <sue-space>
       <span>{{ frontmatter?.title }}</span>
       <span>{{ frontmatter?.subtitle }}</span>
-    </yc-space>
-  </yc-editable-text>
+    </sue-space>
+  </sue-editable-text>
   {{ frontmatter?.description }}
 </template>

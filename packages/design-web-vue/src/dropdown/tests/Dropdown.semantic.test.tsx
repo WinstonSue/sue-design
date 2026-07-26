@@ -68,7 +68,7 @@ describe('dropdown.Semantic', () => {
     })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     expect(dropdownEl?.classList.contains('custom-root')).toBe(true)
   })
 
@@ -90,7 +90,7 @@ describe('dropdown.Semantic', () => {
     })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     expect(dropdownEl?.style.backgroundColor).toBe('red')
   })
 
@@ -116,7 +116,7 @@ describe('dropdown.Semantic', () => {
     })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     expect(dropdownEl?.classList.contains('top-dropdown')).toBe(true)
   })
 
@@ -142,7 +142,7 @@ describe('dropdown.Semantic', () => {
     })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     expect(dropdownEl?.style.padding).toBe('8px')
   })
 
@@ -170,7 +170,7 @@ describe('dropdown.Semantic', () => {
     }, { attachTo: document.body })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     expect(dropdownEl?.classList.contains('cp-root')).toBe(true)
     expect(dropdownEl?.classList.contains('comp-root')).toBe(true)
   })
@@ -199,7 +199,7 @@ describe('dropdown.Semantic', () => {
     }, { attachTo: document.body })
     await flushDropdownTimer()
 
-    const dropdownEl = document.querySelector<HTMLElement>('.yc-dropdown')
+    const dropdownEl = document.querySelector<HTMLElement>('.sue-dropdown')
     // Styles are merged on overlay
     expect(dropdownEl?.style.padding).toBe('2px')
   })

@@ -350,7 +350,7 @@ const Masonry = defineComponent<
     }
   },
   {
-    name: 'YcMasonry',
+    name: 'SueMasonry',
     inheritAttrs: false,
   },
 )

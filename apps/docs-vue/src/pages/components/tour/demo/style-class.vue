@@ -96,24 +96,24 @@ const stylesFn: TourProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-flex gap="middle">
-      <yc-button type="primary" @click="open = true">
+  <sue-flex vertical gap="middle">
+    <sue-flex gap="middle">
+      <sue-button type="primary" @click="open = true">
         Begin Tour Object
-      </yc-button>
-      <yc-button type="primary" @click="openFn = true">
+      </sue-button>
+      <sue-button type="primary" @click="openFn = true">
         Begin Tour Function
-      </yc-button>
-    </yc-flex>
-    <yc-divider />
-    <yc-tour
+      </sue-button>
+    </sue-flex>
+    <sue-divider />
+    <sue-tour
       v-model:open="open"
       :steps="steps"
       :classes="classes"
       :styles="stylesObject"
       :arrow="false"
     />
-    <yc-tour
+    <sue-tour
       v-model:open="openFn"
       :steps="stepsWithButtonProps"
       :classes="classes"
@@ -121,18 +121,18 @@ const stylesFn: TourProps['styles'] = (info) => {
       :arrow="false"
       type="primary"
     />
-    <yc-space>
-      <yc-button ref="ref1" type="primary">
+    <sue-space>
+      <sue-button ref="ref1" type="primary">
         Upload
-      </yc-button>
-      <yc-button ref="ref2">
+      </sue-button>
+      <sue-button ref="ref2">
         Save
-      </yc-button>
-      <yc-button ref="ref3" type="dashed">
+      </sue-button>
+      <sue-button ref="ref3" type="dashed">
         Other Actions
-      </yc-button>
-    </yc-space>
-  </yc-flex>
+      </sue-button>
+    </sue-space>
+  </sue-flex>
 </template>
 
 <style>

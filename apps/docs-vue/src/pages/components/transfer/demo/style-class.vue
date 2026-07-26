@@ -43,8 +43,8 @@ const stylesFn: TransferProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="large" style="width: 100%">
-    <yc-transfer
+  <sue-flex vertical gap="large" style="width: 100%">
+    <sue-transfer
       v-model:target-keys="targetKeysError"
       :data-source="mockData"
       :render="(item) => item.title"
@@ -52,7 +52,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
       :classes="classes"
       :styles="stylesObject"
     />
-    <yc-transfer
+    <sue-transfer
       v-model:target-keys="targetKeysWarning"
       :data-source="mockData"
       :render="(item) => item.title"
@@ -60,7 +60,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
       :classes="classes"
       :styles="stylesFn"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>
@@ -69,7 +69,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
 }
 
 .transfer-demo-header {
-  color: var(--yc-color-primary);
+  color: var(--sue-color-primary);
 }
 
 .transfer-demo-actions button {

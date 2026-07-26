@@ -20,10 +20,10 @@ function onClose() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showDrawer">
+  <sue-button type="primary" @click="showDrawer">
     Open
-  </yc-button>
-  <yc-drawer
+  </sue-button>
+  <sue-drawer
     v-model:open="open"
     title="Drawer Closable Placement"
     :closable="{ placement: 'start' }"
@@ -32,6 +32,6 @@ function onClose() {
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Take a look at the top-left corner...</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>
 ```

@@ -55,8 +55,8 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-table-wrapper').exists()).toBe(true)
-    expect(wrapper.find('.yc-table').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-wrapper').exists()).toBe(true)
+    expect(wrapper.find('.sue-table').exists()).toBe(true)
     expect(wrapper.findAll('thead th')).toHaveLength(3)
     expect(wrapper.findAll('tbody tr')).toHaveLength(3)
   })
@@ -86,8 +86,8 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: [] },
     })
-    expect(wrapper.find('.yc-table-empty').exists()).toBe(true)
-    expect(wrapper.find('.yc-table-placeholder').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-empty').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-placeholder').exists()).toBe(true)
   })
 
   it('should render JSX columns via Column and ColumnGroup', () => {
@@ -139,8 +139,8 @@ describe('table', () => {
 
   // ========================= Size =========================
   it.each([
-    ['medium', 'yc-table-medium'],
-    ['small', 'yc-table-small'],
+    ['medium', 'sue-table-medium'],
+    ['small', 'sue-table-small'],
   ])('should support size="%s"', (size, expectedClass) => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, size: size as any },
@@ -154,7 +154,7 @@ describe('table', () => {
         <Table columns={columns} dataSource={data} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-table-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-small').exists()).toBe(true)
   })
 
   // ========================= Bordered =========================
@@ -162,14 +162,14 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, bordered: true },
     })
-    expect(wrapper.find('.yc-table-bordered').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-bordered').exists()).toBe(true)
   })
 
   it('should not have bordered class by default', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data },
     })
-    expect(wrapper.find('.yc-table-bordered').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-bordered').exists()).toBe(false)
   })
 
   // ========================= Full =========================
@@ -178,12 +178,12 @@ describe('table', () => {
       props: { columns, dataSource: data, full: true, pagination: false },
     })
 
-    expect(wrapper.find('.yc-table-wrapper').classes()).toContain('yc-table-wrapper-full')
-    expect(wrapper.find('.yc-spin').classes()).toContain('yc-spin-full')
-    expect(wrapper.find('.yc-table').exists()).toBe(true)
-    expect(wrapper.find('.yc-table-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-wrapper').classes()).toContain('sue-table-wrapper-full')
+    expect(wrapper.find('.sue-spin').classes()).toContain('sue-spin-full')
+    expect(wrapper.find('.sue-table').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-header').exists()).toBe(true)
 
-    const body = wrapper.find('.yc-table-body')
+    const body = wrapper.find('.sue-table-body')
     expect(body.exists()).toBe(true)
     expect(body.attributes('style')).toContain('overflow-y: auto')
     expect(body.attributes('style')).toContain('max-height: 100%')
@@ -194,7 +194,7 @@ describe('table', () => {
       props: { columns, dataSource: data, pagination: false },
     })
 
-    expect(wrapper.find('.yc-table-body').exists()).toBe(false)
+    expect(wrapper.find('.sue-table-body').exists()).toBe(false)
   })
 
   it('should keep scroll.y behavior when full is enabled', () => {
@@ -208,11 +208,11 @@ describe('table', () => {
       },
     })
 
-    expect(wrapper.find('.yc-table-wrapper').classes()).toContain('yc-table-wrapper-full')
-    expect(wrapper.find('.yc-spin').classes()).toContain('yc-spin-full')
-    expect(wrapper.find('.yc-table-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-wrapper').classes()).toContain('sue-table-wrapper-full')
+    expect(wrapper.find('.sue-spin').classes()).toContain('sue-spin-full')
+    expect(wrapper.find('.sue-table-header').exists()).toBe(true)
 
-    const body = wrapper.find('.yc-table-body')
+    const body = wrapper.find('.sue-table-body')
     expect(body.exists()).toBe(true)
     expect(body.attributes('style')).toContain('overflow-y: auto')
     expect(body.attributes('style')).toContain('max-height: 300px')
@@ -223,21 +223,21 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, loading: true },
     })
-    expect(wrapper.find('.yc-spin-spinning').exists()).toBe(true)
+    expect(wrapper.find('.sue-spin-spinning').exists()).toBe(true)
   })
 
   it('should not show spinner when loading is false', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, loading: false },
     })
-    expect(wrapper.find('.yc-spin-spinning').exists()).toBe(false)
+    expect(wrapper.find('.sue-spin-spinning').exists()).toBe(false)
   })
 
   it('should support loading as object', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, loading: { tip: 'Loading...' } },
     })
-    expect(wrapper.find('.yc-spin-spinning').exists()).toBe(true)
+    expect(wrapper.find('.sue-spin-spinning').exists()).toBe(true)
   })
 
   // ========================= Locale =========================
@@ -319,14 +319,14 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, rootClass: 'custom-root' },
     })
-    expect(wrapper.find('.yc-table-wrapper').classes()).toContain('custom-root')
+    expect(wrapper.find('.sue-table-wrapper').classes()).toContain('custom-root')
   })
 
   it('should pass style to wrapper', () => {
     const wrapper = mount(() => (
       <Table columns={columns} dataSource={data} style={{ marginTop: '10px' }} />
     ))
-    expect(wrapper.find('.yc-table-wrapper').attributes('style')).toContain('margin-top: 10px')
+    expect(wrapper.find('.sue-table-wrapper').attributes('style')).toContain('margin-top: 10px')
   })
 
   it('should pass custom attrs to table without extraneous attrs warning when scroll.x is enabled', () => {
@@ -342,7 +342,7 @@ describe('table', () => {
       />
     ))
 
-    expect(wrapper.find('.yc-table[custom="123"]').exists()).toBe(true)
+    expect(wrapper.find('.sue-table[custom="123"]').exists()).toBe(true)
     expect(consoleWarn).not.toHaveBeenCalledWith(
       expect.stringContaining('Extraneous non-props attributes'),
     )
@@ -355,7 +355,7 @@ describe('table', () => {
         <Table columns={columns} dataSource={data} />
       </ConfigProvider>
     ))
-    expect(wrapper.find('.yc-table-wrapper-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-wrapper-rtl').exists()).toBe(true)
   })
 
   // ========================= Dynamic Update =========================
@@ -378,7 +378,7 @@ describe('table', () => {
     const wrapper = mount(() => (
       <Table columns={columns} dataSource={ds.value} pagination={false} />
     ))
-    expect(wrapper.find('.yc-table-empty').exists()).toBe(true)
+    expect(wrapper.find('.sue-table-empty').exists()).toBe(true)
     ds.value = data
     await nextTick()
     expect(wrapper.findAll('tbody tr')).toHaveLength(3)
@@ -389,7 +389,7 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false },
     })
-    expect(wrapper.find('.yc-pagination').exists()).toBe(false)
+    expect(wrapper.find('.sue-pagination').exists()).toBe(false)
   })
 
   // ========================= Scroll =========================
@@ -402,7 +402,7 @@ describe('table', () => {
         pagination: false,
       },
     })
-    expect(wrapper.find('.yc-table').exists()).toBe(true)
+    expect(wrapper.find('.sue-table').exists()).toBe(true)
   })
 
   it('should support scroll.y', () => {
@@ -414,9 +414,9 @@ describe('table', () => {
         pagination: false,
       },
     })
-    expect(wrapper.find('.yc-table').exists()).toBe(true)
+    expect(wrapper.find('.sue-table').exists()).toBe(true)
 
-    const body = wrapper.find('.yc-table-body')
+    const body = wrapper.find('.sue-table-body')
     expect(body.exists()).toBe(true)
     expect(body.attributes('style')).toContain('overflow-y: auto')
     expect(body.attributes('style')).toContain('max-height: 300px')
@@ -457,15 +457,15 @@ describe('table', () => {
 
     await waitFakeTimer(150, 10)
 
-    expect(document.body.querySelectorAll('.yc-popover')).toHaveLength(1)
+    expect(document.body.querySelectorAll('.sue-popover')).toHaveLength(1)
 
-    const contentButton = document.body.querySelector('.yc-popover button')
+    const contentButton = document.body.querySelector('.sue-popover button')
     expect(contentButton).toBeTruthy()
 
     contentButton!.dispatchEvent(new MouseEvent('click', { bubbles: true }))
     await waitFakeTimer(150, 10)
 
-    expect(document.body.querySelectorAll('.yc-popover')).toHaveLength(1)
+    expect(document.body.querySelectorAll('.sue-popover')).toHaveLength(1)
   })
 
   // ========================= Responsive Columns =========================
@@ -479,7 +479,7 @@ describe('table', () => {
     })
     // In jsdom, window.matchMedia returns false for all queries,
     // so responsive columns are filtered out
-    expect(wrapper.find('.yc-table').exists()).toBe(true)
+    expect(wrapper.find('.sue-table').exists()).toBe(true)
   })
 
   // ========================= rowClassName =========================
@@ -487,7 +487,7 @@ describe('table', () => {
     const wrapper = mount(Table, {
       props: { columns, dataSource: data, pagination: false, rowClassName: 'custom-row' },
     })
-    const rows = wrapper.findAll('tbody tr.yc-table-row')
+    const rows = wrapper.findAll('tbody tr.sue-table-row')
     rows.forEach((row) => {
       expect(row.classes()).toContain('custom-row')
     })
@@ -502,7 +502,7 @@ describe('table', () => {
         rowClassName: (_record: any, index: number) => index === 0 ? 'first-row' : 'other-row',
       },
     })
-    const rows = wrapper.findAll('tbody tr.yc-table-row')
+    const rows = wrapper.findAll('tbody tr.sue-table-row')
     expect(rows[0]!.classes()).toContain('first-row')
     expect(rows[1]!.classes()).toContain('other-row')
     expect(rows[2]!.classes()).toContain('other-row')

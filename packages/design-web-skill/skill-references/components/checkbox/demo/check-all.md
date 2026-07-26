@@ -28,15 +28,15 @@ function onCheckAllChange(e: any) {
 </script>
 
 <template>
-  <yc-checkbox
+  <sue-checkbox
     :indeterminate="indeterminate"
     :checked="checkAll"
     @change="onCheckAllChange"
   >
     Check all
-  </yc-checkbox>
-  <yc-divider />
-  <yc-checkbox-group
+  </sue-checkbox>
+  <sue-divider />
+  <sue-checkbox-group
     :options="plainOptions"
     :value="checkedList"
     @change="onChange"

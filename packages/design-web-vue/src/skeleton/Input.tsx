@@ -55,7 +55,7 @@ const SkeletonInput = defineComponent<SkeletonInputProps>(
     }
   },
   {
-    name: 'YcSkeletonInput',
+    name: 'SueSkeletonInput',
     inheritAttrs: false,
   },
 )

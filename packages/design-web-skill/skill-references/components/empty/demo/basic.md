@@ -8,6 +8,6 @@ Basic empty state.
 
 ```vue
 <template>
-  <yc-empty />
+  <sue-empty />
 </template>
 ```

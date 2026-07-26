@@ -12,33 +12,33 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 
 <template>
   <div class="card-top-tabs">
-    <yc-tabs type="card" :items="items">
+    <sue-tabs type="card" :items="items">
       <template #contentRender="{ item }">
         <p>Content of Tab Pane {{ item.key }}</p>
         <p>Content of Tab Pane {{ item.key }}</p>
         <p>Content of Tab Pane {{ item.key }}</p>
       </template>
-    </yc-tabs>
+    </sue-tabs>
   </div>
 </template>
 
 <style scoped>
-.card-top-tabs :deep(.yc-tabs.yc-tabs-card) {
-  .yc-tabs-content {
+.card-top-tabs :deep(.sue-tabs.sue-tabs-card) {
+  .sue-tabs-content {
     padding: 16px;
-    background: var(--yc-color-bg-container);
+    background: var(--sue-color-bg-container);
   }
 
-  .yc-tabs-nav {
+  .sue-tabs-nav {
     margin: 0;
 
-    .yc-tabs-nav-wrap > .yc-tabs-nav-list > .yc-tabs-tab {
+    .sue-tabs-nav-wrap > .sue-tabs-nav-list > .sue-tabs-tab {
       background: transparent;
       border-color: transparent;
 
-      &.yc-tabs-tab-active {
-        border-color: var(--yc-color-border-bg);
-        background: var(--yc-color-bg-container);
+      &.sue-tabs-tab-active {
+        border-color: var(--sue-color-border-bg);
+        background: var(--sue-color-bg-container);
       }
     }
 

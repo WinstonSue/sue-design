@@ -9,28 +9,8 @@ import {
   SmileOutlined,
 } from '@ant-design/icons';
 import type { ConfigProviderProps, RadioChangeEvent } from '@sue/design-web-react';
-import {
-  Badge,
-  Button,
-  Cascader,
-  Col,
-  ConfigProvider,
-  Divider,
-  Flex,
-  Input,
-  InputNumber,
-  Modal,
-  Pagination,
-  Radio,
-  Rate,
-  Row,
-  Select,
-  Space,
-  Steps,
-  Switch,
-  Tree,
-  TreeSelect,
-} from '@sue/design-web-react';
+import Steps from '@/components/docs-steps';
+import { Badge, Button, Cascader, Col, ConfigProvider, Divider, Flex, Input, InputNumber, Modal, Pagination, Radio, Rate, Row, Select, Space, Switch, Tree, TreeSelect } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 type DirectionType = ConfigProviderProps['direction'];

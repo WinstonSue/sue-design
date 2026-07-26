@@ -15,8 +15,8 @@ const options = [
 </script>
 
 <template>
-  <yc-flex vertical gap="small" align="start">
-    <yc-switch v-model:checked="open" />
+  <sue-flex vertical gap="small" align="start">
+    <sue-switch v-model:checked="open" />
     <InternalSelect value="lucy" style="width: 120px" :open="open" :options="options" :virtual="false" />
-  </yc-flex>
+  </sue-flex>
 </template>

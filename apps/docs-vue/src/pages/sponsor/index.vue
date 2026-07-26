@@ -652,8 +652,8 @@ watch(scanPayVisible, (visible) => {
             <div class="glass-card rounded-2xl p-6 sticky top-6">
               <!-- Info -->
               <div class="info-banner mb-6">
-                <svg class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--yc-color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" /></svg>
-                <p class="text-xs leading-relaxed" style="color: var(--yc-color-text-secondary)">
+                <svg class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--sue-color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" /></svg>
+                <p class="text-xs leading-relaxed" style="color: var(--sue-color-text-secondary)">
                   所有赞助资金将优先投入服务器等运营成本，结余部分将以公开透明的方式用于团队支持及社区贡献激励。
                 </p>
               </div>
@@ -671,7 +671,7 @@ watch(scanPayVisible, (visible) => {
                   >
                     {{ opt.label }}
                   </button>
-                  <yc-input-number
+                  <sue-input-number
                     v-model:value="orgSponsorForm.amount"
                     :min="1"
                     :max="orgSponsorMaxAmount"
@@ -689,13 +689,13 @@ watch(scanPayVisible, (visible) => {
               <!-- Name -->
               <div class="mb-4">
                 <label class="form-label">赞助人</label>
-                <yc-input v-model:value="orgSponsorForm.sponsorName" placeholder="留个称呼让我们感谢您~" />
+                <sue-input v-model:value="orgSponsorForm.sponsorName" placeholder="留个称呼让我们感谢您~" />
               </div>
 
               <!-- Message -->
               <div class="mb-4">
                 <label class="form-label">留言</label>
-                <yc-textarea
+                <sue-textarea
                   v-model:value="orgSponsorForm.sponsorMessage"
                   placeholder="您的每一句话都是我们前进的动力~"
                   :auto-size="{ minRows: 2, maxRows: 4 }"
@@ -727,28 +727,28 @@ watch(scanPayVisible, (visible) => {
 
               <!-- Invoice -->
               <div class="mb-4">
-                <yc-checkbox v-model:checked="orgSponsorForm.invoiceRequired">
+                <sue-checkbox v-model:checked="orgSponsorForm.invoiceRequired">
                   需要开具发票
-                </yc-checkbox>
+                </sue-checkbox>
               </div>
               <template v-if="orgSponsorForm.invoiceRequired">
                 <div class="invoice-section">
                   <div class="flex items-center justify-between mb-4">
-                    <span class="text-sm font-600" style="color: var(--yc-color-text)">发票信息</span>
-                    <yc-tag color="green">
+                    <span class="text-sm font-600" style="color: var(--sue-color-text)">发票信息</span>
+                    <sue-tag color="green">
                       支持电子普票
-                    </yc-tag>
+                    </sue-tag>
                   </div>
-                  <yc-input v-model:value="orgSponsorForm.invoiceCompany" placeholder="公司全称" class="mb-3" />
-                  <yc-input v-model:value="orgSponsorForm.invoiceTaxNo" placeholder="统一社会信用代码" class="mb-3" />
-                  <yc-input v-model:value="orgSponsorForm.invoiceEmail" placeholder="接收邮箱" />
+                  <sue-input v-model:value="orgSponsorForm.invoiceCompany" placeholder="公司全称" class="mb-3" />
+                  <sue-input v-model:value="orgSponsorForm.invoiceTaxNo" placeholder="统一社会信用代码" class="mb-3" />
+                  <sue-input v-model:value="orgSponsorForm.invoiceEmail" placeholder="接收邮箱" />
                 </div>
               </template>
 
               <!-- Submit -->
-              <yc-button type="primary" size="large" block class="submit-btn" :loading="submitting" @click="handleOrgSponsorSubmit">
+              <sue-button type="primary" size="large" block class="submit-btn" :loading="submitting" @click="handleOrgSponsorSubmit">
                 立即赞助
-              </yc-button>
+              </sue-button>
             </div>
           </div>
 
@@ -757,10 +757,10 @@ watch(scanPayVisible, (visible) => {
             <div class="glass-card rounded-2xl p-6">
               <div class="flex items-center justify-between mb-5">
                 <div>
-                  <h2 class="text-lg font-700" style="color: var(--yc-color-text)">
+                  <h2 class="text-lg font-700" style="color: var(--sue-color-text)">
                     感谢以下赞助者的支持
                   </h2>
-                  <p class="text-xs mt-1" style="color: var(--yc-color-text-secondary)">
+                  <p class="text-xs mt-1" style="color: var(--sue-color-text-secondary)">
                     共 {{ sponsorTotal }} 位赞助者
                   </p>
                 </div>
@@ -773,7 +773,7 @@ watch(scanPayVisible, (visible) => {
                       按时间
                     </button>
                   </div>
-                  <div class="flex items-center gap-1.5 text-xs" style="color: var(--yc-color-text-quaternary)">
+                  <div class="flex items-center gap-1.5 text-xs" style="color: var(--sue-color-text-quaternary)">
                     <span class="live-dot" />
                     实时更新
                   </div>
@@ -797,13 +797,13 @@ watch(scanPayVisible, (visible) => {
                       </div>
                       <div class="flex-1 min-w-0">
                         <div class="flex items-center gap-2">
-                          <span class="text-sm font-600 truncate" style="color: var(--yc-color-text)">{{ item.sponsorName || '匿名好心人' }}</span>
+                          <span class="text-sm font-600 truncate" style="color: var(--sue-color-text)">{{ item.sponsorName || '匿名好心人' }}</span>
                           <span class="amount-badge" :class="getAmountClass(index + 1)">¥{{ item.amount }}</span>
                         </div>
-                        <p class="text-xs mt-1 truncate" style="color: var(--yc-color-text-secondary)">
+                        <p class="text-xs mt-1 truncate" style="color: var(--sue-color-text-secondary)">
                           {{ item.sponsorMessage || '-' }}
                         </p>
-                        <p class="text-11px mt-1.5" style="color: var(--yc-color-text-quaternary)">
+                        <p class="text-11px mt-1.5" style="color: var(--sue-color-text-quaternary)">
                           {{ item.paidAt ? dayjs(item.paidAt).format('YYYY-MM-DD') : '-' }}
                         </p>
                       </div>
@@ -812,15 +812,15 @@ watch(scanPayVisible, (visible) => {
                 </div>
 
                 <!-- Loading -->
-                <div v-if="sponsorLoading" class="flex items-center justify-center gap-2 py-4 text-xs" style="color: var(--yc-color-text-quaternary)">
-                  <yc-spin size="small" />
+                <div v-if="sponsorLoading" class="flex items-center justify-center gap-2 py-4 text-xs" style="color: var(--sue-color-text-quaternary)">
+                  <sue-spin size="small" />
                   加载中...
                 </div>
-                <div v-else-if="!allLoaded && allSponsors.length > 0" class="flex items-center justify-center gap-2 py-4 text-xs" style="color: var(--yc-color-text-quaternary)">
-                  <yc-spin size="small" />
+                <div v-else-if="!allLoaded && allSponsors.length > 0" class="flex items-center justify-center gap-2 py-4 text-xs" style="color: var(--sue-color-text-quaternary)">
+                  <sue-spin size="small" />
                   加载更多...
                 </div>
-                <div v-else-if="allLoaded" class="text-center py-4 text-xs" style="color: var(--yc-color-text-quaternary)">
+                <div v-else-if="allLoaded" class="text-center py-4 text-xs" style="color: var(--sue-color-text-quaternary)">
                   已加载全部赞助者
                 </div>
               </div>
@@ -836,19 +836,19 @@ watch(scanPayVisible, (visible) => {
             <div class="glass-card rounded-2xl p-6 sticky top-6">
               <div class="info-banner mb-6">
                 <HeartOutlined class="enterprise-info-icon" />
-                <p class="text-xs leading-relaxed" style="color: var(--yc-color-text-secondary)">
+                <p class="text-xs leading-relaxed" style="color: var(--sue-color-text-secondary)">
                   感谢贵司的赞助，我们会将贵公司的信息展示在 Header 和首页。
                 </p>
               </div>
 
               <div class="mb-4">
                 <label class="form-label">赞助商名称</label>
-                <yc-input v-model:value="enterpriseSponsorForm.sponsorName" placeholder="企业或品牌名称" />
+                <sue-input v-model:value="enterpriseSponsorForm.sponsorName" placeholder="企业或品牌名称" />
               </div>
 
               <div class="mb-4">
                 <label class="form-label">Logo 地址</label>
-                <yc-input v-model:value="enterpriseSponsorForm.logo" placeholder="https://example.com/logo.png" />
+                <sue-input v-model:value="enterpriseSponsorForm.logo" placeholder="https://example.com/logo.png" />
                 <div v-if="enterpriseSponsorForm.logo" class="enterprise-logo-preview">
                   <img :src="enterpriseSponsorForm.logo" alt="Logo preview">
                   <span>Logo 预览</span>
@@ -857,12 +857,12 @@ watch(scanPayVisible, (visible) => {
 
               <div class="mb-4">
                 <label class="form-label">官网 URL</label>
-                <yc-input v-model:value="enterpriseSponsorForm.websiteUrl" placeholder="https://example.com" />
+                <sue-input v-model:value="enterpriseSponsorForm.websiteUrl" placeholder="https://example.com" />
               </div>
 
               <div class="mb-5">
                 <label class="form-label">官网描述信息</label>
-                <yc-textarea
+                <sue-textarea
                   v-model:value="enterpriseSponsorForm.websiteDescription"
                   placeholder="一句话介绍企业、产品或服务"
                   :auto-size="{ minRows: 3, maxRows: 5 }"
@@ -882,7 +882,7 @@ watch(scanPayVisible, (visible) => {
                     {{ opt.label }}
                   </button>
                 </div>
-                <yc-input-number
+                <sue-input-number
                   v-model:value="enterpriseSponsorForm.amount"
                   :min="enterpriseMinAmount"
                   :max="enterpriseSponsorMaxAmount"
@@ -919,27 +919,27 @@ watch(scanPayVisible, (visible) => {
               </div>
 
               <div class="mb-4">
-                <yc-checkbox v-model:checked="enterpriseSponsorForm.invoiceRequired">
+                <sue-checkbox v-model:checked="enterpriseSponsorForm.invoiceRequired">
                   需要开具发票
-                </yc-checkbox>
+                </sue-checkbox>
               </div>
               <template v-if="enterpriseSponsorForm.invoiceRequired">
                 <div class="invoice-section">
                   <div class="flex items-center justify-between mb-4">
-                    <span class="text-sm font-600" style="color: var(--yc-color-text)">发票信息</span>
-                    <yc-tag color="green">
+                    <span class="text-sm font-600" style="color: var(--sue-color-text)">发票信息</span>
+                    <sue-tag color="green">
                       支持电子普票
-                    </yc-tag>
+                    </sue-tag>
                   </div>
-                  <yc-input v-model:value="enterpriseSponsorForm.invoiceCompany" placeholder="公司全称" class="mb-3" />
-                  <yc-input v-model:value="enterpriseSponsorForm.invoiceTaxNo" placeholder="统一社会信用代码" class="mb-3" />
-                  <yc-input v-model:value="enterpriseSponsorForm.invoiceEmail" placeholder="接收邮箱" />
+                  <sue-input v-model:value="enterpriseSponsorForm.invoiceCompany" placeholder="公司全称" class="mb-3" />
+                  <sue-input v-model:value="enterpriseSponsorForm.invoiceTaxNo" placeholder="统一社会信用代码" class="mb-3" />
+                  <sue-input v-model:value="enterpriseSponsorForm.invoiceEmail" placeholder="接收邮箱" />
                 </div>
               </template>
 
-              <yc-button type="primary" size="large" block class="submit-btn" :loading="enterpriseSubmitting" @click="handleEnterpriseSponsorSubmit">
+              <sue-button type="primary" size="large" block class="submit-btn" :loading="enterpriseSubmitting" @click="handleEnterpriseSponsorSubmit">
                 提交企业赞助
-              </yc-button>
+              </sue-button>
             </div>
           </div>
 
@@ -947,16 +947,16 @@ watch(scanPayVisible, (visible) => {
             <div class="glass-card rounded-2xl p-6">
               <div class="flex items-center justify-between mb-5">
                 <div>
-                  <h2 class="text-lg font-700" style="color: var(--yc-color-text)">
+                  <h2 class="text-lg font-700" style="color: var(--sue-color-text)">
                     企业赞助展示
                   </h2>
-                  <p class="text-xs mt-1" style="color: var(--yc-color-text-secondary)">
+                  <p class="text-xs mt-1" style="color: var(--sue-color-text-secondary)">
                     当前展示全部 {{ enterpriseSponsors.length }} 位企业赞助商
                   </p>
                 </div>
-                <yc-tag color="blue">
+                <sue-tag color="blue">
                   全量展示
-                </yc-tag>
+                </sue-tag>
               </div>
 
               <div class="enterprise-sponsor-grid">
@@ -989,8 +989,8 @@ watch(scanPayVisible, (visible) => {
       <div v-show="activeTab === 'personal'" class="fade-in">
         <div class="glass-card rounded-2xl p-6 max-w-4xl mx-auto">
           <div class="info-banner mb-6">
-            <svg class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--yc-color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" /></svg>
-            <p class="text-xs leading-relaxed" style="color: var(--yc-color-text-secondary)">
+            <svg class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--sue-color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" /></svg>
+            <p class="text-xs leading-relaxed" style="color: var(--sue-color-text-secondary)">
               个人赞助将直接归属于被赞助者本人，组织仅提供平台支持，不参与任何个人赞助资金的管理与分配。
             </p>
           </div>
@@ -999,20 +999,20 @@ watch(scanPayVisible, (visible) => {
             <div v-for="member in teamMembers" :key="member.name" class="member-card">
               <div class="card-glow" />
               <div class="card-content text-center">
-                <yc-avatar :src="member.avatar" :size="80" class="mb-3" />
-                <h3 class="text-sm font-700 mb-1" style="color: var(--yc-color-text)">
+                <sue-avatar :src="member.avatar" :size="80" class="mb-3" />
+                <h3 class="text-sm font-700 mb-1" style="color: var(--sue-color-text)">
                   {{ member.name }}
                 </h3>
                 <div class="flex items-center justify-center gap-2 mt-3">
-                  <yc-popover trigger="hover" placement="bottom">
+                  <sue-popover trigger="hover" placement="bottom">
                     <template #content>
-                      <yc-qrcode
+                      <sue-qrcode
                         :value="member.alipayCode || 'not-available'"
                         :status="member.alipayCode ? 'active' : 'loading'"
                         :bordered="false"
                         :size="140"
                       />
-                      <p class="text-xs text-center mt-2" style="color: var(--yc-color-text-secondary)">
+                      <p class="text-xs text-center mt-2" style="color: var(--sue-color-text-secondary)">
                         支付宝扫码赞助
                       </p>
                     </template>
@@ -1020,16 +1020,16 @@ watch(scanPayVisible, (visible) => {
                       <AlipayCircleOutlined />
                       支付宝
                     </button>
-                  </yc-popover>
-                  <yc-popover trigger="hover" placement="bottom">
+                  </sue-popover>
+                  <sue-popover trigger="hover" placement="bottom">
                     <template #content>
-                      <yc-qrcode
+                      <sue-qrcode
                         :value="member.wxCode || 'not-available'"
                         :status="member.wxCode ? 'active' : 'loading'"
                         :bordered="false"
                         :size="140"
                       />
-                      <p class="text-xs text-center mt-2" style="color: var(--yc-color-text-secondary)">
+                      <p class="text-xs text-center mt-2" style="color: var(--sue-color-text-secondary)">
                         微信扫码赞助
                       </p>
                     </template>
@@ -1037,7 +1037,7 @@ watch(scanPayVisible, (visible) => {
                       <WechatOutlined />
                       微信
                     </button>
-                  </yc-popover>
+                  </sue-popover>
                 </div>
               </div>
             </div>
@@ -1046,13 +1046,13 @@ watch(scanPayVisible, (visible) => {
       </div>
 
       <!-- Footer -->
-      <div class="text-center mt-16 text-xs" style="color: var(--yc-color-text-quaternary)">
+      <div class="text-center mt-16 text-xs" style="color: var(--sue-color-text-quaternary)">
         <p>Antdv Next · 全面保障支付安全及财务合规性</p>
       </div>
     </main>
 
     <!-- Scan Pay Modal -->
-    <yc-modal
+    <sue-modal
       v-model:open="scanPayVisible"
       :footer="null"
       :width="420"
@@ -1065,14 +1065,14 @@ watch(scanPayVisible, (visible) => {
           <AlipayCircleOutlined v-if="scanPayType === 'alipay'" />
           <WechatOutlined v-else />
         </div>
-        <h3 class="text-xl font-700 m-0" style="color: var(--yc-color-text)">
+        <h3 class="text-xl font-700 m-0" style="color: var(--sue-color-text)">
           {{ scanPayDescription }}
         </h3>
-        <p class="text-sm m-0 text-center leading-relaxed" style="color: var(--yc-color-text-secondary)">
+        <p class="text-sm m-0 text-center leading-relaxed" style="color: var(--sue-color-text-secondary)">
           完成扫码后页面会自动确认支付状态，并在成功后跳转到结果页。
         </p>
         <div class="scan-pay-qrcode" :class="scanPayQrClass">
-          <yc-qrcode :value="scanPayCodeUrl" :size="220" :bordered="false" />
+          <sue-qrcode :value="scanPayCodeUrl" :size="220" :bordered="false" />
         </div>
         <div class="scan-pay-meta">
           <div class="scan-pay-row">
@@ -1084,44 +1084,44 @@ watch(scanPayVisible, (visible) => {
             <strong>¥{{ scanPayAmount }}</strong>
           </div>
         </div>
-        <yc-alert
+        <sue-alert
           v-if="scanPayStatus === 'timeout'"
           type="warning"
           show-icon
           :message="scanPayError"
           class="w-full"
         />
-        <yc-alert
+        <sue-alert
           v-else-if="scanPayStatus === 'error'"
           type="error"
           show-icon
           :message="scanPayError"
           class="w-full"
         />
-        <yc-alert
+        <sue-alert
           v-else
           type="info"
           show-icon
           message="支付结果确认中，请保持此窗口打开。"
           class="w-full"
         />
-        <yc-space class="w-full justify-center">
-          <yc-button type="primary" :loading="scanPayQuerying" @click="refreshScanPayment">
+        <sue-space class="w-full justify-center">
+          <sue-button type="primary" :loading="scanPayQuerying" @click="refreshScanPayment">
             我已支付，刷新状态
-          </yc-button>
-          <yc-button @click="closeScanPayModal">
+          </sue-button>
+          <sue-button @click="closeScanPayModal">
             稍后再说
-          </yc-button>
-        </yc-space>
+          </sue-button>
+        </sue-space>
       </div>
-    </yc-modal>
+    </sue-modal>
   </div>
 </template>
 
 <style scoped>
 .sponsor-page {
-  min-height: calc(100vh - var(--yc-doc-header-height, 64px));
-  background: var(--yc-color-bg-layout);
+  min-height: calc(100vh - var(--sue-doc-header-height, 64px));
+  background: var(--sue-color-bg-layout);
 }
 
 /* Hero */
@@ -1139,9 +1139,9 @@ watch(scanPayVisible, (visible) => {
   gap: 8px;
   padding: 6px 16px;
   border-radius: 9999px;
-  background: var(--yc-color-primary-bg);
-  border: 1px solid var(--yc-color-primary-border);
-  color: var(--yc-color-primary);
+  background: var(--sue-color-primary-bg);
+  border: 1px solid var(--sue-color-primary-border);
+  color: var(--sue-color-primary);
   font-size: 14px;
   font-weight: 500;
   margin-bottom: 24px;
@@ -1150,7 +1150,7 @@ watch(scanPayVisible, (visible) => {
 .hero-title {
   font-size: 40px;
   font-weight: 800;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   letter-spacing: -0.5px;
   line-height: 1.2;
   margin: 0 0 12px;
@@ -1158,7 +1158,7 @@ watch(scanPayVisible, (visible) => {
 
 .hero-desc {
   font-size: 18px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   margin: 0;
   max-width: 520px;
   margin-inline: auto;
@@ -1216,8 +1216,8 @@ watch(scanPayVisible, (visible) => {
   gap: 4px;
   padding: 4px;
   border-radius: 12px;
-  background: var(--yc-color-bg-container);
-  border: 1px solid var(--yc-color-border-secondary);
+  background: var(--sue-color-bg-container);
+  border: 1px solid var(--sue-color-border-secondary);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
 }
 
@@ -1229,7 +1229,7 @@ watch(scanPayVisible, (visible) => {
   border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   background: transparent;
   border: none;
   cursor: pointer;
@@ -1237,16 +1237,16 @@ watch(scanPayVisible, (visible) => {
 }
 
 .tab-btn.active {
-  color: var(--yc-color-primary);
-  background: var(--yc-color-primary-bg);
+  color: var(--sue-color-primary);
+  background: var(--sue-color-primary-bg);
 }
 
 /* Glass card */
 .glass-card {
-  background: color-mix(in srgb, var(--yc-color-bg-container) 72%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 72%, transparent);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid color-mix(in srgb, var(--yc-color-bg-container) 80%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sue-color-bg-container) 80%, transparent);
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.04),
     0 8px 32px rgba(0, 0, 0, 0.04);
@@ -1258,8 +1258,8 @@ watch(scanPayVisible, (visible) => {
   gap: 12px;
   padding: 14px;
   border-radius: 12px;
-  background: var(--yc-color-primary-bg);
-  border: 1px solid var(--yc-color-primary-border);
+  background: var(--sue-color-primary-bg);
+  border: 1px solid var(--sue-color-primary-border);
 }
 
 /* Form */
@@ -1267,32 +1267,32 @@ watch(scanPayVisible, (visible) => {
   display: block;
   font-size: 14px;
   font-weight: 600;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   margin-bottom: 8px;
 }
 
 /* Amount chips */
 .amount-chip {
   padding: 10px 8px;
-  border: 2px solid var(--yc-color-border);
+  border: 2px solid var(--sue-color-border);
   border-radius: 12px;
   background: transparent;
   font-size: 14px;
   font-weight: 700;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   cursor: pointer;
   transition: all 0.18s ease;
 }
 
 .amount-chip:hover {
-  border-color: var(--yc-color-primary);
-  color: var(--yc-color-primary);
+  border-color: var(--sue-color-primary);
+  color: var(--sue-color-primary);
 }
 
 .amount-chip.active {
-  border-color: var(--yc-color-primary);
-  background: var(--yc-color-primary-bg);
-  color: var(--yc-color-primary);
+  border-color: var(--sue-color-primary);
+  background: var(--sue-color-primary-bg);
+  color: var(--sue-color-primary);
   box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.08);
 }
 
@@ -1308,29 +1308,29 @@ watch(scanPayVisible, (visible) => {
   justify-content: center;
   gap: 8px;
   padding: 10px 16px;
-  border: 2px solid var(--yc-color-border);
+  border: 2px solid var(--sue-color-border);
   border-radius: 12px;
   background: transparent;
   font-size: 14px;
   font-weight: 500;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   cursor: pointer;
   transition: all 0.18s ease;
 }
 
 .pay-radio:hover {
-  border-color: var(--yc-color-primary);
+  border-color: var(--sue-color-primary);
 }
 
 .pay-radio.active {
-  border-color: var(--yc-color-primary);
-  background: var(--yc-color-primary-bg);
+  border-color: var(--sue-color-primary);
+  background: var(--sue-color-primary-bg);
   box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.08);
 }
 
 /* Invoice */
 .invoice-section {
-  background: var(--yc-color-fill-quaternary);
+  background: var(--sue-color-fill-quaternary);
   border-radius: 16px;
   padding: 20px;
   margin-bottom: 16px;
@@ -1349,10 +1349,10 @@ watch(scanPayVisible, (visible) => {
   gap: 10px;
   margin-top: 10px;
   padding: 10px;
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   border-radius: 12px;
-  background: var(--yc-color-fill-quaternary);
-  color: var(--yc-color-text-tertiary);
+  background: var(--sue-color-fill-quaternary);
+  color: var(--sue-color-text-tertiary);
   font-size: 12px;
 }
 
@@ -1360,7 +1360,7 @@ watch(scanPayVisible, (visible) => {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: var(--yc-color-bg-container);
+  background: var(--sue-color-bg-container);
   object-fit: contain;
 }
 
@@ -1375,9 +1375,9 @@ watch(scanPayVisible, (visible) => {
   gap: 14px;
   min-width: 0;
   padding: 16px;
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   border-radius: 16px;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 72%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 72%, transparent);
   color: inherit;
   text-decoration: none;
   transition:
@@ -1388,7 +1388,7 @@ watch(scanPayVisible, (visible) => {
 
 .enterprise-sponsor-card:hover {
   transform: translateY(-2px);
-  border-color: var(--yc-color-primary-border);
+  border-color: var(--sue-color-primary-border);
   box-shadow: 0 8px 28px rgba(22, 119, 255, 0.08);
 }
 
@@ -1397,9 +1397,9 @@ watch(scanPayVisible, (visible) => {
   width: 56px;
   height: 56px;
   padding: 8px;
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   border-radius: 14px;
-  background: var(--yc-color-bg-container);
+  background: var(--sue-color-bg-container);
   object-fit: contain;
 }
 
@@ -1418,7 +1418,7 @@ watch(scanPayVisible, (visible) => {
 .enterprise-sponsor-head h3 {
   overflow: hidden;
   margin: 0;
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   font-size: 15px;
   font-weight: 700;
   text-overflow: ellipsis;
@@ -1429,8 +1429,8 @@ watch(scanPayVisible, (visible) => {
   flex: none;
   padding: 2px 8px;
   border-radius: 999px;
-  background: var(--yc-color-primary-bg);
-  color: var(--yc-color-primary);
+  background: var(--sue-color-primary-bg);
+  color: var(--sue-color-primary);
   font-size: 12px;
   font-weight: 700;
 }
@@ -1439,7 +1439,7 @@ watch(scanPayVisible, (visible) => {
   display: -webkit-box;
   overflow: hidden;
   margin: 6px 0 8px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   font-size: 13px;
   line-height: 1.5;
   -webkit-box-orient: vertical;
@@ -1447,7 +1447,7 @@ watch(scanPayVisible, (visible) => {
 }
 
 .enterprise-sponsor-link {
-  color: var(--yc-color-primary);
+  color: var(--sue-color-primary);
   font-size: 12px;
   font-weight: 600;
 }
@@ -1467,7 +1467,7 @@ watch(scanPayVisible, (visible) => {
   gap: 2px;
   padding: 2px;
   border-radius: 8px;
-  background: var(--yc-color-fill-quaternary);
+  background: var(--sue-color-fill-quaternary);
 }
 
 .sort-btn {
@@ -1475,7 +1475,7 @@ watch(scanPayVisible, (visible) => {
   border-radius: 6px;
   font-size: 12px;
   font-weight: 500;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   background: transparent;
   border: none;
   cursor: pointer;
@@ -1483,12 +1483,12 @@ watch(scanPayVisible, (visible) => {
 }
 
 .sort-btn:hover {
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
 }
 
 .sort-btn.active {
-  color: var(--yc-color-primary);
-  background: var(--yc-color-bg-container);
+  color: var(--sue-color-primary);
+  background: var(--sue-color-bg-container);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
@@ -1518,7 +1518,7 @@ watch(scanPayVisible, (visible) => {
   padding: 8px;
   margin: -8px;
   scrollbar-width: thin;
-  scrollbar-color: var(--yc-color-border) transparent;
+  scrollbar-color: var(--sue-color-border) transparent;
 }
 
 .scroll-container::-webkit-scrollbar {
@@ -1528,7 +1528,7 @@ watch(scanPayVisible, (visible) => {
   background: transparent;
 }
 .scroll-container::-webkit-scrollbar-thumb {
-  background: var(--yc-color-border);
+  background: var(--sue-color-border);
   border-radius: 2px;
 }
 
@@ -1538,10 +1538,10 @@ watch(scanPayVisible, (visible) => {
   overflow: clip;
   padding: 16px;
   border-radius: 12px;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 55%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 55%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid color-mix(in srgb, var(--yc-color-bg-container) 60%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sue-color-bg-container) 60%, transparent);
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.03),
     0 4px 16px rgba(0, 0, 0, 0.03);
@@ -1554,7 +1554,7 @@ watch(scanPayVisible, (visible) => {
 
 .sponsor-card:hover {
   transform: translateY(-2px);
-  border-color: var(--yc-color-primary-border);
+  border-color: var(--sue-color-primary-border);
   box-shadow:
     0 8px 32px rgba(22, 119, 255, 0.1),
     0 2px 8px rgba(0, 0, 0, 0.06);
@@ -1628,8 +1628,8 @@ watch(scanPayVisible, (visible) => {
   box-shadow: 0 2px 4px rgba(180, 83, 9, 0.3);
 }
 .rank-normal {
-  background: var(--yc-color-fill-secondary);
-  color: var(--yc-color-text-secondary);
+  background: var(--sue-color-fill-secondary);
+  color: var(--sue-color-text-secondary);
 }
 
 /* Amount badges */
@@ -1664,10 +1664,10 @@ watch(scanPayVisible, (visible) => {
   overflow: hidden;
   padding: 24px;
   border-radius: 16px;
-  background: color-mix(in srgb, var(--yc-color-bg-container) 55%, transparent);
+  background: color-mix(in srgb, var(--sue-color-bg-container) 55%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid color-mix(in srgb, var(--yc-color-bg-container) 60%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sue-color-bg-container) 60%, transparent);
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.03),
     0 4px 16px rgba(0, 0, 0, 0.03);
@@ -1680,7 +1680,7 @@ watch(scanPayVisible, (visible) => {
 
 .member-card:hover {
   transform: translateY(-3px);
-  border-color: var(--yc-color-primary-border);
+  border-color: var(--sue-color-primary-border);
   box-shadow:
     0 12px 40px rgba(22, 119, 255, 0.08),
     0 2px 8px rgba(0, 0, 0, 0.05);
@@ -1712,13 +1712,13 @@ watch(scanPayVisible, (visible) => {
   align-items: center;
   gap: 4px;
   font-size: 12px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .member-github:hover {
-  color: var(--yc-color-primary);
+  color: var(--sue-color-primary);
 }
 
 /* QR buttons */
@@ -1740,9 +1740,9 @@ watch(scanPayVisible, (visible) => {
 }
 
 .qr-btn-alipay {
-  border: 1px solid var(--yc-color-primary-border);
-  background: var(--yc-color-primary-bg);
-  color: var(--yc-color-primary);
+  border: 1px solid var(--sue-color-primary-border);
+  background: var(--sue-color-primary-bg);
+  color: var(--sue-color-primary);
 }
 
 .qr-btn-alipay:not(:disabled):hover {
@@ -1805,14 +1805,14 @@ watch(scanPayVisible, (visible) => {
   width: 100%;
   padding: 16px;
   border-radius: 16px;
-  background: var(--yc-color-fill-quaternary);
+  background: var(--sue-color-fill-quaternary);
 }
 
 .scan-pay-row {
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
 }
 
 .scan-pay-row + .scan-pay-row {
@@ -1820,7 +1820,7 @@ watch(scanPayVisible, (visible) => {
 }
 
 .scan-pay-row strong {
-  color: var(--yc-color-text);
+  color: var(--sue-color-text);
   text-align: right;
   word-break: break-all;
 }

@@ -54,7 +54,7 @@ describe('editable text hydration', () => {
     ]
 
     expect(warningMessages.some(message => message.includes('Hydration class mismatch'))).toBe(false)
-    expect(container.querySelector('.yc-editable-text')?.className).toContain('yc-editable-text-ellipsis-multiple-line')
+    expect(container.querySelector('.sue-editable-text')?.className).toContain('sue-editable-text-ellipsis-multiple-line')
 
     app.unmount()
     warnSpy.mockRestore()

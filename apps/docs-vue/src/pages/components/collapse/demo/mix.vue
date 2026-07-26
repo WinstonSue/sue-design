@@ -48,5 +48,5 @@ function onChange(key: string[]) {
 </script>
 
 <template>
-  <yc-collapse :items="items" @change="onChange" />
+  <sue-collapse :items="items" @change="onChange" />
 </template>

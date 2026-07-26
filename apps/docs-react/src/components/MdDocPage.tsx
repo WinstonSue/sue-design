@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { lazy, Suspense, useMemo } from 'react'
+import { ComponentTokenTable } from './ComponentTokenTable'
 import { DemoErrorBoundary } from './DemoErrorBoundary'
 
 const demoLoaders = import.meta.glob<{ default: React.ComponentType }>(
@@ -73,6 +74,8 @@ export function CodeDemo(props: { src: string; title?: string; debug?: boolean }
 
 const DEMO_OPEN = /<demo\b([^>]*)>([\s\S]*?)<\/demo>/gi
 const DEMO_SELF = /<demo\b([^>]*)\/\s*>/gi
+const TOKEN_OPEN = /<ComponentTokenTable\b([^>]*)>([\s\S]*?)<\/ComponentTokenTable>/gi
+const TOKEN_SELF = /<ComponentTokenTable\b([^>]*)\/\s*>/gi
 
 function parseAttrs(attrStr: string): Record<string, string> {
   const attrs: Record<string, string> = {}
@@ -83,37 +86,82 @@ function parseAttrs(attrStr: string): Record<string, string> {
   return attrs
 }
 
+type Marker =
+  | { kind: 'demo'; index: number; length: number; attrs: Record<string, string>; inner: string }
+  | { kind: 'token'; index: number; length: number; attrs: Record<string, string> }
+
+function collectMarkers(html: string): Marker[] {
+  const markers: Marker[] = []
+  const pushDemo = (re: RegExp, self: boolean) => {
+    re.lastIndex = 0
+    let m: RegExpExecArray | null
+    // eslint-disable-next-line no-cond-assign
+    while ((m = re.exec(html)) !== null) {
+      markers.push({
+        kind: 'demo',
+        index: m.index,
+        length: m[0].length,
+        attrs: parseAttrs(m[1] ?? ''),
+        inner: self ? '' : (m[2] ?? ''),
+      })
+    }
+  }
+  const pushToken = (re: RegExp) => {
+    re.lastIndex = 0
+    let m: RegExpExecArray | null
+    // eslint-disable-next-line no-cond-assign
+    while ((m = re.exec(html)) !== null) {
+      markers.push({
+        kind: 'token',
+        index: m.index,
+        length: m[0].length,
+        attrs: parseAttrs(m[1] ?? ''),
+      })
+    }
+  }
+  pushDemo(DEMO_OPEN, false)
+  pushDemo(DEMO_SELF, true)
+  pushToken(TOKEN_OPEN)
+  pushToken(TOKEN_SELF)
+  markers.sort((a, b) => a.index - b.index)
+  return markers
+}
+
 function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
   const nodes: ReactNode[] = []
   let last = 0
   let i = 0
-  const combined = new RegExp(`${DEMO_OPEN.source}|${DEMO_SELF.source}`, 'gi')
-  let m: RegExpExecArray | null
-  // eslint-disable-next-line no-cond-assign
-  while ((m = combined.exec(html)) !== null) {
-    if (m.index > last) {
+  for (const marker of collectMarkers(html)) {
+    if (marker.index < last)
+      continue
+    if (marker.index > last) {
       nodes.push(
         <div
           key={`${keyPrefix}-html-${i}`}
           className="vp-doc"
-          dangerouslySetInnerHTML={{ __html: html.slice(last, m.index) }}
+          dangerouslySetInnerHTML={{ __html: html.slice(last, marker.index) }}
         />,
       )
     }
-    const attrStr = m[1] ?? m[3] ?? ''
-    const inner = m[2] ?? ''
-    const attrs = parseAttrs(attrStr)
-    if (attrs.src) {
+    if (marker.kind === 'demo' && marker.attrs.src) {
       nodes.push(
         <CodeDemo
           key={`${keyPrefix}-demo-${i}`}
-          src={attrs.src}
-          title={inner.trim() || undefined}
-          debug={attrs.debug !== undefined}
+          src={marker.attrs.src}
+          title={marker.inner.trim() || undefined}
+          debug={marker.attrs.debug !== undefined}
         />,
       )
     }
-    last = m.index + m[0].length
+    else if (marker.kind === 'token' && marker.attrs.component) {
+      nodes.push(
+        <ComponentTokenTable
+          key={`${keyPrefix}-token-${i}`}
+          component={marker.attrs.component}
+        />,
+      )
+    }
+    last = marker.index + marker.length
     i++
   }
   if (last < html.length) {
@@ -135,7 +183,7 @@ export function MdDocPage(props: {
 }) {
   const { html, title, frontmatter } = props
   const subtitle = typeof frontmatter.subtitle === 'string' ? frontmatter.subtitle : ''
-  const nodes = useMemo(() => renderHtmlChunk(html, title), [html, title])
+  const nodes = useMemo(() => renderHtmlChunk(html, title || 'doc'), [html, title])
 
   return (
     <article className="docs-react-doc">

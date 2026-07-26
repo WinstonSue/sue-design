@@ -2,13 +2,13 @@
 title: UnoCSS
 ---
 
-首先需要在 `App.vue` 的入口处增加一层 `yc-app` 包裹，确保组件运行时有父级样式容器：
+首先需要在 `App.vue` 的入口处增加一层 `sue-app` 包裹，确保组件运行时有父级样式容器：
 
 ```vue
 <template>
-  <yc-app>
+  <sue-app>
     <router-view />
-  </yc-app>
+  </sue-app>
 </template>
 ```
 
@@ -138,7 +138,7 @@ export default defineConfig({
 
 | 模式 | 示例 | 控制项 | 适用场景 |
 | --- | --- | --- | --- |
-| **Prefixed（稳定推荐）** | `yc-bg-primary`、`yc-p-lg` | `allowPrefixedUtilities`（默认 `true`） | 大多数项目；明确隔离 antdv 工具类 |
+| **Prefixed（稳定推荐）** | `sue-bg-primary`、`sue-p-lg` | `allowPrefixedUtilities`（默认 `true`） | 大多数项目；明确隔离 antdv 工具类 |
 | **Namespace-safe（推荐替代旧裸写法）** | `bg-ant-primary`、`p-ant-lg` | `tokenPrefix`（默认 `'ant'`，置空关闭） | 想用短类名但要避免污染 UnoCSS 原生 token |
 | **Legacy bare（兼容老用法）** | `bg-primary`、`p-lg` | `allowUnprefixed`（默认 `true`，下个 major 默认 `false`） | 仅存量项目 |
 
@@ -147,7 +147,7 @@ export default defineConfig({
 ```vue
 <template>
   <!-- 稳定的前缀 API -->
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
     带 a- 前缀的写法
   </div>
 
@@ -185,7 +185,7 @@ export default defineConfig({
 })
 ```
 
-> `allowUnprefixed: false` 只关闭旧裸写法，**不会改变** `theme.colors.primary` 等键的命名。`yc-bg-primary` 与 `bg-ant-primary` 仍然可用。
+> `allowUnprefixed: false` 只关闭旧裸写法，**不会改变** `theme.colors.primary` 等键的命名。`sue-bg-primary` 与 `bg-ant-primary` 仍然可用。
 
 ## 间距 token（与 antdv 1.3.0 对齐）
 
@@ -198,15 +198,15 @@ export default defineConfig({
 
 ```vue
 <template>
-  <div class="yc-bg-primary yc-color-white yc-p-lg yc-rounded-lg yc-shadow-card">
+  <div class="sue-bg-primary sue-color-white sue-p-lg sue-rounded-lg sue-shadow-card">
     主色卡片
   </div>
 
-  <div class="yc-bg-container yc-color-text yc-px-md yc-py-sm yc-border-border yc-rounded-sm">
+  <div class="sue-bg-container sue-color-text sue-px-md sue-py-sm sue-border-border sue-rounded-sm">
     容器内容
   </div>
 
-  <div class="yc-text-lg yc-color-primary yc-mt-sm">
+  <div class="sue-text-lg sue-color-primary sue-mt-sm">
     标题文本
   </div>
 </template>
@@ -226,37 +226,37 @@ export default defineConfig({
 
 | 稳定前缀 | namespace 安全 | 说明 |
 | --- | --- | --- |
-| `yc-bg-primary` | `bg-ant-primary` | 主色背景 |
-| `yc-bg-container` | `bg-ant-container` | 容器背景色 |
-| `yc-bg-success-bg` | `bg-ant-success-bg` | 成功色浅背景 |
-| `yc-color-primary` | `color-ant-primary` | 主色文字 |
-| `yc-color-text` | `color-ant-text` | 默认文字色 |
-| `yc-color-text-secondary` | `color-ant-text-secondary` | 次级文字 |
-| `yc-border-border` | `border-ant-border` | 默认边框色 |
-| `yc-border-t-primary` | `border-t-ant-primary` | 顶部主色边框 |
+| `sue-bg-primary` | `bg-ant-primary` | 主色背景 |
+| `sue-bg-container` | `bg-ant-container` | 容器背景色 |
+| `sue-bg-success-bg` | `bg-ant-success-bg` | 成功色浅背景 |
+| `sue-color-primary` | `color-ant-primary` | 主色文字 |
+| `sue-color-text` | `color-ant-text` | 默认文字色 |
+| `sue-color-text-secondary` | `color-ant-text-secondary` | 次级文字 |
+| `sue-border-border` | `border-ant-border` | 默认边框色 |
+| `sue-border-t-primary` | `border-t-ant-primary` | 顶部主色边框 |
 
 ### 间距与布局
 
 | 稳定前缀 | namespace 安全 | 说明 |
 | --- | --- | --- |
-| `yc-p-lg` | `p-ant-lg` | 24px 内边距 |
-| `yc-px-md` | `px-ant-md` | 水平 20px 内边距 |
-| `yc-py-sm` | `py-ant-sm` | 垂直 12px 内边距 |
-| `yc-mt-sm` | `mt-ant-sm` | 顶部 12px 外边距 |
-| `yc-mx-lg` | `mx-ant-lg` | 水平 24px 外边距 |
-| `yc-my-xs` | `my-ant-xs` | 垂直 8px 外边距 |
+| `sue-p-lg` | `p-ant-lg` | 24px 内边距 |
+| `sue-px-md` | `px-ant-md` | 水平 20px 内边距 |
+| `sue-py-sm` | `py-ant-sm` | 垂直 12px 内边距 |
+| `sue-mt-sm` | `mt-ant-sm` | 顶部 12px 外边距 |
+| `sue-mx-lg` | `mx-ant-lg` | 水平 24px 外边距 |
+| `sue-my-xs` | `my-ant-xs` | 垂直 8px 外边距 |
 
 ### 圆角、阴影与文字
 
 | 稳定前缀 | namespace 安全 | 说明 |
 | --- | --- | --- |
-| `yc-rounded-sm` | `rounded-ant-sm` | 小圆角 |
-| `yc-rounded-lg` | `rounded-ant-lg` | 大圆角 |
-| `yc-rounded` | `rounded-ant` | 默认圆角 |
-| `yc-shadow-card` | `shadow-ant-card` | 卡片阴影 |
-| `yc-shadow` | `shadow-ant` | 默认阴影 |
-| `yc-text-lg` | `text-ant-lg` | 大号文字 |
-| `yc-text-h1` | `text-ant-h1` | 一级标题字号 |
+| `sue-rounded-sm` | `rounded-ant-sm` | 小圆角 |
+| `sue-rounded-lg` | `rounded-ant-lg` | 大圆角 |
+| `sue-rounded` | `rounded-ant` | 默认圆角 |
+| `sue-shadow-card` | `shadow-ant-card` | 卡片阴影 |
+| `sue-shadow` | `shadow-ant` | 默认阴影 |
+| `sue-text-lg` | `text-ant-lg` | 大号文字 |
+| `sue-text-h1` | `text-ant-h1` | 一级标题字号 |
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
@@ -281,7 +281,7 @@ export default defineConfig({
 ## 注意事项
 
 - 该预设主要扩展 `m-*` / `p-*` 相关类，不会覆盖 UnoCSS 全局 spacing 规则（`w-*`、`max-w-*`、`gap-*` 等保持 UnoCSS 默认）。
-- `prefix` 默认是 `a`，生成的类名通常是 `yc-bg-primary`、`yc-p-lg` 这种形式。
+- `prefix` 默认是 `a`，生成的类名通常是 `sue-bg-primary`、`sue-p-lg` 这种形式。
 - `allowUnprefixed` 默认是 `true`，但在下一个 major 中会改为 `false`，推荐尽早迁移到 `a-*` 或 `*-ant-*` 写法。
 - `allowUnprefixed: false` 仅关闭裸写法，**不会改变** theme key 结构（`colors.primary` 始终是 `colors.primary`）。
 - `antPrefix` 默认是 `ant`，如果你自定义了 `prefixCls` 或 CSS 变量前缀，需要同步调整这里的配置。

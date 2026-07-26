@@ -16,8 +16,8 @@ const items = [
 </script>
 
 <template>
-  <yc-image-preview-group :items="items">
-    <yc-image alt="webp image" :width="200" src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp" />
-  </yc-image-preview-group>
+  <sue-image-preview-group :items="items">
+    <sue-image alt="webp image" :width="200" src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp" />
+  </sue-image-preview-group>
 </template>
 ```

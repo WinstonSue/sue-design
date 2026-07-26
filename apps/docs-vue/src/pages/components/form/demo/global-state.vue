@@ -15,16 +15,16 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form name="global_state" layout="inline" :model="model">
-    <yc-form-item
+  <sue-form name="global_state" layout="inline" :model="model">
+    <sue-form-item
       name="username"
       label="Username"
       :rules="[{ required: true, message: 'Username is required!' }]"
     >
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
-  </yc-form>
-  <yc-editable-paragraph style="max-width: 440px; margin-top: 24px">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
+  </sue-form>
+  <sue-editable-paragraph style="max-width: 440px; margin-top: 24px">
     <pre style="border: none">{{ JSON.stringify(model, null, 2) }}</pre>
-  </yc-editable-paragraph>
+  </sue-editable-paragraph>
 </template>

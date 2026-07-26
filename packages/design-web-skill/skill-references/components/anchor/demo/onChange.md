@@ -14,7 +14,7 @@ function onChange(link: string) {
 </script>
 
 <template>
-  <yc-anchor
+  <sue-anchor
     :affix="false"
     :items="[
       {

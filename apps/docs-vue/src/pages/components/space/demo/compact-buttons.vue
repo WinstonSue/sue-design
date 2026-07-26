@@ -23,51 +23,51 @@ import { h } from 'vue'
 </script>
 
 <template>
-  <yc-space-compact block>
-    <yc-tooltip title="Link">
-      <yc-button>
+  <sue-space-compact block>
+    <sue-tooltip title="Link">
+      <sue-button>
         <template #icon>
           <LinkOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Comment">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Comment">
+      <sue-button>
         <template #icon>
           <CommentOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Star">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Star">
+      <sue-button>
         <template #icon>
           <StarOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Heart">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Heart">
+      <sue-button>
         <template #icon>
           <HeartOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Share">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Share">
+      <sue-button>
         <template #icon>
           <ShareAltOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Download">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Download">
+      <sue-button>
         <template #icon>
           <DownloadOutlined />
         </template>
-      </yc-button>
-    </yc-tooltip>
+      </sue-button>
+    </sue-tooltip>
 
-    <yc-dropdown
+    <sue-dropdown
       placement="bottomRight" :menu="{
         items: [
           {
@@ -90,68 +90,68 @@ import { h } from 'vue'
       }
       " :trigger="['click']"
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <EllipsisOutlined />
         </template>
-      </yc-button>
-    </yc-dropdown>
-  </yc-space-compact>
+      </sue-button>
+    </sue-dropdown>
+  </sue-space-compact>
 
   <br>
 
-  <yc-space-compact block>
-    <yc-button type="primary">
+  <sue-space-compact block>
+    <sue-button type="primary">
       Button 1
-    </yc-button>
-    <yc-button type="primary">
+    </sue-button>
+    <sue-button type="primary">
       Button 2
-    </yc-button>
-    <yc-button type="primary">
+    </sue-button>
+    <sue-button type="primary">
       Button 3
-    </yc-button>
-    <yc-button type="primary">
+    </sue-button>
+    <sue-button type="primary">
       Button 4
-    </yc-button>
-    <yc-tooltip title="Tooltip">
-      <yc-button type="primary" disabled>
+    </sue-button>
+    <sue-tooltip title="Tooltip">
+      <sue-button type="primary" disabled>
         <DownloadOutlined />
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip type="primary" title="Tooltip">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip type="primary" title="Tooltip">
+      <sue-button>
         <DownloadOutlined />
-      </yc-button>
-    </yc-tooltip>
-  </yc-space-compact>
+      </sue-button>
+    </sue-tooltip>
+  </sue-space-compact>
 
   <br>
 
-  <yc-space-compact block>
-    <yc-button type="primary">
+  <sue-space-compact block>
+    <sue-button type="primary">
       Button 1
-    </yc-button>
-    <yc-button type="primary">
+    </sue-button>
+    <sue-button type="primary">
       Button 2
-    </yc-button>
-    <yc-button type="primary">
+    </sue-button>
+    <sue-button type="primary">
       Button 3
-    </yc-button>
-    <yc-tooltip title="Tooltip">
-      <yc-button type="primary" disabled>
+    </sue-button>
+    <sue-tooltip title="Tooltip">
+      <sue-button type="primary" disabled>
         <DownloadOutlined />
-      </yc-button>
-    </yc-tooltip>
-    <yc-tooltip type="primary" title="Tooltip">
-      <yc-button>
+      </sue-button>
+    </sue-tooltip>
+    <sue-tooltip type="primary" title="Tooltip">
+      <sue-button>
         <DownloadOutlined />
-      </yc-button>
-    </yc-tooltip>
-    <yc-button type="primary">
+      </sue-button>
+    </sue-tooltip>
+    <sue-button type="primary">
       Button 4
-    </yc-button>
+    </sue-button>
 
-    <yc-dropdown
+    <sue-dropdown
       placement="bottomRight" :menu="{
         items: [
           {
@@ -171,11 +171,11 @@ import { h } from 'vue'
       }
       " :trigger="['click']"
     >
-      <yc-button type="primary">
+      <sue-button type="primary">
         <template #icon>
           <EllipsisOutlined />
         </template>
-      </yc-button>
-    </yc-dropdown>
-  </yc-space-compact>
+      </sue-button>
+    </sue-dropdown>
+  </sue-space-compact>
 </template>

@@ -30,7 +30,7 @@ const { token } = theme.useToken()
 </script>
 
 <template>
-  <yc-dropdown :menu="{ items }" :trigger="['contextmenu']">
+  <sue-dropdown :menu="{ items }" :trigger="['contextmenu']">
     <div
       :style="{
         color: token.colorTextTertiary,
@@ -42,6 +42,6 @@ const { token } = theme.useToken()
     >
       Right Click on here
     </div>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>
 ```

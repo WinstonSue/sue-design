@@ -18,24 +18,24 @@ describe('calendar', () => {
 
   it('should render default calendar', () => {
     const wrapper = mount(Calendar)
-    expect(wrapper.find('.yc-picker-calendar').exists()).toBe(true)
-    expect(wrapper.find('.yc-picker-calendar-full').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-calendar').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-calendar-full').exists()).toBe(true)
   })
 
   it('should render mini calendar when fullscreen is false', () => {
     const wrapper = mount(Calendar, {
       props: { fullscreen: false },
     })
-    expect(wrapper.find('.yc-picker-calendar-mini').exists()).toBe(true)
-    expect(wrapper.find('.yc-picker-calendar-full').exists()).toBe(false)
+    expect(wrapper.find('.sue-picker-calendar-mini').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-calendar-full').exists()).toBe(false)
   })
 
   it('should render with defaultValue', () => {
     const wrapper = mount(Calendar, {
       props: { defaultValue: dayjs('2025-06-15T00:00:00Z') },
     })
-    expect(wrapper.find('.yc-picker-calendar').exists()).toBe(true)
-    const selectedCell = wrapper.find('.yc-picker-cell-selected')
+    expect(wrapper.find('.sue-picker-calendar').exists()).toBe(true)
+    const selectedCell = wrapper.find('.sue-picker-cell-selected')
     expect(selectedCell.exists()).toBe(true)
     expect(selectedCell.text()).toContain('15')
   })
@@ -44,8 +44,8 @@ describe('calendar', () => {
     const wrapper = mount(Calendar, {
       props: { value: dayjs('2025-03-20T00:00:00Z') },
     })
-    expect(wrapper.find('.yc-picker-calendar').exists()).toBe(true)
-    const selectedCell = wrapper.find('.yc-picker-cell-selected')
+    expect(wrapper.find('.sue-picker-calendar').exists()).toBe(true)
+    const selectedCell = wrapper.find('.sue-picker-cell-selected')
     expect(selectedCell.exists()).toBe(true)
     expect(selectedCell.text()).toContain('20')
   })
@@ -54,7 +54,7 @@ describe('calendar', () => {
     const wrapper = mount(Calendar, {
       props: { mode: 'year' },
     })
-    expect(wrapper.find('.yc-picker-month-panel').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-month-panel').exists()).toBe(true)
   })
 
   it('should emit panelChange when mode changes', async () => {
@@ -63,7 +63,7 @@ describe('calendar', () => {
       props: { onPanelChange },
     })
     // Find the year radio input and click to switch mode
-    const radioInputs = wrapper.findAll('.yc-radio-button-input')
+    const radioInputs = wrapper.findAll('.sue-radio-button-input')
     expect(radioInputs.length).toBeGreaterThan(1)
     await radioInputs[1].setValue(true)
     expect(onPanelChange).toHaveBeenCalled()
@@ -76,7 +76,7 @@ describe('calendar', () => {
       props: { onSelect, onChange },
     })
     // Click a date cell that is different from the current value
-    const cells = wrapper.findAll('.yc-picker-cell')
+    const cells = wrapper.findAll('.sue-picker-cell')
     expect(cells.length).toBeGreaterThan(0)
     await cells[0].trigger('click')
     expect(onSelect).toHaveBeenCalled()
@@ -114,20 +114,20 @@ describe('calendar', () => {
       },
     })
     // Dates outside range (e.g. Apr 1-9, Apr 21-30, spillover dates) should be disabled
-    expect(wrapper.find('.yc-picker-cell-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-cell-disabled').exists()).toBe(true)
   })
 
   it('should render header with year and month select', () => {
     const wrapper = mount(Calendar)
-    expect(wrapper.find('.yc-picker-calendar-header').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-calendar-header').exists()).toBe(true)
     // Year select and month select
-    const selects = wrapper.findAll('.yc-select')
+    const selects = wrapper.findAll('.sue-select')
     expect(selects.length).toBeGreaterThanOrEqual(1)
   })
 
   it('should render header with mode switch', () => {
     const wrapper = mount(Calendar)
-    expect(wrapper.find('.yc-radio-group').exists()).toBe(true)
+    expect(wrapper.find('.sue-radio-group').exists()).toBe(true)
   })
 
   it('should support custom headerRender', () => {
@@ -140,7 +140,7 @@ describe('calendar', () => {
     })
     expect(wrapper.find('.custom-header').exists()).toBe(true)
     // Should not render default header
-    expect(wrapper.find('.yc-picker-calendar-header').exists()).toBe(false)
+    expect(wrapper.find('.sue-picker-calendar-header').exists()).toBe(false)
   })
 
   it('should support headerRender slot', () => {
@@ -196,14 +196,14 @@ describe('calendar', () => {
       },
     })
     // Disabled cells should exist
-    expect(wrapper.find('.yc-picker-cell-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-cell-disabled').exists()).toBe(true)
   })
 
   it('should support showWeek', () => {
     const wrapper = mount(Calendar, {
       props: { showWeek: true },
     })
-    expect(wrapper.find('.yc-picker-cell-week').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-cell-week').exists()).toBe(true)
   })
 
   it('should support data attributes', () => {

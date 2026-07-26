@@ -576,15 +576,15 @@ const Select = defineComponent<
     }
   },
   {
-    name: 'YcSelect',
+    name: 'SueSelect',
     inheritAttrs: false,
   },
 )
 
 ;(Select as any).install = (app: App) => {
   app.component(Select.name, Select)
-  app.component('YcSelectOption', Option as any)
-  app.component('YcSelectOptGroup', OptGroup as any)
+  app.component('SueSelectOption', Option as any)
+  app.component('SueSelectOptGroup', OptGroup as any)
 }
 
 ;(Select as any).SECRET_COMBOBOX_MODE_DO_NOT_USE = SECRET_COMBOBOX_MODE_DO_NOT_USE

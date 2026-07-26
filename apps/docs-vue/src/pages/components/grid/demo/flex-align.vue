@@ -7,83 +7,83 @@ Child elements vertically aligned.
 </docs>
 
 <template>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Align Top
-  </yc-divider>
-  <yc-row justify="center" align="top" class="row-demo">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="center" align="top" class="row-demo">
+    <sue-col :span="4">
       <div class="demo-box height-100">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-50">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-120">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-80">
         col-4
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Align Middle
-  </yc-divider>
-  <yc-row justify="space-around" align="middle" class="row-demo">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="space-around" align="middle" class="row-demo">
+    <sue-col :span="4">
       <div class="demo-box height-100">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-50">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-120">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-80">
         col-4
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Align Bottom
-  </yc-divider>
-  <yc-row justify="space-between" align="bottom" class="row-demo">
-    <yc-col :span="4">
+  </sue-divider>
+  <sue-row justify="space-between" align="bottom" class="row-demo">
+    <sue-col :span="4">
       <div class="demo-box height-100">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-50">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-120">
         col-4
       </div>
-    </yc-col>
-    <yc-col :span="4">
+    </sue-col>
+    <sue-col :span="4">
       <div class="demo-box height-80">
         col-4
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style scoped>

@@ -14,5 +14,5 @@ const value = shallowRef<Dayjs>()
 </script>
 
 <template>
-  <yc-time-picker v-model:value="value" />
+  <sue-time-picker v-model:value="value" />
 </template>

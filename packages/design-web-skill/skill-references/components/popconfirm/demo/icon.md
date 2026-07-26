@@ -12,16 +12,16 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-popconfirm
+  <sue-popconfirm
     title="Delete the task"
     description="Are you sure to delete this task?"
   >
     <template #icon>
       <QuestionCircleOutlined style="color: red" />
     </template>
-    <yc-button danger>
+    <sue-button danger>
       Delete
-    </yc-button>
-  </yc-popconfirm>
+    </sue-button>
+  </sue-popconfirm>
 </template>
 ```

@@ -22,8 +22,8 @@ function onChangeComplete(val: number | number[]) {
 </script>
 
 <template>
-  <yc-slider v-model:value="value" @change="onChange" @after-change="onChangeComplete" />
-  <yc-slider
+  <sue-slider v-model:value="value" @change="onChange" @after-change="onChangeComplete" />
+  <sue-slider
     v-model:value="valueRange"
     range
     :step="10"

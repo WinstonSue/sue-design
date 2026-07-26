@@ -67,7 +67,7 @@ function onClick(e: any) {
 </script>
 
 <template>
-  <yc-switch
+  <sue-switch
     :checked="theme === 'dark'"
     checked-children="Dark"
     un-checked-children="Light"
@@ -75,7 +75,7 @@ function onClick(e: any) {
   />
   <br>
   <br>
-  <yc-menu
+  <sue-menu
     :theme="theme"
     :selected-keys="[current]"
     style="width: 256px"

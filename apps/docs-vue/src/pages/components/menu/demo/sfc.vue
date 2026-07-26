@@ -1,9 +1,9 @@
 <docs lang="zh-CN">
-使用声明式 `yc-menu-item`、`yc-sub-menu` 编写与 `items` 结构等价的 SFC 菜单。
+使用声明式 `sue-menu-item`、`sue-sub-menu` 编写与 `items` 结构等价的 SFC 菜单。
 </docs>
 
 <docs lang="en-US">
-Build an SFC menu with declarative `yc-menu-item` and `yc-sub-menu`, equivalent to the `items` structure.
+Build an SFC menu with declarative `sue-menu-item` and `sue-sub-menu`, equivalent to the `items` structure.
 </docs>
 
 <script setup lang="ts">
@@ -59,42 +59,42 @@ const selectedKeys = shallowRef(['1'])
 </script>
 
 <template>
-  <yc-switch :checked="mode === 'vertical'" @change="changeMode" />
+  <sue-switch :checked="mode === 'vertical'" @change="changeMode" />
   Change Mode
-  <yc-divider type="vertical" />
-  <yc-switch :checked="collapsed" @change="changeCollapsed" />
+  <sue-divider type="vertical" />
+  <sue-switch :checked="collapsed" @change="changeCollapsed" />
   Inline Collapsed
-  <yc-divider type="vertical" />
-  <yc-switch :checked="expandAllChecked" :disabled="collapsed" @change="changeExpanded" />
+  <sue-divider type="vertical" />
+  <sue-switch :checked="expandAllChecked" :disabled="collapsed" @change="changeExpanded" />
   Expand All
-  <yc-divider type="vertical" />
-  <yc-switch :checked="theme === 'dark'" @change="changeTheme" />
+  <sue-divider type="vertical" />
+  <sue-switch :checked="theme === 'dark'" @change="changeTheme" />
   Change Style
   <br>
   <br>
   <div style="width: 256px">
-    <yc-menu
+    <sue-menu
       v-model:selected-keys="selectedKeys"
       v-model:open-keys="openKeys"
       :inline-collapsed="inlineCollapsed"
       :mode="mode"
       :theme="theme"
     >
-      <yc-menu-item key="1">
+      <sue-menu-item key="1">
         <template #icon>
           <MailOutlined />
         </template>
         Navigation One
-      </yc-menu-item>
+      </sue-menu-item>
 
-      <yc-menu-item key="2">
+      <sue-menu-item key="2">
         <template #icon>
           <CalendarOutlined />
         </template>
         Navigation Two
-      </yc-menu-item>
+      </sue-menu-item>
 
-      <yc-sub-menu key="sub1">
+      <sue-sub-menu key="sub1">
         <template #icon>
           <AppstoreOutlined />
         </template>
@@ -102,28 +102,28 @@ const selectedKeys = shallowRef(['1'])
           Navigation Two
         </template>
 
-        <yc-menu-item key="3">
+        <sue-menu-item key="3">
           Option 3
-        </yc-menu-item>
-        <yc-menu-item key="4">
+        </sue-menu-item>
+        <sue-menu-item key="4">
           Option 4
-        </yc-menu-item>
+        </sue-menu-item>
 
-        <yc-sub-menu key="sub1-2">
+        <sue-sub-menu key="sub1-2">
           <template #title>
             Submenu
           </template>
 
-          <yc-menu-item key="5">
+          <sue-menu-item key="5">
             Option 5
-          </yc-menu-item>
-          <yc-menu-item key="6">
+          </sue-menu-item>
+          <sue-menu-item key="6">
             Option 6
-          </yc-menu-item>
-        </yc-sub-menu>
-      </yc-sub-menu>
+          </sue-menu-item>
+        </sue-sub-menu>
+      </sue-sub-menu>
 
-      <yc-sub-menu key="sub2">
+      <sue-sub-menu key="sub2">
         <template #icon>
           <SettingOutlined />
         </template>
@@ -131,21 +131,21 @@ const selectedKeys = shallowRef(['1'])
           Navigation Three
         </template>
 
-        <yc-menu-item key="7">
+        <sue-menu-item key="7">
           Option 7
-        </yc-menu-item>
-        <yc-menu-item key="8">
+        </sue-menu-item>
+        <sue-menu-item key="8">
           Option 8
-        </yc-menu-item>
-        <yc-menu-item key="9">
+        </sue-menu-item>
+        <sue-menu-item key="9">
           Option 9
-        </yc-menu-item>
-        <yc-menu-item key="10">
+        </sue-menu-item>
+        <sue-menu-item key="10">
           Option 10
-        </yc-menu-item>
-      </yc-sub-menu>
+        </sue-menu-item>
+      </sue-sub-menu>
 
-      <yc-menu-item key="link">
+      <sue-menu-item key="link">
         <template #icon>
           <LinkOutlined />
         </template>
@@ -156,7 +156,7 @@ const selectedKeys = shallowRef(['1'])
         >
           Antdv Next
         </a>
-      </yc-menu-item>
-    </yc-menu>
+      </sue-menu-item>
+    </sue-menu>
   </div>
 </template>

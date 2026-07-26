@@ -21,7 +21,7 @@ describe('form item slots', () => {
     ), { attachTo: document.body })
 
     expect(wrapper.find('.slot-label').exists()).toBe(true)
-    expect(wrapper.find('.yc-form-item-tooltip').exists()).toBe(true)
+    expect(wrapper.find('.sue-form-item-tooltip').exists()).toBe(true)
     expect(wrapper.find('.slot-extra').exists()).toBe(true)
     expect(wrapper.find('.slot-help').exists()).toBe(true)
 

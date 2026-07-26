@@ -2,26 +2,26 @@
 
 exports[`collapse > should match snapshot 1`] = `
 <div
-  class="yc-collapse yc-collapse-icon-position-start css-var-root"
+  class="sue-collapse sue-collapse-icon-position-start css-var-root"
 >
   
   <div
-    class="yc-collapse-item yc-collapse-item-active"
+    class="sue-collapse-item sue-collapse-item-active"
     content="[object Object]"
   >
     <div
       aria-disabled="false"
       aria-expanded="true"
-      class="yc-collapse-header"
+      class="sue-collapse-header"
       role="button"
       tabindex="0"
     >
       <div
-        class="yc-collapse-expand-icon"
+        class="sue-collapse-expand-icon"
       >
         <span
           aria-label="expanded"
-          class="anticon anticon-right yc-collapse-arrow"
+          class="anticon anticon-right sue-collapse-arrow"
           role="img"
         >
           <svg
@@ -42,7 +42,7 @@ exports[`collapse > should match snapshot 1`] = `
         </span>
       </div>
       <span
-        class="yc-collapse-title"
+        class="sue-collapse-title"
       >
         Panel 1
       </span>
@@ -51,14 +51,14 @@ exports[`collapse > should match snapshot 1`] = `
     <transition-stub
       appear="false"
       css="true"
-      name="yc-motion-collapse"
+      name="sue-motion-collapse"
       persisted="false"
     >
       <div
-        class="yc-collapse-panel yc-collapse-panel-active"
+        class="sue-collapse-panel sue-collapse-panel-active"
       >
         <div
-          class="yc-collapse-body"
+          class="sue-collapse-body"
         >
           
           <p>
@@ -70,22 +70,22 @@ exports[`collapse > should match snapshot 1`] = `
     </transition-stub>
   </div>
   <div
-    class="yc-collapse-item"
+    class="sue-collapse-item"
     content="[object Object]"
   >
     <div
       aria-disabled="false"
       aria-expanded="false"
-      class="yc-collapse-header"
+      class="sue-collapse-header"
       role="button"
       tabindex="0"
     >
       <div
-        class="yc-collapse-expand-icon"
+        class="sue-collapse-expand-icon"
       >
         <span
           aria-label="collapsed"
-          class="anticon anticon-right yc-collapse-arrow"
+          class="anticon anticon-right sue-collapse-arrow"
           role="img"
         >
           <svg
@@ -105,7 +105,7 @@ exports[`collapse > should match snapshot 1`] = `
         </span>
       </div>
       <span
-        class="yc-collapse-title"
+        class="sue-collapse-title"
       >
         Panel 2
       </span>
@@ -114,7 +114,7 @@ exports[`collapse > should match snapshot 1`] = `
     <transition-stub
       appear="false"
       css="true"
-      name="yc-motion-collapse"
+      name="sue-motion-collapse"
       persisted="false"
     >
       <!---->

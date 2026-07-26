@@ -18,7 +18,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
     <span v-if="!isMobile" class="antdv-home-banner-sponsors-label">Sponsors</span>
     <template v-for="(sponsor, index) in homeSponsors" :key="sponsor.name">
       <div v-if="index > 0" class="antdv-home-banner-sponsors-divider" />
-      <yc-popover
+      <sue-popover
         placement="top"
         :trigger="popoverTrigger"
         :arrow="{ pointAtCenter: true }"
@@ -45,7 +45,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
           <img :src="sponsor.logo" :alt="sponsor.name" class="antdv-home-banner-sponsor-logo">
           <span class="antdv-home-banner-sponsor-name">{{ sponsor.name }}</span>
         </a>
-      </yc-popover>
+      </sue-popover>
     </template>
   </div>
 </template>
@@ -62,12 +62,12 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   max-width: 1200px;
   margin: 0 auto;
   padding-top: 20px;
-  border-top: 1px solid var(--yc-color-border-secondary);
+  border-top: 1px solid var(--sue-color-border-secondary);
 }
 
 .antdv-home-banner-sponsors-label {
   margin-inline-end: 16px;
-  color: var(--yc-color-text-quaternary);
+  color: var(--sue-color-text-quaternary);
   font-size: 11px;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -80,9 +80,9 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   gap: 8px;
   padding: 6px 14px;
   border-radius: 8px;
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   text-decoration: none;
-  transition: background-color var(--yc-motion-duration-fast);
+  transition: background-color var(--sue-motion-duration-fast);
 }
 
 .antdv-home-banner-sponsor-button {
@@ -94,20 +94,20 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
 }
 
 .antdv-home-banner-sponsor-item:hover {
-  background: var(--yc-color-fill-secondary);
+  background: var(--sue-color-fill-secondary);
 }
 
 .antdv-home-banner-sponsor-logo {
   width: 22px;
   height: 22px;
-  border: 1px solid var(--yc-color-border-secondary);
+  border: 1px solid var(--sue-color-border-secondary);
   border-radius: 50%;
-  background: var(--yc-color-bg-container);
+  background: var(--sue-color-bg-container);
   object-fit: contain;
 }
 
 .antdv-home-banner-sponsor-name {
-  color: var(--yc-color-text-secondary);
+  color: var(--sue-color-text-secondary);
   font-size: 13px;
   font-weight: 500;
 }
@@ -116,6 +116,6 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   width: 1px;
   height: 16px;
   margin: 0 4px;
-  background: var(--yc-color-border-secondary);
+  background: var(--sue-color-border-secondary);
 }
 </style>

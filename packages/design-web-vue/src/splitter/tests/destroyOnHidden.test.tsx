@@ -6,7 +6,7 @@ describe('splitter InternalPanel destroyOnHidden', () => {
   it('renders the slot content normally when not hidden', () => {
     const wrapper = mount(InternalPanel, {
       props: {
-        prefixCls: 'yc-splitter',
+        prefixCls: 'sue-splitter',
         size: 200,
       },
       slots: {
@@ -14,20 +14,20 @@ describe('splitter InternalPanel destroyOnHidden', () => {
       },
     })
     expect(wrapper.text()).toContain('visible-content')
-    expect(wrapper.find('.yc-splitter-panel-hidden').exists()).toBe(false)
+    expect(wrapper.find('.sue-splitter-panel-hidden').exists()).toBe(false)
   })
 
   it('keeps slot content rendered when size=0 if destroyOnHidden is false (default)', () => {
     const wrapper = mount(InternalPanel, {
       props: {
-        prefixCls: 'yc-splitter',
+        prefixCls: 'sue-splitter',
         size: 0,
       },
       slots: {
         default: () => 'collapsed-content',
       },
     })
-    expect(wrapper.find('.yc-splitter-panel-hidden').exists()).toBe(true)
+    expect(wrapper.find('.sue-splitter-panel-hidden').exists()).toBe(true)
     // Content is kept in the DOM by default so panel state survives across collapse.
     expect(wrapper.text()).toContain('collapsed-content')
   })
@@ -35,7 +35,7 @@ describe('splitter InternalPanel destroyOnHidden', () => {
   it('drops slot content when size=0 AND destroyOnHidden is true', () => {
     const wrapper = mount(InternalPanel, {
       props: {
-        prefixCls: 'yc-splitter',
+        prefixCls: 'sue-splitter',
         size: 0,
         destroyOnHidden: true,
       },
@@ -43,14 +43,14 @@ describe('splitter InternalPanel destroyOnHidden', () => {
         default: () => 'will-be-dropped',
       },
     })
-    expect(wrapper.find('.yc-splitter-panel-hidden').exists()).toBe(true)
+    expect(wrapper.find('.sue-splitter-panel-hidden').exists()).toBe(true)
     expect(wrapper.text()).not.toContain('will-be-dropped')
   })
 
   it('keeps slot content when destroyOnHidden is true but size > 0', () => {
     const wrapper = mount(InternalPanel, {
       props: {
-        prefixCls: 'yc-splitter',
+        prefixCls: 'sue-splitter',
         size: 100,
         destroyOnHidden: true,
       },
@@ -58,7 +58,7 @@ describe('splitter InternalPanel destroyOnHidden', () => {
         default: () => 'still-visible',
       },
     })
-    expect(wrapper.find('.yc-splitter-panel-hidden').exists()).toBe(false)
+    expect(wrapper.find('.sue-splitter-panel-hidden').exists()).toBe(false)
     expect(wrapper.text()).toContain('still-visible')
   })
 })

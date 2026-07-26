@@ -23,8 +23,8 @@ function handleChange(value: string[]) {
 </script>
 
 <template>
-  <yc-space style="width: 100%" vertical>
-    <yc-select
+  <sue-space style="width: 100%" vertical>
+    <sue-select
       v-model:value="value1"
       mode="multiple"
       allow-clear
@@ -33,7 +33,7 @@ function handleChange(value: string[]) {
       :options="options"
       @change="handleChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="value2"
       mode="multiple"
       disabled
@@ -42,5 +42,5 @@ function handleChange(value: string[]) {
       :options="options"
       @change="handleChange"
     />
-  </yc-space>
+  </sue-space>
 </template>

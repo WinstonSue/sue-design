@@ -9,15 +9,15 @@
 </docs>
 
 <template>
-  <yc-row>
-    <yc-col :xs="{ span: 5, offset: 1 }" :lg="{ span: 6, offset: 2 }">
+  <sue-row>
+    <sue-col :xs="{ span: 5, offset: 1 }" :lg="{ span: 6, offset: 2 }">
       Col
-    </yc-col>
-    <yc-col :xs="{ span: 11, offset: 1 }" :lg="{ span: 6, offset: 2 }">
+    </sue-col>
+    <sue-col :xs="{ span: 11, offset: 1 }" :lg="{ span: 6, offset: 2 }">
       Col
-    </yc-col>
-    <yc-col :xs="{ span: 5, offset: 1 }" :lg="{ span: 6, offset: 2 }">
+    </sue-col>
+    <sue-col :xs="{ span: 5, offset: 1 }" :lg="{ span: 6, offset: 2 }">
       Col
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>

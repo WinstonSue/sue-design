@@ -111,7 +111,7 @@ const BorderBeam = defineComponent<
     }
   },
   {
-    name: 'YcBorderBeam',
+    name: 'SueBorderBeam',
     inheritAttrs: false,
   },
 )

@@ -67,22 +67,22 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 </script>
 
 <template>
-  <yc-flex gap="large" vertical>
-    <yc-upload
+  <sue-flex gap="large" vertical>
+    <sue-upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesObject"
       @change="handleChange"
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Upload
-      </yc-button>
-    </yc-upload>
-    <yc-upload
+      </sue-button>
+    </sue-upload>
+    <sue-upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
@@ -90,14 +90,14 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       multiple
       @change="handleChange"
     >
-      <yc-button>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Upload
-      </yc-button>
-    </yc-upload>
-  </yc-flex>
+      </sue-button>
+    </sue-upload>
+  </sue-flex>
 </template>
 
 <style>

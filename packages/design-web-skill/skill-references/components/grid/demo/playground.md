@@ -42,16 +42,16 @@ const formatColCount = (value?: number) => colCountValues[value ?? 0]
 
 const colSnippet = computed(() => {
   return Array.from({ length: colCount.value! })
-    .map(() => `  <yc-col :span="${colSpan.value}"><div>Column</div></yc-col>`)
+    .map(() => `  <sue-col :span="${colSpan.value}"><div>Column</div></sue-col>`)
     .join('\n')
 })
 
 const rowCode = computed(() => {
-  return `<yc-row :gutter="[${gutterValue.value}, ${vGutterValue.value}]">\n${colSnippet.value}\n${colSnippet.value}\n</yc-row>`
+  return `<sue-row :gutter="[${gutterValue.value}, ${vGutterValue.value}]">\n${colSnippet.value}\n${colSnippet.value}\n</sue-row>`
 })
 
 const rowCodeSingle = computed(() => {
-  return `<yc-row :gutter="[${gutterValue.value}, ${vGutterValue.value}]">\n${colSnippet.value}\n</yc-row>`
+  return `<sue-row :gutter="[${gutterValue.value}, ${vGutterValue.value}]">\n${colSnippet.value}\n</sue-row>`
 })
 </script>
 
@@ -59,7 +59,7 @@ const rowCodeSingle = computed(() => {
   <div class="grid-playground">
     <span>Horizontal Gutter (px):</span>
     <div class="slider-wrap">
-      <yc-slider
+      <sue-slider
         v-model:value="gutterKey"
         :min="0"
         :max="gutterValues.length - 1"
@@ -71,7 +71,7 @@ const rowCodeSingle = computed(() => {
 
     <span>Vertical Gutter (px):</span>
     <div class="slider-wrap">
-      <yc-slider
+      <sue-slider
         v-model:value="vGutterKey"
         :min="0"
         :max="vGutterValues.length - 1"
@@ -83,7 +83,7 @@ const rowCodeSingle = computed(() => {
 
     <span>Column Count:</span>
     <div class="slider-wrap slider-wrap-bottom">
-      <yc-slider
+      <sue-slider
         v-model:value="colCountKey"
         :min="0"
         :max="colCountValues.length - 1"
@@ -93,29 +93,29 @@ const rowCodeSingle = computed(() => {
       />
     </div>
 
-    <yc-row :gutter="[gutterValue, vGutterValue]">
+    <sue-row :gutter="[gutterValue, vGutterValue]">
       <template v-for="_index in colCount" :key="`row-a-${_index}`">
-        <yc-col :span="colSpan">
+        <sue-col :span="colSpan">
           <div>Column</div>
-        </yc-col>
+        </sue-col>
       </template>
       <template v-for="_index in colCount" :key="`row-b-${_index}`">
-        <yc-col :span="colSpan">
+        <sue-col :span="colSpan">
           <div>Column</div>
-        </yc-col>
+        </sue-col>
       </template>
-    </yc-row>
+    </sue-row>
 
     <div class="row-label">
       Another Row:
     </div>
-    <yc-row :gutter="[gutterValue, vGutterValue]">
+    <sue-row :gutter="[gutterValue, vGutterValue]">
       <template v-for="_index in colCount" :key="`row-c-${_index}`">
-        <yc-col :span="colSpan">
+        <sue-col :span="colSpan">
           <div>Column</div>
-        </yc-col>
+        </sue-col>
       </template>
-    </yc-row>
+    </sue-row>
 
     <pre class="demo-code">{{ rowCode }}</pre>
     <pre class="demo-code">{{ rowCodeSingle }}</pre>
@@ -137,12 +137,12 @@ const rowCodeSingle = computed(() => {
 .row-label {
   margin-top: 8px;
 }
-.grid-playground div .yc-col {
+.grid-playground div .sue-col {
   padding: 0;
   background: transparent !important;
   border: 0;
 }
-.grid-playground .yc-col > div {
+.grid-playground .sue-col > div {
   height: 120px;
   font-size: 14px;
   line-height: 120px;

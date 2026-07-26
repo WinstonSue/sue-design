@@ -34,45 +34,45 @@ function scrollToEnd() {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-flex wrap="wrap" gap="small" align="center">
-      <yc-button size="small" @click="scrollToStart">
+  <sue-flex vertical gap="middle">
+    <sue-flex wrap="wrap" gap="small" align="center">
+      <sue-button size="small" @click="scrollToStart">
         Top Left
-      </yc-button>
-      <yc-button size="small" @click="scrollToMiddle">
+      </sue-button>
+      <sue-button size="small" @click="scrollToMiddle">
         Center
-      </yc-button>
-      <yc-button size="small" type="primary" @click="scrollToEnd">
+      </sue-button>
+      <sue-button size="small" type="primary" @click="scrollToEnd">
         Bottom Right
-      </yc-button>
-      <yc-tag color="blue">
+      </sue-button>
+      <sue-tag color="blue">
         left: {{ scrollLeft }}
-      </yc-tag>
-      <yc-tag color="cyan">
+      </sue-tag>
+      <sue-tag color="cyan">
         top: {{ scrollTop }}
-      </yc-tag>
-    </yc-flex>
+      </sue-tag>
+    </sue-flex>
 
-    <yc-scrollbar
+    <sue-scrollbar
       ref="scrollbarRef"
       visibility-x="always"
       visibility-y="always"
-      style="height: 240px; border: 1px solid var(--yc-color-border); border-radius: 14px;"
+      style="height: 240px; border: 1px solid var(--sue-color-border); border-radius: 14px;"
       @scroll="handleScroll"
     >
       <div style="min-width: 720px; padding: 16px;">
-        <yc-flex vertical gap="small">
+        <sue-flex vertical gap="small">
           <div
             v-for="index in 12"
             :key="index"
-            style="display: grid; grid-template-columns: 120px 1fr 140px; gap: 12px; min-width: 680px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--yc-color-fill-secondary), transparent 16%);"
+            style="display: grid; grid-template-columns: 120px 1fr 140px; gap: 12px; min-width: 680px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--sue-color-fill-secondary), transparent 16%);"
           >
             <strong>Row {{ index }}</strong>
             <span>Programmatic scrolling keeps the native container and overlay thumbs in sync.</span>
-            <yc-tag>{{ index }}</yc-tag>
+            <sue-tag>{{ index }}</sue-tag>
           </div>
-        </yc-flex>
+        </sue-flex>
       </div>
-    </yc-scrollbar>
-  </yc-flex>
+    </sue-scrollbar>
+  </sue-flex>
 </template>

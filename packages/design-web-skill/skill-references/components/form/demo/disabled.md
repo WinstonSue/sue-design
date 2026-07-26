@@ -23,11 +23,11 @@ const selectOptions = [{ label: 'Demo', value: 'demo' }]
 </script>
 
 <template>
-  <yc-space direction="vertical" size="medium" style="width: 100%">
-    <yc-checkbox v-model:checked="componentDisabled">
+  <sue-space direction="vertical" size="medium" style="width: 100%">
+    <sue-checkbox v-model:checked="componentDisabled">
       Form disabled
-    </yc-checkbox>
-    <yc-form
+    </sue-checkbox>
+    <sue-form
       :model="model"
       layout="horizontal"
       :label-col="{ span: 4 }"
@@ -35,34 +35,34 @@ const selectOptions = [{ label: 'Demo', value: 'demo' }]
       :disabled="componentDisabled"
       style="max-width: 600px"
     >
-      <yc-form-item label="Checkbox" name="checkbox">
-        <yc-checkbox v-model:checked="model.checkbox">
+      <sue-form-item label="Checkbox" name="checkbox">
+        <sue-checkbox v-model:checked="model.checkbox">
           Checkbox
-        </yc-checkbox>
-      </yc-form-item>
-      <yc-form-item label="Radio" name="radio">
-        <yc-radio-group v-model:value="model.radio">
-          <yc-radio value="apple">
+        </sue-checkbox>
+      </sue-form-item>
+      <sue-form-item label="Radio" name="radio">
+        <sue-radio-group v-model:value="model.radio">
+          <sue-radio value="apple">
             Apple
-          </yc-radio>
-          <yc-radio value="pear">
+          </sue-radio>
+          <sue-radio value="pear">
             Pear
-          </yc-radio>
-        </yc-radio-group>
-      </yc-form-item>
-      <yc-form-item label="Input" name="input">
-        <yc-input v-model:value="model.input" />
-      </yc-form-item>
-      <yc-form-item label="Select" name="select">
-        <yc-select v-model:value="model.select" :options="selectOptions" />
-      </yc-form-item>
-      <yc-form-item label="Switch" name="switch">
-        <yc-switch v-model:checked="model.switch" />
-      </yc-form-item>
-      <yc-form-item label="Button">
-        <yc-button>Button</yc-button>
-      </yc-form-item>
-    </yc-form>
-  </yc-space>
+          </sue-radio>
+        </sue-radio-group>
+      </sue-form-item>
+      <sue-form-item label="Input" name="input">
+        <sue-input v-model:value="model.input" />
+      </sue-form-item>
+      <sue-form-item label="Select" name="select">
+        <sue-select v-model:value="model.select" :options="selectOptions" />
+      </sue-form-item>
+      <sue-form-item label="Switch" name="switch">
+        <sue-switch v-model:checked="model.switch" />
+      </sue-form-item>
+      <sue-form-item label="Button">
+        <sue-button>Button</sue-button>
+      </sue-form-item>
+    </sue-form>
+  </sue-space>
 </template>
 ```

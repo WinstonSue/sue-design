@@ -14,6 +14,6 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-time-picker need-confirm @change="onChange" />
+  <sue-time-picker need-confirm @change="onChange" />
 </template>
 ```

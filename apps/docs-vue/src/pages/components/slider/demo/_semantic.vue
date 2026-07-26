@@ -21,7 +21,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-slider
+      <sue-slider
         range
         :default-value="[20, 30, 50]"
         :style="{ width: '100%' }"

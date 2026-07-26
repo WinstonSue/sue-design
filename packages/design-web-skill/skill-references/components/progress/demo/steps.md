@@ -12,11 +12,11 @@ import { green, red } from '@ant-design/colors'
 </script>
 
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-progress :percent="50" :steps="3" />
-    <yc-progress :percent="30" :steps="5" />
-    <yc-progress :percent="100" :steps="5" size="small" :stroke-color="green[6]" />
-    <yc-progress :percent="60" :steps="5" :stroke-color="[green[6]!, green[6]!, red[5]!]" />
-  </yc-flex>
+  <sue-flex gap="small" vertical>
+    <sue-progress :percent="50" :steps="3" />
+    <sue-progress :percent="30" :steps="5" />
+    <sue-progress :percent="100" :steps="5" size="small" :stroke-color="green[6]" />
+    <sue-progress :percent="60" :steps="5" :stroke-color="[green[6]!, green[6]!, red[5]!]" />
+  </sue-flex>
 </template>
 ```

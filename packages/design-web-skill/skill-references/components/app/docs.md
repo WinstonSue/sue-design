@@ -33,5 +33,5 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 
 ## FAQ
 
-### CSS Var doesn't work inside `<yc-app :component="false">` 
+### CSS Var doesn't work inside `<sue-app :component="false">` 
 Make sure the App `component` is a valid html tag, so when you're turning on CSS variables, there's a container to hold the CSS class name. If not set, it defaults to the `div` tag. If set to `false`, no additional DOM nodes will be created, and no default styles will be provided.

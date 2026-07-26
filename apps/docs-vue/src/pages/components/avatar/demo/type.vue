@@ -13,29 +13,29 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
 </script>
 
 <template>
-  <yc-space :size="16" wrap>
-    <yc-avatar>
+  <sue-space :size="16" wrap>
+    <sue-avatar>
       <template #icon>
         <UserOutlined />
       </template>
-    </yc-avatar>
-    <yc-avatar>U</yc-avatar>
-    <yc-avatar :size="40">
+    </sue-avatar>
+    <sue-avatar>U</sue-avatar>
+    <sue-avatar :size="40">
       USER
-    </yc-avatar>
-    <yc-avatar :src="url" />
-    <yc-avatar>
+    </sue-avatar>
+    <sue-avatar :src="url" />
+    <sue-avatar>
       <template #src>
         <img :src="url" alt="avatar" :draggable="false">
       </template>
-    </yc-avatar>
-    <yc-avatar style="background-color: #fde3cf; color: #f56a00;">
+    </sue-avatar>
+    <sue-avatar style="background-color: #fde3cf; color: #f56a00;">
       U
-    </yc-avatar>
-    <yc-avatar style="background-color: #87d068;">
+    </sue-avatar>
+    <sue-avatar style="background-color: #87d068;">
       <template #icon>
         <UserOutlined />
       </template>
-    </yc-avatar>
-  </yc-space>
+    </sue-avatar>
+  </sue-space>
 </template>

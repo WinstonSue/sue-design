@@ -75,7 +75,7 @@ describe('splitter', () => {
   }
 
   const resizeSplitter = async () => {
-    const splitter = document.body.querySelector('.yc-splitter') as HTMLElement
+    const splitter = document.body.querySelector('.sue-splitter') as HTMLElement
     _rs?.([{ target: splitter } as any])
     triggerResize(splitter)
     await waitFakeTimer(0, 1)
@@ -118,9 +118,9 @@ describe('splitter', () => {
   it('should correct render', () => {
     const wrapper = mountSplitter()
 
-    expect(wrapper.find('.yc-splitter').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-splitter-panel')).toHaveLength(2)
-    expect(wrapper.find('.yc-splitter-bar').exists()).toBe(true)
+    expect(wrapper.find('.sue-splitter').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-splitter-panel')).toHaveLength(2)
+    expect(wrapper.find('.sue-splitter-bar').exists()).toBe(true)
   })
 
   it('should correct render panel size', async () => {
@@ -128,7 +128,7 @@ describe('splitter', () => {
 
     await resizeSplitter()
 
-    const panels = wrapper.findAll('.yc-splitter-panel')
+    const panels = wrapper.findAll('.sue-splitter-panel')
 
     expect(panels[0]?.element).toHaveStyle('flex-basis: 20px')
     expect(panels[1]?.element).toHaveStyle('flex-basis: 45px')
@@ -143,7 +143,7 @@ describe('splitter', () => {
         onDraggerDoubleClick,
       })
 
-      const dragger = wrapper.find('.yc-splitter-bar-dragger').element
+      const dragger = wrapper.find('.sue-splitter-bar-dragger').element
 
       dragger.dispatchEvent(new MouseEvent('dblclick', { bubbles: true }))
       vi.advanceTimersByTime(200)
@@ -160,7 +160,7 @@ describe('splitter', () => {
         onDraggerDoubleClick,
       })
 
-      const dragger = wrapper.find('.yc-splitter-bar-dragger').element
+      const dragger = wrapper.find('.sue-splitter-bar-dragger').element
 
       dispatchMouseEvent(dragger, 'mousedown', 0, 0)
       dispatchMouseEvent(dragger, 'mouseup', 0, 0)
@@ -182,7 +182,7 @@ describe('splitter', () => {
         onDraggerDoubleClick,
       })
 
-      const draggers = wrapper.findAll('.yc-splitter-bar-dragger')
+      const draggers = wrapper.findAll('.sue-splitter-bar-dragger')
       const secondDragger = draggers[1]?.element as HTMLElement
 
       secondDragger.dispatchEvent(new MouseEvent('dblclick', { bubbles: true }))
@@ -215,7 +215,7 @@ describe('splitter', () => {
       }))
 
       const innerWrapper = wrapper.find('[data-testid="inner-wrapper"]').element
-      const innerDragger = innerWrapper.querySelector('.yc-splitter-bar-dragger') as HTMLElement
+      const innerDragger = innerWrapper.querySelector('.sue-splitter-bar-dragger') as HTMLElement
 
       innerDragger.dispatchEvent(new MouseEvent('dblclick', { bubbles: true }))
       vi.advanceTimersByTime(100)
@@ -232,8 +232,8 @@ describe('splitter', () => {
         props: {
           index: 0,
           active: false,
-          prefixCls: 'yc-splitter',
-          rootPrefixCls: 'yc',
+          prefixCls: 'sue-splitter',
+          rootPrefixCls: 'sue',
           resizable: true,
           vertical: false,
           startCollapsible: true,
@@ -251,7 +251,7 @@ describe('splitter', () => {
         },
       }))
 
-      const dragger = wrapper.find('.yc-splitter-bar-dragger').element
+      const dragger = wrapper.find('.sue-splitter-bar-dragger').element
 
       dispatchMouseEvent(dragger, 'mousedown', 0, 0)
       expect(onOffsetStart).toHaveBeenCalledTimes(1)
@@ -268,26 +268,26 @@ describe('splitter', () => {
   it('the layout should work fine', async () => {
     const wrapper = mountSplitter()
 
-    expect(wrapper.find('.yc-splitter-horizontal').exists()).toBe(true)
+    expect(wrapper.find('.sue-splitter-horizontal').exists()).toBe(true)
 
     await wrapper.setProps({
       items: [{}, {}, {}],
       orientation: 'vertical',
     })
 
-    expect(wrapper.find('.yc-splitter-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-splitter-vertical').exists()).toBe(true)
   })
 
   it('the resizable should work fine', async () => {
     const wrapper = mountSplitter({ items: [{ size: 20 }, { resizable: false }, {}] })
 
-    expect(wrapper.findAll('.yc-splitter-bar-dragger')).toHaveLength(2)
-    expect(wrapper.findAll('.yc-splitter-bar-dragger-disabled')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-splitter-bar-dragger')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-splitter-bar-dragger-disabled')).toHaveLength(2)
 
     await wrapper.setProps({ items: [{ size: 20 }, {}, { resizable: false }] })
 
-    expect(wrapper.findAll('.yc-splitter-bar-dragger')).toHaveLength(2)
-    expect(wrapper.findAll('.yc-splitter-bar-dragger-disabled')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-splitter-bar-dragger')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-splitter-bar-dragger-disabled')).toHaveLength(1)
   })
 
   it('splitter.Panel is syntactic sugar', () => {
@@ -303,7 +303,7 @@ describe('splitter', () => {
       await nextTick()
 
       if (container) {
-        expect(container.querySelector('.yc-splitter-mask')).toBeTruthy()
+        expect(container.querySelector('.sue-splitter-mask')).toBeTruthy()
       }
 
       dispatchMouseEvent(window, 'mouseup', offset, offset)
@@ -327,16 +327,16 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, 40, wrapper.element)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, 40, wrapper.element)
       expect(onResize).toHaveBeenCalledWith([90, 10])
       expect(onResizeEnd).toHaveBeenCalledTimes(1)
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10])
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, -200)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, -200)
       expect(onResize).toHaveBeenCalledWith([0, 100])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100])
 
-      expect(wrapper.element.querySelector('.yc-splitter-mask')).toBeFalsy()
+      expect(wrapper.element.querySelector('.sue-splitter-mask')).toBeFalsy()
     })
 
     it('the touchmove should work fine', async () => {
@@ -347,12 +347,12 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, 40)
+      await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, 40)
       expect(onResize).toHaveBeenCalledWith([90, 10])
       expect(onResizeEnd).toHaveBeenCalledTimes(1)
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10])
 
-      await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, -200)
+      await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, -200)
       expect(onResize).toHaveBeenCalledWith([0, 100])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100])
     })
@@ -369,7 +369,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, -100)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, -100)
       expect(onResize).toHaveBeenCalledWith([10, 90])
       expect(onResizeEnd).toHaveBeenCalledWith([10, 90])
     })
@@ -386,7 +386,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, 100)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, 100)
       expect(onResize).toHaveBeenCalledWith([90, 10])
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10])
     })
@@ -406,11 +406,11 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, -100)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, -100)
       expect(onResize).toHaveBeenCalledWith([20, 80])
       expect(onResizeEnd).toHaveBeenCalledWith([20, 80])
 
-      await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, 100)
+      await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, 100)
       expect(onResize).toHaveBeenCalledWith([80, 20])
       expect(onResizeEnd).toHaveBeenCalledWith([80, 20])
     })
@@ -429,7 +429,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      const dragger = document.body.querySelector('.yc-splitter-bar-dragger') as HTMLElement
+      const dragger = document.body.querySelector('.sue-splitter-bar-dragger') as HTMLElement
       await mockDrag(dragger, -40)
       expect(onResize).toHaveBeenCalledWith([90, 10])
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10])
@@ -447,7 +447,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      const draggers = wrapper.findAll('.yc-splitter-bar-dragger')
+      const draggers = wrapper.findAll('.sue-splitter-bar-dragger')
       await mockDrag(draggers[1]?.element as HTMLElement, -100)
       expect(onResize).toHaveBeenCalledWith([0, 50, 50])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 50, 50])
@@ -465,7 +465,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      const draggers = wrapper.findAll('.yc-splitter-bar-dragger')
+      const draggers = wrapper.findAll('.sue-splitter-bar-dragger')
       await mockDrag(draggers[1]?.element as HTMLElement, -100)
       expect(onResize).toHaveBeenCalledWith([50, 0, 50])
       expect(onResizeEnd).toHaveBeenCalledWith([50, 0, 50])
@@ -478,10 +478,10 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      const draggers = wrapper.findAll('.yc-splitter-bar-dragger')
+      const draggers = wrapper.findAll('.sue-splitter-bar-dragger')
       await mockDrag(draggers[1]?.element as HTMLElement, -100)
 
-      const splitter = wrapper.find('.yc-splitter').element
+      const splitter = wrapper.find('.sue-splitter').element
       _rs?.([{ target: splitter } as any])
       triggerResize(splitter)
       await waitFakeTimer(0, 1)
@@ -500,9 +500,9 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-icon')).toHaveLength(2)
-      expect(wrapper.find('.yc-splitter-bar-collapse-start').exists()).toBe(true)
-      expect(wrapper.find('.yc-splitter-bar-collapse-end').exists()).toBe(true)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-icon')).toHaveLength(2)
+      expect(wrapper.find('.sue-splitter-bar-collapse-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-splitter-bar-collapse-end').exists()).toBe(true)
 
       await wrapper.setProps({
         items: [
@@ -517,8 +517,8 @@ describe('splitter', () => {
         ],
       })
 
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-start')).toHaveLength(2)
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-end')).toHaveLength(1)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-start')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-end')).toHaveLength(1)
     })
 
     it('collapsible - true', async () => {
@@ -539,7 +539,7 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onResize).toHaveBeenCalledWith([0, 100])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100])
     })
@@ -565,10 +565,10 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      expect(wrapper.find('.yc-splitter-bar-collapse-start').exists()).toBe(false)
-      expect(wrapper.find('.yc-splitter-bar-collapse-end').exists()).toBe(true)
+      expect(wrapper.find('.sue-splitter-bar-collapse-start').exists()).toBe(false)
+      expect(wrapper.find('.sue-splitter-bar-collapse-end').exists()).toBe(true)
 
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([60, 0, 40])
       expect(onResizeEnd).toHaveBeenCalledWith([60, 0, 40])
     })
@@ -594,10 +594,10 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      expect(wrapper.find('.yc-splitter-bar-collapse-start').exists()).toBe(true)
-      expect(wrapper.find('.yc-splitter-bar-collapse-end').exists()).toBe(false)
+      expect(wrapper.find('.sue-splitter-bar-collapse-start').exists()).toBe(true)
+      expect(wrapper.find('.sue-splitter-bar-collapse-end').exists()).toBe(false)
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onResize).toHaveBeenCalledWith([40, 0, 60])
       expect(onResizeEnd).toHaveBeenCalledWith([40, 0, 60])
     })
@@ -618,7 +618,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(2)
 
       await wrapper.setProps({
         items: [
@@ -635,7 +635,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(1)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(1)
 
       await wrapper.setProps({
         items: [
@@ -665,21 +665,21 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(4)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(4)
 
-      await wrapper.findAll('.yc-splitter-bar-collapse-start')[0]!.trigger('click')
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(3)
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-end')).toHaveLength(2)
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-start')).toHaveLength(1)
+      await wrapper.findAll('.sue-splitter-bar-collapse-start')[0]!.trigger('click')
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(3)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-end')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-start')).toHaveLength(1)
 
-      await wrapper.findAll('.yc-splitter-bar-collapse-end')[0]!.trigger('click')
-      await wrapper.findAll('.yc-splitter-bar-collapse-end')[0]!.trigger('click')
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(2)
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-start')).toHaveLength(1)
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-end')).toHaveLength(1)
+      await wrapper.findAll('.sue-splitter-bar-collapse-end')[0]!.trigger('click')
+      await wrapper.findAll('.sue-splitter-bar-collapse-end')[0]!.trigger('click')
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-start')).toHaveLength(1)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-end')).toHaveLength(1)
 
-      await wrapper.findAll('.yc-splitter-bar-collapse-end')[0]!.trigger('click')
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-visible')).toHaveLength(4)
+      await wrapper.findAll('.sue-splitter-bar-collapse-end')[0]!.trigger('click')
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-visible')).toHaveLength(4)
     })
 
     it('collapsible - showCollapsibleIcon:false', async () => {
@@ -703,7 +703,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-hidden')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-hidden')).toHaveLength(2)
 
       await wrapper.setProps({
         items: [
@@ -733,7 +733,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-always-hidden')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-always-hidden')).toHaveLength(2)
     })
 
     it('collapsible - showCollapsibleIcon:auto', async () => {
@@ -748,7 +748,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-hover-only')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(2)
 
       await wrapper.setProps({
         items: [
@@ -763,7 +763,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-hover-only')).toHaveLength(1)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(1)
 
       await wrapper.setProps({
         items: [
@@ -780,7 +780,7 @@ describe('splitter', () => {
       })
 
       await resizeSplitter()
-      expect(wrapper.findAll('.yc-splitter-bar-collapse-bar-hover-only')).toHaveLength(2)
+      expect(wrapper.findAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(2)
     })
 
     it('both collapsible', async () => {
@@ -812,10 +812,10 @@ describe('splitter', () => {
         expect(onResizeEnd).toHaveBeenCalledWith(size)
       }
 
-      await expectClick(wrapper.find('.yc-splitter-bar-collapse-start').element, [0, 100])
-      await expectClick(wrapper.find('.yc-splitter-bar-collapse-end').element, [50, 50])
-      await expectClick(wrapper.find('.yc-splitter-bar-collapse-end').element, [100, 0])
-      await expectClick(wrapper.find('.yc-splitter-bar-collapse-start').element, [50, 50])
+      await expectClick(wrapper.find('.sue-splitter-bar-collapse-start').element, [0, 100])
+      await expectClick(wrapper.find('.sue-splitter-bar-collapse-end').element, [50, 50])
+      await expectClick(wrapper.find('.sue-splitter-bar-collapse-end').element, [100, 0])
+      await expectClick(wrapper.find('.sue-splitter-bar-collapse-start').element, [50, 50])
     })
 
     it('collapsible with cache', async () => {
@@ -840,24 +840,24 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onResize).toHaveBeenCalledWith([0, 100])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100])
-      expect(wrapper.find('.yc-splitter-bar-dragger-disabled').exists()).toBe(true)
+      expect(wrapper.find('.sue-splitter-bar-dragger-disabled').exists()).toBe(true)
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([20, 80])
       expect(onResizeEnd).toHaveBeenCalledWith([20, 80])
-      expect(wrapper.find('.yc-splitter-bar-dragger-disabled').exists()).toBe(false)
+      expect(wrapper.find('.sue-splitter-bar-dragger-disabled').exists()).toBe(false)
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([100, 0])
       expect(onResizeEnd).toHaveBeenCalledWith([100, 0])
-      expect(wrapper.find('.yc-splitter-bar-dragger-disabled').exists()).toBe(true)
+      expect(wrapper.find('.sue-splitter-bar-dragger-disabled').exists()).toBe(true)
     })
 
     it('collapsible with fallback', async () => {
@@ -883,19 +883,19 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onResize).toHaveBeenCalledWith([0, 500])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 500])
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([100, 400])
       expect(onResizeEnd).toHaveBeenCalledWith([100, 400])
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([500, 0])
       expect(onResizeEnd).toHaveBeenCalledWith([500, 0])
     })
@@ -923,19 +923,19 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onResize).toHaveBeenCalledWith([0, 440])
       expect(onResizeEnd).toHaveBeenCalledWith([0, 440])
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([150, 290])
       expect(onResizeEnd).toHaveBeenCalledWith([150, 290])
 
       onResize.mockReset()
       onResizeEnd.mockReset()
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onResize).toHaveBeenCalledWith([440, 0])
       expect(onResizeEnd).toHaveBeenCalledWith([440, 0])
     })
@@ -949,11 +949,11 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
       expect(onCollapse).toHaveBeenCalledTimes(1)
       expect(onCollapse).toHaveBeenCalledWith([true, false], [0, 100])
 
-      await wrapper.find('.yc-splitter-bar-collapse-end').trigger('click')
+      await wrapper.find('.sue-splitter-bar-collapse-end').trigger('click')
       expect(onCollapse).toHaveBeenCalledTimes(2)
       expect(onCollapse).toHaveBeenCalledWith([false, false], [50, 50])
     })
@@ -975,7 +975,7 @@ describe('splitter', () => {
 
     await resizeSplitter()
 
-    await wrapper.find('.yc-splitter-bar-collapse-start').trigger('click')
+    await wrapper.find('.sue-splitter-bar-collapse-start').trigger('click')
     expect(onResize).toHaveBeenCalledWith([0, 200])
   })
 
@@ -985,10 +985,10 @@ describe('splitter', () => {
         draggerIcon: <span class="customize-dragger-icon" />,
       })
 
-      const draggerEle = wrapper.find('.yc-splitter-bar-dragger')
+      const draggerEle = wrapper.find('.sue-splitter-bar-dragger')
 
-      expect(draggerEle.classes()).toContain('yc-splitter-bar-dragger-customize')
-      expect(draggerEle.find('.yc-splitter-bar-dragger-icon').exists()).toBe(true)
+      expect(draggerEle.classes()).toContain('sue-splitter-bar-dragger-customize')
+      expect(draggerEle.find('.sue-splitter-bar-dragger-icon').exists()).toBe(true)
       expect(draggerEle.find('.customize-dragger-icon').exists()).toBe(true)
     })
 
@@ -1005,11 +1005,11 @@ describe('splitter', () => {
 
       await resizeSplitter()
 
-      const startEle = wrapper.find('.yc-splitter-bar-collapse-bar-start')
-      const endEle = wrapper.find('.yc-splitter-bar-collapse-bar-end')
+      const startEle = wrapper.find('.sue-splitter-bar-collapse-bar-start')
+      const endEle = wrapper.find('.sue-splitter-bar-collapse-bar-end')
 
-      expect(startEle.classes()).toContain('yc-splitter-bar-collapse-bar-customize')
-      expect(endEle.classes()).toContain('yc-splitter-bar-collapse-bar-customize')
+      expect(startEle.classes()).toContain('sue-splitter-bar-collapse-bar-customize')
+      expect(endEle.classes()).toContain('sue-splitter-bar-collapse-bar-customize')
 
       expect(startEle.find('.customize-icon-start').exists()).toBe(true)
       expect(endEle.find('.customize-icon-end').exists()).toBe(true)
@@ -1032,15 +1032,15 @@ describe('splitter', () => {
         classes: customClasses,
       })
 
-      const root = wrapper.find('.yc-splitter')
+      const root = wrapper.find('.sue-splitter')
       expect(root.element).toHaveStyle(customStyles.root)
       expect(root.classes()).toContain(customClasses.root)
 
-      const panel = wrapper.find('.yc-splitter-panel')
+      const panel = wrapper.find('.sue-splitter-panel')
       expect(panel.element).toHaveStyle(customStyles.panel)
       expect(panel.classes()).toContain(customClasses.panel)
 
-      const dragger = wrapper.find('.yc-splitter-bar-dragger')
+      const dragger = wrapper.find('.sue-splitter-bar-dragger')
       expect(dragger.element).toHaveStyle(customStyles.dragger)
       expect(dragger.classes()).toContain(customClasses.dragger.default)
       expect(dragger.classes()).not.toContain(customClasses.dragger.active)
@@ -1071,7 +1071,7 @@ describe('splitter', () => {
         vertical: params[1],
       })
 
-      expect(wrapper.find(`.yc-splitter-${expected}`).exists()).toBe(true)
+      expect(wrapper.find(`.sue-splitter-${expected}`).exists()).toBe(true)
     })
   })
 })

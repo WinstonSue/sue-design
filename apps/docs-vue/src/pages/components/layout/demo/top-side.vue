@@ -43,44 +43,44 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 </script>
 
 <template>
-  <yc-layout>
-    <yc-layout-header class="demo-header">
+  <sue-layout>
+    <sue-layout-header class="demo-header">
       <div class="demo-logo" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="horizontal"
         :default-selected-keys="['2']"
         :items="items1"
         class="demo-menu"
       />
-    </yc-layout-header>
+    </sue-layout-header>
     <div class="demo-body">
-      <yc-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
-      <yc-layout
+      <sue-breadcrumb class="demo-breadcrumb" :items="breadcrumbItems" />
+      <sue-layout
         class="demo-inner"
         :style="{
           background: token.colorBgContainer,
           borderRadius: `${token.borderRadiusLG}px`,
         }"
       >
-        <yc-layout-sider :style="{ background: token.colorBgContainer }" :width="200">
-          <yc-menu
+        <sue-layout-sider :style="{ background: token.colorBgContainer }" :width="200">
+          <sue-menu
             mode="inline"
             :default-selected-keys="['1']"
             :default-open-keys="['sub1']"
             :items="items2"
             class="demo-sider-menu"
           />
-        </yc-layout-sider>
-        <yc-layout-content class="demo-content">
+        </sue-layout-sider>
+        <sue-layout-content class="demo-content">
           Content
-        </yc-layout-content>
-      </yc-layout>
+        </sue-layout-content>
+      </sue-layout>
     </div>
-    <yc-layout-footer class="demo-footer">
+    <sue-layout-footer class="demo-footer">
       Antdv Next ©{{ year }} Created by Ant UED
-    </yc-layout-footer>
-  </yc-layout>
+    </sue-layout-footer>
+  </sue-layout>
 </template>
 
 <style scoped>

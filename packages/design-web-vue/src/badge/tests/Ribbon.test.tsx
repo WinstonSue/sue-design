@@ -13,9 +13,9 @@ describe('badge.Ribbon', () => {
         <div>Content</div>
       </Badge.Ribbon>
     ))
-    expect(wrapper.find('.yc-ribbon-wrapper').exists()).toBe(true)
-    expect(wrapper.find('.yc-ribbon').exists()).toBe(true)
-    expect(wrapper.find('.yc-ribbon').text()).toContain('Hippies')
+    expect(wrapper.find('.sue-ribbon-wrapper').exists()).toBe(true)
+    expect(wrapper.find('.sue-ribbon').exists()).toBe(true)
+    expect(wrapper.find('.sue-ribbon').text()).toContain('Hippies')
   })
 
   it('should render ribbon at start placement', () => {
@@ -24,7 +24,7 @@ describe('badge.Ribbon', () => {
         <div>Content</div>
       </Badge.Ribbon>
     ))
-    expect(wrapper.find('.yc-ribbon-placement-start').exists()).toBe(true)
+    expect(wrapper.find('.sue-ribbon-placement-start').exists()).toBe(true)
   })
 
   it('should render ribbon at end placement by default', () => {
@@ -33,7 +33,7 @@ describe('badge.Ribbon', () => {
         <div>Content</div>
       </Badge.Ribbon>
     ))
-    expect(wrapper.find('.yc-ribbon-placement-end').exists()).toBe(true)
+    expect(wrapper.find('.sue-ribbon-placement-end').exists()).toBe(true)
   })
 
   it('should render ribbon with preset color', () => {
@@ -42,7 +42,7 @@ describe('badge.Ribbon', () => {
         <div>Content</div>
       </Badge.Ribbon>
     ))
-    expect(wrapper.find('.yc-ribbon-color-green').exists()).toBe(true)
+    expect(wrapper.find('.sue-ribbon-color-green').exists()).toBe(true)
   })
 
   it('should render ribbon with custom color', () => {
@@ -51,7 +51,7 @@ describe('badge.Ribbon', () => {
         <div>Content</div>
       </Badge.Ribbon>
     ))
-    const ribbon = wrapper.find('.yc-ribbon')
+    const ribbon = wrapper.find('.sue-ribbon')
     expect(ribbon.attributes('style')).toContain('background')
   })
 

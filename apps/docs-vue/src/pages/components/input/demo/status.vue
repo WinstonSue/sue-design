@@ -11,18 +11,18 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space direction="vertical" style="width: 100%;">
-    <yc-input status="error" placeholder="Error" />
-    <yc-input status="warning" placeholder="Warning" />
-    <yc-input status="error" placeholder="Error with prefix">
+  <sue-space direction="vertical" style="width: 100%;">
+    <sue-input status="error" placeholder="Error" />
+    <sue-input status="warning" placeholder="Warning" />
+    <sue-input status="error" placeholder="Error with prefix">
       <template #prefix>
         <ClockCircleOutlined />
       </template>
-    </yc-input>
-    <yc-input status="warning" placeholder="Warning with prefix">
+    </sue-input>
+    <sue-input status="warning" placeholder="Warning with prefix">
       <template #prefix>
         <ClockCircleOutlined />
       </template>
-    </yc-input>
-  </yc-space>
+    </sue-input>
+  </sue-space>
 </template>

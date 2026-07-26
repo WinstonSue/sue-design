@@ -53,11 +53,11 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `antd`.
 
-Prefer package imports (SSOT: `@sue/design-spec` + this package’s `yc.css`):
+Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
 
 ```ts
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 ```
 
 Browser CDN examples below use legacy `antdv-next` artifacts for reference only and may not match the current `@sue/design-web-vue` build.
@@ -73,7 +73,7 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Import in browser demo</title>
-    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/yc.css -->
+    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/sue.css -->
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
   </head>
@@ -81,7 +81,7 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
   <body>
     <div id="app">
       {{msg}}
-      <yc-button type="primary">click</yc-button>
+      <sue-button type="primary">click</sue-button>
     </div>
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
@@ -115,7 +115,7 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
 
 ```vue
 <template>
-  <yc-date-picker />
+  <sue-date-picker />
 </template>
 ```
 

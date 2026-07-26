@@ -92,8 +92,8 @@ export interface LayoutToken extends FullToken<'Layout'> {}
 
 const genLayoutStyle: GenerateStyle<LayoutToken, CSSObject> = (token) => {
   const {
-    antCls, // .yc by default
-    componentCls, // .yc-layout by default
+    antCls, // .sue by default
+    componentCls, // .sue-layout by default
     colorText,
     footerBg,
     headerHeight,

@@ -60,7 +60,7 @@ const prefixIcon = h(SmileOutlined)
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     placeholder="Please select"
     @change="onChange"
@@ -68,10 +68,10 @@ const prefixIcon = h(SmileOutlined)
     <template #suffixIcon>
       <SmileOutlined />
     </template>
-  </yc-cascader>
+  </sue-cascader>
   <br>
   <br>
-  <yc-cascader
+  <sue-cascader
     suffix-icon="ab"
     :options="options"
     placeholder="Please select"
@@ -79,7 +79,7 @@ const prefixIcon = h(SmileOutlined)
   />
   <br>
   <br>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     placeholder="Please select"
     @change="onChange"
@@ -87,10 +87,10 @@ const prefixIcon = h(SmileOutlined)
     <template #expandIcon>
       <SmileOutlined />
     </template>
-  </yc-cascader>
+  </sue-cascader>
   <br>
   <br>
-  <yc-cascader
+  <sue-cascader
     expand-icon="ab"
     :options="options"
     placeholder="Please select"
@@ -98,7 +98,7 @@ const prefixIcon = h(SmileOutlined)
   />
   <br>
   <br>
-  <yc-cascader
+  <sue-cascader
     :prefix="prefixIcon"
     :options="options"
     placeholder="Please select"

@@ -131,7 +131,7 @@ const BreadcrumbItem = defineComponent<Omit<BreadcrumbItemProps, 'key'>>(
     }
   },
   {
-    name: 'YcBreadcrumbItem',
+    name: 'SueBreadcrumbItem',
     inheritAttrs: false,
   },
 )

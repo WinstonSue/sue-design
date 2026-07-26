@@ -16,10 +16,10 @@ const value3 = ref(0)
 </script>
 
 <template>
-  <yc-flex vertical :gap="12">
-    <yc-rate v-model:value="value1" size="large" />
-    <yc-rate v-model:value="value2" />
-    <yc-rate v-model:value="value3" size="small" />
-  </yc-flex>
+  <sue-flex vertical :gap="12">
+    <sue-rate v-model:value="value1" size="large" />
+    <sue-rate v-model:value="value2" />
+    <sue-rate v-model:value="value3" size="small" />
+  </sue-flex>
 </template>
 ```

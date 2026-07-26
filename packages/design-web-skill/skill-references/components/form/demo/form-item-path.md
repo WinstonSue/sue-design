@@ -24,23 +24,23 @@ const model = reactive({
 </script>
 
 <template>
-  <yc-form layout="vertical" :model="model" style="max-width: 600px">
-    <yc-form-item :name="['user', 'name']" label="User Name" :rules="[{ required: true }]">
-      <yc-input v-model:value="model.user.name" />
-    </yc-form-item>
-    <yc-form-item :name="['user', 'contact', 'email']" label="Email" :rules="[{ type: 'email' }]">
-      <yc-input v-model:value="model.user.contact.email" />
-    </yc-form-item>
-    <yc-form-item label="Address">
-      <yc-space direction="vertical" style="width: 100%">
-        <yc-form-item :name="['addresses', 0, 'city']" label="City" :rules="[{ required: true }]">
-          <yc-input v-model:value="model.addresses[0].city" />
-        </yc-form-item>
-        <yc-form-item :name="['addresses', 0, 'street']" label="Street">
-          <yc-input v-model:value="model.addresses[0].street" />
-        </yc-form-item>
-      </yc-space>
-    </yc-form-item>
-  </yc-form>
+  <sue-form layout="vertical" :model="model" style="max-width: 600px">
+    <sue-form-item :name="['user', 'name']" label="User Name" :rules="[{ required: true }]">
+      <sue-input v-model:value="model.user.name" />
+    </sue-form-item>
+    <sue-form-item :name="['user', 'contact', 'email']" label="Email" :rules="[{ type: 'email' }]">
+      <sue-input v-model:value="model.user.contact.email" />
+    </sue-form-item>
+    <sue-form-item label="Address">
+      <sue-space direction="vertical" style="width: 100%">
+        <sue-form-item :name="['addresses', 0, 'city']" label="City" :rules="[{ required: true }]">
+          <sue-input v-model:value="model.addresses[0].city" />
+        </sue-form-item>
+        <sue-form-item :name="['addresses', 0, 'street']" label="Street">
+          <sue-input v-model:value="model.addresses[0].street" />
+        </sue-form-item>
+      </sue-space>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

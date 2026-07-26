@@ -125,14 +125,14 @@ describe('form list mode', () => {
 
     await wrapper.find('form').trigger('submit')
     await flushForm()
-    expect(wrapper.findAll('.yc-form-item-explain-error')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-form-item-explain-error')).toHaveLength(2)
 
     await wrapper.find('.remove-0').trigger('click')
     await flushForm()
     await wrapper.find('form').trigger('submit')
     await flushForm()
 
-    expect(wrapper.findAll('.yc-form-item-explain-error')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-form-item-explain-error')).toHaveLength(1)
 
     wrapper.unmount()
   })

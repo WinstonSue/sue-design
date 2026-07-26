@@ -24,9 +24,9 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-checkbox :classes="classes">
+      <sue-checkbox :classes="classes">
         Checkbox
-      </yc-checkbox>
+      </sue-checkbox>
     </template>
   </SemanticPreview>
 </template>

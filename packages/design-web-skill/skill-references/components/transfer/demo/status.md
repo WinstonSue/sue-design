@@ -12,9 +12,9 @@ const emptyData: any[] = []
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-transfer :data-source="emptyData" status="error" />
-    <yc-transfer :data-source="emptyData" status="warning" show-search />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-transfer :data-source="emptyData" status="error" />
+    <sue-transfer :data-source="emptyData" status="warning" show-search />
+  </sue-flex>
 </template>
 ```

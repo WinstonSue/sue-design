@@ -262,7 +262,7 @@ const OTP = defineComponent<
     }
   },
   {
-    name: 'YcInputOtp',
+    name: 'SueInputOtp',
     inheritAttrs: false,
   },
 )

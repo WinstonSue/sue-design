@@ -27,6 +27,6 @@ const options: MentionsProps['options'] = [
 </script>
 
 <template>
-  <yc-mentions style="width: 100%" placement="top" :options="options" />
+  <sue-mentions style="width: 100%" placement="top" :options="options" />
 </template>
 ```

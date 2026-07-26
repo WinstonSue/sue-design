@@ -58,5 +58,5 @@ const onRow: TableProps['onRow'] = record => ({
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource" :on-row="onRow" />
+  <sue-table :columns="columns" :data-source="dataSource" :on-row="onRow" />
 </template>

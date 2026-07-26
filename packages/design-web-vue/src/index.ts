@@ -12,21 +12,21 @@ export type {
   SizeType,
 }
 export type { ThemeConfig } from './config-provider/context'
-let prefix = 'Yc'
+let prefix = 'Sue'
 export { useBreakpoint } from './grid'
 export default {
   setPrefix(newPrefix: string) {
     prefix = newPrefix
   },
   install(app: App) {
-    app.config.globalProperties._yc_prefix = prefix
+    app.config.globalProperties._sue_prefix = prefix
     Object.keys(components).forEach((key) => {
       const component = (components as any)[key]
       if ('install' in component) {
         app.use(component)
       }
     })
-    app.component('YcStyleProvider', StyleProvider)
+    app.component('SueStyleProvider', StyleProvider)
   },
   version,
 } as Plugin

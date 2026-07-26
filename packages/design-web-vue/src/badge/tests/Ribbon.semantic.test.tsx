@@ -16,15 +16,15 @@ describe('ribbon.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-ribbon-wrapper')
+    const rootElement = wrapper.find('.sue-ribbon-wrapper')
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('margin: 10px')
 
-    const contentElement = wrapper.find('.yc-ribbon-content')
+    const contentElement = wrapper.find('.sue-ribbon-content')
     expect(contentElement.classes()).toContain('custom-content')
     expect(contentElement.attributes('style')).toContain('font-size: 16px')
 
-    const indicatorElement = wrapper.find('.yc-ribbon')
+    const indicatorElement = wrapper.find('.sue-ribbon')
     expect(indicatorElement.classes()).toContain('custom-indicator')
     expect(indicatorElement.attributes('style')).toContain('padding: 5px')
   })
@@ -59,14 +59,14 @@ describe('ribbon.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-ribbon-wrapper')
+    const rootElement = wrapper.find('.sue-ribbon-wrapper')
     expect(rootElement.classes()).toContain('start-ribbon')
 
     await wrapper.setProps({
       placement: 'end',
     })
 
-    const updatedRootElement = wrapper.find('.yc-ribbon-wrapper')
+    const updatedRootElement = wrapper.find('.sue-ribbon-wrapper')
     expect(updatedRootElement.classes()).toContain('end-ribbon')
   })
 })

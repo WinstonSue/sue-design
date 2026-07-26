@@ -10,18 +10,18 @@
 </script>
 
 <template>
-  <yc-space size="large">
-    <yc-badge :count="99">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge :count="100">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge :count="99" :overflow-count="10">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge :count="1000" :overflow-count="999">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-  </yc-space>
+  <sue-space size="large">
+    <sue-badge :count="99">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge :count="100">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge :count="99" :overflow-count="10">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge :count="1000" :overflow-count="999">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+  </sue-space>
 </template>

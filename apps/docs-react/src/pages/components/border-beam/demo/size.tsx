@@ -1,5 +1,6 @@
 import React from 'react';
-import { BorderBeam, Card, Tag, Typography } from '@sue/design-web-react';
+import { BorderBeam, Card, Tag } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const sizes: Array<{
   name: string;

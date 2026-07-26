@@ -42,7 +42,7 @@ const FALL_BACK_ORIGIN = '50%'
 const genTooltipStyle: GenerateStyle<TooltipToken> = (token) => {
   const {
     calc,
-    componentCls, // .yc-tooltip by default
+    componentCls, // .sue-tooltip by default
     tooltipMaxWidth,
     tooltipColor,
     tooltipBg,

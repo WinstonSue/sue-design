@@ -20,8 +20,8 @@ function showSkeleton() {
 </script>
 
 <template>
-  <yc-space vertical style="width: 100%" :size="16">
-    <yc-skeleton :loading="loading" active>
+  <sue-space vertical style="width: 100%" :size="16">
+    <sue-skeleton :loading="loading" active>
       <h4 style="margin-bottom: 16px">
         Antdv Next, a design language
       </h4>
@@ -30,10 +30,10 @@ function showSkeleton() {
         resources (Sketch and Axure), to help people create their product prototypes beautifully
         and efficiently.
       </p>
-    </yc-skeleton>
-    <yc-button :disabled="loading" @click="showSkeleton">
+    </sue-skeleton>
+    <sue-button :disabled="loading" @click="showSkeleton">
       Show Skeleton
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>
 ```

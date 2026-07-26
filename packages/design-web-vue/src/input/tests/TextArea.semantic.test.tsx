@@ -24,12 +24,12 @@ describe('textArea.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root
-    const rootElement = wrapper.find('.yc-input-textarea-affix-wrapper')
+    const rootElement = wrapper.find('.sue-input-textarea-affix-wrapper')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
 
     // textarea
-    const textareaElement = wrapper.find('.yc-input')
+    const textareaElement = wrapper.find('.sue-input')
     expect(textareaElement.exists()).toBe(true)
     expect(textareaElement.classes()).toContain('custom-textarea')
   })
@@ -54,13 +54,13 @@ describe('textArea.Semantic', () => {
     })
 
     // root
-    const rootElement = wrapper.find('.yc-input-textarea-affix-wrapper')
+    const rootElement = wrapper.find('.sue-input-textarea-affix-wrapper')
     expect(rootElement.exists()).toBe(true)
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('padding: 10px')
 
     // textarea
-    const textareaElement = wrapper.find('.yc-input')
+    const textareaElement = wrapper.find('.sue-input')
     expect(textareaElement.exists()).toBe(true)
     expect(textareaElement.classes()).toContain('custom-textarea')
     expect(textareaElement.attributes('style')).toContain('line-height: 1.5')

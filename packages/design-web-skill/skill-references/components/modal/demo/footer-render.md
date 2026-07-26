@@ -27,8 +27,8 @@ function handleConfirm() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="handleConfirm">
+  <sue-button type="primary" @click="handleConfirm">
     Open Modal Confirm
-  </yc-button>
+  </sue-button>
 </template>
 ```

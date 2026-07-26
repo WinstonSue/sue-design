@@ -26,31 +26,31 @@ const value8 = shallowRef(['lucy'])
 </script>
 
 <template>
-  <yc-flex :gap="12" vertical>
-    <yc-flex :gap="8">
-      <yc-select
+  <sue-flex :gap="12" vertical>
+    <sue-flex :gap="8">
+      <sue-select
         v-model:value="value1"
         placeholder="Outlined"
         style="flex: 1"
         :options="options"
       />
-      <yc-select
+      <sue-select
         v-model:value="value2"
         mode="multiple"
         placeholder="Outlined"
         style="flex: 1"
         :options="options"
       />
-    </yc-flex>
-    <yc-flex :gap="8">
-      <yc-select
+    </sue-flex>
+    <sue-flex :gap="8">
+      <sue-select
         v-model:value="value3"
         placeholder="Filled"
         variant="filled"
         style="flex: 1"
         :options="options"
       />
-      <yc-select
+      <sue-select
         v-model:value="value4"
         mode="multiple"
         placeholder="Filled"
@@ -58,16 +58,16 @@ const value8 = shallowRef(['lucy'])
         style="flex: 1"
         :options="options"
       />
-    </yc-flex>
-    <yc-flex :gap="8">
-      <yc-select
+    </sue-flex>
+    <sue-flex :gap="8">
+      <sue-select
         v-model:value="value5"
         placeholder="Borderless"
         variant="borderless"
         style="flex: 1"
         :options="options"
       />
-      <yc-select
+      <sue-select
         v-model:value="value6"
         mode="multiple"
         placeholder="Borderless"
@@ -75,16 +75,16 @@ const value8 = shallowRef(['lucy'])
         style="flex: 1"
         :options="options"
       />
-    </yc-flex>
-    <yc-flex :gap="8">
-      <yc-select
+    </sue-flex>
+    <sue-flex :gap="8">
+      <sue-select
         v-model:value="value7"
         placeholder="Underlined"
         variant="underlined"
         style="flex: 1"
         :options="options"
       />
-      <yc-select
+      <sue-select
         v-model:value="value8"
         mode="multiple"
         placeholder="Underlined"
@@ -92,6 +92,6 @@ const value8 = shallowRef(['lucy'])
         style="flex: 1"
         :options="options"
       />
-    </yc-flex>
-  </yc-flex>
+    </sue-flex>
+  </sue-flex>
 </template>

@@ -31,17 +31,17 @@ const value5 = ref(37)
 
 <template>
   <h4>included=true</h4>
-  <yc-slider v-model:value="value1" :marks="marks" />
-  <yc-slider v-model:value="value2" range :marks="marks" />
+  <sue-slider v-model:value="value1" :marks="marks" />
+  <sue-slider v-model:value="value2" range :marks="marks" />
 
   <h4>included=false</h4>
-  <yc-slider v-model:value="value3" :marks="marks" :included="false" />
+  <sue-slider v-model:value="value3" :marks="marks" :included="false" />
 
   <h4>marks & step</h4>
-  <yc-slider v-model:value="value4" :marks="marks" :step="10" />
+  <sue-slider v-model:value="value4" :marks="marks" :step="10" />
 
   <h4>step=null</h4>
-  <yc-slider v-model:value="value5" :marks="marks" :step="null" />
+  <sue-slider v-model:value="value5" :marks="marks" :step="null" />
 </template>
 
 <style scoped>
@@ -49,7 +49,7 @@ h4 {
   margin: 0 0 16px;
 }
 
-:deep(.yc-slider-with-marks) {
+:deep(.sue-slider-with-marks) {
   margin-bottom: 44px;
 }
 </style>

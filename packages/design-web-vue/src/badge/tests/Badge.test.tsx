@@ -16,8 +16,8 @@ describe('badge', () => {
         default: () => h(Avatar, { shape: 'square', size: 'large' }),
       },
     })
-    expect(wrapper.find('.yc-badge').exists()).toBe(true)
-    expect(wrapper.find('.yc-badge-count').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge-count').exists()).toBe(true)
   })
 
   it('should hide count when count is 0', () => {
@@ -27,7 +27,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    expect(wrapper.find('.yc-badge-count').exists()).toBe(false)
+    expect(wrapper.find('.sue-badge-count').exists()).toBe(false)
   })
 
   it('should show count when count is 0 and showZero is true', () => {
@@ -37,7 +37,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    expect(wrapper.find('.yc-badge-count').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge-count').exists()).toBe(true)
   })
 
   it('should render overflow count', () => {
@@ -47,7 +47,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    expect(wrapper.find('.yc-badge-count').text()).toContain('99+')
+    expect(wrapper.find('.sue-badge-count').text()).toContain('99+')
   })
 
   it('should render custom overflowCount', () => {
@@ -57,7 +57,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    expect(wrapper.find('.yc-badge-count').text()).toContain('999+')
+    expect(wrapper.find('.sue-badge-count').text()).toContain('999+')
   })
 
   it('should show count when count is less than overflowCount', () => {
@@ -68,7 +68,7 @@ describe('badge', () => {
       },
     })
     // Should not show overflow indicator
-    expect(wrapper.find('.yc-badge-count').text()).not.toContain('+')
+    expect(wrapper.find('.sue-badge-count').text()).not.toContain('+')
   })
 
   it('should render dot', () => {
@@ -78,7 +78,7 @@ describe('badge', () => {
         default: () => h(NotificationOutlined),
       },
     })
-    expect(wrapper.find('.yc-badge-dot').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge-dot').exists()).toBe(true)
   })
 
   it('should render status badges', () => {
@@ -87,7 +87,7 @@ describe('badge', () => {
       const wrapper = mount(Badge, {
         props: { status, text: status },
       })
-      expect(wrapper.find(`.yc-badge-status-${status}`).exists()).toBe(true)
+      expect(wrapper.find(`.sue-badge-status-${status}`).exists()).toBe(true)
     })
   })
 
@@ -95,7 +95,7 @@ describe('badge', () => {
     const wrapper = mount(Badge, {
       props: { status: 'success', text: 'Success' },
     })
-    expect(wrapper.find('.yc-badge-status-text').text()).toBe('Success')
+    expect(wrapper.find('.sue-badge-status-text').text()).toBe('Success')
   })
 
   it('should render preset colors', () => {
@@ -104,7 +104,7 @@ describe('badge', () => {
       const wrapper = mount(Badge, {
         props: { color, text: color },
       })
-      expect(wrapper.find('.yc-badge-status-dot').exists()).toBe(true)
+      expect(wrapper.find('.sue-badge-status-dot').exists()).toBe(true)
     })
   })
 
@@ -112,7 +112,7 @@ describe('badge', () => {
     const wrapper = mount(Badge, {
       props: { color: '#f50', text: 'custom' },
     })
-    const dot = wrapper.find('.yc-badge-status-dot')
+    const dot = wrapper.find('.sue-badge-status-dot')
     expect(dot.exists()).toBe(true)
     expect(dot.attributes('style')).toContain('background')
   })
@@ -124,7 +124,7 @@ describe('badge', () => {
         default: () => h(Avatar, { shape: 'square' }),
       },
     })
-    expect(wrapper.find('.yc-badge-count-sm').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge-count-sm').exists()).toBe(true)
   })
 
   it('should render with title', () => {
@@ -134,7 +134,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    expect(wrapper.find('.yc-badge-count').attributes('title')).toBe('Custom Title')
+    expect(wrapper.find('.sue-badge-count').attributes('title')).toBe('Custom Title')
   })
 
   it('should render with offset', () => {
@@ -144,7 +144,7 @@ describe('badge', () => {
         default: () => h('span', 'test'),
       },
     })
-    const count = wrapper.find('.yc-badge-count')
+    const count = wrapper.find('.sue-badge-count')
     const style = count.attributes('style')
     expect(style).toContain('inset-inline-end: -10px')
     expect(style).toContain('margin-top: 10px')
@@ -164,7 +164,7 @@ describe('badge', () => {
     const wrapper = mount(Badge, {
       props: { count: 25 },
     })
-    expect(wrapper.find('.yc-badge-not-a-wrapper').exists()).toBe(true)
+    expect(wrapper.find('.sue-badge-not-a-wrapper').exists()).toBe(true)
   })
 
   it('should support data attributes', () => {

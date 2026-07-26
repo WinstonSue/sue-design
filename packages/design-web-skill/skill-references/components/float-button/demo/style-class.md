@@ -39,8 +39,8 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-float-button-group shape="circle" style="inset-inline-end: 94px;">
-    <yc-float-button
+  <sue-float-button-group shape="circle" style="inset-inline-end: 94px;">
+    <sue-float-button
       type="primary"
       :classes="classes"
       href="https://ant.design/index-cn"
@@ -49,8 +49,8 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       <template #tooltip>
         <div>custom style class</div>
       </template>
-    </yc-float-button>
-    <yc-float-button
+    </sue-float-button>
+    <sue-float-button
       type="default"
       :classes="classes"
       :styles="stylesObject"
@@ -58,8 +58,8 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       <template #icon>
         <QuestionCircleOutlined />
       </template>
-    </yc-float-button>
-  </yc-float-button-group>
+    </sue-float-button>
+  </sue-float-button-group>
 </template>
 
 <style>

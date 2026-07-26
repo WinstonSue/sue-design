@@ -77,30 +77,30 @@ onMounted(() => {
 
 <template>
   <section>
-    <yc-divider />
-    <yc-affix :offset-top="80" @change="handleAffixChange">
+    <sue-divider />
+    <sue-affix :offset-top="80" @change="handleAffixChange">
       <div class="components-overview-affix" :class="{ 'components-overview-affixed': searchBarAffixed }">
-        <yc-input ref="searchInput" v-model:value="search" auto-focus variant="borderless" :placeholder="t('components.overview.searchPlaceholder')" class="components-overview-search" :style="{ fontSize: searchBarAffixed ? '18px' : '' }" @change="handleSearchChange">
+        <sue-input ref="searchInput" v-model:value="search" auto-focus variant="borderless" :placeholder="t('components.overview.searchPlaceholder')" class="components-overview-search" :style="{ fontSize: searchBarAffixed ? '18px' : '' }" @change="handleSearchChange">
           <template #suffix>
             <SearchOutlined />
           </template>
-        </yc-input>
+        </sue-input>
       </div>
-    </yc-affix>
-    <yc-divider />
+    </sue-affix>
+    <sue-divider />
     <template v-for="group in searchMenus" :key="group.key">
       <div class="component-overview">
         <h2 class="component-overview-group-title">
-          <yc-space>
+          <sue-space>
             {{ siderLocales?.[group.key]?.[locale] ?? group.label }}
-            <yc-tag>{{ group.children.length }}</yc-tag>
-          </yc-space>
+            <sue-tag>{{ group.children.length }}</sue-tag>
+          </sue-space>
         </h2>
-        <yc-row :gutter="[24, 24]">
+        <sue-row :gutter="[24, 24]">
           <template v-for="comp in group.children" :key="comp.key">
-            <yc-col :xs="24" :sm="12" :lg="8" :xl="6">
+            <sue-col :xs="24" :sm="12" :lg="8" :xl="6">
               <RouterLink :to="locale === 'zh-CN' ? `${comp.key}-cn` : comp.key" style="text-decoration: none; color: inherit;">
-                <yc-card size="small" class="components-overview-card">
+                <sue-card size="small" class="components-overview-card">
                   <template #title>
                     <div class="components-overview-title">
                       {{ siderLocales?.[comp.key]?.[locale] ?? comp.label }}
@@ -112,11 +112,11 @@ onMounted(() => {
                       :alt="siderLocales?.[comp.key]?.[locale] ?? comp.label"
                     >
                   </div>
-                </yc-card>
+                </sue-card>
               </RouterLink>
-            </yc-col>
+            </sue-col>
           </template>
-        </yc-row>
+        </sue-row>
       </div>
     </template>
   </section>
@@ -161,8 +161,8 @@ onMounted(() => {
     margin: -8px;
     border-radius: 6px;
     border: 0 solid;
-    background-color: var(--yc-color-bg-elevated);
-    box-shadow: var(--yc-box-shadow-secondary);
+    background-color: var(--sue-color-bg-elevated);
+    box-shadow: var(--sue-box-shadow-secondary);
   }
 }
 
@@ -177,8 +177,8 @@ onMounted(() => {
     font-size: 20px;
   }
 
-  .ycicon {
-    color: var(--yc-color-text-placeholder);
+  .sueicon {
+    color: var(--sue-color-text-placeholder);
   }
 }
 

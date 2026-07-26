@@ -22,24 +22,24 @@ const levelOptions = [
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     :model="model"
     :label-col="{ span: 6 }"
     :wrapper-col="{ span: 14 }"
     disabled
     style="max-width: 600px"
   >
-    <yc-form-item label="Username" name="username">
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
-    <yc-form-item label="Level" name="level">
-      <yc-select v-model:value="model.level" :options="levelOptions" />
-    </yc-form-item>
-    <yc-form-item label="Count" name="count">
-      <yc-input-number v-model:value="model.count" style="width: 100%" />
-    </yc-form-item>
-    <yc-form-item label="Button">
-      <yc-button>Button</yc-button>
-    </yc-form-item>
-  </yc-form>
+    <sue-form-item label="Username" name="username">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
+    <sue-form-item label="Level" name="level">
+      <sue-select v-model:value="model.level" :options="levelOptions" />
+    </sue-form-item>
+    <sue-form-item label="Count" name="count">
+      <sue-input-number v-model:value="model.count" style="width: 100%" />
+    </sue-form-item>
+    <sue-form-item label="Button">
+      <sue-button>Button</sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

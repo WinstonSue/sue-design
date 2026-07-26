@@ -28,7 +28,7 @@ function mountMasonry(props: Partial<MasonryProps> = {}) {
 }
 
 async function resizeMasonry() {
-  const el = document.body.querySelector('.yc-masonry')
+  const el = document.body.querySelector('.sue-masonry')
   if (el) {
     triggerResize(el)
   }
@@ -76,10 +76,10 @@ describe('masonry.semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-masonry')
+    const root = wrapper.find('.sue-masonry')
     expect(root.classes()).toContain('two-col-root')
 
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.classes()).toContain('two-col-item')
     expect(item.attributes('style')).toContain('color: rgb(255, 0, 0)')
 
@@ -87,10 +87,10 @@ describe('masonry.semantic', () => {
     await wrapper.setProps({ columns: 3 })
     await resizeMasonry()
 
-    const updatedRoot = wrapper.find('.yc-masonry')
+    const updatedRoot = wrapper.find('.sue-masonry')
     expect(updatedRoot.classes()).toContain('other-root')
 
-    const updatedItem = wrapper.find('.yc-masonry-item')
+    const updatedItem = wrapper.find('.sue-masonry-item')
     expect(updatedItem.classes()).toContain('other-item')
     expect(updatedItem.attributes('style')).toContain('color: rgb(0, 0, 255)')
   })
@@ -105,11 +105,11 @@ describe('masonry.semantic', () => {
     await resizeMasonry()
 
     // root - classes only (mergedStyles.root not used on root element)
-    const root = wrapper.find('.yc-masonry')
+    const root = wrapper.find('.sue-masonry')
     expect(root.classes()).toContain('custom-root')
 
     // item - both classes and styles
-    const item = wrapper.find('.yc-masonry-item')
+    const item = wrapper.find('.sue-masonry-item')
     expect(item.classes()).toContain('custom-item')
     expect(item.attributes('style')).toContain('margin: 5px')
   })
@@ -129,10 +129,10 @@ describe('masonry.semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
 
     // root should still get the class
-    expect(wrapper.find('.yc-masonry').classes()).toContain('fn-root')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('fn-root')
 
     // no items rendered
-    expect(wrapper.find('.yc-masonry-item').exists()).toBe(false)
+    expect(wrapper.find('.sue-masonry-item').exists()).toBe(false)
   })
 
   it('should react to classNames function when props change', async () => {
@@ -146,11 +146,11 @@ describe('masonry.semantic', () => {
     })
     await resizeMasonry()
 
-    expect(wrapper.find('.yc-masonry').classes()).toContain('stale-root')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('stale-root')
 
     await wrapper.setProps({ fresh: true })
     await resizeMasonry()
 
-    expect(wrapper.find('.yc-masonry').classes()).toContain('fresh-root')
+    expect(wrapper.find('.sue-masonry').classes()).toContain('fresh-root')
   })
 })

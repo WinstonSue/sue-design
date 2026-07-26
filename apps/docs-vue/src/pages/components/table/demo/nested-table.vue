@@ -73,114 +73,114 @@ const expandable = {
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :expandable="expandable"
   >
     <template #expandedRowRender>
-      <yc-table
+      <sue-table
         :columns="expandColumns"
         :data-source="expandDataSource"
         :pagination="false"
       >
         <template #bodyCell="{ column }">
           <template v-if="column.key === 'state'">
-            <yc-badge status="success" text="Finished" />
+            <sue-badge status="success" text="Finished" />
           </template>
           <template v-else-if="column.key === 'operation'">
-            <yc-space size="medium">
+            <sue-space size="medium">
               <a>Pause</a>
               <a>Stop</a>
-              <yc-dropdown :menu="{ items }">
+              <sue-dropdown :menu="{ items }">
                 <a>
                   More
                   <DownOutlined />
                 </a>
-              </yc-dropdown>
-            </yc-space>
+              </sue-dropdown>
+            </sue-space>
           </template>
         </template>
-      </yc-table>
+      </sue-table>
     </template>
     <template #bodyCell="{ column }">
       <template v-if="column.key === 'operation'">
         <a>Publish</a>
       </template>
     </template>
-  </yc-table>
-  <yc-table
+  </sue-table>
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :expandable="expandable"
     size="medium"
   >
     <template #expandedRowRender>
-      <yc-table
+      <sue-table
         :columns="expandColumns"
         :data-source="expandDataSource"
         :pagination="false"
       >
         <template #bodyCell="{ column }">
           <template v-if="column.key === 'state'">
-            <yc-badge status="success" text="Finished" />
+            <sue-badge status="success" text="Finished" />
           </template>
           <template v-else-if="column.key === 'operation'">
-            <yc-space size="medium">
+            <sue-space size="medium">
               <a>Pause</a>
               <a>Stop</a>
-              <yc-dropdown :menu="{ items }">
+              <sue-dropdown :menu="{ items }">
                 <a>
                   More
                   <DownOutlined />
                 </a>
-              </yc-dropdown>
-            </yc-space>
+              </sue-dropdown>
+            </sue-space>
           </template>
         </template>
-      </yc-table>
+      </sue-table>
     </template>
     <template #bodyCell="{ column }">
       <template v-if="column.key === 'operation'">
         <a>Publish</a>
       </template>
     </template>
-  </yc-table>
-  <yc-table
+  </sue-table>
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :expandable="expandable"
     size="small"
   >
     <template #expandedRowRender>
-      <yc-table
+      <sue-table
         :columns="expandColumns"
         :data-source="expandDataSource"
         :pagination="false"
       >
         <template #bodyCell="{ column }">
           <template v-if="column.key === 'state'">
-            <yc-badge status="success" text="Finished" />
+            <sue-badge status="success" text="Finished" />
           </template>
           <template v-else-if="column.key === 'operation'">
-            <yc-space size="medium">
+            <sue-space size="medium">
               <a>Pause</a>
               <a>Stop</a>
-              <yc-dropdown :menu="{ items }">
+              <sue-dropdown :menu="{ items }">
                 <a>
                   More
                   <DownOutlined />
                 </a>
-              </yc-dropdown>
-            </yc-space>
+              </sue-dropdown>
+            </sue-space>
           </template>
         </template>
-      </yc-table>
+      </sue-table>
     </template>
     <template #bodyCell="{ column }">
       <template v-if="column.key === 'operation'">
         <a>Publish</a>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

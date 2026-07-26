@@ -7,31 +7,31 @@ Render extra footer in panel for customized requirements.
 </docs>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker>
+  <sue-space vertical :size="12">
+    <sue-date-picker>
       <template #renderExtraFooter>
         extra footer
       </template>
-    </yc-date-picker>
-    <yc-date-picker show-time>
+    </sue-date-picker>
+    <sue-date-picker show-time>
       <template #renderExtraFooter>
         extra footer
       </template>
-    </yc-date-picker>
-    <yc-range-picker>
+    </sue-date-picker>
+    <sue-range-picker>
       <template #renderExtraFooter>
         extra footer
       </template>
-    </yc-range-picker>
-    <yc-range-picker show-time>
+    </sue-range-picker>
+    <sue-range-picker show-time>
       <template #renderExtraFooter>
         extra footer
       </template>
-    </yc-range-picker>
-    <yc-date-picker picker="month">
+    </sue-range-picker>
+    <sue-date-picker picker="month">
       <template #renderExtraFooter>
         extra footer
       </template>
-    </yc-date-picker>
-  </yc-space>
+    </sue-date-picker>
+  </sue-space>
 </template>

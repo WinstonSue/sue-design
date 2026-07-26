@@ -35,12 +35,12 @@ const href: Record<string, string> = {
 </script>
 
 <template>
-  <yc-dropdown :menu="{ items }" :trigger="['click']">
+  <sue-dropdown :menu="{ items }" :trigger="['click']">
     <a @click.prevent>
-      <yc-space>
+      <sue-space>
         Click me
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
     <template #labelRender="item">
       <a
@@ -52,5 +52,5 @@ const href: Record<string, string> = {
         {{ item?.label }}
       </a>
     </template>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>

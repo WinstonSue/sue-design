@@ -30,7 +30,7 @@ function formatPercent(percent?: number) {
 </script>
 
 <template>
-  <yc-upload
+  <sue-upload
     name="file"
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
     :headers="{
@@ -46,12 +46,12 @@ function formatPercent(percent?: number) {
     }"
     @change="handleChange"
   >
-    <yc-button>
+    <sue-button>
       <template #icon>
         <UploadOutlined />
       </template>
       Click to Upload
-    </yc-button>
-  </yc-upload>
+    </sue-button>
+  </sue-upload>
 </template>
 ```

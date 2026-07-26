@@ -393,7 +393,7 @@ const Alert = defineComponent<
     }
   },
   {
-    name: 'YcAlert',
+    name: 'SueAlert',
     inheritAttrs: false,
   },
 )

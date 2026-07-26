@@ -243,7 +243,7 @@ const InternalPopconfirm = defineComponent<
     }
   },
   {
-    name: 'YcPopconfirm',
+    name: 'SuePopconfirm',
     inheritAttrs: false,
   },
 )

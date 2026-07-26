@@ -37,7 +37,7 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <yc-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
         <div>
           <a href="https://ant.design/index-cn">
             {{ item.name }}
@@ -47,13 +47,13 @@ const DescriptionItem = defineComponent({
           </div>
         </div>
       </div>
-      <yc-button type="link" @click="open = true">
+      <sue-button type="link" @click="open = true">
         View Profile
-      </yc-button>
+      </sue-button>
     </li>
   </ul>
 
-  <yc-drawer
+  <sue-drawer
     v-model:open="open"
     :size="640"
     placement="right"
@@ -66,116 +66,116 @@ const DescriptionItem = defineComponent({
     <p class="site-description-item-profile-p">
       Personal
     </p>
-    <yc-row>
-      <yc-col :span="12">
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="Full Name">
           Lily
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Account">
           AntDesign@example.com
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="12">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="City">
           HangZhou
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Country">
           China
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="12">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="Birthday">
           February 2, 1900
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Website">
           -
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="24">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="24">
         <DescriptionItem title="Message">
           Make things as simple as possible but no simpler.
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
+      </sue-col>
+    </sue-row>
 
-    <yc-divider />
+    <sue-divider />
 
     <p class="site-description-item-profile-p">
       Company
     </p>
-    <yc-row>
-      <yc-col :span="12">
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="Position">
           Programmer
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Responsibilities">
           Coding
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="12">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="Department">
           XTech
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Supervisor">
           <a href="https://ant.design">
             Lin
           </a>
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="24">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="24">
         <DescriptionItem title="Skills">
           C / C ++, data structures, software engineering, operating systems, computer networks,
           databases, compiler theory, computer architecture, Microcomputer Principle and Interface
           Technology, Computer English, Java, ASP, etc.
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
+      </sue-col>
+    </sue-row>
 
-    <yc-divider />
+    <sue-divider />
 
     <p class="site-description-item-profile-p">
       Contacts
     </p>
-    <yc-row>
-      <yc-col :span="12">
+    <sue-row>
+      <sue-col :span="12">
         <DescriptionItem title="Email">
           AntDesign@example.com
         </DescriptionItem>
-      </yc-col>
-      <yc-col :span="12">
+      </sue-col>
+      <sue-col :span="12">
         <DescriptionItem title="Phone Number">
           +86 181 0000 0000
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-    <yc-row>
-      <yc-col :span="24">
+      </sue-col>
+    </sue-row>
+    <sue-row>
+      <sue-col :span="24">
         <DescriptionItem title="Github">
           <span>ant-design/ant-design</span>
         </DescriptionItem>
-      </yc-col>
-    </yc-row>
-  </yc-drawer>
+      </sue-col>
+    </sue-row>
+  </sue-drawer>
 </template>
 
 <style scoped>

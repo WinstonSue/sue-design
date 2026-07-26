@@ -6,7 +6,7 @@ import { clsx } from '../_util/core'
 import { computed, defineComponent } from 'vue'
 import ActionButton from '../_util/ActionButton'
 import Button from '../button'
-import { useComponentBaseConfig, useConfig } from '../config-provider/context'
+import { defaultPrefixCls, useComponentBaseConfig, useConfig } from '../config-provider/context'
 import defaultLocale from '../locale/en_US'
 import useLocale from '../locale/useLocale'
 import PopoverPurePanel from '../popover/PurePanel'
@@ -42,7 +42,7 @@ export interface OverlayProps
 export const Overlay = defineComponent<OverlayProps>(
   (props) => {
     const config = useConfig()
-    const btnPrefixCls = computed(() => config.value?.getPrefixCls?.('btn') ?? 'yc-btn')
+    const btnPrefixCls = computed(() => config.value?.getPrefixCls?.('btn') ?? `${defaultPrefixCls}-btn`)
     const [contextLocale] = useLocale('Popconfirm', defaultLocale.Popconfirm)
 
     return () => {
@@ -127,7 +127,7 @@ export const Overlay = defineComponent<OverlayProps>(
     }
   },
   {
-    name: 'YcPopconfirmOverlay',
+    name: 'SuePopconfirmOverlay',
     inheritAttrs: false,
   },
 )

@@ -37,5 +37,5 @@ const items = [
 </script>
 
 <template>
-  <yc-timeline mode="alternate" :items="items" />
+  <sue-timeline mode="alternate" :items="items" />
 </template>

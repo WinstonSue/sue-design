@@ -50,8 +50,8 @@ const onChange: CascaderEmits['change'] = (_value, selectedOptions) => {
 <template>
   <span>
     {{ text }}&nbsp;
-    <yc-cascader :options="options" @change="onChange">
+    <sue-cascader :options="options" @change="onChange">
       <a>Change city</a>
-    </yc-cascader>
+    </sue-cascader>
   </span>
 </template>

@@ -441,7 +441,7 @@ function generateCalendar<DateType extends AnyObject>(generateConfig: GenerateCo
       }
     },
     {
-      name: 'YcCalendar',
+      name: 'SueCalendar',
       inheritAttrs: false,
     },
   )

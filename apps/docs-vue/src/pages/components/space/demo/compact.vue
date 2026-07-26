@@ -105,133 +105,133 @@ const value = ref('leaf1')
 </script>
 
 <template>
-  <yc-space orientation="vertical">
-    <yc-space-compact block>
-      <yc-input style="width: 20%" default-value="0571" />
-      <yc-input style="width: 30%" default-value="26888888" />
-    </yc-space-compact>
-    <yc-space-compact block size="small">
-      <yc-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
-      <yc-button type="primary">
+  <sue-space orientation="vertical">
+    <sue-space-compact block>
+      <sue-input style="width: 20%" default-value="0571" />
+      <sue-input style="width: 30%" default-value="26888888" />
+    </sue-space-compact>
+    <sue-space-compact block size="small">
+      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-button type="primary">
         Submit
-      </yc-button>
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
-      <yc-button type="primary">
+      </sue-button>
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-button type="primary">
         Submit
-      </yc-button>
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-input
+      </sue-button>
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-input
         style="width: calc(100% - 200px)"
         default-value="git@git.internal.example:design-web.git"
       />
-      <yc-tooltip title="copy git url">
-        <yc-button>
+      <sue-tooltip title="copy git url">
+        <sue-button>
           <template #icon>
             <CopyOutlined />
           </template>
-        </yc-button>
-      </yc-tooltip>
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+        </sue-button>
+      </sue-tooltip>
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         allow-clear
         default-value="Zhejiang"
         :options="zhejiangJiangsuOptions"
       />
-      <yc-input style="width: 50%" default-value="Xihu District, Hangzhou" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+      <sue-input style="width: 50%" default-value="Xihu District, Hangzhou" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         allow-clear
         mode="multiple"
         default-value="Zhejiang"
         style="width: 50%"
         :options="zhejiangJiangsuOptions"
       />
-      <yc-input style="width: 50%" default-value="Xihu District, Hangzhou" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-input-search style="width: 30%" default-value="0571" />
-      <yc-input-search allow-clear style="width: 50%" default-value="26888888" />
-      <yc-input-search style="width: 20%" default-value="+1" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+      <sue-input style="width: 50%" default-value="Xihu District, Hangzhou" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-input-search style="width: 30%" default-value="0571" />
+      <sue-input-search allow-clear style="width: 50%" default-value="26888888" />
+      <sue-input-search style="width: 20%" default-value="+1" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         default-value="Option1"
         :options="option12Options"
       />
-      <yc-input style="width: 50%" default-value="input content" />
-      <yc-input-number :default-value="12" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-input style="width: 50%" default-value="input content" />
-      <yc-date-picker style="width: 50%" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-range-picker style="width: 70%" />
-      <yc-input style="width: 30%" default-value="input content" />
-      <yc-button type="primary">
+      <sue-input style="width: 50%" default-value="input content" />
+      <sue-input-number :default-value="12" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-input style="width: 50%" default-value="input content" />
+      <sue-date-picker style="width: 50%" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-range-picker style="width: 70%" />
+      <sue-input style="width: 30%" default-value="input content" />
+      <sue-button type="primary">
         查询
-      </yc-button>
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-input style="width: 30%" default-value="input content" />
-      <yc-range-picker style="width: 70%" />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+      </sue-button>
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-input style="width: 30%" default-value="input content" />
+      <sue-range-picker style="width: 70%" />
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         default-value="Option1-1"
         :options="option11Options"
       />
-      <yc-select
+      <sue-select
         default-value="Option2-2"
         :options="option22Options"
       />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         default-value="1"
         :options="betweenExceptOptions"
       />
-      <yc-input style="width: 100px; text-align: center" placeholder="Minimum" />
-      <yc-input
+      <sue-input style="width: 100px; text-align: center" placeholder="Minimum" />
+      <sue-input
         class="site-input-split"
         style="width: 30px; border-inline-start: 0; border-inline-end: 0; pointer-events: none"
         placeholder="~"
         disabled
       />
-      <yc-input
+      <sue-input
         class="site-input-right"
         style="width: 100px; text-align: center"
         placeholder="Maximum"
       />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-select
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-select
         default-value="Sign Up"
         style="width: 30%"
         :options="signOptions"
       />
-      <yc-auto-complete
+      <sue-auto-complete
         style="width: 70%"
         placeholder="Email"
         :options="emailOptions"
       />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-time-picker style="width: 70%" />
-      <yc-cascader
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-time-picker style="width: 70%" />
+      <sue-cascader
         style="width: 70%"
         :options="addressOptions"
         placeholder="Select Address"
       />
-    </yc-space-compact>
-    <yc-space-compact block>
-      <yc-time-range-picker />
-      <yc-tree-select
+    </sue-space-compact>
+    <sue-space-compact block>
+      <sue-time-range-picker />
+      <sue-tree-select
         v-model:value="value"
         show-search
         style="width: 60%"
@@ -247,28 +247,28 @@ const value = ref('leaf1')
             {{ title }}
           </template>
         </template>
-      </yc-tree-select>
-      <yc-button type="primary">
+      </sue-tree-select>
+      <sue-button type="primary">
         Submit
-      </yc-button>
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-input placeholder="input here" />
-      <yc-space-addon>$</yc-space-addon>
-      <yc-input-number placeholder="another input" style="width: 100%" />
-      <yc-input-number placeholder="another input" style="width: 100%" />
-      <yc-space-addon>$</yc-space-addon>
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-input placeholder="input here" />
-      <yc-color-picker />
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-button type="primary">
+      </sue-button>
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-input placeholder="input here" />
+      <sue-space-addon>$</sue-space-addon>
+      <sue-input-number placeholder="another input" style="width: 100%" />
+      <sue-input-number placeholder="another input" style="width: 100%" />
+      <sue-space-addon>$</sue-space-addon>
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-input placeholder="input here" />
+      <sue-color-picker />
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-button type="primary">
         Button
-      </yc-button>
-      <yc-input placeholder="input here" />
-      <yc-space-addon>$</yc-space-addon>
-    </yc-space-compact>
-  </yc-space>
+      </sue-button>
+      <sue-input placeholder="input here" />
+      <sue-space-addon>$</sue-space-addon>
+    </sue-space-compact>
+  </sue-space>
 </template>

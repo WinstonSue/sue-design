@@ -3,7 +3,7 @@ import Radio from '..'
 import ConfigProvider from '../../config-provider'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-radio'
+const prefixCls = 'sue-radio'
 
 describe('radio semantic', () => {
   // ===================== classes (object form) =====================

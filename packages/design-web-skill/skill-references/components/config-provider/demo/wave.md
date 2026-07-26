@@ -111,12 +111,12 @@ const configs: Array<{ name: string, wave: WaveConfig }> = [
 </script>
 
 <template>
-  <yc-flex gap="large" wrap>
-    <yc-config-provider v-for="item in configs" :key="item.name" :wave="item.wave">
-      <yc-button type="primary">
+  <sue-flex gap="large" wrap>
+    <sue-config-provider v-for="item in configs" :key="item.name" :wave="item.wave">
+      <sue-button type="primary">
         {{ item.name }}
-      </yc-button>
-    </yc-config-provider>
-  </yc-flex>
+      </sue-button>
+    </sue-config-provider>
+  </sue-flex>
 </template>
 ```

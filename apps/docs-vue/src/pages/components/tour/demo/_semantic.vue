@@ -56,10 +56,10 @@ const steps = [
           overflow: 'hidden',
         }"
       >
-        <yc-button ref="createBtnRef" @click="open = true">
+        <sue-button ref="createBtnRef" @click="open = true">
           Show
-        </yc-button>
-        <yc-tour
+        </sue-button>
+        <sue-tour
           v-model:open="open"
           :z-index="1"
           :default-current="0"
@@ -72,7 +72,7 @@ const steps = [
               <img src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png" alt="img">
             </template>
           </template>
-        </yc-tour>
+        </sue-tour>
       </div>
     </template>
   </SemanticPreview>

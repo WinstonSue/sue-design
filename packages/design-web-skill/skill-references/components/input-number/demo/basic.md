@@ -14,6 +14,6 @@ const value = ref(3)
 </script>
 
 <template>
-  <yc-input-number v-model:value="value" :min="1" :max="10" />
+  <sue-input-number v-model:value="value" :min="1" :max="10" />
 </template>
 ```

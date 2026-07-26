@@ -69,7 +69,7 @@ const ButtonLoading = defineComponent<
     }
   },
   {
-    name: 'YcButtonLoading',
+    name: 'SueButtonLoading',
     inheritAttrs: false,
   },
 )

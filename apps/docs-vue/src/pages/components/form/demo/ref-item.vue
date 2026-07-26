@@ -24,22 +24,22 @@ function focusList() {
 </script>
 
 <template>
-  <yc-form style="max-width: 600px">
-    <yc-form-item name="test" label="test">
-      <yc-input ref="inputRef" />
-    </yc-form-item>
+  <sue-form style="max-width: 600px">
+    <sue-form-item name="test" label="test">
+      <sue-input ref="inputRef" />
+    </sue-form-item>
 
-    <yc-form-item v-for="(item, index) in list" :key="item" :name="['list', index]">
-      <yc-input :ref="el => (listRefs[index] = el)" />
-    </yc-form-item>
+    <sue-form-item v-for="(item, index) in list" :key="item" :name="['list', index]">
+      <sue-input :ref="el => (listRefs[index] = el)" />
+    </sue-form-item>
 
-    <yc-space>
-      <yc-button html-type="button" @click="focusMain">
+    <sue-space>
+      <sue-button html-type="button" @click="focusMain">
         Focus Form.Item
-      </yc-button>
-      <yc-button html-type="button" @click="focusList">
+      </sue-button>
+      <sue-button html-type="button" @click="focusList">
         Focus List Item
-      </yc-button>
-    </yc-space>
-  </yc-form>
+      </sue-button>
+    </sue-space>
+  </sue-form>
 </template>

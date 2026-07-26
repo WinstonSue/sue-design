@@ -19,7 +19,7 @@ const Column = defineComponent<ColumnProps, EmptyEmit, string, SlotsType<ColumnS
     return () => null
   },
   {
-    name: 'YcTableColumn',
+    name: 'SueTableColumn',
     inheritAttrs: false,
   },
 )

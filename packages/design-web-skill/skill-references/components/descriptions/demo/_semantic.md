@@ -34,21 +34,21 @@ const items = [
   >
     <template #default="{ classes }">
       <div :style="{ width: '100%', height: '100%' }">
-        <yc-switch v-model:checked="bordered" />
+        <sue-switch v-model:checked="bordered" />
         Toggle Border
-        <yc-divider />
-        <yc-descriptions
+        <sue-divider />
+        <sue-descriptions
           title="User Info"
           :items="items"
           :bordered="bordered"
           :classes="classes"
         >
           <template #extra>
-            <yc-button type="primary">
+            <sue-button type="primary">
               Edit
-            </yc-button>
+            </sue-button>
           </template>
-        </yc-descriptions>
+        </sue-descriptions>
       </div>
     </template>
   </SemanticPreview>

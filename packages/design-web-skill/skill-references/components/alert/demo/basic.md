@@ -8,6 +8,6 @@ The simplest usage for short messages.
 
 ```vue
 <template>
-  <yc-alert title="Success Text" type="success" />
+  <sue-alert title="Success Text" type="success" />
 </template>
 ```

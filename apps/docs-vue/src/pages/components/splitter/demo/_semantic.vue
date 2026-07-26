@@ -19,21 +19,21 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-splitter
+      <sue-splitter
         :style="{ height: '200px', boxShadow: '0 0 10px rgba(0, 0, 0, 0.1)' }"
         :classes="classes"
       >
-        <yc-splitter-panel>
+        <sue-splitter-panel>
           <div :style="{ display: 'flex', height: '100%', alignItems: 'center', justifyContent: 'center' }">
             First
           </div>
-        </yc-splitter-panel>
-        <yc-splitter-panel>
+        </sue-splitter-panel>
+        <sue-splitter-panel>
           <div :style="{ display: 'flex', height: '100%', alignItems: 'center', justifyContent: 'center' }">
             Second
           </div>
-        </yc-splitter-panel>
-      </yc-splitter>
+        </sue-splitter-panel>
+      </sue-splitter>
     </template>
   </SemanticPreview>
 </template>

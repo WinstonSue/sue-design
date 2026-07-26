@@ -12,22 +12,22 @@ describe('checkbox', () => {
 
   it('should render correctly', () => {
     const wrapper = mount(Checkbox)
-    expect(wrapper.find('.yc-checkbox-wrapper').exists()).toBe(true)
-    expect(wrapper.find('.yc-checkbox').exists()).toBe(true)
-    expect(wrapper.find('.yc-checkbox-input').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-input').exists()).toBe(true)
   })
 
   it('should render with label', () => {
     const wrapper = mount(Checkbox, {
       slots: { default: () => 'Checkbox' },
     })
-    expect(wrapper.find('.yc-checkbox-label').exists()).toBe(true)
-    expect(wrapper.find('.yc-checkbox-label').text()).toBe('Checkbox')
+    expect(wrapper.find('.sue-checkbox-label').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-label').text()).toBe('Checkbox')
   })
 
   it('should not render label when no children', () => {
     const wrapper = mount(Checkbox)
-    expect(wrapper.find('.yc-checkbox-label').exists()).toBe(false)
+    expect(wrapper.find('.sue-checkbox-label').exists()).toBe(false)
   })
 
   // ============ Checked ============
@@ -36,14 +36,14 @@ describe('checkbox', () => {
     const wrapper = mount(Checkbox, {
       props: { checked: true },
     })
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
   })
 
   it('should support defaultChecked', () => {
     const wrapper = mount(Checkbox, {
       props: { defaultChecked: true },
     })
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
   })
 
   it('should emit update:checked when clicked', async () => {
@@ -82,14 +82,14 @@ describe('checkbox', () => {
       slots: { default: () => 'Checkbox' },
     })
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
 
     const input = wrapper.find('input').element as HTMLInputElement
     input.checked = false
     await wrapper.find('input').trigger('change')
     await nextTick()
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
     expect(onUpdateChecked).toHaveBeenCalled()
   })
 
@@ -101,20 +101,20 @@ describe('checkbox', () => {
       slots: { default: () => 'Checkbox' },
     })
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(false)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(false)
 
     const input = wrapper.find('input').element as HTMLInputElement
     input.checked = true
     await wrapper.find('input').trigger('change')
     await nextTick()
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
 
     input.checked = false
     await wrapper.find('input').trigger('change')
     await nextTick()
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(false)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(false)
   })
 
   it('should clear checked state when controlled checked path becomes undefined', async () => {
@@ -133,12 +133,12 @@ describe('checkbox', () => {
       </Checkbox>
     ))
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(true)
 
     data.value = {}
     await nextTick()
 
-    expect(wrapper.find('.yc-checkbox-wrapper-checked').exists()).toBe(false)
+    expect(wrapper.find('.sue-checkbox-wrapper-checked').exists()).toBe(false)
   })
 
   // ============ Disabled ============
@@ -147,8 +147,8 @@ describe('checkbox', () => {
     const wrapper = mount(Checkbox, {
       props: { disabled: true },
     })
-    expect(wrapper.find('.yc-checkbox-wrapper-disabled').exists()).toBe(true)
-    expect(wrapper.find('.yc-checkbox-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-wrapper-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-disabled').exists()).toBe(true)
   })
 
   // ============ Indeterminate ============
@@ -157,7 +157,7 @@ describe('checkbox', () => {
     const wrapper = mount(Checkbox, {
       props: { indeterminate: true },
     })
-    expect(wrapper.find('.yc-checkbox-indeterminate').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-indeterminate').exists()).toBe(true)
   })
 
   // ============ Custom values ============
@@ -191,7 +191,7 @@ describe('checkbox', () => {
         default: () => h(Checkbox, null, { default: () => 'Checkbox' }),
       },
     })
-    expect(wrapper.find('.yc-checkbox-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-rtl').exists()).toBe(true)
   })
 
   // ============ Expose ============
@@ -259,8 +259,8 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options },
     })
-    expect(wrapper.find('.yc-checkbox-group').exists()).toBe(true)
-    const items = wrapper.findAll('.yc-checkbox-wrapper')
+    expect(wrapper.find('.sue-checkbox-group').exists()).toBe(true)
+    const items = wrapper.findAll('.sue-checkbox-wrapper')
     expect(items.length).toBe(3)
   })
 
@@ -268,7 +268,7 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options: ['Apple', 'Pear', 'Orange'] },
     })
-    const items = wrapper.findAll('.yc-checkbox-wrapper')
+    const items = wrapper.findAll('.sue-checkbox-wrapper')
     expect(items.length).toBe(3)
     expect(items![0]!.text()).toBe('Apple')
   })
@@ -277,7 +277,7 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options: [1, 2, 3] },
     })
-    const items = wrapper.findAll('.yc-checkbox-wrapper')
+    const items = wrapper.findAll('.sue-checkbox-wrapper')
     expect(items.length).toBe(3)
     expect(items![0]!.text()).toBe('1')
   })
@@ -286,7 +286,7 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options, value: ['Apple'] },
     })
-    const checkedItems = wrapper.findAll('.yc-checkbox-wrapper-checked')
+    const checkedItems = wrapper.findAll('.sue-checkbox-wrapper-checked')
     expect(checkedItems.length).toBe(1)
   })
 
@@ -294,7 +294,7 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options, defaultValue: ['Apple', 'Pear'] },
     })
-    const checkedItems = wrapper.findAll('.yc-checkbox-wrapper-checked')
+    const checkedItems = wrapper.findAll('.sue-checkbox-wrapper-checked')
     expect(checkedItems.length).toBe(2)
   })
 
@@ -302,7 +302,7 @@ describe('checkboxGroup', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options, disabled: true },
     })
-    const disabledItems = wrapper.findAll('.yc-checkbox-wrapper-disabled')
+    const disabledItems = wrapper.findAll('.sue-checkbox-wrapper-disabled')
     expect(disabledItems.length).toBe(3)
   })
 
@@ -316,7 +316,7 @@ describe('checkboxGroup', () => {
         ],
       },
     })
-    const disabledItems = wrapper.findAll('.yc-checkbox-wrapper-disabled')
+    const disabledItems = wrapper.findAll('.sue-checkbox-wrapper-disabled')
     expect(disabledItems.length).toBe(1)
   })
 
@@ -364,12 +364,12 @@ describe('checkboxGroup', () => {
       />
     ))
 
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked').length).toBe(1)
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked').length).toBe(1)
 
     data.value = {}
     await nextTick()
 
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked').length).toBe(0)
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked').length).toBe(0)
   })
 
   it('should still toggle using internal state when onUpdate:value exists but value becomes undefined', async () => {
@@ -386,18 +386,18 @@ describe('checkboxGroup', () => {
       />
     ))
 
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked').length).toBe(1)
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked').length).toBe(1)
 
     data.value = {}
     await nextTick()
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked').length).toBe(0)
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked').length).toBe(0)
 
     const inputs = wrapper.findAll('input')
     await inputs![1]!.trigger('change')
     await nextTick()
 
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked').length).toBe(1)
-    expect(wrapper.findAll('.yc-checkbox-wrapper-checked')[0]?.text()).toContain('Pear')
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked').length).toBe(1)
+    expect(wrapper.findAll('.sue-checkbox-wrapper-checked')[0]?.text()).toContain('Pear')
   })
 
   it('should support name prop', () => {
@@ -405,7 +405,7 @@ describe('checkboxGroup', () => {
       props: { options, name: 'fruits' },
     })
     // Name is passed to internal Checkbox components via group context
-    const checkboxes = wrapper.findAll('.yc-checkbox-wrapper')
+    const checkboxes = wrapper.findAll('.sue-checkbox-wrapper')
     expect(checkboxes.length).toBe(3)
     // Verify group renders all checkboxes correctly
     const inputs = wrapper.findAll('input[type="checkbox"]')
@@ -421,7 +421,7 @@ describe('checkboxGroup', () => {
         ],
       },
     })
-    const items = wrapper.findAll('.yc-checkbox-wrapper')
+    const items = wrapper.findAll('.sue-checkbox-wrapper')
     expect(items.length).toBe(2)
   })
 
@@ -432,14 +432,14 @@ describe('checkboxGroup', () => {
         default: () => h(CheckboxGroup, { options }),
       },
     })
-    expect(wrapper.find('.yc-checkbox-group-rtl').exists()).toBe(true)
+    expect(wrapper.find('.sue-checkbox-group-rtl').exists()).toBe(true)
   })
 
   it('should support role prop', () => {
     const wrapper = mount(CheckboxGroup, {
       props: { options, role: 'group' },
     })
-    expect(wrapper.find('.yc-checkbox-group').attributes('role')).toBe('group')
+    expect(wrapper.find('.sue-checkbox-group').attributes('role')).toBe('group')
   })
 
   // ============ Group Snapshots ============

@@ -46,17 +46,17 @@ const stylesFn: PopconfirmProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-popconfirm
+  <sue-flex gap="middle">
+    <sue-popconfirm
       title="Object text"
       description="Object description"
       :classes="classes"
       :styles="stylesObject"
       :arrow="false"
     >
-      <yc-button>Object Style</yc-button>
-    </yc-popconfirm>
-    <yc-popconfirm
+      <sue-button>Object Style</sue-button>
+    </sue-popconfirm>
+    <sue-popconfirm
       title="Function text"
       description="Function description"
       :classes="classes"
@@ -65,11 +65,11 @@ const stylesFn: PopconfirmProps['styles'] = (info) => {
       :ok-button-props="{ styles: { root: { backgroundColor: 'rgba(53, 71, 125, 0.6)', color: '#fff' } } }"
       :cancel-button-props="{ styles: { root: { borderColor: 'rgba(53, 71, 125, 0.6)', backgroundColor: '#fff', color: 'rgba(53, 71, 125, 0.8)' } } }"
     >
-      <yc-button type="primary">
+      <sue-button type="primary">
         Function Style
-      </yc-button>
-    </yc-popconfirm>
-  </yc-flex>
+      </sue-button>
+    </sue-popconfirm>
+  </sue-flex>
 </template>
 
 <style>

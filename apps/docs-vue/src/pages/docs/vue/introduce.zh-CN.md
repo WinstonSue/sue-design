@@ -53,11 +53,11 @@ title: Ant Design of Vue
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `antd`。
 
-推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `yc.css`）：
+推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `sue.css`）：
 
 ```ts
 import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 ```
 
 浏览器 CDN 场景可仍使用历史 `antdv-next` 构建产物（仅作参考，不保证与当前 `@sue/design-web-vue` 同步）：
@@ -73,7 +73,7 @@ import '@sue/design-web-vue/dist/yc.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>浏览器引入 Demo</title>
-    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/yc.css -->
+    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/sue.css -->
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
   </head>
@@ -81,7 +81,7 @@ import '@sue/design-web-vue/dist/yc.css'
   <body>
     <div id="app">
       {{msg}}
-      <yc-button type="primary">点击</yc-button>
+      <sue-button type="primary">点击</sue-button>
     </div>
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
@@ -115,7 +115,7 @@ import '@sue/design-web-vue/dist/yc.css'
 
 ```vue
 <template>
-  <yc-date-picker />
+  <sue-date-picker />
 </template>
 ```
 

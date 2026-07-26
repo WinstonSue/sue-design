@@ -2,19 +2,19 @@
 
 exports[`radio > should match snapshot 1`] = `
 <label
-  class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+  class="sue-radio-wrapper sue-radio-wrapper-checked css-var-root sue-radio-css-var"
 >
   <span
-    class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+    class="sue-radio sue-wave-target sue-radio-checked sue-wave-target"
   >
     <input
       checked=""
-      class="yc-radio-input"
+      class="sue-radio-input"
       type="radio"
     />
   </span>
   <span
-    class="yc-radio-label"
+    class="sue-radio-label"
   >
     Option A
   </span>
@@ -23,60 +23,60 @@ exports[`radio > should match snapshot 1`] = `
 
 exports[`radio button > should match snapshot 1`] = `
 <div
-  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+  class="sue-radio-group sue-radio-group-outline css-var-root sue-radio-css-var"
 >
   
   <label
-    class="yc-radio-button-wrapper yc-radio-button-wrapper-checked css-var-root yc-radio-css-var"
+    class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio-button yc-radio-button-checked"
+      class="sue-radio-button sue-radio-button-checked"
       name="v-0"
     >
       <input
         checked=""
-        class="yc-radio-button-input"
+        class="sue-radio-button-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-button-label"
+      class="sue-radio-button-label"
     >
       A
     </span>
   </label>
   <label
-    class="yc-radio-button-wrapper css-var-root yc-radio-css-var"
+    class="sue-radio-button-wrapper css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio-button"
+      class="sue-radio-button"
       name="v-0"
     >
       <input
-        class="yc-radio-button-input"
+        class="sue-radio-button-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-button-label"
+      class="sue-radio-button-label"
     >
       B
     </span>
   </label>
   <label
-    class="yc-radio-button-wrapper css-var-root yc-radio-css-var"
+    class="sue-radio-button-wrapper css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio-button"
+      class="sue-radio-button"
       name="v-0"
     >
       <input
-        class="yc-radio-button-input"
+        class="sue-radio-button-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-button-label"
+      class="sue-radio-button-label"
     >
       C
     </span>
@@ -87,42 +87,42 @@ exports[`radio button > should match snapshot 1`] = `
 
 exports[`radio group > should match snapshot with children 1`] = `
 <div
-  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+  class="sue-radio-group sue-radio-group-outline css-var-root sue-radio-css-var"
 >
   
   <label
-    class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+    class="sue-radio-wrapper sue-radio-wrapper-checked css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+      class="sue-radio sue-wave-target sue-radio-checked sue-wave-target"
       name="v-0"
     >
       <input
         checked=""
-        class="yc-radio-input"
+        class="sue-radio-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-label"
+      class="sue-radio-label"
     >
       A
     </span>
   </label>
   <label
-    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+    class="sue-radio-wrapper css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio yc-wave-target yc-wave-target"
+      class="sue-radio sue-wave-target sue-wave-target"
       name="v-0"
     >
       <input
-        class="yc-radio-input"
+        class="sue-radio-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-label"
+      class="sue-radio-label"
     >
       B
     </span>
@@ -133,60 +133,60 @@ exports[`radio group > should match snapshot with children 1`] = `
 
 exports[`radio group > should match snapshot with options 1`] = `
 <div
-  class="yc-radio-group yc-radio-group-outline css-var-root yc-radio-css-var"
+  class="sue-radio-group sue-radio-group-outline css-var-root sue-radio-css-var"
 >
   
   <label
-    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+    class="sue-radio-wrapper css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio yc-wave-target yc-wave-target"
+      class="sue-radio sue-wave-target sue-wave-target"
       name="v-0"
     >
       <input
-        class="yc-radio-input"
+        class="sue-radio-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-label"
+      class="sue-radio-label"
     >
       A
     </span>
   </label>
   <label
-    class="yc-radio-wrapper yc-radio-wrapper-checked css-var-root yc-radio-css-var"
+    class="sue-radio-wrapper sue-radio-wrapper-checked css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio yc-wave-target yc-radio-checked yc-wave-target"
+      class="sue-radio sue-wave-target sue-radio-checked sue-wave-target"
       name="v-0"
     >
       <input
         checked=""
-        class="yc-radio-input"
+        class="sue-radio-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-label"
+      class="sue-radio-label"
     >
       B
     </span>
   </label>
   <label
-    class="yc-radio-wrapper css-var-root yc-radio-css-var"
+    class="sue-radio-wrapper css-var-root sue-radio-css-var"
   >
     <span
-      class="yc-radio yc-wave-target yc-wave-target"
+      class="sue-radio sue-wave-target sue-wave-target"
       name="v-0"
     >
       <input
-        class="yc-radio-input"
+        class="sue-radio-input"
         type="radio"
       />
     </span>
     <span
-      class="yc-radio-label"
+      class="sue-radio-label"
     >
       C
     </span>

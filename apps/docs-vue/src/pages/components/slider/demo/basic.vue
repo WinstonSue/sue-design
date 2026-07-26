@@ -15,7 +15,7 @@ const valueRange = ref([20, 50])
 </script>
 
 <template>
-  <yc-slider v-model:value="value" :disabled="disabled" />
-  <yc-slider v-model:value="valueRange" range :disabled="disabled" />
-  Disabled: <yc-switch v-model:checked="disabled" size="small" />
+  <sue-slider v-model:value="value" :disabled="disabled" />
+  <sue-slider v-model:value="valueRange" range :disabled="disabled" />
+  Disabled: <sue-switch v-model:checked="disabled" size="small" />
 </template>

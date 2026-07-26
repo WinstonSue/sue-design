@@ -39,7 +39,7 @@ const divRef = ref<HTMLDivElement | null>(null)
   >
     <template #default="{ classes }">
       <div ref="divRef" :style="{ position: 'absolute', height: '200px' }">
-        <yc-auto-complete
+        <sue-auto-complete
           prefix="prefix"
           :style="{ width: '200px' }"
           :options="options"

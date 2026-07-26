@@ -50,7 +50,7 @@ const value = ref<string[]>(['child1-1'])
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     :tree-data="treeData"
     multiple
@@ -64,6 +64,6 @@ const value = ref<string[]>(['child1-1'])
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
       <DownOutlined />
     </template>
-  </yc-tree-select>
+  </sue-tree-select>
 </template>
 ```

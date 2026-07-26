@@ -8,18 +8,18 @@ Show several parts of progress with different status.
 
 ```vue
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-tooltip title="3 done / 3 in progress / 4 to do">
-      <yc-progress :percent="60" :success="{ percent: 30 }" />
-    </yc-tooltip>
-    <yc-flex gap="small" wrap>
-      <yc-tooltip title="3 done / 3 in progress / 4 to do">
-        <yc-progress type="circle" :percent="60" :success="{ percent: 30 }" />
-      </yc-tooltip>
-      <yc-tooltip title="3 done / 3 in progress / 4 to do">
-        <yc-progress type="dashboard" :percent="60" :success="{ percent: 30 }" />
-      </yc-tooltip>
-    </yc-flex>
-  </yc-flex>
+  <sue-flex gap="small" vertical>
+    <sue-tooltip title="3 done / 3 in progress / 4 to do">
+      <sue-progress :percent="60" :success="{ percent: 30 }" />
+    </sue-tooltip>
+    <sue-flex gap="small" wrap>
+      <sue-tooltip title="3 done / 3 in progress / 4 to do">
+        <sue-progress type="circle" :percent="60" :success="{ percent: 30 }" />
+      </sue-tooltip>
+      <sue-tooltip title="3 done / 3 in progress / 4 to do">
+        <sue-progress type="dashboard" :percent="60" :success="{ percent: 30 }" />
+      </sue-tooltip>
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

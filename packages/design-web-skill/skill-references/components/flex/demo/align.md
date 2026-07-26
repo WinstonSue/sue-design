@@ -32,25 +32,25 @@ const boxStyle: CSSProperties = {
 </script>
 
 <template>
-  <yc-flex gap="middle" align="start" vertical>
+  <sue-flex gap="middle" align="start" vertical>
     <p>Select justify :</p>
-    <yc-segmented v-model:value="justify" :options="justifyOptions" />
+    <sue-segmented v-model:value="justify" :options="justifyOptions" />
     <p>Select align :</p>
-    <yc-segmented v-model:value="alignItems" :options="alignOptions" />
-    <yc-flex :style="{ ...boxStyle }" :justify="justify" :align="alignItems">
-      <yc-button type="primary">
+    <sue-segmented v-model:value="alignItems" :options="alignOptions" />
+    <sue-flex :style="{ ...boxStyle }" :justify="justify" :align="alignItems">
+      <sue-button type="primary">
         Primary
-      </yc-button>
-      <yc-button type="primary">
+      </sue-button>
+      <sue-button type="primary">
         Primary
-      </yc-button>
-      <yc-button type="primary">
+      </sue-button>
+      <sue-button type="primary">
         Primary
-      </yc-button>
-      <yc-button type="primary">
+      </sue-button>
+      <sue-button type="primary">
         Primary
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>
 ```

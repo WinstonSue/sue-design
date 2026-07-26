@@ -68,10 +68,10 @@ const pageTurning = computed(() => {
 </script>
 
 <template>
-  <main class="yc-doc-main mt-xl flex">
-    <yc-col v-if="!isMobile" class="yc-doc-main-sider" :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
-      <yc-menu
-        class="yc-doc-main-sider-menu"
+  <main class="sue-doc-main mt-xl flex">
+    <sue-col v-if="!isMobile" class="sue-doc-main-sider" :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
+      <sue-menu
+        class="sue-doc-main-sider-menu"
         :items="siderMenus"
         :theme="darkMode ? 'dark' : 'light'"
         mode="inline"
@@ -81,7 +81,7 @@ const pageTurning = computed(() => {
       >
         <template #labelRender="{ key, label }">
           <a
-            class="yc-doc-main-sider-menu-item-link"
+            class="sue-doc-main-sider-menu-item-link"
             :href="getMenuUrl(key as string)"
             @click.prevent
           >
@@ -90,50 +90,50 @@ const pageTurning = computed(() => {
         </template>
         <template #extraRender="{ tag }">
           <template v-if="tag">
-            <yc-tag color="success">
+            <sue-tag color="success">
               {{ tag }}
-            </yc-tag>
+            </sue-tag>
           </template>
         </template>
-      </yc-menu>
-    </yc-col>
-    <yc-col :xxl="20" :xl="19" :lg="18" :md="18" :sm="24" :xs="24">
-      <section v-if="!isMobile" class="yc-doc-main-section">
-        <yc-anchor :items="anchorItems" class="yc-doc-main-sider-anchor" :offset-top="70" :affix="false" />
+      </sue-menu>
+    </sue-col>
+    <sue-col :xxl="20" :xl="19" :lg="18" :md="18" :sm="24" :xs="24">
+      <section v-if="!isMobile" class="sue-doc-main-section">
+        <sue-anchor :items="anchorItems" class="sue-doc-main-sider-anchor" :offset-top="70" :affix="false" />
       </section>
       <article class="mt--16px" :class="[isMobile ? 'px-16px' : direction === 'ltr' ? 'pl-48px pr-164px' : 'pr-48px pl-164px']">
         <slot />
         <!-- prev and next -->
-        <div class="yc-doc-main-section-pageTurning">
-          <RouterLink v-show="pageTurning.prev" :to="pageTurning.prevPath" class="yc-doc-main-section-pageTurning-prev">
-            <LeftOutlined class="yc-doc-main-section-pageTurning-arrow" />
-            <span class="yc-doc-main-section-pageTurning-content">
-              <span class="yc-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '上一篇' : 'Previous' }}</span>
-              <span class="yc-doc-main-section-pageTurning-title">{{ pageTurning.prevLocale }}</span>
+        <div class="sue-doc-main-section-pageTurning">
+          <RouterLink v-show="pageTurning.prev" :to="pageTurning.prevPath" class="sue-doc-main-section-pageTurning-prev">
+            <LeftOutlined class="sue-doc-main-section-pageTurning-arrow" />
+            <span class="sue-doc-main-section-pageTurning-content">
+              <span class="sue-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '上一篇' : 'Previous' }}</span>
+              <span class="sue-doc-main-section-pageTurning-title">{{ pageTurning.prevLocale }}</span>
             </span>
           </RouterLink>
-          <RouterLink v-show="pageTurning.next" :to="pageTurning.nextPath" class="yc-doc-main-section-pageTurning-next">
-            <span class="yc-doc-main-section-pageTurning-content">
-              <span class="yc-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '下一篇' : 'Next' }}</span>
-              <span class="yc-doc-main-section-pageTurning-title">{{ pageTurning.nextLocale }}</span>
+          <RouterLink v-show="pageTurning.next" :to="pageTurning.nextPath" class="sue-doc-main-section-pageTurning-next">
+            <span class="sue-doc-main-section-pageTurning-content">
+              <span class="sue-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '下一篇' : 'Next' }}</span>
+              <span class="sue-doc-main-section-pageTurning-title">{{ pageTurning.nextLocale }}</span>
             </span>
-            <RightOutlined class="yc-doc-main-section-pageTurning-arrow" />
+            <RightOutlined class="sue-doc-main-section-pageTurning-arrow" />
           </RouterLink>
         </div>
       </article>
       <Footer />
-    </yc-col>
+    </sue-col>
   </main>
 </template>
 
 <style lang="less">
-.yc-doc-main {
+.sue-doc-main {
   &-sider {
     z-index: 1;
     position: sticky;
-    top: var(--yc-doc-header-height);
+    top: var(--sue-doc-header-height);
     width: 100%;
-    max-height: calc(100vh - var(--yc-doc-header-height));
+    max-height: calc(100vh - var(--sue-doc-header-height));
     overflow: hidden;
     scrollbar-width: thin;
     scrollbar-gutter: stable;
@@ -145,21 +145,21 @@ const pageTurning = computed(() => {
     &-menu {
       min-height: 100%;
       padding-top: 0;
-      padding-bottom: var(--yc-margin-xxl) !important;
-      padding-inline: var(--yc-margin-xxs);
+      padding-bottom: var(--sue-margin-xxl) !important;
+      padding-inline: var(--sue-margin-xxs);
       background: transparent;
 
       &-item-link {
         color: inherit;
       }
 
-      //.yc-menu-inline > .yc-menu-item-group > .yc-menu-item-group-title::after {
+      //.sue-menu-inline > .sue-menu-item-group > .sue-menu-item-group-title::after {
       //  position: relative;
       //  top: 12px;
       //  display: block;
       //  width: calc(100% - 20px);
       //  height: 1px;
-      //  background: var(--yc-color-split);
+      //  background: var(--sue-color-split);
       //  content: '';
       //}
     }
@@ -171,10 +171,10 @@ const pageTurning = computed(() => {
 
   &-section {
     position: fixed;
-    top: calc(var(--yc-doc-header-height) + var(--yc-margin-xl) - 4px);
+    top: calc(var(--sue-doc-header-height) + var(--sue-margin-xl) - 4px);
     inset-inline-end: 0;
     padding: 0;
-    border-radius: var(--yc-border-radius);
+    border-radius: var(--sue-border-radius);
     box-sizing: border-box;
     width: 148px;
     margin-inline-end: calc(8px - 100vw + 100%);
@@ -183,10 +183,10 @@ const pageTurning = computed(() => {
     > div {
       box-sizing: border-box;
       width: 100%;
-      max-height: calc(100vh - var(--yc-doc-header-height) - var(--yc-margin-xl) - 24px) !important;
+      max-height: calc(100vh - var(--sue-doc-header-height) - var(--sue-margin-xl) - 24px) !important;
       margin: auto;
       overflow: auto;
-      padding: var(--yc-padding-xxs);
+      padding: var(--sue-padding-xxs);
       -webkit-backdrop-filter: blur(8px);
       backdrop-filter: blur(8px);
     }
@@ -198,7 +198,7 @@ const pageTurning = computed(() => {
       margin-top: 32px;
       padding-top: 24px;
       padding-bottom: 32px;
-      border-top: 1px solid var(--yc-color-split, var(--yc-color-border));
+      border-top: 1px solid var(--sue-color-split, var(--sue-color-border));
 
       &-prev,
       &-next {
@@ -208,9 +208,9 @@ const pageTurning = computed(() => {
         flex: 0 1 auto;
         max-width: calc(50% - 8px);
         padding: 12px 16px;
-        border: 1px solid var(--yc-color-border-secondary, var(--yc-color-border));
-        border-radius: var(--yc-border-radius-lg, 8px);
-        color: var(--yc-color-text-secondary);
+        border: 1px solid var(--sue-color-border-secondary, var(--sue-color-border));
+        border-radius: var(--sue-border-radius-lg, 8px);
+        color: var(--sue-color-text-secondary);
         line-height: 1.4;
         transition:
           border-color 0.2s,
@@ -218,9 +218,9 @@ const pageTurning = computed(() => {
           background-color 0.2s;
 
         &:hover {
-          color: var(--yc-color-primary);
-          border-color: var(--yc-color-primary);
-          background-color: var(--yc-color-primary-bg, transparent);
+          color: var(--sue-color-primary);
+          border-color: var(--sue-color-primary);
+          background-color: var(--sue-color-primary-bg, transparent);
         }
       }
 
@@ -239,12 +239,12 @@ const pageTurning = computed(() => {
 
       &-label {
         font-size: 12px;
-        color: var(--yc-color-text-tertiary);
+        color: var(--sue-color-text-tertiary);
       }
 
       &-title {
         font-weight: 600;
-        color: var(--yc-color-text);
+        color: var(--sue-color-text);
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -254,25 +254,25 @@ const pageTurning = computed(() => {
       &-next:hover &-title,
       &-prev:hover &-label,
       &-next:hover &-label {
-        color: var(--yc-color-primary);
+        color: var(--sue-color-primary);
       }
 
       &-arrow {
         flex: none;
         font-size: 14px;
-        color: var(--yc-color-text-tertiary);
+        color: var(--sue-color-text-tertiary);
         transition:
           transform 0.2s,
           color 0.2s;
       }
 
       &-prev:hover &-arrow {
-        color: var(--yc-color-primary);
+        color: var(--sue-color-primary);
         transform: translateX(-3px);
       }
 
       &-next:hover &-arrow {
-        color: var(--yc-color-primary);
+        color: var(--sue-color-primary);
         transform: translateX(3px);
       }
     }

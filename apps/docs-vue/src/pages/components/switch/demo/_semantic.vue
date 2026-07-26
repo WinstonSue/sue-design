@@ -19,7 +19,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-switch
+      <sue-switch
         checked-children="on"
         un-checked-children="off"
         default-checked

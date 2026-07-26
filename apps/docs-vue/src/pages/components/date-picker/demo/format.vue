@@ -41,19 +41,19 @@ const customValue = shallowRef(dayjs('2015/01/01', dateFormat))
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker v-model:value="basicValue" :format="dateFormat" />
-    <yc-date-picker v-model:value="listValue" :format="dateFormatList" />
-    <yc-date-picker
+  <sue-space vertical :size="12">
+    <sue-date-picker v-model:value="basicValue" :format="dateFormat" />
+    <sue-date-picker v-model:value="listValue" :format="dateFormatList" />
+    <sue-date-picker
       v-model:value="monthValue"
       picker="month"
       :format="monthFormat"
     />
-    <yc-date-picker v-model:value="weekValue" picker="week" :format="customWeekStartEndFormat" />
-    <yc-range-picker
+    <sue-date-picker v-model:value="weekValue" picker="week" :format="customWeekStartEndFormat" />
+    <sue-range-picker
       v-model:value="rangeValue"
       :format="dateFormat"
     />
-    <yc-date-picker v-model:value="customValue" :format="customFormat" />
-  </yc-space>
+    <sue-date-picker v-model:value="customValue" :format="customFormat" />
+  </sue-space>
 </template>

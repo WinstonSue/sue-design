@@ -16,15 +16,15 @@ describe('breadcrumb.Semantic', () => {
       },
     })
 
-    const rootElement = wrapper.find('.yc-breadcrumb')
+    const rootElement = wrapper.find('.sue-breadcrumb')
     expect(rootElement.classes()).toContain('custom-root')
     expect(rootElement.attributes('style')).toContain('margin: 10px')
 
-    const itemElement = wrapper.find('.yc-breadcrumb-item')
+    const itemElement = wrapper.find('.sue-breadcrumb-item')
     expect(itemElement.classes()).toContain('custom-item')
     expect(itemElement.attributes('style')).toContain('padding: 5px')
 
-    const separatorElement = wrapper.find('.yc-breadcrumb-separator')
+    const separatorElement = wrapper.find('.sue-breadcrumb-separator')
     expect(separatorElement.classes()).toContain('custom-separator')
     expect(separatorElement.attributes('style')).toContain('color: red')
   })
@@ -59,18 +59,18 @@ describe('breadcrumb.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const rootElement = wrapper.find('.yc-breadcrumb')
+    const rootElement = wrapper.find('.sue-breadcrumb')
     expect(rootElement.classes()).toContain('arrow-breadcrumb')
 
-    const separatorElement = wrapper.find('.yc-breadcrumb-separator')
+    const separatorElement = wrapper.find('.sue-breadcrumb-separator')
     expect(separatorElement.classes()).toContain('arrow-separator')
 
     await wrapper.setProps({ separator: '/' })
 
-    const updatedRootElement = wrapper.find('.yc-breadcrumb')
+    const updatedRootElement = wrapper.find('.sue-breadcrumb')
     expect(updatedRootElement.classes()).toContain('default-breadcrumb')
 
-    const updatedSeparatorElement = wrapper.find('.yc-breadcrumb-separator')
+    const updatedSeparatorElement = wrapper.find('.sue-breadcrumb-separator')
     expect(updatedSeparatorElement.classes()).toContain('default-separator')
   })
 })

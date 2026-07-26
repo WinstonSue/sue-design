@@ -8,8 +8,8 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50 },
     })
-    expect(wrapper.find('.yc-progress').exists()).toBe(true)
-    expect(wrapper.find('.yc-progress-line').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-line').exists()).toBe(true)
     expect(wrapper.attributes('role')).toBe('progressbar')
     expect(wrapper.attributes('aria-valuenow')).toBe('50')
     expect(wrapper.attributes('aria-valuemin')).toBe('0')
@@ -20,14 +20,14 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 70 },
     })
-    expect(wrapper.find('.yc-progress-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-circle').exists()).toBe(true)
   })
 
   it('renders dashboard progress', () => {
     const wrapper = mount(Progress, {
       props: { type: 'dashboard', percent: 60 },
     })
-    expect(wrapper.find('.yc-progress-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-circle').exists()).toBe(true)
   })
 
   // ========================= Percent =========================
@@ -35,7 +35,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50 },
     })
-    expect(wrapper.find('.yc-progress-indicator').text()).toBe('50%')
+    expect(wrapper.find('.sue-progress-indicator').text()).toBe('50%')
   })
 
   it('clamps percent between 0 and 100', () => {
@@ -43,8 +43,8 @@ describe('progress', () => {
       props: { percent: 120, status: 'normal' },
     })
     // validProgress clamps to 100, but status stays normal (explicitly set)
-    expect(wrapper.find('.yc-progress-indicator').text()).toBe('100%')
-    const track = wrapper.find('.yc-progress-track')
+    expect(wrapper.find('.sue-progress-indicator').text()).toBe('100%')
+    const track = wrapper.find('.sue-progress-track')
     expect(track.attributes('style')).toContain('width: 100%')
   })
 
@@ -52,7 +52,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 0 },
     })
-    expect(wrapper.find('.yc-progress-indicator').text()).toBe('0%')
+    expect(wrapper.find('.sue-progress-indicator').text()).toBe('0%')
   })
 
   // ========================= Status =========================
@@ -60,43 +60,43 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50 },
     })
-    expect(wrapper.find('.yc-progress-status-normal').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-normal').exists()).toBe(true)
   })
 
   it('renders exception status', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, status: 'exception' },
     })
-    expect(wrapper.find('.yc-progress-status-exception').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-exception').exists()).toBe(true)
   })
 
   it('renders active status', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, status: 'active' },
     })
-    expect(wrapper.find('.yc-progress-status-active').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-active').exists()).toBe(true)
   })
 
   it('renders success status', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, status: 'success' },
     })
-    expect(wrapper.find('.yc-progress-status-success').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-success').exists()).toBe(true)
   })
 
   it('auto success when percent >= 100', () => {
     const wrapper = mount(Progress, {
       props: { percent: 100 },
     })
-    expect(wrapper.find('.yc-progress-status-success').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-success').exists()).toBe(true)
   })
 
   it('does not auto success when status is explicitly set', () => {
     const wrapper = mount(Progress, {
       props: { percent: 100, status: 'active' },
     })
-    expect(wrapper.find('.yc-progress-status-active').exists()).toBe(true)
-    expect(wrapper.find('.yc-progress-status-success').exists()).toBe(false)
+    expect(wrapper.find('.sue-progress-status-active').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-status-success').exists()).toBe(false)
   })
 
   // ========================= showInfo =========================
@@ -104,16 +104,16 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50 },
     })
-    expect(wrapper.find('.yc-progress-show-info').exists()).toBe(true)
-    expect(wrapper.find('.yc-progress-indicator').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-show-info').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-indicator').exists()).toBe(true)
   })
 
   it('hides info when showInfo is false', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, showInfo: false },
     })
-    expect(wrapper.find('.yc-progress-show-info').exists()).toBe(false)
-    expect(wrapper.find('.yc-progress-indicator').exists()).toBe(false)
+    expect(wrapper.find('.sue-progress-show-info').exists()).toBe(false)
+    expect(wrapper.find('.sue-progress-indicator').exists()).toBe(false)
   })
 
   // ========================= Format =========================
@@ -124,7 +124,7 @@ describe('progress', () => {
         format: (percent: number) => `${percent} Days`,
       },
     })
-    expect(wrapper.find('.yc-progress-indicator').text()).toBe('50 Days')
+    expect(wrapper.find('.sue-progress-indicator').text()).toBe('50 Days')
   })
 
   it('format receives successPercent', () => {
@@ -136,7 +136,7 @@ describe('progress', () => {
           `${percent}% / ${successPercent}%`,
       },
     })
-    expect(wrapper.find('.yc-progress-indicator').text()).toBe('60% / 30%')
+    expect(wrapper.find('.sue-progress-indicator').text()).toBe('60% / 30%')
   })
 
   // ========================= Success =========================
@@ -144,9 +144,9 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 60, success: { percent: 30 } },
     })
-    const tracks = wrapper.findAll('.yc-progress-track')
+    const tracks = wrapper.findAll('.sue-progress-track')
     expect(tracks.length).toBe(2)
-    const successTrack = wrapper.find('.yc-progress-track-success')
+    const successTrack = wrapper.find('.sue-progress-track-success')
     expect(successTrack.exists()).toBe(true)
   })
 
@@ -155,7 +155,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, strokeColor: '#108ee9' },
     })
-    const track = wrapper.find('.yc-progress-track')
+    const track = wrapper.find('.sue-progress-track')
     expect(track.attributes('style')).toContain('#108ee9')
   })
 
@@ -166,7 +166,7 @@ describe('progress', () => {
         strokeColor: { from: '#108ee9', to: '#87d068' },
       },
     })
-    const track = wrapper.find('.yc-progress-track')
+    const track = wrapper.find('.sue-progress-track')
     expect(track.attributes('style')).toContain('linear-gradient')
   })
 
@@ -175,7 +175,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, railColor: '#e8e8e8' },
     })
-    const rail = wrapper.find('.yc-progress-rail')
+    const rail = wrapper.find('.sue-progress-rail')
     // jsdom converts hex to rgb
     expect(rail.attributes('style')).toContain('background-color')
   })
@@ -185,7 +185,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, size: 'small' },
     })
-    expect(wrapper.find('.yc-progress-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-small').exists()).toBe(true)
   })
 
   it('supports number size for line', () => {
@@ -193,7 +193,7 @@ describe('progress', () => {
       props: { percent: 50, size: 20 },
     })
     // number size sets both width and height to same value
-    const rail = wrapper.find('.yc-progress-rail')
+    const rail = wrapper.find('.sue-progress-rail')
     expect(rail.attributes('style')).toContain('height: 20px')
   })
 
@@ -201,7 +201,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, size: [300, 20] as any },
     })
-    const rail = wrapper.find('.yc-progress-rail')
+    const rail = wrapper.find('.sue-progress-rail')
     expect(rail.attributes('style')).toContain('height: 20px')
   })
 
@@ -210,7 +210,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, strokeLinecap: 'butt' },
     })
-    const rail = wrapper.find('.yc-progress-rail')
+    const rail = wrapper.find('.sue-progress-rail')
     expect(rail.attributes('style')).toContain('border-radius: 0px')
   })
 
@@ -219,8 +219,8 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, steps: 5 },
     })
-    expect(wrapper.find('.yc-progress-steps').exists()).toBe(true)
-    const items = wrapper.findAll('.yc-progress-steps-item')
+    expect(wrapper.find('.sue-progress-steps').exists()).toBe(true)
+    const items = wrapper.findAll('.sue-progress-steps-item')
     expect(items.length).toBe(5)
   })
 
@@ -228,7 +228,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 60, steps: 5 },
     })
-    const activeItems = wrapper.findAll('.yc-progress-steps-item-active')
+    const activeItems = wrapper.findAll('.sue-progress-steps-item-active')
     expect(activeItems.length).toBe(3)
   })
 
@@ -236,7 +236,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, steps: { count: 4, gap: 4 } },
     })
-    const items = wrapper.findAll('.yc-progress-steps-item')
+    const items = wrapper.findAll('.sue-progress-steps-item')
     expect(items.length).toBe(4)
   })
 
@@ -248,8 +248,8 @@ describe('progress', () => {
         percentPosition: { type: 'inner' },
       },
     })
-    expect(wrapper.find('.yc-progress-line-position-inner').exists()).toBe(true)
-    expect(wrapper.find('.yc-progress-indicator-inner').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-line-position-inner').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-indicator-inner').exists()).toBe(true)
   })
 
   it('supports percentPosition align', () => {
@@ -259,7 +259,7 @@ describe('progress', () => {
         percentPosition: { align: 'center' },
       },
     })
-    expect(wrapper.find('.yc-progress-line-align-center').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-line-align-center').exists()).toBe(true)
   })
 
   // ========================= gapDegree & gapPlacement =========================
@@ -267,7 +267,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { type: 'dashboard', percent: 50, gapDegree: 90 },
     })
-    expect(wrapper.find('.yc-progress-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-circle').exists()).toBe(true)
   })
 
   // ========================= ARIA =========================
@@ -295,14 +295,14 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 50, size: 14 },
     })
-    expect(wrapper.find('.yc-progress-inline-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-inline-circle').exists()).toBe(true)
   })
 
   it('renders circle with small preset size', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 50, size: 'small' },
     })
-    expect(wrapper.find('.yc-progress-small').exists()).toBe(true)
+    expect(wrapper.find('.sue-progress-small').exists()).toBe(true)
   })
 
   // ========================= Icon for status =========================
@@ -311,7 +311,7 @@ describe('progress', () => {
       props: { percent: 50, status: 'success' },
     })
     // CheckCircleFilled icon should be rendered in indicator
-    const indicator = wrapper.find('.yc-progress-indicator')
+    const indicator = wrapper.find('.sue-progress-indicator')
     expect(indicator.find('.anticon').exists()).toBe(true)
   })
 
@@ -319,7 +319,7 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, status: 'exception' },
     })
-    const indicator = wrapper.find('.yc-progress-indicator')
+    const indicator = wrapper.find('.sue-progress-indicator')
     expect(indicator.find('.anticon').exists()).toBe(true)
   })
 

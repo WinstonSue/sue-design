@@ -7,7 +7,7 @@ Specify the image address via `image`. To ensure that the image is high definiti
 </docs>
 
 <template>
-  <yc-watermark :height="30" :width="130" image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original">
+  <sue-watermark :height="30" :width="130" image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original">
     <div class="h-500px" />
-  </yc-watermark>
+  </sue-watermark>
 </template>

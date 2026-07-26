@@ -15,11 +15,11 @@ const openResponsive = ref(false)
 </script>
 
 <template>
-  <yc-flex vertical gap="middle" align="flex-start">
-    <yc-button type="primary" @click="open = true">
+  <sue-flex vertical gap="middle" align="flex-start">
+    <sue-button type="primary" @click="open = true">
       Open Modal of 1000px width
-    </yc-button>
-    <yc-modal
+    </sue-button>
+    <sue-modal
       v-model:open="open"
       title="Modal 1000px width"
       centered
@@ -29,12 +29,12 @@ const openResponsive = ref(false)
       <p>some contents...</p>
       <p>some contents...</p>
       <p>some contents...</p>
-    </yc-modal>
+    </sue-modal>
 
-    <yc-button type="primary" @click="openResponsive = true">
+    <sue-button type="primary" @click="openResponsive = true">
       Open Modal of responsive width
-    </yc-button>
-    <yc-modal
+    </sue-button>
+    <sue-modal
       v-model:open="openResponsive"
       title="Modal responsive width"
       centered
@@ -51,7 +51,7 @@ const openResponsive = ref(false)
       <p>some contents...</p>
       <p>some contents...</p>
       <p>some contents...</p>
-    </yc-modal>
-  </yc-flex>
+    </sue-modal>
+  </sue-flex>
 </template>
 ```

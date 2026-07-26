@@ -26,41 +26,41 @@ function removeItem(index: number) {
 </script>
 
 <template>
-  <yc-form name="dynamic_form_nest_item_no_style" :model="model" style="max-width: 600px">
-    <yc-form-item label="Names">
-      <yc-space direction="vertical" style="width: 100%">
-        <yc-space
+  <sue-form name="dynamic_form_nest_item_no_style" :model="model" style="max-width: 600px">
+    <sue-form-item label="Names">
+      <sue-space direction="vertical" style="width: 100%">
+        <sue-space
           v-for="(item, index) in model.items"
           :key="`item-${index}`"
           align="baseline"
           style="display: flex"
         >
-          <yc-form-item
+          <sue-form-item
             no-style
             :name="['items', index, 'first']"
             :rules="[{ required: true, message: 'Missing first name' }]"
           >
-            <yc-input v-model:value="item.first" placeholder="First Name" />
-          </yc-form-item>
-          <yc-form-item
+            <sue-input v-model:value="item.first" placeholder="First Name" />
+          </sue-form-item>
+          <sue-form-item
             no-style
             :name="['items', index, 'last']"
             :rules="[{ required: true, message: 'Missing last name' }]"
           >
-            <yc-input v-model:value="item.last" placeholder="Last Name" />
-          </yc-form-item>
+            <sue-input v-model:value="item.last" placeholder="Last Name" />
+          </sue-form-item>
           <MinusCircleOutlined @click="removeItem(index)" />
-        </yc-space>
-      </yc-space>
-    </yc-form-item>
+        </sue-space>
+      </sue-space>
+    </sue-form-item>
 
-    <yc-form-item :label="null">
-      <yc-button type="dashed" block @click="addItem">
+    <sue-form-item :label="null">
+      <sue-button type="dashed" block @click="addItem">
         <template #icon>
           <PlusOutlined />
         </template>
         Add field
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

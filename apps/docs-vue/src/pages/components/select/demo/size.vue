@@ -27,28 +27,28 @@ function handleChange(val: string | string[]) {
 </script>
 
 <template>
-  <yc-radio-group v-model:value="size">
-    <yc-radio-button value="large">
+  <sue-radio-group v-model:value="size">
+    <sue-radio-button value="large">
       Large
-    </yc-radio-button>
-    <yc-radio-button value="medium">
+    </sue-radio-button>
+    <sue-radio-button value="medium">
       Medium
-    </yc-radio-button>
-    <yc-radio-button value="small">
+    </sue-radio-button>
+    <sue-radio-button value="small">
       Small
-    </yc-radio-button>
-  </yc-radio-group>
+    </sue-radio-button>
+  </sue-radio-group>
   <br>
   <br>
-  <yc-space vertical style="width: 100%">
-    <yc-select
+  <sue-space vertical style="width: 100%">
+    <sue-select
       v-model:value="value1"
       :size="size"
       style="width: 200px"
       :options="options"
       @change="handleChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="value2"
       mode="multiple"
       :size="size"
@@ -57,7 +57,7 @@ function handleChange(val: string | string[]) {
       :options="options"
       @change="handleChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="value3"
       mode="tags"
       :size="size"
@@ -66,5 +66,5 @@ function handleChange(val: string | string[]) {
       :options="options"
       @change="handleChange"
     />
-  </yc-space>
+  </sue-space>
 </template>

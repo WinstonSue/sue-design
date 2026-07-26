@@ -10,5 +10,5 @@ Show stepped options by `hourStep` `minuteStep` `secondStep`.
 </script>
 
 <template>
-  <yc-time-picker :minute-step="15" :second-step="10" :hour-step="1" />
+  <sue-time-picker :minute-step="15" :second-step="10" :hour-step="1" />
 </template>

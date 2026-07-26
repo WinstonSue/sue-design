@@ -54,7 +54,7 @@ async function checkMention(_rule: any, value: string) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     :model="model"
     :label-col="{ span: 6 }"
@@ -62,26 +62,26 @@ async function checkMention(_rule: any, value: string) {
     @finish="handleFinish"
     @finish-failed="handleFinishFailed"
   >
-    <yc-form-item name="coders" label="Top coders" :rules="[{ validator: checkMention }]">
-      <yc-mentions v-model:value="model.coders" :rows="1" :options="options" />
-    </yc-form-item>
-    <yc-form-item name="bio" label="Bio" :rules="[{ required: true, message: 'Please enter your bio!' }]">
-      <yc-mentions
+    <sue-form-item name="coders" label="Top coders" :rules="[{ validator: checkMention }]">
+      <sue-mentions v-model:value="model.coders" :rows="1" :options="options" />
+    </sue-form-item>
+    <sue-form-item name="bio" label="Bio" :rules="[{ required: true, message: 'Please enter your bio!' }]">
+      <sue-mentions
         v-model:value="model.bio"
         :rows="3"
         placeholder="You can use @ to ref user here"
         :options="options"
       />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-space wrap>
-        <yc-button type="primary" html-type="submit">
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-space wrap>
+        <sue-button type="primary" html-type="submit">
           Submit
-        </yc-button>
-        <yc-button html-type="button" @click="handleReset">
+        </sue-button>
+        <sue-button html-type="button" @click="handleReset">
           Reset
-        </yc-button>
-      </yc-space>
-    </yc-form-item>
-  </yc-form>
+        </sue-button>
+      </sue-space>
+    </sue-form-item>
+  </sue-form>
 </template>

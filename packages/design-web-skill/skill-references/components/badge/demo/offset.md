@@ -11,8 +11,8 @@ Set offset of the badge dot, the format is `[left, top]`, which represents the o
 </script>
 
 <template>
-  <yc-badge :count="5" :offset="[10, 10]">
-    <yc-avatar shape="square" size="large" />
-  </yc-badge>
+  <sue-badge :count="5" :offset="[10, 10]">
+    <sue-avatar shape="square" size="large" />
+  </sue-badge>
 </template>
 ```

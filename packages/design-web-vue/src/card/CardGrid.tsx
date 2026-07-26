@@ -29,7 +29,7 @@ const CardGrid = defineComponent<CardGridProps>(
     }
   },
   {
-    name: 'YcCardGrid',
+    name: 'SueCardGrid',
     inheritAttrs: false,
   },
 )

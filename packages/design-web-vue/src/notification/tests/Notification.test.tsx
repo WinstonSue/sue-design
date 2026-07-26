@@ -44,12 +44,12 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('Success Title')
       expect(notice?.textContent).toContain('Success description')
 
-      const iconEl = document.querySelector('.yc-notification-notice-icon-success')
+      const iconEl = document.querySelector('.sue-notification-notice-icon-success')
       expect(iconEl).toBeTruthy()
 
       wrapper.unmount()
@@ -66,11 +66,11 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('Info Title')
 
-      const iconEl = document.querySelector('.yc-notification-notice-icon-info')
+      const iconEl = document.querySelector('.sue-notification-notice-icon-info')
       expect(iconEl).toBeTruthy()
 
       wrapper.unmount()
@@ -87,11 +87,11 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('Warning Title')
 
-      const iconEl = document.querySelector('.yc-notification-notice-icon-warning')
+      const iconEl = document.querySelector('.sue-notification-notice-icon-warning')
       expect(iconEl).toBeTruthy()
 
       wrapper.unmount()
@@ -108,11 +108,11 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('Error Title')
 
-      const iconEl = document.querySelector('.yc-notification-notice-icon-error')
+      const iconEl = document.querySelector('.sue-notification-notice-icon-error')
       expect(iconEl).toBeTruthy()
 
       wrapper.unmount()
@@ -130,7 +130,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice-success')
+      const notice = document.querySelector('.sue-notification-notice-success')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('Open Title')
 
@@ -148,12 +148,12 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
       expect(notice?.textContent).toContain('No Type')
 
       // Should not have with-icon class
-      const withIcon = document.querySelector('.yc-notification-notice-with-icon')
+      const withIcon = document.querySelector('.sue-notification-notice-with-icon')
       expect(withIcon).toBeFalsy()
 
       wrapper.unmount()
@@ -173,11 +173,11 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title).toBeTruthy()
       expect(title?.textContent).toBe('My Title')
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc).toBeTruthy()
       expect(desc?.textContent).toBe('My Description')
 
@@ -194,11 +194,11 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title).toBeTruthy()
       expect(title?.textContent).toBe('Title Only')
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc).toBeFalsy()
 
       wrapper.unmount()
@@ -233,7 +233,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const actionsArea = document.querySelector('.yc-notification-notice-actions')
+      const actionsArea = document.querySelector('.sue-notification-notice-actions')
       expect(actionsArea).toBeTruthy()
 
       const btn = document.querySelector('.action-btn')
@@ -254,7 +254,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const actionsArea = document.querySelector('.yc-notification-notice-actions')
+      const actionsArea = document.querySelector('.sue-notification-notice-actions')
       expect(actionsArea).toBeFalsy()
 
       wrapper.unmount()
@@ -279,7 +279,7 @@ describe('notification', () => {
       expect(icon?.textContent).toBe('!')
 
       // Should have with-icon class
-      const withIcon = document.querySelector('.yc-notification-notice-with-icon')
+      const withIcon = document.querySelector('.sue-notification-notice-with-icon')
       expect(withIcon).toBeTruthy()
 
       wrapper.unmount()
@@ -301,7 +301,7 @@ describe('notification', () => {
       await waitForNotification()
 
       types.forEach((type) => {
-        const iconEl = document.querySelector(`.yc-notification-notice-icon-${type}`)
+        const iconEl = document.querySelector(`.sue-notification-notice-icon-${type}`)
         expect(iconEl).toBeTruthy()
       })
 
@@ -322,7 +322,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      let notices = document.querySelectorAll('.yc-notification-notice')
+      let notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(1)
       expect(notices[0]!.textContent).toContain('First')
 
@@ -333,7 +333,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      notices = document.querySelectorAll('.yc-notification-notice')
+      notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(1)
       expect(notices[0]!.textContent).toContain('Updated')
 
@@ -354,13 +354,13 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      let notice = document.querySelector('.yc-notification-notice')
+      let notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       getApi().destroy('destroy-key')
       await waitForNotification()
 
-      notice = document.querySelector('.yc-notification-notice')
+      notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeNull()
 
       wrapper.unmount()
@@ -374,13 +374,13 @@ describe('notification', () => {
       getApi().open({ title: 'Msg 2', key: 'k2', duration: 0 })
       await waitForNotification()
 
-      let notices = document.querySelectorAll('.yc-notification-notice')
+      let notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(2)
 
       getApi().destroy()
       await waitForNotification()
 
-      notices = document.querySelectorAll('.yc-notification-notice')
+      notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(0)
 
       wrapper.unmount()
@@ -398,7 +398,7 @@ describe('notification', () => {
       getApi().error({ title: 'C', key: 'c', duration: 0 })
       await waitForNotification()
 
-      const notices = document.querySelectorAll('.yc-notification-notice')
+      const notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(3)
 
       wrapper.unmount()
@@ -453,7 +453,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const closeBtn = document.querySelector('.yc-notification-notice-close')
+      const closeBtn = document.querySelector('.sue-notification-notice-close')
       expect(closeBtn).toBeTruthy()
 
       wrapper.unmount()
@@ -470,7 +470,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const closeBtn = document.querySelector('.yc-notification-notice-close')
+      const closeBtn = document.querySelector('.sue-notification-notice-close')
       expect(closeBtn).toBeFalsy()
 
       wrapper.unmount()
@@ -505,7 +505,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const closeBtn = document.querySelector('.yc-notification-notice-close')
+      const closeBtn = document.querySelector('.sue-notification-notice-close')
       expect(closeBtn).toBeFalsy()
 
       wrapper.unmount()
@@ -523,7 +523,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const closeBtn = document.querySelector('.yc-notification-notice-close') as HTMLElement
+      const closeBtn = document.querySelector('.sue-notification-notice-close') as HTMLElement
       expect(closeBtn).toBeTruthy()
       closeBtn?.click()
       await waitForNotification()
@@ -546,9 +546,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-topRight')).toBe(true)
+      expect(container?.classList.contains('sue-notification-topRight')).toBe(true)
 
       wrapper.unmount()
     })
@@ -563,9 +563,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-topLeft')).toBe(true)
+      expect(container?.classList.contains('sue-notification-topLeft')).toBe(true)
 
       wrapper.unmount()
     })
@@ -580,9 +580,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-bottom')).toBe(true)
+      expect(container?.classList.contains('sue-notification-bottom')).toBe(true)
 
       wrapper.unmount()
     })
@@ -597,9 +597,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-bottomLeft')).toBe(true)
+      expect(container?.classList.contains('sue-notification-bottomLeft')).toBe(true)
 
       wrapper.unmount()
     })
@@ -614,9 +614,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-bottomRight')).toBe(true)
+      expect(container?.classList.contains('sue-notification-bottomRight')).toBe(true)
 
       wrapper.unmount()
     })
@@ -631,9 +631,9 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification')
+      const container = document.querySelector('.sue-notification')
       expect(container).toBeTruthy()
-      expect(container?.classList.contains('yc-notification-top')).toBe(true)
+      expect(container?.classList.contains('sue-notification-top')).toBe(true)
 
       wrapper.unmount()
     })
@@ -649,7 +649,7 @@ describe('notification', () => {
       getApi().open({ title: 'Stack 2', key: 's2', duration: 0 })
       await waitForNotification()
 
-      const stackContainer = document.querySelector('.yc-notification-stack')
+      const stackContainer = document.querySelector('.sue-notification-stack')
       expect(stackContainer).toBeTruthy()
 
       wrapper.unmount()
@@ -664,7 +664,7 @@ describe('notification', () => {
       await waitForNotification()
 
       // Verify notifications are rendered without stacking transform
-      const notices = document.querySelectorAll('.yc-notification-notice')
+      const notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(2)
 
       wrapper.unmount()
@@ -678,7 +678,7 @@ describe('notification', () => {
       await waitForNotification()
 
       // Should still render (the threshold only affects when stacking kicks in)
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       wrapper.unmount()
@@ -696,7 +696,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       wrapper.unmount()
@@ -711,7 +711,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       wrapper.unmount()
@@ -726,7 +726,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       wrapper.unmount()
@@ -745,7 +745,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const rtlContainer = document.querySelector('.yc-notification-rtl')
+      const rtlContainer = document.querySelector('.sue-notification-rtl')
       expect(rtlContainer).toBeTruthy()
 
       wrapper.unmount()
@@ -766,7 +766,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice') as HTMLElement
+      const notice = document.querySelector('.sue-notification-notice') as HTMLElement
       expect(notice).toBeTruthy()
       notice?.click()
 
@@ -806,7 +806,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice') as HTMLElement
+      const notice = document.querySelector('.sue-notification-notice') as HTMLElement
       expect(notice).toBeTruthy()
       expect(notice?.style.color).toBe('red')
 
@@ -826,13 +826,13 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const panel = document.querySelector('.yc-notification-notice-pure-panel')
+      const panel = document.querySelector('.sue-notification-notice-pure-panel')
       expect(panel).toBeTruthy()
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title?.textContent).toBe('Pure Title')
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc?.textContent).toBe('Pure Description')
 
       wrapper.unmount()
@@ -850,7 +850,7 @@ describe('notification', () => {
       const icon = document.querySelector('.panel-icon')
       expect(icon).toBeTruthy()
 
-      const withIcon = document.querySelector('.yc-notification-notice-with-icon')
+      const withIcon = document.querySelector('.sue-notification-notice-with-icon')
       expect(withIcon).toBeTruthy()
 
       wrapper.unmount()
@@ -864,7 +864,7 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const withIcon = document.querySelector('.yc-notification-notice-with-icon')
+      const withIcon = document.querySelector('.sue-notification-notice-with-icon')
       expect(withIcon).toBeFalsy()
 
       wrapper.unmount()
@@ -878,10 +878,10 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const title = document.querySelector('.yc-notification-notice-title')
+      const title = document.querySelector('.sue-notification-notice-title')
       expect(title).toBeFalsy()
 
-      const desc = document.querySelector('.yc-notification-notice-description')
+      const desc = document.querySelector('.sue-notification-notice-description')
       expect(desc?.textContent).toBe('Description Only')
 
       wrapper.unmount()
@@ -898,7 +898,7 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const actionsArea = document.querySelector('.yc-notification-notice-actions')
+      const actionsArea = document.querySelector('.sue-notification-notice-actions')
       expect(actionsArea).toBeTruthy()
 
       const btn = document.querySelector('.slot-action-btn')
@@ -931,7 +931,7 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const closeBtn = document.querySelector('.yc-notification-notice-close')
+      const closeBtn = document.querySelector('.sue-notification-notice-close')
       expect(closeBtn).toBeFalsy()
 
       wrapper.unmount()
@@ -947,7 +947,7 @@ describe('notification', () => {
         attachTo: document.body,
       })
 
-      const panel = document.querySelector('.yc-notification-notice-pure-panel')
+      const panel = document.querySelector('.sue-notification-notice-pure-panel')
       expect(panel?.innerHTML).toMatchSnapshot()
 
       wrapper.unmount()
@@ -972,8 +972,8 @@ describe('notification', () => {
 
     describe('getMotion', () => {
       it('returns fade motion config', () => {
-        const motion = getMotion('yc-notification')
-        expect(motion.name).toBe('yc-notification-fade')
+        const motion = getMotion('sue-notification')
+        expect(motion.name).toBe('sue-notification-fade')
       })
     })
 
@@ -1000,20 +1000,20 @@ describe('notification', () => {
 
     describe('getCloseIcon (PurePanel)', () => {
       it('returns null when closeIcon is null', () => {
-        expect(getCloseIcon('yc-notification', null)).toBeNull()
+        expect(getCloseIcon('sue-notification', null)).toBeNull()
       })
 
       it('returns null when closeIcon is false', () => {
-        expect(getCloseIcon('yc-notification', false as any)).toBeNull()
+        expect(getCloseIcon('sue-notification', false as any)).toBeNull()
       })
 
       it('returns custom closeIcon when provided', () => {
         const icon = <span>Custom</span>
-        expect(getCloseIcon('yc-notification', icon)).toBe(icon)
+        expect(getCloseIcon('sue-notification', icon)).toBe(icon)
       })
 
       it('returns default CloseOutlined when closeIcon is undefined', () => {
-        const result = getCloseIcon('yc-notification')
+        const result = getCloseIcon('sue-notification')
         expect(result).toBeTruthy()
       })
     })
@@ -1105,7 +1105,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const rtlContainer = document.querySelector('.yc-notification-rtl')
+      const rtlContainer = document.querySelector('.sue-notification-rtl')
       expect(rtlContainer).toBeTruthy()
 
       wrapper.unmount()
@@ -1124,7 +1124,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const container = document.querySelector('.yc-notification') as HTMLElement
+      const container = document.querySelector('.sue-notification') as HTMLElement
       expect(container).toBeTruthy()
       expect(container?.style.getPropertyValue('--notification-top')).toBe('50px')
       expect(container?.style.getPropertyValue('--notification-bottom')).toBe('100px')
@@ -1141,7 +1141,7 @@ describe('notification', () => {
       getApi().open({ title: 'C', key: 'c', duration: 0 })
       await waitForNotification()
 
-      const notices = document.querySelectorAll('.yc-notification-notice')
+      const notices = document.querySelectorAll('.sue-notification-notice')
       expect(notices).toHaveLength(2)
 
       wrapper.unmount()
@@ -1156,7 +1156,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const progress = document.querySelector('.yc-notification-notice-progress')
+      const progress = document.querySelector('.sue-notification-notice-progress')
       expect(progress).toBeTruthy()
 
       wrapper.unmount()
@@ -1171,7 +1171,7 @@ describe('notification', () => {
       })
       await waitForNotification()
 
-      const notice = document.querySelector('.yc-notification-notice')
+      const notice = document.querySelector('.sue-notification-notice')
       expect(notice).toBeTruthy()
 
       wrapper.unmount()

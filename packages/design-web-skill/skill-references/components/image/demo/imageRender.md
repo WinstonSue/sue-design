@@ -19,7 +19,7 @@ const imageRender = h('video', {
 </script>
 
 <template>
-  <yc-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
+  <sue-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
     <template #imageRender>
       <video
         muted
@@ -28,9 +28,9 @@ const imageRender = h('video', {
         src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
       />
     </template>
-  </yc-image>
+  </sue-image>
   <br>
-  <yc-image
+  <sue-image
     :width="200"
     alt="preview image"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"

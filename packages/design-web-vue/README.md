@@ -33,16 +33,16 @@ extended 组件清单（低频）：`Affix`, `Anchor`, `App`, `AutoComplete`, `A
 ```ts
 import '@sue/design-spec/reset.css'
 // zeroRuntime 时额外引入：
-import '@sue/design-web-vue/dist/yc.css'
+import '@sue/design-web-vue/dist/sue.css'
 ```
 
 - `reset` / seed token SSOT：`@sue/design-spec`
-- 全量组件 CSS：`pnpm run build:style` → `dist/yc.css`（不再提供 `antd.css` / `dist/reset.css`）
+- 全量组件 CSS：`pnpm run build:style` → `dist/sue.css`（不再提供 `antd.css` / `dist/reset.css`）
 - 详见仓库根目录 [docs/style-architecture.md](../../docs/style-architecture.md)
 
 ### Breaking（相对旧接入）
 
-- `@sue/design-web-vue/dist/antd.css` → `@sue/design-web-vue/dist/yc.css`
+- `@sue/design-web-vue/dist/antd.css` → `@sue/design-web-vue/dist/sue.css`
 - `@sue/design-web-vue/dist/reset.css` → `@sue/design-spec/reset.css`
 
 ## 常用命令

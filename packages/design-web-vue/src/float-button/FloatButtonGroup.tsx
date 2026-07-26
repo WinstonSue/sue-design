@@ -395,7 +395,7 @@ const InternalFloatButtonGroup = defineComponent<
     }
   },
   {
-    name: 'YcFloatButtonGroup',
+    name: 'SueFloatButtonGroup',
     inheritAttrs: false,
   },
 )

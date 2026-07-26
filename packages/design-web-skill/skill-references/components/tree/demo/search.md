@@ -126,13 +126,13 @@ const treeData = computed(() => {
 
 <template>
   <div>
-    <yc-input-search
+    <sue-input-search
       v-model:value="searchValue"
       class="mb-8px"
       placeholder="Search"
     />
     {{ expandedKeys }}
-    <yc-tree
+    <sue-tree
       v-model:expanded-keys="expandedKeys"
       :auto-expand-parent="autoExpandParent"
       :tree-data="treeData"

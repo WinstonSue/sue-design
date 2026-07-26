@@ -85,7 +85,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 Form.Item default bind value to `value` property, but Switch value property is `checked`. You can use `v-model:checked` to change bind property.
 
 ```vue
-<yc-form-item name="fieldA">
-  <yc-switch v-model:checked="form.fieldA" />
-</yc-form-item>
+<sue-form-item name="fieldA">
+  <sue-switch v-model:checked="form.fieldA" />
+</sue-form-item>
 ```

@@ -30,21 +30,21 @@ function handleChangeComplete(value: any) {
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-color-picker
+  <sue-space vertical>
+    <sue-color-picker
       v-model:value="color"
       allow-clear
       show-text
       :mode="['single', 'gradient']"
       @change-complete="handleChangeComplete"
     />
-    <yc-color-picker
+    <sue-color-picker
       v-model:value="gradientOnly"
       allow-clear
       show-text
       mode="gradient"
       @change-complete="handleChangeComplete"
     />
-  </yc-space>
+  </sue-space>
 </template>
 ```

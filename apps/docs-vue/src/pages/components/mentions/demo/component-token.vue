@@ -25,7 +25,7 @@ const options: MentionsProps['options'] = [
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Mentions: {
@@ -36,6 +36,6 @@ const options: MentionsProps['options'] = [
       },
     }"
   >
-    <yc-mentions v-model:value="value" style="width: 100%" :options="options" />
-  </yc-config-provider>
+    <sue-mentions v-model:value="value" style="width: 100%" :options="options" />
+  </sue-config-provider>
 </template>

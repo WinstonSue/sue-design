@@ -14,14 +14,14 @@ const val1 = ref(3)
 </script>
 
 <template>
-  <yc-flex gap="middle" vertical>
-    <yc-flex gap="middle">
-      <yc-rate v-model:value="val" />
+  <sue-flex gap="middle" vertical>
+    <sue-flex gap="middle">
+      <sue-rate v-model:value="val" />
       <span>allowClear: true</span>
-    </yc-flex>
-    <yc-flex gap="middle">
-      <yc-rate v-model:value="val1" :allow-clear="false" />
+    </sue-flex>
+    <sue-flex gap="middle">
+      <sue-rate v-model:value="val1" :allow-clear="false" />
       <span>allowClear: false</span>
-    </yc-flex>
-  </yc-flex>
+    </sue-flex>
+  </sue-flex>
 </template>

@@ -34,9 +34,9 @@ const selectedKeys = ref(['0-0-0'])
 </script>
 
 <template>
-  <yc-tree v-model:selected-keys="selectedKeys" show-icon default-expand-all :tree-data="treeData">
+  <sue-tree v-model:selected-keys="selectedKeys" show-icon default-expand-all :tree-data="treeData">
     <template #switcherIcon>
       <DownOutlined />
     </template>
-  </yc-tree>
+  </sue-tree>
 </template>

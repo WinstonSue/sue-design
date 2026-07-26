@@ -53,16 +53,16 @@ function disabledRangeTime(_: any, type: 'start' | 'end') {
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker
+  <sue-space vertical :size="12">
+    <sue-date-picker
       format="YYYY-MM-DD HH:mm:ss"
       :disabled-date="disabledDate"
       :disabled-time="disabledDateTime"
       :show-time="{ defaultOpenValue: dayjs('00:00:00', 'HH:mm:ss') }"
     />
-    <yc-date-picker picker="month" :disabled-date="disabledDateForMonth" />
-    <yc-range-picker :disabled-date="disabledDate" />
-    <yc-range-picker
+    <sue-date-picker picker="month" :disabled-date="disabledDateForMonth" />
+    <sue-range-picker :disabled-date="disabledDate" />
+    <sue-range-picker
       :disabled-date="disabledDate"
       :disabled-time="disabledRangeTime"
       :show-time="{
@@ -74,5 +74,5 @@ function disabledRangeTime(_: any, type: 'start' | 'end') {
       }"
       format="YYYY-MM-DD HH:mm:ss"
     />
-  </yc-space>
+  </sue-space>
 </template>

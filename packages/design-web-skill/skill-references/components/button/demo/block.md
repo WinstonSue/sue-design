@@ -8,25 +8,25 @@ The `block` property will make a button fit to its parent width.
 
 ```vue
 <template>
-  <yc-flex vertical gap="small" style="width: 100%">
-    <yc-button type="primary" block>
+  <sue-flex vertical gap="small" style="width: 100%">
+    <sue-button type="primary" block>
       Primary
-    </yc-button>
-    <yc-button block>
+    </sue-button>
+    <sue-button block>
       Default
-    </yc-button>
-    <yc-button type="dashed" block>
+    </sue-button>
+    <sue-button type="dashed" block>
       Dashed
-    </yc-button>
-    <yc-button disabled block>
+    </sue-button>
+    <sue-button disabled block>
       disabled
-    </yc-button>
-    <yc-button type="text" block>
+    </sue-button>
+    <sue-button type="text" block>
       text
-    </yc-button>
-    <yc-button type="link" block>
+    </sue-button>
+    <sue-button type="link" block>
       Link
-    </yc-button>
-  </yc-flex>
+    </sue-button>
+  </sue-flex>
 </template>
 ```

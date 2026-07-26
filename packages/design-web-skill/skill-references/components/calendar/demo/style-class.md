@@ -34,10 +34,10 @@ const stylesFunction: CalendarProps<Dayjs>['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-calendar :fullscreen="false" :classes="classes" :styles="stylesObject" />
-    <yc-calendar :classes="classes" :styles="stylesFunction" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-calendar :fullscreen="false" :classes="classes" :styles="stylesObject" />
+    <sue-calendar :classes="classes" :styles="stylesFunction" />
+  </sue-flex>
 </template>
 
 <style scoped>

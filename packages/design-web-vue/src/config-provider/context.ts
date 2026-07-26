@@ -68,8 +68,8 @@ import type { RenderEmptyHandler } from './defaultRenderEmpty'
 import type { ConfigProviderProps } from './index.tsx'
 import { computed, inject, provide, ref } from 'vue'
 
-export const defaultPrefixCls = 'yc'
-export const defaultIconPrefixCls = 'ycicon'
+export const defaultPrefixCls = 'sue'
+export const defaultIconPrefixCls = 'sueicon'
 const EMPTY_OBJECT = {}
 
 type GetClassNamesOrEmptyObject<Config extends { classes?: any }> = Config extends {
@@ -162,7 +162,7 @@ export interface ThemeConfig {
     /**
      * @descCN css 变量的前缀
      * @descEN Prefix for css variable.
-     * @default yc
+     * @default sue
      */
     prefix?: string
     /**
@@ -180,7 +180,7 @@ export interface ThemeConfig {
    * ```tsx
    * import { ConfigProvider } from '@sue/design-web-vue';
    * import '@sue/design-spec/reset.css';
-   * import '@sue/design-web-vue/dist/yc.css';
+   * import '@sue/design-web-vue/dist/sue.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

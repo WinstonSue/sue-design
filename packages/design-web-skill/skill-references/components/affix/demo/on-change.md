@@ -8,10 +8,10 @@ Callback with affixed state.
 
 ```vue
 <template>
-  <yc-affix :offset-top="120" @change="(affixed) => console.log(affixed)">
-    <yc-button>
+  <sue-affix :offset-top="120" @change="(affixed) => console.log(affixed)">
+    <sue-button>
       120px to affix top
-    </yc-button>
-  </yc-affix>
+    </sue-button>
+  </sue-affix>
 </template>
 ```

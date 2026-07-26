@@ -8,7 +8,7 @@ const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
 </script>
 
 <template>
-  <yc-card style="width: 300px">
+  <sue-card style="width: 300px">
     <template #cover>
       <img alt="example" :src="cover">
     </template>
@@ -16,6 +16,6 @@ const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
       <span key="setting">setting</span>
       <span key="edit">edit</span>
     </template>
-  </yc-card>
+  </sue-card>
 </template>
 ```

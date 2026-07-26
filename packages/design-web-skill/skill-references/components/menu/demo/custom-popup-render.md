@@ -114,13 +114,13 @@ const themeConfig = {
 </script>
 
 <template>
-  <yc-config-provider :theme="themeConfig">
-    <yc-menu mode="horizontal" :items="menuItems" :popup-render="popupRender" />
-  </yc-config-provider>
+  <sue-config-provider :theme="themeConfig">
+    <sue-menu mode="horizontal" :items="menuItems" :popup-render="popupRender" />
+  </sue-config-provider>
 </template>
 
 <style scoped>
-.menu-popup :deep(.yc-menu) {
+.menu-popup :deep(.sue-menu) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 16px;
@@ -130,7 +130,7 @@ const themeConfig = {
   padding: 0;
 }
 
-.menu-popup :deep(.yc-menu-item) {
+.menu-popup :deep(.sue-menu-item) {
   height: auto;
   line-height: 1.4;
 }
@@ -143,7 +143,7 @@ const themeConfig = {
   background: rgba(0, 0, 0, 0.02);
 }
 
-.menu-popup :deep(.yc-menu-title-content) {
+.menu-popup :deep(.sue-menu-title-content) {
   display: block;
 }
 

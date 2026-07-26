@@ -19,7 +19,7 @@ describe('alert', () => {
         type: 'success',
       },
     })
-    expect(wrapper.find('.yc-alert-title').text()).toBe('Title Text')
+    expect(wrapper.find('.sue-alert-title').text()).toBe('Title Text')
   })
 
   it('should render description correctly', () => {
@@ -30,7 +30,7 @@ describe('alert', () => {
         type: 'success',
       },
     })
-    expect(wrapper.find('.yc-alert-description').text()).toBe('Success Description')
+    expect(wrapper.find('.sue-alert-description').text()).toBe('Success Description')
   })
 
   it('should render type correctly', () => {
@@ -42,7 +42,7 @@ describe('alert', () => {
           type,
         },
       })
-      expect(wrapper.find(`.yc-alert-${type}`).exists()).toBe(true)
+      expect(wrapper.find(`.sue-alert-${type}`).exists()).toBe(true)
     })
   })
 
@@ -54,7 +54,7 @@ describe('alert', () => {
         showIcon: true,
       },
     })
-    expect(wrapper.find('.yc-alert-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-alert-icon').exists()).toBe(true)
   })
 
   it('should allow custom icon', () => {
@@ -78,9 +78,9 @@ describe('alert', () => {
       },
     })
 
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(true)
 
-    await wrapper.find('.yc-alert-close-icon').trigger('click')
+    await wrapper.find('.sue-alert-close-icon').trigger('click')
     expect(onClose).toHaveBeenCalled()
   })
 
@@ -101,8 +101,8 @@ describe('alert', () => {
         banner: true,
       },
     })
-    expect(wrapper.find('.yc-alert-banner').exists()).toBe(true)
-    expect(wrapper.find('.yc-alert-icon').exists()).toBe(true) // Banner defaults to showIcon: true
+    expect(wrapper.find('.sue-alert-banner').exists()).toBe(true)
+    expect(wrapper.find('.sue-alert-icon').exists()).toBe(true) // Banner defaults to showIcon: true
   })
 
   it('should support action slot', () => {
@@ -114,7 +114,7 @@ describe('alert', () => {
         action: () => h('button', 'Action'),
       },
     })
-    expect(wrapper.find('.yc-alert-actions').text()).toBe('Action')
+    expect(wrapper.find('.sue-alert-actions').text()).toBe('Action')
   })
 
   it('should support title slot', () => {
@@ -124,8 +124,8 @@ describe('alert', () => {
         description: () => 'Description Slot',
       },
     })
-    expect(wrapper.find('.yc-alert-title').text()).toBe('Title Slot')
-    expect(wrapper.find('.yc-alert-description').text()).toBe('Description Slot')
+    expect(wrapper.find('.sue-alert-title').text()).toBe('Title Slot')
+    expect(wrapper.find('.sue-alert-description').text()).toBe('Description Slot')
   })
 
   it('should show close button and could be closed', async () => {
@@ -138,7 +138,7 @@ describe('alert', () => {
         onClose={onClose}
       />
     ))
-    await wrapper.find('.yc-alert-close-icon').trigger('click')
+    await wrapper.find('.sue-alert-close-icon').trigger('click')
     expect(onClose).toHaveBeenCalledTimes(1)
   })
 
@@ -192,8 +192,8 @@ describe('alert', () => {
       </Tooltip>
     ), { attachTo: document.body })
 
-    await wrapper.find('.yc-alert').trigger('mouseenter')
-    expect(wrapper.find('.yc-alert').exists()).toBe(true)
+    await wrapper.find('.sue-alert').trigger('mouseenter')
+    expect(wrapper.find('.sue-alert').exists()).toBe(true)
   })
 
   it('could be used with Popconfirm', async () => {
@@ -205,8 +205,8 @@ describe('alert', () => {
         />
       </Popconfirm>
     ), { attachTo: document.body })
-    await wrapper.find('.yc-alert').trigger('click')
-    expect(wrapper.find('.yc-alert').exists()).toBe(true)
+    await wrapper.find('.sue-alert').trigger('click')
+    expect(wrapper.find('.sue-alert').exists()).toBe(true)
   })
 
   it('could accept none react element icon', () => {
@@ -228,25 +228,25 @@ describe('alert', () => {
         description="description"
       />
     ))
-    expect(wrapper.find('.yc-alert-title').exists()).toBe(false)
+    expect(wrapper.find('.sue-alert-title').exists()).toBe(false)
   })
 
   it('close button should be hidden when closeIcon setting to null or false', async () => {
     const closeIcon = ref<any>(null)
     const wrapper = mount(() => <Alert closeIcon={closeIcon.value} />)
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(false)
 
     closeIcon.value = false
     await nextTick()
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(false)
 
     closeIcon.value = true
     await nextTick()
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(true)
 
     closeIcon.value = undefined
     await nextTick()
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(false)
   })
 
   it('close button should be support aria-* by closable', async () => {
@@ -264,11 +264,11 @@ describe('alert', () => {
   it('close button should be support custom icon by closable', async () => {
     const closable = ref<{ closeIcon?: string } | undefined>(undefined)
     const wrapper = mount(() => <Alert closable={closable.value} />)
-    expect(wrapper.find('.yc-alert-close-icon').exists()).toBe(false)
+    expect(wrapper.find('.sue-alert-close-icon').exists()).toBe(false)
 
     closable.value = { closeIcon: 'CloseBtn' }
     await nextTick()
-    expect(wrapper.find('.yc-alert-close-icon').text()).toBe('CloseBtn')
+    expect(wrapper.find('.sue-alert-close-icon').text()).toBe('CloseBtn')
   })
 
   it('should support id and ref', () => {
@@ -307,7 +307,7 @@ describe('alert', () => {
 
     expect(wrapper.html()).toContain('custom-root')
     expect(wrapper.html()).toContain('custom-icon')
-    expect(wrapper.find('.yc-alert').classes()).toContain('custom-root')
+    expect(wrapper.find('.sue-alert').classes()).toContain('custom-root')
   })
 
   it('should support custom success icon', () => {
@@ -317,6 +317,6 @@ describe('alert', () => {
       </ConfigProvider>,
     )
 
-    expect(wrapper.find('.yc-alert').text()).toContain('foobar')
+    expect(wrapper.find('.sue-alert').text()).toContain('foobar')
   })
 })

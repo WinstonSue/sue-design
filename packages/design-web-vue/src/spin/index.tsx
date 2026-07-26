@@ -237,7 +237,7 @@ const Spin = defineComponent<
     }
   },
   {
-    name: 'YcSpin',
+    name: 'SueSpin',
     inheritAttrs: false,
   },
 )

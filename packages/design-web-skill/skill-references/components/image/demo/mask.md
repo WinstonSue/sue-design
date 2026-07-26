@@ -8,7 +8,7 @@ mask effect, default `blur`.
 
 ```vue
 <template>
-  <yc-image
+  <sue-image
     :width="100"
     alt="Default blur"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -17,12 +17,12 @@ mask effect, default `blur`.
     }"
   >
     <template #cover>
-      <yc-space vertical align="center">
+      <sue-space vertical align="center">
         Default blur
-      </yc-space>
+      </sue-space>
     </template>
-  </yc-image>
-  <yc-image
+  </sue-image>
+  <sue-image
     :width="100"
     alt="Dimmed mask"
     src="https://www.@sue/design-web-vue.com/@sue/design-web-vue.svg"
@@ -31,12 +31,12 @@ mask effect, default `blur`.
     }"
   >
     <template #cover>
-      <yc-space vertical align="center">
+      <sue-space vertical align="center">
         Dimmed mask
-      </yc-space>
+      </sue-space>
     </template>
-  </yc-image>
-  <yc-image
+  </sue-image>
+  <sue-image
     :width="100"
     alt="No mask"
     src="https://cn.vuejs.org/logo.svg"
@@ -45,10 +45,10 @@ mask effect, default `blur`.
     }"
   >
     <template #cover>
-      <yc-space vertical align="center">
+      <sue-space vertical align="center">
         No mask
-      </yc-space>
+      </sue-space>
     </template>
-  </yc-image>
+  </sue-image>
 </template>
 ```

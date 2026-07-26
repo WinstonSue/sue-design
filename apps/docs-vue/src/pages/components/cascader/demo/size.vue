@@ -56,13 +56,13 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-cascader size="large" :options="options" @change="onChange" />
+  <sue-cascader size="large" :options="options" @change="onChange" />
   <br>
   <br>
-  <yc-cascader :options="options" @change="onChange" />
+  <sue-cascader :options="options" @change="onChange" />
   <br>
   <br>
-  <yc-cascader size="small" :options="options" @change="onChange" />
+  <sue-cascader size="small" :options="options" @change="onChange" />
   <br>
   <br>
 </template>

@@ -406,7 +406,7 @@ const InternalMentions = defineComponent<
     }
   },
   {
-    name: 'YcMentions',
+    name: 'SueMentions',
     inheritAttrs: false,
   },
 )

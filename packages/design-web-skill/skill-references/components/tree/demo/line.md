@@ -100,14 +100,14 @@ const leafSelectVal = ref('true')
 <template>
   <div>
     <div class="mb-16px">
-      showLine: <yc-switch v-model:checked="showLine" />
+      showLine: <sue-switch v-model:checked="showLine" />
       <br>
       <br>
-      showIcon: <yc-switch v-model:checked="showIcon" />
+      showIcon: <sue-switch v-model:checked="showIcon" />
       <br>
       <br>
       showLeafIcon:
-      <yc-select
+      <sue-select
         v-model:value="leafSelectVal"
         :options="[
           { label: 'True', value: 'true' },
@@ -117,7 +117,7 @@ const leafSelectVal = ref('true')
         @change="handleLeafIconChange"
       />
     </div>
-    <yc-tree
+    <sue-tree
       v-model:expanded-keys="expandedKeys"
       :show-line="showLine ? { showLeafIcon } : false"
       :show-icon="showIcon"
@@ -130,7 +130,7 @@ const leafSelectVal = ref('true')
           <div>multiple line title</div>
         </template>
       </template>
-    </yc-tree>
+    </sue-tree>
   </div>
 </template>
 ```

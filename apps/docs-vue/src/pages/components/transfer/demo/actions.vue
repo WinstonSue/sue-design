@@ -117,7 +117,7 @@ const actions = computed(() => [
 </script>
 
 <template>
-  <yc-transfer
+  <sue-transfer
     v-model:target-keys="targetKeys"
     v-model:selected-keys="selectedKeys"
     :data-source="mockData"

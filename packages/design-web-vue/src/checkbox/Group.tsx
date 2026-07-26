@@ -184,7 +184,7 @@ const CheckboxGroup = defineComponent<
     }
   },
   {
-    name: 'YcCheckboxGroup',
+    name: 'SueCheckboxGroup',
     inheritAttrs: false,
   },
 )

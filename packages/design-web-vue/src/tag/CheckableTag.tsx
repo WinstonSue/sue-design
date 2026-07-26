@@ -114,7 +114,7 @@ const CheckableTag = defineComponent<
     }
   },
   {
-    name: 'YcCheckableTag',
+    name: 'SueCheckableTag',
     inheritAttrs: false,
   },
 )

@@ -124,7 +124,7 @@ export default defineComponent<SingleNumberProps>(
     }
   },
   {
-    name: 'YcSingleNumber',
+    name: 'SueSingleNumber',
     inheritAttrs: false,
   },
 )

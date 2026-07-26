@@ -38,5 +38,5 @@
 
 - 不从 `@sue/design-web-vue` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
 - 不从 `@sue/design-web-scenarios` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
-- 不假设存在 `theme.components.Steps`、`ConfigProvider.steps` 或 `YcSteps`。
+- 不假设存在 `theme.components.Steps`、`ConfigProvider.steps` 或 `SueSteps`。
 - 若业务需要复用，只在宿主项目内抽本地组件或 composable。

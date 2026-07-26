@@ -23,7 +23,7 @@ function openNotification() {
 
 <template>
   <ContextHolder />
-  <yc-button type="primary" @click="openNotification">
+  <sue-button type="primary" @click="openNotification">
     Open the notification box
-  </yc-button>
+  </sue-button>
 </template>

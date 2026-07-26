@@ -1,6 +1,7 @@
 import type { VueNode } from '../../_util/type'
 import { getSlotPropsFnRun } from '../../_util/tools.ts'
 import { isDev } from '../../_util/warning.ts'
+import { defaultPrefixCls } from '../../config-provider/context'
 
 export function toList<T>(val: T | T[]): T[] {
   if (val === false) {
@@ -29,7 +30,7 @@ export function isEleEllipsis(ele: HTMLElement): boolean {
 
   // For test case
   if (isDev) {
-    childDiv.className = 'yc-editable-text-css-ellipsis-content-measure'
+    childDiv.className = `${defaultPrefixCls}-editable-text-css-ellipsis-content-measure`
   }
 
   const rect = ele.getBoundingClientRect()

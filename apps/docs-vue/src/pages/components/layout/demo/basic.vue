@@ -7,70 +7,70 @@ Classic page layouts.
 </docs>
 
 <template>
-  <yc-flex gap="middle" wrap>
-    <yc-layout class="demo-layout">
-      <yc-layout-header class="demo-header">
+  <sue-flex gap="middle" wrap>
+    <sue-layout class="demo-layout">
+      <sue-layout-header class="demo-header">
         Header
-      </yc-layout-header>
-      <yc-layout-content class="demo-content">
+      </sue-layout-header>
+      <sue-layout-content class="demo-content">
         Content
-      </yc-layout-content>
-      <yc-layout-footer class="demo-footer">
+      </sue-layout-content>
+      <sue-layout-footer class="demo-footer">
         Footer
-      </yc-layout-footer>
-    </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
 
-    <yc-layout class="demo-layout">
-      <yc-layout-header class="demo-header">
+    <sue-layout class="demo-layout">
+      <sue-layout-header class="demo-header">
         Header
-      </yc-layout-header>
-      <yc-layout>
-        <yc-layout-sider width="25%" class="demo-sider">
+      </sue-layout-header>
+      <sue-layout>
+        <sue-layout-sider width="25%" class="demo-sider">
           Sider
-        </yc-layout-sider>
-        <yc-layout-content class="demo-content">
+        </sue-layout-sider>
+        <sue-layout-content class="demo-content">
           Content
-        </yc-layout-content>
-      </yc-layout>
-      <yc-layout-footer class="demo-footer">
+        </sue-layout-content>
+      </sue-layout>
+      <sue-layout-footer class="demo-footer">
         Footer
-      </yc-layout-footer>
-    </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
 
-    <yc-layout class="demo-layout">
-      <yc-layout-header class="demo-header">
+    <sue-layout class="demo-layout">
+      <sue-layout-header class="demo-header">
         Header
-      </yc-layout-header>
-      <yc-layout>
-        <yc-layout-content class="demo-content">
+      </sue-layout-header>
+      <sue-layout>
+        <sue-layout-content class="demo-content">
           Content
-        </yc-layout-content>
-        <yc-layout-sider width="25%" class="demo-sider">
+        </sue-layout-content>
+        <sue-layout-sider width="25%" class="demo-sider">
           Sider
-        </yc-layout-sider>
-      </yc-layout>
-      <yc-layout-footer class="demo-footer">
+        </sue-layout-sider>
+      </sue-layout>
+      <sue-layout-footer class="demo-footer">
         Footer
-      </yc-layout-footer>
-    </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
 
-    <yc-layout class="demo-layout">
-      <yc-layout-sider width="25%" class="demo-sider">
+    <sue-layout class="demo-layout">
+      <sue-layout-sider width="25%" class="demo-sider">
         Sider
-      </yc-layout-sider>
-      <yc-layout>
-        <yc-layout-header class="demo-header">
+      </sue-layout-sider>
+      <sue-layout>
+        <sue-layout-header class="demo-header">
           Header
-        </yc-layout-header>
-        <yc-layout-content class="demo-content">
+        </sue-layout-header>
+        <sue-layout-content class="demo-content">
           Content
-        </yc-layout-content>
-        <yc-layout-footer class="demo-footer">
+        </sue-layout-content>
+        <sue-layout-footer class="demo-footer">
           Footer
-        </yc-layout-footer>
-      </yc-layout>
-    </yc-layout>
-  </yc-flex>
+        </sue-layout-footer>
+      </sue-layout>
+    </sue-layout>
+  </sue-flex>
 </template>
 
 <style scoped>

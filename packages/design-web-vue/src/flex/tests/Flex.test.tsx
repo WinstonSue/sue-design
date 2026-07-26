@@ -14,7 +14,7 @@ describe('flex', () => {
     const wrapper = mount(Flex, {
       slots: { default: () => [<div>1</div>, <div>2</div>] },
     })
-    expect(wrapper.find('.yc-flex').exists()).toBe(true)
+    expect(wrapper.find('.sue-flex').exists()).toBe(true)
   })
 
   describe('vertical', () => {
@@ -22,7 +22,7 @@ describe('flex', () => {
       const wrapper = mount(Flex, {
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-vertical').exists()).toBe(false)
+      expect(wrapper.find('.sue-flex-vertical').exists()).toBe(false)
     })
 
     it('should render vertical', () => {
@@ -30,7 +30,7 @@ describe('flex', () => {
         props: { vertical: true },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-vertical').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-vertical').exists()).toBe(true)
     })
 
     it('should default to align-stretch when vertical without explicit align', () => {
@@ -38,7 +38,7 @@ describe('flex', () => {
         props: { vertical: true },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-align-stretch').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-align-stretch').exists()).toBe(true)
     })
 
     it('should not default to stretch when vertical with explicit align', () => {
@@ -46,8 +46,8 @@ describe('flex', () => {
         props: { vertical: true, align: 'center' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-align-center').exists()).toBe(true)
-      expect(wrapper.find('.yc-flex-align-stretch').exists()).toBe(false)
+      expect(wrapper.find('.sue-flex-align-center').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-align-stretch').exists()).toBe(false)
     })
   })
 
@@ -57,7 +57,7 @@ describe('flex', () => {
         props: { wrap: true },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-wrap-wrap').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-wrap-wrap').exists()).toBe(true)
     })
 
     it('should apply wrap class when wrap is string "wrap"', () => {
@@ -65,7 +65,7 @@ describe('flex', () => {
         props: { wrap: 'wrap' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-wrap-wrap').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-wrap-wrap').exists()).toBe(true)
     })
 
     it('should apply wrap-reverse class', () => {
@@ -73,7 +73,7 @@ describe('flex', () => {
         props: { wrap: 'wrap-reverse' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-wrap-wrap-reverse').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-wrap-wrap-reverse').exists()).toBe(true)
     })
 
     it('should not apply wrap class when wrap is false', () => {
@@ -81,14 +81,14 @@ describe('flex', () => {
         props: { wrap: false as any },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-wrap-wrap').exists()).toBe(false)
+      expect(wrapper.find('.sue-flex-wrap-wrap').exists()).toBe(false)
     })
 
     it('should not apply wrap class by default', () => {
       const wrapper = mount(Flex, {
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-wrap-wrap').exists()).toBe(false)
+      expect(wrapper.find('.sue-flex-wrap-wrap').exists()).toBe(false)
     })
   })
 
@@ -100,7 +100,7 @@ describe('flex', () => {
           props: { justify },
           slots: { default: () => <div>test</div> },
         })
-        expect(wrapper.find(`.yc-flex-justify-${justify}`).exists()).toBe(true)
+        expect(wrapper.find(`.sue-flex-justify-${justify}`).exists()).toBe(true)
       },
     )
   })
@@ -113,7 +113,7 @@ describe('flex', () => {
           props: { align },
           slots: { default: () => <div>test</div> },
         })
-        expect(wrapper.find(`.yc-flex-align-${align}`).exists()).toBe(true)
+        expect(wrapper.find(`.sue-flex-align-${align}`).exists()).toBe(true)
       },
     )
 
@@ -124,7 +124,7 @@ describe('flex', () => {
         props: { align: 'stretch' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex-align-stretch').exists()).toBe(false)
+      expect(wrapper.find('.sue-flex-align-stretch').exists()).toBe(false)
     })
   })
 
@@ -141,8 +141,8 @@ describe('flex', () => {
           props: { gap },
           slots: { default: () => <div>test</div> },
         })
-        expect(wrapper.find(`.yc-flex-gap-${className}`).exists()).toBe(true)
-        const style = wrapper.find('.yc-flex').attributes('style') || ''
+        expect(wrapper.find(`.sue-flex-gap-${className}`).exists()).toBe(true)
+        const style = wrapper.find('.sue-flex').attributes('style') || ''
         expect(style).not.toContain('gap:')
       },
     )
@@ -152,7 +152,7 @@ describe('flex', () => {
         props: { gap: 100 },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex').attributes('style')).toContain('gap: 100px')
+      expect(wrapper.find('.sue-flex').attributes('style')).toContain('gap: 100px')
     })
 
     it('should apply string gap as inline style', () => {
@@ -160,7 +160,7 @@ describe('flex', () => {
         props: { gap: 'inherit' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex').attributes('style')).toContain('gap: inherit')
+      expect(wrapper.find('.sue-flex').attributes('style')).toContain('gap: inherit')
     })
   })
 
@@ -170,14 +170,14 @@ describe('flex', () => {
         props: { flex: '0 1 auto' },
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex').attributes('style')).toContain('flex: 0 1 auto')
+      expect(wrapper.find('.sue-flex').attributes('style')).toContain('flex: 0 1 auto')
     })
 
     it('should not apply flex style when not provided', () => {
       const wrapper = mount(Flex, {
         slots: { default: () => <div>test</div> },
       })
-      const style = wrapper.find('.yc-flex').attributes('style') || ''
+      const style = wrapper.find('.sue-flex').attributes('style') || ''
       expect(style).not.toContain('flex:')
     })
   })
@@ -187,7 +187,7 @@ describe('flex', () => {
       const wrapper = mount(Flex, {
         slots: { default: () => <div>test</div> },
       })
-      expect(wrapper.find('.yc-flex').element.tagName).toBe('DIV')
+      expect(wrapper.find('.sue-flex').element.tagName).toBe('DIV')
     })
 
     it('should ignore legacy component prop', () => {
@@ -195,7 +195,7 @@ describe('flex', () => {
         props: { component: 'span' } as any,
         slots: { default: () => <div>test</div> },
       })
-      const flex = wrapper.find('.yc-flex')
+      const flex = wrapper.find('.sue-flex')
       expect(flex.element.tagName).toBe('DIV')
       expect(flex.attributes('component')).toBeUndefined()
     })
@@ -205,7 +205,7 @@ describe('flex', () => {
         props: { container },
         slots: { default: () => <div>test</div> },
       })
-      const flex = wrapper.find(`.yc-flex-container-${container}`)
+      const flex = wrapper.find(`.sue-flex-container-${container}`)
       expect(flex.exists()).toBe(true)
       expect(flex.attributes('container')).toBeUndefined()
     })
@@ -216,7 +216,7 @@ describe('flex', () => {
       props: { rootClass: 'my-root' },
       slots: { default: () => <div>test</div> },
     })
-    expect(wrapper.find('.yc-flex').classes()).toContain('my-root')
+    expect(wrapper.find('.sue-flex').classes()).toContain('my-root')
   })
 
   it('should pass style via attrs', () => {
@@ -225,7 +225,7 @@ describe('flex', () => {
         <div>test</div>
       </Flex>
     ))
-    expect(wrapper.find('.yc-flex').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-flex').attributes('style')).toContain('color: red')
   })
 
   it('should pass class via attrs', () => {
@@ -234,7 +234,7 @@ describe('flex', () => {
         <div>test</div>
       </Flex>
     ))
-    expect(wrapper.find('.yc-flex').classes()).toContain('custom-class')
+    expect(wrapper.find('.sue-flex').classes()).toContain('custom-class')
   })
 
   it('should pass data attributes', () => {
@@ -255,7 +255,7 @@ describe('flex', () => {
           </Flex>
         </ConfigProvider>
       ))
-      expect(wrapper.find('.yc-flex-rtl').exists()).toBe(true)
+      expect(wrapper.find('.sue-flex-rtl').exists()).toBe(true)
     })
   })
 
@@ -269,11 +269,11 @@ describe('flex', () => {
         <div>test</div>
       </Flex>
     ))
-    expect(wrapper.find('.yc-flex-vertical').exists()).toBe(false)
+    expect(wrapper.find('.sue-flex-vertical').exists()).toBe(false)
 
     vertical.value = true
     await nextTick()
-    expect(wrapper.find('.yc-flex-vertical').exists()).toBe(true)
+    expect(wrapper.find('.sue-flex-vertical').exists()).toBe(true)
   })
 
   it('should render correct snapshot', () => {

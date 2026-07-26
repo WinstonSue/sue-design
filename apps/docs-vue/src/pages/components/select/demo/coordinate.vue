@@ -28,17 +28,17 @@ function handleProvinceChange(value: string) {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-select
+  <sue-space wrap>
+    <sue-select
       v-model:value="province"
       style="width: 120px"
       :options="provinceData.map((p) => ({ label: p, value: p }))"
       @change="handleProvinceChange"
     />
-    <yc-select
+    <sue-select
       v-model:value="secondCity"
       style="width: 120px"
       :options="cities.map((c) => ({ label: c, value: c }))"
     />
-  </yc-space>
+  </sue-space>
 </template>

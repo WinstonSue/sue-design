@@ -54,32 +54,32 @@ function formRequiredMark(value: string | boolean) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     layout="vertical"
     :model="model"
     :required-mark="formRequiredMark(model.requiredMarkValue as any)"
     style="max-width: 600px"
   >
-    <yc-form-item label="Required Mark" name="requiredMarkValue">
-      <yc-radio-group v-model:value="model.requiredMarkValue">
-        <yc-radio-button v-for="item in requiredMarkOptions" :key="String(item.value)" :value="item.value">
+    <sue-form-item label="Required Mark" name="requiredMarkValue">
+      <sue-radio-group v-model:value="model.requiredMarkValue">
+        <sue-radio-button v-for="item in requiredMarkOptions" :key="String(item.value)" :value="item.value">
           {{ item.label }}
-        </yc-radio-button>
-      </yc-radio-group>
-    </yc-form-item>
-    <yc-form-item label="Field A" required tooltip="This is a required field">
-      <yc-input v-model:value="model.fieldA" placeholder="input placeholder" />
-    </yc-form-item>
-    <yc-form-item
+        </sue-radio-button>
+      </sue-radio-group>
+    </sue-form-item>
+    <sue-form-item label="Field A" required tooltip="This is a required field">
+      <sue-input v-model:value="model.fieldA" placeholder="input placeholder" />
+    </sue-form-item>
+    <sue-form-item
       label="Field B"
       :tooltip="{ title: 'Tooltip with customize icon', icon: InfoCircleOutlined }"
     >
-      <yc-input v-model:value="model.fieldB" placeholder="input placeholder" />
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-button type="primary">
+      <sue-input v-model:value="model.fieldB" placeholder="input placeholder" />
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-button type="primary">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

@@ -51,50 +51,50 @@ const SIZE_BUCKETS = computed(() => sizeBucket.value === 1 ? SIZE_BUCKETS_1 : SI
 
 <template>
   <div>
-    <yc-radio-group
+    <sue-radio-group
       v-model:value="sizeBucket"
       style="margin-bottom: 16px"
     >
-      <yc-radio-button :value="1">
+      <sue-radio-button :value="1">
         Size Bucket 1
-      </yc-radio-button>
-      <yc-radio-button :value="2">
+      </sue-radio-button>
+      <sue-radio-button :value="2">
         Size Bucket 2
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-splitter
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-splitter
       :key="sizeBucket"
       style="height: 300px;  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)"
     >
-      <yc-splitter-panel
+      <sue-splitter-panel
         :default-size="SIZE_BUCKETS?.[0]?.defaultSize"
         :min="SIZE_BUCKETS[0]?.min"
         :max="SIZE_BUCKETS?.[0]?.max"
       >
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             First
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel
         :min="SIZE_BUCKETS?.[1]?.min"
         :max="SIZE_BUCKETS?.[1]?.max"
       >
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Second
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-      <yc-splitter-panel :min="SIZE_BUCKETS?.[2]?.min">
-        <yc-flex justify="center" align="center" style="height: 100%">
-          <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+      <sue-splitter-panel :min="SIZE_BUCKETS?.[2]?.min">
+        <sue-flex justify="center" align="center" style="height: 100%">
+          <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
             Third
-          </yc-editable-text>
-        </yc-flex>
-      </yc-splitter-panel>
-    </yc-splitter>
+          </sue-editable-text>
+        </sue-flex>
+      </sue-splitter-panel>
+    </sue-splitter>
   </div>
 </template>
 ```

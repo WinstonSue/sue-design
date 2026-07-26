@@ -51,19 +51,19 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-layout :has-sider="true">
-    <yc-layout-sider :style="siderStyle">
+  <sue-layout :has-sider="true">
+    <sue-layout-sider :style="siderStyle">
       <div class="demo-logo-vertical" />
-      <yc-menu
+      <sue-menu
         theme="dark"
         mode="inline"
         :default-selected-keys="['4']"
         :items="items"
       />
-    </yc-layout-sider>
-    <yc-layout>
-      <yc-layout-header class="fixed-header" :style="{ background: token.colorBgContainer }" />
-      <yc-layout-content class="fixed-content">
+    </sue-layout-sider>
+    <sue-layout>
+      <sue-layout-header class="fixed-header" :style="{ background: token.colorBgContainer }" />
+      <sue-layout-content class="fixed-content">
         <div
           class="fixed-content-box"
           :style="{
@@ -77,12 +77,12 @@ const items: MenuItemType[] = [
             <br>
           </template>
         </div>
-      </yc-layout-content>
-      <yc-layout-footer class="fixed-footer">
+      </sue-layout-content>
+      <sue-layout-footer class="fixed-footer">
         Antdv Next ©{{ year }} Created by Ant UED
-      </yc-layout-footer>
-    </yc-layout>
-  </yc-layout>
+      </sue-layout-footer>
+    </sue-layout>
+  </sue-layout>
 </template>
 
 <style scoped>

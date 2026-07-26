@@ -56,7 +56,7 @@ async function mockDrag(
   await nextTick()
 
   if (container) {
-    expect(container.querySelector('.yc-splitter-mask')).toBeTruthy()
+    expect(container.querySelector('.sue-splitter-mask')).toBeTruthy()
   }
 
   expect(onResize).not.toHaveBeenCalled()
@@ -127,7 +127,7 @@ describe('splitter lazy', () => {
   })
 
   async function resizeSplitter(wrapper: ReturnType<typeof mount>) {
-    const splitter = wrapper.element.querySelector('.yc-splitter') as HTMLElement
+    const splitter = wrapper.element.querySelector('.sue-splitter') as HTMLElement
     _rs?.([{ target: splitter } as any])
     triggerResize(splitter)
     await waitFakeTimer(0, 1)
@@ -161,15 +161,15 @@ describe('splitter lazy', () => {
 
     await resizeSplitter(wrapper)
 
-    await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, 1000, wrapper.element)
+    await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, 1000, wrapper.element)
     expect(onResizeEnd).toHaveBeenCalledTimes(1)
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30])
 
     onResize.mockReset()
-    await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, -1000)
+    await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, -1000)
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70])
 
-    expect(wrapper.element.querySelector('.yc-splitter-mask')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-splitter-mask')).toBeFalsy()
   })
 
   it('should work with touch events when lazy', async () => {
@@ -200,11 +200,11 @@ describe('splitter lazy', () => {
 
     await resizeSplitter(wrapper)
 
-    await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, 1000)
+    await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, 1000)
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30])
 
     onResize.mockReset()
-    await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, -1000)
+    await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, -1000)
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70])
   })
 
@@ -237,19 +237,19 @@ describe('splitter lazy', () => {
 
     await resizeSplitter(wrapper)
 
-    await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, 1000)
+    await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, 1000)
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30])
 
     onResize.mockReset()
-    await mockDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, -1000)
+    await mockDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, -1000)
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70])
 
     onResize.mockReset()
-    await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, 1000)
+    await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, 1000)
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30])
 
     onResize.mockReset()
-    await mockTouchDrag(wrapper.find('.yc-splitter-bar-dragger').element, onResize, -1000)
+    await mockTouchDrag(wrapper.find('.sue-splitter-bar-dragger').element, onResize, -1000)
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70])
   })
 })

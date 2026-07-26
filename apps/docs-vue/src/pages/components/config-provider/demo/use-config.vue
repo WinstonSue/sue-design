@@ -19,29 +19,29 @@ const disabled = ref(true)
 
 <template>
   <div>
-    <yc-space>
-      <yc-radio-group v-model:value="componentSize">
-        <yc-radio-button value="small">
+    <sue-space>
+      <sue-radio-group v-model:value="componentSize">
+        <sue-radio-button value="small">
           Small
-        </yc-radio-button>
-        <yc-radio-button value="medium">
+        </sue-radio-button>
+        <sue-radio-button value="medium">
           Middle
-        </yc-radio-button>
-        <yc-radio-button value="large">
+        </sue-radio-button>
+        <sue-radio-button value="large">
           Large
-        </yc-radio-button>
-      </yc-radio-group>
-      <yc-checkbox v-model:checked="disabled">
+        </sue-radio-button>
+      </sue-radio-group>
+      <sue-checkbox v-model:checked="disabled">
         Form disabled
-      </yc-checkbox>
-    </yc-space>
-    <yc-divider />
-    <yc-config-provider :component-size="componentSize">
+      </sue-checkbox>
+    </sue-space>
+    <sue-divider />
+    <sue-config-provider :component-size="componentSize">
       <div class="example">
-        <yc-form :disabled="disabled">
+        <sue-form :disabled="disabled">
           <ConfigDisplay />
-        </yc-form>
+        </sue-form>
       </div>
-    </yc-config-provider>
+    </sue-config-provider>
   </div>
 </template>

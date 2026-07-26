@@ -2,13 +2,13 @@
 
 exports[`upload List > should be uploading when upload a file 1`] = `
 <span
-  class="yc-upload-wrapper css-var-root yc-upload-css-var"
+  class="sue-upload-wrapper css-var-root sue-upload-css-var"
 >
   <div
-    class="yc-upload yc-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="yc-upload"
+      class="sue-upload"
       listtype="text"
       showuploadlist="true"
       supportserverrender="true"
@@ -35,28 +35,28 @@ exports[`upload List > should be uploading when upload a file 1`] = `
   </div>
   <transition-group-stub
     appear="true"
-    class="yc-upload-list yc-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
     css="true"
-    enteractiveclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-prepare yc-upload-animate-enter-prepare"
-    enterfromclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-prepare yc-upload-animate-appear-start yc-upload-animate-enter-prepare yc-upload-animate-enter-start"
-    entertoclass="yc-upload-animate yc-upload-animate-enter yc-upload-animate-appear yc-upload-animate-appear-active yc-upload-animate-enter-active"
-    leaveactiveclass="yc-upload-animate yc-upload-animate-leave yc-upload-animate-leave-active"
-    leavefromclass="yc-upload-animate yc-upload-animate-leave"
-    leavetoclass="yc-upload-animate yc-upload-animate-leave yc-upload-animate-leave-active"
-    moveclass="yc-upload-animate yc-upload-animate-move"
-    name="yc-upload-animate"
+    enteractiveclass="sue-upload-animate sue-upload-animate-enter sue-upload-animate-appear sue-upload-animate-appear-prepare sue-upload-animate-enter-prepare"
+    enterfromclass="sue-upload-animate sue-upload-animate-enter sue-upload-animate-appear sue-upload-animate-appear-prepare sue-upload-animate-appear-start sue-upload-animate-enter-prepare sue-upload-animate-enter-start"
+    entertoclass="sue-upload-animate sue-upload-animate-enter sue-upload-animate-appear sue-upload-animate-appear-active sue-upload-animate-enter-active"
+    leaveactiveclass="sue-upload-animate sue-upload-animate-leave sue-upload-animate-leave-active"
+    leavefromclass="sue-upload-animate sue-upload-animate-leave"
+    leavetoclass="sue-upload-animate sue-upload-animate-leave sue-upload-animate-leave-active"
+    moveclass="sue-upload-animate sue-upload-animate-move"
+    name="sue-upload-animate"
     persisted="false"
     tag="div"
   >
     
     <div
-      class="yc-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="yc-upload-list-item yc-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="yc-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="loading"
@@ -80,23 +80,23 @@ exports[`upload List > should be uploading when upload a file 1`] = `
           </span>
         </div>
         <span
-          class="yc-upload-list-item-name"
+          class="sue-upload-list-item-name"
           title="foo.png"
         >
           foo.png
           <!---->
         </span>
         <span
-          class="yc-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <!---->
           <button
-            class="yc-btn css-var-root yc-btn-text yc-btn-color-default yc-btn-variant-text yc-btn-sm yc-btn-icon-only yc-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="yc-btn-icon"
+              class="sue-btn-icon"
             >
               
               <span

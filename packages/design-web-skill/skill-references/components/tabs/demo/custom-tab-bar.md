@@ -33,7 +33,7 @@ const activeKey = ref('1')
 </script>
 
 <template>
-  <yc-tabs v-model:active-key="activeKey" :items="items">
+  <sue-tabs v-model:active-key="activeKey" :items="items">
     <template #renderTabBar="{ TabNavListComponent, props }">
       <div
         style="position: sticky; top: 64px; z-index: 1;"
@@ -42,6 +42,6 @@ const activeKey = ref('1')
         <component :is="TabNavListComponent" v-bind="props" />
       </div>
     </template>
-  </yc-tabs>
+  </sue-tabs>
 </template>
 ```

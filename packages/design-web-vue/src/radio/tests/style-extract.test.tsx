@@ -26,6 +26,6 @@ describe('radio style extract', () => {
   it('does not apply hover border color to disabled wrappers', async () => {
     const styleText = await extractRadioStyle()
 
-    expect(styleText).toContain(':hover:not(.yc-radio-wrapper-disabled) .yc-radio')
+    expect(styleText).toContain(':hover:not(.sue-radio-wrapper-disabled) .sue-radio')
   })
 })

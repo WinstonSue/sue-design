@@ -37,27 +37,27 @@ const rgbString = computed(() => {
 </script>
 
 <template>
-  <yc-space vertical size="medium" style="display: flex">
-    <yc-space>
-      <yc-color-picker
+  <sue-space vertical size="medium" style="display: flex">
+    <sue-space>
+      <sue-color-picker
         v-model:value="colorHex"
         v-model:format="formatHex"
       />
       <span>HEX: {{ hexString }}</span>
-    </yc-space>
-    <yc-space>
-      <yc-color-picker
+    </sue-space>
+    <sue-space>
+      <sue-color-picker
         v-model:value="colorHsb"
         v-model:format="formatHsb"
       />
       <span>HSB: {{ hsbString }}</span>
-    </yc-space>
-    <yc-space>
-      <yc-color-picker
+    </sue-space>
+    <sue-space>
+      <sue-color-picker
         v-model:value="colorRgb"
         v-model:format="formatRgb"
       />
       <span>RGB: {{ rgbString }}</span>
-    </yc-space>
-  </yc-space>
+    </sue-space>
+  </sue-space>
 </template>

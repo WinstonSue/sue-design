@@ -20,12 +20,12 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-button type="primary" :classes="classes">
+      <sue-button type="primary" :classes="classes">
         <template #icon>
           <AntDesignOutlined />
         </template>
         Antdv Next
-      </yc-button>
+      </sue-button>
     </template>
   </SemanticPreview>
 </template>

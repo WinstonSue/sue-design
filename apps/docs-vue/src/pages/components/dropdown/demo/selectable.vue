@@ -27,7 +27,7 @@ const items: MenuItemType[] = [
 </script>
 
 <template>
-  <yc-dropdown
+  <sue-dropdown
     :menu="{
       items,
       selectable: true,
@@ -35,10 +35,10 @@ const items: MenuItemType[] = [
     }"
   >
     <a>
-      <yc-space>
+      <sue-space>
         Selectable
         <DownOutlined />
-      </yc-space>
+      </sue-space>
     </a>
-  </yc-dropdown>
+  </sue-dropdown>
 </template>

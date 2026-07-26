@@ -160,21 +160,21 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ⚠️ zeroRuntime 场景注意事项（6.0.0 新增）
 
-当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `yc.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `yc.css` 也被放入同一 layer（例如 `layer(yc)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
 
 ```css
 /* global.css / app.css */
 @layer theme, base, antd, components, utilities;
 
-/* zeroRuntime 输出的 yc.css 需要手动指定 layer */
-@import url(yc.css) layer(yc);
+/* zeroRuntime 输出的 sue.css 需要手动指定 layer */
+@import url(sue.css) layer(sue);
 ```
 
 如果无法使用 `@import ... layer()` 语法，也可以在构建阶段将其包裹：
 
 ```css
 @layer antd {
-  /* yc.css 内容 */
+  /* sue.css 内容 */
 }
 ```
 
@@ -296,25 +296,25 @@ export default () => (
 @import 'tailwindcss';
 ```
 
-### reset.css 和 yc.css
+### reset.css 和 sue.css
 
-如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `yc.css`，也必须为其添加 `layer(yc)` 以保持层级一致：
+如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
 
 ```css
-/* reset.css 和 yc.css 都需要指定 layer */
+/* reset.css 和 sue.css 都需要指定 layer */
 @layer reset, antd;
 
 /* reset 样式 */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
 /* antd 样式 */
-@import url(yc.css) layer(yc);
+@import url(sue.css) layer(sue);
 ```
 
 这样写可以确保：
 
 - `reset.css` 不会覆盖被降权的 antd 样式
-- `yc.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
+- `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
 - 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
 
 ### 其他 CSS-in-JS 库

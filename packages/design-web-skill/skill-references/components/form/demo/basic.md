@@ -26,7 +26,7 @@ const formRef = shallowRef<FormInstance>()
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     ref="formRef"
     :model="model"
     :label-col="{ span: 8 }"
@@ -36,22 +36,22 @@ const formRef = shallowRef<FormInstance>()
     @finish="handleFinished"
     @finish-failed="handleFinishFailed"
   >
-    <yc-form-item name="username" label="Username" :rules="[{ required: true, message: 'Please input your username!' }]">
-      <yc-input v-model:value="model.username" />
-    </yc-form-item>
-    <yc-form-item name="password" label="Password" :rules="[{ required: true, message: 'Please input your password!' }]">
-      <yc-input-password v-model:value="model.password" />
-    </yc-form-item>
-    <yc-form-item name="remember" :label="null">
-      <yc-checkbox v-model:checked="model.remember">
+    <sue-form-item name="username" label="Username" :rules="[{ required: true, message: 'Please input your username!' }]">
+      <sue-input v-model:value="model.username" />
+    </sue-form-item>
+    <sue-form-item name="password" label="Password" :rules="[{ required: true, message: 'Please input your password!' }]">
+      <sue-input-password v-model:value="model.password" />
+    </sue-form-item>
+    <sue-form-item name="remember" :label="null">
+      <sue-checkbox v-model:checked="model.remember">
         Remember me!
-      </yc-checkbox>
-    </yc-form-item>
-    <yc-form-item :label="null">
-      <yc-button type="primary" html-type="submit">
+      </sue-checkbox>
+    </sue-form-item>
+    <sue-form-item :label="null">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

@@ -341,7 +341,7 @@ const InternalTextArea = defineComponent<
     }
   },
   {
-    name: 'YcTextarea',
+    name: 'SueTextarea',
     inheritAttrs: false,
   },
 )

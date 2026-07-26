@@ -88,14 +88,14 @@ function onClick(e: { key: string }) {
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex ref="divRef" vertical gap="middle" align="center">
-        <yc-segmented
+      <sue-flex ref="divRef" vertical gap="middle" align="center">
+        <sue-segmented
           :options="['horizontal', 'vertical', 'inline']"
           :value="mode"
           @change="(val: 'horizontal' | 'vertical' | 'inline') => mode = val"
         />
         <div :style="{ height: '360px' }">
-          <yc-menu
+          <sue-menu
             :selected-keys="[current]"
             :mode="mode"
             :items="itemList"
@@ -109,7 +109,7 @@ function onClick(e: { key: string }) {
             @click="onClick"
           />
         </div>
-      </yc-flex>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

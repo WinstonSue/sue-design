@@ -9,7 +9,7 @@ import {
 /**
  * Icon layer for Vue `_util/icons` parity.
  * Named icons re-export `@ant-design/icons` (same public names as design-web).
- * DesignIcon provides a lightweight `ycicon` class wrapper.
+ * DesignIcon provides a lightweight `sueicon` class wrapper.
  */
 
 export interface DesignIconProps extends React.HTMLAttributes<HTMLSpanElement> {
@@ -33,9 +33,9 @@ export function getTwoToneColor() {
 export const DesignIcon: React.FC<DesignIconProps> = (props) => {
   const { name: _name, legacyName, component: Comp, type: _type, spin, rotate, className, style, twoToneColor: _propColor, ...rest } = props;
   const classes = clsx(
-    'ycicon',
-    legacyName && `ycicon-${legacyName}`,
-    spin && 'ycicon-spin',
+    'sueicon',
+    legacyName && `sueicon-${legacyName}`,
+    spin && 'sueicon-spin',
     className,
   );
   const mergedStyle: React.CSSProperties = {

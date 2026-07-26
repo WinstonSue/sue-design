@@ -20,7 +20,7 @@ function onChange(time: any, timeString: string) {
 </script>
 
 <template>
-  <yc-time-picker
+  <sue-time-picker
     :default-open-value="defaultOpenValue"
     :classes="{ popup: { root: 'myCustomClassName' } }"
     @change="onChange"

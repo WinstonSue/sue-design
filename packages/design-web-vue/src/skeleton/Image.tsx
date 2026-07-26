@@ -28,7 +28,7 @@ const SkeletonImage = defineComponent<SkeletonImageProps>(
     }
   },
   {
-    name: 'YcSkeletonImage',
+    name: 'SueSkeletonImage',
     inheritAttrs: false,
   },
 )

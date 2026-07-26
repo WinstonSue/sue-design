@@ -7,5 +7,5 @@ The most basic usage.
 </docs>
 
 <template>
-  <yc-float-button @click="() => console.log('onClick')" />
+  <sue-float-button @click="() => console.log('onClick')" />
 </template>

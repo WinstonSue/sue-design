@@ -17,7 +17,7 @@ const value = ref(1)
 </script>
 
 <template>
-  <yc-input-number
+  <sue-input-number
     v-model:value="value"
     style="width: 200px;"
     min="0"

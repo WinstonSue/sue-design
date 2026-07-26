@@ -33,6 +33,6 @@ const ButtonLoading: React.FC<ButtonLoadingProps> = (props) => {
   return <Button {...rest} loading={loading} onClick={handleClick} />;
 };
 
-ButtonLoading.displayName = 'YcButtonLoading';
+ButtonLoading.displayName = 'SueButtonLoading';
 
 export default ButtonLoading;

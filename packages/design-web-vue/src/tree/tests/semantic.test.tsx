@@ -43,7 +43,7 @@ describe('tree.Semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-tree')
+    const root = wrapper.find('.sue-tree')
     expect(root.classes()).toContain(testClassNames.root!)
     expect(root.element).toHaveStyle({ color: 'rgb(255, 0, 0)' })
   })
@@ -87,7 +87,7 @@ describe('tree.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    let root = wrapper.find('.yc-tree')
+    let root = wrapper.find('.sue-tree')
     expect(root.classes()).toContain('dynamic-tree-root')
     expect(root.classes()).toContain('with-icon')
     expect(stylesFn.mock.calls[0]![0].props.disabled).toBeFalsy()
@@ -97,7 +97,7 @@ describe('tree.Semantic', () => {
     })
     await nextTick()
 
-    root = wrapper.find('.yc-tree')
+    root = wrapper.find('.sue-tree')
     expect(root.classes()).toContain('dynamic-tree-root')
     const lastCall = stylesFn.mock.calls[stylesFn.mock.calls.length - 1]
     expect(lastCall?.[0].props.disabled).toBeTruthy()

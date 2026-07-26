@@ -13,10 +13,10 @@ async function flushPopoverTimer() {
 }
 
 function isPopoverOpen() {
-  const ele = document.querySelector<HTMLElement>('.yc-popover')
+  const ele = document.querySelector<HTMLElement>('.sue-popover')
   if (!ele)
     return false
-  if (ele.classList.contains('yc-popover-hidden'))
+  if (ele.classList.contains('sue-popover-hidden'))
     return false
   return getComputedStyle(ele).display !== 'none'
 }
@@ -65,7 +65,7 @@ describe('popover', () => {
       },
     })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-title')?.textContent).toContain('Popover Title')
+    expect(document.querySelector('.sue-popover-title')?.textContent).toContain('Popover Title')
   })
 
   it('renders content prop in overlay', async () => {
@@ -82,7 +82,7 @@ describe('popover', () => {
       },
     })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-content')?.textContent).toContain('Popover Content')
+    expect(document.querySelector('.sue-popover-content')?.textContent).toContain('Popover Content')
   })
 
   it('renders title and content via slots', async () => {
@@ -121,8 +121,8 @@ describe('popover', () => {
       },
     })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-title')?.textContent).toContain('Slot Title')
-    expect(document.querySelector('.yc-popover-content')?.textContent).toContain('Slot Content')
+    expect(document.querySelector('.sue-popover-title')?.textContent).toContain('Slot Title')
+    expect(document.querySelector('.sue-popover-content')?.textContent).toContain('Slot Content')
   })
 
   it('ConfigProvider tooltip config should not leak into Popover', async () => {
@@ -147,10 +147,10 @@ describe('popover', () => {
 
     await flushPopoverTimer()
 
-    const popover = document.querySelector<HTMLElement>('.yc-popover')
+    const popover = document.querySelector<HTMLElement>('.sue-popover')
     expect(popover).not.toHaveClass('custom-tooltip-root')
 
-    const arrow = document.querySelector<HTMLElement>('.yc-popover-arrow')
+    const arrow = document.querySelector<HTMLElement>('.sue-popover-arrow')
     expect(arrow).not.toHaveStyle({ background: 'red' })
   })
 
@@ -170,7 +170,7 @@ describe('popover', () => {
     const triggerEl = document.getElementById('trigger-el')!
     triggerEl.click()
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover')).toBeNull()
+    expect(document.querySelector('.sue-popover')).toBeNull()
   })
 
   it('supports defaultOpen', async () => {
@@ -418,7 +418,7 @@ describe('popover', () => {
       },
     })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-arrow')).toBeTruthy()
+    expect(document.querySelector('.sue-popover-arrow')).toBeTruthy()
   })
 
   it('arrow={false} hides the arrow', async () => {
@@ -436,7 +436,7 @@ describe('popover', () => {
       },
     })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-arrow')).toBeNull()
+    expect(document.querySelector('.sue-popover-arrow')).toBeNull()
   })
 
   it('configProvider arrow prop controls popover arrow', async () => {
@@ -457,7 +457,7 @@ describe('popover', () => {
       },
     }, { attachTo: document.body })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-arrow')).toBeNull()
+    expect(document.querySelector('.sue-popover-arrow')).toBeNull()
   })
 
   it('component-level arrow overrides ConfigProvider arrow', async () => {
@@ -479,7 +479,7 @@ describe('popover', () => {
       },
     }, { attachTo: document.body })
     await flushPopoverTimer()
-    expect(document.querySelector('.yc-popover-arrow')).not.toBeNull()
+    expect(document.querySelector('.sue-popover-arrow')).not.toBeNull()
   })
 
   it('configProvider trigger prop controls popover trigger', async () => {
@@ -624,7 +624,7 @@ describe('popover', () => {
     await flushPopoverTimer()
 
     const snapshotContainer = document.createElement('div')
-    const popoverEl = document.querySelector('.yc-popover')
+    const popoverEl = document.querySelector('.sue-popover')
     if (popoverEl) {
       snapshotContainer.appendChild(popoverEl.cloneNode(true))
     }

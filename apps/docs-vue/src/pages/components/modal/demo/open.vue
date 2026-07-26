@@ -30,7 +30,7 @@ function openModal() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="openModal">
+  <sue-button type="primary" @click="openModal">
     Open with Modal.open
-  </yc-button>
+  </sue-button>
 </template>

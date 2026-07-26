@@ -25,14 +25,14 @@ function onPreventMouseDown(event: MouseEvent) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     mode="multiple"
     style="width: 100%"
     :options="options"
   >
     <template #tagRender="{ label, value: tagValue, closable, onClose }">
-      <yc-tag
+      <sue-tag
         :color="tagValue"
         :closable="closable"
         style="margin-inline-end: 4px"
@@ -40,7 +40,7 @@ function onPreventMouseDown(event: MouseEvent) {
         @close="onClose"
       >
         {{ label }}
-      </yc-tag>
+      </sue-tag>
     </template>
-  </yc-select>
+  </sue-select>
 </template>

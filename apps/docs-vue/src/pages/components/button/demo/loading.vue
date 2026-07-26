@@ -20,45 +20,45 @@ function enterLoading(index: number) {
 </script>
 
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-flex gap="small" align="center" wrap>
-      <yc-button type="primary" loading>
+  <sue-flex gap="small" vertical>
+    <sue-flex gap="small" align="center" wrap>
+      <sue-button type="primary" loading>
         Loading
-      </yc-button>
-      <yc-button type="primary" size="small" loading>
+      </sue-button>
+      <sue-button type="primary" size="small" loading>
         Loading
-      </yc-button>
-      <yc-button type="primary" loading>
+      </sue-button>
+      <sue-button type="primary" loading>
         <template #icon>
           <PoweroffOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" loading>
+      </sue-button>
+      <sue-button type="primary" loading>
         Loading Icon
         <template #loadingIcon>
           <SyncOutlined spin />
         </template>
-      </yc-button>
-    </yc-flex>
-    <yc-flex gap="small" wrap>
-      <yc-button type="primary" :loading="loadings[0]" @click="enterLoading(0)">
+      </sue-button>
+    </sue-flex>
+    <sue-flex gap="small" wrap>
+      <sue-button type="primary" :loading="loadings[0]" @click="enterLoading(0)">
         Icon Start
-      </yc-button>
-      <yc-button type="primary" :loading="loadings[2]" @click="enterLoading(2)">
+      </sue-button>
+      <sue-button type="primary" :loading="loadings[2]" @click="enterLoading(2)">
         IconEnd
-      </yc-button>
-      <yc-button type="primary" :loading="loadings[1]" @click="enterLoading(1)">
+      </sue-button>
+      <sue-button type="primary" :loading="loadings[1]" @click="enterLoading(1)">
         Icon Replace
         <template #icon>
           <PoweroffOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
+      </sue-button>
+      <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
           <PoweroffOutlined />
         </template>
-      </yc-button>
-      <yc-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
+      </sue-button>
+      <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
           <PoweroffOutlined />
         </template>
@@ -66,7 +66,7 @@ function enterLoading(index: number) {
           <SyncOutlined spin />
         </template>
         Loading Icon
-      </yc-button>
-    </yc-flex>
-  </yc-flex>
+      </sue-button>
+    </sue-flex>
+  </sue-flex>
 </template>

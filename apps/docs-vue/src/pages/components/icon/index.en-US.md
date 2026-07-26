@@ -174,13 +174,13 @@ This problem can be resolved by two steps below:
 If you must use static methods, you can put any of icon components just under `App`, what helps to avoid style impact caused by static methods.
 
 ```diff
-<yc-style-provider layer>
-  <yc-config-provider>
-    <yc-app>
+<sue-style-provider layer>
+  <sue-config-provider>
+    <sue-app>
 +     {/* any icon */}
 +     <RightOutlined />
       {/* your pages */}
-    </yc-app>
-  </yc-config-provider>
-</yc-style-provider>
+    </sue-app>
+  </sue-config-provider>
+</sue-style-provider>
 ```

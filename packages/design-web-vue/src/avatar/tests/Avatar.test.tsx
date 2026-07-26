@@ -14,8 +14,8 @@ describe('avatar', () => {
         default: () => 'U',
       },
     })
-    expect(wrapper.find('.yc-avatar').exists()).toBe(true)
-    expect(wrapper.find('.yc-avatar-circle').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar-circle').exists()).toBe(true)
   })
 
   it('should render square shape', () => {
@@ -27,7 +27,7 @@ describe('avatar', () => {
         default: () => 'U',
       },
     })
-    expect(wrapper.find('.yc-avatar-square').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar-square').exists()).toBe(true)
   })
 
   it('should render different sizes', () => {
@@ -38,14 +38,14 @@ describe('avatar', () => {
         slots: { default: () => 'U' },
       })
       if (size === 'large') {
-        expect(wrapper.find('.yc-avatar-lg').exists()).toBe(true)
+        expect(wrapper.find('.sue-avatar-lg').exists()).toBe(true)
       }
       else if (size === 'small') {
-        expect(wrapper.find('.yc-avatar-sm').exists()).toBe(true)
+        expect(wrapper.find('.sue-avatar-sm').exists()).toBe(true)
       }
       else {
-        expect(wrapper.find('.yc-avatar-lg').exists()).toBe(false)
-        expect(wrapper.find('.yc-avatar-sm').exists()).toBe(false)
+        expect(wrapper.find('.sue-avatar-lg').exists()).toBe(false)
+        expect(wrapper.find('.sue-avatar-sm').exists()).toBe(false)
       }
     })
   })
@@ -55,7 +55,7 @@ describe('avatar', () => {
       props: { size: { xs: 24, sm: 32, md: 40, lg: 64 } },
       slots: { default: () => 'U' },
     })
-    expect(wrapper.find('.yc-avatar').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar').exists()).toBe(true)
   })
 
   it('should render with custom number size', () => {
@@ -63,7 +63,7 @@ describe('avatar', () => {
       props: { size: 64 },
       slots: { default: () => 'U' },
     })
-    const style = wrapper.find('.yc-avatar').attributes('style')
+    const style = wrapper.find('.sue-avatar').attributes('style')
     expect(style).toContain('width: 64px')
     expect(style).toContain('height: 64px')
   })
@@ -74,7 +74,7 @@ describe('avatar', () => {
         src: 'https://example.com/avatar.png',
       },
     })
-    expect(wrapper.find('.yc-avatar-image').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar-image').exists()).toBe(true)
     expect(wrapper.find('img').exists()).toBe(true)
     expect(wrapper.find('img').attributes('src')).toBe('https://example.com/avatar.png')
   })
@@ -164,7 +164,7 @@ describe('avatar', () => {
         icon: h(UserOutlined),
       },
     })
-    expect(wrapper.find('.yc-avatar-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar-icon').exists()).toBe(true)
     expect(wrapper.find('.anticon-user').exists()).toBe(true)
   })
 
@@ -184,7 +184,7 @@ describe('avatar', () => {
       },
       attachTo: document.body,
     })
-    expect(wrapper.find('.yc-avatar-string').exists()).toBe(true)
+    expect(wrapper.find('.sue-avatar-string').exists()).toBe(true)
     expect(wrapper.text()).toContain('TestUser')
     wrapper.unmount()
   })
@@ -220,8 +220,8 @@ describe('avatar.Group', () => {
         <Avatar>C</Avatar>
       </Avatar.Group>
     ))
-    expect(wrapper.find('.yc-avatar-group').exists()).toBe(true)
-    expect(wrapper.findAll('.yc-avatar').length).toBe(3)
+    expect(wrapper.find('.sue-avatar-group').exists()).toBe(true)
+    expect(wrapper.findAll('.sue-avatar').length).toBe(3)
   })
 
   it('should pass size to children', () => {
@@ -231,9 +231,9 @@ describe('avatar.Group', () => {
         <Avatar>B</Avatar>
       </Avatar.Group>
     ))
-    const avatars = wrapper.findAll('.yc-avatar')
+    const avatars = wrapper.findAll('.sue-avatar')
     avatars.forEach((avatar) => {
-      expect(avatar.classes()).toContain('yc-avatar-sm')
+      expect(avatar.classes()).toContain('sue-avatar-sm')
     })
   })
 
@@ -244,9 +244,9 @@ describe('avatar.Group', () => {
         <Avatar>B</Avatar>
       </Avatar.Group>
     ))
-    const avatars = wrapper.findAll('.yc-avatar')
+    const avatars = wrapper.findAll('.sue-avatar')
     avatars.forEach((avatar) => {
-      expect(avatar.classes()).toContain('yc-avatar-square')
+      expect(avatar.classes()).toContain('sue-avatar-square')
     })
   })
 
@@ -260,7 +260,7 @@ describe('avatar.Group', () => {
       </Avatar.Group>
     ))
     // 2 visible + 1 "+2" avatar
-    const avatars = wrapper.findAll('.yc-avatar')
+    const avatars = wrapper.findAll('.sue-avatar')
     expect(avatars.length).toBe(3)
     expect(avatars[2].text()).toBe('+2')
   })

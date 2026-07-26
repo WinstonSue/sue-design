@@ -14,25 +14,25 @@ const rangeValue = shallowRef<[string | null, string | null] | null>(['09:30:00'
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-space>
-      <yc-time-picker
+  <sue-space vertical :size="12">
+    <sue-space>
+      <sue-time-picker
         v-model:value="singleValue"
         value-format="HH:mm:ss"
         format="HH:mm:ss"
         allow-clear
       />
       <span>value: {{ singleValue ?? 'null' }}</span>
-    </yc-space>
+    </sue-space>
 
-    <yc-space>
-      <yc-time-range-picker
+    <sue-space>
+      <sue-time-range-picker
         v-model:value="rangeValue"
         value-format="HH:mm:ss"
         format="HH:mm:ss"
         allow-clear
       />
       <span>value: {{ rangeValue ? `${rangeValue[0]} ~ ${rangeValue[1]}` : 'null' }}</span>
-    </yc-space>
-  </yc-space>
+    </sue-space>
+  </sue-space>
 </template>

@@ -41,12 +41,12 @@ describe('timeline.semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-timeline').classes()).toContain('fn-root-start')
-    expect(wrapper.find('.yc-timeline-item').classes()).toContain('fn-item-start')
-    expect(wrapper.find('.yc-timeline-item-icon').classes()).toContain('fn-icon-start')
-    expect(wrapper.find('.yc-timeline-item-title').classes()).toContain('fn-title-start')
-    expect(wrapper.find('.yc-timeline-item-content').classes()).toContain('fn-content-start')
-    expect(wrapper.find('.yc-timeline-item-rail').classes()).toContain('fn-rail-start')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('fn-root-start')
+    expect(wrapper.find('.sue-timeline-item').classes()).toContain('fn-item-start')
+    expect(wrapper.find('.sue-timeline-item-icon').classes()).toContain('fn-icon-start')
+    expect(wrapper.find('.sue-timeline-item-title').classes()).toContain('fn-title-start')
+    expect(wrapper.find('.sue-timeline-item-content').classes()).toContain('fn-content-start')
+    expect(wrapper.find('.sue-timeline-item-rail').classes()).toContain('fn-rail-start')
   })
 
   it('should support styles as function', () => {
@@ -70,7 +70,7 @@ describe('timeline.semantic', () => {
     })
 
     expect(stylesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-timeline').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-timeline').attributes('style')).toContain('color: rgb(255, 0, 0)')
   })
 
   // ===================== Function Reactivity =====================
@@ -87,10 +87,10 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').classes()).toContain('mode-start-root')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('mode-start-root')
 
     await wrapper.setProps({ mode: 'end' })
-    expect(wrapper.find('.yc-timeline').classes()).toContain('mode-end-root')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('mode-end-root')
   })
 
   it('should react to styles function when props change', async () => {
@@ -106,10 +106,10 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-timeline').attributes('style')).toContain('color: rgb(255, 0, 0)')
 
     await wrapper.setProps({ mode: 'end' })
-    expect(wrapper.find('.yc-timeline').attributes('style')).toContain('color: rgb(0, 0, 255)')
+    expect(wrapper.find('.sue-timeline').attributes('style')).toContain('color: rgb(0, 0, 255)')
   })
 
   // ===================== Object Form =====================
@@ -128,12 +128,12 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-timeline-item').classes()).toContain('obj-item')
-    expect(wrapper.find('.yc-timeline-item-icon').classes()).toContain('obj-icon')
-    expect(wrapper.find('.yc-timeline-item-title').classes()).toContain('obj-title')
-    expect(wrapper.find('.yc-timeline-item-content').classes()).toContain('obj-content')
-    expect(wrapper.find('.yc-timeline-item-rail').classes()).toContain('obj-rail')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-timeline-item').classes()).toContain('obj-item')
+    expect(wrapper.find('.sue-timeline-item-icon').classes()).toContain('obj-icon')
+    expect(wrapper.find('.sue-timeline-item-title').classes()).toContain('obj-title')
+    expect(wrapper.find('.sue-timeline-item-content').classes()).toContain('obj-content')
+    expect(wrapper.find('.sue-timeline-item-rail').classes()).toContain('obj-rail')
   })
 
   it('should apply object styles to all semantic elements', () => {
@@ -151,12 +151,12 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').attributes('style')).toContain('background-color: rgb(245, 245, 245)')
-    expect(wrapper.find('.yc-timeline-item').attributes('style')).toContain('margin: 4px')
-    expect(wrapper.find('.yc-timeline-item-icon').attributes('style')).toContain('border-color: rgb(0, 128, 0)')
-    expect(wrapper.find('.yc-timeline-item-title').attributes('style')).toContain('font-weight: bold')
-    expect(wrapper.find('.yc-timeline-item-content').attributes('style')).toContain('font-style: italic')
-    expect(wrapper.find('.yc-timeline-item-rail').attributes('style')).toContain('border-width: 2px')
+    expect(wrapper.find('.sue-timeline').attributes('style')).toContain('background-color: rgb(245, 245, 245)')
+    expect(wrapper.find('.sue-timeline-item').attributes('style')).toContain('margin: 4px')
+    expect(wrapper.find('.sue-timeline-item-icon').attributes('style')).toContain('border-color: rgb(0, 128, 0)')
+    expect(wrapper.find('.sue-timeline-item-title').attributes('style')).toContain('font-weight: bold')
+    expect(wrapper.find('.sue-timeline-item-content').attributes('style')).toContain('font-style: italic')
+    expect(wrapper.find('.sue-timeline-item-rail').attributes('style')).toContain('border-width: 2px')
   })
 
   // ===================== Absent Elements =====================
@@ -174,9 +174,9 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-timeline-item').classes()).toContain('obj-item')
-    expect(wrapper.find('.yc-timeline-item-content').classes()).toContain('obj-content')
+    expect(wrapper.find('.sue-timeline').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-timeline-item').classes()).toContain('obj-item')
+    expect(wrapper.find('.sue-timeline-item-content').classes()).toContain('obj-content')
   })
 
   it('should not break with empty items array', () => {
@@ -189,8 +189,8 @@ describe('timeline.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-timeline').classes()).toContain('obj-root')
-    expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(0)
+    expect(wrapper.find('.sue-timeline').classes()).toContain('obj-root')
+    expect(wrapper.findAll('li.sue-timeline-item')).toHaveLength(0)
   })
 
   // ===================== Combined classes and styles =====================
@@ -203,7 +203,7 @@ describe('timeline.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-timeline')
+    const root = wrapper.find('.sue-timeline')
     expect(root.classes()).toContain('combined-root')
     expect(root.attributes('style')).toContain('padding: 16px')
   })

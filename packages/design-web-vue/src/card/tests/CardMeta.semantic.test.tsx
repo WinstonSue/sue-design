@@ -29,27 +29,27 @@ describe('cardMeta semantic DOM', () => {
     })
 
     // root
-    const root = wrapper.find('.yc-card-meta')
+    const root = wrapper.find('.sue-card-meta')
     expect(root.classes()).toContain('custom-root')
     expect(root.attributes('style')).toContain('margin: 10px')
 
     // avatar
-    const avatar = wrapper.find('.yc-card-meta-avatar')
+    const avatar = wrapper.find('.sue-card-meta-avatar')
     expect(avatar.classes()).toContain('custom-avatar')
     expect(avatar.attributes('style')).toContain('width: 40px')
 
     // section
-    const section = wrapper.find('.yc-card-meta-section')
+    const section = wrapper.find('.sue-card-meta-section')
     expect(section.classes()).toContain('custom-section')
     expect(section.attributes('style')).toContain('padding: 5px')
 
     // title
-    const title = wrapper.find('.yc-card-meta-title')
+    const title = wrapper.find('.sue-card-meta-title')
     expect(title.classes()).toContain('custom-title')
     expect(title.attributes('style')).toContain('font-size: 16px')
 
     // description
-    const description = wrapper.find('.yc-card-meta-description')
+    const description = wrapper.find('.sue-card-meta-description')
     expect(description.classes()).toContain('custom-description')
     expect(description.attributes('style')).toContain('color: gray')
   })
@@ -81,11 +81,11 @@ describe('cardMeta semantic DOM', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
 
-    const root = wrapper.find('.yc-card-meta')
+    const root = wrapper.find('.sue-card-meta')
     expect(root.classes()).toContain('fn-initial')
     expect(root.attributes('style')).toContain('padding: 10px')
 
-    const title = wrapper.find('.yc-card-meta-title')
+    const title = wrapper.find('.sue-card-meta-title')
     expect(title.classes()).toContain('fn-title-initial')
 
     // Test reactivity

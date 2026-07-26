@@ -71,15 +71,15 @@ const classes = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-tree
+  <sue-flex vertical gap="middle">
+    <sue-tree
       :tree-data="treeData"
       :classes="classes"
       auto-expand-parent
       checkable
       :styles="styles"
     />
-    <yc-tree
+    <sue-tree
       v-model:expanded-keys="expandedKeys"
       v-model:selected-keys="selectedKeys"
       v-model:checked-keys="checkedKeys"
@@ -89,7 +89,7 @@ const classes = {
       :checkable="false"
       :styles="stylesFn"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style>

@@ -30,7 +30,7 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="getValueProps"
     :model="model"
     :label-col="{ span: 8 }"
@@ -38,14 +38,14 @@ function handleFinish(values: any) {
     style="max-width: 600px"
     @finish="handleFinish"
   >
-    <yc-form-item label="Date" name="date" :rules="[{ required: true }]">
-      <yc-date-picker v-model:value="dateValue" style="width: 100%" />
-    </yc-form-item>
+    <sue-form-item label="Date" name="date" :rules="[{ required: true }]">
+      <sue-date-picker v-model:value="dateValue" style="width: 100%" />
+    </sue-form-item>
 
-    <yc-form-item :label="null">
-      <yc-button type="primary" html-type="submit">
+    <sue-form-item :label="null">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>

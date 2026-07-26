@@ -74,7 +74,7 @@ function filter(inputValue: string, path: Option[]) {
 </script>
 
 <template>
-  <yc-cascader
+  <sue-cascader
     :options="options"
     :show-search="{ filter, onSearch: handleSearch } as any"
     placeholder="Please select"

@@ -5,7 +5,7 @@ import Base from '../Base'
 import Paragraph from '../EditableParagraph'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-editable-text'
+const prefixCls = 'sue-editable-text'
 const styleSupportState = vi.hoisted(() => ({ value: false }))
 
 // Mock copy util to avoid clipboard issues

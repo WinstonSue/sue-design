@@ -56,7 +56,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-config-provider
+  <sue-config-provider
     :theme="{
       components: {
         Cascader: {
@@ -65,6 +65,6 @@ const onChange: CascaderEmits['change'] = (value) => {
       },
     }"
   >
-    <yc-cascader :options="options" placeholder="Please select" @change="onChange" />
-  </yc-config-provider>
+    <sue-cascader :options="options" placeholder="Please select" @change="onChange" />
+  </sue-config-provider>
 </template>

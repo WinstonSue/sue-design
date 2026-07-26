@@ -48,7 +48,7 @@ describe('color-picker gradient', () => {
     })
     await flushColorPickerTimer()
 
-    const gradientInput = document.querySelectorAll<HTMLElement>('.yc-segmented-item-input')[1]
+    const gradientInput = document.querySelectorAll<HTMLElement>('.sue-segmented-item-input')[1]
     expect(gradientInput).toBeTruthy()
     gradientInput?.click()
     await flushColorPickerTimer()
@@ -75,7 +75,7 @@ describe('color-picker gradient', () => {
     })
     await flushColorPickerTimer()
 
-    const singleInput = document.querySelector<HTMLElement>('.yc-segmented-item-input')
+    const singleInput = document.querySelector<HTMLElement>('.sue-segmented-item-input')
     expect(singleInput).toBeTruthy()
     singleInput?.click()
     await flushColorPickerTimer()
@@ -103,7 +103,7 @@ describe('color-picker gradient', () => {
     })
     await flushColorPickerTimer()
 
-    const handle = document.querySelector<HTMLElement>('.yc-slider-handle-1')
+    const handle = document.querySelector<HTMLElement>('.sue-slider-handle-1')
     expect(handle).toBeTruthy()
     handle?.dispatchEvent(new KeyboardEvent('keydown', { key: 'Delete', bubbles: true }))
     await flushColorPickerTimer()
@@ -126,7 +126,7 @@ describe('color-picker gradient', () => {
     })
     await flushColorPickerTimer()
 
-    expect(document.querySelector('.yc-color-picker-gradient-slider')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker-gradient-slider')).toBeTruthy()
   })
 
   it('does not crash with empty gradient value', async () => {
@@ -140,7 +140,7 @@ describe('color-picker gradient', () => {
     })
 
     await flushColorPickerTimer()
-    expect(document.querySelector('.yc-color-picker')).toBeTruthy()
+    expect(document.querySelector('.sue-color-picker')).toBeTruthy()
     wrapper.unmount()
   })
 })

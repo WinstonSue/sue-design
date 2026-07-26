@@ -26,7 +26,7 @@ function getGradientColor(percentage: number) {
 </script>
 
 <template>
-  <yc-slider
+  <sue-slider
     v-model:value="value"
     range
     :styles="{

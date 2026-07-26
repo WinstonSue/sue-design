@@ -161,7 +161,7 @@ const Empty = defineComponent<
     }
   },
   {
-    name: 'YcEmpty',
+    name: 'SueEmpty',
   },
 )
 

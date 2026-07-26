@@ -36,15 +36,15 @@ const multiValue4 = shallowRef(['Bamboo'])
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-select
+  <sue-space wrap>
+    <sue-select
       v-model:value="value1"
       style="width: 120px"
       allow-clear
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value2"
       placeholder="Select a option"
       style="width: 120px; height: 60px"
@@ -52,7 +52,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value3"
       placeholder="Select a option"
       style="width: 120px"
@@ -60,7 +60,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value4"
       mode="multiple"
       placeholder="Select a option"
@@ -69,7 +69,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value5"
       mode="multiple"
       placeholder="Select a option"
@@ -79,7 +79,7 @@ const multiValue4 = shallowRef(['Bamboo'])
     />
 
     <!-- Cascader placeholder -->
-    <!-- <yc-cascader
+    <!-- <sue-cascader
       placeholder="Select a option"
       style="width: 120px; height: 60px"
       allow-clear
@@ -87,7 +87,7 @@ const multiValue4 = shallowRef(['Bamboo'])
     /> -->
 
     <!-- TreeSelect placeholder -->
-    <!-- <yc-tree-select
+    <!-- <sue-tree-select
       show-search
       style="width: 120px; height: 60px"
       placeholder="Please select"
@@ -103,7 +103,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       ]"
     /> -->
 
-    <yc-select
+    <sue-select
       v-model:value="value6"
       prefix="Hello World"
       mode="multiple"
@@ -113,7 +113,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value7"
       mode="multiple"
       style="width: 200px"
@@ -123,7 +123,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       :options="options"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value8"
       style="width: 200px"
       placeholder="请选择"
@@ -134,7 +134,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       status="error"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value9"
       style="width: 100px"
       prefix="Hi"
@@ -145,7 +145,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       variant="filled"
     />
 
-    <yc-select
+    <sue-select
       v-model:value="value10"
       style="width: 100px"
       prefix="Hi"
@@ -157,13 +157,13 @@ const multiValue4 = shallowRef(['Bamboo'])
     />
 
     <!-- Form examples would require Form component implementation -->
-  </yc-space>
+  </sue-space>
 
   <!-- Test for align -->
-  <yc-flex vertical style="width: 200px">
+  <sue-flex vertical style="width: 200px">
     <!-- Single -->
-    <yc-input v-model:value="inputValue" prefix="Hi" placeholder="Input" allow-clear />
-    <yc-select
+    <sue-input v-model:value="inputValue" prefix="Hi" placeholder="Input" allow-clear />
+    <sue-select
       v-model:value="singleValue1"
       prefix="Hi"
       placeholder="Single"
@@ -171,7 +171,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       allow-clear
       show-search
     />
-    <yc-select
+    <sue-select
       v-model:value="singleValue2"
       prefix="Hi"
       placeholder="Single"
@@ -180,14 +180,14 @@ const multiValue4 = shallowRef(['Bamboo'])
       show-search
     />
     <!-- Multiple -->
-    <yc-select
+    <sue-select
       v-model:value="multiValue1"
       placeholder="Multiple"
       :options="options"
       allow-clear
       mode="multiple"
     />
-    <yc-select
+    <sue-select
       v-model:value="multiValue2"
       prefix="Hi"
       placeholder="Multiple"
@@ -195,7 +195,7 @@ const multiValue4 = shallowRef(['Bamboo'])
       allow-clear
       mode="multiple"
     />
-    <yc-select
+    <sue-select
       v-model:value="multiValue3"
       prefix="Hi"
       placeholder="Multiple"
@@ -203,12 +203,12 @@ const multiValue4 = shallowRef(['Bamboo'])
       allow-clear
       mode="multiple"
     />
-    <yc-select
+    <sue-select
       v-model:value="multiValue4"
       placeholder="Multiple"
       :options="options"
       allow-clear
       mode="multiple"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

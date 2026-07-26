@@ -80,7 +80,7 @@ const onSelect: TreeEmits['select'] = (selectedKeysValue, info) => {
 </script>
 
 <template>
-  <yc-tree
+  <sue-tree
     checkable
     :expanded-keys="expandedKeys"
     :auto-expand-parent="autoExpandParent"

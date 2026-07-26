@@ -122,24 +122,24 @@ onUnmounted(() => {
 <template>
   <div
     ref="containerRef"
-    class="yc-doc-demo-group"
+    class="sue-doc-demo-group"
     :style="containerStyle"
     :class="pageInfo?.frontmatter?.demo?.class"
   >
-    <section v-for="(col, index) in columns" :key="index" class="yc-doc-demo-column">
+    <section v-for="(col, index) in columns" :key="index" class="sue-doc-demo-column">
       <component :is="() => col" />
     </section>
   </div>
 </template>
 
 <style lang="less" scoped>
-.yc-doc-demo-group {
+.sue-doc-demo-group {
   display: flex;
   margin: calc(var(--gap) * -1);
   margin-bottom: 24px;
 }
 
-.yc-doc-demo-column {
+.sue-doc-demo-column {
   flex: 1;
   padding: var(--gap);
   width: 0; // 配合 flex: 1 确保等宽

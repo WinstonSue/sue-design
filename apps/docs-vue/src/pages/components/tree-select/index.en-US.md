@@ -163,7 +163,7 @@ You can ref Select [FAQ](/components/select).
 In earlier version, `loadData` will be triggered when searching. But we got feedback that it will block network when inputting. So we change it to not trigger `loadData` when searching. But you can still handle async logic by `filterTreeNode`:
 
 ```html
-<yc-tree-select
+<sue-tree-select
   :filterTreeNode="(input, treeNode) => {
     const match = YOUR_LOGIC_HERE;
 

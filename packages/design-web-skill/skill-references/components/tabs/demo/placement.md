@@ -31,23 +31,23 @@ const items: TabItem[] = Array.from({ length: 3 }).map((_, i) => {
 </script>
 
 <template>
-  <yc-space style="margin-bottom: 24px;">
+  <sue-space style="margin-bottom: 24px;">
     Tab placement:
-    <yc-radio-group v-model:value="tabPlacement">
-      <yc-radio-button value="top">
+    <sue-radio-group v-model:value="tabPlacement">
+      <sue-radio-button value="top">
         top
-      </yc-radio-button>
-      <yc-radio-button value="bottom">
+      </sue-radio-button>
+      <sue-radio-button value="bottom">
         bottom
-      </yc-radio-button>
-      <yc-radio-button value="start">
+      </sue-radio-button>
+      <sue-radio-button value="start">
         start
-      </yc-radio-button>
-      <yc-radio-button value="end">
+      </sue-radio-button>
+      <sue-radio-button value="end">
         end
-      </yc-radio-button>
-    </yc-radio-group>
-  </yc-space>
-  <yc-tabs :tab-placement="tabPlacement" :items="items" />
+      </sue-radio-button>
+    </sue-radio-group>
+  </sue-space>
+  <sue-tabs :tab-placement="tabPlacement" :items="items" />
 </template>
 ```

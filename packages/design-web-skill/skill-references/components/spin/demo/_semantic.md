@@ -33,7 +33,7 @@ const semantics = computed(() => [
           justifyContent: 'center',
         }"
       >
-        <yc-spin :percent="0" :classes="classes" />
+        <sue-spin :percent="0" :classes="classes" />
       </div>
     </template>
   </SemanticPreview>

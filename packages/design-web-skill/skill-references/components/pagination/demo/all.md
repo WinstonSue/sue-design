@@ -14,7 +14,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
 
 <template>
-  <yc-pagination
+  <sue-pagination
     :total="85"
     show-size-changer
     show-quick-jumper

@@ -60,7 +60,7 @@ const dataSource: DataType[] = [
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :row-selection="{}"
     :expandable="{ expandedRowRender: record => record.description }"

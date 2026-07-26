@@ -16,9 +16,9 @@ const value3 = ref(0)
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-rate v-model:value="value1" :character="h(HeartOutlined)" allow-half />
-    <yc-rate v-model:value="value2" character="A" allow-half style="font-size: 36px" />
-    <yc-rate v-model:value="value3" character="好" allow-half />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-rate v-model:value="value1" :character="h(HeartOutlined)" allow-half />
+    <sue-rate v-model:value="value2" character="A" allow-half style="font-size: 36px" />
+    <sue-rate v-model:value="value3" character="好" allow-half />
+  </sue-flex>
 </template>

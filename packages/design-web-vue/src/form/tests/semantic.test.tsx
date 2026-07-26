@@ -28,15 +28,15 @@ describe('form.Semantic', () => {
       attachTo: document.body,
     })
 
-    const form = wrapper.find('form.yc-form')
+    const form = wrapper.find('form.sue-form')
     expect(form.classes()).toContain('form-root-custom')
     expect((form.element as HTMLElement).style.borderWidth).toBe('2px')
 
-    const label = wrapper.find('.yc-form-item-label > label')
+    const label = wrapper.find('.sue-form-item-label > label')
     expect(label.classes()).toContain('form-label-custom')
     expect((label.element as HTMLElement).style.color).toBe('rgb(255, 0, 0)')
 
-    const content = wrapper.find('.yc-form-item-control-input-content')
+    const content = wrapper.find('.sue-form-item-control-input-content')
     expect(content.classes()).toContain('form-content-custom')
     expect((content.element as HTMLElement).style.backgroundColor).toBe('rgb(240, 248, 255)')
 
@@ -80,8 +80,8 @@ describe('form.Semantic', () => {
 
     expect(wrapper.find('form').classes()).toContain('layout-vertical')
     expect((wrapper.find('form').element as HTMLElement).style.paddingTop).toBe('8px')
-    expect(wrapper.find('.yc-form-item-label > label').classes()).toContain('label-fn')
-    expect(wrapper.find('.yc-form-item-control-input-content').classes()).toContain('content-fn')
+    expect(wrapper.find('.sue-form-item-label > label').classes()).toContain('label-fn')
+    expect(wrapper.find('.sue-form-item-control-input-content').classes()).toContain('content-fn')
 
     wrapper.unmount()
   })
@@ -98,7 +98,7 @@ describe('form.Semantic', () => {
       attachTo: document.body,
     })
 
-    const label = wrapper.find('.yc-form-item-label > label')
+    const label = wrapper.find('.sue-form-item-label > label')
     expect(label.attributes('class')).toBeUndefined()
 
     wrapper.unmount()

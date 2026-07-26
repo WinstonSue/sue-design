@@ -74,7 +74,7 @@ fetchData()
 </script>
 
 <template>
-  <yc-table
+  <sue-table
     :columns="columns"
     :data-source="dataSource"
     :pagination="pagination"

@@ -17,12 +17,12 @@ function hide() {
 </script>
 
 <template>
-  <yc-popover v-model:open="open" title="Title" trigger="click">
+  <sue-popover v-model:open="open" title="Title" trigger="click">
     <template #content>
       <a href="" @click.prevent="hide">Close</a>
     </template>
-    <yc-button type="primary">
+    <sue-button type="primary">
       Click me
-    </yc-button>
-  </yc-popover>
+    </sue-button>
+  </sue-popover>
 </template>

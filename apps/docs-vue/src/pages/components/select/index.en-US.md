@@ -187,7 +187,7 @@ You can control it by `open` prop.
 Select will close when it lose focus. You can prevent event to handle this:
 
 ```html
-  <yc-select>
+  <sue-select>
     <template #popupRender>
       <div
         @mousedown="(e) => {
@@ -198,7 +198,7 @@ Select will close when it lose focus. You can prevent event to handle this:
         Some Content
       </div>
     </template>
-  </yc-select>
+  </sue-select>
 ```
 
 ### Why sometimes customize Option cause scroll break? {#faq-custom-option-scroll}
@@ -206,7 +206,7 @@ Select will close when it lose focus. You can prevent event to handle this:
 Virtual scroll internal set item height as `24px`. You need to adjust `listItemHeight` when your option height is less and `listHeight` config list container height:
 
 ```html
-  <yc-select :list-item-height="10" :list-height="250" />
+  <sue-select :list-item-height="10" :list-height="250" />
 ```
 
 Note: `listItemHeight` and `listHeight` are internal props. Please only modify when necessary.
@@ -222,7 +222,7 @@ Default virtual scrolling will create a mock element to simulate an accessible b
 If you don't want a drop-down menu to appear automatically after clicking on an element (such as a close icon), you can prevent the `mousedown` event from propagating on it.
 
 ```html
-  <yc-select>
+  <sue-select>
     <template #tagRender="{ closable, label, onClose }">
       <span class="border">
         &#123;&#123; label &#125;&#125;
@@ -236,5 +236,5 @@ If you don't want a drop-down menu to appear automatically after clicking on an 
         </span>
       </span>
     </template>
-  </yc-select>
+  </sue-select>
 ```

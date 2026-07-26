@@ -103,13 +103,13 @@ describe('affix Render', () => {
     await waitAffixFrame()
 
     await movePlaceholder(0)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeFalsy()
 
     await movePlaceholder(-100)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeTruthy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeTruthy()
 
     await movePlaceholder(0)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeFalsy()
 
     wrapper.unmount()
   })
@@ -132,13 +132,13 @@ describe('affix Render', () => {
     await waitAffixFrame()
 
     await movePlaceholder(300)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeTruthy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeTruthy()
 
     await movePlaceholder(0)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeFalsy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeFalsy()
 
     await movePlaceholder(300)
-    expect(wrapper.element.querySelector('.yc-affix')).toBeTruthy()
+    expect(wrapper.element.querySelector('.sue-affix')).toBeTruthy()
 
     wrapper.unmount()
   })
@@ -154,7 +154,7 @@ describe('affix Render', () => {
 
     await movePlaceholder(-100)
     expect(onChange).toHaveBeenLastCalledWith(true)
-    expect(wrapper.element.querySelector('.yc-affix')).toHaveStyle({ top: '0px' })
+    expect(wrapper.element.querySelector('.sue-affix')).toHaveStyle({ top: '0px' })
 
     await movePlaceholder(100)
     expect(onChange).toHaveBeenLastCalledWith(false)
@@ -164,7 +164,7 @@ describe('affix Render', () => {
 
     await wrapper.setProps({ offsetTop: 10 })
     await waitAffixFrame()
-    expect(wrapper.element.querySelector('.yc-affix')).toHaveStyle({ top: '10px' })
+    expect(wrapper.element.querySelector('.sue-affix')).toHaveStyle({ top: '10px' })
 
     wrapper.unmount()
   })
@@ -184,7 +184,7 @@ describe('affix Render', () => {
       await wrapper.setProps({ target: () => null })
 
       expect(wrapper.element.querySelector('div[aria-hidden="true"]')).toBeNull()
-      expect(wrapper.element.querySelector('.yc-affix')?.getAttribute('style')).toBeUndefined()
+      expect(wrapper.element.querySelector('.sue-affix')?.getAttribute('style')).toBeUndefined()
 
       wrapper.unmount()
     })
@@ -212,7 +212,7 @@ describe('affix Render', () => {
       window.dispatchEvent(new Event('scroll'))
       await waitAffixFrame()
 
-      expect(wrapper.element.querySelector('.yc-affix')).toBeTruthy()
+      expect(wrapper.element.querySelector('.sue-affix')).toBeTruthy()
 
       wrapper.unmount()
     })
@@ -224,7 +224,7 @@ describe('affix Render', () => {
       })
       await waitAffixFrame()
 
-      const affixStyleEle = wrapper.element.querySelector('.yc-affix')
+      const affixStyleEle = wrapper.element.querySelector('.sue-affix')
       const firstAffixStyle = affixStyleEle ? affixStyleEle.getAttribute('style') : null
 
       await wrapper.setProps({ style: { display: 'none' } })
@@ -249,13 +249,13 @@ describe('affix Render', () => {
       await waitAffixFrame()
       await movePlaceholder(300)
       expect(wrapper.element.querySelector('div[aria-hidden="true"]')).toBeTruthy()
-      expect(wrapper.element.querySelector('.yc-affix')?.getAttribute('style')).toBeTruthy()
+      expect(wrapper.element.querySelector('.sue-affix')?.getAttribute('style')).toBeTruthy()
 
       wrapper.unmount()
     })
 
     // Trigger inner and outer element for the two <ResizeObserver>s.
-    ;['.yc-btn', '.placeholder'].forEach((selector) => {
+    ;['.sue-btn', '.placeholder'].forEach((selector) => {
       it(`trigger listener when size change: ${selector}`, async () => {
         document.body.innerHTML = '<div id="mounter" />'
         const wrapper = mount(AffixMounter, {
@@ -272,7 +272,7 @@ describe('affix Render', () => {
         }
 
         // After resize, Affix should have recalculated its position
-        expect(wrapper.element.querySelector('.yc-affix')).toBeDefined()
+        expect(wrapper.element.querySelector('.sue-affix')).toBeDefined()
 
         wrapper.unmount()
       })
@@ -306,7 +306,7 @@ describe('affix Render', () => {
         } as DOMRect
       }
 
-      if (this.className.includes('yc-affix')) {
+      if (this.className.includes('sue-affix')) {
         const height = this.style.height ? Number.parseFloat(this.style.height) : 30
         return {
           top: 300,
@@ -317,7 +317,7 @@ describe('affix Render', () => {
         } as DOMRect
       }
 
-      if (this.className.includes('yc-btn')) {
+      if (this.className.includes('sue-btn')) {
         return { top: 0, bottom: 30, left: 0, width: 100, height: 30 } as DOMRect
       }
 
@@ -339,7 +339,7 @@ describe('affix Render', () => {
       await movePlaceholder(300)
 
       const placeholder = wrapper.element.querySelector('div[aria-hidden="true"]') as HTMLDivElement | null
-      const affix = wrapper.element.querySelector('.yc-affix')
+      const affix = wrapper.element.querySelector('.sue-affix')
 
       expect(placeholder).not.toBeNull()
       expect(placeholder).toHaveStyle({ height: '30px' })

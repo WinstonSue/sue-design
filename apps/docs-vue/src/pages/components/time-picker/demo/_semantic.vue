@@ -29,13 +29,13 @@ const divRef = ref<HTMLDivElement | null>(null)
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-flex ref="divRef" vertical :style="{ alignSelf: 'flex-start' }" gap="middle" align="center">
-        <yc-segmented
+      <sue-flex ref="divRef" vertical :style="{ alignSelf: 'flex-start' }" gap="middle" align="center">
+        <sue-segmented
           :options="['Single', 'Multiple']"
           :value="type"
           @change="(val: 'Single' | 'Multiple') => type = val"
         />
-        <yc-time-picker
+        <sue-time-picker
           v-if="type === 'Single'"
           :z-index="1"
           open
@@ -46,8 +46,8 @@ const divRef = ref<HTMLDivElement | null>(null)
           <template #prefix>
             <SmileOutlined />
           </template>
-        </yc-time-picker>
-        <yc-time-range-picker
+        </sue-time-picker>
+        <sue-time-range-picker
           v-else
           :z-index="1"
           open
@@ -58,8 +58,8 @@ const divRef = ref<HTMLDivElement | null>(null)
           <template #prefix>
             <SmileOutlined />
           </template>
-        </yc-time-range-picker>
-      </yc-flex>
+        </sue-time-range-picker>
+      </sue-flex>
     </template>
   </SemanticPreview>
 </template>

@@ -60,13 +60,13 @@ const onRow: TableProps['onRow'] = record => ({
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource" :on-row="onRow">
+  <sue-table :columns="columns" :data-source="dataSource" :on-row="onRow">
     <template #bodyCell="{ column, record }">
       <template v-if="column.key === 'sort'">
         <span class="drag-handle color-text-tertiary" draggable="true" @dragstart="onHandleDragStart(record, $event)">::</span>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style scoped>

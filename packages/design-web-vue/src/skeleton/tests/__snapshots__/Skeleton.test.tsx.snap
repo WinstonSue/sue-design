@@ -2,24 +2,24 @@
 
 exports[`skeleton > should match snapshot with all features 1`] = `
 <div
-  class="yc-skeleton yc-skeleton-with-avatar yc-skeleton-active yc-skeleton-round css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active sue-skeleton-round css-var-root"
 >
   <div
-    class="yc-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="yc-skeleton-avatar yc-skeleton-avatar-lg yc-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="yc-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="yc-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="yc-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       
       <li

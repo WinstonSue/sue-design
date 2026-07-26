@@ -24,15 +24,15 @@ function onClose() {
 </script>
 
 <template>
-  <yc-config-provider :get-popup-container="getPopupContainer">
+  <sue-config-provider :get-popup-container="getPopupContainer">
     <div
       ref="domRef"
       class="site-drawer-render-in-current-wrapper"
     >
-      <yc-button type="primary" @click="showDrawer">
+      <sue-button type="primary" @click="showDrawer">
         Open
-      </yc-button>
-      <yc-drawer
+      </sue-button>
+      <sue-drawer
         v-model:open="open"
         title="ConfigProvider"
         placement="right"
@@ -42,9 +42,9 @@ function onClose() {
         <p>Some contents...</p>
         <p>Some contents...</p>
         <p>Some contents...</p>
-      </yc-drawer>
+      </sue-drawer>
     </div>
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 
 <style scoped>

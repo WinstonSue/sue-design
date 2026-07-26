@@ -45,13 +45,13 @@ const title = computed(() => {
 </script>
 
 <template>
-  <yc-tooltip :trigger="['focus']" :title="title" placement="topLeft" root-class="numeric-input">
-    <yc-input
+  <sue-tooltip :trigger="['focus']" :title="title" placement="topLeft" root-class="numeric-input">
+    <sue-input
       v-model:value="inputValue"
       style="width: 120px;"
       placeholder="Input a number"
       :maxlength="16"
       @blur="handleBlur"
     />
-  </yc-tooltip>
+  </sue-tooltip>
 </template>

@@ -32,21 +32,21 @@ const items = [
 </script>
 
 <template>
-  <yc-flex align="flex-start" gap="small" vertical>
-    <yc-button type="primary">
+  <sue-flex align="flex-start" gap="small" vertical>
+    <sue-button type="primary">
       primary
-    </yc-button>
-    <yc-button>secondary</yc-button>
-    <yc-space-compact>
-      <yc-button>Actions</yc-button>
-      <yc-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
-        <yc-button>
+    </sue-button>
+    <sue-button>secondary</sue-button>
+    <sue-space-compact>
+      <sue-button>Actions</sue-button>
+      <sue-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
+        <sue-button>
           <template #icon>
             <EllipsisOutlined />
           </template>
-        </yc-button>
-      </yc-dropdown>
-    </yc-space-compact>
-  </yc-flex>
+        </sue-button>
+      </sue-dropdown>
+    </sue-space-compact>
+  </sue-flex>
 </template>
 ```

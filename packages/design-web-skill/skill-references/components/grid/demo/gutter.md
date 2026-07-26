@@ -12,103 +12,103 @@ For vertical spacing, use an array `[horizontal, vertical]`.
 
 ```vue
 <template>
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Horizontal
-  </yc-divider>
-  <yc-row :gutter="16">
-    <yc-col :span="6" class="gutter-row">
+  </sue-divider>
+  <sue-row :gutter="16">
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Responsive
-  </yc-divider>
-  <yc-row :gutter="{ xs: 8, sm: 16, md: 24, lg: 32 }">
-    <yc-col :span="6" class="gutter-row">
+  </sue-divider>
+  <sue-row :gutter="{ xs: 8, sm: 16, md: 24, lg: 32 }">
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 
-  <yc-divider title-placement="left">
+  <sue-divider title-placement="left">
     Vertical
-  </yc-divider>
-  <yc-row :gutter="[16, 24]">
-    <yc-col :span="6" class="gutter-row">
+  </sue-divider>
+  <sue-row :gutter="[16, 24]">
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-    <yc-col :span="6" class="gutter-row">
+    </sue-col>
+    <sue-col :span="6" class="gutter-row">
       <div class="gutter-box">
         col-6
       </div>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style scoped>

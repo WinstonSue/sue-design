@@ -40,23 +40,23 @@ describe('tabs.semantic', () => {
         attachTo: document.body,
       })
 
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('custom-root')).toBe(true)
       expect((root as HTMLElement)?.style.color).toBe('red')
 
-      const item = document.querySelector('.yc-tabs-tab')
+      const item = document.querySelector('.sue-tabs-tab')
       expect(item?.classList.contains('custom-item')).toBe(true)
       expect((item as HTMLElement)?.style.color).toBe('blue')
 
-      const indicator = document.querySelector('.yc-tabs-ink-bar')
+      const indicator = document.querySelector('.sue-tabs-ink-bar')
       expect(indicator?.classList.contains('custom-indicator')).toBe(true)
       expect((indicator as HTMLElement)?.style.color).toBe('yellow')
 
-      const header = document.querySelector('.yc-tabs-nav')
+      const header = document.querySelector('.sue-tabs-nav')
       expect(header?.classList.contains('custom-header')).toBe(true)
       expect((header as HTMLElement)?.style.color).toBe('green')
 
-      const content = document.querySelector('.yc-tabs-tabpane')
+      const content = document.querySelector('.sue-tabs-tabpane')
       expect(content?.classList.contains('custom-content')).toBe(true)
       expect((content as HTMLElement)?.style.color).toBe('purple')
 
@@ -82,7 +82,7 @@ describe('tabs.semantic', () => {
         } as any,
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('card-root')).toBe(true)
       wrapper.unmount()
     })
@@ -103,7 +103,7 @@ describe('tabs.semantic', () => {
         } as any,
         attachTo: document.body,
       })
-      const root = document.querySelector('.yc-tabs') as HTMLElement
+      const root = document.querySelector('.sue-tabs') as HTMLElement
       expect(root?.style.backgroundColor).toBe('red')
       wrapper.unmount()
     })
@@ -125,11 +125,11 @@ describe('tabs.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('provider-root')).toBe(true)
       expect(root?.classList.contains('comp-root')).toBe(true)
 
-      const item = document.querySelector('.yc-tabs-tab')
+      const item = document.querySelector('.sue-tabs-tab')
       expect(item?.classList.contains('provider-item')).toBe(true)
 
       wrapper.unmount()
@@ -149,11 +149,11 @@ describe('tabs.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-tabs') as HTMLElement
+      const root = document.querySelector('.sue-tabs') as HTMLElement
       expect(root?.style.padding).toBe('10px')
       expect(root?.style.margin).toBe('5px')
 
-      const header = document.querySelector('.yc-tabs-nav') as HTMLElement
+      const header = document.querySelector('.sue-tabs-nav') as HTMLElement
       expect(header?.style.color).toBe('green')
 
       wrapper.unmount()
@@ -170,7 +170,7 @@ describe('tabs.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-tabs')
+      const root = document.querySelector('.sue-tabs')
       expect(root?.classList.contains('provider-cls')).toBe(true)
       wrapper.unmount()
     })
@@ -186,7 +186,7 @@ describe('tabs.semantic', () => {
         },
       }, { attachTo: document.body })
 
-      const root = document.querySelector('.yc-tabs') as HTMLElement
+      const root = document.querySelector('.sue-tabs') as HTMLElement
       expect(root?.style.border).toBe('1px solid red')
       wrapper.unmount()
     })

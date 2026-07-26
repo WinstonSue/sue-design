@@ -22,7 +22,7 @@ function handleChange(val: string[]) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     mode="tags"
     style="width: 100%"

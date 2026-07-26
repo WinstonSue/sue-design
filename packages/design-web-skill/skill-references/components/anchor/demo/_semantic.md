@@ -39,7 +39,7 @@ const items = [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-anchor :affix="false" :items="items" :classes="classes" />
+      <sue-anchor :affix="false" :items="items" :classes="classes" />
     </template>
   </SemanticPreview>
 </template>

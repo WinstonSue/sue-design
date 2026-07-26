@@ -7,8 +7,8 @@ Add status to TreeSelect with `status`, which could be `error` or `warning`.
 </docs>
 
 <template>
-  <yc-space direction="vertical" style="width: 100%">
-    <yc-tree-select status="error" style="width: 100%" placeholder="Error" />
-    <yc-tree-select status="warning" style="width: 100%" multiple placeholder="Warning multiple" />
-  </yc-space>
+  <sue-space direction="vertical" style="width: 100%">
+    <sue-tree-select status="error" style="width: 100%" placeholder="Error" />
+    <sue-tree-select status="warning" style="width: 100%" multiple placeholder="Warning multiple" />
+  </sue-space>
 </template>

@@ -57,7 +57,7 @@ function handleSearch(val: string) {
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     mode="multiple"
     label-in-value
@@ -69,14 +69,14 @@ function handleSearch(val: string) {
     @search="handleSearch"
   >
     <template #notFoundContent>
-      <yc-spin v-if="fetching" size="small" />
+      <sue-spin v-if="fetching" size="small" />
       <span v-else>No results found</span>
     </template>
     <template #optionRender="{ option }">
       <div style="display: flex; align-items: center">
-        <yc-avatar v-if="option.data.avatar" :src="option.data.avatar" style="margin-right: 8px" />
+        <sue-avatar v-if="option.data.avatar" :src="option.data.avatar" style="margin-right: 8px" />
         {{ option.data.label }}
       </div>
     </template>
-  </yc-select>
+  </sue-select>
 </template>

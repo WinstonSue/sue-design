@@ -8,6 +8,6 @@ More pages.
 
 ```vue
 <template>
-  <yc-pagination :default-current="6" :total="500" />
+  <sue-pagination :default-current="6" :total="500" />
 </template>
 ```

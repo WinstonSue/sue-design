@@ -1,24 +1,24 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`breadcrumb > should match separator snapshot 1`] = `
-"<nav class="yc-breadcrumb css-var-root">
+"<nav class="sue-breadcrumb css-var-root">
   <ol>
-    <li class="yc-breadcrumb-item"><span class="yc-breadcrumb-link">Home</span></li>
-    <li class="yc-breadcrumb-separator">&gt;</li>
-    <li class="yc-breadcrumb-item"><span class="yc-breadcrumb-link">Current</span></li>
+    <li class="sue-breadcrumb-item"><span class="sue-breadcrumb-link">Home</span></li>
+    <li class="sue-breadcrumb-separator">&gt;</li>
+    <li class="sue-breadcrumb-item"><span class="sue-breadcrumb-link">Current</span></li>
     <!---->
   </ol>
 </nav>"
 `;
 
 exports[`breadcrumb > should match snapshot 1`] = `
-"<nav class="yc-breadcrumb css-var-root">
+"<nav class="sue-breadcrumb css-var-root">
   <ol>
-    <li class="yc-breadcrumb-item"><a class="yc-breadcrumb-link" href="/">Home</a></li>
-    <li class="yc-breadcrumb-separator">/</li>
-    <li class="yc-breadcrumb-item"><a class="yc-breadcrumb-link" href="/app">Application</a></li>
-    <li class="yc-breadcrumb-separator">/</li>
-    <li class="yc-breadcrumb-item"><span class="yc-breadcrumb-link">Current</span></li>
+    <li class="sue-breadcrumb-item"><a class="sue-breadcrumb-link" href="/">Home</a></li>
+    <li class="sue-breadcrumb-separator">/</li>
+    <li class="sue-breadcrumb-item"><a class="sue-breadcrumb-link" href="/app">Application</a></li>
+    <li class="sue-breadcrumb-separator">/</li>
+    <li class="sue-breadcrumb-item"><span class="sue-breadcrumb-link">Current</span></li>
     <!---->
   </ol>
 </nav>"

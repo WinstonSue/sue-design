@@ -28,7 +28,7 @@ const options = [
 </script>
 
 <template>
-  <yc-select
+  <sue-select
     v-model:value="value"
     mode="multiple"
     :max-count="MAX_COUNT"
@@ -40,5 +40,5 @@ const options = [
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
       <DownOutlined />
     </template>
-  </yc-select>
+  </sue-select>
 </template>

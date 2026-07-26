@@ -23,34 +23,34 @@ function handleDoubleClick() {
 </script>
 
 <template>
-  <yc-splitter
+  <sue-splitter
     style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)"
     @resize="handleResize"
     @dragger-double-click="handleDoubleClick"
   >
-    <yc-splitter-panel :size="sizes[0]">
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+    <sue-splitter-panel :size="sizes[0]">
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 1
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
 
-    <yc-splitter-panel :size="sizes[1]">
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+    <sue-splitter-panel :size="sizes[1]">
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 2
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
 
-    <yc-splitter-panel :size="sizes[2]">
-      <yc-flex justify="center" align="center" style="height: 100%">
-        <yc-editable-text type="secondary" :level="5" style="white-space: nowrap">
+    <sue-splitter-panel :size="sizes[2]">
+      <sue-flex justify="center" align="center" style="height: 100%">
+        <sue-editable-text type="secondary" :level="5" style="white-space: nowrap">
           Panel 3
-        </yc-editable-text>
-      </yc-flex>
-    </yc-splitter-panel>
-  </yc-splitter>
+        </sue-editable-text>
+      </sue-flex>
+    </sue-splitter-panel>
+  </sue-splitter>
 </template>
 ```

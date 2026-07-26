@@ -432,7 +432,7 @@ const InputNumber = defineComponent<
     }
   },
   {
-    name: 'YcInputNumber',
+    name: 'SueInputNumber',
     inheritAttrs: false,
   },
 )

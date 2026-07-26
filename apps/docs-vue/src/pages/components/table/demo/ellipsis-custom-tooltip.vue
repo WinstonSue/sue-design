@@ -70,18 +70,18 @@ const addressColumnKeys = new Set(['address 1', 'address 2', 'address 3', 'addre
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="dataSource">
+  <sue-table :columns="columns" :data-source="dataSource">
     <template #bodyCell="{ column, text }">
       <template v-if="column.key === 'name'">
         <a>{{ text }}</a>
       </template>
       <template v-else-if="addressColumnKeys.has(String(column.key))">
-        <yc-tooltip placement="topLeft" :title="text">
+        <sue-tooltip placement="topLeft" :title="text">
           <span class="ellipsis-text">{{ text }}</span>
-        </yc-tooltip>
+        </sue-tooltip>
       </template>
     </template>
-  </yc-table>
+  </sue-table>
 </template>
 
 <style scoped>

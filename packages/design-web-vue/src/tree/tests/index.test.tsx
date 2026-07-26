@@ -87,7 +87,7 @@ describe('tree', () => {
         showLine: { showLeafIcon: <i class="customLeafIcon" /> },
       },
     })
-    expect(wrapper.findAll('.yc-tree-switcher-line-custom-icon')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-tree-switcher-line-custom-icon')).toHaveLength(2)
   })
 
   it('leaf nodes should render custom icons when provided as render function', () => {
@@ -163,10 +163,10 @@ describe('tree', () => {
       },
     })
     await nextTick()
-    await wrapper.find('.yc-tree-switcher').trigger('click')
+    await wrapper.find('.sue-tree-switcher').trigger('click')
     await nextTick()
 
-    expect(wrapper.findAll('.yc-tree-switcher-loading-icon').length).toBeGreaterThan(0)
+    expect(wrapper.findAll('.sue-tree-switcher-loading-icon').length).toBeGreaterThan(0)
   })
 
   it('support switcherLoadingIcon prop when loadData', async () => {
@@ -183,7 +183,7 @@ describe('tree', () => {
       },
     })
     await nextTick()
-    await wrapper.find('.yc-tree-switcher').trigger('click')
+    await wrapper.find('.sue-tree-switcher').trigger('click')
     await nextTick()
     expect(wrapper.find('.custom-loading').exists()).toBeTruthy()
   })
@@ -257,15 +257,15 @@ describe('tree', () => {
       />
     ))
 
-    const checkboxes = wrapper.findAll('.yc-tree-checkbox')
+    const checkboxes = wrapper.findAll('.sue-tree-checkbox')
     expect(checkboxes).toHaveLength(2)
 
     await checkboxes[1]!.trigger('click')
     await nextTick()
 
     expect(checkedKeys.value).toEqual(['0-0-0'])
-    expect(wrapper.findAll('.yc-tree-checkbox-checked')).toHaveLength(1)
-    expect(wrapper.find('.yc-tree-checkbox').classes()).not.toContain('yc-tree-checkbox-checked')
+    expect(wrapper.findAll('.sue-tree-checkbox-checked')).toHaveLength(1)
+    expect(wrapper.find('.sue-tree-checkbox').classes()).not.toContain('sue-tree-checkbox-checked')
   })
 
   it('should support v-model:checkedKeys with non-strict check mode', async () => {
@@ -290,7 +290,7 @@ describe('tree', () => {
       />
     ))
 
-    const checkboxes = wrapper.findAll('.yc-tree-checkbox')
+    const checkboxes = wrapper.findAll('.sue-tree-checkbox')
     expect(checkboxes).toHaveLength(3)
 
     await checkboxes[1]!.trigger('click')
@@ -365,7 +365,7 @@ describe('tree', () => {
           </Tree>
         ),
       })
-      wrapper.findAll('.yc-tree-switcher').forEach((node) => {
+      wrapper.findAll('.sue-tree-switcher').forEach((node) => {
         expect(node.element.children.length).toBe(0)
       })
     })
@@ -381,7 +381,7 @@ describe('tree', () => {
           </Tree>
         ),
       })
-      wrapper.findAll('.yc-tree-switcher').forEach((node) => {
+      wrapper.findAll('.sue-tree-switcher').forEach((node) => {
         expect(node.element.children.length).toBe(0)
       })
     })
@@ -429,10 +429,10 @@ describe('tree', () => {
       },
     })
 
-    const root = wrapper.find('.yc-tree')
-    const title = wrapper.find('.yc-tree-title')
+    const root = wrapper.find('.sue-tree')
+    const title = wrapper.find('.sue-tree-title')
     const item = wrapper.find(`.${testClassNames.item}`)
-    const icon = wrapper.find('.yc-tree-iconEle')
+    const icon = wrapper.find('.sue-tree-iconEle')
 
     expect(root.element).toHaveStyle(testStyles.root)
     expect(root.classes()).toContain(testClassNames.root)
@@ -459,7 +459,7 @@ describe('tree', () => {
         ),
       })
 
-      expect(wrapper.find('.yc-tree.yc-tree-disabled').exists()).toBeTruthy()
+      expect(wrapper.find('.sue-tree.sue-tree-disabled').exists()).toBeTruthy()
     })
 
     it('set Tree enabled when ConfigProvider componentDisabled is false', () => {
@@ -486,9 +486,9 @@ describe('tree', () => {
         ),
       })
 
-      const trees = wrapper.findAll('.yc-tree')
-      expect(trees[0]!.classes()).not.toContain('yc-tree-disabled')
-      expect(trees[1]!.classes()).toContain('yc-tree-disabled')
+      const trees = wrapper.findAll('.sue-tree')
+      expect(trees[0]!.classes()).not.toContain('sue-tree-disabled')
+      expect(trees[1]!.classes()).toContain('sue-tree-disabled')
     })
   })
 })

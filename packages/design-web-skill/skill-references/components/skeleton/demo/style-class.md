@@ -38,19 +38,19 @@ function stylesFn(info: { props: { active?: boolean } }) {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-skeleton
+  <sue-flex gap="middle">
+    <sue-skeleton
       :classes="classes"
       :styles="styles"
       avatar
       :paragraph="false"
     />
-    <yc-skeleton
+    <sue-skeleton
       :classes="{ ...classes, paragraph: 'skeleton-paragraph' }"
       :styles="stylesFn"
       active
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style scoped>

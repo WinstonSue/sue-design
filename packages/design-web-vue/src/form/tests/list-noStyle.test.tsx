@@ -56,18 +56,18 @@ describe('form list noStyle', () => {
 
     await wrapper.find('form').trigger('submit')
     await flushForm()
-    expect(wrapper.findAll('.yc-form-item-explain-error')).toHaveLength(2)
+    expect(wrapper.findAll('.sue-form-item-explain-error')).toHaveLength(2)
 
     await wrapper.find('.remove-0').trigger('click')
     await flushForm()
     // Error should remain visible immediately after index shift without waiting for re-validate.
-    expect(wrapper.findAll('.yc-form-item-explain-error')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-form-item-explain-error')).toHaveLength(1)
 
     await wrapper.find('form').trigger('submit')
     await flushForm()
 
-    expect(wrapper.findAll('.yc-form-item-explain-error')).toHaveLength(1)
-    expect(wrapper.find('.yc-form-item-explain-error').text()).toContain('users.0.first')
+    expect(wrapper.findAll('.sue-form-item-explain-error')).toHaveLength(1)
+    expect(wrapper.find('.sue-form-item-explain-error').text()).toContain('users.0.first')
 
     wrapper.unmount()
   })

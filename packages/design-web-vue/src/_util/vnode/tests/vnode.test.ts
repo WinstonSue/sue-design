@@ -103,7 +103,7 @@ describe('vnode resolve helpers', () => {
 
   it('resolves named component nodes from slots', () => {
     const ItemComp = defineComponent({
-      name: 'YcTestItem',
+      name: 'SueTestItem',
       props: {
         checked: Boolean,
       },
@@ -121,7 +121,7 @@ describe('vnode resolve helpers', () => {
       ],
     }
 
-    const items = resolveSlotsNode<Record<string, any>>(slots, 'default', 'YcTestItem')
+    const items = resolveSlotsNode<Record<string, any>>(slots, 'default', 'SueTestItem')
 
     expect(items).toHaveLength(1)
     expect(items[0]!.key).toBe('k1')
@@ -131,7 +131,7 @@ describe('vnode resolve helpers', () => {
 
   it('keeps empty component node when matched by name', () => {
     const ItemComp = defineComponent({
-      name: 'YcTestItem',
+      name: 'SueTestItem',
       setup() {
         return () => null
       },
@@ -142,7 +142,7 @@ describe('vnode resolve helpers', () => {
         default: () => [createVNode(ItemComp)],
       },
       'default',
-      'YcTestItem',
+      'SueTestItem',
     )
 
     expect(items).toHaveLength(1)

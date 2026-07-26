@@ -8,12 +8,12 @@ A standard progress bar.
 
 ```vue
 <template>
-  <yc-flex gap="small" vertical>
-    <yc-progress :percent="30" />
-    <yc-progress :percent="50" status="active" />
-    <yc-progress :percent="70" status="exception" />
-    <yc-progress :percent="100" />
-    <yc-progress :percent="50" :show-info="false" />
-  </yc-flex>
+  <sue-flex gap="small" vertical>
+    <sue-progress :percent="30" />
+    <sue-progress :percent="50" status="active" />
+    <sue-progress :percent="70" status="exception" />
+    <sue-progress :percent="100" />
+    <sue-progress :percent="50" :show-info="false" />
+  </sue-flex>
 </template>
 ```

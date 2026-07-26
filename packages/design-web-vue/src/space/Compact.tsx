@@ -59,7 +59,7 @@ export const NoCompactStyle = defineComponent(
     }
   },
   {
-    name: 'YcSpaceNoCompactStyle',
+    name: 'SueSpaceNoCompactStyle',
     inheritAttrs: false,
   },
 )
@@ -132,7 +132,7 @@ const Compact = defineComponent<SpaceCompactProps>(
     }
   },
   {
-    name: 'YcSpaceCompact',
+    name: 'SueSpaceCompact',
     inheritAttrs: false,
   },
 )

@@ -17,7 +17,7 @@ const iconObj: Record<string, any> = {
 </script>
 
 <template>
-  <yc-segmented
+  <sue-segmented
     orientation="vertical"
     :options="[
       { value: 'List' },
@@ -27,6 +27,6 @@ const iconObj: Record<string, any> = {
     <template #iconRender="{ value }">
       <component :is="iconObj[value]" v-if="iconObj[value]" />
     </template>
-  </yc-segmented>
+  </sue-segmented>
 </template>
 ```

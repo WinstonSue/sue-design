@@ -53,7 +53,7 @@ const SpaceAddon = defineComponent<SpaceCompactCellProps>(
     }
   },
   {
-    name: 'YcSpaceAddon',
+    name: 'SueSpaceAddon',
     inheritAttrs: false,
   },
 )

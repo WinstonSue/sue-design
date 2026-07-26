@@ -1,5 +1,6 @@
 import React from 'react';
-import { BorderBeam, Button, Card, Flex, Typography } from '@sue/design-web-react';
+import { BorderBeam, Button, Card, Flex } from '@sue/design-web-react';
+import Typography from '@/components/docs-typography';
 
 const radius = '20px 20px 0 0';
 

@@ -112,8 +112,8 @@ const stylesFn: TableProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-table
+  <sue-flex vertical gap="middle">
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       :classes="classes"
@@ -127,8 +127,8 @@ const stylesFn: TableProps['styles'] = (info) => {
       <template #footer>
         Table Object Footer
       </template>
-    </yc-table>
-    <yc-table
+    </sue-table>
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       :classes="classes"
@@ -142,8 +142,8 @@ const stylesFn: TableProps['styles'] = (info) => {
       <template #footer>
         Table Function Styles
       </template>
-    </yc-table>
-  </yc-flex>
+    </sue-table>
+  </sue-flex>
 </template>
 
 <style>

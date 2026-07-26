@@ -17,20 +17,20 @@ const open = shallowRef(false)
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-color-picker v-model:value="value" show-text allow-clear />
-    <yc-color-picker v-model:value="customTextColor">
+  <sue-space vertical>
+    <sue-color-picker v-model:value="value" show-text allow-clear />
+    <sue-color-picker v-model:value="customTextColor">
       <template #showText="{ color }">
         <span>Custom Text ({{ color?.toHexString?.() }})</span>
       </template>
-    </yc-color-picker>
-    <yc-color-picker
+    </sue-color-picker>
+    <sue-color-picker
       v-model:value="iconColor"
       v-model:open="open"
     >
       <template #showText>
         <DownOutlined :rotate="open ? 180 : 0" style="color: rgba(0, 0, 0, 0.25)" />
       </template>
-    </yc-color-picker>
-  </yc-space>
+    </sue-color-picker>
+  </sue-space>
 </template>

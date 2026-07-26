@@ -594,7 +594,7 @@ const InternalUpload = defineComponent<
     }
   },
   {
-    name: 'YcUpload',
+    name: 'SueUpload',
     inheritAttrs: false,
   },
 )

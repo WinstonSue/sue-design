@@ -36,6 +36,6 @@ function onChange(key: string[]) {
 </script>
 
 <template>
-  <yc-collapse :items="items" :default-active-key="['1']" @change="onChange" />
+  <sue-collapse :items="items" :default-active-key="['1']" @change="onChange" />
 </template>
 ```

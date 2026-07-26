@@ -14,7 +14,7 @@ const PickerButton = defineComponent<ButtonProps>(
     }
   },
   {
-    name: 'YcPickerButton',
+    name: 'SuePickerButton',
   },
 )
 

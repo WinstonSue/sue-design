@@ -66,16 +66,16 @@ const value = ref('')
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-auto-complete v-model:value="value" v-bind="sharedProps" placeholder="object styles" :styles="stylesObject" />
-    <yc-auto-complete
+  <sue-flex vertical gap="middle">
+    <sue-auto-complete v-model:value="value" v-bind="sharedProps" placeholder="object styles" :styles="stylesObject" />
+    <sue-auto-complete
       v-model:value="value"
       v-bind="sharedProps"
       placeholder="function styles"
       :styles="stylesFn"
       variant="filled"
     />
-  </yc-flex>
+  </sue-flex>
 </template>
 
 <style>

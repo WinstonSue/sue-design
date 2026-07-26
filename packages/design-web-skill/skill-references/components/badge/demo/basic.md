@@ -12,19 +12,19 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space size="medium">
-    <yc-badge :count="5">
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge :count="0" show-zero>
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-    <yc-badge>
+  <sue-space size="medium">
+    <sue-badge :count="5">
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge :count="0" show-zero>
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+    <sue-badge>
       <template #count>
         <ClockCircleOutlined style="color: #f5222d" />
       </template>
-      <yc-avatar shape="square" size="large" />
-    </yc-badge>
-  </yc-space>
+      <sue-avatar shape="square" size="large" />
+    </sue-badge>
+  </sue-space>
 </template>
 ```

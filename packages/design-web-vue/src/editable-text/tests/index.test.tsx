@@ -121,34 +121,34 @@ describe('editable-text', () => {
           }
 
           // Mouse enter to show tooltip
-          await wrapper.find('.yc-editable-text-copy').trigger('mouseenter')
+          await wrapper.find('.sue-editable-text-copy').trigger('mouseenter')
           await waitFakeTimer(100, 5)
 
           if (tooltips === undefined || tooltips === true) {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe('Copy')
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe('Copy')
           }
           else if (tooltips === false) {
-            expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+            expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
           }
           else if (tooltips[0] === '' && tooltips[1] === '') {
-            expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+            expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
           }
           else if (tooltips[0] === '' && tooltips[1]) {
-            expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+            expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
           }
           else if (tooltips[1] === '' && tooltips[0]) {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe(
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe(
               tooltips[0],
             )
           }
           else {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe(
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe(
               tooltips[0],
             )
           }
 
           // Click to copy
-          await wrapper.find('.yc-editable-text-copy').trigger('click')
+          await wrapper.find('.sue-editable-text-copy').trigger('click')
           await flushPromises()
 
           expect(copyMock.mock.lastCall?.[0]).toEqual(target)
@@ -167,28 +167,28 @@ describe('editable-text', () => {
           expect(wrapper.find(copiedIcon).exists()).toBe(true)
 
           // Timeout will makes copy tooltip back to origin
-          await wrapper.find('.yc-editable-text-copy').trigger('mouseenter')
+          await wrapper.find('.sue-editable-text-copy').trigger('mouseenter')
           await waitFakeTimer(15, 10)
 
           if (tooltips === undefined || tooltips === true) {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe('Copied')
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe('Copied')
           }
           else if (tooltips === false) {
-            expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+            expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
           }
           else if (tooltips[0] === '' && tooltips[1] === '') {
-            expect(document.querySelector('.yc-tooltip-container')).toBeFalsy()
+            expect(document.querySelector('.sue-tooltip-container')).toBeFalsy()
           }
           else if (tooltips[0] === '' && tooltips[1]) {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe(
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe(
               tooltips[1],
             )
           }
           else if (tooltips[1] === '' && tooltips[0]) {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe('')
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe('')
           }
           else {
-            expect(document.querySelector('.yc-tooltip-container')?.textContent).toBe(
+            expect(document.querySelector('.sue-tooltip-container')?.textContent).toBe(
               tooltips[1],
             )
           }
@@ -279,12 +279,12 @@ describe('editable-text', () => {
           })
 
           if (name === 'customize edit icon') {
-            expect(wrapper.find('.yc-editable-text-edit').exists()).toBe(true)
+            expect(wrapper.find('.sue-editable-text-edit').exists()).toBe(true)
             return
           }
 
           if (triggerType === undefined || triggerType.includes('icon')) {
-            const editButton = wrapper.find('.yc-editable-text-edit')
+            const editButton = wrapper.find('.sue-editable-text-edit')
             const hasEditButton = editButton.exists()
 
             if (hasEditButton) {
@@ -293,7 +293,7 @@ describe('editable-text', () => {
                 editEl.dispatchEvent(new MouseEvent('mouseenter', { bubbles: true }))
               await waitFakeTimer(100, 5)
 
-              const tooltipContainer = document.querySelector('.yc-tooltip-container')
+              const tooltipContainer = document.querySelector('.sue-tooltip-container')
               if (tooltip === false)
                 expect(tooltipContainer).toBeFalsy()
             }
@@ -326,9 +326,9 @@ describe('editable-text', () => {
 
           if (triggerType?.includes('text')) {
             if (!triggerType?.includes('icon')) {
-              expect(wrapper.findAll('.yc-editable-text-edit').length).toBe(0)
+              expect(wrapper.findAll('.sue-editable-text-edit').length).toBe(0)
             }
-            await wrapper.find('.yc-editable-text').trigger('click')
+            await wrapper.find('.sue-editable-text').trigger('click')
             await waitFakeTimer(0, 1)
             await nextTick()
             if (!wrapper.find('textarea').exists()) {
@@ -344,14 +344,14 @@ describe('editable-text', () => {
             expect(onStart).toHaveBeenCalled()
           }
 
-          const props = wrapper.find('.yc-editable-text-edit-content')
+          const props = wrapper.find('.sue-editable-text-edit-content')
           if (!props.exists())
             return
           expect(props.classes()).toContain(className)
 
           await wrapper.find('textarea').setValue('Bamboo')
 
-          expect(wrapper.find('.yc-editable-text-edit-content-confirm').exists()).toBe(false)
+          expect(wrapper.find('.sue-editable-text-edit-content-confirm').exists()).toBe(false)
 
           if (submitFunc) {
             await submitFunc(wrapper)
@@ -414,7 +414,7 @@ describe('editable-text', () => {
           },
           slots: { default: () => 'Bamboo' },
         })
-        await wrapper.find('.yc-editable-text-edit').trigger('click')
+        await wrapper.find('.sue-editable-text-edit').trigger('click')
         await wrapper.find('textarea').trigger('keydown', { keyCode: KeyCode.ENTER })
         await wrapper.find('textarea').trigger('keyup', { keyCode: KeyCode.ENTER })
         expect(onEnd).toHaveBeenCalledTimes(1)
@@ -428,7 +428,7 @@ describe('editable-text', () => {
           },
           slots: { default: () => 'Bamboo' },
         })
-        await wrapper.find('.yc-editable-text-edit').trigger('click')
+        await wrapper.find('.sue-editable-text-edit').trigger('click')
         await wrapper.find('textarea').trigger('keydown', { keyCode: KeyCode.A })
         await wrapper.find('textarea').trigger('keyup', { keyCode: KeyCode.A })
         expect(onStart).toHaveBeenCalledTimes(1)
@@ -442,7 +442,7 @@ describe('editable-text', () => {
           },
           slots: { default: () => 'Bamboo' },
         })
-        await wrapper.find('.yc-editable-text-edit').trigger('click')
+        await wrapper.find('.sue-editable-text-edit').trigger('click')
         await wrapper.find('textarea').trigger('keydown', { keyCode: KeyCode.ESC })
         await wrapper.find('textarea').trigger('keyup', { keyCode: KeyCode.ESC })
         expect(onCancel).toHaveBeenCalledTimes(1)
@@ -456,7 +456,7 @@ describe('editable-text', () => {
           },
           slots: { default: () => 'Bamboo' },
         })
-        const editIcon = wrapper.findAll('.yc-editable-text-edit')[0]!
+        const editIcon = wrapper.findAll('.sue-editable-text-edit')[0]!
 
         editIcon.element.addEventListener('focus', () => {
           triggerTimes += 1
@@ -480,7 +480,7 @@ describe('editable-text', () => {
         props: { editable: true },
         slots: { default: () => 'content' },
       })
-      await wrapper.findAll('.yc-editable-text-edit')[0]!.trigger('click')
+      await wrapper.findAll('.sue-editable-text-edit')[0]!.trigger('click')
       await nextTick()
       const textareaNode = wrapper.find('textarea').element as HTMLTextAreaElement
       expect(textareaNode.selectionStart).toBe(7)
@@ -532,13 +532,13 @@ describe('editable-text', () => {
       },
       slots: { default: () => 'test' },
     })
-    const copyButton = wrapper.find('.yc-editable-text-copy')
+    const copyButton = wrapper.find('.sue-editable-text-copy')
     expect(copyButton.exists()).toBe(true)
     await copyButton.trigger('click')
     await flushPromises()
     expect(onCopy).toHaveBeenCalled()
 
-    const editButton = wrapper.find('.yc-editable-text-edit')
+    const editButton = wrapper.find('.sue-editable-text-edit')
     expect(editButton.exists()).toBe(true)
     await editButton.trigger('click')
     await flushPromises()

@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest'
 import Switch from '..'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-switch'
+const prefixCls = 'sue-switch'
 
 describe('switch.semantic', () => {
   // ===================== Object form =====================

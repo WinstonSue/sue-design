@@ -39,8 +39,8 @@ const stylesFilled = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-select
+  <sue-flex vertical gap="middle">
+    <sue-select
       :options="options"
       :classes="{ root: 'custom-select' }"
       :styles="stylesObject"
@@ -49,8 +49,8 @@ const stylesFilled = {
       <template #prefix>
         <MehOutlined />
       </template>
-    </yc-select>
-    <yc-select
+    </sue-select>
+    <sue-select
       :options="options"
       :classes="{ root: 'custom-select' }"
       :styles="stylesFilled"
@@ -60,8 +60,8 @@ const stylesFilled = {
       <template #prefix>
         <MehOutlined />
       </template>
-    </yc-select>
-  </yc-flex>
+    </sue-select>
+  </sue-flex>
 </template>
 
 <style>

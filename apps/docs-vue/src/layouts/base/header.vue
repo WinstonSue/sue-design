@@ -139,12 +139,12 @@ function getSiderMenuUrl(key: string) {
 
 <template>
   <header
-    class="yc-doc-header sticky top-0 z-1000 w-full yc-shadow-ter backdrop-blur-8px"
+    class="sue-doc-header sticky top-0 z-1000 w-full sue-shadow-ter backdrop-blur-8px"
   >
-    <yc-row>
-      <yc-col :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
+    <sue-row>
+      <sue-col :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
         <h1 class="m-0 p-0 flex items-center">
-          <yc-button
+          <sue-button
             v-if="isMobile"
             type="text"
             class="ml-12px text-18px"
@@ -153,24 +153,24 @@ function getSiderMenuUrl(key: string) {
             <template #icon>
               <BarsOutlined />
             </template>
-          </yc-button>
-          <router-link class="inline-flex items-center h-(--yc-doc-header-height) line-height-[var(--yc-doc-header-height)] text-18px font-bold yc-color-text hover:yc-color-text of-hidden" :class="[isMobile ? 'pl-4px' : 'pl-40px']" to="/">
+          </sue-button>
+          <router-link class="inline-flex items-center h-(--sue-doc-header-height) line-height-[var(--sue-doc-header-height)] text-18px font-bold sue-color-text hover:sue-color-text of-hidden" :class="[isMobile ? 'pl-4px' : 'pl-40px']" to="/">
             <img src="../../assets/antdv-next.svg" class="w-36px h-36px inline-block align-middle" draggable="false" alt="logo">
             <span class="ml-2 c-text">
               Antdv Next
             </span>
           </router-link>
         </h1>
-      </yc-col>
-      <yc-col :xxl="20" :xl="19" :lg="18" :md="18" :sm="0" :xs="0">
-        <div class="yc-doc-header-right flex items-center gap-sm" :class="[direction === 'ltr' ? 'pr-[var(--yc-padding)]' : 'pl-[var(--yc-padding)]']">
-          <div class="yc-doc-header-search flex items-center m-0" :class="[direction === 'ltr' ? 'b-l-1 b-l-solid b-l-black/6' : 'b-r-1 b-r-solid b-r-black/6']">
+      </sue-col>
+      <sue-col :xxl="20" :xl="19" :lg="18" :md="18" :sm="0" :xs="0">
+        <div class="sue-doc-header-right flex items-center gap-sm" :class="[direction === 'ltr' ? 'pr-[var(--sue-padding)]' : 'pl-[var(--sue-padding)]']">
+          <div class="sue-doc-header-search flex items-center m-0" :class="[direction === 'ltr' ? 'b-l-1 b-l-solid b-l-black/6' : 'b-r-1 b-r-solid b-r-black/6']">
             <DocSearch />
           </div>
           <template v-if="!isMobile">
-            <yc-menu
+            <sue-menu
               :selected-keys="headerKey"
-              class="h-full border-b-none! yc-doc-header-menu"
+              class="h-full border-b-none! sue-doc-header-menu"
               mode="horizontal"
               :items="headerItems"
               @click="handleHeaderChange"
@@ -178,18 +178,18 @@ function getSiderMenuUrl(key: string) {
               <template #labelRender="{ key, label }">
                 <a
                   v-if="isExternalUrl(getHeaderMenuUrl(key as string))"
-                  class="yc-doc-header-menu-item-link"
+                  class="sue-doc-header-menu-item-link"
                   :href="getHeaderMenuUrl(key as string)"
                   @click.prevent
                 >
                   {{ headerLocales?.[key]?.[locale] ?? label }}
                 </a>
-                <span v-else class="yc-doc-header-menu-item-link">
+                <span v-else class="sue-doc-header-menu-item-link">
                   {{ headerLocales?.[key]?.[locale] ?? label }}
                 </span>
               </template>
-            </yc-menu>
-            <yc-select
+            </sue-menu>
+            <sue-select
               v-model:value="currentVersion"
               :options="versions"
               size="small"
@@ -231,11 +231,11 @@ function getSiderMenuUrl(key: string) {
             <ThemeBtn />
           </template>
         </div>
-      </yc-col>
-    </yc-row>
+      </sue-col>
+    </sue-row>
 
     <!-- Mobile Drawer -->
-    <yc-drawer
+    <sue-drawer
       v-model:open="drawerVisible"
       placement="left"
       size="default"
@@ -243,7 +243,7 @@ function getSiderMenuUrl(key: string) {
       :styles="{ body: { padding: '0' } }"
     >
       <template #title>
-        <router-link class="inline-flex items-center text-16px font-bold yc-color-text hover:yc-color-text" to="/" @click="drawerVisible = false">
+        <router-link class="inline-flex items-center text-16px font-bold sue-color-text hover:sue-color-text" to="/" @click="drawerVisible = false">
           <img src="../../assets/antdv-next.svg" class="w-28px h-28px inline-block align-middle" draggable="false" alt="logo">
           <span class="ml-2 c-text">Antdv Next</span>
         </router-link>
@@ -251,7 +251,7 @@ function getSiderMenuUrl(key: string) {
       <div class="px-12px pb-12px">
         <DocSearch />
       </div>
-      <yc-menu
+      <sue-menu
         :selected-keys="headerKey"
         mode="inline"
         :items="headerItems"
@@ -260,52 +260,52 @@ function getSiderMenuUrl(key: string) {
         <template #labelRender="{ key, label }">
           <a
             v-if="isExternalUrl(getHeaderMenuUrl(key as string))"
-            class="yc-doc-header-menu-item-link"
+            class="sue-doc-header-menu-item-link"
             :href="getHeaderMenuUrl(key as string)"
             @click.prevent
           >
             {{ headerLocales?.[key]?.[locale] ?? label }}
           </a>
-          <span v-else class="yc-doc-header-menu-item-link">
+          <span v-else class="sue-doc-header-menu-item-link">
             {{ headerLocales?.[key]?.[locale] ?? label }}
           </span>
         </template>
-      </yc-menu>
+      </sue-menu>
       <template v-if="siderMenus.length">
-        <yc-divider class="my-8px" />
-        <yc-menu
+        <sue-divider class="my-8px" />
+        <sue-menu
           :items="siderMenus"
           mode="inline"
           :selected-keys="siderKey"
           :open-keys="siderOpenKeys"
-          class="yc-doc-drawer-sider-menu"
+          class="sue-doc-drawer-sider-menu"
           @click="handleSiderChange"
         >
           <template #labelRender="{ key, label }">
             <a
               v-if="isExternalUrl(getSiderMenuUrl(key as string))"
-              class="yc-doc-header-menu-item-link"
+              class="sue-doc-header-menu-item-link"
               :href="getSiderMenuUrl(key as string)"
               @click.prevent
             >
               {{ siderLocales?.[key]?.[locale] ?? label }}
             </a>
-            <span v-else class="yc-doc-header-menu-item-link">
+            <span v-else class="sue-doc-header-menu-item-link">
               {{ siderLocales?.[key]?.[locale] ?? label }}
             </span>
           </template>
           <template #extraRender="{ tag }">
             <template v-if="tag">
-              <yc-tag color="success">
+              <sue-tag color="success">
                 {{ tag }}
-              </yc-tag>
+              </sue-tag>
             </template>
           </template>
-        </yc-menu>
+        </sue-menu>
       </template>
-      <yc-divider class="my-8px" />
+      <sue-divider class="my-8px" />
       <div class="flex flex-wrap items-center gap-sm px-16px pb-16px">
-        <yc-select
+        <sue-select
           v-model:value="currentVersion"
           :options="versions"
           size="small"
@@ -345,22 +345,22 @@ function getSiderMenuUrl(key: string) {
         </SwitchBtn>
         <ThemeBtn />
       </div>
-    </yc-drawer>
+    </sue-drawer>
   </header>
 </template>
 
 <style lang="less">
-.yc-doc-header {
-  height: var(--yc-doc-header-height);
-  background-color: color-mix(in srgb, var(--yc-color-bg-container), transparent 20%);
+.sue-doc-header {
+  height: var(--sue-doc-header-height);
+  background-color: color-mix(in srgb, var(--sue-color-bg-container), transparent 20%);
   backdrop-filter: blur(8px);
 }
-.yc-doc-header a {
+.sue-doc-header a {
   white-space: nowrap;
   text-decoration: none;
 }
 
-.yc-doc-header-right {
+.sue-doc-header-right {
   min-width: 0;
 
   > * {
@@ -370,24 +370,24 @@ function getSiderMenuUrl(key: string) {
   }
 }
 
-.yc-doc-header-search {
+.sue-doc-header-search {
   flex: 0 1 clamp(220px, 24vw, 320px);
 }
 
-.yc-doc-header-search .yc-doc-search-bar-container {
+.sue-doc-header-search .sue-doc-search-bar-container {
   min-width: 0;
 }
 
-.yc-doc-header-menu {
+.sue-doc-header-menu {
   flex: 1 1 0;
   width: 0;
   min-width: 0;
   justify-content: flex-end;
   background-color: transparent !important;
 
-  .yc-menu-item {
-    height: var(--yc-doc-header-height);
-    line-height: var(--yc-doc-header-height);
+  .sue-menu-item {
+    height: var(--sue-doc-header-height);
+    line-height: var(--sue-doc-header-height);
   }
 
   &-item-link {
@@ -395,11 +395,11 @@ function getSiderMenuUrl(key: string) {
   }
 }
 
-.yc-doc-drawer-sider-menu {
+.sue-doc-drawer-sider-menu {
   border-inline-end: none !important;
 }
 
-.yc-doc-search-bar {
+.sue-doc-search-bar {
   &-svg {
     position: absolute;
     top: 50%;
@@ -425,7 +425,7 @@ function getSiderMenuUrl(key: string) {
     box-sizing: border-box;
     outline: none;
     transition: all 0.3s;
-    color: var(--yc-color-text);
+    color: var(--sue-color-text);
     background: transparent;
   }
 }

@@ -80,7 +80,7 @@ const MasonryItem = defineComponent<MasonryItemProps>(
     }
   },
   {
-    name: 'YcMasonryItem',
+    name: 'SueMasonryItem',
     inheritAttrs: false,
   },
 )

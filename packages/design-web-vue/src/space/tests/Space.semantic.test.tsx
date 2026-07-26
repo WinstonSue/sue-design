@@ -42,18 +42,18 @@ describe('space.semantic', () => {
     expect(classNamesFn).toHaveBeenCalled()
     expect(stylesFn).toHaveBeenCalled()
     // default is horizontal
-    expect(wrapper.find('.yc-space').classes()).toContain('fn-horizontal-root')
-    expect(wrapper.find('.yc-space-item').classes()).toContain('fn-horizontal-item')
+    expect(wrapper.find('.sue-space').classes()).toContain('fn-horizontal-root')
+    expect(wrapper.find('.sue-space-item').classes()).toContain('fn-horizontal-item')
     // separator element: use custom class to find it because itemClassName concatenation
     // with item semantic class breaks the base class selector
     expect(wrapper.find('.fn-horizontal-sep').exists()).toBe(true)
-    expect(wrapper.find('.yc-space').attributes('style')).toContain('color: rgb(255, 0, 0)')
+    expect(wrapper.find('.sue-space').attributes('style')).toContain('color: rgb(255, 0, 0)')
 
     await wrapper.setProps({ orientation: 'vertical' })
-    expect(wrapper.find('.yc-space').classes()).toContain('fn-vertical-root')
-    expect(wrapper.find('.yc-space-item').classes()).toContain('fn-vertical-item')
+    expect(wrapper.find('.sue-space').classes()).toContain('fn-vertical-root')
+    expect(wrapper.find('.sue-space-item').classes()).toContain('fn-vertical-item')
     expect(wrapper.find('.fn-vertical-sep').exists()).toBe(true)
-    expect(wrapper.find('.yc-space').attributes('style')).toContain('color: rgb(0, 128, 0)')
+    expect(wrapper.find('.sue-space').attributes('style')).toContain('color: rgb(0, 128, 0)')
   })
 
   it('should apply object classNames and styles to all semantic elements', () => {
@@ -76,14 +76,14 @@ describe('space.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-space').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-space-item').classes()).toContain('obj-item')
+    expect(wrapper.find('.sue-space').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-space-item').classes()).toContain('obj-item')
     // find separator via custom class (base class selector breaks when item class is set)
     const sep = wrapper.find('.obj-sep')
     expect(sep.exists()).toBe(true)
 
-    expect(wrapper.find('.yc-space').attributes('style')).toContain('padding: 1px')
-    expect(wrapper.find('.yc-space-item').attributes('style')).toContain('padding: 2px')
+    expect(wrapper.find('.sue-space').attributes('style')).toContain('padding: 1px')
+    expect(wrapper.find('.sue-space-item').attributes('style')).toContain('padding: 2px')
     expect(sep.attributes('style')).toContain('padding: 3px')
   })
 
@@ -102,8 +102,8 @@ describe('space.semantic', () => {
     })
 
     // present elements still get classes
-    expect(wrapper.find('.yc-space').classes()).toContain('obj-root')
-    expect(wrapper.find('.yc-space-item').classes()).toContain('obj-item')
+    expect(wrapper.find('.sue-space').classes()).toContain('obj-root')
+    expect(wrapper.find('.sue-space-item').classes()).toContain('obj-item')
     // separator not rendered (no separator slot provided)
     expect(wrapper.find('.obj-sep').exists()).toBe(false)
   })
@@ -117,9 +117,9 @@ describe('space.semantic', () => {
       props: { classes: classNamesFn },
       slots: { default: () => [h('span', '1'), h('span', '2')] },
     })
-    expect(wrapper.find('.yc-space').classes()).toContain('no-wrap-root')
+    expect(wrapper.find('.sue-space').classes()).toContain('no-wrap-root')
 
     await wrapper.setProps({ wrap: true })
-    expect(wrapper.find('.yc-space').classes()).toContain('wrap-root')
+    expect(wrapper.find('.sue-space').classes()).toContain('wrap-root')
   })
 })

@@ -36,10 +36,10 @@ const stylesFn: PaginationProps['styles'] = ({ props }) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-pagination :total="500" :classes="classes" :styles="stylesObject" />
-    <yc-pagination :total="500" size="small" :classes="classes" :styles="stylesFn" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-pagination :total="500" :classes="classes" :styles="stylesObject" />
+    <sue-pagination :total="500" size="small" :classes="classes" :styles="stylesFn" />
+  </sue-flex>
 </template>
 
 <style module>

@@ -78,8 +78,8 @@ function cancel() {
 </script>
 
 <template>
-  <yc-form ref="formRef" :model="formModel">
-    <yc-table
+  <sue-form ref="formRef" :model="formModel">
+    <sue-table
       :columns="columns"
       :data-source="dataSource"
       :pagination="{ onChange: cancel }"
@@ -88,18 +88,18 @@ function cancel() {
       <template #bodyCell="{ column, record, text }">
         <template v-if="column.key === 'operation'">
           <template v-if="isEditing(record)">
-            <yc-space size="small">
+            <sue-space size="small">
               <a style="margin-inline-end: 8px" @click="save(record.key)">
                 Save
               </a>
-              <yc-popconfirm title="Sure to cancel?" @confirm="cancel">
+              <sue-popconfirm title="Sure to cancel?" @confirm="cancel">
                 <a>Cancel</a>
-              </yc-popconfirm>
-            </yc-space>
+              </sue-popconfirm>
+            </sue-space>
           </template>
           <template v-else>
             <a
-              :class="{ 'yc-editable-text-disabled': editingKey !== '' }"
+              :class="{ 'sue-editable-text-disabled': editingKey !== '' }"
               @click="editingKey === '' && edit(record)"
             >
               Edit
@@ -108,26 +108,26 @@ function cancel() {
         </template>
         <template v-else-if="editableColumns.has(String(column.dataIndex))">
           <template v-if="isEditing(record)">
-            <yc-form-item
+            <sue-form-item
               :name="column.dataIndex as string"
               :rules="[{ required: true, message: `Please Input ${column.title}!` }]"
               style="margin: 0"
             >
-              <yc-input-number
+              <sue-input-number
                 v-if="column.dataIndex === 'age'"
                 v-model:value="formModel[column.dataIndex as string]"
               />
-              <yc-input
+              <sue-input
                 v-else
                 v-model:value="formModel[column.dataIndex as string]"
               />
-            </yc-form-item>
+            </sue-form-item>
           </template>
           <template v-else>
             {{ text }}
           </template>
         </template>
       </template>
-    </yc-table>
-  </yc-form>
+    </sue-table>
+  </sue-form>
 </template>

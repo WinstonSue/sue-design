@@ -58,5 +58,5 @@ const onChange: CascaderEmits['change'] = (value) => {
 </script>
 
 <template>
-  <yc-cascader :options="options" @change="onChange" />
+  <sue-cascader :options="options" @change="onChange" />
 </template>

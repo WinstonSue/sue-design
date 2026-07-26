@@ -16,11 +16,11 @@ const columns: TableProps['columns'] = [
 </script>
 
 <template>
-  <yc-table :columns="columns" :data-source="[]">
+  <sue-table :columns="columns" :data-source="[]">
     <template #emptyText>
       <div class="table-empty color-text-tertiary px-8px py-0">
         No data yet
       </div>
     </template>
-  </yc-table>
+  </sue-table>
 </template>

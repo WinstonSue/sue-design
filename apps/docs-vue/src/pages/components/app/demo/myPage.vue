@@ -24,15 +24,15 @@ function showNotification() {
 </script>
 
 <template>
-  <yc-space wrap>
-    <yc-button type="primary" @click="showMessage">
+  <sue-space wrap>
+    <sue-button type="primary" @click="showMessage">
       Open message
-    </yc-button>
-    <yc-button type="primary" @click="showModal">
+    </sue-button>
+    <sue-button type="primary" @click="showModal">
       Open modal
-    </yc-button>
-    <yc-button type="primary" @click="showNotification">
+    </sue-button>
+    <sue-button type="primary" @click="showNotification">
       Open notification
-    </yc-button>
-  </yc-space>
+    </sue-button>
+  </sue-space>
 </template>

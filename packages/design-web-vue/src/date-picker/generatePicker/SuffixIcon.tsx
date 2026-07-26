@@ -33,7 +33,7 @@ const SuffixIcon = defineComponent<SuffixIconProps>(
     }
   },
   {
-    name: 'YcPickerSuffixIcon',
+    name: 'SuePickerSuffixIcon',
   },
 )
 

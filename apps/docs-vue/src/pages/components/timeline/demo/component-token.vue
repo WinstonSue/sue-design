@@ -37,7 +37,7 @@ const items = [
 </script>
 
 <template>
-  <yc-config-provider :theme="theme">
-    <yc-timeline :items="items" />
-  </yc-config-provider>
+  <sue-config-provider :theme="theme">
+    <sue-timeline :items="items" />
+  </sue-config-provider>
 </template>

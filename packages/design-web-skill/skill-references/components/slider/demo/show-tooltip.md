@@ -14,6 +14,6 @@ const value = ref(30)
 </script>
 
 <template>
-  <yc-slider v-model:value="value" :tooltip="{ open: true }" />
+  <sue-slider v-model:value="value" :tooltip="{ open: true }" />
 </template>
 ```

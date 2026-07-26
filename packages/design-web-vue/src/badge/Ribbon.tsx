@@ -138,7 +138,7 @@ export default defineComponent<
     }
   },
   {
-    name: 'YcBadgeRibbon',
+    name: 'SueBadgeRibbon',
     inheritAttrs: false,
   },
 )

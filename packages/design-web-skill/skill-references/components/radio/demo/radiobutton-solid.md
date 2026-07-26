@@ -14,35 +14,35 @@ const value = shallowRef('a')
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-radio-group v-model:value="value" button-style="solid">
-      <yc-radio-button value="a">
+  <sue-flex vertical gap="middle">
+    <sue-radio-group v-model:value="value" button-style="solid">
+      <sue-radio-button value="a">
         Hangzhou
-      </yc-radio-button>
-      <yc-radio-button value="b">
+      </sue-radio-button>
+      <sue-radio-button value="b">
         Shanghai
-      </yc-radio-button>
-      <yc-radio-button value="c">
+      </sue-radio-button>
+      <sue-radio-button value="c">
         Beijing
-      </yc-radio-button>
-      <yc-radio-button value="d">
+      </sue-radio-button>
+      <sue-radio-button value="d">
         Chengdu
-      </yc-radio-button>
-    </yc-radio-group>
-    <yc-radio-group v-model:value="value" button-style="solid">
-      <yc-radio-button value="a">
+      </sue-radio-button>
+    </sue-radio-group>
+    <sue-radio-group v-model:value="value" button-style="solid">
+      <sue-radio-button value="a">
         Hangzhou
-      </yc-radio-button>
-      <yc-radio-button value="b" disabled>
+      </sue-radio-button>
+      <sue-radio-button value="b" disabled>
         Shanghai
-      </yc-radio-button>
-      <yc-radio-button value="c">
+      </sue-radio-button>
+      <sue-radio-button value="c">
         Beijing
-      </yc-radio-button>
-      <yc-radio-button value="d">
+      </sue-radio-button>
+      <sue-radio-button value="d">
         Chengdu
-      </yc-radio-button>
-    </yc-radio-group>
-  </yc-flex>
+      </sue-radio-button>
+    </sue-radio-group>
+  </sue-flex>
 </template>
 ```

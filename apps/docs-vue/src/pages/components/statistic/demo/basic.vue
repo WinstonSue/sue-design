@@ -7,18 +7,18 @@ Simplest Usage.
 </docs>
 
 <template>
-  <yc-row :gutter="16">
-    <yc-col :span="12">
-      <yc-statistic title="Active Users" :value="112893" />
-    </yc-col>
-    <yc-col :span="12">
-      <yc-statistic title="Account Balance (CNY)" :value="112893" :precision="2" />
-      <yc-button style="margin: 16px" type="primary">
+  <sue-row :gutter="16">
+    <sue-col :span="12">
+      <sue-statistic title="Active Users" :value="112893" />
+    </sue-col>
+    <sue-col :span="12">
+      <sue-statistic title="Account Balance (CNY)" :value="112893" :precision="2" />
+      <sue-button style="margin: 16px" type="primary">
         Recharge
-      </yc-button>
-    </yc-col>
-    <yc-col :span="12">
-      <yc-statistic title="Active Users" :value="112893" loading />
-    </yc-col>
-  </yc-row>
+      </sue-button>
+    </sue-col>
+    <sue-col :span="12">
+      <sue-statistic title="Active Users" :value="112893" loading />
+    </sue-col>
+  </sue-row>
 </template>

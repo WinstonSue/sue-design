@@ -37,16 +37,16 @@ const stylesFn: TooltipProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex gap="middle">
-    <yc-tooltip title="Object text" :classes="classes" :styles="stylesObject" :arrow="false">
-      <yc-button>Object Style</yc-button>
-    </yc-tooltip>
-    <yc-tooltip title="Function text" :classes="classes" :styles="stylesFn" :arrow="false">
-      <yc-button type="primary">
+  <sue-flex gap="middle">
+    <sue-tooltip title="Object text" :classes="classes" :styles="stylesObject" :arrow="false">
+      <sue-button>Object Style</sue-button>
+    </sue-tooltip>
+    <sue-tooltip title="Function text" :classes="classes" :styles="stylesFn" :arrow="false">
+      <sue-button type="primary">
         Function Style
-      </yc-button>
-    </yc-tooltip>
-  </yc-flex>
+      </sue-button>
+    </sue-tooltip>
+  </sue-flex>
 </template>
 
 <style>

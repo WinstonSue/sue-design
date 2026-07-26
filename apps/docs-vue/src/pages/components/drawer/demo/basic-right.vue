@@ -16,10 +16,10 @@ function showDrawer() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showDrawer">
+  <sue-button type="primary" @click="showDrawer">
     Open
-  </yc-button>
-  <yc-drawer
+  </sue-button>
+  <sue-drawer
     v-model:open="open"
     title="Basic Drawer"
     :closable="{ 'aria-label': 'Close Button' }"
@@ -29,5 +29,5 @@ function showDrawer() {
       <p>Some contents...</p>
       <p>Some contents...</p>
     </div>
-  </yc-drawer>
+  </sue-drawer>
 </template>

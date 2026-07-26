@@ -4,7 +4,7 @@ import { h } from 'vue'
 import Spin from '..'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-spin'
+const prefixCls = 'sue-spin'
 
 describe('spin.semantic', () => {
   // ===================== Object form =====================
@@ -47,7 +47,7 @@ describe('spin.semantic', () => {
           default: () => h('div', 'Content'),
         },
       })
-      // Nested: section class/style go on inner .yc-spin-section div
+      // Nested: section class/style go on inner .sue-spin-section div
       const section = wrapper.find(`.${prefixCls}-section`)
       expect(section.exists()).toBe(true)
       expect(section.classes()).toContain('c-section')

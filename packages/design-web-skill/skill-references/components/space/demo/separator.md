@@ -8,9 +8,9 @@ Separator between adjacent components.
 
 ```vue
 <template>
-  <yc-space>
+  <sue-space>
     <template #separator>
-      <yc-divider type="vertical" />
+      <sue-divider type="vertical" />
     </template>
 
     <a>
@@ -22,6 +22,6 @@ Separator between adjacent components.
     <a>
       Link
     </a>
-  </yc-space>
+  </sue-space>
 </template>
 ```

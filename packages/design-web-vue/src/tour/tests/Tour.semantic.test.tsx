@@ -49,15 +49,15 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    expect(document.querySelector('.yc-tour-section')?.classList.contains('c-section')).toBe(true)
-    expect(document.querySelector('.yc-tour-header')?.classList.contains('c-header')).toBe(true)
-    expect(document.querySelector('.yc-tour-title')?.classList.contains('c-title')).toBe(true)
-    expect(document.querySelector('.yc-tour-description')?.classList.contains('c-description')).toBe(true)
-    expect(document.querySelector('.yc-tour-cover')?.classList.contains('c-cover')).toBe(true)
-    expect(document.querySelector('.yc-tour-footer')?.classList.contains('c-footer')).toBe(true)
-    expect(document.querySelector('.yc-tour-actions')?.classList.contains('c-actions')).toBe(true)
-    expect(document.querySelector('.yc-tour-indicators')?.classList.contains('c-indicators')).toBe(true)
-    expect(document.querySelector('.yc-tour-indicator')?.classList.contains('c-indicator')).toBe(true)
+    expect(document.querySelector('.sue-tour-section')?.classList.contains('c-section')).toBe(true)
+    expect(document.querySelector('.sue-tour-header')?.classList.contains('c-header')).toBe(true)
+    expect(document.querySelector('.sue-tour-title')?.classList.contains('c-title')).toBe(true)
+    expect(document.querySelector('.sue-tour-description')?.classList.contains('c-description')).toBe(true)
+    expect(document.querySelector('.sue-tour-cover')?.classList.contains('c-cover')).toBe(true)
+    expect(document.querySelector('.sue-tour-footer')?.classList.contains('c-footer')).toBe(true)
+    expect(document.querySelector('.sue-tour-actions')?.classList.contains('c-actions')).toBe(true)
+    expect(document.querySelector('.sue-tour-indicators')?.classList.contains('c-indicators')).toBe(true)
+    expect(document.querySelector('.sue-tour-indicator')?.classList.contains('c-indicator')).toBe(true)
   })
 
   it('should apply semantic styles as object', async () => {
@@ -88,15 +88,15 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    const section = document.querySelector<HTMLElement>('.yc-tour-section')
-    const header = document.querySelector<HTMLElement>('.yc-tour-header')
-    const title = document.querySelector<HTMLElement>('.yc-tour-title')
-    const description = document.querySelector<HTMLElement>('.yc-tour-description')
-    const cover = document.querySelector<HTMLElement>('.yc-tour-cover')
-    const footer = document.querySelector<HTMLElement>('.yc-tour-footer')
-    const actions = document.querySelector<HTMLElement>('.yc-tour-actions')
-    const indicators = document.querySelector<HTMLElement>('.yc-tour-indicators')
-    const indicator = document.querySelector<HTMLElement>('.yc-tour-indicator')
+    const section = document.querySelector<HTMLElement>('.sue-tour-section')
+    const header = document.querySelector<HTMLElement>('.sue-tour-header')
+    const title = document.querySelector<HTMLElement>('.sue-tour-title')
+    const description = document.querySelector<HTMLElement>('.sue-tour-description')
+    const cover = document.querySelector<HTMLElement>('.sue-tour-cover')
+    const footer = document.querySelector<HTMLElement>('.sue-tour-footer')
+    const actions = document.querySelector<HTMLElement>('.sue-tour-actions')
+    const indicators = document.querySelector<HTMLElement>('.sue-tour-indicators')
+    const indicator = document.querySelector<HTMLElement>('.sue-tour-indicator')
 
     expect(section?.style.margin).toBe('5px')
     expect(header?.style.backgroundColor).toBe('rgb(128, 128, 128)')
@@ -129,10 +129,10 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    expect(document.querySelector('.yc-tour-section')?.classList.contains('primary-section')).toBe(true)
-    expect(document.querySelector('.yc-tour-title')?.classList.contains('fn-title')).toBe(true)
-    expect(document.querySelector('.yc-tour-description')?.classList.contains('fn-description')).toBe(true)
-    expect(document.querySelector('.yc-tour-footer')?.classList.contains('primary-footer')).toBe(true)
+    expect(document.querySelector('.sue-tour-section')?.classList.contains('primary-section')).toBe(true)
+    expect(document.querySelector('.sue-tour-title')?.classList.contains('fn-title')).toBe(true)
+    expect(document.querySelector('.sue-tour-description')?.classList.contains('fn-description')).toBe(true)
+    expect(document.querySelector('.sue-tour-footer')?.classList.contains('primary-footer')).toBe(true)
   })
 
   it('should apply semantic styles as function', async () => {
@@ -153,8 +153,8 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    const section = document.querySelector<HTMLElement>('.yc-tour-section')
-    const title = document.querySelector<HTMLElement>('.yc-tour-title')
+    const section = document.querySelector<HTMLElement>('.sue-tour-section')
+    const title = document.querySelector<HTMLElement>('.sue-tour-title')
 
     expect(section?.style.margin).toBe('10px')
     expect(title?.style.fontSize).toBe('24px')
@@ -193,17 +193,17 @@ describe('tour semantic', () => {
     ), { attachTo: document.body })
     await flushTour()
 
-    const section = document.querySelector<HTMLElement>('.yc-tour-section')
+    const section = document.querySelector<HTMLElement>('.sue-tour-section')
 
     // Both context and component classes should be present
     expect(section?.classList.contains('ctx-section')).toBe(true)
     expect(section?.classList.contains('comp-section')).toBe(true)
 
     // Title only has context class
-    expect(document.querySelector('.yc-tour-title')?.classList.contains('ctx-title')).toBe(true)
+    expect(document.querySelector('.sue-tour-title')?.classList.contains('ctx-title')).toBe(true)
 
     // Description only has component class
-    expect(document.querySelector('.yc-tour-description')?.classList.contains('comp-desc')).toBe(true)
+    expect(document.querySelector('.sue-tour-description')?.classList.contains('comp-desc')).toBe(true)
 
     // Both context and component styles should be present
     expect(section?.style.padding).toBe('8px')
@@ -229,8 +229,8 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    const header = document.querySelector<HTMLElement>('.yc-tour-header')
-    const title = document.querySelector<HTMLElement>('.yc-tour-title')
+    const header = document.querySelector<HTMLElement>('.sue-tour-header')
+    const title = document.querySelector<HTMLElement>('.sue-tour-title')
 
     expect(header?.style.backgroundColor).toBe('rgb(200, 200, 200)')
     expect(title?.style.fontSize).toBe('18px')
@@ -256,8 +256,8 @@ describe('tour semantic', () => {
     })
     await flushTour()
 
-    expect(document.querySelector('.yc-tour-header')?.classList.contains('step-header')).toBe(true)
-    expect(document.querySelector('.yc-tour-title')?.classList.contains('step-title')).toBe(true)
-    expect(document.querySelector('.yc-tour-description')?.classList.contains('step-desc')).toBe(true)
+    expect(document.querySelector('.sue-tour-header')?.classList.contains('step-header')).toBe(true)
+    expect(document.querySelector('.sue-tour-title')?.classList.contains('step-title')).toBe(true)
+    expect(document.querySelector('.sue-tour-description')?.classList.contains('step-desc')).toBe(true)
   })
 })

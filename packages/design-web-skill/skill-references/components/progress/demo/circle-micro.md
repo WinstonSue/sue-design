@@ -8,8 +8,8 @@ Responsive circular progress bar. When `size` is smaller than 20, progress infor
 
 ```vue
 <template>
-  <yc-flex align="center" gap="small">
-    <yc-progress
+  <sue-flex align="center" gap="small">
+    <sue-progress
       type="circle"
       rail-color="#e6f4ff"
       :percent="60"
@@ -18,6 +18,6 @@ Responsive circular progress bar. When `size` is smaller than 20, progress infor
       :format="number => `进行中，已完成${number}%`"
     />
     <span>代码发布</span>
-  </yc-flex>
+  </sue-flex>
 </template>
 ```

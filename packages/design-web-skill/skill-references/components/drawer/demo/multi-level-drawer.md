@@ -31,20 +31,20 @@ function onChildrenDrawerClose() {
 </script>
 
 <template>
-  <yc-button type="primary" @click="showDrawer">
+  <sue-button type="primary" @click="showDrawer">
     Open drawer
-  </yc-button>
-  <yc-drawer
+  </sue-button>
+  <sue-drawer
     v-model:open="open"
     title="Multi-level drawer"
     :size="520"
     :closable="false"
     @close="onClose"
   >
-    <yc-button type="primary" @click="showChildrenDrawer">
+    <sue-button type="primary" @click="showChildrenDrawer">
       Two-level drawer
-    </yc-button>
-    <yc-drawer
+    </sue-button>
+    <sue-drawer
       v-model:open="childrenDrawer"
       title="Two-level Drawer"
       :size="320"
@@ -52,7 +52,7 @@ function onChildrenDrawerClose() {
       @close="onChildrenDrawerClose"
     >
       This is two-level drawer
-    </yc-drawer>
-  </yc-drawer>
+    </sue-drawer>
+  </sue-drawer>
 </template>
 ```

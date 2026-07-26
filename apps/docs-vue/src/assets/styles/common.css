@@ -21,16 +21,16 @@ body {
   background: #364d79;
 }
 
-.grid-demo-box .yc-doc-demo-box-demo .yc-row > div:not(.gutter-row):nth-child(2n + 1) {
+.grid-demo-box .sue-doc-demo-box-demo .sue-row > div:not(.gutter-row):nth-child(2n + 1) {
   background: #1677ffbf;
 }
 
-.grid-demo-box .yc-doc-demo-box-demo .yc-row > div:not(.gutter-row) {
+.grid-demo-box .sue-doc-demo-box-demo .sue-row > div:not(.gutter-row) {
   padding: 16px 0;
   background: #1677ff;
 }
 
-.grid-demo-box .yc-doc-demo-box-demo .yc-row > div {
+.grid-demo-box .sue-doc-demo-box-demo .sue-row > div {
   min-height: 30px;
   margin-top: 8px;
   margin-bottom: 8px;
@@ -45,35 +45,35 @@ body {
     vertical-align: middle;
   }
   span {
-    margin: 0 var(--yc-margin-md);
+    margin: 0 var(--sue-margin-md);
     color: #aaa;
     font-size: 30px;
     user-select: none;
   }
 }
 
-.yc-doc-main-sider-menu.yc-menu-inline > .yc-menu-item-group > .yc-menu-item-group-title::after {
+.sue-doc-main-sider-menu.sue-menu-inline > .sue-menu-item-group > .sue-menu-item-group-title::after {
   position: relative;
   top: 12px;
   display: block;
   width: calc(100% - 20px);
   height: 1px;
-  background: var(--yc-color-split);
+  background: var(--sue-color-split);
   content: '';
 }
 
-.yc-doc-main-sider-menu.yc-menu-inline > .yc-menu-item-group > .yc-menu-item-group-title {
-  margin-top: var(--yc-margin);
-  margin-bottom: var(--yc-margin);
-  font-size: var(--yc-font-size);
+.sue-doc-main-sider-menu.sue-menu-inline > .sue-menu-item-group > .sue-menu-item-group-title {
+  margin-top: var(--sue-margin);
+  margin-bottom: var(--sue-margin);
+  font-size: var(--sue-font-size);
 }
 
-.yc-doc-main-sider-menu.yc-menu-inline.yc-menu-inline .yc-menu-item-group-title {
-  margin-left: var(--yc-margin-xxs);
+.sue-doc-main-sider-menu.sue-menu-inline.sue-menu-inline .sue-menu-item-group-title {
+  margin-left: var(--sue-margin-xxs);
   padding-inline: 24px 12px !important;
 }
 
-.yc-doc-main-sider-menu.yc-menu-inline > .yc-menu-item {
+.sue-doc-main-sider-menu.sue-menu-inline > .sue-menu-item {
   padding-inline: 24px 12px !important;
 }
 

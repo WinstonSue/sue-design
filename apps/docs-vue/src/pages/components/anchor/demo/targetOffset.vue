@@ -29,8 +29,8 @@ onMounted(() => {
 
 <template>
   <div>
-    <yc-row>
-      <yc-col :span="18">
+    <sue-row>
+      <sue-col :span="18">
         <div
           id="part-1"
           style="height: 100vh; background: rgba(255, 0, 0, 0.02); margin-top: 30vh"
@@ -43,9 +43,9 @@ onMounted(() => {
         <div id="part-3" style="height: 100vh; background: rgba(0, 0, 255, 0.02)">
           Part 3
         </div>
-      </yc-col>
-      <yc-col :span="6">
-        <yc-anchor
+      </sue-col>
+      <sue-col :span="6">
+        <sue-anchor
           :target-offset="targetOffset"
           :items="[
             { key: 'part-1', href: '#part-1', title: 'Part 1' },
@@ -53,8 +53,8 @@ onMounted(() => {
             { key: 'part-3', href: '#part-3', title: 'Part 3' },
           ]"
         />
-      </yc-col>
-    </yc-row>
+      </sue-col>
+    </sue-row>
     <div ref="topRef" :style="style">
       <div>Fixed Top Block</div>
     </div>

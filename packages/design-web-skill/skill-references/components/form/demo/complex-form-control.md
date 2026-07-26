@@ -31,7 +31,7 @@ function handleFinish(values: any) {
 </script>
 
 <template>
-  <yc-form
+  <sue-form
     name="complex-form"
     :model="model"
     :label-col="{ span: 8 }"
@@ -39,64 +39,64 @@ function handleFinish(values: any) {
     style="max-width: 600px"
     @finish="handleFinish"
   >
-    <yc-form-item label="Username">
-      <yc-space>
-        <yc-form-item
+    <sue-form-item label="Username">
+      <sue-space>
+        <sue-form-item
           name="username"
           no-style
           :rules="[{ required: true, message: 'Username is required' }]"
         >
-          <yc-input v-model:value="model.username" style="width: 160px" placeholder="Please input" />
-        </yc-form-item>
-        <yc-tooltip title="Useful information">
+          <sue-input v-model:value="model.username" style="width: 160px" placeholder="Please input" />
+        </sue-form-item>
+        <sue-tooltip title="Useful information">
           <a href="#API">
             Need Help?
           </a>
-        </yc-tooltip>
-      </yc-space>
-    </yc-form-item>
+        </sue-tooltip>
+      </sue-space>
+    </sue-form-item>
 
-    <yc-form-item label="Address">
-      <yc-space-compact block>
-        <yc-form-item
+    <sue-form-item label="Address">
+      <sue-space-compact block>
+        <sue-form-item
           :name="['address', 'province']"
           no-style
           :rules="[{ required: true, message: 'Province is required' }]"
         >
-          <yc-select v-model:value="model.address.province" placeholder="Select province" :options="provinceOptions" />
-        </yc-form-item>
-        <yc-form-item
+          <sue-select v-model:value="model.address.province" placeholder="Select province" :options="provinceOptions" />
+        </sue-form-item>
+        <sue-form-item
           :name="['address', 'street']"
           no-style
           :rules="[{ required: true, message: 'Street is required' }]"
         >
-          <yc-input v-model:value="model.address.street" style="width: 50%" placeholder="Input street" />
-        </yc-form-item>
-      </yc-space-compact>
-    </yc-form-item>
+          <sue-input v-model:value="model.address.street" style="width: 50%" placeholder="Input street" />
+        </sue-form-item>
+      </sue-space-compact>
+    </sue-form-item>
 
-    <yc-form-item label="BirthDate" style="margin-bottom: 0">
-      <yc-form-item
+    <sue-form-item label="BirthDate" style="margin-bottom: 0">
+      <sue-form-item
         name="year"
         :rules="[{ required: true }]"
         style="display: inline-block; width: calc(50% - 8px)"
       >
-        <yc-input v-model:value="model.year" placeholder="Input birth year" />
-      </yc-form-item>
-      <yc-form-item
+        <sue-input v-model:value="model.year" placeholder="Input birth year" />
+      </sue-form-item>
+      <sue-form-item
         name="month"
         :rules="[{ required: true }]"
         style="display: inline-block; width: calc(50% - 8px); margin: 0 8px"
       >
-        <yc-input v-model:value="model.month" placeholder="Input birth month" />
-      </yc-form-item>
-    </yc-form-item>
+        <sue-input v-model:value="model.month" placeholder="Input birth month" />
+      </sue-form-item>
+    </sue-form-item>
 
-    <yc-form-item :label="null">
-      <yc-button type="primary" html-type="submit">
+    <sue-form-item :label="null">
+      <sue-button type="primary" html-type="submit">
         Submit
-      </yc-button>
-    </yc-form-item>
-  </yc-form>
+      </sue-button>
+    </sue-form-item>
+  </sue-form>
 </template>
 ```

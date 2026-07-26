@@ -137,7 +137,7 @@ const ActionButton = defineComponent<
     }
   },
   {
-    name: 'YcActionButton',
+    name: 'SueActionButton',
     inheritAttrs: false,
   },
 )

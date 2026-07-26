@@ -35,7 +35,7 @@ describe('table semantic', () => {
         },
       },
     })
-    expect(wrapper.find('.yc-table-wrapper').classes()).toContain('c-root')
+    expect(wrapper.find('.sue-table-wrapper').classes()).toContain('c-root')
   })
 
   it('should apply section class', () => {
@@ -85,7 +85,7 @@ describe('table semantic', () => {
         },
       },
     })
-    expect(wrapper.find('.yc-table-wrapper').attributes('style')).toContain('padding: 10px')
+    expect(wrapper.find('.sue-table-wrapper').attributes('style')).toContain('padding: 10px')
   })
 
   // ====================== Classes as Function ======================
@@ -101,7 +101,7 @@ describe('table semantic', () => {
         })) as any,
       },
     })
-    expect(wrapper.find('.yc-table-wrapper').classes()).toContain('bordered-root')
+    expect(wrapper.find('.sue-table-wrapper').classes()).toContain('bordered-root')
   })
 
   // ====================== Styles as Function ======================
@@ -117,7 +117,7 @@ describe('table semantic', () => {
         })) as any,
       },
     })
-    expect(wrapper.find('.yc-table-wrapper').attributes('style')).toContain('opacity: 0.8')
+    expect(wrapper.find('.sue-table-wrapper').attributes('style')).toContain('opacity: 0.8')
   })
 
   // ====================== ConfigProvider Merging ======================
@@ -133,7 +133,7 @@ describe('table semantic', () => {
         />
       </ConfigProvider>
     ))
-    const root = wrapper.find('.yc-table-wrapper')
+    const root = wrapper.find('.sue-table-wrapper')
     expect(root.classes()).toContain('ctx-root')
     expect(root.classes()).toContain('comp-root')
     expect(root.attributes('style')).toContain('margin: 1px')

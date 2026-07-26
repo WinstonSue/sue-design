@@ -18,16 +18,16 @@ const items = heights.map((height, index) => ({
 </script>
 
 <template>
-  <yc-masonry
+  <sue-masonry
     :columns="{ xs: 1, sm: 2, md: 3, lg: 4 }"
     :gutter="{ xs: 8, sm: 12, md: 16 }"
     :items="items"
   >
     <template #itemRender="item">
-      <yc-card size="small" :style="{ height: `${item.data}px` }">
+      <sue-card size="small" :style="{ height: `${item.data}px` }">
         {{ item.index + 1 }}
-      </yc-card>
+      </sue-card>
     </template>
-  </yc-masonry>
+  </sue-masonry>
 </template>
 ```

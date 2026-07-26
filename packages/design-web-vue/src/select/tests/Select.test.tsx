@@ -14,8 +14,8 @@ describe('select', () => {
         options: [{ value: 'test', label: 'Test' }],
       },
     })
-    expect(wrapper.find('.yc-select').exists()).toBe(true)
-    expect(wrapper.find('.yc-select-single').exists()).toBe(true)
+    expect(wrapper.find('.sue-select').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-single').exists()).toBe(true)
   })
 
   it('should support options prop', async () => {
@@ -32,7 +32,7 @@ describe('select', () => {
     })
 
     await nextTick()
-    const options = document.querySelectorAll('.yc-select-item-option')
+    const options = document.querySelectorAll('.sue-select-item-option')
     expect(options.length).toBe(3)
 
     await wrapper.setProps({ open: false })
@@ -54,7 +54,7 @@ describe('select', () => {
     ), { attachTo: document.body })
 
     await nextTick()
-    const options = document.querySelectorAll('.yc-select-item-option')
+    const options = document.querySelectorAll('.sue-select-item-option')
     ;(options[0] as HTMLElement).click()
     await nextTick()
 
@@ -68,8 +68,8 @@ describe('select', () => {
         placeholder: 'Select a person',
       },
     })
-    expect(wrapper.find('.yc-select-placeholder').exists()).toBe(true)
-    expect(wrapper.find('.yc-select-placeholder').text()).toBe('Select a person')
+    expect(wrapper.find('.sue-select-placeholder').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-placeholder').text()).toBe('Select a person')
   })
 
   it('should support disabled', () => {
@@ -78,7 +78,7 @@ describe('select', () => {
         disabled: true,
       },
     })
-    expect(wrapper.find('.yc-select-disabled').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-disabled').exists()).toBe(true)
   })
 
   it('should support allowClear', async () => {
@@ -89,7 +89,7 @@ describe('select', () => {
         options: [{ value: 'test', label: 'Test' }],
       },
     })
-    expect(wrapper.find('.yc-select-clear').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-clear').exists()).toBe(true)
   })
 
   it('should trigger onClear when clear button is clicked', async () => {
@@ -103,7 +103,7 @@ describe('select', () => {
       },
     })
 
-    await wrapper.find('.yc-select-clear').trigger('mousedown')
+    await wrapper.find('.sue-select-clear').trigger('mousedown')
     expect(onClear).toHaveBeenCalled()
   })
 
@@ -113,7 +113,7 @@ describe('select', () => {
         status: 'error',
       },
     })
-    expect(wrapper.find('.yc-select-status-error').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-error').exists()).toBe(true)
   })
 
   it('should support warning status', () => {
@@ -122,7 +122,7 @@ describe('select', () => {
         status: 'warning',
       },
     })
-    expect(wrapper.find('.yc-select-status-warning').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-status-warning').exists()).toBe(true)
   })
 
   it('should support multiple mode', async () => {
@@ -138,7 +138,7 @@ describe('select', () => {
       attachTo: document.body,
     })
 
-    expect(wrapper.find('.yc-select-multiple').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-multiple').exists()).toBe(true)
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -153,19 +153,19 @@ describe('select', () => {
       },
     })
 
-    expect(wrapper.find('.yc-select-multiple').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-multiple').exists()).toBe(true)
   })
 
   it('should support size prop', () => {
     const wrapperLarge = mount(Select, {
       props: { size: 'large' },
     })
-    expect(wrapperLarge.find('.yc-select-lg').exists()).toBe(true)
+    expect(wrapperLarge.find('.sue-select-lg').exists()).toBe(true)
 
     const wrapperSmall = mount(Select, {
       props: { size: 'small' },
     })
-    expect(wrapperSmall.find('.yc-select-sm').exists()).toBe(true)
+    expect(wrapperSmall.find('.sue-select-sm').exists()).toBe(true)
   })
 
   it('should support onChange event', async () => {
@@ -180,7 +180,7 @@ describe('select', () => {
     })
 
     await nextTick()
-    const option = document.querySelector('.yc-select-item-option')
+    const option = document.querySelector('.sue-select-item-option')
     ;(option as HTMLElement)?.click()
     await nextTick()
 
@@ -203,7 +203,7 @@ describe('select', () => {
     })
 
     await nextTick()
-    const option = document.querySelector('.yc-select-item-option')
+    const option = document.querySelector('.sue-select-item-option')
     ;(option as HTMLElement)?.click()
     await nextTick()
 
@@ -243,7 +243,7 @@ describe('select', () => {
         options: [{ value: 'test', label: 'Test' }],
       },
     })
-    expect(wrapper.find('.yc-select-content-has-value').text()).toBe('Test')
+    expect(wrapper.find('.sue-select-content-has-value').text()).toBe('Test')
   })
 
   it('should support id prop', () => {
@@ -262,7 +262,7 @@ describe('select', () => {
         data-id="12345"
       />
     ))
-    const select = wrapper.find('.yc-select')
+    const select = wrapper.find('.sue-select')
     expect(select.attributes('data-test')).toBe('test-id')
     expect(select.attributes('data-id')).toBe('12345')
   })
@@ -276,7 +276,7 @@ describe('select', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-select').exists()).toBe(true)
+    expect(wrapper.find('.sue-select').exists()).toBe(true)
   })
 
   it('should support OptGroup', async () => {
@@ -296,7 +296,7 @@ describe('select', () => {
     })
 
     await nextTick()
-    expect(document.querySelector('.yc-select-item-group')).toBeTruthy()
+    expect(document.querySelector('.sue-select-item-group')).toBeTruthy()
 
     await wrapper.setProps({ open: false })
     await nextTick()
@@ -313,7 +313,7 @@ describe('select', () => {
         ],
       },
     })
-    expect(wrapper.find('.yc-select-show-search').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-show-search').exists()).toBe(true)
   })
 
   it('should support prefix', () => {
@@ -322,24 +322,24 @@ describe('select', () => {
         prefix: 'Icon',
       },
     })
-    expect(wrapper.find('.yc-select-prefix').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-prefix').exists()).toBe(true)
   })
 
   it('should support variant prop', () => {
     const wrapperOutlined = mount(Select, {
       props: { variant: 'outlined' },
     })
-    expect(wrapperOutlined.find('.yc-select-outlined').exists()).toBe(true)
+    expect(wrapperOutlined.find('.sue-select-outlined').exists()).toBe(true)
 
     const wrapperFilled = mount(Select, {
       props: { variant: 'filled' },
     })
-    expect(wrapperFilled.find('.yc-select-filled').exists()).toBe(true)
+    expect(wrapperFilled.find('.sue-select-filled').exists()).toBe(true)
 
     const wrapperBorderless = mount(Select, {
       props: { variant: 'borderless' },
     })
-    expect(wrapperBorderless.find('.yc-select-borderless').exists()).toBe(true)
+    expect(wrapperBorderless.find('.sue-select-borderless').exists()).toBe(true)
   })
 
   it('should support global variant from ConfigProvider', () => {
@@ -352,7 +352,7 @@ describe('select', () => {
       },
     })
 
-    expect(wrapper.find('.yc-select-filled').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-filled').exists()).toBe(true)
   })
 
   it('should support maxCount in multiple mode', async () => {
@@ -370,7 +370,7 @@ describe('select', () => {
       />
     ))
 
-    expect(wrapper.find('.yc-select-multiple').exists()).toBe(true)
+    expect(wrapper.find('.sue-select-multiple').exists()).toBe(true)
   })
 
   it('should use ConfigProvider getPopupContainer for dropdown', async () => {
@@ -393,7 +393,7 @@ describe('select', () => {
 
     await nextTick()
 
-    expect(popupContainer.querySelector('.yc-select-dropdown')).toBeTruthy()
+    expect(popupContainer.querySelector('.sue-select-dropdown')).toBeTruthy()
 
     wrapper.unmount()
     popupContainer.remove()

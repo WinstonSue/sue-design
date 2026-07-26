@@ -81,7 +81,7 @@ const EditableText = defineComponent<
     }
   },
   {
-    name: 'YcEditableText',
+    name: 'SueEditableText',
     inheritAttrs: false,
   },
 )

@@ -20,8 +20,8 @@ function onEllipsis(ellipsis: boolean) {
 
 <template>
   <div>
-    <yc-slider v-model:value="rows" :min="1" :max="10" />
-    <yc-editable-paragraph
+    <sue-slider v-model:value="rows" :min="1" :max="10" />
+    <sue-editable-paragraph
       :ellipsis="{
         rows,
         expandable: true,
@@ -31,6 +31,6 @@ function onEllipsis(ellipsis: boolean) {
       :title="`${article}--William Shakespeare`"
     >
       {{ article }}
-    </yc-editable-paragraph>
+    </sue-editable-paragraph>
   </div>
 </template>

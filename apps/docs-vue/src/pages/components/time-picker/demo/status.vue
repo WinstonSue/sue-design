@@ -10,10 +10,10 @@ Add status to TimePicker with `status`, which could be `error` or `warning`.
 </script>
 
 <template>
-  <yc-space vertical>
-    <yc-time-picker status="error" />
-    <yc-time-picker status="warning" />
-    <yc-time-range-picker status="error" />
-    <yc-time-range-picker status="warning" />
-  </yc-space>
+  <sue-space vertical>
+    <sue-time-picker status="error" />
+    <sue-time-picker status="warning" />
+    <sue-time-range-picker status="error" />
+    <sue-time-range-picker status="warning" />
+  </sue-space>
 </template>

@@ -66,15 +66,15 @@ const items: MenuItemType[] = [
 
 <template>
   <div style="width: 256px">
-    <yc-button
+    <sue-button
       type="primary"
       style="margin-bottom: 16px"
       @click="toggleCollapsed"
     >
       <MenuUnfoldOutlined v-if="collapsed" />
       <MenuFoldOutlined v-else />
-    </yc-button>
-    <yc-menu
+    </sue-button>
+    <sue-menu
       :default-selected-keys="['1']"
       :default-open-keys="['sub1']"
       mode="inline"

@@ -121,7 +121,7 @@ describe('menu slot render', () => {
 
     expect(wrapper.find('.menu-extra-render').exists()).toBe(true)
     expect(wrapper.text()).toContain('Extra: 1')
-    expect(wrapper.find('.yc-menu-item-extra').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-extra').exists()).toBe(true)
   })
 
   it('supports iconRender slot', () => {
@@ -140,6 +140,6 @@ describe('menu slot render', () => {
 
     expect(wrapper.find('.menu-icon-render').exists()).toBe(true)
     expect(wrapper.text()).toContain('sub1')
-    expect(wrapper.find('.yc-menu-item-icon').exists()).toBe(true)
+    expect(wrapper.find('.sue-menu-item-icon').exists()).toBe(true)
   })
 })

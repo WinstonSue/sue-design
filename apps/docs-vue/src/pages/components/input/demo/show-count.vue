@@ -14,15 +14,15 @@ function onChange(e: Event) {
 </script>
 
 <template>
-  <yc-flex vertical :gap="32">
-    <yc-input show-count :maxlength="20" @change="onChange" />
-    <yc-textarea show-count :maxlength="100" placeholder="can resize" @change="onChange" />
-    <yc-textarea
+  <sue-flex vertical :gap="32">
+    <sue-input show-count :maxlength="20" @change="onChange" />
+    <sue-textarea show-count :maxlength="100" placeholder="can resize" @change="onChange" />
+    <sue-textarea
       show-count
       :max-length="100"
       placeholder="disable resize"
       style="height: 120px; resize: none;"
       @change="onChange"
     />
-  </yc-flex>
+  </sue-flex>
 </template>

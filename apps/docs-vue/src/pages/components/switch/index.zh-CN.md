@@ -86,7 +86,7 @@ demo:
 Form.Item 默认绑定值属性到 `value` 上，而 Switch 的值属性为 `checked`。你可以通过 `v-model:checked` 来修改绑定的值属性。
 
 ```vue
-<yc-form-item name="fieldA">
-  <yc-switch v-model:checked="form.fieldA" />
-</yc-form-item>
+<sue-form-item name="fieldA">
+  <sue-switch v-model:checked="form.fieldA" />
+</sue-form-item>
 ```

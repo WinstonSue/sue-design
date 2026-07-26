@@ -44,17 +44,17 @@ const largeItems = [
 </script>
 
 <template>
-  <yc-divider title-placement="start">
+  <sue-divider title-placement="start">
     Medium Size
-  </yc-divider>
-  <yc-collapse :items="mediumItems" />
-  <yc-divider title-placement="start">
+  </sue-divider>
+  <sue-collapse :items="mediumItems" />
+  <sue-divider title-placement="start">
     Small Size
-  </yc-divider>
-  <yc-collapse size="small" :items="smallItems" />
-  <yc-divider title-placement="start">
+  </sue-divider>
+  <sue-collapse size="small" :items="smallItems" />
+  <sue-divider title-placement="start">
     Large Size
-  </yc-divider>
-  <yc-collapse size="large" :items="largeItems" />
+  </sue-divider>
+  <sue-collapse size="large" :items="largeItems" />
 </template>
 ```

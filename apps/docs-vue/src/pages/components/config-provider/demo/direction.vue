@@ -183,23 +183,23 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
 <template>
   <div style="margin-bottom: 16px;">
     <span style="margin-inline-end: 16px;">Change direction of components:</span>
-    <yc-radio-group v-model:value="direction">
-      <yc-radio-button value="ltr">
+    <sue-radio-group v-model:value="direction">
+      <sue-radio-button value="ltr">
         LTR
-      </yc-radio-button>
-      <yc-radio-button value="rtl">
+      </sue-radio-button>
+      <sue-radio-button value="rtl">
         RTL
-      </yc-radio-button>
-    </yc-radio-group>
+      </sue-radio-button>
+    </sue-radio-group>
   </div>
-  <yc-config-provider :direction="direction">
+  <sue-config-provider :direction="direction">
     <div class="direction-components">
-      <yc-row>
-        <yc-col :span="24">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="24">
+          <sue-divider title-placement="start">
             Cascader example
-          </yc-divider>
-          <yc-cascader
+          </sue-divider>
+          <sue-cascader
             :options="cascaderOptions"
             placeholder="یک مورد انتخاب کنید"
             :placement="placement"
@@ -208,9 +208,9 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             <template #suffixIcon>
               <SearchOutlined />
             </template>
-          </yc-cascader>
+          </sue-cascader>
           &nbsp;&nbsp;&nbsp;&nbsp;With search:&nbsp;&nbsp;
-          <yc-cascader
+          <sue-cascader
             :options="cascaderOptions"
             placeholder="Select an item"
             :placement="placement"
@@ -220,104 +220,104 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             <template #suffixIcon>
               <SmileOutlined />
             </template>
-          </yc-cascader>
-        </yc-col>
-      </yc-row>
+          </sue-cascader>
+        </sue-col>
+      </sue-row>
       <br>
-      <yc-row>
-        <yc-col :span="12">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="12">
+          <sue-divider title-placement="start">
             Switch example
-          </yc-divider>
+          </sue-divider>
           &nbsp;&nbsp;
-          <yc-switch default-checked />
+          <sue-switch default-checked />
           &nbsp;&nbsp;
-          <yc-switch default-checked loading />
+          <sue-switch default-checked loading />
           &nbsp;&nbsp;
-          <yc-switch loading size="small" />
-        </yc-col>
-        <yc-col :span="12">
-          <yc-divider title-placement="start">
+          <sue-switch loading size="small" />
+        </sue-col>
+        <sue-col :span="12">
+          <sue-divider title-placement="start">
             Radio Group example
-          </yc-divider>
-          <yc-radio-group default-value="c" button-style="solid">
-            <yc-radio-button value="a">
+          </sue-divider>
+          <sue-radio-group default-value="c" button-style="solid">
+            <sue-radio-button value="a">
               تهران
-            </yc-radio-button>
-            <yc-radio-button value="b" disabled>
+            </sue-radio-button>
+            <sue-radio-button value="b" disabled>
               اصفهان
-            </yc-radio-button>
-            <yc-radio-button value="c">
+            </sue-radio-button>
+            <sue-radio-button value="c">
               فارس
-            </yc-radio-button>
-            <yc-radio-button value="d">
+            </sue-radio-button>
+            <sue-radio-button value="d">
               خوزستان
-            </yc-radio-button>
-          </yc-radio-group>
-        </yc-col>
-      </yc-row>
+            </sue-radio-button>
+          </sue-radio-group>
+        </sue-col>
+      </sue-row>
       <br>
-      <yc-row>
-        <yc-col :span="12">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="12">
+          <sue-divider title-placement="start">
             Button example
-          </yc-divider>
+          </sue-divider>
           <div class="button-demo">
-            <yc-button type="primary">
+            <sue-button type="primary">
               <template #icon>
                 <DownloadOutlined />
               </template>
-            </yc-button>
-            <yc-button type="primary" shape="circle">
+            </sue-button>
+            <sue-button type="primary" shape="circle">
               <template #icon>
                 <DownloadOutlined />
               </template>
-            </yc-button>
-            <yc-button type="primary" shape="round">
+            </sue-button>
+            <sue-button type="primary" shape="round">
               <template #icon>
                 <DownloadOutlined />
               </template>
-            </yc-button>
-            <yc-button type="primary" shape="round">
-              <template #icon>
-                <DownloadOutlined />
-              </template>
-              Download
-            </yc-button>
-            <yc-button type="primary">
+            </sue-button>
+            <sue-button type="primary" shape="round">
               <template #icon>
                 <DownloadOutlined />
               </template>
               Download
-            </yc-button>
+            </sue-button>
+            <sue-button type="primary">
+              <template #icon>
+                <DownloadOutlined />
+              </template>
+              Download
+            </sue-button>
             <br>
-            <yc-space-compact>
-              <yc-button type="primary">
+            <sue-space-compact>
+              <sue-button type="primary">
                 <template #icon>
                   <LeftOutlined />
                 </template>
                 Backward
-              </yc-button>
-              <yc-button type="primary" icon-placement="end">
+              </sue-button>
+              <sue-button type="primary" icon-placement="end">
                 <template #icon>
                   <RightOutlined />
                 </template>
                 Forward
-              </yc-button>
-            </yc-space-compact>
-            <yc-button type="primary" loading>
+              </sue-button>
+            </sue-space-compact>
+            <sue-button type="primary" loading>
               Loading
-            </yc-button>
-            <yc-button type="primary" size="small" loading>
+            </sue-button>
+            <sue-button type="primary" size="small" loading>
               Loading
-            </yc-button>
+            </sue-button>
           </div>
-        </yc-col>
-        <yc-col :span="12">
-          <yc-divider title-placement="start">
+        </sue-col>
+        <sue-col :span="12">
+          <sue-divider title-placement="start">
             Tree example
-          </yc-divider>
-          <yc-tree
+          </sue-divider>
+          <sue-tree
             show-line
             checkable
             :default-expanded-keys="['0-0-0', '0-0-1']"
@@ -330,43 +330,43 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                 <span style="color: #1677ff">{{ title }}</span>
               </template>
             </template>
-          </yc-tree>
-        </yc-col>
-      </yc-row>
+          </sue-tree>
+        </sue-col>
+      </sue-row>
       <br>
-      <yc-row>
-        <yc-col :span="24">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="24">
+          <sue-divider title-placement="start">
             Input (Space.Compact) example
-          </yc-divider>
-          <yc-space-compact size="large">
-            <yc-input style="width: 120px" default-value="0571" />
-            <yc-input style="width: 200px" default-value="26888888" />
-          </yc-space-compact>
+          </sue-divider>
+          <sue-space-compact size="large">
+            <sue-input style="width: 120px" default-value="0571" />
+            <sue-input style="width: 200px" default-value="26888888" />
+          </sue-space-compact>
           <br>
-          <yc-space-compact>
-            <yc-input style="width: 20%" default-value="0571" />
-            <yc-input style="width: 30%" default-value="26888888" />
-          </yc-space-compact>
+          <sue-space-compact>
+            <sue-input style="width: 20%" default-value="0571" />
+            <sue-input style="width: 30%" default-value="26888888" />
+          </sue-space-compact>
           <br>
-          <yc-space-compact>
-            <yc-select
+          <sue-space-compact>
+            <sue-select
               default-value="Option1"
               :options="[
                 { label: 'Option1', value: 'Option1' },
                 { label: 'Option2', value: 'Option2' },
               ]"
             />
-            <yc-input style="width: 50%" default-value="input content" />
-            <yc-input-number />
-          </yc-space-compact>
+            <sue-input style="width: 50%" default-value="input content" />
+            <sue-input-number />
+          </sue-space-compact>
           <br>
-          <yc-input-search placeholder="input search text" enter-button="Search" size="large" />
+          <sue-input-search placeholder="input search text" enter-button="Search" size="large" />
           <br>
           <br>
           <div style="margin-bottom: 16px">
-            <yc-space-compact>
-              <yc-select
+            <sue-space-compact>
+              <sue-select
                 default-value="Http://"
                 style="width: 90px"
                 :options="[
@@ -374,8 +374,8 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                   { label: 'Https://', value: 'Https://' },
                 ]"
               />
-              <yc-input default-value="mysite" />
-              <yc-select
+              <sue-input default-value="mysite" />
+              <sue-select
                 default-value=".com"
                 style="width: 80px"
                 :options="[
@@ -385,16 +385,16 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                   { label: '.org', value: '.org' },
                 ]"
               />
-            </yc-space-compact>
+            </sue-space-compact>
           </div>
           <br>
-          <yc-row>
-            <yc-col :span="12">
-              <yc-divider title-placement="start">
+          <sue-row>
+            <sue-col :span="12">
+              <sue-divider title-placement="start">
                 Select example
-              </yc-divider>
-              <yc-space wrap>
-                <yc-select
+              </sue-divider>
+              <sue-space wrap>
+                <sue-select
                   mode="multiple"
                   :default-value="['مورچه']"
                   style="width: 120px"
@@ -405,19 +405,19 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                     { label: 'yiminghe', value: 'Yiminghe' },
                   ]"
                 />
-                <yc-select
+                <sue-select
                   disabled
                   default-value="مورچه"
                   style="width: 120px"
                   :options="[{ label: 'مورچه', value: 'مورچه' }]"
                 />
-                <yc-select
+                <sue-select
                   loading
                   default-value="مورچه"
                   style="width: 120px"
                   :options="[{ label: 'مورچه', value: 'مورچه' }]"
                 />
-                <yc-select
+                <sue-select
                   show-search
                   style="width: 200px"
                   placeholder="Select a person"
@@ -427,13 +427,13 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                     { label: 'Tom', value: 'tom' },
                   ]"
                 />
-              </yc-space>
-            </yc-col>
-            <yc-col :span="12">
-              <yc-divider title-placement="start">
+              </sue-space>
+            </sue-col>
+            <sue-col :span="12">
+              <sue-divider title-placement="start">
                 TreeSelect example
-              </yc-divider>
-              <yc-tree-select
+              </sue-divider>
+              <sue-tree-select
                 v-model:value="treeSelectValue"
                 show-search
                 style="width: 100%"
@@ -453,19 +453,19 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                     <b style="color: #08c">sss</b>
                   </template>
                 </template>
-              </yc-tree-select>
-            </yc-col>
-          </yc-row>
+              </sue-tree-select>
+            </sue-col>
+          </sue-row>
           <br>
-          <yc-row>
-            <yc-col :span="24">
-              <yc-divider title-placement="start">
+          <sue-row>
+            <sue-col :span="24">
+              <sue-divider title-placement="start">
                 Modal example
-              </yc-divider>
-              <yc-button type="primary" @click="showModal">
+              </sue-divider>
+              <sue-button type="primary" @click="showModal">
                 Open Modal
-              </yc-button>
-              <yc-modal
+              </sue-button>
+              <sue-modal
                 v-model:open="modalOpen"
                 title="پنچره ساده"
                 @ok="handleModalOk"
@@ -474,16 +474,16 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                 <p>نگاشته‌های خود را اینجا قراردهید</p>
                 <p>نگاشته‌های خود را اینجا قراردهید</p>
                 <p>نگاشته‌های خود را اینجا قراردهید</p>
-              </yc-modal>
-            </yc-col>
-          </yc-row>
+              </sue-modal>
+            </sue-col>
+          </sue-row>
           <br>
-          <yc-row>
-            <yc-col :span="24">
-              <yc-divider title-placement="start">
+          <sue-row>
+            <sue-col :span="24">
+              <sue-divider title-placement="start">
                 Timeline example
-              </yc-divider>
-              <yc-timeline
+              </sue-divider>
+              <sue-timeline
                 orientation="horizontal"
                 :items="[
                   { title: 'Finished', content: 'This is a description.', status: 'finish' },
@@ -491,118 +491,118 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
                   { title: 'Waiting', content: 'This is a description.', status: 'process' },
                 ]"
               />
-            </yc-col>
-          </yc-row>
+            </sue-col>
+          </sue-row>
           <br>
-          <yc-row>
-            <yc-col :span="12">
-              <yc-divider title-placement="start">
+          <sue-row>
+            <sue-col :span="12">
+              <sue-divider title-placement="start">
                 Rate example
-              </yc-divider>
-              <yc-rate v-model:value="rateValue" allow-half />
+              </sue-divider>
+              <sue-rate v-model:value="rateValue" allow-half />
               <br>
               <strong>* Note:</strong> Half star not implemented in RTL direction, it will be
               supported after
               <a href="" target="_blank" rel="noreferrer">rc-rate</a>
               implement rtl support.
-            </yc-col>
-            <yc-col :span="12">
-              <yc-divider title-placement="start">
+            </sue-col>
+            <sue-col :span="12">
+              <sue-divider title-placement="start">
                 Badge example
-              </yc-divider>
-              <yc-badge :count="badgeCount">
+              </sue-divider>
+              <sue-badge :count="badgeCount">
                 <a href="#" class="head-example" />
-              </yc-badge>
-              <yc-space-compact>
-                <yc-button @click="declineBadge">
+              </sue-badge>
+              <sue-space-compact>
+                <sue-button @click="declineBadge">
                   <template #icon>
                     <MinusOutlined />
                   </template>
-                </yc-button>
-                <yc-button @click="increaseBadge">
+                </sue-button>
+                <sue-button @click="increaseBadge">
                   <template #icon>
                     <PlusOutlined />
                   </template>
-                </yc-button>
-              </yc-space-compact>
+                </sue-button>
+              </sue-space-compact>
               <div style="margin-top: 12px;">
-                <yc-badge :dot="showBadge">
+                <sue-badge :dot="showBadge">
                   <a href="#" class="head-example" />
-                </yc-badge>
-                <yc-switch v-model:checked="showBadge" />
+                </sue-badge>
+                <sue-switch v-model:checked="showBadge" />
               </div>
-            </yc-col>
-          </yc-row>
-        </yc-col>
-      </yc-row>
+            </sue-col>
+          </sue-row>
+        </sue-col>
+      </sue-row>
       <br>
       <br>
-      <yc-row>
-        <yc-col :span="24">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="24">
+          <sue-divider title-placement="start">
             Pagination example
-          </yc-divider>
-          <yc-pagination :default-current="3" :total="500" show-size-changer />
-        </yc-col>
-      </yc-row>
+          </sue-divider>
+          <sue-pagination :default-current="3" :total="500" show-size-changer />
+        </sue-col>
+      </sue-row>
       <br>
-      <yc-row>
-        <yc-col :span="24">
-          <yc-divider title-placement="start">
+      <sue-row>
+        <sue-col :span="24">
+          <sue-divider title-placement="start">
             Grid System example
-          </yc-divider>
+          </sue-divider>
           <div class="grid-demo">
             <div class="code-box-demo">
               <p>
                 <strong>* Note:</strong> Every calculation in RTL grid system is from right side
                 (offset, push, etc.)
               </p>
-              <yc-row>
-                <yc-col :span="8">
+              <sue-row>
+                <sue-col :span="8">
                   col-8
-                </yc-col>
-                <yc-col :span="8" :offset="8">
+                </sue-col>
+                <sue-col :span="8" :offset="8">
                   col-8
-                </yc-col>
-              </yc-row>
-              <yc-row>
-                <yc-col :span="6" :offset="6">
+                </sue-col>
+              </sue-row>
+              <sue-row>
+                <sue-col :span="6" :offset="6">
                   col-6 col-offset-6
-                </yc-col>
-                <yc-col :span="6" :offset="6">
+                </sue-col>
+                <sue-col :span="6" :offset="6">
                   col-6 col-offset-6
-                </yc-col>
-              </yc-row>
-              <yc-row>
-                <yc-col :span="12" :offset="6">
+                </sue-col>
+              </sue-row>
+              <sue-row>
+                <sue-col :span="12" :offset="6">
                   col-12 col-offset-6
-                </yc-col>
-              </yc-row>
-              <yc-row>
-                <yc-col :span="18" :push="6">
+                </sue-col>
+              </sue-row>
+              <sue-row>
+                <sue-col :span="18" :push="6">
                   col-18 col-push-6
-                </yc-col>
-                <yc-col :span="6" :pull="18">
+                </sue-col>
+                <sue-col :span="6" :pull="18">
                   col-6 col-pull-18
-                </yc-col>
-              </yc-row>
+                </sue-col>
+              </sue-row>
             </div>
           </div>
-        </yc-col>
-      </yc-row>
+        </sue-col>
+      </sue-row>
     </div>
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 
 <style scoped>
-:deep(.button-demo .yc-btn),
-:deep(.button-demo .yc-btn-group) {
+:deep(.button-demo .sue-btn),
+:deep(.button-demo .sue-btn-group) {
   margin-inline-end: 8px;
   margin-bottom: 12px;
 }
 
-:deep(.button-demo .yc-btn-group > .yc-btn),
-:deep(.button-demo .yc-btn-group > span > .yc-btn) {
+:deep(.button-demo .sue-btn-group > .sue-btn),
+:deep(.button-demo .sue-btn-group > span > .sue-btn) {
   margin-inline-end: 0;
   margin-inline-start: 0;
 }
@@ -616,11 +616,11 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
   border-radius: 4px;
 }
 
-:deep(.yc-badge:not(.yc-badge-not-a-wrapper)) {
+:deep(.sue-badge:not(.sue-badge-not-a-wrapper)) {
   margin-inline-end: 20px;
 }
 
-:deep(.yc-badge-rtl:not(.yc-badge-not-a-wrapper)) {
+:deep(.sue-badge-rtl:not(.sue-badge-not-a-wrapper)) {
   margin-inline-end: 0;
   margin-inline-start: 20px;
 }

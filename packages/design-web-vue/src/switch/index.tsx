@@ -261,7 +261,7 @@ const Switch = defineComponent<
     }
   },
   {
-    name: 'YcSwitch',
+    name: 'SueSwitch',
     inheritAttrs: false,
   },
 )

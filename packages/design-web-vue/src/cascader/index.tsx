@@ -504,7 +504,7 @@ const InternalCascader = defineComponent<
     }
   },
   {
-    name: 'YcCascader',
+    name: 'SueCascader',
     inheritAttrs: false,
   },
 )

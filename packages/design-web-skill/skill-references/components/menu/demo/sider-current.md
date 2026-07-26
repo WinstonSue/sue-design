@@ -106,7 +106,7 @@ function onOpenChange(openKeys: string[]) {
 </script>
 
 <template>
-  <yc-menu
+  <sue-menu
     mode="inline"
     style="width: 256px"
     :default-selected-keys="['231']"

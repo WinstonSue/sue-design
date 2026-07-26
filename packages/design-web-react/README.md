@@ -2,7 +2,7 @@
 
 公司内部 React 组件源码包，作为 `@sue/design-web-react` 的统一组件库入口维护。
 
-与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`yc` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
+与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`sue` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
 
 ## 项目定位
 
@@ -26,11 +26,11 @@ extended 另含 Ylib 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.
 ```ts
 import '@sue/design-spec/reset.css'
 // zeroRuntime 时额外引入：
-import '@sue/design-web-react/dist/yc.css'
+import '@sue/design-web-react/dist/sue.css'
 ```
 
 - `reset` / seed token SSOT：`@sue/design-spec`
-- 全量组件 CSS：`pnpm run build:style` → `dist/yc.css`（vitest 抽取；不含 date/time/calendar，因 Node 下 `@rc-component/picker` ESM 限制）
+- 全量组件 CSS：`pnpm run build:style` → `dist/sue.css`（vitest 抽取；不含 date/time/calendar，因 Node 下 `@rc-component/picker` ESM 限制）
 - 不再提供 `dist/reset.css`
 - 详见 [docs/style-architecture.md](../../docs/style-architecture.md)
 
@@ -64,4 +64,4 @@ export default () => (
 )
 ```
 
-默认样式前缀为 `yc`（与 Vue 包 `@sue/design-web-vue` 一致）。
+默认样式前缀为 `sue`（与 Vue 包 `@sue/design-web-vue` 一致）。

@@ -74,16 +74,16 @@ const useStyles = createStyles(({ css, cssVar }) => {
       background: 'transparent',
       backdropFilter: 'none',
 
-      '& .yc-segmented-thumb': {
+      '& .sue-segmented-thumb': {
         ...glassBox,
       },
 
-      '& .yc-segmented-item-selected': {
+      '& .sue-segmented-item-selected': {
         ...glassBox,
       },
     }),
     radioButtonRoot: css({
-      '&.yc-radio-button-wrapper': {
+      '&.sue-radio-button-wrapper': {
         ...glassBorder,
         background: 'transparent',
         borderColor: 'rgba(255, 255, 255, 0.2)',
@@ -94,7 +94,7 @@ const useStyles = createStyles(({ css, cssVar }) => {
           color: cssVar.colorText,
         },
 
-        '&.yc-radio-button-wrapper-checked:not(.yc-radio-button-wrapper-disabled)': {
+        '&.sue-radio-button-wrapper-checked:not(.sue-radio-button-wrapper-disabled)': {
           ...glassBox,
           borderColor: 'rgba(255, 255, 255, 0.28)',
           color: cssVar.colorText,

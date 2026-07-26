@@ -51,8 +51,8 @@ const gutter = computed(() => token.value?.marginXL || 24)
 </script>
 
 <template>
-  <yc-row :gutter="[gutter, gutter]">
-    <yc-col
+  <sue-row :gutter="[gutter, gutter]">
+    <sue-col
       v-for="item in mainlyList"
       :key="item.key"
       :span="8"
@@ -66,15 +66,15 @@ const gutter = computed(() => token.value?.marginXL || 24)
         :class="{ 'antdv-design-framework-card-dark': darkMode }"
       >
         <img draggable="false" :alt="item.title" :src="item.img">
-        <yc-editable-text
+        <sue-editable-text
           :level="4"
           :style="{ marginTop: `${token?.margin}px`, marginBottom: `${token?.marginXS}px` }"
         >
           {{ item.title }}
-        </yc-editable-text>
-        <yc-editable-paragraph type="secondary" style="margin: 0;">
+        </sue-editable-text>
+        <sue-editable-paragraph type="secondary" style="margin: 0;">
           {{ item.desc }}
-        </yc-editable-paragraph>
+        </sue-editable-paragraph>
       </a>
       <router-link
         v-else
@@ -83,33 +83,33 @@ const gutter = computed(() => token.value?.marginXL || 24)
         :class="{ 'antdv-design-framework-card-dark': darkMode }"
       >
         <img draggable="false" :alt="item.title" :src="item.img">
-        <yc-editable-text
+        <sue-editable-text
           :level="4"
           :style="{ marginTop: `${token?.margin}px`, marginBottom: `${token?.marginXS}px` }"
         >
           {{ item.title }}
-        </yc-editable-text>
-        <yc-editable-paragraph type="secondary" style="margin: 0;">
+        </sue-editable-text>
+        <sue-editable-paragraph type="secondary" style="margin: 0;">
           {{ item.desc }}
-        </yc-editable-paragraph>
+        </sue-editable-paragraph>
       </router-link>
-    </yc-col>
-  </yc-row>
+    </sue-col>
+  </sue-row>
 </template>
 
 <style>
 .antdv-design-framework-card {
   display: block;
-  padding: var(--yc-padding-sm);
-  border-radius: calc(var(--yc-border-radius) * 2);
-  background: var(--yc-color-bg-elevated);
+  padding: var(--sue-padding-sm);
+  border-radius: calc(var(--sue-border-radius) * 2);
+  background: var(--sue-color-bg-elevated);
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.03),
     0 1px 6px -1px rgba(0, 0, 0, 0.02),
     0 2px 4px rgba(0, 0, 0, 0.02);
   text-decoration: none;
   color: inherit;
-  transition: all var(--yc-motion-duration-mid);
+  transition: all var(--sue-motion-duration-mid);
 }
 
 .antdv-design-framework-card:hover {
@@ -127,6 +127,6 @@ const gutter = computed(() => token.value?.marginXL || 24)
 .antdv-design-framework-card img {
   width: 100%;
   vertical-align: top;
-  border-radius: var(--yc-border-radius);
+  border-radius: var(--sue-border-radius);
 }
 </style>

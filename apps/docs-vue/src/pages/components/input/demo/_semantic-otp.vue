@@ -19,7 +19,7 @@ const semantics = computed(() => [
     :semantics="semantics"
   >
     <template #default="{ classes }">
-      <yc-input-otp
+      <sue-input-otp
         :length="6"
         separator="-"
         :classes="classes"

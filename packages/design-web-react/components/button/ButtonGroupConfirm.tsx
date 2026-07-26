@@ -100,6 +100,6 @@ const ButtonGroupConfirm: React.FC<ButtonGroupConfirmProps> = (props) => {
   );
 };
 
-ButtonGroupConfirm.displayName = 'YcButtonGroupConfirm';
+ButtonGroupConfirm.displayName = 'SueButtonGroupConfirm';
 
 export default ButtonGroupConfirm;

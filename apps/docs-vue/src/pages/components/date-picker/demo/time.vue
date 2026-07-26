@@ -18,13 +18,13 @@ function handleChange(value: any, dateString: string | string[]) {
 </script>
 
 <template>
-  <yc-space vertical :size="12">
-    <yc-date-picker show-time @change="handleChange" @ok="handleOk" />
-    <yc-range-picker
+  <sue-space vertical :size="12">
+    <sue-date-picker show-time @change="handleChange" @ok="handleOk" />
+    <sue-range-picker
       :show-time="{ format: 'HH:mm' }"
       format="YYYY-MM-DD HH:mm"
       @change="handleChange"
       @ok="handleOk"
     />
-  </yc-space>
+  </sue-space>
 </template>

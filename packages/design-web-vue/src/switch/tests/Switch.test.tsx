@@ -6,7 +6,7 @@ import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
 import { mount } from '/@tests/utils'
 
-const prefixCls = 'yc-switch'
+const prefixCls = 'sue-switch'
 
 describe('switch', () => {
   mountTest(Switch)

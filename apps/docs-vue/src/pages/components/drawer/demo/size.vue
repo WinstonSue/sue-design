@@ -29,15 +29,15 @@ function onClose() {
 </script>
 
 <template>
-  <yc-space>
-    <yc-button type="primary" @click="showDefaultDrawer">
+  <sue-space>
+    <sue-button type="primary" @click="showDefaultDrawer">
       Open Default Size (378px)
-    </yc-button>
-    <yc-button type="primary" @click="showLargeDrawer">
+    </sue-button>
+    <sue-button type="primary" @click="showLargeDrawer">
       Open Large Size (736px)
-    </yc-button>
-  </yc-space>
-  <yc-drawer
+    </sue-button>
+  </sue-space>
+  <sue-drawer
     v-model:open="open"
     :title="`${size} Drawer`"
     placement="right"
@@ -45,17 +45,17 @@ function onClose() {
     @close="onClose"
   >
     <template #extra>
-      <yc-space>
-        <yc-button @click="onClose">
+      <sue-space>
+        <sue-button @click="onClose">
           Cancel
-        </yc-button>
-        <yc-button type="primary" @click="onClose">
+        </sue-button>
+        <sue-button type="primary" @click="onClose">
           OK
-        </yc-button>
-      </yc-space>
+        </sue-button>
+      </sue-space>
     </template>
     <p>Some contents...</p>
     <p>Some contents...</p>
     <p>Some contents...</p>
-  </yc-drawer>
+  </sue-drawer>
 </template>

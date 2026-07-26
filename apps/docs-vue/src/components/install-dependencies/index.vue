@@ -44,5 +44,5 @@ const items = [
 </script>
 
 <template>
-  <yc-tabs :items="items" size="small" default-active-key="npm" />
+  <sue-tabs :items="items" size="small" default-active-key="npm" />
 </template>

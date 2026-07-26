@@ -27,25 +27,25 @@ const customColors = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 </script>
 
 <template>
-  <yc-divider title-placement="start">
+  <sue-divider title-placement="start">
     Presets
-  </yc-divider>
-  <yc-space wrap>
+  </sue-divider>
+  <sue-space wrap>
     <template v-for="color in colors" :key="color">
-      <yc-tooltip :color="color" title="prompt text">
-        <yc-button>{{ color }}</yc-button>
-      </yc-tooltip>
+      <sue-tooltip :color="color" title="prompt text">
+        <sue-button>{{ color }}</sue-button>
+      </sue-tooltip>
     </template>
-  </yc-space>
-  <yc-divider title-placement="start">
+  </sue-space>
+  <sue-divider title-placement="start">
     Custom
-  </yc-divider>
-  <yc-space wrap>
+  </sue-divider>
+  <sue-space wrap>
     <template v-for="color in customColors" :key="color">
-      <yc-tooltip :color="color" title="prompt text">
-        <yc-button>{{ color }}</yc-button>
-      </yc-tooltip>
+      <sue-tooltip :color="color" title="prompt text">
+        <sue-button>{{ color }}</sue-button>
+      </sue-tooltip>
     </template>
-  </yc-space>
+  </sue-space>
 </template>
 ```

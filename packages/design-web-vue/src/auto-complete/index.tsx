@@ -354,7 +354,7 @@ const InternalAutoComplete = defineComponent<
     }
   },
   {
-    name: 'YcAutoComplete',
+    name: 'SueAutoComplete',
     inheritAttrs: false,
   },
 )
@@ -377,7 +377,7 @@ AutoComplete._InternalPanelDoNotUseOrYouWillBeFired = PurePanel
 
 AutoComplete.install = (app: App): void => {
   app.component(AutoComplete.name, AutoComplete)
-  app.component('YcAutoCompleteOption', Option as any)
+  app.component('SueAutoCompleteOption', Option as any)
 }
 
 export { Option }

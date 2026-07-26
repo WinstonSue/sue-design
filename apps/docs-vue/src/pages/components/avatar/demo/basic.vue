@@ -11,60 +11,60 @@ import { UserOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space direction="vertical" :size="16">
-    <yc-space wrap :size="16">
-      <yc-avatar :size="64">
+  <sue-space direction="vertical" :size="16">
+    <sue-space wrap :size="16">
+      <sue-avatar :size="64">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar size="large">
+      </sue-avatar>
+      <sue-avatar size="large">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar>
+      </sue-avatar>
+      <sue-avatar>
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar size="small">
+      </sue-avatar>
+      <sue-avatar size="small">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar :size="14">
+      </sue-avatar>
+      <sue-avatar :size="14">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-    </yc-space>
-    <yc-space wrap :size="16">
-      <yc-avatar shape="square" :size="64">
+      </sue-avatar>
+    </sue-space>
+    <sue-space wrap :size="16">
+      <sue-avatar shape="square" :size="64">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar shape="square" size="large">
+      </sue-avatar>
+      <sue-avatar shape="square" size="large">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar shape="square">
+      </sue-avatar>
+      <sue-avatar shape="square">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar shape="square" size="small">
+      </sue-avatar>
+      <sue-avatar shape="square" size="small">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-      <yc-avatar shape="square" :size="14">
+      </sue-avatar>
+      <sue-avatar shape="square" :size="14">
         <template #icon>
           <UserOutlined />
         </template>
-      </yc-avatar>
-    </yc-space>
-  </yc-space>
+      </sue-avatar>
+    </sue-space>
+  </sue-space>
 </template>

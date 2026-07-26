@@ -7,16 +7,16 @@ Click the left and right switch buttons to preview multiple images.
 </docs>
 
 <template>
-  <yc-image-preview-group>
-    <yc-image
+  <sue-image-preview-group>
+    <sue-image
       alt="svg image"
       :width="200"
       src="https://www.@sue/design-web-vue.com/antdv-next.svg"
     />
-    <yc-image
+    <sue-image
       :width="200"
       alt="svg image"
       src="https://cn.vuejs.org/logo.svg"
     />
-  </yc-image-preview-group>
+  </sue-image-preview-group>
 </template>

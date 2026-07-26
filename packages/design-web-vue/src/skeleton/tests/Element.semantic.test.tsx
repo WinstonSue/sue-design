@@ -9,7 +9,7 @@ describe('skeleton.element.semantic', () => {
   it('should support classes/styles on Element', () => {
     const wrapper = mount(() => (
       <Element
-        prefixCls="yc-skeleton-element-test"
+        prefixCls="sue-skeleton-element-test"
         classes={{ root: 'el-root', content: 'el-content' }}
         styles={{ root: { padding: '2px' }, content: { color: 'rgb(255, 0, 0)' } }}
         class="el-attr"
@@ -17,7 +17,7 @@ describe('skeleton.element.semantic', () => {
       />
     ))
 
-    const element = wrapper.find('.yc-skeleton-element-test')
+    const element = wrapper.find('.sue-skeleton-element-test')
     expect(element.classes()).toContain('el-root')
     expect(element.classes()).toContain('el-content')
     expect(element.classes()).toContain('el-attr')
@@ -28,7 +28,7 @@ describe('skeleton.element.semantic', () => {
   it('should support class/style passthrough on Title', () => {
     const wrapper = mount(() => (
       <Title
-        prefixCls="yc-skeleton-title-test"
+        prefixCls="sue-skeleton-title-test"
         rootClass="title-root"
         width="66%"
         class="title-attr"
@@ -37,7 +37,7 @@ describe('skeleton.element.semantic', () => {
       />
     ))
 
-    const title = wrapper.find('.yc-skeleton-title-test')
+    const title = wrapper.find('.sue-skeleton-title-test')
     expect(title.classes()).toContain('title-root')
     expect(title.classes()).toContain('title-attr')
     expect(title.attributes('style')).toContain('width: 66%')
@@ -48,7 +48,7 @@ describe('skeleton.element.semantic', () => {
   it('should support class/style passthrough on Paragraph', () => {
     const wrapper = mount(() => (
       <Paragraph
-        prefixCls="yc-skeleton-paragraph-test"
+        prefixCls="sue-skeleton-paragraph-test"
         rootClass="paragraph-root"
         rows={2}
         width="70%"
@@ -58,12 +58,12 @@ describe('skeleton.element.semantic', () => {
       />
     ))
 
-    const paragraph = wrapper.find('.yc-skeleton-paragraph-test')
+    const paragraph = wrapper.find('.sue-skeleton-paragraph-test')
     expect(paragraph.classes()).toContain('paragraph-root')
     expect(paragraph.classes()).toContain('paragraph-attr')
     expect(paragraph.attributes('style')).toContain('color: rgb(0, 0, 255)')
     expect(paragraph.attributes('data-testid')).toBe('paragraph')
-    expect(wrapper.findAll('.yc-skeleton-paragraph-test > li')[1].attributes('style')).toContain('width: 70%')
+    expect(wrapper.findAll('.sue-skeleton-paragraph-test > li')[1].attributes('style')).toContain('width: 70%')
   })
 
   it('should support semantic root/content for Skeleton.Avatar', () => {
@@ -79,8 +79,8 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-skeleton')
-    const content = wrapper.find('.yc-skeleton-avatar')
+    const root = wrapper.find('.sue-skeleton')
+    const content = wrapper.find('.sue-skeleton-avatar')
     expect(root.classes()).toContain('avatar-root')
     expect(root.classes()).toContain('avatar-attr')
     expect(root.attributes('style')).toContain('margin-top: 3px')
@@ -101,9 +101,9 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    expect(wrapper.find('.yc-skeleton-active').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-avatar-sm').exists()).toBe(true)
-    expect(wrapper.find('.yc-skeleton-avatar').attributes('style')).toContain('color: red')
+    expect(wrapper.find('.sue-skeleton-active').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-avatar-sm').exists()).toBe(true)
+    expect(wrapper.find('.sue-skeleton-avatar').attributes('style')).toContain('color: red')
   })
 
   it('should support semantic root/content for Skeleton.Input', () => {
@@ -118,8 +118,8 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-skeleton')
-    const content = wrapper.find('.yc-skeleton-input')
+    const root = wrapper.find('.sue-skeleton')
+    const content = wrapper.find('.sue-skeleton-input')
     expect(root.classes()).toContain('input-root')
     expect(root.classes()).toContain('input-attr')
     expect(root.attributes('style')).toContain('margin-top: 4px')
@@ -143,8 +143,8 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    const nodeRoot = nodeWrapper.find('.yc-skeleton')
-    const nodeContent = nodeWrapper.find('.yc-skeleton-node')
+    const nodeRoot = nodeWrapper.find('.sue-skeleton')
+    const nodeContent = nodeWrapper.find('.sue-skeleton-node')
     expect(nodeRoot.classes()).toContain('node-root')
     expect(nodeRoot.classes()).toContain('node-attr')
     expect(nodeRoot.attributes('style')).toContain('margin-top: 5px')
@@ -163,15 +163,15 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    const imageRoot = imageWrapper.find('.yc-skeleton')
-    const imageContent = imageWrapper.find('.yc-skeleton-image')
+    const imageRoot = imageWrapper.find('.sue-skeleton')
+    const imageContent = imageWrapper.find('.sue-skeleton-image')
     expect(imageRoot.classes()).toContain('image-root')
     expect(imageRoot.classes()).toContain('image-attr')
     expect(imageRoot.attributes('style')).toContain('margin-top: 6px')
     expect(imageContent.classes()).toContain('image-content')
     expect(imageContent.attributes('style')).toContain('width: 160px')
     expect(imageContent.attributes('style')).toContain('height: 100px')
-    expect(imageWrapper.find('.yc-skeleton-image-svg').exists()).toBe(true)
+    expect(imageWrapper.find('.sue-skeleton-image-svg').exists()).toBe(true)
   })
 
   it('should keep attrs.style on Skeleton.Button content and support style string', () => {
@@ -187,8 +187,8 @@ describe('skeleton.element.semantic', () => {
       },
     })
 
-    const root = wrapper.find('.yc-skeleton')
-    const content = wrapper.find('.yc-skeleton-button')
+    const root = wrapper.find('.sue-skeleton')
+    const content = wrapper.find('.sue-skeleton-button')
     expect(root.classes()).toContain('button-root')
     expect(root.classes()).toContain('button-attr')
     expect(root.attributes('style')).toContain('margin-top: 7px')

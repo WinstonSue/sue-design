@@ -11,15 +11,15 @@ defineProps<Props>()
 </script>
 
 <template>
-  <yc-style-provider layer>
-    <yc-config-provider
+  <sue-style-provider layer>
+    <sue-config-provider
       :locale="locale"
       :direction="direction"
       :theme="theme"
     >
-      <yc-app>
+      <sue-app>
         <slot />
-      </yc-app>
-    </yc-config-provider>
-  </yc-style-provider>
+      </sue-app>
+    </sue-config-provider>
+  </sue-style-provider>
 </template>

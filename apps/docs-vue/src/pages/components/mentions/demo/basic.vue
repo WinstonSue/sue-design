@@ -21,7 +21,7 @@ function onSelect(option: MentionsOptionProps) {
 </script>
 
 <template>
-  <yc-mentions
+  <sue-mentions
     v-model:value="value"
     style="width: 100%"
     :options="[

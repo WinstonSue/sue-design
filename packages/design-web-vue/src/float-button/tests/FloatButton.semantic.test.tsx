@@ -18,15 +18,15 @@ describe('floatButton.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-float-btn')
+    const rootEl = wrapper.find('.sue-float-btn')
     expect(rootEl.classes()).toContain('custom-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')
 
-    const iconEl = wrapper.find('.yc-float-btn-icon')
+    const iconEl = wrapper.find('.sue-float-btn-icon')
     expect(iconEl.classes()).toContain('custom-icon')
     expect(iconEl.attributes('style')).toContain('font-size: 20px')
 
-    const contentEl = wrapper.find('.yc-float-btn-content')
+    const contentEl = wrapper.find('.sue-float-btn-content')
     expect(contentEl.classes()).toContain('custom-content')
     expect(contentEl.attributes('style')).toContain('padding: 5px')
   })
@@ -47,10 +47,10 @@ describe('floatButton.Semantic', () => {
     })
 
     expect(classNamesFn).toHaveBeenCalled()
-    expect(wrapper.find('.yc-float-btn').classes()).toContain('primary-btn')
+    expect(wrapper.find('.sue-float-btn').classes()).toContain('primary-btn')
 
     await wrapper.setProps({ type: 'default' })
-    expect(wrapper.find('.yc-float-btn').classes()).toContain('default-btn')
+    expect(wrapper.find('.sue-float-btn').classes()).toContain('default-btn')
   })
 
   it('should merge context and component classNames and styles', () => {
@@ -73,13 +73,13 @@ describe('floatButton.Semantic', () => {
       },
     })
 
-    const rootEl = wrapper.find('.yc-float-btn')
+    const rootEl = wrapper.find('.sue-float-btn')
     expect(rootEl.classes()).toContain('context-root')
     expect(rootEl.classes()).toContain('component-root')
     expect(rootEl.attributes('style')).toContain('margin: 10px')
     expect(rootEl.attributes('style')).toContain('padding: 5px')
 
-    const iconEl = wrapper.find('.yc-float-btn-icon')
+    const iconEl = wrapper.find('.sue-float-btn-icon')
     expect(iconEl.classes()).toContain('context-icon')
   })
 })

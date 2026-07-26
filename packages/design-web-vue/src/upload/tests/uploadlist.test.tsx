@@ -107,8 +107,8 @@ describe('upload List', () => {
     })
 
     fileList.forEach((file, i) => {
-      const linkNode = wrapper.findAll('.yc-upload-list-item-thumbnail')[i]
-      const imgNode = wrapper.findAll('.yc-upload-list-item-thumbnail img')[i]
+      const linkNode = wrapper.findAll('.sue-upload-list-item-thumbnail')[i]
+      const imgNode = wrapper.findAll('.sue-upload-list-item-thumbnail img')[i]
       expect(linkNode?.attributes('href')).toBe(file.url)
       expect(imgNode?.attributes('src')).toBe(file.thumbUrl)
     })
@@ -137,8 +137,8 @@ describe('upload List', () => {
       ),
     })
 
-    const list = wrapper.find('.yc-upload-list')
-    const item = wrapper.find('.yc-upload-list-item')
+    const list = wrapper.find('.sue-upload-list')
+    const item = wrapper.find('.sue-upload-list-item')
 
     if (customClassNames.root)
       expect(wrapper.classes()).toContain(customClassNames.root)
@@ -173,10 +173,10 @@ describe('upload List', () => {
       ),
     })
 
-    expect(wrapper.findAll('.yc-upload-list-item').length).toBe(2)
+    expect(wrapper.findAll('.sue-upload-list-item').length).toBe(2)
 
-    const items = wrapper.findAll('.yc-upload-list-item')
-    const firstItemActions = items[0]?.findAll('.yc-upload-list-item-action')
+    const items = wrapper.findAll('.sue-upload-list-item')
+    const firstItemActions = items[0]?.findAll('.sue-upload-list-item-action')
 
     await firstItemActions?.[firstItemActions.length - 1]?.trigger('click')
 
@@ -184,7 +184,7 @@ describe('upload List', () => {
 
     await nextTick()
 
-    expect(wrapper.findAll('.yc-upload-list-item-container')).toHaveLength(1)
+    expect(wrapper.findAll('.sue-upload-list-item-container')).toHaveLength(1)
   })
 
   it('should be uploading when upload a file', async () => {
@@ -264,7 +264,7 @@ describe('upload List', () => {
     )
 
     // Error message
-    await wrapper.find('.yc-upload-list-item').trigger('mouseenter')
+    await wrapper.find('.sue-upload-list-item').trigger('mouseenter')
 
     await vi.runAllTimersAsync()
   })
@@ -294,7 +294,7 @@ describe('upload List', () => {
 
     await vi.runAllTimersAsync()
 
-    expect(wrapper.findAll('.yc-upload-list-item').length).toBe(fileList.length + 1)
+    expect(wrapper.findAll('.sue-upload-list-item').length).toBe(fileList.length + 1)
     expect(handleChange.mock.calls[0]![0].fileList).toHaveLength(3)
   })
 
@@ -312,9 +312,9 @@ describe('upload List', () => {
       ),
     })
 
-    wrapper.find('.yc-upload-list-item-error').trigger('mouseenter')
+    wrapper.find('.sue-upload-list-item-error').trigger('mouseenter')
 
-    expect(wrapper.findAll('div.yc-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
   })
 
   it('in the case of listType=picture-card, the error status does not show the download.', () => {
@@ -330,7 +330,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    expect(wrapper.findAll('div.yc-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
   })
 
   it('in the case of listType=text, the error status does not show the download.', () => {
@@ -346,7 +346,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    expect(wrapper.findAll('div.yc-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
   })
 
   it('should support onPreview', async () => {
@@ -380,7 +380,7 @@ describe('upload List', () => {
       ),
     })
 
-    const link = wrapper.find('.yc-upload-list-item-thumbnail').element as HTMLAnchorElement
+    const link = wrapper.find('.sue-upload-list-item-thumbnail').element as HTMLAnchorElement
     const event = new MouseEvent('click', { bubbles: true, cancelable: true })
 
     link.dispatchEvent(event)
@@ -402,7 +402,7 @@ describe('upload List', () => {
       ),
     })
 
-    const link = wrapper.find('.yc-upload-list-item-thumbnail').element as HTMLAnchorElement
+    const link = wrapper.find('.sue-upload-list-item-thumbnail').element as HTMLAnchorElement
     const event = new MouseEvent('click', { bubbles: true, cancelable: true })
 
     link.dispatchEvent(event)
@@ -426,14 +426,14 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    const items = wrapper.findAll('.yc-upload-list-item')
+    const items = wrapper.findAll('.sue-upload-list-item')
     expect(items.length).toBe(2)
 
-    const firstItemActions = items[0]!.findAll('.yc-upload-list-item-action')
+    const firstItemActions = items[0]!.findAll('.sue-upload-list-item-action')
     await firstItemActions[firstItemActions.length - 1]!.trigger('click')
     expect(handleRemove).toHaveBeenCalledWith(expect.objectContaining({ uid: fileList![0]!.uid }))
 
-    const secondItemActions = items[1]!.findAll('.yc-upload-list-item-action')
+    const secondItemActions = items[1]!.findAll('.sue-upload-list-item-action')
     await secondItemActions[secondItemActions.length - 1]!.trigger('click')
     expect(handleRemove).toHaveBeenCalledWith(expect.objectContaining({ uid: fileList![1]!.uid }))
 
@@ -464,7 +464,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    const actions = wrapper.findAll('.yc-upload-list-item-action')
+    const actions = wrapper.findAll('.sue-upload-list-item-action')
     await actions[0]!.trigger('click')
     expect(handleDownload).toHaveBeenCalled()
   })
@@ -490,7 +490,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    const actions = wrapper.findAll('.yc-upload-list-item-action')
+    const actions = wrapper.findAll('.sue-upload-list-item-action')
     await actions[0]!.trigger('click')
   })
 

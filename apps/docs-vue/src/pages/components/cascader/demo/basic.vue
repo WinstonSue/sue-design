@@ -65,5 +65,5 @@ const val = ref()
 </script>
 
 <template>
-  <yc-cascader v-model:value="val" :options="options" placeholder="Please select" />
+  <sue-cascader v-model:value="val" :options="options" placeholder="Please select" />
 </template>

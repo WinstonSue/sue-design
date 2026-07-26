@@ -6,6 +6,6 @@ export type { ScrollbarProps, ScrollbarRef } from './scrollbar'
 
 export default {
   install(app: App) {
-    app.component('YcScrollbar', Scrollbar)
+    app.component('SueScrollbar', Scrollbar)
   },
 } as Plugin

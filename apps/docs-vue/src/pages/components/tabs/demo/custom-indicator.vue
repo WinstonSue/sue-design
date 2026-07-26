@@ -27,12 +27,12 @@ function onChange(key: string) {
 
 <template>
   <div>
-    <yc-segmented
+    <sue-segmented
       v-model:value="alignValue"
       style="margin-bottom: 8px;"
       :options="['start', 'center', 'end']"
     />
-    <yc-tabs
+    <sue-tabs
       default-active-key="1"
       :items="items"
       :indicator="{ size: (origin: number) => origin - 20, align: alignValue }"

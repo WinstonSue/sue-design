@@ -287,7 +287,7 @@ const Breadcrumb = defineComponent<
     }
   },
   {
-    name: 'YcBreadcrumb',
+    name: 'SueBreadcrumb',
     inheritAttrs: false,
   },
 )

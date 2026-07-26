@@ -5,7 +5,7 @@ Use these variables through `theme.components.Select`. This document lists defin
 This directory reuses the `Select` component theme configuration.
 
 ```vue
-<yc-config-provider
+<sue-config-provider
   :theme="{
     token: {
       // Global token configuration
@@ -18,7 +18,7 @@ This directory reuses the `Select` component theme configuration.
   }"
 >
   ...
-</yc-config-provider>
+</sue-config-provider>
 ```
 
 ## Token List

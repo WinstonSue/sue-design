@@ -48,7 +48,7 @@ export const DefaultRenderEmpty = defineComponent<EmptyProps>(
     }
   },
   {
-    name: 'YcDefaultRenderEmpty',
+    name: 'SueDefaultRenderEmpty',
     inheritAttrs: false,
   },
 )

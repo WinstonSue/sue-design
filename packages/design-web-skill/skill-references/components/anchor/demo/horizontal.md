@@ -10,7 +10,7 @@ Horizontally aligned anchors
 <template>
   <div>
     <div style="padding: 20px">
-      <yc-anchor
+      <sue-anchor
         direction="horizontal"
         :items="[
           {

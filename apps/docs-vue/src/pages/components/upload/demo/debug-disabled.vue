@@ -39,19 +39,19 @@ const fileList: UploadFile[] = [
 </script>
 
 <template>
-  <yc-space direction="vertical">
-    <yc-upload disabled>
+  <sue-space direction="vertical">
+    <sue-upload disabled>
       Click Text to Upload
-    </yc-upload>
-    <yc-upload disabled>
-      <yc-button>
+    </sue-upload>
+    <sue-upload disabled>
+      <sue-button>
         <template #icon>
           <UploadOutlined />
         </template>
         Click to Upload
-      </yc-button>
-    </yc-upload>
-    <yc-upload name="avatar" list-type="picture-card" :file-list="fileList" disabled>
+      </sue-button>
+    </sue-upload>
+    <sue-upload name="avatar" list-type="picture-card" :file-list="fileList" disabled>
       <button
         style="color: inherit; cursor: inherit; border: 0; background: none"
         type="button"
@@ -61,8 +61,8 @@ const fileList: UploadFile[] = [
           Upload
         </div>
       </button>
-    </yc-upload>
-    <yc-upload name="avatar" list-type="picture-circle" :file-list="fileList" disabled>
+    </sue-upload>
+    <sue-upload name="avatar" list-type="picture-circle" :file-list="fileList" disabled>
       <button
         style="color: inherit; cursor: inherit; border: 0; background: none"
         type="button"
@@ -72,8 +72,8 @@ const fileList: UploadFile[] = [
           Upload
         </div>
       </button>
-    </yc-upload>
-    <yc-upload-dragger disabled>
+    </sue-upload>
+    <sue-upload-dragger disabled>
       <p class="ant-upload-drag-icon">
         <InboxOutlined />
       </p>
@@ -84,6 +84,6 @@ const fileList: UploadFile[] = [
         Support for a single or bulk upload. Strictly prohibited from uploading company data or
         other banned files.
       </p>
-    </yc-upload-dragger>
-  </yc-space>
+    </sue-upload-dragger>
+  </sue-space>
 </template>

@@ -35,10 +35,10 @@ const steps: TourStepItem[] = [
 
 <template>
   <div class="mt-300px ml-300px">
-    <yc-button ref="ref" type="primary" @click="open = true">
+    <sue-button ref="ref" type="primary" @click="open = true">
       Begin Tour
-    </yc-button>
+    </sue-button>
   </div>
 
-  <yc-tour v-model:open="open" :steps="steps" />
+  <sue-tour v-model:open="open" :steps="steps" />
 </template>

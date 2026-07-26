@@ -70,7 +70,7 @@ onBeforeUnmount(() => {
   <div ref="containerRef" class="code-box-iframe" :style="containerStyle">
     <iframe v-if="shouldLoad" :src="httpSrc" border="none" class="w-full" :height="height" @load="onLoad" />
     <div v-if="loading" class="code-box-iframe-spinning">
-      <yc-spin spinning />
+      <sue-spin spinning />
     </div>
   </div>
 </template>
@@ -79,7 +79,7 @@ onBeforeUnmount(() => {
 .code-box-iframe {
   position: relative;
   border-top: 2em solid rgba(230, 230, 230, 0.7);
-  border-radius: var(--yc-border-radius-sm) var(--yc-border-radius-sm) 0 0;
+  border-radius: var(--sue-border-radius-sm) var(--sue-border-radius-sm) 0 0;
   border-bottom: 1px solid rgba(5, 5, 5, 0.06);
 }
 
@@ -124,7 +124,7 @@ onBeforeUnmount(() => {
   width: calc(100% - 6em);
   height: 1.2em;
   background-color: #fff;
-  border-radius: var(--yc-border-radius-sm);
+  border-radius: var(--sue-border-radius-sm);
 }
 
 .dark .code-box-iframe::after {

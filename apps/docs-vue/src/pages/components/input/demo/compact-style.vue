@@ -22,34 +22,34 @@ import { SearchOutlined } from '@sue/design-web-vue'
 </script>
 
 <template>
-  <yc-space direction="vertical" size="medium">
-    <yc-space-compact>
-      <yc-input default-value="26888888" />
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-input style="width: 20%;" default-value="0571" />
-      <yc-input style="width: 80%;" default-value="26888888" />
-    </yc-space-compact>
-    <yc-space-compact>
-      <yc-space-addon>https://</yc-space-addon>
-      <yc-input-search placeholder="input search text" allow-clear />
-    </yc-space-compact>
-    <yc-space-compact style="width: 100%;">
-      <yc-input default-value="Combine input and button" />
-      <yc-button type="primary">
+  <sue-space direction="vertical" size="medium">
+    <sue-space-compact>
+      <sue-input default-value="26888888" />
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-input style="width: 20%;" default-value="0571" />
+      <sue-input style="width: 80%;" default-value="26888888" />
+    </sue-space-compact>
+    <sue-space-compact>
+      <sue-space-addon>https://</sue-space-addon>
+      <sue-input-search placeholder="input search text" allow-clear />
+    </sue-space-compact>
+    <sue-space-compact style="width: 100%;">
+      <sue-input default-value="Combine input and button" />
+      <sue-button type="primary">
         Submit
-      </yc-button>
-    </yc-space-compact>
-    <!-- <yc-space-compact>
-      <yc-select default-value="Zhejiang" :options="options" />
-      <yc-input default-value="Xihu District, Hangzhou" />
-    </yc-space-compact> -->
-    <yc-space-compact size="large">
-      <yc-space-addon>
+      </sue-button>
+    </sue-space-compact>
+    <!-- <sue-space-compact>
+      <sue-select default-value="Zhejiang" :options="options" />
+      <sue-input default-value="Xihu District, Hangzhou" />
+    </sue-space-compact> -->
+    <sue-space-compact size="large">
+      <sue-space-addon>
         <SearchOutlined />
-      </yc-space-addon>
-      <yc-input placeholder="large size" />
-      <yc-input placeholder="another input" />
-    </yc-space-compact>
-  </yc-space>
+      </sue-space-addon>
+      <sue-input placeholder="large size" />
+      <sue-input placeholder="another input" />
+    </sue-space-compact>
+  </sue-space>
 </template>

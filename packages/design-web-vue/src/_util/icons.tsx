@@ -7,7 +7,7 @@ import { computed, defineComponent, h } from 'vue'
 /**
  * Icon layer for design-web.
  * Named icons re-export `@ant-design/icons-vue` (same public names as design-web-react).
- * DesignIcon provides a lightweight `ycicon` class wrapper for custom components.
+ * DesignIcon provides a lightweight `sueicon` class wrapper for custom components.
  */
 
 /** icons-vue@7 尚未打包 Moon/Sun，用 icons-svg + AntdIcon 补齐以对齐 React `@ant-design/icons`。 */
@@ -56,12 +56,12 @@ export const DesignIcon = defineComponent({
   },
   setup(props, { attrs, slots }) {
     const classes = computed(() => {
-      const base = ['ycicon']
+      const base = ['sueicon']
       if (props.legacyName) {
-        base.push(`ycicon-${props.legacyName}`)
+        base.push(`sueicon-${props.legacyName}`)
       }
       if (props.spin) {
-        base.push('ycicon-spin')
+        base.push('sueicon-spin')
       }
       return mergeClass((attrs as any).class ?? props.class, base)
     })

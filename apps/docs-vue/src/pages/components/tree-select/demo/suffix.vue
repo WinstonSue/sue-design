@@ -52,7 +52,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 </script>
 
 <template>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     show-search
     style="width: 100%"
@@ -73,10 +73,10 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
     <template #suffixIcon>
       <SmileOutlined />
     </template>
-  </yc-tree-select>
+  </sue-tree-select>
   <br>
   <br>
-  <yc-tree-select
+  <sue-tree-select
     v-model:value="value"
     show-search
     prefix="Prefix"

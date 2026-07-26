@@ -42,10 +42,10 @@ const stylesFn: TimePickerProps['styles'] = (info) => {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-time-picker :classes="customClasses" :styles="stylesObject" placeholder="Object" />
-    <yc-time-picker :classes="customClasses" :styles="stylesFn" placeholder="Function" size="large" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-time-picker :classes="customClasses" :styles="stylesObject" placeholder="Object" />
+    <sue-time-picker :classes="customClasses" :styles="stylesFn" placeholder="Function" size="large" />
+  </sue-flex>
 </template>
 
 <style scoped>

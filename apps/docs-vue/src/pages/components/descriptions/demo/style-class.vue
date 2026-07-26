@@ -59,10 +59,10 @@ const descriptionsProps: DescriptionsProps = {
 </script>
 
 <template>
-  <yc-flex vertical gap="middle">
-    <yc-descriptions v-bind="descriptionsProps" :styles="styles" size="small" />
-    <yc-descriptions v-bind="descriptionsProps" :styles="stylesFn" size="medium" />
-  </yc-flex>
+  <sue-flex vertical gap="middle">
+    <sue-descriptions v-bind="descriptionsProps" :styles="styles" size="small" />
+    <sue-descriptions v-bind="descriptionsProps" :styles="stylesFn" size="medium" />
+  </sue-flex>
 </template>
 
 <style scoped>

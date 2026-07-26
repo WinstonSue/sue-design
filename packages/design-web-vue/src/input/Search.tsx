@@ -348,7 +348,7 @@ const InternalSearch = defineComponent<
     }
   },
   {
-    name: 'YcInputSearch',
+    name: 'SueInputSearch',
     inheritAttrs: false,
   },
 )

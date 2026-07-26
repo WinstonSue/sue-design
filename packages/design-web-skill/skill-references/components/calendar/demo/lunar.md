@@ -93,7 +93,7 @@ function onSelect(value, selectInfo) {
 
 <template>
   <div class="wrapper">
-    <yc-calendar :fullscreen="false" @panel-change="onPanelChange" @select="onSelect">
+    <sue-calendar :fullscreen="false" @panel-change="onPanelChange" @select="onSelect">
       <template #fullCellRender="{ date, info }">
         <template v-if="info.type === 'date'">
           <div class="dateCell" :class="{ current: selectDate.isSame(date, 'date'), today: date.isSame(dayjs(), 'date') }">
@@ -116,26 +116,26 @@ function onSelect(value, selectInfo) {
         </template>
       </template>
       <template #headerRender="{ value, type, onChange, onTypeChange }">
-        <yc-row justify="end" :gutter="8" style="padding: 8px;">
-          <yc-col>
-            <yc-select size="small" :options="getOptions(value)" :value="value.year()" @change="(newYear) => onChange(value.clone().year(newYear))" />
-          </yc-col>
-          <yc-col>
-            <yc-select size="small" :options="getMonthOptions(value)" :value="value.month()" @change="(newMonth) => onChange(value.clone().month(newMonth))" />
-          </yc-col>
-          <yc-col>
-            <yc-radio-group size="small" :value="type" @change="(e) => onTypeChange(e.target.value)">
-              <yc-radio-button value="month">
+        <sue-row justify="end" :gutter="8" style="padding: 8px;">
+          <sue-col>
+            <sue-select size="small" :options="getOptions(value)" :value="value.year()" @change="(newYear) => onChange(value.clone().year(newYear))" />
+          </sue-col>
+          <sue-col>
+            <sue-select size="small" :options="getMonthOptions(value)" :value="value.month()" @change="(newMonth) => onChange(value.clone().month(newMonth))" />
+          </sue-col>
+          <sue-col>
+            <sue-radio-group size="small" :value="type" @change="(e) => onTypeChange(e.target.value)">
+              <sue-radio-button value="month">
                 月
-              </yc-radio-button>
-              <yc-radio-button value="year">
+              </sue-radio-button>
+              <sue-radio-button value="year">
                 年
-              </yc-radio-button>
-            </yc-radio-group>
-          </yc-col>
-        </yc-row>
+              </sue-radio-button>
+            </sue-radio-group>
+          </sue-col>
+        </sue-row>
       </template>
-    </yc-calendar>
+    </sue-calendar>
   </div>
 </template>
 

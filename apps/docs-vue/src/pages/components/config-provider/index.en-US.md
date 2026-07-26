@@ -17,9 +17,9 @@ This component provides a configuration to all Vue components underneath itself 
 
 ```vue
 <template>
-  <yc-config-provider direction="rtl">
+  <sue-config-provider direction="rtl">
     <App />
-  </yc-config-provider>
+  </sue-config-provider>
 </template>
 ```
 
@@ -29,9 +29,9 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 
 ```vue
 <template>
-  <yc-config-provider :csp="{ nonce: 'YourNonceCode' }">
-    <yc-button>My Button</yc-button>
-  </yc-config-provider>
+  <sue-config-provider :csp="{ nonce: 'YourNonceCode' }">
+    <sue-button>My Button</sue-button>
+  </sue-config-provider>
 </template>
 ```
 
@@ -61,11 +61,11 @@ Common props ref：[Common props](/docs/vue/common-props)
 | direction | Set direction of layout. See [demo](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | To set the container of the popup element. The default is to create a `div` element in `body` | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | Config Affix, Anchor scroll target container | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
-| iconPrefixCls | Set icon prefix className | string | `ycicon` | - |
+| iconPrefixCls | Set icon prefix className | string | `sueicon` | - |
 | locale | Language package setting, you can find the packages in [antd/locale](http://unpkg.com/antd/locale/) | Locale | - | - |
 | popupMatchSelectWidth | Determine whether the dropdown menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | - | - |
 | popupOverflow | Select like component popup logic. Can set to show in viewport or follow window scroll | `viewport` \| `scroll` | `viewport` | - |
-| prefixCls | Set prefix className | string | `yc` | - |
+| prefixCls | Set prefix className | string | `sue` | - |
 | renderEmpty | Set empty content of components. Ref [Empty](/components/empty/) | (componentName?: string) => VueNode | - | - |
 | theme | Set theme, ref [Customize Theme](/docs/vue/customize-theme) | ThemeConfig | - | - |
 | variant | Set variant of data entry components | `outlined` \| `filled` \| `borderless` \| `underlined` | - | - |
@@ -89,8 +89,8 @@ ConfigProvider.config({
   holderRender: children => h(
     ConfigProvider,
     {
-      prefixCls: 'yc',
-      iconPrefixCls: 'ycicon',
+      prefixCls: 'sue',
+      iconPrefixCls: 'sueicon',
       theme: { token: { colorPrimary: 'red' } },
     },
      => h(App, null,  => children),

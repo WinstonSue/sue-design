@@ -34,7 +34,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 </script>
 
 <template>
-  <yc-upload-dragger
+  <sue-upload-dragger
     name="file"
     multiple
     action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
@@ -51,5 +51,5 @@ const handleDrop: UploadEmits['drop'] = (event) => {
       Support for a single or bulk upload. Strictly prohibited from uploading company data or other
       banned files.
     </p>
-  </yc-upload-dragger>
+  </sue-upload-dragger>
 </template>

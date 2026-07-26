@@ -7,9 +7,9 @@ A circular progress bar.
 </docs>
 
 <template>
-  <yc-flex gap="small" wrap>
-    <yc-progress type="circle" :percent="75" />
-    <yc-progress type="circle" :percent="70" status="exception" />
-    <yc-progress type="circle" :percent="100" />
-  </yc-flex>
+  <sue-flex gap="small" wrap>
+    <sue-progress type="circle" :percent="75" />
+    <sue-progress type="circle" :percent="70" status="exception" />
+    <sue-progress type="circle" :percent="100" />
+  </sue-flex>
 </template>
