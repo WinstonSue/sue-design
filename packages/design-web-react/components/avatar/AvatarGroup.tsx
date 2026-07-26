@@ -3,7 +3,6 @@ import { toArray } from '@rc-component/util';
 import { clsx } from 'clsx';
 
 import { cloneElement } from '../_util/reactNode';
-import { devUseWarning } from '../_util/warning';
 import { ConfigContext } from '../config-provider';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
 import type { PopoverProps } from '../popover';
@@ -30,14 +29,6 @@ export interface AvatarGroupProps {
   children?: React.ReactNode;
   style?: React.CSSProperties;
   prefixCls?: string;
-  /** @deprecated Please use `max={{ count: number }}` */
-  maxCount?: number;
-  /** @deprecated Please use `max={{ style: CSSProperties }}` */
-  maxStyle?: React.CSSProperties;
-  /** @deprecated Please use `max={{ popover: PopoverProps }}` */
-  maxPopoverPlacement?: 'top' | 'bottom';
-  /** @deprecated Please use `max={{ popover: PopoverProps }}` */
-  maxPopoverTrigger?: 'hover' | 'focus' | 'click';
   max?: {
     count?: number;
     style?: React.CSSProperties;
@@ -58,27 +49,11 @@ const AvatarGroup: React.FC<AvatarGroupProps> = (props) => {
     className,
     rootClassName,
     style,
-    maxCount,
-    maxStyle,
     size,
     shape,
-    maxPopoverPlacement,
-    maxPopoverTrigger,
     children,
     max,
   } = props;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Avatar.Group');
-    [
-      ['maxCount', 'max={{ count: number }}'],
-      ['maxStyle', 'max={{ style: CSSProperties }}'],
-      ['maxPopoverPlacement', 'max={{ popover: PopoverProps }}'],
-      ['maxPopoverTrigger', 'max={{ popover: PopoverProps }}'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   const prefixCls = getPrefixCls('avatar', customizePrefixCls);
   const groupPrefixCls = `${prefixCls}-group`;
@@ -104,15 +79,14 @@ const AvatarGroup: React.FC<AvatarGroupProps> = (props) => {
     }),
   );
 
-  const mergeCount = max?.count || maxCount;
+  const mergeCount = max?.count;
   const numOfChildren = childrenWithProps.length;
   if (mergeCount && mergeCount < numOfChildren) {
     const childrenShow = childrenWithProps.slice(0, mergeCount);
     const childrenHidden = childrenWithProps.slice(mergeCount, numOfChildren);
 
-    const mergeStyle = max?.style || maxStyle;
-    const mergePopoverTrigger = max?.popover?.trigger || maxPopoverTrigger || 'hover';
-    const mergePopoverPlacement = max?.popover?.placement || maxPopoverPlacement || 'top';
+    const mergePopoverTrigger = max?.popover?.trigger || 'hover';
+    const mergePopoverPlacement = max?.popover?.placement || 'top';
 
     const popoverProps: PopoverProps = {
       content: childrenHidden,
@@ -124,7 +98,7 @@ const AvatarGroup: React.FC<AvatarGroupProps> = (props) => {
 
     childrenShow.push(
       <Popover key="avatar-popover-key" destroyOnHidden {...popoverProps}>
-        <Avatar style={mergeStyle}>{`+${numOfChildren - mergeCount}`}</Avatar>
+        <Avatar style={max?.style}>{`+${numOfChildren - mergeCount}`}</Avatar>
       </Popover>,
     );
 

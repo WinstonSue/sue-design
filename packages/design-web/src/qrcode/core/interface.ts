@@ -66,16 +66,9 @@ export interface QRProps {
    */
   fgColor?: string
   /**
-   * Whether or not a margin of 4 modules should be rendered as a part of the
-   * QR Code.
-   * @deprecated Use `marginSize` instead.
-   * @defaultValue false
-   */
-  includeMargin?: boolean
-  /**
    * The number of _modules_ to use for margin. The QR Code specification
    * requires `4`, however you can specify any number. Values will be turned to
-   * integers with `Math.floor`. Overrides `includeMargin` when both are specified.
+   * integers with `Math.floor`.
    * @defaultValue 0
    */
   marginSize?: number
@@ -104,6 +97,5 @@ export const defaults = {
   level: DEFAULT_LEVEL,
   bgColor: DEFAULT_BACKGROUND_COLOR,
   fgColor: DEFAULT_FRONT_COLOR,
-  includeMargin: DEFAULT_NEED_MARGIN,
   minVersion: DEFAULT_MINVERSION,
 } as any

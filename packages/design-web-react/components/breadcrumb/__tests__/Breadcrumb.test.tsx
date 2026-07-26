@@ -14,43 +14,6 @@ describe('Breadcrumb', () => {
   rtlTest(Breadcrumb);
   accessibilityTest(Breadcrumb);
 
-  const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-  afterEach(() => {
-    errorSpy.mockReset();
-  });
-
-  afterAll(() => {
-    errorSpy.mockRestore();
-  });
-
-  it('warns on non-Breadcrumb.Item and non-Breadcrumb.Separator children', () => {
-    const MyCom: React.FC = () => <div>foo</div>;
-    render(
-      <Breadcrumb>
-        <MyCom />
-      </Breadcrumb>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      "Warning: [antd: Breadcrumb] Only accepts Breadcrumb.Item and Breadcrumb.Separator as it's children",
-    );
-  });
-
-  it('warns on routes', () => {
-    render(
-      <Breadcrumb
-        routes={[
-          {
-            breadcrumbName: 'yyy',
-          } as any,
-        ]}
-      />,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Breadcrumb] `routes` is deprecated. Please use `items` instead.',
-    );
-  });
-
   it('should render correct', () => {
     const { asFragment } = render(
       <Breadcrumb
@@ -68,41 +31,7 @@ describe('Breadcrumb', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  it('Breadcrumb.Item deprecation warning', () => {
-    render(
-      <Breadcrumb>
-        <Breadcrumb.Item>Location</Breadcrumb.Item>
-      </Breadcrumb>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Breadcrumb] `Breadcrumb.Item and Breadcrumb.Separator` is deprecated. Please use `items` instead.',
-    );
-  });
-
-  it('Breadcrumb.separator deprecation warning', () => {
-    render(
-      <Breadcrumb>
-        <Breadcrumb.Separator>:</Breadcrumb.Separator>
-      </Breadcrumb>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Breadcrumb] `Breadcrumb.Item and Breadcrumb.Separator` is deprecated. Please use `items` instead.',
-    );
-  });
-
   // https://github.com/ant-design/ant-design/issues/5015
-  it('should allow Breadcrumb.Item is null or undefined', () => {
-    const { asFragment } = render(
-      <Breadcrumb>
-        {null}
-        <Breadcrumb.Item>Home</Breadcrumb.Item>
-        {undefined}
-      </Breadcrumb>,
-    );
-    expect(asFragment().firstChild).toMatchSnapshot();
-  });
-
-  // https://github.com/ant-design/ant-design/issues/5542
   it('should not display Breadcrumb Item when its children is falsy', () => {
     const { asFragment } = render(
       <Breadcrumb
@@ -120,21 +49,7 @@ describe('Breadcrumb', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/18260
-  it('filter React.Fragment', () => {
-    const { asFragment } = render(
-      <Breadcrumb separator="">
-        <Breadcrumb.Item>Location</Breadcrumb.Item>
-        <Breadcrumb.Separator>:</Breadcrumb.Separator>
-        <>
-          <Breadcrumb.Item href="">Application Center</Breadcrumb.Item>
-          <Breadcrumb.Separator />
-        </>
-      </Breadcrumb>,
-    );
-    expect(asFragment().firstChild).toMatchSnapshot();
-  });
-
+  // https://github.com/ant-design/ant-design/issues/5542
   it('should render a menu', () => {
     const items: ItemType[] = [
       {
@@ -199,47 +114,18 @@ describe('Breadcrumb', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  it('should support React.Fragment and falsy children', () => {
-    const { asFragment } = render(
-      <Breadcrumb>
-        <>
-          <Breadcrumb.Item>yyy</Breadcrumb.Item>
-          <Breadcrumb.Item>yyy</Breadcrumb.Item>
-        </>
-        <Breadcrumb.Item>yyy</Breadcrumb.Item>
-        {0}
-        {null}
-        {undefined}
-      </Breadcrumb>,
-    );
-    expect(asFragment().firstChild).toMatchSnapshot();
-  });
-
-  // https://github.com/ant-design/ant-design/issues/25975
-  it('should support Breadcrumb.Item default separator', () => {
-    const MockComponent: React.FC = () => (
-      <span>
-        <Breadcrumb.Item>Mock Node</Breadcrumb.Item>
-      </span>
-    );
-    const { asFragment } = render(
-      <Breadcrumb>
-        <Breadcrumb.Item>Location</Breadcrumb.Item>
-        <MockComponent />
-        <Breadcrumb.Item>Application Center</Breadcrumb.Item>
-      </Breadcrumb>,
-    );
-    expect(asFragment().firstChild).toMatchSnapshot();
-  });
-
-  it('should support Breadcrumb.Item customized menu items key', () => {
+  it('should support customized menu items key', () => {
     const key = 'test-key';
     const { container } = render(
-      <Breadcrumb>
-        <Breadcrumb.Item dropdownProps={{ open: true }} menu={{ items: [{ key }] }}>
-          test-item
-        </Breadcrumb.Item>
-      </Breadcrumb>,
+      <Breadcrumb
+        items={[
+          {
+            title: 'test-item',
+            dropdownProps: { open: true },
+            menu: { items: [{ key }] },
+          },
+        ]}
+      />,
     );
 
     const item = container.querySelector<HTMLElement>('.ant-dropdown-menu-item');
@@ -286,8 +172,8 @@ describe('Breadcrumb', () => {
     expect(item).toHaveClass(testClassName);
   });
 
-  it('Breadcrumb.Item menu type', () => {
-    expect(<Breadcrumb.Item menu={{ selectable: true }} />).toBeTruthy();
+  it('menu type on items', () => {
+    expect(<Breadcrumb items={[{ title: 'x', menu: { selectable: true } }]} />).toBeTruthy();
   });
 
   it('dropdownProps in items should be worked', () => {

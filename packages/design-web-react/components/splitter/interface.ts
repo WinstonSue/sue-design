@@ -34,22 +34,10 @@ export interface SplitterProps {
   style?: React.CSSProperties;
   styles?: SplitterSemanticAllType['stylesAndFn'];
   rootClassName?: string;
-  /**
-   * @deprecated please use `orientation`
-   * @default horizontal
-   */
-  layout?: Orientation;
   orientation?: Orientation;
   vertical?: boolean;
   destroyOnHidden?: boolean;
   draggerIcon?: React.ReactNode;
-  /**
-   * @deprecated please use `collapsible.icon`
-   */
-  collapsibleIcon?: {
-    start?: React.ReactNode;
-    end?: React.ReactNode;
-  };
   onDraggerDoubleClick?: (index: number) => void;
   onResizeStart?: (sizes: number[]) => void;
   onResize?: (sizes: number[]) => void;
@@ -94,7 +82,7 @@ export interface UseResize {
 }
 
 export interface UseHandleProps
-  extends Pick<SplitterProps, 'layout' | 'onResizeStart' | 'onResizeEnd'> {
+  extends Pick<SplitterProps, 'orientation' | 'onResizeStart' | 'onResizeEnd'> {
   basicsState: number[];
   containerRef?: React.RefObject<HTMLDivElement | null>;
   setOffset: UseResize['setOffset'];

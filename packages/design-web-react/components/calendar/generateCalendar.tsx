@@ -10,7 +10,6 @@ import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isFunction } from '../_util/is';
 import type { AnyObject } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import { useLocale } from '../locale';
 import CalendarHeader from './Header';
@@ -64,14 +63,6 @@ export interface CalendarProps<DateType> {
   locale?: typeof enUS;
   validRange?: [DateType, DateType];
   disabledDate?: (date: DateType) => boolean;
-  /** @deprecated Please use fullCellRender instead. */
-  dateFullCellRender?: (date: DateType) => React.ReactNode;
-  /** @deprecated Please use cellRender instead. */
-  dateCellRender?: (date: DateType) => React.ReactNode;
-  /** @deprecated Please use fullCellRender instead. */
-  monthFullCellRender?: (date: DateType) => React.ReactNode;
-  /** @deprecated Please use cellRender instead. */
-  monthCellRender?: (date: DateType) => React.ReactNode;
   cellRender?: (date: DateType, info: CellRenderInfo<DateType>) => React.ReactNode;
   fullCellRender?: (date: DateType, info: CellRenderInfo<DateType>) => React.ReactNode;
   headerRender?: HeaderRender<DateType>;
@@ -107,10 +98,6 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
       className,
       rootClassName,
       style,
-      dateFullCellRender,
-      dateCellRender,
-      monthFullCellRender,
-      monthCellRender,
       cellRender,
       fullCellRender,
       headerRender,
@@ -180,19 +167,6 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
 
     const today = generateConfig.getNow();
 
-    // ====================== Warning =======================
-    if (process.env.NODE_ENV !== 'production') {
-      const warning = devUseWarning('Calendar');
-      [
-        ['dateFullCellRender', 'fullCellRender'],
-        ['dateCellRender', 'cellRender'],
-        ['monthFullCellRender', 'fullCellRender'],
-        ['monthCellRender', 'cellRender'],
-      ].forEach(([deprecatedName, newName]) => {
-        warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-      });
-    }
-
     // ====================== State =======================
 
     // Value
@@ -257,9 +231,6 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
         if (isFunction(fullCellRender)) {
           return fullCellRender(date, info);
         }
-        if (isFunction(dateFullCellRender)) {
-          return dateFullCellRender(date);
-        }
         return (
           <div
             className={clsx(`${prefixCls}-cell-inner`, `${calendarPrefixCls}-date`, {
@@ -273,7 +244,7 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
               className={clsx(`${calendarPrefixCls}-date-content`, mergedItemContentClassName)}
               style={mergedItemContentStyle}
             >
-              {isFunction(cellRender) ? cellRender(date, info) : dateCellRender?.(date)}
+              {isFunction(cellRender) ? cellRender(date, info) : null}
             </div>
           </div>
         );
@@ -283,9 +254,7 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
         prefixCls,
         calendarPrefixCls,
         fullCellRender,
-        dateFullCellRender,
         cellRender,
-        dateCellRender,
         mergedItemContentClassName,
         mergedItemContentStyle,
       ],
@@ -295,9 +264,6 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
       (date: DateType, info: CellRenderInfo<DateType>): React.ReactNode => {
         if (fullCellRender) {
           return fullCellRender(date, info);
-        }
-        if (monthFullCellRender) {
-          return monthFullCellRender(date);
         }
 
         const months =
@@ -316,7 +282,7 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
               className={clsx(`${calendarPrefixCls}-date-content`, mergedItemContentClassName)}
               style={mergedItemContentStyle}
             >
-              {isFunction(cellRender) ? cellRender(date, info) : monthCellRender?.(date)}
+              {isFunction(cellRender) ? cellRender(date, info) : null}
             </div>
           </div>
         );
@@ -326,9 +292,7 @@ const generateCalendar = <DateType extends AnyObject>(generateConfig: GenerateCo
         prefixCls,
         calendarPrefixCls,
         fullCellRender,
-        monthFullCellRender,
         cellRender,
-        monthCellRender,
         mergedItemContentClassName,
         mergedItemContentStyle,
       ],

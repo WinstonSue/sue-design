@@ -1,46 +1,32 @@
 import * as React from 'react';
 import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
-import { toArray } from '@rc-component/util';
 import { clsx } from 'clsx';
 
 import { genCssVar } from '../theme/util/genStyleUtils';
-import type { TimelineItemType, TimelineMode, TimelineProps } from './Timeline';
+import type { TimelineItemType, TimelineMode } from './Timeline';
 
 const useItems = (
   rootPrefixCls: string,
   prefixCls: string,
   mode: TimelineMode,
   items?: TimelineItemType[],
-  children?: React.ReactNode,
-  pending?: TimelineProps['pending'],
-  pendingDot?: TimelineProps['pendingDot'],
 ) => {
   const itemCls = `${prefixCls}-item`;
 
   const [varName] = genCssVar(rootPrefixCls, 'cmp-steps');
 
-  // Merge items and children
-  const parseItems = React.useMemo<TimelineItemType[]>(() => {
-    return Array.isArray(items)
-      ? items
-      : toArray(children).map((ele: React.ReactElement<any>) => ({ ...ele.props }));
-  }, [items, children]);
-
-  // convert legacy type
   return React.useMemo(() => {
-    const mergedItems = parseItems.map<TimelineItemType>((item, index) => {
+    const parseItems = Array.isArray(items) ? items : [];
+
+    return parseItems.map<TimelineItemType>((item, index) => {
       const {
-        label,
-        children,
         title,
         content,
         color,
         className,
         style,
         icon,
-        dot,
         placement,
-        position,
         loading,
         ...restProps
       } = item;
@@ -59,41 +45,27 @@ const useItems = (
         }
       }
 
-      // Placement
       const mergedPlacement =
-        placement ??
-        position ??
-        (mode === 'alternate' ? (index % 2 === 0 ? 'start' : 'end') : mode);
+        placement ?? (mode === 'alternate' ? (index % 2 === 0 ? 'start' : 'end') : mode);
 
       mergedClassName = clsx(mergedClassName, `${itemCls}-placement-${mergedPlacement}`);
 
-      // Icon
-      let mergedIcon = icon ?? dot;
+      let mergedIcon = icon;
       if (!mergedIcon && loading) {
         mergedIcon = <LoadingOutlined />;
       }
 
       return {
         ...restProps,
-        title: title ?? label,
-        content: content ?? children,
+        title,
+        content,
         style: mergedStyle,
         className: mergedClassName,
         icon: mergedIcon,
         status: loading ? 'process' : 'finish',
       };
     });
-
-    if (pending) {
-      mergedItems.push({
-        icon: pendingDot ?? <LoadingOutlined />,
-        content: pending,
-        status: 'process',
-      } as TimelineItemType);
-    }
-
-    return mergedItems;
-  }, [parseItems, pending, mode, itemCls, varName, pendingDot]);
+  }, [items, mode, itemCls, varName]);
 };
 
 export default useItems;

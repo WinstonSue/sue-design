@@ -18,7 +18,7 @@ const locale: Locale = {
   yearSelect: 'Choisissez une année',
   decadeSelect: 'Choisissez une décennie',
 
-  dayFormat: 'DD',
+  cellDateFormat: 'DD',
 
   previousMonth: 'Mois précédent (PageUp)',
   nextMonth: 'Mois suivant (PageDown)',

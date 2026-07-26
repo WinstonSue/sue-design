@@ -27,8 +27,6 @@ export interface ComponentToken {
   zIndexPopup: number;
 
   // Group
-  /** @deprecated Use `groupTitleColor` instead */
-  colorGroupTitle: string;
   /**
    * @desc 分组标题文字颜色
    * @descEN Color of group title text
@@ -46,16 +44,12 @@ export interface ComponentToken {
   groupTitleFontSize: number;
 
   // radius
-  /** @deprecated Use `itemBorderRadius` instead */
-  radiusItem: number;
   /**
    * @desc 菜单项的圆角
    * @descEN Radius of menu item
    */
   itemBorderRadius: number;
 
-  /** @deprecated Use `subMenuItemBorderRadius` instead */
-  radiusSubMenuItem: number;
   /**
    * @desc 子菜单项的圆角
    * @descEN Radius of sub-menu item
@@ -64,32 +58,24 @@ export interface ComponentToken {
 
   // Item Text
   // > Default
-  /** @deprecated Use `itemColor` instead */
-  colorItemText: string;
   /**
    * @desc 菜单项文字颜色
    * @descEN Color of menu item text
    */
   itemColor: string;
 
-  /** @deprecated Use `itemHoverColor` instead */
-  colorItemTextHover: string;
   /**
    * @desc 菜单项文字悬浮颜色
    * @descEN Hover color of menu item text
    */
   itemHoverColor: string;
 
-  /** @deprecated Use `horizontalItemHoverColor` instead */
-  colorItemTextHoverHorizontal: string;
   /**
    * @desc 水平菜单项文字悬浮颜色
    * @descEN Hover color of horizontal menu item text
    */
   horizontalItemHoverColor: string;
 
-  /** @deprecated Use `itemSelectedColor` instead */
-  colorItemTextSelected: string;
   /**
    * @desc 菜单项文字选中颜色
    * @descEN Color of selected menu item text
@@ -101,8 +87,6 @@ export interface ComponentToken {
    */
   subMenuItemSelectedColor: string;
 
-  /** @deprecated Use `horizontalItemSelectedColor` instead */
-  colorItemTextSelectedHorizontal: string;
   /**
    * @desc 水平菜单项文字选中颜色
    * @descEN Color of selected horizontal menu item text
@@ -110,8 +94,6 @@ export interface ComponentToken {
   horizontalItemSelectedColor: string;
 
   // > Disabled
-  /** @deprecated Use `itemDisabledColor` instead */
-  colorItemTextDisabled: string;
   /**
    * @desc 菜单项文字禁用颜色
    * @descEN Color of disabled menu item text
@@ -119,40 +101,30 @@ export interface ComponentToken {
   itemDisabledColor: string;
 
   // > Danger
-  /** @deprecated Use `dangerItemColor` instead */
-  colorDangerItemText: string;
   /**
    * @desc 危险菜单项文字颜色
    * @descEN Color of danger menu item text
    */
   dangerItemColor: string;
 
-  /** @deprecated Use `dangerItemHoverColor` instead */
-  colorDangerItemTextHover: string;
   /**
    * @desc 危险菜单项文字悬浮颜色
    * @descEN Hover color of danger menu item text
    */
   dangerItemHoverColor: string;
 
-  /** @deprecated Use `dangerItemSelectedColor` instead */
-  colorDangerItemTextSelected: string;
   /**
    * @desc 危险菜单项文字选中颜色
    * @descEN Color of selected danger menu item text
    */
   dangerItemSelectedColor: string;
 
-  /** @deprecated Use `dangerItemActiveBg` instead */
-  colorDangerItemBgActive: string;
   /**
    * @desc 危险菜单项激活态背景色
    * @descEN Background color of danger menu item when active
    */
   dangerItemActiveBg: string;
 
-  /** @deprecated Use `dangerItemSelectedBg` instead */
-  colorDangerItemBgSelected: string;
   /**
    * @desc 危险菜单项选中背景色
    * @descEN Background color of selected danger menu item
@@ -160,23 +132,17 @@ export interface ComponentToken {
   dangerItemSelectedBg: string;
 
   // Item Bg
-  /** @deprecated Use `itemBg` instead */
-  colorItemBg: string;
   /**
    * @desc 菜单项背景色
    */
   itemBg: string;
 
-  /** @deprecated Use `itemHoverBg` instead */
-  colorItemBgHover: string;
   /**
    * @desc 菜单项悬浮态背景色
    * @descEN Background color of menu item when hover
    */
   itemHoverBg: string;
 
-  /** @deprecated Use `subMenuItemBg` instead */
-  colorSubItemBg: string;
   /**
    * @desc 子菜单项背景色
    * @descEN Background color of sub-menu item
@@ -184,24 +150,18 @@ export interface ComponentToken {
   subMenuItemBg: string;
 
   // > Default
-  /** @deprecated Use `itemActiveBg` instead */
-  colorItemBgActive: string;
   /**
    * @desc 菜单项激活态背景色
    * @descEN Background color of menu item when active
    */
   itemActiveBg: string;
 
-  /** @deprecated Use `itemSelectedBg` instead */
-  colorItemBgSelected: string;
   /**
    * @desc 菜单项选中态背景色
    * @descEN Background color of menu item when selected
    */
   itemSelectedBg: string;
 
-  /** @deprecated Use `horizontalItemSelectedBg` instead */
-  colorItemBgSelectedHorizontal: string;
   /**
    * @desc 水平菜单项选中态背景色
    * @descEN Background color of horizontal menu item when selected
@@ -209,24 +169,18 @@ export interface ComponentToken {
   horizontalItemSelectedBg: string;
 
   // Ink Bar
-  /** @deprecated Use `activeBarWidth` instead */
-  colorActiveBarWidth: number | string;
   /**
    * @desc 菜单项指示条宽度
    * @descEN Width of menu item active bar
    */
   activeBarWidth: number | string;
 
-  /** @deprecated Use `activeBarHeight` instead */
-  colorActiveBarHeight: number;
   /**
    * @desc 菜单项指示条高度
    * @descEN Height of menu item active bar
    */
   activeBarHeight: number;
 
-  /** @deprecated Use `activeBarBorderWidth` instead */
-  colorActiveBarBorderSize: number;
   /**
    * @desc 菜单项指示条边框宽度
    * @descEN Border width of menu item active bar
@@ -880,56 +834,33 @@ export const prepareComponentToken: GetDefaultToken<'Menu'> = (token) => {
   return {
     dropdownWidth: 160,
     zIndexPopup: token.zIndexPopupBase + 50,
-    radiusItem: token.borderRadiusLG,
     itemBorderRadius: token.borderRadiusLG,
-    radiusSubMenuItem: token.borderRadiusSM,
     subMenuItemBorderRadius: token.borderRadiusSM,
-    colorItemText: colorText,
     itemColor: colorText,
-    colorItemTextHover: colorText,
     itemHoverColor: colorText,
-    colorItemTextHoverHorizontal: colorPrimary,
     horizontalItemHoverColor: colorPrimary,
-    colorGroupTitle: colorTextDescription,
     groupTitleColor: colorTextDescription,
-    colorItemTextSelected: colorPrimary,
     itemSelectedColor: colorPrimary,
     subMenuItemSelectedColor: colorPrimary,
-    colorItemTextSelectedHorizontal: colorPrimary,
     horizontalItemSelectedColor: colorPrimary,
-    colorItemBg: colorBgContainer,
     itemBg: colorBgContainer,
-    colorItemBgHover: colorBgTextHover,
     itemHoverBg: colorBgTextHover,
-    colorItemBgActive: colorFillContent,
     itemActiveBg: controlItemBgActive,
-    colorSubItemBg: colorFillAlter,
     subMenuItemBg: colorFillAlter,
-    colorItemBgSelected: controlItemBgActive,
     itemSelectedBg: controlItemBgActive,
-    colorItemBgSelectedHorizontal: 'transparent',
     horizontalItemSelectedBg: 'transparent',
-    colorActiveBarWidth: 0,
     activeBarWidth,
-    colorActiveBarHeight: lineWidthBold,
     activeBarHeight: lineWidthBold,
-    colorActiveBarBorderSize: lineWidth,
     activeBarBorderWidth,
 
     // Disabled
-    colorItemTextDisabled: colorTextDisabled,
     itemDisabledColor: colorTextDisabled,
 
     // Danger
-    colorDangerItemText: colorError,
     dangerItemColor: colorError,
-    colorDangerItemTextHover: colorError,
     dangerItemHoverColor: colorError,
-    colorDangerItemTextSelected: colorError,
     dangerItemSelectedColor: colorError,
-    colorDangerItemBgActive: colorErrorBg,
     dangerItemActiveBg: colorErrorBg,
-    colorDangerItemBgSelected: colorErrorBg,
     dangerItemSelectedBg: colorErrorBg,
 
     itemMarginInline,
@@ -1072,31 +1003,6 @@ export default (prefixCls: string, rootCls: string = prefixCls, injectStyle = tr
     },
     prepareComponentToken,
     {
-      deprecatedTokens: [
-        ['colorGroupTitle', 'groupTitleColor'],
-        ['radiusItem', 'itemBorderRadius'],
-        ['radiusSubMenuItem', 'subMenuItemBorderRadius'],
-        ['colorItemText', 'itemColor'],
-        ['colorItemTextHover', 'itemHoverColor'],
-        ['colorItemTextHoverHorizontal', 'horizontalItemHoverColor'],
-        ['colorItemTextSelected', 'itemSelectedColor'],
-        ['colorItemTextSelectedHorizontal', 'horizontalItemSelectedColor'],
-        ['colorItemTextDisabled', 'itemDisabledColor'],
-        ['colorDangerItemText', 'dangerItemColor'],
-        ['colorDangerItemTextHover', 'dangerItemHoverColor'],
-        ['colorDangerItemTextSelected', 'dangerItemSelectedColor'],
-        ['colorDangerItemBgActive', 'dangerItemActiveBg'],
-        ['colorDangerItemBgSelected', 'dangerItemSelectedBg'],
-        ['colorItemBg', 'itemBg'],
-        ['colorItemBgHover', 'itemHoverBg'],
-        ['colorSubItemBg', 'subMenuItemBg'],
-        ['colorItemBgActive', 'itemActiveBg'],
-        ['colorItemBgSelectedHorizontal', 'horizontalItemSelectedBg'],
-        ['colorActiveBarWidth', 'activeBarWidth'],
-        ['colorActiveBarHeight', 'activeBarHeight'],
-        ['colorActiveBarBorderSize', 'activeBarBorderWidth'],
-        ['colorItemBgSelected', 'itemSelectedBg'],
-      ],
       // Dropdown will handle menu style self. We do not need to handle this.
       injectStyle,
       unitless: {

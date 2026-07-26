@@ -62,7 +62,6 @@ const ColorPicker: CompoundedComponent = (props) => {
     onChangeComplete,
     getPopupContainer,
     autoAdjustOverflow = true,
-    destroyTooltipOnHide,
     destroyOnHidden,
     disabledFormat,
     ...rest
@@ -259,7 +258,7 @@ const ColorPicker: CompoundedComponent = (props) => {
     rootClassName,
     getPopupContainer,
     autoAdjustOverflow,
-    destroyOnHidden: destroyOnHidden ?? !!destroyTooltipOnHide,
+    destroyOnHidden,
   };
 
   const mergedStyle: React.CSSProperties = { ...contextStyle, ...style };

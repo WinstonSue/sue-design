@@ -3,7 +3,6 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import { useLocale } from '../locale';
 import DefaultEmptyImg from './empty';
@@ -39,8 +38,6 @@ export interface EmptyProps {
   className?: string;
   rootClassName?: string;
   style?: React.CSSProperties;
-  /** @deprecated Please use `styles.image` instead */
-  imageStyle?: React.CSSProperties;
   image?: React.ReactNode;
   description?: React.ReactNode;
   children?: React.ReactNode;
@@ -61,7 +58,6 @@ const Empty: CompoundedComponent = (props) => {
     image,
     description,
     children,
-    imageStyle,
     style,
     classNames,
     styles,
@@ -107,15 +103,6 @@ const Empty: CompoundedComponent = (props) => {
     imageNode = mergedImage;
   }
 
-  // ============================= Warning ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Empty');
-
-    [['imageStyle', 'styles.image']].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
-
   return (
     <div
       className={clsx(
@@ -136,7 +123,7 @@ const Empty: CompoundedComponent = (props) => {
     >
       <div
         className={clsx(`${prefixCls}-image`, mergedClassNames.image)}
-        style={{ ...imageStyle, ...mergedStyles.image }}
+        style={{ ...mergedStyles.image }}
       >
         {imageNode}
       </div>

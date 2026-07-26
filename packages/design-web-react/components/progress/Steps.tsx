@@ -8,8 +8,6 @@ interface ProgressStepsProps extends Omit<ProgressProps, 'classNames' | 'styles'
   steps: number;
   strokeColor?: string | string[];
   railColor?: string;
-  /** @deprecated Please use `railColor` instead */
-  trailColor?: string;
   classNames: NonNullable<ProgressSemanticAllType['classNames']>;
   styles: NonNullable<ProgressSemanticAllType['styles']>;
 }
@@ -22,21 +20,17 @@ const Steps: React.FC<ProgressStepsProps> = (props) => {
     steps,
     rounding: customRounding = Math.round,
     percent = 0,
-    strokeWidth = 8,
     strokeColor,
     railColor,
-    trailColor,
     prefixCls,
     children,
   } = props;
   const current = customRounding(steps * (percent / 100));
   const stepWidth = size === 'small' ? 2 : 14;
-  const mergedSize = size ?? [stepWidth, strokeWidth];
-  const [width, height] = getSize(mergedSize, 'step', { steps, strokeWidth });
+  const mergedSize = size ?? [stepWidth, 8];
+  const [width, height] = getSize(mergedSize, 'step', { steps });
   const unitWidth = width / steps;
   const styledSteps = Array.from<React.ReactNode>({ length: steps });
-
-  const mergedRailColor = railColor ?? trailColor;
 
   for (let i = 0; i < steps; i++) {
     const color = Array.isArray(strokeColor) ? strokeColor[i] : strokeColor;
@@ -49,7 +43,7 @@ const Steps: React.FC<ProgressStepsProps> = (props) => {
           classNames.track,
         )}
         style={{
-          backgroundColor: i <= current - 1 ? color : mergedRailColor,
+          backgroundColor: i <= current - 1 ? color : railColor,
           width: unitWidth,
           height,
           ...styles.track,

@@ -67,18 +67,12 @@ export interface SliderProps<Value extends ValueType = ValueType> {
 
   // Value
   range?: boolean | RangeConfig
-  /** @deprecated Use `range.minCount` or `range.maxCount` to handle this */
-  count?: number
   min?: number
   max?: number
   step?: number | null
   value?: Value | null
   defaultValue?: Value | null
   onChange?: (value: Value) => void
-  /** @deprecated It's always better to use `onChange` instead */
-  onBeforeChange?: (value: Value) => void
-  /** @deprecated Use `onChangeComplete` instead */
-  onAfterChange?: (value: Value) => void
   onChangeComplete?: (value: Value) => void
 
   // Cross
@@ -92,12 +86,6 @@ export interface SliderProps<Value extends ValueType = ValueType> {
   // Style
   included?: boolean
   startPoint?: number
-  /** @deprecated Please use `styles.track` instead */
-  trackStyle?: CSSProperties | CSSProperties[]
-  /** @deprecated Please use `styles.handle` instead */
-  handleStyle?: CSSProperties | CSSProperties[]
-  /** @deprecated Please use `styles.rail` instead */
-  railStyle?: CSSProperties
   dotStyle?: CSSProperties | ((dotValue: number) => CSSProperties)
   activeDotStyle?: CSSProperties | ((dotValue: number) => CSSProperties)
 
@@ -275,13 +263,11 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
     if (rangeEnabled.value) {
       returnValues = [...valueList]
 
-      // When count provided or value is `undefined`, we fill values
-      if (typeof props.count === 'number' || mergedValue.value === undefined) {
-        const pointCount
-          = typeof props.count === 'number' && props.count >= 0 ? props.count + 1 : 2
+      // When value is `undefined`, we fill values for range mode
+      if (mergedValue.value === undefined) {
+        const pointCount = 2
         returnValues = returnValues.slice(0, pointCount)
 
-        // Fill with count
         while (returnValues.length < pointCount) {
           returnValues.push(returnValues[returnValues.length - 1] ?? mergedMin.value)
         }
@@ -322,12 +308,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
     }
 
     const finishValue = getTriggerValue(rawValues.value)
-    emit('afterChange', finishValue)
-    props.onAfterChange?.(finishValue)
-    warning(
-      !props.onAfterChange,
-      '[vc-slider] `onAfterChange` is deprecated. Please use `onChangeComplete` instead.',
-    )
     emit('changeComplete', finishValue)
     props.onChangeComplete?.(finishValue)
   }
@@ -353,7 +333,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
 
     const triggerValue = getTriggerValue(cloneNextValues)
     emit('beforeChange', triggerValue)
-    props.onBeforeChange?.(triggerValue)
     triggerChange(cloneNextValues)
 
     const nextFocusIndex = Math.max(0, index - 1)
@@ -434,13 +413,11 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
         focusIndex = valueIndex
       }
 
-      if (rangeEnabled.value && !rawValues.value.length && props.count === undefined) {
+      if (rangeEnabled.value && !rawValues.value.length) {
         cloneNextValues.push(newValue)
       }
 
       const nextValue = getTriggerValue(cloneNextValues)
-      // emit('beforeChange', nextValue)
-      props.onBeforeChange?.(nextValue)
       triggerChange(cloneNextValues)
 
       if (e) {
@@ -449,12 +426,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
         onStartDrag(e, focusIndex, cloneNextValues)
       }
       else {
-        // emit('afterChange', nextValue)
-        props.onAfterChange?.(nextValue)
-        warning(
-          !props.onAfterChange,
-          '[vc-slider] `onAfterChange` is deprecated. Please use `onChangeComplete` instead.',
-        )
         emit('changeComplete', nextValue)
         props.onChangeComplete?.(nextValue)
       }
@@ -507,7 +478,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
 
       const currentValue = getTriggerValue(rawValues.value)
       emit('beforeChange', currentValue)
-      props.onBeforeChange?.(currentValue)
       triggerChange(next.values)
 
       keyboardValue.value = { value: next.value, index: valueIndex }
@@ -542,7 +512,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
     onStartDrag(e, valueIndex)
     const triggerValue = getTriggerValue(rawValues.value)
     emit('beforeChange', triggerValue)
-    props.onBeforeChange?.(triggerValue)
   }
 
   // Auto focus for updated handle
@@ -624,9 +593,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
     const {
       id,
       startPoint,
-      trackStyle,
-      handleStyle,
-      railStyle,
       dotStyle,
       activeDotStyle,
       dots,
@@ -658,13 +624,12 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
       >
         <div
           class={cls(`${prefixCls.value}-rail`, classNames?.rail)}
-          style={{ ...railStyle, ...styles?.rail }}
+          style={styles?.rail}
         />
 
         {props.track !== false && (
           <Tracks
             prefixCls={prefixCls.value}
-            trackStyle={trackStyle}
             values={rawValues.value}
             startPoint={startPoint}
             onStartMove={mergedDraggableTrack.value ? onStartMove : undefined}
@@ -682,7 +647,6 @@ const Slider = defineComponent<SliderProps>((props = sliderDefaults, {
         <Handles
           ref={handlesRef}
           prefixCls={prefixCls.value}
-          handleStyle={handleStyle}
           values={cacheValues.value}
           draggingIndex={draggingIndex.value}
           draggingDelete={draggingDelete.value}

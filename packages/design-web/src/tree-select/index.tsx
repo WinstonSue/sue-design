@@ -533,7 +533,7 @@ const InternalTreeSelect = defineComponent<
             treeCheckable ? <span class={`${prefixCls.value}-tree-checkbox-inner`} /> : treeCheckable
           }
           treeLine={!!treeLine}
-          suffixIcon={suffixIcon}
+          suffix={suffixIcon}
           multiple={isMultiple}
           placement={memoizedPlacement.value}
           removeIcon={removeIcon}

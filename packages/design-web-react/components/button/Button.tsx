@@ -12,7 +12,6 @@ import DisabledContext from '../config-provider/DisabledContext';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
 import { useCompactItemContext } from '../space/Compact';
-import Group, { GroupSizeContext } from './ButtonGroup';
 import type ButtonLoadingType from './ButtonLoading';
 import type {
   ButtonColorType,
@@ -49,8 +48,6 @@ export interface BaseButtonProps {
   color?: ButtonColorType;
   variant?: ButtonVariantType;
   icon?: React.ReactNode;
-  /** @deprecated please use `iconPlacement` instead */
-  iconPosition?: 'start' | 'end';
   iconPlacement?: 'start' | 'end';
   shape?: ButtonShape;
   size?: SizeType;
@@ -138,7 +135,6 @@ const InternalCompoundedButton = React.forwardRef<
     rootClassName,
     children,
     icon,
-    iconPosition,
     iconPlacement,
     ghost = false,
     block = false,
@@ -222,8 +218,6 @@ const InternalCompoundedButton = React.forwardRef<
 
   const disabled = useContext(DisabledContext);
   const mergedDisabled = customDisabled ?? disabled;
-
-  const groupSize = useContext(GroupSizeContext);
 
   const loadingOrDelay = useMemo<LoadingConfigType>(() => getLoadingConfig(loading), [loading]);
 
@@ -329,18 +323,16 @@ const InternalCompoundedButton = React.forwardRef<
       'usage',
       "`link` or `text` button can't be a `ghost` button.",
     );
-
-    warning.deprecated(!iconPosition, 'iconPosition', 'iconPlacement');
   }
 
   // ========================== Size ==========================
   const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction);
 
-  const sizeFullName = useSize((ctxSize) => customizeSize ?? compactSize ?? groupSize ?? ctxSize);
+  const sizeFullName = useSize((ctxSize) => customizeSize ?? compactSize ?? ctxSize);
 
   const iconType = innerLoading ? 'loading' : icon;
 
-  const mergedIconPlacement = iconPlacement ?? iconPosition ?? 'start';
+  const mergedIconPlacement = iconPlacement ?? 'start';
 
   const linkButtonRestProps = omit(rest as ButtonProps & { navigate: any }, ['navigate']);
 
@@ -498,8 +490,6 @@ const InternalCompoundedButton = React.forwardRef<
 });
 
 type CompoundedComponent = typeof InternalCompoundedButton & {
-  /** @deprecated Please use `Space.Compact` */
-  Group: typeof Group;
   /** Ylib: auto-loading button when onClick returns a Promise (attached in button/index) */
   Loading?: typeof ButtonLoadingType;
   /** @internal */
@@ -508,7 +498,6 @@ type CompoundedComponent = typeof InternalCompoundedButton & {
 
 const Button = InternalCompoundedButton as CompoundedComponent;
 
-Button.Group = Group;
 Button.__ANT_BUTTON = true;
 
 if (process.env.NODE_ENV !== 'production') {

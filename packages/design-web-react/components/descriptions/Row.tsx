@@ -20,8 +20,6 @@ function renderCells(
     type,
     showLabel,
     showContent,
-    labelStyle: rootLabelStyle,
-    contentStyle: rootContentStyle,
     styles: rootStyles,
   }: CellConfig & DescriptionsContextProps,
 ) {
@@ -33,8 +31,6 @@ function renderCells(
         prefixCls: itemPrefixCls = prefixCls,
         className,
         style,
-        labelStyle,
-        contentStyle,
         span = 1,
         key,
         styles,
@@ -51,15 +47,11 @@ function renderCells(
             classNames={classNames}
             styles={{
               label: {
-                ...rootLabelStyle,
                 ...rootStyles?.label,
-                ...labelStyle,
                 ...styles?.label,
               },
               content: {
-                ...rootContentStyle,
                 ...rootStyles?.content,
-                ...contentStyle,
                 ...styles?.content,
               },
             }}
@@ -77,15 +69,11 @@ function renderCells(
 
       const mergedStyles = {
         label: {
-          ...rootLabelStyle,
           ...rootStyles?.label,
-          ...labelStyle,
           ...styles?.label,
         },
         content: {
-          ...rootContentStyle,
           ...rootStyles?.content,
-          ...contentStyle,
           ...styles?.content,
         },
       };

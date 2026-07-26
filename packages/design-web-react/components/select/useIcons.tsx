@@ -8,7 +8,6 @@ import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
 import SearchOutlined from '@ant-design/icons/SearchOutlined';
 
 import fallbackProp from '../_util/fallbackProp';
-import { devUseWarning } from '../_util/warning';
 
 type RenderNode = React.ReactNode | ((props: any) => React.ReactNode);
 
@@ -30,7 +29,6 @@ export default function useIcons({
   hasFeedback,
   showSuffixIcon,
   feedbackIcon,
-  showArrow,
   componentName,
 }: {
   suffixIcon?: React.ReactNode;
@@ -51,22 +49,15 @@ export default function useIcons({
   feedbackIcon?: ReactNode;
   prefixCls: string;
   showSuffixIcon?: boolean;
-  showArrow?: boolean;
   componentName: string;
 }) {
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning(componentName);
-
-    warning.deprecated(!clearIcon, 'clearIcon', 'allowClear={{ clearIcon: React.ReactNode }}');
-  }
-
   return React.useMemo(() => {
     // Clear Icon
     const mergedClearIcon = fallbackProp(clearIcon, contextClearIcon, <CloseCircleFilled />);
 
     // Validation Feedback Icon
     const getSuffixIconNode = (arrowIcon?: ReactNode) => {
-      if (suffixIcon === null && !hasFeedback && !showArrow) {
+      if (suffixIcon === null && !hasFeedback && showSuffixIcon === false) {
         return null;
       }
       return (
@@ -126,6 +117,5 @@ export default function useIcons({
     hasFeedback,
     showSuffixIcon,
     feedbackIcon,
-    showArrow,
   ]);
 }

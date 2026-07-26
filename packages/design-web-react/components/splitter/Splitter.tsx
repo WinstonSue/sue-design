@@ -28,13 +28,11 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
     collapsible,
     style,
     styles,
-    layout,
     orientation,
     vertical,
     children,
     destroyOnHidden,
     draggerIcon,
-    collapsibleIcon,
     rootClassName,
     onDraggerDoubleClick,
     onResizeStart,
@@ -57,7 +55,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
   const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
 
   // ======================== Direct ========================
-  const [mergedOrientation, isVertical] = useOrientation(orientation, vertical, layout);
+  const [mergedOrientation, isVertical] = useOrientation(orientation, vertical);
 
   const isRTL = direction === 'rtl';
   const reverse = !isVertical && isRTL;
@@ -79,8 +77,6 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
         'When part of `Splitter.Panel` has `size`, `onResize` is required or change `size` to `defaultSize`.',
       );
     }
-    warning.deprecated(!layout, 'layout', 'orientation');
-    warning.deprecated(!collapsibleIcon, 'collapsibleIcon', 'collapsible.icon');
   }
 
   // ====================== Container =======================
@@ -249,7 +245,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
                 draggerStyle={mergedStyles.dragger}
                 draggerClassName={mergedClassNames.dragger}
                 draggerIcon={draggerIcon}
-                collapsibleIcon={collapsible?.icon || collapsibleIcon}
+                collapsibleIcon={collapsible?.icon}
                 ariaNow={stackSizes[idx] * 100}
                 ariaMin={Math.max(ariaMinStart, ariaMinEnd) * 100}
                 ariaMax={Math.min(ariaMaxStart, ariaMaxEnd) * 100}

@@ -160,7 +160,6 @@ const SinglePicker = defineComponent<PickerProps>(
     const generateConfig = computed(() => fp.value.generateConfig)
     const picker = computed(() => fp.value.picker)
     const showNow = computed(() => fp.value.showNow)
-    const showToday = computed(() => fp.value.showToday)
     const showTime = computed(() => fp.value.showTime)
     const mode = computed(() => fp.value.mode)
     const onPanelChange = computed(() => fp.value.onPanelChange)
@@ -179,8 +178,6 @@ const SinglePicker = defineComponent<PickerProps>(
     const presets = computed(() => fp.value.presets)
     const components = computed(() => fp.value.components)
     const cellRender = computed(() => fp.value.cellRender)
-    const dateRender = computed(() => fp.value.dateRender)
-    const monthCellRender = computed(() => fp.value.monthCellRender)
     const onClick = computed(() => {
       const handler = fp.value.onClick as any
       if (Array.isArray(handler)) {
@@ -328,7 +325,6 @@ const SinglePicker = defineComponent<PickerProps>(
       picker as any,
       mergedMode,
       showNow,
-      showToday,
     )
 
     // ======================== Value =========================
@@ -559,11 +555,7 @@ const SinglePicker = defineComponent<PickerProps>(
     }
 
     // >>> cellRender
-    const onInternalCellRender = useCellRender(
-      cellRender,
-      dateRender,
-      monthCellRender,
-    )
+    const onInternalCellRender = useCellRender(cellRender)
 
     // >>> invalid
 

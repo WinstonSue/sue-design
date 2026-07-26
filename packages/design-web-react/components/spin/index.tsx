@@ -4,7 +4,6 @@ import { debounce } from 'throttle-debounce';
 
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -22,11 +21,6 @@ export type SpinSemanticType = {
     description?: string;
 
     container?: string;
-
-    /** @deprecated Please use `description` instead */
-    tip?: string;
-    /** @deprecated Please use `root` instead */
-    mask?: string;
   };
   styles?: {
     root?: React.CSSProperties;
@@ -35,11 +29,6 @@ export type SpinSemanticType = {
     description?: React.CSSProperties;
 
     container?: React.CSSProperties;
-
-    /** @deprecated Please use `description` instead */
-    tip?: React.CSSProperties;
-    /** @deprecated Please use `root` instead */
-    mask?: React.CSSProperties;
   };
 };
 
@@ -52,19 +41,11 @@ export interface SpinProps {
   /** Whether Spin is spinning */
   spinning?: boolean;
   style?: React.CSSProperties;
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: SizeType | 'default';
+  size?: SizeType;
   /** Customize description content when Spin has children */
-  /** @deprecated Please use `description` instead */
-  tip?: React.ReactNode;
   description?: React.ReactNode;
   /** Specifies a delay in milliseconds for loading state (prevent flush) */
   delay?: number;
-  /** The className of wrapper when Spin has children */
-  /** @deprecated Please use `classNames.root` instead */
-  wrapperClassName?: string;
   /** React node of the spinning indicator */
   indicator?: SpinIndicator;
   children?: React.ReactNode;
@@ -93,10 +74,8 @@ const Spin: SpinType = (props) => {
     delay = 0,
     className,
     rootClassName,
-    size,
-    tip,
+    size = 'medium',
     description,
-    wrapperClassName,
     style,
     children,
     fullscreen = false,
@@ -145,14 +124,13 @@ const Spin: SpinType = (props) => {
   const mergedSize = useSize((ctx) => size ?? ctx);
 
   // ======================= Description ======================
-  const mergedDescription = description ?? tip;
+  const mergedDescription = description;
 
   // =============== Merged Props for Semantic ================
   const mergedProps: SpinProps = {
     ...props,
     size: mergedSize,
     spinning,
-    tip: mergedDescription,
     description: mergedDescription,
     fullscreen,
     children,
@@ -167,26 +145,6 @@ const Spin: SpinType = (props) => {
       props: mergedProps,
     },
   );
-
-  // ======================== Warning =========================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Spin');
-
-    warning.deprecated(size !== 'default', 'size="default"', 'size="medium"');
-    warning.deprecated(!tip, 'tip', 'description');
-    warning.deprecated(!wrapperClassName, 'wrapperClassName', 'classNames.root');
-
-    warning.deprecated(
-      !(mergedClassNames?.tip || mergedStyles?.tip),
-      'classNames.tip and styles.tip',
-      'classNames.description and styles.description',
-    );
-    warning.deprecated(
-      !(mergedClassNames?.mask || mergedStyles?.mask),
-      'classNames.mask and styles.mask',
-      'classNames.root and styles.root',
-    );
-  }
 
   // ======================= Indicator ========================
   const mergedIndicator = indicator ?? contextIndicator ?? defaultIndicator;
@@ -206,15 +164,8 @@ const Spin: SpinType = (props) => {
       />
       {mergedDescription && (
         <div
-          className={clsx(
-            `${prefixCls}-description`,
-            mergedClassNames.tip,
-            mergedClassNames.description,
-          )}
-          style={{
-            ...mergedStyles.tip,
-            ...mergedStyles.description,
-          }}
+          className={clsx(`${prefixCls}-description`, mergedClassNames.description)}
+          style={mergedStyles.description}
         >
           {mergedDescription}
         </div>
@@ -235,8 +186,7 @@ const Spin: SpinType = (props) => {
         },
         rootClassName,
         mergedClassNames.root,
-        fullscreen && mergedClassNames.mask,
-        isNested ? wrapperClassName : [`${prefixCls}-section`, mergedClassNames.section],
+        !isNested && [`${prefixCls}-section`, mergedClassNames.section],
         contextClassName,
         className,
         hashId,
@@ -245,7 +195,6 @@ const Spin: SpinType = (props) => {
       style={{
         ...mergedStyles.root,
         ...(!isNested ? mergedStyles.section : {}),
-        ...(fullscreen ? mergedStyles.mask : {}),
         ...contextStyle,
         ...style,
       }}

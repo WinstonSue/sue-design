@@ -7,7 +7,6 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { isFunction } from '../_util/is';
 import type { GetProp } from '../_util/type';
 import { devUseWarning } from '../_util/warning';
 import Wave from '../_util/wave';
@@ -67,8 +66,6 @@ interface StepItem {
   classNames?: GetProp<RcStepsProps, 'items'>[number]['classNames'];
   styles?: GetProp<RcStepsProps, 'items'>[number]['styles'];
 
-  /** @deprecated Please use `content` instead */
-  description?: React.ReactNode;
   content?: React.ReactNode;
   icon?: React.ReactNode;
   onClick?: React.MouseEventHandler<HTMLElement>;
@@ -84,8 +81,6 @@ export type ProgressDotRender = (
     index: number;
     status: NonNullable<RcStepsProps['status']>;
     title: React.ReactNode;
-    /** @deprecated Please use `content` instead. */
-    description: React.ReactNode;
     content: React.ReactNode;
   },
 ) => React.ReactNode;
@@ -97,20 +92,11 @@ export interface BaseStepsProps {
   classNames?: StepsSemanticAllType['classNamesAndFn'];
   styles?: StepsSemanticAllType['stylesAndFn'];
   variant?: 'filled' | 'outlined';
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: Exclude<SizeType, 'large'> | 'default';
+  size?: Exclude<SizeType, 'large'>;
   // Layout
   type?: 'default' | 'navigation' | 'inline' | 'panel' | 'dot';
-  /** @deprecated Please use `orientation` instead. */
-  direction?: 'horizontal' | 'vertical';
   orientation?: 'horizontal' | 'vertical';
-  /** @deprecated Please use `titlePlacement` instead. */
-  labelPlacement?: 'horizontal' | 'vertical';
   titlePlacement?: 'horizontal' | 'vertical';
-  /** @deprecated Please use `type` and `iconRender` instead. */
-  progressDot?: boolean | ProgressDotRender;
   responsive?: boolean;
   ellipsis?: boolean;
   /**
@@ -159,11 +145,8 @@ const Steps = (props: StepsProps) => {
     styles,
 
     // Layout
-    direction,
     orientation,
     responsive = true,
-    progressDot,
-    labelPlacement,
     titlePlacement,
     ellipsis,
     maxCount,
@@ -212,13 +195,6 @@ const Steps = (props: StepsProps) => {
 
   const [varName] = genCssVar(rootPrefixCls, 'cmp-steps');
 
-  // ============================= Size =============================
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Steps');
-    warning.deprecated(size !== 'default', 'size="default"', 'size="medium"');
-  }
-
   const mergedSize = useSize(size);
 
   // ============================= Item =============================
@@ -228,35 +204,18 @@ const Steps = (props: StepsProps) => {
   const { xs } = useBreakpoint(responsive);
 
   // Type
-  const mergedType = React.useMemo(() => {
-    if (type && type !== 'default') {
-      return type;
-    }
-
-    if (progressDot) {
-      return 'dot';
-    }
-
-    return type;
-  }, [progressDot, type]);
+  const mergedType = type;
 
   const isInline = mergedType === 'inline';
   const isDot = mergedType === 'dot' || mergedType === 'inline';
 
-  // Progress Dot Render function
-  const legacyProgressDotRender = React.useMemo(() => {
-    return mergedType === 'dot' && isFunction(progressDot) ? progressDot : undefined;
-  }, [mergedType, progressDot]);
-
   const mergedOrientation = React.useMemo<StepsProps['orientation']>(() => {
-    const nextOrientation = orientation || direction;
-
     if (mergedType === 'panel') {
       return 'horizontal';
     }
 
-    return (responsive && xs) || nextOrientation === 'vertical' ? 'vertical' : 'horizontal';
-  }, [orientation, direction, mergedType, responsive, xs]);
+    return (responsive && xs) || orientation === 'vertical' ? 'vertical' : 'horizontal';
+  }, [orientation, mergedType, responsive, xs]);
 
   const mergedTitlePlacement = React.useMemo<StepsProps['titlePlacement']>(() => {
     if (isDot || mergedOrientation === 'vertical') {
@@ -266,8 +225,8 @@ const Steps = (props: StepsProps) => {
       return 'horizontal';
     }
 
-    return titlePlacement || labelPlacement || 'horizontal';
-  }, [isDot, labelPlacement, mergedOrientation, titlePlacement, type]);
+    return titlePlacement || 'horizontal';
+  }, [isDot, mergedOrientation, titlePlacement, type]);
 
   // ========================== Percentage ==========================
   const mergedPercent = isInline ? undefined : percent;
@@ -362,11 +321,6 @@ const Steps = (props: StepsProps) => {
         item,
         components: { Icon: StepIcon },
       });
-    } else if (isFunction(legacyProgressDotRender)) {
-      iconNode = legacyProgressDotRender(iconNode, {
-        index: mappedIndex,
-        ...(item as Required<typeof item>),
-      });
     }
 
     return iconNode;
@@ -436,14 +390,6 @@ const Steps = (props: StepsProps) => {
   if (process.env.NODE_ENV !== 'production') {
     const warning = devUseWarning('Steps');
 
-    warning.deprecated(!labelPlacement, 'labelPlacement', 'titlePlacement');
-    warning.deprecated(!progressDot, 'progressDot', 'type="dot"');
-    warning.deprecated(!direction, 'direction', 'orientation');
-    warning.deprecated(
-      mergedItems.every((item) => !item.description),
-      'items.description',
-      'items.content',
-    );
     warning(
       maxCount === undefined || maxCount >= 3,
       'usage',

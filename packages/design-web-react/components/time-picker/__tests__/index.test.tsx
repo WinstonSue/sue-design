@@ -3,7 +3,6 @@ import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 
 import TimePicker from '..';
-import { resetWarned } from '../../_util/warning';
 import focusTest from '../../../tests/shared/focusTest';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
@@ -26,18 +25,14 @@ describe('TimePicker', () => {
   mountTest(TimePicker);
   rtlTest(TimePicker);
 
-  it('warning for addon', () => {
-    resetWarned();
-    const addon = () => (
+  it('renderExtraFooter works like addon', () => {
+    const renderExtraFooter = () => (
       <button className="my-btn" type="button">
         OK
       </button>
     );
-    const { container } = render(<TimePicker addon={addon} open />);
+    const { container } = render(<TimePicker renderExtraFooter={renderExtraFooter} open />);
     expect(container.querySelectorAll('.my-btn').length).toBeTruthy();
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: TimePicker] `addon` is deprecated. Please use `renderExtraFooter` instead.',
-    );
   });
 
   it('not render clean icon when allowClear is false', () => {
@@ -87,36 +82,36 @@ describe('TimePicker', () => {
     expect(Array.from(container.children)).toMatchSnapshot();
   });
 
-  it('should pass popupClassName prop to Picker as dropdownClassName prop', () => {
+  it('should pass popup classNames to Picker', () => {
     const popupClassName = 'myCustomClassName';
     const { container } = render(
       <TimePicker
         open
         defaultOpenValue={dayjs('00:00:00', 'HH:mm:ss')}
-        popupClassName={popupClassName}
+        classNames={{ popup: { root: popupClassName } }}
       />,
     );
     expect(container.querySelector(`.${popupClassName}`)).toBeTruthy();
   });
 
-  it('should pass popupClassName prop to RangePicker as dropdownClassName prop', () => {
+  it('should pass popup classNames to RangePicker', () => {
     const popupClassName = 'myCustomClassName';
     const { container } = render(
       <TimePicker.RangePicker
         open
         defaultOpenValue={dayjs('00:00:00', 'HH:mm:ss')}
-        popupClassName={popupClassName}
+        classNames={{ popup: { root: popupClassName } }}
       />,
     );
     expect(container.querySelector(`.${popupClassName}`)).toBeTruthy();
   });
 
-  it('should support bordered', () => {
+  it('should support variant borderless', () => {
     const { container } = render(
       <TimePicker
         className="custom-class"
         defaultValue={dayjs('2000-01-01 00:00:00')}
-        bordered={false}
+        variant="borderless"
       />,
     );
     expect(container.firstChild).toMatchSnapshot();

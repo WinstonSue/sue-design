@@ -8,7 +8,6 @@ import type { FilterState } from '.';
 import { useSyncState } from '../../../_util/hooks';
 import { isFunction, isNumber } from '../../../_util/is';
 import type { AnyObject } from '../../../_util/type';
-import { devUseWarning } from '../../../_util/warning';
 import Button from '../../../button/Button';
 import type { CheckboxChangeEvent } from '../../../checkbox';
 import Checkbox from '../../../checkbox';
@@ -177,9 +176,6 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
     filterResetToDefaultFilteredValue,
     defaultFilteredValue,
     filterDropdownProps = {},
-    // Deprecated
-    filterDropdownOpen,
-    onFilterDropdownOpenChange,
   } = column;
   const [visible, setVisible] = React.useState(false);
   const inMeasureRow = React.useContext(TableMeasureRowContext);
@@ -191,33 +187,9 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
   const triggerVisible = (newVisible: boolean) => {
     setVisible(newVisible);
     filterDropdownProps.onOpenChange?.(newVisible);
-    // deprecated
-    onFilterDropdownOpenChange?.(newVisible);
   };
 
-  // =================Warning===================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Table');
-
-    const deprecatedList: [keyof typeof column, string][] = [
-      ['filterDropdownOpen', 'filterDropdownProps.open'],
-      ['onFilterDropdownOpenChange', 'filterDropdownProps.onOpenChange'],
-    ];
-
-    deprecatedList.forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in column), deprecatedName, newName);
-    });
-    warning.deprecated(
-      !('filterCheckall' in locale),
-      'filterCheckall' as 'deprecated',
-      'locale.filterCheckAll',
-    );
-  }
-
-  const mergedVisible =
-    filterDropdownProps.open ??
-    filterDropdownOpen ?? // deprecated
-    visible; // inner state
+  const mergedVisible = filterDropdownProps.open ?? visible;
 
   // ===================== Select Keys =====================
   const propFilteredKeys = filterState?.filteredKeys;
@@ -431,7 +403,7 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
                   className={`${tablePrefixCls}-filter-dropdown-checkall`}
                   onChange={onCheckAll}
                 >
-                  {locale?.filterCheckall ?? locale?.filterCheckAll}
+                  {locale?.filterCheckAll}
                 </Checkbox>
               ) : null}
               <Tree<FilterTreeDataNode>

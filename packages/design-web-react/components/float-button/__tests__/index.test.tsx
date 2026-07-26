@@ -67,12 +67,9 @@ describe('FloatButton', () => {
   });
   it('should console Error', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<FloatButton description="test" shape="circle" />);
+    render(<FloatButton content="test" shape="circle" />);
     expect(errSpy).toHaveBeenCalledWith(
       'Warning: [antd: FloatButton] supported only when `shape` is `square`. Due to narrow space for text, short sentence is recommended.',
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: FloatButton] `description` is deprecated. Please use `content` instead.',
     );
     errSpy.mockRestore();
   });

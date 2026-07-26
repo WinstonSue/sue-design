@@ -615,14 +615,6 @@ export interface AliasToken extends MapToken {
    */
   screenXXXLMin: number;
 
-  /**
-   * @deprecated
-   * Used for DefaultButton, Switch which has default outline
-   * @desc 默认样式的 Outline 颜色
-   * @descEN Default style outline color.
-   */
-  controlTmpOutline: string;
-
   // FIXME: component box-shadow, should be removed
   /** @internal */
   boxShadowPopoverArrow: string;

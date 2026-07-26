@@ -9,10 +9,7 @@ import Element from './Element';
 import useStyle from './style';
 
 export interface SkeletonInputProps extends Omit<SkeletonElementProps, 'size' | 'shape'> {
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: SizeType | 'default';
+  size?: SizeType;
   block?: boolean;
 }
 

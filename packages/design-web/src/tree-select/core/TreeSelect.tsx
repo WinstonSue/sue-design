@@ -2,7 +2,7 @@ import type { BaseSelectPropsWithoutPrivate, BaseSelectRef, BaseSelectSemanticNa
 import type { ExpandAction, IconType } from '../../tree/core'
 import type { VueNode } from '../../_util/core'
 import type { CSSProperties, VNode } from 'vue'
-import type { DataNode, DefaultValueType, FieldNames, Key, LabeledValueType, SafeKey, SelectSource, SimpleModeConfig } from './interface'
+import type { DataNode, ChangeEventExtra, DefaultValueType, FieldNames, Key, LabeledValueType, SafeKey, SelectSource, SimpleModeConfig } from './interface'
 import type { CheckedStrategy } from './utils/strategyUtil'
 import { BaseSelect } from '../../select/core'
 import { conductCheck } from '../../tree/core'
@@ -19,7 +19,7 @@ import useTreeData from './hooks/useTreeData'
 import { useLegacyProvider } from './LegacyContext'
 import OptionList from './OptionList'
 import { useTreeSelectProvider } from './TreeSelectContext'
-import { convertChildrenToData, fillAdditionalInfo, fillLegacyProps } from './utils/legacyUtil'
+import { convertChildrenToData, fillLegacyProps } from './utils/legacyUtil'
 import { formatStrategyValues, SHOW_ALL, SHOW_CHILD } from './utils/strategyUtil'
 import { fillFieldNames, isNil, toArray } from './utils/valueUtil'
 import warningProps from './utils/warningPropsUtil'
@@ -53,18 +53,6 @@ export interface TreeSelectProps<ValueType = any, OptionType extends DataNode = 
 
   // >>> Search
   showSearch?: boolean | SearchConfig
-  /** @deprecated Use `showSearch.searchValue` instead */
-  searchValue?: string
-  /** @deprecated Use `showSearch.searchValue` instead */
-  inputValue?: string
-  /** @deprecated Use `showSearch.onSearch` instead */
-  onSearch?: (value: string) => void
-  /** @deprecated Use `showSearch.autoClearSearchValue` instead */
-  autoClearSearchValue?: boolean
-  /** @deprecated Use `showSearch.filterTreeNode` instead */
-  filterTreeNode?: boolean | ((inputValue: string, treeNode: DataNode) => boolean)
-  /** @deprecated Use `showSearch.treeNodeFilterProp` instead */
-  treeNodeFilterProp?: string
 
   // >>> Select
   onSelect?: (value: ValueType, option: OptionType) => void
@@ -140,12 +128,6 @@ const omitKeyList: string[] = [
 
   // Search
   'showSearch',
-  'searchValue',
-  'inputValue',
-  'onSearch',
-  'autoClearSearchValue',
-  'filterTreeNode',
-  'treeNodeFilterProp',
 
   // Select
   'onSelect',
@@ -220,18 +202,8 @@ const TreeSelect = defineComponent<TreeSelectProps>({
     const mergedLabelInValue = computed(() => !!props.treeCheckStrictly || !!props.labelInValue)
     const mergedMultiple = computed(() => !!mergedCheckable.value || !!props.multiple)
 
-    const searchProps = computed(() => ({
-      searchValue: props.searchValue,
-      inputValue: props.inputValue,
-      onSearch: props.onSearch,
-      autoClearSearchValue: props.autoClearSearchValue,
-      filterTreeNode: props.filterTreeNode,
-      treeNodeFilterProp: props.treeNodeFilterProp,
-    }))
-
     const [mergedShowSearch, searchConfig] = useSearchConfig(
       computed(() => props.showSearch),
-      searchProps,
     )
 
     const mergedTreeNodeFilterProp = computed(() => searchConfig.value.treeNodeFilterProp || 'value')
@@ -520,9 +492,8 @@ const TreeSelect = defineComponent<TreeSelectProps>({
             })
           }
 
-          const { triggerValue, selected } = extra || {
+          const { triggerValue } = extra || {
             triggerValue: undefined,
-            selected: undefined,
           }
 
           let returnRawValues: any[] = eventValues
@@ -534,30 +505,8 @@ const TreeSelect = defineComponent<TreeSelectProps>({
           }
 
           const returnLabeledValues = convert2LabelValues(returnRawValues as any)
-          const additionalInfo: any = {
-            preValue: rawLabeledValues.value,
-            triggerValue,
-          }
-
-          let showPosition = true
-          if (props.treeCheckStrictly || (source === 'selection' && !selected)) {
-            showPosition = false
-          }
-
-          fillAdditionalInfo(
-            additionalInfo,
-            triggerValue as any,
-            newRawValues,
-            mergedTreeData.value,
-            showPosition,
-            mergedFieldNames.value as any,
-          )
-
-          if (mergedCheckable.value) {
-            additionalInfo.checked = selected
-          }
-          else {
-            additionalInfo.selected = selected
+          const additionalInfo: ChangeEventExtra = {
+            triggerValue: triggerValue as Key,
           }
 
           const returnValues = mergedLabelInValue.value

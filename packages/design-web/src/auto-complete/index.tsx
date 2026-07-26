@@ -343,7 +343,7 @@ const InternalAutoComplete = defineComponent<
           popupRender={props.popupRender}
           popupMatchSelectWidth={props.popupMatchSelectWidth}
           mode={(Select as any).SECRET_COMBOBOX_MODE_DO_NOT_USE as SelectProps['mode']}
-          suffixIcon={null}
+          suffix={null}
           {...{
             'onUpdate:value': (value: any) => emit('update:value', value),
           }}

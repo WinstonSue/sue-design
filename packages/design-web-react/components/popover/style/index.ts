@@ -17,18 +17,6 @@ import { genCssVar } from '../../theme/util/genStyleUtils';
 
 export interface ComponentToken extends ArrowToken, ArrowOffsetToken {
   /**
-   * @deprecated Please use `titleMinWidth` instead
-   * @desc 气泡卡片宽度
-   * @descEN Width of Popover
-   */
-  width?: number | string;
-  /**
-   * @deprecated Please use `titleMinWidth` instead
-   * @desc 气泡卡片最小宽度
-   * @descEN Min width of Popover
-   */
-  minWidth?: number | string;
-  /**
    * @desc 气泡卡片标题最小宽度
    * @descEN Min width of Popover title
    */
@@ -251,9 +239,5 @@ export default genStyleHooks(
   prepareComponentToken,
   {
     resetStyle: false,
-    deprecatedTokens: [
-      ['width', 'titleMinWidth'],
-      ['minWidth', 'titleMinWidth'],
-    ],
   },
 );

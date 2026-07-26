@@ -125,32 +125,13 @@ export interface TreeSelectProps<ValueType = any, OptionType extends DataNode = 
   size?: SizeType;
   disabled?: boolean;
   placement?: SelectCommonPlacement;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  popupClassName?: string;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  dropdownClassName?: string;
-  /** @deprecated Please use `popupRender` instead */
-  dropdownRender?: (menu: React.ReactElement) => React.ReactElement;
   popupRender?: (menu: React.ReactElement) => React.ReactElement;
-  /** @deprecated Please use `styles.popup.root` instead */
-  dropdownStyle?: React.CSSProperties;
-  /** @deprecated Please use `onOpenChange` instead */
-  onDropdownVisibleChange?: (visible: boolean) => void;
   onOpenChange?: (open: boolean) => void;
-  /** @deprecated Use `variant` instead. */
-  bordered?: boolean;
   treeLine?: TreeProps['showLine'];
   status?: InputStatus;
   switcherIcon?: SwitcherIcon | RcTreeSelectProps<ValueType, OptionType>['switcherIcon'];
   rootClassName?: string;
-  /** @deprecated Please use `popupMatchSelectWidth` instead */
-  dropdownMatchSelectWidth?: boolean | number;
   popupMatchSelectWidth?: boolean | number;
-  /**
-   * @deprecated `showArrow` is deprecated which will be removed in next major version. It will be a
-   *   default behavior, you can hide it by setting `suffixIcon` to null.
-   */
-  showArrow?: boolean;
   /**
    * @since 5.13.0
    * @default "outlined"
@@ -168,7 +149,6 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
     prefixCls: customizePrefixCls,
     size: customizeSize,
     disabled: customDisabled,
-    bordered = true,
     style,
     className,
     rootClassName,
@@ -181,22 +161,16 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
     switcherIcon: customSwitcherIcon,
     treeLine,
     getPopupContainer,
-    popupClassName,
-    dropdownClassName,
     treeIcon = false,
     transitionName,
     choiceTransitionName = '',
     status: customStatus,
     treeExpandAction,
     builtinPlacements,
-    dropdownMatchSelectWidth,
     popupMatchSelectWidth,
     allowClear,
     variant: customVariant,
-    dropdownStyle: _dropdownStyle,
-    dropdownRender,
     popupRender,
-    onDropdownVisibleChange,
     onOpenChange,
     tagRender,
     maxCount,
@@ -228,30 +202,10 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
   if (process.env.NODE_ENV !== 'production') {
     const warning = devUseWarning('TreeSelect');
 
-    const deprecatedProps = {
-      dropdownMatchSelectWidth: 'popupMatchSelectWidth',
-      dropdownStyle: 'styles.popup.root',
-      dropdownClassName: 'classNames.popup.root',
-      popupClassName: 'classNames.popup.root',
-      dropdownRender: 'popupRender',
-      onDropdownVisibleChange: 'onOpenChange',
-      bordered: 'variant',
-    };
-
-    Object.entries(deprecatedProps).forEach(([oldProp, newProp]) => {
-      warning.deprecated(!(oldProp in props), oldProp, newProp);
-    });
-
     warning(
       multiple !== false || !treeCheckable,
       'usage',
       '`multiple` will always be `true` when `treeCheckable` is true',
-    );
-
-    warning(
-      !('showArrow' in props),
-      'deprecated',
-      '`showArrow` is deprecated which will be removed in next major version. It will be a default behavior, you can hide it by setting `suffixIcon` to null.',
     );
   }
 
@@ -266,7 +220,7 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
   const [hashId, cssVarCls] = useSelectStyle(prefixCls, rootCls);
   useStyle(treeSelectPrefixCls, treePrefixCls, treeSelectRootCls);
 
-  const [variant, enableVariantCls] = useVariant('treeSelect', customVariant, bordered);
+  const [variant, enableVariantCls] = useVariant('treeSelect', customVariant);
 
   // ===================== Size =====================
   const mergedSize = useSize((ctx) => customizeSize ?? compactSize ?? ctx);
@@ -308,7 +262,6 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
   );
 
   const mergedPopupClassName = clsx(
-    popupClassName || dropdownClassName,
     `${treeSelectPrefixCls}-dropdown`,
     {
       [`${treeSelectPrefixCls}-dropdown-rtl`]: direction === 'rtl',
@@ -322,9 +275,7 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
     hashId,
   );
 
-  const mergedPopupRender = usePopupRender(popupRender || dropdownRender);
-
-  const mergedOnOpenChange = onOpenChange || onDropdownVisibleChange;
+  const mergedPopupRender = usePopupRender(popupRender);
 
   const isMultiple = !!(treeCheckable || multiple);
 
@@ -339,10 +290,9 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
     return maxCount;
   }, [maxCount, showCheckedStrategy, treeCheckStrictly]);
 
-  const showSuffixIcon = useShowArrow(props.suffixIcon, props.showArrow);
+  const showSuffixIcon = useShowArrow(props.suffixIcon);
 
-  const mergedPopupMatchSelectWidth =
-    popupMatchSelectWidth ?? dropdownMatchSelectWidth ?? contextPopupMatchSelectWidth;
+  const mergedPopupMatchSelectWidth = popupMatchSelectWidth ?? contextPopupMatchSelectWidth;
 
   // ===================== Icons =====================
   const { suffixIcon, removeIcon, clearIcon } = useIcons({
@@ -442,7 +392,7 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
       popupClassName={mergedPopupClassName}
       popupStyle={{ ...mergedStyles.root, ...mergedStyles.popup?.root, zIndex }}
       popupRender={mergedPopupRender}
-      onPopupVisibleChange={mergedOnOpenChange}
+      onPopupVisibleChange={onOpenChange}
       choiceTransitionName={getTransitionName(rootPrefixCls, '', choiceTransitionName)}
       transitionName={getTransitionName(rootPrefixCls, 'slide-up', transitionName)}
       treeExpandAction={treeExpandAction}

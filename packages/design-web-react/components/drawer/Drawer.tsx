@@ -46,6 +46,8 @@ export interface DrawerProps
       | 'resizable'
       | 'classNames'
       | 'styles'
+      | 'width'
+      | 'height'
       | OmitFocusType
     >,
     Omit<DrawerPanelProps, 'prefixCls' | 'ariaId'> {
@@ -53,14 +55,10 @@ export interface DrawerProps
   resizable?: boolean | DrawerResizableConfig;
   open?: boolean;
   afterOpenChange?: (open: boolean) => void;
-  /** @deprecated Please use `destroyOnHidden` instead */
-  destroyOnClose?: boolean;
   /**
    * @since 5.25.0
    */
   destroyOnHidden?: boolean;
-  /** @deprecated Please use `mask.closable` instead */
-  maskClosable?: boolean;
   mask?: MaskType;
   focusable?: FocusableConfig;
 }
@@ -83,8 +81,6 @@ const Drawer: React.FC<DrawerProps> & {
     rootClassName,
     size,
     defaultSize = DEFAULT_SIZE,
-    height,
-    width,
     mask: drawerMask,
     push = DEFAULT_PUSH_STATE,
     open,
@@ -101,12 +97,6 @@ const Drawer: React.FC<DrawerProps> & {
     // Focus
     focusable,
 
-    // Deprecated
-    maskClosable,
-    maskStyle,
-    drawerStyle,
-    contentWrapperStyle,
-    destroyOnClose,
     destroyOnHidden,
     ...rest
   } = props;
@@ -157,12 +147,9 @@ const Drawer: React.FC<DrawerProps> & {
       }
       return size;
     }
-    if (!placement || placement === 'left' || placement === 'right') {
-      return width;
-    }
 
-    return height;
-  }, [size, placement, width, height]);
+    return undefined;
+  }, [size]);
 
   // =========================== Motion ===========================
   const maskMotion: CSSMotionProps = {
@@ -188,7 +175,6 @@ const Drawer: React.FC<DrawerProps> & {
     drawerMask,
     contextMask,
     prefixCls,
-    maskClosable,
   );
 
   // ========================== Focusable =========================
@@ -232,19 +218,6 @@ const Drawer: React.FC<DrawerProps> & {
   // ========================== Warning ===========================
   if (process.env.NODE_ENV !== 'production') {
     const warning = devUseWarning('Drawer');
-    [
-      ['headerStyle', 'styles.header'],
-      ['bodyStyle', 'styles.body'],
-      ['footerStyle', 'styles.footer'],
-      ['contentWrapperStyle', 'styles.wrapper'],
-      ['maskStyle', 'styles.mask'],
-      ['drawerStyle', 'styles.section'],
-      ['destroyInactivePanel', 'destroyOnHidden'],
-      ['width', 'size'],
-      ['height', 'size'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
 
     if (getContainer !== undefined && props.style?.position === 'absolute') {
       warning(
@@ -253,12 +226,6 @@ const Drawer: React.FC<DrawerProps> & {
         '`style` is replaced by `rootStyle` in v5. Please check that `position: absolute` is necessary.',
       );
     }
-
-    warning.deprecated(
-      !(mergedClassNames?.content || mergedStyles?.content),
-      'classNames.content and styles.content',
-      'classNames.section and styles.section',
-    );
   }
 
   return (
@@ -277,9 +244,9 @@ const Drawer: React.FC<DrawerProps> & {
             dragger: mergedClassNames.dragger,
           }}
           styles={{
-            mask: { ...mergedStyles.mask, ...maskStyle },
-            section: { ...mergedStyles.section, ...drawerStyle },
-            wrapper: { ...mergedStyles.wrapper, ...contentWrapperStyle },
+            mask: mergedStyles.mask,
+            section: mergedStyles.section,
+            wrapper: mergedStyles.wrapper,
             dragger: mergedStyles.dragger,
           }}
           open={open}
@@ -298,7 +265,7 @@ const Drawer: React.FC<DrawerProps> & {
           zIndex={zIndex}
           {...(resizable ? { resizable } : {})}
           aria-labelledby={ariaLabelledby ?? ariaId}
-          destroyOnHidden={destroyOnHidden ?? destroyOnClose}
+          destroyOnHidden={destroyOnHidden}
           // Focusable
           focusTriggerAfterClose={mergedFocusable.focusTriggerAfterClose}
           focusTrap={mergedFocusable.trap}

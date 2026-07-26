@@ -3,6 +3,7 @@ import type { OnStartMove } from '../interface'
 import { defineComponent, ref, shallowRef } from 'vue'
 import { getIndex } from '../util'
 import Handle from './Handle'
+import { useInjectSlider } from '../context'
 
 export interface RenderProps {
   index: number | null
@@ -22,7 +23,6 @@ export default defineComponent({
   props: {
     prefixCls: { type: String, required: true },
     values: { type: Array, required: true },
-    handleStyle: { type: [Object, Array] as PropType<CSSProperties | CSSProperties[]> },
     onStartMove: { type: Function as PropType<OnStartMove>, required: true },
     onOffsetChange: { type: Function as PropType<(value: number | 'min' | 'max', valueIndex: number) => void>, required: true },
     onFocus: { type: Function as PropType<(e: FocusEvent) => void> },
@@ -41,6 +41,7 @@ export default defineComponent({
   }>,
   setup(props, { emit, expose }) {
     const handleRefs = shallowRef<Record<number, any>>({})
+    const sliderContext = useInjectSlider()
 
     // =========================== Active ===========================
     const activeVisible = ref(false)
@@ -90,11 +91,10 @@ export default defineComponent({
         draggingDelete,
         onFocus,
         onBlur,
-        handleStyle,
         ...restProps
       } = props
 
-      // =========================== Render ===========================
+      const handleStyles = sliderContext.value.styles?.handle
       // Handle Props
       const handleProps = {
         prefixCls,
@@ -115,7 +115,7 @@ export default defineComponent({
                 ref={(node: any) => setHandleRef(index, node)}
                 dragging={dragging}
                 draggingDelete={dragging && draggingDelete}
-                style={getIndex(handleStyle, index)}
+                style={getIndex(handleStyles, index)}
                 key={index}
                 value={value as number}
                 valueIndex={index}

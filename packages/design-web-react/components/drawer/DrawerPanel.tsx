@@ -24,10 +24,6 @@ export type DrawerSemanticType = {
     wrapper?: string;
     dragger?: string;
     close?: string;
-    /**
-     * @deprecated please use `classNames.section` instead.
-     */
-    content?: string;
   };
   styles?: {
     root?: React.CSSProperties;
@@ -41,10 +37,6 @@ export type DrawerSemanticType = {
     wrapper?: React.CSSProperties;
     dragger?: React.CSSProperties;
     close?: React.CSSProperties;
-    /**
-     * @deprecated please use `styles.section` instead.
-     */
-    content?: React.CSSProperties;
   };
 };
 
@@ -72,19 +64,6 @@ export interface DrawerPanelProps {
   classNames?: DrawerSemanticAllType['classNamesAndFn'];
   styles?: DrawerSemanticAllType['stylesAndFn'];
   loading?: boolean;
-
-  /** @deprecated Please use `styles.header` instead */
-  headerStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.body` instead */
-  bodyStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.footer` instead */
-  footerStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.wrapper` instead */
-  contentWrapperStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.mask` instead */
-  maskStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.content` instead */
-  drawerStyle?: React.CSSProperties;
 }
 
 const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
@@ -97,9 +76,6 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
     closable,
     loading,
     onClose,
-    headerStyle,
-    bodyStyle,
-    footerStyle,
     children,
     classNames: drawerClassNames,
     styles: drawerStyles,
@@ -170,7 +146,7 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
     }
     return (
       <div
-        style={{ ...mergedStyles.header, ...headerStyle }}
+        style={mergedStyles.header}
         className={clsx(`${prefixCls}-header`, mergedClassNames.header, {
           [`${prefixCls}-header-close-only`]: mergedClosable && !title && !extra,
         })}
@@ -207,7 +183,7 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
     return (
       <div
         className={clsx(`${prefixCls}-footer`, mergedClassNames.footer)}
-        style={{ ...mergedStyles.footer, ...footerStyle }}
+        style={mergedStyles.footer}
       >
         {footer}
       </div>
@@ -219,7 +195,7 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
       {renderHeader()}
       <div
         className={clsx(`${prefixCls}-body`, mergedClassNames.body)}
-        style={{ ...mergedStyles.body, ...bodyStyle }}
+        style={mergedStyles.body}
       >
         {loading ? (
           <Skeleton

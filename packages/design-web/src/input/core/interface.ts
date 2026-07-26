@@ -15,12 +15,6 @@ export interface CommonInputProps {
   suffix?: VueNode
   addonBefore?: VueNode
   addonAfter?: VueNode
-  /** @deprecated Use `classNames` instead */
-  classes?: {
-    affixWrapper?: string
-    group?: string
-    wrapper?: string
-  }
   classNames?: {
     affixWrapper?: string
     prefix?: string

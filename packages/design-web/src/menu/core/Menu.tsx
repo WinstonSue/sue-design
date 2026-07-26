@@ -31,8 +31,6 @@ import useMemoCallback from './hooks/useMemoCallback.ts'
 import MenuItem from './MenuItem'
 import SubMenu from './SubMenu'
 import { parseItems } from './utils/nodeUtil'
-import { warnItemProp } from './utils/warnUtil'
-
 /**
  * Menu modify after refactor:
  * ## Add
@@ -386,7 +384,7 @@ const Menu = defineComponent<MenuProps>(
      * Click for item. SubMenu do not have selection status
      */
     const onInternalClick = (info: MenuInfo) => {
-      props.onClick?.(warnItemProp(info))
+      props.onClick?.(info)
       triggerSelection(info)
     }
 

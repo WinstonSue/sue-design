@@ -24,9 +24,10 @@ const CacheOuter = memo(() => (
     <button type="button" onClick={handleClick} id="parent_btn">
       Click
     </button>
-    <Anchor affix={false}>
-      <CacheInner />
-    </Anchor>
+    <Anchor
+      affix={false}
+      items={[{ key: 'cache', href: '#cache', title: <CacheInner /> }]}
+    />
   </>
 ));
 

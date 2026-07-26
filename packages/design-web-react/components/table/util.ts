@@ -7,7 +7,6 @@ import type {
   ColumnType,
   Key,
   TablePaginationPlacement,
-  TablePaginationPosition,
 } from './interface';
 
 export const getColumnKey = <RecordType extends AnyObject = AnyObject>(
@@ -52,7 +51,7 @@ export const safeColumnTitle = <RecordType extends AnyObject = AnyObject>(
   return result;
 };
 
-export const normalizePlacement = (pos: TablePaginationPlacement | TablePaginationPosition) => {
+export const normalizePlacement = (pos: TablePaginationPlacement) => {
   const lowerPos = pos.toLowerCase();
   if (lowerPos.includes('center')) {
     return 'center';

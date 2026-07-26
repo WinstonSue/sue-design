@@ -180,14 +180,7 @@ export interface BaseSelectProps extends BaseSelectPrivateProps {
   // >>> Icons
   allowClear?: boolean | { clearIcon?: VueNode }
   prefix?: VueNode
-  /** @deprecated Please use `suffix` instead. */
-  suffixIcon?: RenderNode
   suffix?: RenderNode
-  /**
-   * Clear all icon
-   * @deprecated Please use `allowClear` instead
-   */
-  clearIcon?: VueNode
   /** Selector remove icon */
   removeIcon?: RenderNode
 
@@ -278,8 +271,7 @@ const omitKeys = [
   'allowClear',
   'prefix',
   'suffix',
-  'suffixIcon',
-  'clearIcon',
+  'removeIcon',
 
   // Dropdown
   'OptionList',
@@ -697,7 +689,6 @@ export const BaseSelect = defineComponent<
       computed(() => props.prefixCls),
       displayValues,
       computed(() => props.allowClear ?? false),
-      computed(() => props.clearIcon),
       computed(() => disabled.value ?? false),
       mergedSearchValue,
       mode,
@@ -740,7 +731,7 @@ export const BaseSelect = defineComponent<
 
       // ============================= Suffix =============================
       const mergedSuffixIconFn = () => {
-        const nextSuffix = props.suffix ?? props?.suffixIcon
+        const nextSuffix = props.suffix
         if (typeof nextSuffix === 'function') {
           return (nextSuffix as any)?.({
             searchValue: mergedSearchValue.value,

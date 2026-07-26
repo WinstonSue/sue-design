@@ -49,22 +49,19 @@ describe('Alert', () => {
     errSpy.mockRestore();
   });
 
-  it('onClose and closable.onClose', async () => {
+  it('onClose via closable.onClose', async () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    const onClose = jest.fn();
     const handleClosableClose = jest.fn();
     const { container } = render(
       <Alert
         title="Warning Text Warning Text Warning TextW arning Text Warning Text Warning TextWarning Text"
         type="warning"
         closable={{ onClose: handleClosableClose, closeIcon: true }}
-        onClose={onClose}
       />,
     );
 
     fireEvent.click(container.querySelector('.ant-alert-close-icon')!);
 
-    expect(onClose).toHaveBeenCalledTimes(0);
     expect(handleClosableClose).toHaveBeenCalledTimes(1);
     expect(errSpy).not.toHaveBeenCalled();
     errSpy.mockRestore();
@@ -73,7 +70,7 @@ describe('Alert', () => {
   it('custom action', () => {
     const { container } = render(
       <Alert
-        message="Success Tips"
+        title="Success Tips"
         type="success"
         showIcon
         action={
@@ -89,7 +86,7 @@ describe('Alert', () => {
 
   it('should sets data attributes on alert when pass attributes to props', () => {
     render(
-      <Alert data-test="test-id" data-id="12345" aria-describedby="some-label" message={null} />,
+      <Alert data-test="test-id" data-id="12345" aria-describedby="some-label" title={null} />,
     );
     const alert = screen.getByRole('alert');
     expect(alert).toHaveAttribute('data-test', 'test-id');
@@ -98,7 +95,7 @@ describe('Alert', () => {
   });
 
   it('sets role attribute on input', () => {
-    render(<Alert role="status" message={null} />);
+    render(<Alert role="status" title={null} />);
 
     expect(screen.getByRole('status')).toBeInTheDocument();
   });
@@ -124,7 +121,7 @@ describe('Alert', () => {
     render(
       <Tooltip title="xxx" mouseEnterDelay={0}>
         <Alert
-          message="Warning Text Warning Text Warning TextW arning Text Warning Text Warning TextWarning Text"
+          title="Warning Text Warning Text Warning TextW arning Text Warning Text Warning TextWarning Text"
           type="warning"
         />
       </Tooltip>,
@@ -143,7 +140,7 @@ describe('Alert', () => {
     render(
       <Popconfirm title="xxx">
         <Alert
-          message="Warning Text Warning Text Warning TextW arning Text Warning Text Warning TextWarning Text"
+          title="Warning Text Warning Text Warning TextW arning Text Warning Text Warning TextWarning Text"
           type="warning"
         />
       </Popconfirm>,
@@ -169,12 +166,12 @@ describe('Alert', () => {
     expect(!!container.querySelector('.ant-alert-title')).toBe(false);
   });
 
-  it('close button should be hidden when closeIcon setting to null or false', () => {
-    const { container, rerender } = render(<Alert closeIcon={null} />);
+  it('close button should be hidden when closable.closeIcon setting to null or false', () => {
+    const { container, rerender } = render(<Alert closable={{ closeIcon: null }} />);
     expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
-    rerender(<Alert closeIcon={false} />);
+    rerender(<Alert closable={{ closeIcon: false }} />);
     expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
-    rerender(<Alert closeIcon />);
+    rerender(<Alert closable={{ closeIcon: true }} />);
     expect(container.querySelector('.ant-alert-close-icon')).toBeTruthy();
     rerender(<Alert />);
     expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
@@ -183,9 +180,9 @@ describe('Alert', () => {
   it('close button should be support aria-* by closable', () => {
     const { container, rerender } = render(<Alert />);
     expect(container.querySelector('*[aria-label]')).toBeFalsy();
-    rerender(<Alert closable={{ 'aria-label': 'Close' }} closeIcon="CloseIcon" />);
+    rerender(<Alert closable={{ 'aria-label': 'Close', closeIcon: 'CloseIcon' }} />);
     expect(container.querySelector('[aria-label="Close"]')).toBeTruthy();
-    rerender(<Alert closable={{ 'aria-label': 'Close' }} closeText="CloseText" />);
+    rerender(<Alert closable={{ 'aria-label': 'Close', closeIcon: 'CloseText' }} />);
     expect(container.querySelector('[aria-label="Close"]')).toBeTruthy();
     rerender(<Alert closable={{ 'aria-label': 'Close', closeIcon: 'CloseIconProp' }} />);
     expect(container.querySelector('[aria-label="Close"]')).toBeTruthy();
@@ -195,29 +192,8 @@ describe('Alert', () => {
     expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
     rerender(<Alert closable={{ closeIcon: 'CloseBtn' }} />);
     expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn');
-    rerender(<Alert closable={{ closeIcon: 'CloseBtn' }} closeIcon="CloseBtn2" />);
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn');
-    rerender(<Alert closable={{ closeIcon: 'CloseBtn' }} closeText="CloseBtn3" />);
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn');
-    rerender(<Alert closeText="CloseBtn2" />);
+    rerender(<Alert closable={{ closeIcon: 'CloseBtn2' }} />);
     expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn2');
-    rerender(<Alert closeIcon="CloseBtn3" />);
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn3');
-  });
-
-  it('should warning when using closeText', () => {
-    resetWarned();
-    const warnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const { container } = render(<Alert closeText="close" />);
-
-    expect(warnSpy).toHaveBeenCalledWith(
-      `Warning: [antd: Alert] \`closeText\` is deprecated. Please use \`closable.closeIcon\` instead.`,
-    );
-
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('close');
-
-    warnSpy.mockRestore();
   });
 
   it('should support id and ref', () => {

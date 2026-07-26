@@ -2,25 +2,16 @@ import React from 'react';
 
 import Tabs from '..';
 import type { TabsRef } from '..';
-import { resetWarned } from '../../_util/warning';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
 import { fireEvent, render } from '../../../tests/utils';
 import ConfigProvider from '../../config-provider';
 
-const { TabPane } = Tabs;
+const defaultItems = [{ key: 'xx', label: 'xx' }];
 
 describe('Tabs', () => {
-  mountTest(() => (
-    <Tabs>
-      <TabPane tab="xx" key="xx" />
-    </Tabs>
-  ));
-  rtlTest(() => (
-    <Tabs>
-      <TabPane tab="xx" key="xx" />
-    </Tabs>
-  ));
+  mountTest(() => <Tabs items={defaultItems} />);
+  rtlTest(() => <Tabs items={defaultItems} />);
 
   describe('editable-card', () => {
     let handleEdit: jest.Mock;
@@ -29,14 +20,11 @@ describe('Tabs', () => {
     beforeEach(() => {
       handleEdit = jest.fn();
       const { container } = render(
-        <Tabs type="editable-card" onEdit={handleEdit}>
-          <TabPane tab="foo" key="1">
-            foo
-          </TabPane>
-          {undefined}
-          {null}
-          {false}
-        </Tabs>,
+        <Tabs
+          type="editable-card"
+          onEdit={handleEdit}
+          items={[{ key: '1', label: 'foo', children: 'foo' }]}
+        />,
       );
       wrapper = container;
     });
@@ -56,14 +44,14 @@ describe('Tabs', () => {
     });
   });
 
-  describe('tabPosition', () => {
+  describe('tabPlacement', () => {
     it('remove card', () => {
       const { container } = render(
-        <Tabs tabPosition="left" tabBarExtraContent="xxx">
-          <TabPane tab="foo" key="1">
-            foo
-          </TabPane>
-        </Tabs>,
+        <Tabs
+          tabPlacement="start"
+          tabBarExtraContent="xxx"
+          items={[{ key: '1', label: 'foo', children: 'foo' }]}
+        />,
       );
       expect(container.firstChild).toMatchSnapshot();
     });
@@ -72,11 +60,10 @@ describe('Tabs', () => {
   describe('renderTabBar', () => {
     it('custom-tab-bar', () => {
       const { container } = render(
-        <Tabs renderTabBar={() => <div>custom-tab-bar</div>}>
-          <TabPane tab="foo" key="1">
-            foo
-          </TabPane>
-        </Tabs>,
+        <Tabs
+          renderTabBar={() => <div>custom-tab-bar</div>}
+          items={[{ key: '1', label: 'foo', children: 'foo' }]}
+        />,
       );
       expect(container.firstChild).toMatchSnapshot();
     });
@@ -85,7 +72,7 @@ describe('Tabs', () => {
   it('warning for onNextClick', () => {
     const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     const onNextClick = { onNextClick() {} } as any;
-    render(<Tabs {...onNextClick} />);
+    render(<Tabs {...onNextClick} items={defaultItems} />);
     expect(errorSpy).toHaveBeenCalledWith(
       'Warning: [antd: Tabs] `onPrevClick` and `onNextClick` has been removed. Please use `onTabScroll` instead.',
     );
@@ -93,40 +80,13 @@ describe('Tabs', () => {
   });
 
   it('tabBarGutter should work', () => {
-    const { container: wrapper } = render(
-      <Tabs tabBarGutter={0}>
-        <TabPane />
-        <TabPane />
-        <TabPane />
-      </Tabs>,
-    );
+    const items = [{ key: '1' }, { key: '2' }, { key: '3' }];
+    const { container: wrapper } = render(<Tabs tabBarGutter={0} items={items} />);
     expect(wrapper.firstChild).toMatchSnapshot();
     const { container: wrapper2 } = render(
-      <Tabs tabBarGutter={0} tabPosition="left">
-        <TabPane />
-        <TabPane />
-        <TabPane />
-      </Tabs>,
+      <Tabs tabBarGutter={0} tabPlacement="start" items={items} />,
     );
     expect(wrapper2.firstChild).toMatchSnapshot();
-  });
-
-  it('deprecated warning', () => {
-    resetWarned();
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const { container } = render(
-      <Tabs>
-        <TabPane />
-        invalidate
-      </Tabs>,
-    );
-    expect(container.querySelectorAll('.ant-tabs-tab')).toHaveLength(1);
-
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Tabs] `Tabs.TabPane` is deprecated. Please use `items` instead.',
-    );
-    errorSpy.mockRestore();
   });
 
   it('indicator in ConfigProvider should work', () => {
@@ -143,14 +103,13 @@ describe('Tabs', () => {
     expect(container.querySelector('.Tabs_3 .ant-tabs-ink-bar')).toHaveStyle({ width: 4 });
   });
 
-  it('warning for indicatorSize', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Tabs indicatorSize={10} />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Tabs] `indicatorSize` has been deprecated. Please use `indicator={{ size: ... }}` instead.',
+  it('indicator size prop', () => {
+    const { container } = render(
+      <Tabs indicator={{ size: 10 }} items={[{ key: '1', label: 'Tab 1' }]} />,
     );
-    errorSpy.mockRestore();
+    expect(container.querySelector('.ant-tabs-ink-bar')).toHaveStyle({ width: 10 });
   });
+
   it('support classnames and styles', () => {
     const customClassnames = {
       root: 'test-class',
@@ -203,21 +162,8 @@ describe('Tabs', () => {
     expect(body).toHaveStyle({ color: customStyles.body.color });
     expect(content).toHaveStyle({ color: customStyles.content.color });
   });
+
   describe('Tabs placement transformation', () => {
-    let consoleErrorSpy: jest.SpyInstance;
-
-    beforeAll(() => {
-      consoleErrorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    });
-
-    afterEach(() => {
-      consoleErrorSpy.mockClear();
-    });
-
-    afterAll(() => {
-      consoleErrorSpy.mockRestore();
-    });
-
     const renderTabs = (props: any = {}, direction: 'ltr' | 'rtl' = 'ltr') => {
       return render(
         <ConfigProvider direction={direction}>
@@ -227,38 +173,20 @@ describe('Tabs', () => {
     };
 
     it.each([
-      // [description, props, direction, expectedClass, shouldWarn]
-      ['LTR: start -> left', { tabPlacement: 'start' }, 'ltr', '.ant-tabs-left', false],
-      ['LTR: end -> right', { tabPlacement: 'end' }, 'ltr', '.ant-tabs-right', false],
-      ['RTL: start -> right', { tabPlacement: 'start' }, 'rtl', '.ant-tabs-right', false],
-      ['RTL: end -> left', { tabPlacement: 'end' }, 'rtl', '.ant-tabs-left', false],
-      ['legacy left (with warning)', { tabPosition: 'left' }, 'ltr', '.ant-tabs-left', true],
-      ['legacy right (with warning)', { tabPosition: 'right' }, 'ltr', '.ant-tabs-right', true],
-      [
-        'placement priority',
-        { tabPlacement: 'end', tabPosition: 'left' },
-        'rtl',
-        '.ant-tabs-left',
-        true,
-      ],
-      ['no placement', {}, 'ltr', '.ant-tabs-top', false],
-    ])('%s', (_, props, direction, expectedClass, shouldWarn) => {
+      ['LTR: start -> left', { tabPlacement: 'start' }, 'ltr', '.ant-tabs-left'],
+      ['LTR: end -> right', { tabPlacement: 'end' }, 'ltr', '.ant-tabs-right'],
+      ['RTL: start -> right', { tabPlacement: 'start' }, 'rtl', '.ant-tabs-right'],
+      ['RTL: end -> left', { tabPlacement: 'end' }, 'rtl', '.ant-tabs-left'],
+      ['no placement', {}, 'ltr', '.ant-tabs-top'],
+    ])('%s', (_, props, direction, expectedClass) => {
       const { container } = renderTabs(props, direction as 'ltr' | 'rtl');
       expect(container.querySelector(expectedClass)).toBeTruthy();
-
-      if (shouldWarn) {
-        expect(consoleErrorSpy).toHaveBeenCalledWith(
-          expect.stringContaining('`tabPosition` is deprecated'),
-        );
-      } else {
-        expect(consoleErrorSpy).not.toHaveBeenCalled();
-      }
     });
   });
 
   it('should support ref', () => {
     const tabsRef = React.createRef<TabsRef>();
-    const { unmount } = render(<Tabs ref={tabsRef} />);
+    const { unmount } = render(<Tabs ref={tabsRef} items={defaultItems} />);
     expect(tabsRef.current).toBeTruthy();
     expect(tabsRef.current?.nativeElement).toBeInstanceOf(HTMLElement);
     unmount();

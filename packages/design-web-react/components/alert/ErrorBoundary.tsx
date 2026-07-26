@@ -5,10 +5,6 @@ import Alert from './Alert';
 
 export interface ErrorBoundaryProps {
   title?: React.ReactNode;
-  /**
-   * @deprecated please use `title` instead.
-   */
-  message?: React.ReactNode;
   description?: React.ReactNode;
   children?: React.ReactNode;
   id?: string;
@@ -30,11 +26,10 @@ class ErrorBoundary extends React.PureComponent<ErrorBoundaryProps, ErrorBoundar
   }
 
   render() {
-    const { message, title, description, id, children } = this.props;
+    const { title, description, id, children } = this.props;
     const { error, info } = this.state;
-    const mergedTitle = title ?? message;
     const componentStack = info?.componentStack || null;
-    const errorMessage = isNonNullable(mergedTitle) ? mergedTitle : error?.toString();
+    const errorMessage = isNonNullable(title) ? title : error?.toString();
     const errorDescription = isNonNullable(description) ? description : componentStack;
     if (error) {
       return (

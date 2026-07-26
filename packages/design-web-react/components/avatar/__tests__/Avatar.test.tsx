@@ -223,11 +223,16 @@ describe('Avatar Render', () => {
     expect(container.querySelector('.ant-avatar-lg')).toBeTruthy();
   });
 
-  it('Avatar.Group support max series props and prompt to deprecated', async () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('Avatar.Group support max object props', async () => {
     jest.useFakeTimers();
     const { container } = render(
-      <Avatar.Group maxCount={2} maxStyle={{ color: 'blue' }} maxPopoverPlacement="bottom">
+      <Avatar.Group
+        max={{
+          count: 2,
+          style: { color: 'blue' },
+          popover: { placement: 'bottom' },
+        }}
+      >
         <Avatar>A</Avatar>
         <Avatar>B</Avatar>
         <Avatar>C</Avatar>
@@ -239,32 +244,15 @@ describe('Avatar Render', () => {
     fireEvent.mouseEnter(avatars?.[2]);
     await waitFakeTimer();
 
-    /* check style */
     expect(container.querySelector('.ant-popover-open')).toBeTruthy();
     expect(container.querySelector('.ant-popover-open')).toHaveStyle('color: rgb(0, 0, 255)');
-
-    /* check count */
     expect(avatars.length).toBe(3);
-
-    /* check popover */
-    const popover = container.querySelector('.ant-avatar-group-popover');
-    expect(popover).toBeTruthy();
-    expect(popover).toHaveClass('ant-popover-placement-bottom');
-
-    expect(errSpy).toHaveBeenNthCalledWith(
-      1,
-      'Warning: [antd: Avatar.Group] `maxCount` is deprecated. Please use `max={{ count: number }}` instead.',
-    );
-    expect(errSpy).toHaveBeenNthCalledWith(
-      2,
-      'Warning: [antd: Avatar.Group] `maxStyle` is deprecated. Please use `max={{ style: CSSProperties }}` instead.',
-    );
-    expect(errSpy).toHaveBeenNthCalledWith(
-      3,
-      'Warning: [antd: Avatar.Group] `maxPopoverPlacement` is deprecated. Please use `max={{ popover: PopoverProps }}` instead.',
+    expect(container.querySelector('.ant-avatar-group-popover')).toHaveClass(
+      'ant-popover-placement-bottom',
     );
   });
-  it('Avatar.Group support max object props', () => {
+
+  it('Avatar.Group support max object props with popover content', () => {
     const { container } = render(
       <Avatar.Group
         max={{

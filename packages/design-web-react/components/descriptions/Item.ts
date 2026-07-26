@@ -8,10 +8,6 @@ export interface DescriptionsItemProps {
   className?: string;
   style?: React.CSSProperties;
   label?: React.ReactNode;
-  /** @deprecated Please use `styles.label` instead */
-  labelStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.content` instead */
-  contentStyle?: React.CSSProperties;
   classNames?: CellSemanticType['classNames'];
   styles?: CellSemanticType['styles'];
   span?: number | 'filled' | { [key in Breakpoint]?: number };

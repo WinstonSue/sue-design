@@ -289,9 +289,7 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
     styles: contextStyles,
   } = useComponentConfig('table');
 
-  const mergedSize = useSize((ctx) =>
-    customizeSize === 'middle' ? 'medium' : (customizeSize ?? ctx),
-  );
+  const mergedSize = useSize((ctx) => customizeSize ?? ctx);
 
   // =========== Merged Props for Semantic ==========
   const mergedProps: TableProps<RecordType> = {
@@ -639,8 +637,7 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
       />
     );
 
-    const { placement, position } = mergedPagination;
-    const mergedPlacement = placement ?? position;
+    const { placement: mergedPlacement } = mergedPagination;
 
     if (Array.isArray(mergedPlacement)) {
       const [topPos, bottomPos] = ['top', 'bottom'].map((dir) =>
@@ -658,10 +655,6 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
       }
     } else {
       bottomPaginationNode = renderPagination();
-    }
-
-    if (process.env.NODE_ENV !== 'production') {
-      warning.deprecated(!position, 'pagination.position', 'pagination.placement');
     }
   }
 

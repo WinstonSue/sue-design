@@ -87,17 +87,10 @@ export interface ModalProps extends ModalCommonProps {
   okType?: LegacyButtonType;
   /** Text of the Cancel button */
   cancelText?: React.ReactNode;
-  /**
-   * @deprecated Please use `mask.closable` instead
-   * @description Whether to close the modal dialog when the mask (area outside the modal) is clicked
-   */
-  maskClosable?: boolean;
   /** Force render Modal */
   forceRender?: boolean;
   okButtonProps?: ButtonProps;
   cancelButtonProps?: ButtonProps;
-  /** @deprecated Please use `destroyOnHidden` instead */
-  destroyOnClose?: boolean;
   /**
    * @since 5.25.0
    */
@@ -111,10 +104,6 @@ export interface ModalProps extends ModalCommonProps {
   rootStyle?: React.CSSProperties;
   getContainer?: string | HTMLElement | getContainerFunc | false;
   zIndex?: number;
-  /** @deprecated Please use `styles.body` instead */
-  bodyStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.mask` instead */
-  maskStyle?: React.CSSProperties;
   mask?: MaskType;
   keyboard?: boolean;
   /** Control whether to lock body scroll when modal opens. Default is true. */
@@ -131,8 +120,6 @@ export interface ModalProps extends ModalCommonProps {
   loading?: boolean;
 
   // Focusable
-  /** @deprecated Please use `focusable.focusTriggerAfterClose` instead */
-  focusTriggerAfterClose?: boolean;
   focusable?: FocusableConfig;
 }
 
@@ -157,15 +144,11 @@ export interface ModalFuncProps extends ModalCommonProps {
   okType?: LegacyButtonType;
   cancelText?: React.ReactNode;
   icon?: React.ReactNode;
-  /** @deprecated Please use `mask.closable` instead */
-  maskClosable?: boolean;
   mask?: MaskType;
   zIndex?: number;
   okCancel?: boolean;
   style?: React.CSSProperties;
   wrapClassName?: string;
-  /** @deprecated Please use `styles.mask` instead */
-  maskStyle?: React.CSSProperties;
   type?: 'info' | 'success' | 'error' | 'warn' | 'warning' | 'confirm';
   keyboard?: boolean;
   /** Control whether to lock body scroll when modal opens. Default is true. */
@@ -175,17 +158,11 @@ export interface ModalFuncProps extends ModalCommonProps {
   transitionName?: string;
   maskTransitionName?: string;
   direction?: DirectionType;
-  /** @deprecated Please use `styles.body` instead */
-  bodyStyle?: React.CSSProperties;
   closeIcon?: React.ReactNode;
   footer?: ModalProps['footer'];
   modalRender?: (node: React.ReactNode) => React.ReactNode;
 
   // Focusable
-  /** @deprecated Please use `focusable.focusTriggerAfterClose` instead */
-  focusTriggerAfterClose?: boolean;
-  /** @deprecated Please use `focusable.autoFocusButton` instead */
-  autoFocusButton?: null | 'ok' | 'cancel';
   focusable?: FocusableConfig & {
     autoFocusButton?: null | 'ok' | 'cancel';
   };

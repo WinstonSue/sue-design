@@ -18,18 +18,10 @@ describe('Button', () => {
   mountTest(Button);
   mountTest(() => <Button size="large" />);
   mountTest(() => <Button size="small" />);
-  mountTest(Button.Group);
-  mountTest(() => <Button.Group size="large" />);
-  mountTest(() => <Button.Group size="small" />);
-  mountTest(() => <Button.Group size="medium" />);
 
   rtlTest(Button);
   rtlTest(() => <Button size="large" />);
   rtlTest(() => <Button size="small" />);
-  rtlTest(Button.Group);
-  rtlTest(() => <Button.Group size="large" />);
-  rtlTest(() => <Button.Group size="small" />);
-  rtlTest(() => <Button.Group size="medium" />);
 
   it('renders correctly', () => {
     const { container } = render(<Button>Follow</Button>);
@@ -38,17 +30,6 @@ describe('Button', () => {
 
   it('mount correctly', () => {
     expect(() => render(<Button>Follow</Button>)).not.toThrow();
-  });
-
-  it('warns if size is wrong', () => {
-    resetWarned();
-    const mockWarn = jest.spyOn(console, 'error').mockImplementation(() => {});
-    const size = 'who am I';
-    // @ts-expect-error: Type '"who am I"' is not assignable to type 'SizeType'.ts(2322)
-    render(<Button.Group size={size} />);
-    expect(mockWarn).toHaveBeenCalledWith('Warning: [antd: Button.Group] Invalid prop `size`.');
-
-    mockWarn.mockRestore();
   });
 
   it('renders Chinese characters correctly', () => {
@@ -318,7 +299,7 @@ describe('Button', () => {
   it('skip check 2 words when ConfigProvider disable this', () => {
     const buttonInstance = React.createRef<GetRef<typeof Button>>();
     render(
-      <ConfigProvider autoInsertSpaceInButton={false}>
+      <ConfigProvider button={{ autoInsertSpace: false }}>
         <Button ref={buttonInstance}>test</Button>
       </ConfigProvider>,
     );
@@ -702,42 +683,15 @@ describe('Button', () => {
   });
 
   describe('Button icon placement', () => {
-    let consoleWarnSpy: jest.SpyInstance;
-    beforeEach(() => {
-      consoleWarnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    });
-    afterEach(() => {
-      consoleWarnSpy.mockRestore();
-    });
-    it('should use iconPlacement when provided ,and not log a deprecation with iconPosition', () => {
-      const consoleWarnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+    it('should use iconPlacement when provided', () => {
       const { container } = render(<Button iconPlacement="end">Test</Button>);
       expect(container.querySelector('.ant-btn-icon-end')).toBeTruthy();
-      expect(consoleWarnSpy).not.toHaveBeenCalled();
     });
 
-    it('should fall back to iconPosition when iconPlacement is not provided and should log a deprecation', () => {
-      const { container } = render(<Button iconPosition="end">Test</Button>);
-      render(<Button iconPosition="end">Test</Button>);
-      expect(consoleWarnSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Button] `iconPosition` is deprecated. Please use `iconPlacement` instead.',
-      );
-      expect(container.querySelector('.ant-btn-icon-end')).toBeTruthy();
-    });
-
-    it('should use default "start" when neither prop is provided', () => {
+    it('should use default "start" when iconPlacement is not provided', () => {
       const { container } = render(<Button>Test</Button>);
       expect(container.querySelector('.ant-btn-icon-start')).toBeNull();
       expect(container.querySelector('.ant-btn-icon-end')).toBeNull();
-    });
-
-    it('should prioritize iconPlacement over iconPosition when both are provided', () => {
-      const { container } = render(
-        <Button iconPosition="start" iconPlacement="end">
-          Test
-        </Button>,
-      );
-      expect(container.querySelector('.ant-btn-icon-end')).toBeTruthy();
     });
   });
 });

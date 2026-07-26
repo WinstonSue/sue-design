@@ -272,9 +272,6 @@ export default genStyleHooks(
   {
     unitless: {
       fontWeight: true,
-      contentLineHeight: true,
-      contentLineHeightSM: true,
-      contentLineHeightLG: true,
     },
   },
 );

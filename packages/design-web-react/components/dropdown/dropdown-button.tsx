@@ -2,10 +2,9 @@ import * as React from 'react';
 import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
 import { clsx } from 'clsx';
 
-import { devUseWarning } from '../_util/warning';
 import Button from '../button';
 import type { ButtonHTMLType, ButtonProps } from '../button';
-import type { ButtonGroupProps } from '../button/ButtonGroup';
+import type { ButtonGroupProps } from '../button/types';
 import { ConfigContext } from '../config-provider';
 import Space from '../space';
 import { useCompactItemContext } from '../space/Compact';
@@ -33,7 +32,6 @@ type CompoundedComponent = React.FC<DropdownButtonProps> & {
   __ANT_BUTTON: boolean;
 };
 
-/** @deprecated Please use Space.Compact + Dropdown + Button instead */
 const DropdownButton: CompoundedComponent = (props) => {
   const {
     getPopupContainer: getContextPopupContainer,
@@ -66,19 +64,15 @@ const DropdownButton: CompoundedComponent = (props) => {
     buttonsRender = (buttons: React.ReactNode[]) => buttons,
     mouseEnterDelay,
     mouseLeaveDelay,
-    overlayClassName,
-    overlayStyle,
+    classNames,
+    styles,
     destroyOnHidden,
-    destroyPopupOnHide,
-    dropdownRender,
     popupRender,
     ...restProps
   } = props;
 
   const prefixCls = getPrefixCls('dropdown', customizePrefixCls);
   const buttonPrefixCls = `${prefixCls}-button`;
-
-  const mergedPopupRender = popupRender || dropdownRender;
 
   const dropdownProps: DropdownProps = {
     menu,
@@ -91,19 +85,15 @@ const DropdownButton: CompoundedComponent = (props) => {
     getPopupContainer: getPopupContainer || getContextPopupContainer,
     mouseEnterDelay,
     mouseLeaveDelay,
-    classNames: { root: overlayClassName },
-    styles: { root: overlayStyle },
+    classNames,
+    styles,
     destroyOnHidden,
-    popupRender: mergedPopupRender,
+    popupRender,
   };
 
   const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction);
 
   const classes = clsx(buttonPrefixCls, compactItemClassnames, className);
-
-  if ('destroyPopupOnHide' in props) {
-    dropdownProps.destroyPopupOnHide = destroyPopupOnHide;
-  }
 
   if ('open' in props) {
     dropdownProps.open = open;
@@ -113,12 +103,6 @@ const DropdownButton: CompoundedComponent = (props) => {
     dropdownProps.placement = placement;
   } else {
     dropdownProps.placement = direction === 'rtl' ? 'bottomLeft' : 'bottomRight';
-  }
-
-  // ============================== Warn ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Dropdown.Button');
-    warning.deprecated(false, 'Dropdown.Button', 'Space.Compact + Dropdown + Button');
   }
 
   const leftButton = (

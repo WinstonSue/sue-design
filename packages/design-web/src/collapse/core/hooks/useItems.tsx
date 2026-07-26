@@ -138,9 +138,6 @@ function convertItemsToNodes(items: ItemType[], props: Props) {
   })
 }
 
-/**
- * @deprecated The next major version will be removed
- */
 function getNewChild(
   child: VNode<RendererNode, RendererElement, CollapsePanelProps>,
   index: number,

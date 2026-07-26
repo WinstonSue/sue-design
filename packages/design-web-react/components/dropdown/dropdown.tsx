@@ -27,10 +27,8 @@ import useStyle from './style';
 
 const _Placements = [
   'topLeft',
-  'topCenter',
   'topRight',
   'bottomLeft',
-  'bottomCenter',
   'bottomRight',
   'top',
   'bottom',
@@ -43,8 +41,6 @@ const _Placements = [
 ] as const;
 
 type Placement = (typeof _Placements)[number];
-
-type DropdownPlacement = Exclude<Placement, 'topCenter' | 'bottomCenter'>;
 
 export type DropdownArrowOptions = {
   pointAtCenter?: boolean;
@@ -75,14 +71,10 @@ export interface DropdownProps {
   autoFocus?: boolean;
   arrow?: boolean | DropdownArrowOptions;
   trigger?: ('click' | 'hover' | 'contextMenu')[];
-  /** @deprecated Please use `popupRender` instead */
-  dropdownRender?: (originNode: React.ReactNode) => React.ReactNode;
   popupRender?: (originNode: React.ReactNode) => React.ReactNode;
   onOpenChange?: (open: boolean, info: { source: 'trigger' | 'menu' }) => void;
   open?: boolean;
   disabled?: boolean;
-  /** @deprecated Please use `destroyOnHidden` instead */
-  destroyPopupOnHide?: boolean;
   /**
    * @since 5.25.0
    */
@@ -94,10 +86,6 @@ export interface DropdownProps {
   rootClassName?: string;
   transitionName?: string;
   placement?: Placement;
-  /** @deprecated please use `classNames.root` instead.*/
-  overlayClassName?: string;
-  /** @deprecated please use `styles.root` instead.*/
-  overlayStyle?: React.CSSProperties;
   forceRender?: boolean;
   mouseEnterDelay?: number;
   mouseLeaveDelay?: number;
@@ -120,12 +108,9 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
     children,
     trigger,
     disabled,
-    dropdownRender,
     popupRender,
     getPopupContainer,
-    overlayClassName,
     rootClassName,
-    overlayStyle,
     open,
     onOpenChange,
     mouseEnterDelay = 0.15,
@@ -135,7 +120,6 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
     transitionName,
     classNames,
     styles,
-    destroyPopupOnHide,
     destroyOnHidden,
   } = props;
 
@@ -165,34 +149,11 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
 
   const mergedRootStyles: React.CSSProperties = {
     ...contextStyle,
-    ...overlayStyle,
     ...mergedStyles.root,
   };
 
-  const mergedPopupRender = popupRender || dropdownRender;
-
   // =================== Warning =====================
   const warning = devUseWarning('Dropdown');
-  if (process.env.NODE_ENV !== 'production') {
-    const deprecatedProps = {
-      dropdownRender: 'popupRender',
-      destroyPopupOnHide: 'destroyOnHidden',
-      overlayClassName: 'classNames.root',
-      overlayStyle: 'styles.root',
-    };
-
-    Object.entries(deprecatedProps).forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-
-    if (placement.includes('Center')) {
-      warning.deprecated(
-        !placement.includes('Center'),
-        `placement: ${placement}`,
-        `placement: ${placement.slice(0, placement.indexOf('Center'))}`,
-      );
-    }
-  }
 
   const memoTransitionName = React.useMemo<string>(() => {
     const rootPrefixCls = getPrefixCls();
@@ -212,16 +173,12 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
     return `${rootPrefixCls}-slide-up`;
   }, [getPrefixCls, placement, transitionName]);
 
-  const memoPlacement = React.useMemo<DropdownPlacement>(() => {
+  const memoPlacement = React.useMemo<Placement>(() => {
     if (!placement) {
       return direction === 'rtl' ? 'bottomRight' : 'bottomLeft';
     }
 
-    if (placement.includes('Center')) {
-      return placement.slice(0, placement.indexOf('Center')) as DropdownPlacement;
-    }
-
-    return placement as DropdownPlacement;
+    return placement;
   }, [placement, direction]);
 
   const prefixCls = getPrefixCls('dropdown', customizePrefixCls);
@@ -258,7 +215,6 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
 
   // =========================== Overlay ============================
   const overlayClassNameCustomized = clsx(
-    overlayClassName,
     rootClassName,
     hashId,
     cssVarCls,
@@ -309,8 +265,8 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
         />
       );
     }
-    if (mergedPopupRender) {
-      overlayNode = mergedPopupRender(overlayNode);
+    if (popupRender) {
+      overlayNode = popupRender(overlayNode);
     }
     overlayNode = React.Children.only(
       typeof overlayNode === 'string' ? <span>{overlayNode}</span> : overlayNode,
@@ -367,7 +323,7 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
       placement={memoPlacement as React.ComponentProps<typeof RcDropdown>['placement']}
       onVisibleChange={onInnerOpenChange}
       overlayStyle={{ ...mergedRootStyles, zIndex }}
-      autoDestroy={destroyOnHidden ?? destroyPopupOnHide}
+      autoDestroy={destroyOnHidden}
     >
       {popupTrigger}
     </RcDropdown>

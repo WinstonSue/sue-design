@@ -96,13 +96,7 @@ interface BaseCascaderProps<
   showCheckedStrategy?: ShowCheckedStrategy
 
   // Search
-  /** @deprecated please use showSearch.autoClearSearchValue */
-  autoClearSearchValue?: boolean
   showSearch?: boolean | SearchConfig<OptionType>
-  /** @deprecated please use showSearch.searchValue */
-  searchValue?: string
-  /** @deprecated please use showSearch.onSearch */
-  onSearch?: (value: string) => void
 
   // Trigger
   expandTrigger?: 'hover' | 'click'
@@ -224,9 +218,6 @@ const omitKeyList = [
 
   // Search
   'showSearch',
-  'searchValue',
-  'onSearch',
-  'autoClearSearchValue',
 
   // Trigger
   'expandTrigger',
@@ -290,11 +281,6 @@ const Cascader = defineComponent<CascaderProps>(
     // =========================== Search ===========================
     const [mergedShowSearch, searchConfig] = useSearchConfig(
       computed(() => props.showSearch),
-      computed(() => ({
-        autoClearSearchValue: props.autoClearSearchValue,
-        searchValue: props.searchValue,
-        onSearch: props.onSearch,
-      })),
     )
 
     const mergedAutoClearSearchValue = computed(() => searchConfig.value.autoClearSearchValue !== false)

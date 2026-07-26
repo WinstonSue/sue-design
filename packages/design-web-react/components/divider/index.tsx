@@ -5,7 +5,6 @@ import { useOrientation } from '../_util/hooks';
 import type { Orientation } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { isNumber } from '../_util/is';
 import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
@@ -38,13 +37,9 @@ export type CardSemanticAllType = GenerateSemantic<DividerSemanticType, DividerP
 
 export interface DividerProps {
   prefixCls?: string;
-  /**  @deprecated please use `orientation`*/
-  type?: Orientation;
   orientation?: Orientation;
   vertical?: boolean;
   titlePlacement?: TitlePlacement;
-  /** @deprecated please use `styles.content.margin` */
-  orientationMargin?: string | number;
   className?: string;
   rootClassName?: string;
   children?: React.ReactNode;
@@ -73,11 +68,9 @@ const Divider: React.FC<DividerProps> = (props) => {
 
   const {
     prefixCls: customizePrefixCls,
-    type,
     orientation,
     vertical,
     titlePlacement,
-    orientationMargin,
     className,
     rootClassName,
     children,
@@ -114,11 +107,7 @@ const Divider: React.FC<DividerProps> = (props) => {
     return placement;
   }, [direction, orientation, titlePlacement, validTitlePlacement]);
 
-  const hasMarginStart = mergedTitlePlacement === 'start' && orientationMargin != null;
-
-  const hasMarginEnd = mergedTitlePlacement === 'end' && orientationMargin != null;
-
-  const [mergedOrientation, mergedVertical] = useOrientation(orientation, vertical, type);
+  const [mergedOrientation, mergedVertical] = useOrientation(orientation, vertical);
 
   // ========================= Semantic =========================
   const mergedProps: DividerProps = {
@@ -147,9 +136,7 @@ const Divider: React.FC<DividerProps> = (props) => {
       [`${prefixCls}-${variant}`]: variant !== 'solid',
       [`${prefixCls}-plain`]: !!plain,
       [`${prefixCls}-rtl`]: direction === 'rtl',
-      [`${prefixCls}-no-default-orientation-margin-start`]: hasMarginStart,
-      [`${prefixCls}-no-default-orientation-margin-end`]: hasMarginEnd,
-      [`${prefixCls}-md`]: sizeFullName === 'medium' || sizeFullName === 'middle',
+      [`${prefixCls}-md`]: sizeFullName === 'medium',
       [`${prefixCls}-sm`]: sizeFullName === 'small',
       [railCls]: !children,
       [mergedClassNames.rail as string]: mergedClassNames.rail && !children,
@@ -158,21 +145,6 @@ const Divider: React.FC<DividerProps> = (props) => {
     rootClassName,
     mergedClassNames.root,
   );
-
-  const memoizedPlacementMargin = React.useMemo<string | number>(() => {
-    if (isNumber(orientationMargin)) {
-      return orientationMargin;
-    }
-    if (/^\d+$/.test(orientationMargin!)) {
-      return Number(orientationMargin);
-    }
-    return orientationMargin!;
-  }, [orientationMargin]);
-
-  const innerStyle: React.CSSProperties = {
-    marginInlineStart: hasMarginStart ? memoizedPlacementMargin : undefined,
-    marginInlineEnd: hasMarginEnd ? memoizedPlacementMargin : undefined,
-  };
 
   // =================== Warning =====================
   if (process.env.NODE_ENV !== 'production') {
@@ -184,12 +156,6 @@ const Divider: React.FC<DividerProps> = (props) => {
       'usage',
       '`orientation` is used for direction, please use `titlePlacement` replace this',
     );
-    [
-      ['type', 'orientation'],
-      ['orientationMargin', 'styles.content.margin'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
   }
 
   return (
@@ -212,7 +178,7 @@ const Divider: React.FC<DividerProps> = (props) => {
           />
           <span
             className={clsx(`${prefixCls}-inner-text`, mergedClassNames.content)}
-            style={{ ...innerStyle, ...mergedStyles.content }}
+            style={mergedStyles.content}
           >
             {children}
           </span>

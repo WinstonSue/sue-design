@@ -110,18 +110,6 @@ export interface PaginationToken
    */
   paginationItemPaddingInline: number | string;
   /**
-   * @desc 省略号字母间距
-   * @descEN Letter spacing of ellipsis
-   * @deprecated Ellipsis is now an SVG icon, this token is no longer used.
-   */
-  paginationEllipsisLetterSpacing: number | string;
-  /**
-   * @desc 省略号文本缩进
-   * @descEN Text indent of ellipsis
-   * @deprecated Ellipsis is now an SVG icon, this token is no longer used.
-   */
-  paginationEllipsisTextIndent: string;
-  /**
    * @desc 斜杠横向外边距
    * @descEN Horizontal margin of slash
    */
@@ -794,10 +782,8 @@ export const prepareToken = (token: Parameters<GenStyleFn<'Pagination'>>[0]) =>
       paginationMiniOptionsMarginInlineStart: token.calc(token.marginXXS).div(2).equal(),
       paginationMiniQuickJumperInputWidth: token.calc(token.controlHeightLG).mul(1.1).equal(),
       paginationItemPaddingInline: token.calc(token.marginXXS).mul(1.5).equal(),
-      paginationEllipsisLetterSpacing: token.calc(token.marginXXS).div(2).equal(),
       paginationSlashMarginInlineStart: token.marginSM,
       paginationSlashMarginInlineEnd: token.marginSM,
-      paginationEllipsisTextIndent: '0.13em', // magic for ui experience
     },
     initInputToken(token),
   );

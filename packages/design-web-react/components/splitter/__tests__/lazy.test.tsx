@@ -228,7 +228,7 @@ describe('Splitter lazy', () => {
         ]}
         onResize={onResize}
         onResizeEnd={onResizeEnd}
-        layout="vertical"
+        orientation="vertical"
         lazy
       />,
     );

@@ -50,21 +50,6 @@ describe('ConfigProvider.Popup', () => {
     expect(container).toMatchSnapshot();
   });
 
-  it('disable virtual if dropdownMatchSelectWidth is false', () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const { container } = render(
-      <ConfigProvider dropdownMatchSelectWidth={false}>{selectLikeNodes}</ConfigProvider>,
-    );
-
-    expect(container).toMatchSnapshot();
-
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: ConfigProvider] `dropdownMatchSelectWidth` is deprecated. Please use `popupMatchSelectWidth` instead.',
-    );
-    errSpy.mockRestore();
-  });
-
   it('disable virtual if popupMatchSelectWidth is false', () => {
     const { container } = render(
       <ConfigProvider popupMatchSelectWidth={false}>{selectLikeNodes}</ConfigProvider>,

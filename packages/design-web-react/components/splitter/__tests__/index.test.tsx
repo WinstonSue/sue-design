@@ -1102,22 +1102,6 @@ describe('Splitter', () => {
       expect(draggerEle.querySelector('.customize-dragger-icon')).toBeTruthy();
     });
 
-    it('customize collapsibleIcon (deprecated)', async () => {
-      render(
-        <SplitterDemo
-          items={[{ size: 20, collapsible: true }, { collapsible: true }]}
-          collapsibleIcon={{
-            start: <CaretLeftOutlined className="customize-icon-start" />,
-            end: <CaretRightOutlined className="customize-icon-end" />,
-          }}
-        />,
-      );
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Splitter] `collapsibleIcon` is deprecated. Please use `collapsible.icon` instead.',
-      );
-    });
-
     it('customize collapsible.icon', async () => {
       const { container } = render(
         <SplitterDemo
@@ -1185,33 +1169,18 @@ describe('Splitter', () => {
   // ============================= orientation =============================
   describe('orientation attribute', () => {
     const testCases: Array<
-      [
-        params: [orientation?: Orientation, defaultVertical?: boolean, layout?: Orientation],
-        expected: string,
-      ]
+      [params: [orientation?: Orientation, defaultVertical?: boolean], expected: string]
     > = [
-      [[undefined, undefined, 'vertical'], 'vertical'],
-      [['vertical', undefined, 'horizontal'], 'vertical'],
-      [['vertical', undefined, undefined], 'vertical'],
-      [['horizontal', true, undefined], 'horizontal'],
-      [[undefined, true, undefined], 'vertical'],
+      [['vertical', undefined], 'vertical'],
+      [['horizontal', true], 'horizontal'],
+      [[undefined, true], 'vertical'],
     ];
 
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
-        <SplitterDemo
-          items={[{}, {}, {}]}
-          orientation={params[0]}
-          vertical={params[1]}
-          {...(params[2] && { layout: params[2] })}
-        />,
+        <SplitterDemo items={[{}, {}, {}]} orientation={params[0]} vertical={params[1]} />,
       );
       expect(container.querySelector<HTMLSpanElement>(`.ant-splitter-${expected}`)).toBeTruthy();
-      if (params[2]) {
-        expect(errSpy).toHaveBeenCalledWith(
-          'Warning: [antd: Splitter] `layout` is deprecated. Please use `orientation` instead.',
-        );
-      }
     });
   });
 

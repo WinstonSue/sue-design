@@ -6,7 +6,7 @@ import { AggregationColor } from '../../color-picker/color';
 import { isBright } from '../../color-picker/components/ColorPresets';
 import { PresetColors } from '../../theme/interface';
 import type { FullToken, GenStyleFn, GetDefaultToken, PresetColorKey } from '../../theme/internal';
-import { getLineHeight, mergeToken } from '../../theme/internal';
+import { mergeToken } from '../../theme/internal';
 import getAlphaColor from '../../theme/util/getAlphaColor';
 
 /** Component only token. Which will handle additional calculation of alias token */
@@ -92,12 +92,6 @@ export interface ComponentToken {
    */
   defaultActiveBorderColor: string;
   /**
-   * @deprecated use `colorBorderDisabled` instead
-   * @desc 禁用状态边框颜色
-   * @descEN Border color of disabled button
-   */
-  borderColorDisabled: string;
-  /**
    * @desc 默认幽灵按钮文本颜色
    * @descEN Text color of default ghost button
    */
@@ -152,24 +146,6 @@ export interface ComponentToken {
    */
   paddingInlineSM: CSSProperties['paddingInline'];
   /**
-   * @desc 按钮纵向内间距
-   * @descEN Vertical padding of button
-   * @deprecated not used
-   */
-  paddingBlock: CSSProperties['paddingBlock'];
-  /**
-   * @desc 大号按钮纵向内间距
-   * @descEN Vertical padding of large button
-   * @deprecated not used
-   */
-  paddingBlockLG: CSSProperties['paddingBlock'];
-  /**
-   * @desc 小号按钮纵向内间距
-   * @descEN Vertical padding of small button
-   * @deprecated not used
-   */
-  paddingBlockSM: CSSProperties['paddingBlock'];
-  /**
    * @desc 只有图标的按钮图标尺寸
    * @descEN Icon size of button which only contains icon
    */
@@ -209,24 +185,6 @@ export interface ComponentToken {
    * @descEN Font size of small button content
    */
   contentFontSizeSM: number;
-  /**
-   * @desc 按钮内容字体行高
-   * @descEN Line height of button content
-   * @deprecated not used
-   */
-  contentLineHeight: number;
-  /**
-   * @desc 大号按钮内容字体行高
-   * @descEN Line height of large button content
-   * @deprecated not used
-   */
-  contentLineHeightLG: number;
-  /**
-   * @desc 小号按钮内容字体行高
-   * @descEN Line height of small button content
-   * @deprecated not used
-   */
-  contentLineHeightSM: number;
   /**
    * @desc type='default' 禁用状态下的背景颜色
    * @descE background color when type='default' is disabled
@@ -284,13 +242,12 @@ export interface ButtonToken
 }
 
 export const prepareToken = (token: Parameters<GenStyleFn<'Button'>>[0]) => {
-  const { paddingInline, onlyIconSize, borderColorDisabled } = token;
+  const { paddingInline, onlyIconSize } = token;
 
   const buttonToken = mergeToken<ButtonToken>(token, {
     buttonPaddingHorizontal: paddingInline,
     buttonPaddingVertical: 0,
     buttonIconOnlyFontSize: onlyIconSize,
-    colorBorderDisabled: borderColorDisabled,
   });
 
   return buttonToken;
@@ -300,9 +257,6 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
   const contentFontSize = token.contentFontSize ?? token.fontSize;
   const contentFontSizeSM = token.contentFontSizeSM ?? token.fontSize;
   const contentFontSizeLG = token.contentFontSizeLG ?? token.fontSizeLG;
-  const contentLineHeight = token.contentLineHeight ?? getLineHeight(contentFontSize);
-  const contentLineHeightSM = token.contentLineHeightSM ?? getLineHeight(contentFontSizeSM);
-  const contentLineHeightLG = token.contentLineHeightLG ?? getLineHeight(contentFontSizeLG);
   const solidTextColor = isBright(new AggregationColor(token.colorBgSolid), '#fff')
     ? '#000'
     : '#fff';
@@ -321,12 +275,11 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
     ...shadowColorTokens,
     fontWeight: 400,
     iconGap: token.marginXS,
-    defaultShadow: `0 ${token.controlOutlineWidth}px 0 ${token.controlTmpOutline}`,
+    defaultShadow: `0 ${token.controlOutlineWidth}px 0 ${token.colorFillQuaternary}`,
     primaryShadow: `0 ${token.controlOutlineWidth}px 0 ${token.controlOutline}`,
     dangerShadow: `0 ${token.controlOutlineWidth}px 0 ${token.colorErrorOutline}`,
     primaryColor: token.colorTextLightSolid,
     dangerColor: token.colorTextLightSolid,
-    borderColorDisabled: token.colorBorderDisabled,
     defaultGhostColor: token.colorBgContainer,
     ghostBg: 'transparent',
     defaultGhostBorderColor: token.colorBgContainer,
@@ -356,21 +309,6 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
     contentFontSize,
     contentFontSizeSM,
     contentFontSizeLG,
-    contentLineHeight,
-    contentLineHeightSM,
-    contentLineHeightLG,
-    paddingBlock: Math.max(
-      (token.controlHeight - contentFontSize * contentLineHeight) / 2 - token.lineWidth,
-      0,
-    ),
-    paddingBlockSM: Math.max(
-      (token.controlHeightSM - contentFontSizeSM * contentLineHeightSM) / 2 - token.lineWidth,
-      0,
-    ),
-    paddingBlockLG: Math.max(
-      (token.controlHeightLG - contentFontSizeLG * contentLineHeightLG) / 2 - token.lineWidth,
-      0,
-    ),
     defaultBgDisabled,
     dashedBgDisabled,
   };

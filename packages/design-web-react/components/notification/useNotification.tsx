@@ -167,11 +167,9 @@ export function useInternalNotification(
       const noticePrefixCls = `${prefixCls}-notice`;
       const {
         title,
-        message,
         description,
         icon,
         type,
-        btn,
         actions,
         className,
         style,
@@ -182,17 +180,7 @@ export function useInternalNotification(
         styles = {},
         ...restConfig
       } = config;
-      if (process.env.NODE_ENV !== 'production') {
-        [
-          ['btn', 'actions'],
-          ['message', 'title'],
-        ].forEach(([deprecatedName, newName]) => {
-          warning.deprecated(!(deprecatedName in config), deprecatedName, newName);
-        });
-      }
-      const mergedTitle = title ?? message;
-      const hasTitle = isReactRenderable(mergedTitle);
-      const mergedActions = actions ?? btn;
+      const hasTitle = isReactRenderable(title);
 
       const realCloseIcon = getCloseIcon(
         noticePrefixCls,
@@ -224,10 +212,10 @@ export function useInternalNotification(
         // use placement from props instead of hard-coding "topRight"
         placement: notificationConfig?.placement ?? DEFAULT_PLACEMENT,
         ...restConfig,
-        title: hasTitle ? mergedTitle : null,
+        title: hasTitle ? title : null,
         description,
         icon: iconNode,
-        actions: mergedActions,
+        actions,
         role,
         classNames: { ...semanticClassNames, icon: clsx(typeIconCls, semanticClassNames?.icon) },
         styles: { ...semanticStyles, root: { ...contextStyle, ...semanticStyles?.root } },

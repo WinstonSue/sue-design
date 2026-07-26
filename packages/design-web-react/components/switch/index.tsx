@@ -7,7 +7,6 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import Wave from '../_util/wave';
 import { useComponentConfig } from '../config-provider/context';
 import DisabledContext from '../config-provider/DisabledContext';
@@ -16,9 +15,9 @@ import type { SizeType } from '../config-provider/SizeContext';
 import useStyle from './style';
 
 /**
- * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
+ * @since 5.13.0
  */
-export type SwitchSize = Exclude<SizeType, 'large'> | 'default';
+export type SwitchSize = Exclude<SizeType, 'large'>;
 
 export type { SwitchChangeEventHandler, SwitchClickEventHandler };
 
@@ -110,11 +109,6 @@ const InternalSwitch = React.forwardRef<HTMLButtonElement, SwitchProps>((props, 
 
   // Style
   const [hashId, cssVarCls] = useStyle(prefixCls);
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Switch');
-    warning.deprecated(customizeSize !== 'default', 'size="default"', 'size="medium"');
-  }
 
   const mergedSize = useSize(customizeSize);
 

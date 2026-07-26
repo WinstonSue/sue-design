@@ -10,12 +10,6 @@ import destroyFns from './destroyFns';
 import type { ModalFuncProps } from './interface';
 import { getConfirmLocale } from './locale';
 
-let defaultRootPrefixCls = '';
-
-function getRootPrefixCls() {
-  return defaultRootPrefixCls;
-}
-
 export type ConfigUpdate = ModalFuncProps | ((prevConfig: ModalFuncProps) => ModalFuncProps);
 
 export type ModalFunc = (props: ModalFuncProps) => {
@@ -29,8 +23,6 @@ export type ModalStaticFunctions = {
   error: ModalFunc;
   warning: ModalFunc;
   confirm: ModalFunc;
-  /** @deprecated Please use `warning` instead */
-  warn: ModalFunc;
 };
 
 const ConfirmDialogWrapper: React.FC<ConfirmDialogProps> = (props) => {
@@ -38,8 +30,7 @@ const ConfirmDialogWrapper: React.FC<ConfirmDialogProps> = (props) => {
   const runtimeLocale = getConfirmLocale();
 
   const config = useContext(ConfigContext);
-  const rootPrefixCls = getRootPrefixCls() || config.getPrefixCls();
-  // because Modal.config set rootPrefixCls, which is different from other components
+  const rootPrefixCls = config.getPrefixCls();
   const prefixCls = customizePrefixCls || `${rootPrefixCls}-modal`;
 
   let mergedGetContainer = getContainer;
@@ -107,7 +98,7 @@ export default function confirm(config: ModalFuncProps) {
      * Sync render blocks React event. Let's make this async.
      */
     timeoutId = setTimeout(() => {
-      const rootPrefixCls = global.getPrefixCls(undefined, getRootPrefixCls());
+      const rootPrefixCls = global.getRootPrefixCls();
       const iconPrefixCls = global.getIconPrefixCls();
       const theme = global.getTheme();
 
@@ -190,9 +181,4 @@ export function withConfirm(props: ModalFuncProps): ModalFuncProps {
     ...props,
     type: 'confirm',
   };
-}
-
-export function modalGlobalConfig({ rootPrefixCls }: { rootPrefixCls: string }) {
-  warning(false, 'Modal', 'Modal.config is deprecated. Please use ConfigProvider.config instead.');
-  defaultRootPrefixCls = rootPrefixCls;
 }

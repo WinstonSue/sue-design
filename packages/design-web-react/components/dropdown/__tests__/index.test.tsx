@@ -4,7 +4,6 @@ import type { TriggerProps } from '@rc-component/trigger';
 
 import type { DropDownProps } from '..';
 import Dropdown from '..';
-import { resetWarned } from '../../_util/warning';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
 import { act, fireEvent, render, waitFakeTimer } from '../../../tests/utils';
@@ -60,7 +59,7 @@ describe('Dropdown', () => {
       <Dropdown
         open
         menu={{ items }}
-        dropdownRender={(menu) => (
+        popupRender={(menu) => (
           <div>
             {menu}
             <div className="dropdown-custom-node">CUSTOM NODE</div>
@@ -109,29 +108,19 @@ describe('Dropdown', () => {
     jest.useRealTimers();
   });
 
-  it('should warn if use topCenter or bottomCenter', () => {
-    const error = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('should support top and bottom placement', () => {
     render(
       <div>
-        <Dropdown menu={{ items }} placement="bottomCenter">
-          <button type="button">bottomCenter</button>
+        <Dropdown menu={{ items }} placement="bottom">
+          <button type="button">bottom</button>
         </Dropdown>
-        <Dropdown menu={{ items }} placement="topCenter">
-          <button type="button">topCenter</button>
+        <Dropdown menu={{ items }} placement="top">
+          <button type="button">top</button>
         </Dropdown>
       </div>,
     );
-    expect(error).toHaveBeenCalledWith(
-      expect.stringContaining(
-        '[antd: Dropdown] `placement: bottomCenter` is deprecated. Please use `placement: bottom` instead.',
-      ),
-    );
-    expect(error).toHaveBeenCalledWith(
-      expect.stringContaining(
-        '[antd: Dropdown] `placement: topCenter` is deprecated. Please use `placement: top` instead.',
-      ),
-    );
-    error.mockRestore();
+    expect(document.querySelector('.ant-dropdown-placement-bottom')).toBeTruthy();
+    expect(document.querySelector('.ant-dropdown-placement-top')).toBeTruthy();
   });
 
   it.each([
@@ -220,10 +209,8 @@ describe('Dropdown', () => {
     jest.useRealTimers();
   });
 
-  it('legacy dropdownRender & legacy destroyPopupOnHide', () => {
-    resetWarned();
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    const dropdownRender = jest.fn((menu) => (
+  it('popupRender and destroyOnHidden', () => {
+    const popupRender = jest.fn((menu) => (
       <div className="custom-dropdown">
         {menu}
         <div className="extra-content">Extra Content</div>
@@ -233,8 +220,8 @@ describe('Dropdown', () => {
     const { container } = render(
       <Dropdown
         open
-        destroyPopupOnHide
-        dropdownRender={dropdownRender}
+        destroyOnHidden
+        popupRender={popupRender}
         menu={{
           items: [
             {
@@ -248,26 +235,17 @@ describe('Dropdown', () => {
       </Dropdown>,
     );
 
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Dropdown] `dropdownRender` is deprecated. Please use `popupRender` instead.',
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Dropdown] `destroyPopupOnHide` is deprecated. Please use `destroyOnHidden` instead.',
-    );
-
-    expect(dropdownRender).toHaveBeenCalled();
+    expect(popupRender).toHaveBeenCalled();
     expect(container.querySelector('.custom-dropdown')).toBeTruthy();
     expect(container.querySelector('.menu-item')).toBeTruthy();
     expect(container.querySelector('.extra-content')).toBeTruthy();
     expect(container.querySelector('.extra-content')?.textContent).toBe('Extra Content');
-
-    errorSpy.mockRestore();
   });
 
   it('not block ref', () => {
     const divRef = React.createRef<HTMLDivElement>();
     render(
-      <Dropdown open dropdownRender={() => <div ref={divRef} />}>
+      <Dropdown open popupRender={() => <div ref={divRef} />}>
         <a />
       </Dropdown>,
     );
@@ -486,7 +464,7 @@ describe('Dropdown', () => {
       return {
         root: { color: 'rgb(255, 0, 0)' },
         item: { color: 'rgb(0, 255, 0)' },
-        itemTitle: { color: placement === 'topCenter' ? 'rgb(255, 0, 0)' : 'rgb(0, 255, 0)' },
+        itemTitle: { color: placement === 'top' ? 'rgb(255, 0, 0)' : 'rgb(0, 255, 0)' },
         itemContent: { color: 'rgb(0, 255, 0)' },
         itemIcon: { color: 'rgb(255, 0, 0)' },
       };
@@ -514,7 +492,7 @@ describe('Dropdown', () => {
         ],
       },
       open: true,
-      placement: 'topCenter',
+      placement: 'top',
     };
     const { container, rerender } = render(
       <Dropdown {...baseProps} classNames={fnClassNames} styles={fnStyles}>
@@ -528,7 +506,7 @@ describe('Dropdown', () => {
     const itemContent = container.querySelector('.ant-dropdown-menu-title-content');
     const itemTitle = container.querySelector('.ant-dropdown-menu-item-group-title');
 
-    expect(root).toHaveClass('test-root-topCenter');
+    expect(root).toHaveClass('test-root-top');
     expect(item).toHaveClass('test-item');
     expect(itemIcon).toHaveClass('test-item-icon');
     expect(itemContent).toHaveClass('test-item-content');

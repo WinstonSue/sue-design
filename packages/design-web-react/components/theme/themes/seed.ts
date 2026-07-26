@@ -6,9 +6,6 @@ export const defaultPresetColors: PresetColorType = {
   cyan: '#13C2C2',
   green: '#52C41A',
   magenta: '#EB2F96',
-  /**
-   * @deprecated Use magenta instead
-   */
   pink: '#EB2F96',
   red: '#F5222D',
   orange: '#FA8C16',

@@ -5,10 +5,8 @@ import { computed } from 'vue'
 
 export type SearchConfigResult = [Ref<boolean>, Ref<SearchConfig>]
 
-// Convert `showSearch` to unique config
 export default function useSearchConfig(
   showSearch: Ref<CascaderProps['showSearch']>,
-  props: Ref<Pick<CascaderProps, 'autoClearSearchValue' | 'searchValue' | 'onSearch'>>,
 ): SearchConfigResult {
   const mergedShowSearch = computed<boolean>(() => {
     if (!showSearch.value) {
@@ -22,14 +20,9 @@ export default function useSearchConfig(
       return {}
     }
 
-    const { autoClearSearchValue, searchValue, onSearch } = props.value
-
     let config: SearchConfig = {
       matchInputWidth: true,
       limit: 50,
-      autoClearSearchValue,
-      searchValue,
-      onSearch,
     }
 
     if (showSearch.value && typeof showSearch.value === 'object') {

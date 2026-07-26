@@ -49,7 +49,7 @@ describe('AutoComplete children could be focus', () => {
   it('child.ref should work', () => {
     const mockRef = jest.fn();
     render(
-      <AutoComplete dataSource={[]}>
+      <AutoComplete options={[]}>
         <input ref={mockRef} />
       </AutoComplete>,
     );
@@ -59,7 +59,7 @@ describe('AutoComplete children could be focus', () => {
   it('child.ref instance should support be focused and blurred', () => {
     const inputRef = React.createRef<HTMLInputElement>();
     render(
-      <AutoComplete dataSource={[]}>
+      <AutoComplete options={[]}>
         <input ref={inputRef} />
       </AutoComplete>,
     );

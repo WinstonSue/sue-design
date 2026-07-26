@@ -13,7 +13,6 @@ import { usePrivateContext } from './context/PrivateContext.ts'
 import useActive from './hooks/useActive.ts'
 import useDirectionStyle from './hooks/useDirectionStyle.ts'
 import Icon from './Icon.tsx'
-import { warnItemProp } from './utils/warnUtil.ts'
 
 export interface MenuItemProps extends Omit<MenuItemType, 'label' | 'key'> {
   /** @private Internal filled key. Do not set it directly */
@@ -21,9 +20,6 @@ export interface MenuItemProps extends Omit<MenuItemType, 'label' | 'key'> {
 
   /** @private Do not use. Private warning empty usage */
   warnKey?: boolean
-
-  /** @deprecated No place to use this. Should remove */
-  attribute?: Record<string, string>
 
   /** @private Origin item config from items prop */
   itemData?: ItemData
@@ -41,12 +37,8 @@ const LegacyMenuItem = defineComponent<{
 }>(
   (props, { slots, attrs }) => {
     return () => {
-      const { title, attribute, ...restProps } = attrs
+      const { title, ...restProps } = attrs
       const { elementRef } = props
-      // Here the props are eventually passed to the DOM element.
-      // React does not recognize non-standard attributes.
-      // Therefore, remove the props that is not used here.
-      // ref: https://github.com/ant-design/ant-design/issues/41395
       const passedProps = omit(restProps, [
         'eventKey',
         'popupClassName',
@@ -54,11 +46,8 @@ const LegacyMenuItem = defineComponent<{
         'onTitleClick',
       ])
 
-      warning(!attribute, '`attribute` of Menu.Item is deprecated. Please pass attribute directly.')
-
       return (
         <Overflow.Item
-          {...attribute as any}
           title={typeof title === 'string' ? title : undefined}
           {...passedProps}
           ref={elementRef}
@@ -106,7 +95,6 @@ const InternalMenuItem = defineComponent<MenuItemProps>(
       return {
         key: eventKey.value,
         keyPath: connectedKeys.value,
-        item: legacyMenuItemRef.value,
         domEvent: e,
         itemData,
       }
@@ -134,7 +122,7 @@ const InternalMenuItem = defineComponent<MenuItemProps>(
       }
       const info = getEventInfo(e)
 
-      props?.onClick?.(warnItemProp(info as any) as any)
+      props?.onClick?.(info as any)
       menuContext?.value?.onItemClick?.(info as any)
     }
 
@@ -144,7 +132,7 @@ const InternalMenuItem = defineComponent<MenuItemProps>(
         const info = getEventInfo(e)
 
         // Legacy. Key will also trigger click event
-        props?.onClick?.(warnItemProp(info as any) as any)
+        props?.onClick?.(info as any)
         menuContext?.value?.onItemClick?.(info as any)
       }
     }

@@ -11,7 +11,7 @@ import Button from '../../button';
 import ConfigProvider, { defaultPrefixCls } from '../../config-provider';
 import DatePicker from '../../date-picker';
 import Input from '../../input';
-import Group from '../../input/Group';
+import Space from '../../space';
 import Radio from '../../radio';
 import Switch from '../../switch';
 import { genCssVar } from '../../theme/util/genStyleUtils';
@@ -241,15 +241,15 @@ describe('Tooltip', () => {
     const ref = React.createRef<any>();
     const { container } = render(
       <Tooltip title="hello" onOpenChange={onOpenChange} ref={ref}>
-        <Group>
+        <Space.Compact>
           <Input style={{ width: '50%' }} />
           <Input style={{ width: '50%' }} />
-        </Group>
+        </Space.Compact>
       </Tooltip>,
     );
 
-    expect(container.getElementsByClassName('ant-input-group')).toHaveLength(1);
-    const inputGroup = container.getElementsByClassName('ant-input-group')[0];
+    expect(container.getElementsByClassName('ant-space-compact')).toHaveLength(1);
+    const inputGroup = container.getElementsByClassName('ant-space-compact')[0];
     fireEvent.mouseEnter(inputGroup);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(true);
@@ -450,28 +450,6 @@ describe('Tooltip', () => {
     await waitFakeTimer();
     expect(isTooltipOpen()).toBeFalsy();
     expect(container.querySelector('.ant-tooltip-open')).toBeNull();
-  });
-
-  it('deprecated warning', async () => {
-    resetWarned();
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    const { rerender } = render(
-      <Tooltip open title="bamboo">
-        <a />
-      </Tooltip>,
-    );
-    await waitFakeTimer();
-
-    rerender(
-      <Tooltip destroyTooltipOnHide title="bamboo">
-        test
-      </Tooltip>,
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Tooltip] `destroyTooltipOnHide` is deprecated. Please use `destroyOnHidden` instead.',
-    );
-
-    errSpy.mockRestore();
   });
 
   it('not inject className when children className is not string type', () => {

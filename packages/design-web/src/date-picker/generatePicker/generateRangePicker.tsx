@@ -44,7 +44,6 @@ export interface RangePickerSlots {
   suffixIcon?: () => any
   renderExtraFooter?: (mode: PickerMode) => any
   panelRender?: (originPanel: VueNode) => any
-  inputRender?: (props: Record<string, any>) => any
   cellRender?: (ctx: { current: AnyObject, info: any }) => any
   [key: string]: any
 }
@@ -276,9 +275,6 @@ function generateRangePicker<DateType extends AnyObject = AnyObject>(generateCon
           ? (panel: VueNode) => resolveRender('panelRender', [panel], panel)
           : undefined
 
-        const inputRender = slots.inputRender || (props as any).inputRender
-          ? (inputProps: Record<string, any>) => resolveRender('inputRender', [inputProps], inputProps)
-          : undefined
         const _contextSeparator = getSlotPropsFnRun({}, {
           separator: contextSeparator?.value,
         }, 'separator', false)
@@ -340,7 +336,6 @@ function generateRangePicker<DateType extends AnyObject = AnyObject>(generateCon
               cellRender={cellRender}
               renderExtraFooter={renderExtraFooter as any}
               panelRender={panelRender as any}
-              inputRender={inputRender}
             />
           </ContextIsolator>
         )

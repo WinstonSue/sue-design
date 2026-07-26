@@ -3,7 +3,6 @@ import { createPortal } from 'react-dom';
 
 import type { InputProps, InputRef } from '..';
 import Input from '..';
-import { resetWarned } from '../../_util/warning';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
 import { fireEvent, render, waitFor } from '../../../tests/utils';
@@ -23,10 +22,8 @@ describe('Input', () => {
   });
 
   mountTest(Input);
-  mountTest(Input.Group);
 
   rtlTest(Input);
-  rtlTest(Input.Group);
 
   it('should support maxLength', () => {
     const { asFragment } = render(<Input maxLength={3} />);
@@ -119,15 +116,6 @@ describe('Input', () => {
     expect(container.querySelector('input')?.selectionStart).toBe(5);
     expect(container.querySelector('input')?.selectionEnd).toBe(5);
   });
-
-  it('warning for Input.Group', () => {
-    resetWarned();
-    render(<Input.Group />);
-
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Input.Group] `Input.Group` is deprecated. Please use `Space.Compact` instead.',
-    );
-  });
 });
 
 describe('prefix and suffix', () => {
@@ -218,7 +206,7 @@ describe('prefix and suffix', () => {
 });
 
 describe('Input setting hidden', () => {
-  it('should support hidden when has prefix or suffix or showCount or allowClear or addonBefore or addonAfter', () => {
+  it('should support hidden when has prefix or suffix or showCount or allowClear', () => {
     const { container } = render(
       <>
         <Input
@@ -228,8 +216,6 @@ describe('Input setting hidden', () => {
           allowClear
           prefix="11"
           suffix="22"
-          addonBefore="http://"
-          addonAfter=".com"
           defaultValue="mysite1"
         />
         <Input.Search
@@ -536,40 +522,7 @@ describe('Input allowClear', () => {
         />
         <Input
           value="123"
-          addonAfter="addon"
-          showCount
-          prefix="prefix"
-          suffix="suffix"
           className="custom-class"
-          style={{ backgroundColor: 'red' }}
-          classNames={{
-            input: 'custom-input',
-            prefix: 'custom-prefix',
-            suffix: 'custom-suffix',
-            count: 'custom-count',
-          }}
-          styles={{
-            input: { color: 'red' },
-            prefix: { color: 'blue' },
-            suffix: { color: 'yellow' },
-            count: { color: 'green' },
-          }}
-        />
-        <Input
-          value="123"
-          className="custom-class"
-          style={{ backgroundColor: 'red' }}
-          classNames={{
-            input: 'custom-input',
-          }}
-          styles={{
-            input: { color: 'red' },
-          }}
-        />
-        <Input
-          value="123"
-          className="custom-class"
-          addonAfter="addon"
           style={{ backgroundColor: 'red' }}
           classNames={{
             input: 'custom-input',
@@ -596,20 +549,9 @@ describe('Input allowClear', () => {
     expect(container.querySelector('input')).not.toHaveStyle('background-color: transparent');
   });
 
-  it('legacy bordered should work', () => {
-    const errSpy = jest.spyOn(console, 'error');
-    const { container } = render(<Input bordered={false} />);
+  it('variant borderless should work', () => {
+    const { container } = render(<Input variant="borderless" />);
     expect(container.querySelector('input')).toHaveClass('ant-input-borderless');
-    expect(errSpy).toHaveBeenCalledWith(expect.stringContaining('`bordered` is deprecated'));
-    errSpy.mockRestore();
-  });
-
-  it('legacy addon should work', () => {
-    const errSpy = jest.spyOn(console, 'error');
-    render(<Input addonAfter="addonAfter" addonBefore="addonBefore" />);
-    expect(errSpy).toHaveBeenCalledWith(expect.stringContaining('`addonAfter` is deprecated'));
-    expect(errSpy).toHaveBeenCalledWith(expect.stringContaining('`addonBefore` is deprecated'));
-    errSpy.mockRestore();
   });
 });
 

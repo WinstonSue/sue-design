@@ -118,9 +118,6 @@ export interface MentionsRef {
   focus: VoidFunction
   blur: VoidFunction
 
-  /** @deprecated It may not work as expected */
-  textarea: HTMLTextAreaElement | null
-
   nativeElement: HTMLElement
 }
 
@@ -155,7 +152,6 @@ const InternalMentions = defineComponent<InternalMentionsProps>(
     expose({
       focus: () => textareaRef.value?.focus?.(),
       blur: () => textareaRef.value?.blur?.(),
-      textarea: computed(() => textareaRef.value?.resizableTextArea?.textArea),
       nativeElement: containerRef,
     })
 
@@ -639,7 +635,7 @@ const Mentions = defineComponent<MentionsProps>(
     expose({
       focus: () => mentionRef.value?.focus?.(),
       blur: () => mentionRef.value?.blur?.(),
-      textarea: computed(() => mentionRef.value?.textarea || null),
+      textarea: computed(() => mentionRef.value?.nativeElement || null),
       nativeElement: computed(() => holderRef.value?.nativeElement || mentionRef.value?.nativeElement),
     })
 

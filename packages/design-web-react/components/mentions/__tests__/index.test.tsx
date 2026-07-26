@@ -1,6 +1,6 @@
 import React from 'react';
 
-import Mentions, { Option } from '..';
+import Mentions from '..';
 import focusTest from '../../../tests/shared/focusTest';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
@@ -9,6 +9,12 @@ import ConfigProvider from '../../config-provider';
 import Form from '../../form';
 
 const { getMentions } = Mentions;
+
+const defaultOptions = [
+  { value: 'afc163', label: 'Afc163' },
+  { value: 'zombieJ', label: 'ZombieJ' },
+  { value: 'yesmeck', label: 'Yesmeck' },
+];
 
 function simulateInput(wrapper: ReturnType<typeof render>, text: string, keyEvent?: Event): void {
   const lastChar = text[text.length - 1];
@@ -132,27 +138,9 @@ describe('Mentions', () => {
     });
   });
 
-  it('warning if use Mentions.Option', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(
-      <Mentions style={{ width: '100%' }} defaultValue="@afc163">
-        <Option value="afc163">afc163</Option>
-        <Option value="zombieJ">zombieJ</Option>
-        <Option value="yesmeck">yesmeck</Option>
-      </Mentions>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Mentions] `Mentions.Option` is deprecated. Please use `options` instead.',
-    );
-  });
-
-  it('do not lose label when use children Option', () => {
+  it('renders options labels in dropdown', () => {
     const wrapper = render(
-      <Mentions style={{ width: '100%' }}>
-        <Mentions.Option value="afc163">Afc163</Mentions.Option>
-        <Mentions.Option value="zombieJ">ZombieJ</Mentions.Option>
-        <Mentions.Option value="yesmeck">Yesmeck</Mentions.Option>
-      </Mentions>,
+      <Mentions style={{ width: '100%' }} options={defaultOptions} />,
     );
     simulateInput(wrapper, '@');
     const { container } = wrapper;
@@ -199,11 +187,7 @@ describe('Mentions', () => {
         textarea: { background: 'blue' },
       };
       const wrapper = render(
-        <Mentions styles={styles} classNames={customClassNames}>
-          <Mentions.Option value="afc163">Afc163</Mentions.Option>
-          <Mentions.Option value="zombieJ">ZombieJ</Mentions.Option>
-          <Mentions.Option value="yesmeck">Yesmeck</Mentions.Option>
-        </Mentions>,
+        <Mentions styles={styles} classNames={customClassNames} options={defaultOptions} />,
       );
       simulateInput(wrapper, '@');
       const { container } = wrapper;

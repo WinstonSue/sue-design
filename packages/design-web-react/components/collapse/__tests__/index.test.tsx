@@ -290,7 +290,7 @@ describe('Collapse', () => {
     });
   });
 
-  describe('expandIconPlacement and expandIconPosition behavior', () => {
+  describe('expandIconPlacement behavior', () => {
     let consoleErrorSpy: jest.SpyInstance;
 
     beforeEach(() => {
@@ -301,38 +301,16 @@ describe('Collapse', () => {
       consoleErrorSpy.mockRestore();
     });
     it.each([
-      { props: {}, expectedClass: 'ant-collapse-icon-placement-start', shouldWarn: false },
+      { props: {}, expectedClass: 'ant-collapse-icon-placement-start' },
       {
         props: { expandIconPlacement: 'start' },
         expectedClass: 'ant-collapse-icon-placement-start',
-        shouldWarn: false,
       },
       {
         props: { expandIconPlacement: 'end' },
         expectedClass: 'ant-collapse-icon-placement-end',
-        shouldWarn: false,
       },
-      {
-        props: { expandIconPosition: 'start' },
-        expectedClass: 'ant-collapse-icon-placement-start',
-        shouldWarn: true,
-      },
-      {
-        props: { expandIconPosition: 'end' },
-        expectedClass: 'ant-collapse-icon-placement-end',
-        shouldWarn: true,
-      },
-      {
-        props: { expandIconPosition: 'start', expandIconPlacement: 'end' },
-        expectedClass: 'ant-collapse-icon-placement-end',
-        shouldWarn: true,
-      },
-      {
-        props: { expandIconPosition: 'end', expandIconPlacement: 'start' },
-        expectedClass: 'ant-collapse-icon-placement-start',
-        shouldWarn: true,
-      },
-    ])('should render with $expectedClass for %j', ({ props, expectedClass, shouldWarn }) => {
+    ])('should render with $expectedClass for %j', ({ props, expectedClass }) => {
       const { container } = render(
         <Collapse
           {...props}
@@ -341,14 +319,7 @@ describe('Collapse', () => {
       );
 
       expect(container.querySelector('.ant-collapse')).toHaveClass(expectedClass);
-
-      if (shouldWarn) {
-        expect(consoleErrorSpy).toHaveBeenCalledWith(
-          'Warning: [antd: Collapse] `expandIconPosition` is deprecated. Please use `expandIconPlacement` instead.',
-        );
-      } else {
-        expect(consoleErrorSpy).not.toHaveBeenCalled();
-      }
+      expect(consoleErrorSpy).not.toHaveBeenCalled();
     });
   });
 });

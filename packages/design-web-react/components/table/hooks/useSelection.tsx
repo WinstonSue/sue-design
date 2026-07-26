@@ -84,10 +84,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
     getTitleCheckboxProps,
     onChange: onSelectionChange,
     onSelect,
-    onSelectAll,
-    onSelectInvert,
-    onSelectNone,
-    onSelectMultiple,
     columnWidth: selectionColWidth,
     type: selectionType,
     selections,
@@ -334,11 +330,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
             });
 
             const keys = Array.from(keySet);
-            if (onSelectInvert) {
-              warning.deprecated(false, 'onSelectInvert', 'onChange');
-              onSelectInvert(keys);
-            }
-
             setSelectedKeys(keys, 'invert');
           },
         };
@@ -347,7 +338,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
           key: 'none',
           text: tableLocale.selectNone,
           onSelect() {
-            onSelectNone?.();
             setSelectedKeys(
               Array.from(derivedSelectedKeySet).filter((key) => {
                 const checkProps = checkboxPropsMap.get(key);
@@ -380,7 +370,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
     data,
     pageData,
     getRowKey,
-    onSelectInvert,
     setSelectedKeys,
   ]);
 
@@ -431,12 +420,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
         }
 
         const keys = Array.from(keySet);
-
-        onSelectAll?.(
-          !checkedCurrentAll,
-          keys.map<RecordType>(getRecordByKey),
-          changeKeys.map<RecordType>(getRecordByKey),
-        );
 
         setSelectedKeys(keys, 'all');
         updatePrevSelectedIndex(null);
@@ -602,12 +585,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
                     const changedKeys = multipleSelect(currentSelectedIndex, recordKeys, keySet);
                     const keys = Array.from(keySet);
 
-                    onSelectMultiple?.(
-                      !checked,
-                      keys.map<RecordType>(getRecordByKey),
-                      changedKeys.map<RecordType>(getRecordByKey),
-                    );
-
                     setSelectedKeys(keys, 'multiple');
                   } else {
                     // Single record selected
@@ -763,7 +740,6 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
       mergedSelections,
       expandType,
       checkboxPropsMap,
-      onSelectMultiple,
       triggerSingleSelection,
       isCheckboxDisabled,
     ],

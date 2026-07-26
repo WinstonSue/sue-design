@@ -312,7 +312,7 @@ describe('Table.filter', () => {
             columns: [
               {
                 ...column,
-                filterDropdownOpen: true,
+                filterDropdownProps: { open: true },
               },
             ],
           }),
@@ -325,7 +325,7 @@ describe('Table.filter', () => {
             columns: [
               {
                 ...column,
-                filterDropdownOpen: false,
+                filterDropdownProps: { open: false },
               },
             ],
           }),
@@ -351,7 +351,7 @@ describe('Table.filter', () => {
       columns: [
         {
           ...myColumn,
-          filterDropdownOpen: true,
+          filterDropdownProps: { open: true },
         },
       ],
     };
@@ -1300,7 +1300,7 @@ describe('Table.filter', () => {
         columns: [
           {
             ...column,
-            filterDropdownOpen: true,
+            filterDropdownProps: { open: true },
           },
         ],
         getPopupContainer,
@@ -1318,7 +1318,7 @@ describe('Table.filter', () => {
           columns: [
             {
               ...column,
-              filterDropdownOpen: true,
+              filterDropdownProps: { open: true },
             },
           ],
         })}
@@ -1537,7 +1537,7 @@ describe('Table.filter', () => {
         columns: [
           {
             ...column,
-            filterDropdownOpen: true,
+            filterDropdownProps: { open: true },
             filterSearch: true,
             filterMode: 'tree',
           },

@@ -11,7 +11,6 @@ import ContextIsolator from '../../_util/ContextIsolator';
 import { useAllowClear, useZIndex } from '../../_util/hooks';
 import { getMergedStatus, getStatusClassNames } from '../../_util/statusUtils';
 import type { AnyObject } from '../../_util/type';
-import { devUseWarning } from '../../_util/warning';
 import { ConfigContext } from '../../config-provider';
 import { useComponentConfig } from '../../config-provider/context';
 import DisabledContext from '../../config-provider/DisabledContext';
@@ -66,7 +65,6 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
         style,
         className,
         size: customizeSize,
-        bordered,
         placement,
         placeholder,
         disabled: customDisabled,
@@ -75,13 +73,9 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
         onCalendarChange,
         classNames,
         styles,
-        dropdownClassName,
-        popupClassName,
-        popupStyle,
         rootClassName,
         suffixIcon,
         allowClear,
-        clearIcon,
         ...restProps
       } = props;
 
@@ -90,26 +84,6 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
         clearIcon: contextClearIcon,
         allowClear: contextAllowClear,
       } = useComponentConfig(displayName === TIMEPICKER ? 'timePicker' : 'datePicker');
-
-      // ====================== Warning =======================
-      if (process.env.NODE_ENV !== 'production') {
-        const warning = devUseWarning(displayName);
-        warning(
-          picker !== 'quarter',
-          'deprecated',
-          `DatePicker.${displayName} is legacy usage. Please use DatePicker[picker='${picker}'] directly.`,
-        );
-        const deprecatedProps = {
-          dropdownClassName: 'classNames.popup.root',
-          popupClassName: 'classNames.popup.root',
-          popupStyle: 'styles.popup.root',
-          bordered: 'variant',
-          onSelect: 'onCalendarChange',
-        };
-        Object.entries(deprecatedProps).forEach(([oldProp, newProp]) => {
-          warning.deprecated(!(oldProp in props), oldProp, newProp);
-        });
-      }
 
       const {
         getPrefixCls,
@@ -144,14 +118,12 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
         pickerType,
         classNames,
         styles,
-        popupClassName || dropdownClassName,
-        popupStyle,
         mergedProps,
       );
 
       const innerRef = React.useRef<PickerRef>(null);
 
-      const [variant, enableVariantCls] = useVariant('datePicker', customVariant, bordered);
+      const [variant, enableVariantCls] = useVariant('datePicker', customVariant);
 
       const rootCls = useCSSVarCls(prefixCls);
       const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
@@ -168,25 +140,11 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
 
       const rootPrefixCls = getPrefixCls();
 
-      // ==================== Legacy =====================
-      const { onSelect, multiple } = restProps as TimePickerProps;
-      const hasLegacyOnSelect = onSelect && picker === 'time' && !multiple;
-
-      const onInternalCalendarChange: typeof onCalendarChange = (date, dateStr, info) => {
-        onCalendarChange?.(date, dateStr, info);
-
-        if (hasLegacyOnSelect) {
-          onSelect(date as any);
-        }
-      };
-
       // ===================== Icon =====================
       const [, removeIcon] = useIcons(props, prefixCls);
 
       const mergedAllowClear = useAllowClear({
-        componentName: displayName,
         allowClear,
-        clearIcon,
         contextAllowClear,
         contextClearIcon,
         defaultAllowClear: true,
@@ -224,7 +182,7 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
             superNextIcon={<span className={`${prefixCls}-super-next-icon`} />}
             transitionName={`${rootPrefixCls}-slide-up`}
             picker={picker}
-            onCalendarChange={onInternalCalendarChange}
+            onCalendarChange={onCalendarChange}
             {...additionalProps}
             {...restProps}
             locale={locale!.lang}

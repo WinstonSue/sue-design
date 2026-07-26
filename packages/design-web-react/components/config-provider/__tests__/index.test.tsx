@@ -20,16 +20,6 @@ describe('ConfigProvider', () => {
     </ConfigProvider>
   ));
 
-  it('autoInsertSpaceInButton', () => {
-    const text = '确定';
-    const { container } = render(
-      <ConfigProvider autoInsertSpaceInButton={false}>
-        <Button>{text}</Button>
-      </ConfigProvider>,
-    );
-    expect(container.querySelector<HTMLSpanElement>('span')?.innerHTML).toBe(text);
-  });
-
   it('button.autoInsertSpace', () => {
     const text = '确定';
     const { container } = render(
@@ -166,9 +156,8 @@ describe('ConfigProvider', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     const warnSpy = jest.spyOn(console, 'warn').mockImplementation(() => {});
 
-    render(<ConfigProvider dropdownMatchSelectWidth warning={{ strict: false }} />);
+    render(<ConfigProvider warning={{ strict: false }} />);
     expect(errSpy).not.toHaveBeenCalled();
-    expect(warnSpy).toHaveBeenCalled();
 
     errSpy.mockRestore();
     warnSpy.mockRestore();

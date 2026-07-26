@@ -1,11 +1,8 @@
 import InternalAvatar from './Avatar';
-import type { AvatarGroupProps } from './AvatarGroup';
 import AvatarGroup from './AvatarGroup';
 
 export type { AvatarProps } from './Avatar';
-
-/** @deprecated Please use `AvatarGroupProps` */
-export type GroupProps = AvatarGroupProps;
+export type { AvatarGroupProps } from './AvatarGroup';
 
 type CompoundedComponent = typeof InternalAvatar & {
   Group: typeof AvatarGroup;

@@ -12,10 +12,6 @@ export interface CellProps {
   className?: string;
   component: string;
   style?: React.CSSProperties;
-  /** @deprecated Please use `styles.label` instead */
-  labelStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.content` instead */
-  contentStyle?: React.CSSProperties;
   classNames?: CellSemanticType['classNames'];
   styles?: CellSemanticType['styles'];
   bordered?: boolean;
@@ -32,8 +28,6 @@ const Cell: React.FC<CellProps> = (props) => {
     span,
     className,
     style,
-    labelStyle,
-    contentStyle,
     bordered,
     label,
     content,
@@ -56,8 +50,8 @@ const Cell: React.FC<CellProps> = (props) => {
     },
   );
 
-  const mergedLabelStyle: React.CSSProperties = { ...labelStyle, ...mergedStyles.label };
-  const mergedContentStyle: React.CSSProperties = { ...contentStyle, ...mergedStyles.content };
+  const mergedLabelStyle: React.CSSProperties = { ...mergedStyles.label };
+  const mergedContentStyle: React.CSSProperties = { ...mergedStyles.content };
 
   if (bordered) {
     // The cell element (<th>/<td>) carries the `ant-descriptions-item-label`

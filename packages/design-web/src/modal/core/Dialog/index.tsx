@@ -1,7 +1,6 @@
 import type { CSSProperties } from 'vue'
 import type { IDialogPropTypes } from '../IDialogPropTypes'
 import type { ContentRef } from './Content/Panel'
-import { warning } from '../../../_util/core'
 import contains from '../../../_util/core/Dom/contains'
 import pickAttrs from '../../../_util/core/pickAttrs'
 import { defineComponent, nextTick, shallowRef, useId, watch } from 'vue'
@@ -22,15 +21,6 @@ const defaults = {
 
 const Dialog = defineComponent<IDialogPropTypes>(
   (props = defaults, { expose, slots }) => {
-    if (process.env.NODE_ENV !== 'production') {
-      ['wrapStyle', 'bodyStyle', 'maskStyle'].forEach((prop) => {
-        warning(!(prop in props && (props as any)[prop]), `${prop} is deprecated, please use styles instead.`)
-      })
-      if ('wrapClassName' in props && props.wrapClassName) {
-        warning(false, `wrapClassName is deprecated, please use classNames instead.`)
-      }
-    }
-
     const lastOutSideActiveElementRef = shallowRef<HTMLDivElement | null>(null)
     const wrapperRef = shallowRef<HTMLDivElement>()
     const contentRef = shallowRef<ContentRef>()

@@ -467,12 +467,6 @@ describe('mentions', () => {
     expect(document.querySelector('textarea')?.readOnly).toBe(true)
   })
 
-  // === Option export ===
-
-  it('exports Option component', () => {
-    expect(Mentions.Option).toBeTruthy()
-  })
-
   // === install ===
 
   it('has install method', () => {

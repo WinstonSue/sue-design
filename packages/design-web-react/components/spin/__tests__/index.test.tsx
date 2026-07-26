@@ -115,114 +115,41 @@ describe('Spin', () => {
     const customStyles = {
       root: { background: 'rgb(255, 0, 0)' },
       indicator: { color: 'rgb(0, 0, 255)' },
-      mask: { background: 'rgb(0, 255, 0)' },
     };
     const customClassNames = {
       root: 'custom-root',
       indicator: 'custom-indicator',
-      mask: 'custom-mask',
     };
     const { container } = render(<Spin styles={customStyles} classNames={customClassNames} />);
     const { container: fullscreenContainer } = render(
       <Spin fullscreen styles={customStyles} classNames={customClassNames} />,
     );
     expect(container.querySelector('.custom-root'))?.toHaveStyle('background: rgb(255, 0, 0)');
-    expect(fullscreenContainer.querySelector('.custom-mask'))?.toHaveStyle(
-      'background: rgb(0, 255, 0)',
+    expect(fullscreenContainer.querySelector('.custom-root'))?.toHaveStyle(
+      'background: rgb(255, 0, 0)',
     );
     expect(fullscreenContainer.querySelector('.custom-indicator'))?.toHaveStyle(
       'color: rgb(0, 0, 255)',
     );
   });
 
-  describe('deprecated API warnings', () => {
-    it('should warn when using deprecated tip prop', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('should use description', () => {
+    const { container } = render(
+      <Spin description="Loading...">
+        <div>content</div>
+      </Spin>,
+    );
 
-      render(
-        <Spin tip="Loading...">
-          <div>content</div>
-        </Spin>,
-      );
+    expect(container.querySelector('.ant-spin-description')?.textContent).toBe('Loading...');
+  });
 
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `tip` is deprecated. Please use `description` instead.',
-      );
+  it('should apply classNames.root on nested spin', () => {
+    const { container } = render(
+      <Spin classNames={{ root: 'custom-wrapper' }}>
+        <div>content</div>
+      </Spin>,
+    );
 
-      errSpy.mockRestore();
-    });
-
-    it('should warn when using deprecated tip in classNames', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-      render(<Spin classNames={{ tip: 'custom-tip' }} />);
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `classNames.tip and styles.tip` is deprecated. Please use `classNames.description and styles.description` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
-
-    it('should warn when using deprecated tip in styles', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-      render(<Spin styles={{ tip: { color: 'blue' } }} />);
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `classNames.tip and styles.tip` is deprecated. Please use `classNames.description and styles.description` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
-
-    it('should warn when using deprecated mask in classNames', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-      render(<Spin classNames={{ mask: 'custom-mask' }} />);
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `classNames.mask and styles.mask` is deprecated. Please use `classNames.root and styles.root` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
-
-    it('should warn when using deprecated mask in styles', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-      render(<Spin styles={{ mask: { background: 'red' } }} />);
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `classNames.mask and styles.mask` is deprecated. Please use `classNames.root and styles.root` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
-
-    it('should use description instead of tip', () => {
-      const { container } = render(
-        <Spin description="Loading...">
-          <div>content</div>
-        </Spin>,
-      );
-
-      expect(container.querySelector('.ant-spin-description')?.textContent).toBe('Loading...');
-    });
-
-    it('should warning when using wrapperClassName', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      render(
-        <Spin wrapperClassName="custom-wrapper">
-          <div>content</div>
-        </Spin>,
-      );
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Spin] `wrapperClassName` is deprecated. Please use `classNames.root` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
+    expect(container.querySelector('.custom-wrapper')).toBeTruthy();
   });
 });

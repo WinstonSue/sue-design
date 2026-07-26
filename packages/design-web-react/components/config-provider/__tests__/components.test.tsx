@@ -8,10 +8,11 @@ import Alert from '../../alert';
 import Anchor from '../../anchor';
 import AutoComplete from '../../auto-complete';
 import Avatar from '../../avatar';
-import BackTop from '../../back-top';
+import BackTop from '../../float-button/BackTop';
 import Badge from '../../badge';
 import Breadcrumb from '../../breadcrumb';
 import Button from '../../button';
+import Space from '../../space';
 import Calendar from '../../calendar';
 import Card from '../../card';
 import Carousel from '../../carousel';
@@ -23,6 +24,7 @@ import DatePicker from '../../date-picker';
 import Divider from '../../divider';
 import Drawer from '../../drawer';
 import Dropdown from '../../dropdown';
+import DropdownButton from '../../dropdown/dropdown-button';
 import Empty from '../../empty';
 import Form from '../../form';
 import { Col, Row } from '../../grid';
@@ -169,20 +171,23 @@ describe('ConfigProvider', () => {
 
     // Breadcrumb
     testPair('Breadcrumb', (props) => (
-      <Breadcrumb {...props}>
-        <Breadcrumb.Item {...props}>Bamboo</Breadcrumb.Item>
-        <Breadcrumb.Item {...props}>Light</Breadcrumb.Item>
-      </Breadcrumb>
+      <Breadcrumb
+        {...props}
+        items={[
+          { title: 'Bamboo', ...props },
+          { title: 'Light', ...props },
+        ]}
+      />
     ));
 
     // Button
     testPair('Button', (props) => (
       <div>
         <Button {...props}>Bamboo</Button>
-        <Button.Group {...props}>
+        <Space.Compact {...props}>
           <Button {...props}>Little</Button>
           <Button {...props}>Light</Button>
-        </Button.Group>
+        </Space.Compact>
       </div>
     ));
 
@@ -277,7 +282,7 @@ describe('ConfigProvider', () => {
     testPair('Drawer', (props) => <Drawer {...props} open getContainer={false} />);
 
     // Dropdown
-    testPair('Dropdown', (props) => <Dropdown.Button {...props}>Light</Dropdown.Button>);
+    testPair('Dropdown', (props) => <DropdownButton {...props}>Light</DropdownButton>);
 
     // Form
     testPair('Form', (props) => (
@@ -307,10 +312,10 @@ describe('ConfigProvider', () => {
     // Input
     testPair('Input', (props) => (
       <div>
-        <Input.Group {...props}>
+        <Space.Compact {...props}>
           <Input {...props} />
           <Input.Search {...props} />
-        </Input.Group>
+        </Space.Compact>
         <Input.Password {...props} />
         <Input.TextArea {...props} />
       </div>
@@ -497,7 +502,7 @@ describe('ConfigProvider', () => {
               children: [{ text: 'Green', value: 'Green' }],
             },
           ],
-          filterDropdownOpen: true,
+          filterDropdownProps: { open: true },
           onFilter: (value, record) => record.name.indexOf(value) === 0,
           sorter: (a, b) => a.name.length - b.name.length,
         },
@@ -513,9 +518,7 @@ describe('ConfigProvider', () => {
 
     // Tabs
     testPair('Tabs', (props) => (
-      <Tabs {...props}>
-        <Tabs.TabPane tab="Bamboo" key="Light" />
-      </Tabs>
+      <Tabs {...props} items={[{ key: 'Light', label: 'Bamboo' }]} />
     ));
 
     // Tags
@@ -533,9 +536,7 @@ describe('ConfigProvider', () => {
 
     // Timeline
     testPair('Timeline', (props) => (
-      <Timeline {...props}>
-        <Timeline.Item {...props}>Bamboo</Timeline.Item>
-      </Timeline>
+      <Timeline {...props} items={[{ content: 'Bamboo', ...props }]} />
     ));
 
     // Tooltip

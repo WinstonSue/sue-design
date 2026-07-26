@@ -80,11 +80,6 @@ export interface BaseRangePickerProps<DateType extends object>
 
   // Preset
   presets?: ValueDate<Exclude<RangeValueType<DateType>, null>>[]
-  /** @deprecated Please use `presets` instead */
-  ranges?: Record<
-    string,
-    Exclude<RangeValueType<DateType>, null> | (() => Exclude<RangeValueType<DateType>, null>)
-  >
 
   // Control
   disabled?: boolean | [boolean, boolean]
@@ -172,7 +167,6 @@ const RangePicker = defineComponent(
     const generateConfig = computed(() => fp.value.generateConfig)
     const picker = computed(() => fp.value.picker)
     const showNow = computed(() => fp.value.showNow)
-    const showToday = computed(() => fp.value.showToday)
     const showTime = computed(() => fp.value.showTime)
     const mode = computed(() => fp.value.mode)
     const onPanelChange = computed(() => fp.value.onPanelChange)
@@ -187,11 +181,8 @@ const RangePicker = defineComponent(
     const onFocus = computed(() => fp.value.onFocus)
     const onBlur = computed(() => fp.value.onBlur)
     const presets = computed(() => fp.value.presets)
-    const ranges = computed(() => props.ranges)
     const components = computed(() => fp.value.components)
     const cellRender = computed(() => fp.value.cellRender)
-    const dateRender = computed(() => fp.value.dateRender)
-    const monthCellRender = computed(() => fp.value.monthCellRender)
     const onClick = computed(() => fp.value.onClick)
 
     // ========================= Refs =========================
@@ -334,7 +325,7 @@ const RangePicker = defineComponent(
     const multiplePanel = computed(() => internalMode.value === picker.value && internalMode.value !== 'time')
 
     // ======================= Show Now =======================
-    const mergedShowNow = useShowNow(picker as any, mergedMode as any, showNow, showToday, ref(true))
+    const mergedShowNow = useShowNow(picker as any, mergedMode as any, showNow, ref(true))
 
     // ======================== Value =========================
     const [
@@ -520,7 +511,7 @@ const RangePicker = defineComponent(
     }
 
     // ======================= Presets ========================
-    const presetList = usePresets(presets, ranges)
+    const presetList = usePresets(presets)
 
     const onPresetHover = (nextValues: RangeValueType<any> | null) => {
       onSetHover(nextValues, 'preset')
@@ -613,8 +604,6 @@ const RangePicker = defineComponent(
     // >>> cellRender
     const onInternalCellRender = useCellRender(
       cellRender,
-      dateRender,
-      monthCellRender,
       computed(() => getActiveRange(activeIndex.value)),
     )
 

@@ -6,7 +6,6 @@ import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isNonNullable, isNumber } from '../_util/is';
 import type { GetProp, GetProps, LiteralUnion } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import Steps from '../steps';
 import type { StepsProps, StepsSemanticType } from '../steps';
@@ -20,16 +19,13 @@ const stepInternalContext = {
   itemComponent: 'li',
 };
 
-export type ItemPosition = 'left' | 'right' | 'start' | 'end';
-
 export type ItemPlacement = 'start' | 'end';
 
-export type TimelineMode = ItemPosition | 'alternate';
+export type TimelineMode = ItemPlacement | 'alternate';
 
 type Color = 'blue' | 'red' | 'green' | 'gray';
 
 export interface TimelineItemType {
-  // Style
   color?: LiteralUnion<Color>;
   className?: string;
   style?: React.CSSProperties;
@@ -38,23 +34,15 @@ export interface TimelineItemType {
 
   // Design
   placement?: ItemPlacement;
-  /** @deprecated please use `placement` instead */
-  position?: ItemPosition;
   loading?: boolean;
 
   // Data
   key?: React.Key;
   title?: React.ReactNode;
   content?: React.ReactNode;
-  /** @deprecated Please use `title` instead */
-  label?: React.ReactNode;
-  /** @deprecated Please use `content` instead */
-  children?: React.ReactNode;
 
   // Icon
   icon?: React.ReactNode;
-  /** @deprecated Please use `icon` instead */
-  dot?: React.ReactNode;
 }
 
 export type TimelineSemanticType = {
@@ -81,20 +69,10 @@ export interface TimelineProps {
 
   // Data
   items?: TimelineItemType[];
-  children?: React.ReactNode;
-
-  /** @deprecated Please add pending item in `items` directly */
-  pending?: React.ReactNode;
-  /** @deprecated Please add pending item in `items` directly */
-  pendingDot?: React.ReactNode;
   reverse?: boolean;
 }
 
-type CompoundedComponent = React.FC<TimelineProps> & {
-  Item: React.FC<TimelineItemType>;
-};
-
-const Timeline: CompoundedComponent = (props) => {
+const Timeline: React.FC<TimelineProps> = (props) => {
   const {
     getPrefixCls,
     direction,
@@ -121,12 +99,7 @@ const Timeline: CompoundedComponent = (props) => {
 
     // Data
     items,
-    children,
     reverse,
-
-    // Legacy Pending
-    pending,
-    pendingDot,
 
     ...restProps
   } = props;
@@ -158,30 +131,12 @@ const Timeline: CompoundedComponent = (props) => {
 
   // ===================== Mode =======================
   const mergedMode = React.useMemo(() => {
-    // Deprecated
-    if (mode === 'left') {
-      return 'start';
-    }
-
-    if (mode === 'right') {
-      return 'end';
-    }
-
-    // Fill
     const modeList: (string | undefined)[] = ['alternate', 'start', 'end'];
     return (modeList.includes(mode) ? mode : 'start') as TimelineMode;
   }, [mode]);
 
   // ===================== Data =======================
-  const rawItems = useItems(
-    rootPrefixCls,
-    prefixCls,
-    mergedMode,
-    items,
-    children,
-    pending,
-    pendingDot,
-  );
+  const rawItems = useItems(rootPrefixCls, prefixCls, mergedMode, items);
 
   const mergedItems = React.useMemo(
     () => (reverse ? [...rawItems].reverse() : rawItems),
@@ -217,40 +172,6 @@ const Timeline: CompoundedComponent = (props) => {
       (orientation === 'vertical' && mergedItems.some((item) => item.title)),
     [mergedItems, mergedMode, orientation],
   );
-
-  // ===================== Warn =======================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Timeline');
-
-    // Item
-    warning.deprecated(!children, 'Timeline.Item', 'items');
-
-    // Pending
-    const pendingWarning = 'You can create a `item` as pending node directly.';
-    warning.deprecated(!pending, 'pending', 'items', pendingWarning);
-    warning.deprecated(!pendingDot, 'pendingDot', 'items', pendingWarning);
-
-    // Mode
-    warning.deprecated(mode !== 'left' && mode !== 'right', 'mode=left|right', 'mode=start|end');
-
-    // Item Props
-    const warnItems = items || [];
-
-    (
-      [
-        ['label', 'title'],
-        ['children', 'content'],
-        ['dot', 'icon'],
-        ['position', 'placement'],
-      ] as const
-    ).forEach(([oldProp, newProp]) => {
-      warning.deprecated(
-        warnItems.every((item) => !item[oldProp]),
-        `items.${oldProp}`,
-        `items.${newProp}`,
-      );
-    });
-  }
 
   // ==================== Render ======================
   const stepStyle: React.CSSProperties = { ...contextStyle, ...style };
@@ -289,8 +210,6 @@ const Timeline: CompoundedComponent = (props) => {
     </InternalContext.Provider>
   );
 };
-
-Timeline.Item = (() => {}) as React.FC<TimelineItemType>;
 
 if (process.env.NODE_ENV !== 'production') {
   Timeline.displayName = 'Timeline';

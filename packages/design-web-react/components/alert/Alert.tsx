@@ -11,8 +11,7 @@ import { clsx } from 'clsx';
 import type { ClosableType } from '../_util/hooks';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { isNonNullable, isPlainObject } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
+import { isPlainObject } from '../_util/is';
 import { useComponentConfig } from '../config-provider/context';
 import useStyle from './style';
 
@@ -58,29 +57,12 @@ export interface AlertProps {
     | (Exclude<ClosableType, boolean> & {
         /** Callback when close Alert */
         onClose?: React.MouseEventHandler<HTMLButtonElement>;
+        afterClose?: () => void;
       });
-  /**
-   * @deprecated please use `closable.closeIcon` instead.
-   * Close text to show
-   */
-  closeText?: React.ReactNode;
   /** Content of Alert */
   title?: React.ReactNode;
-  /**
-   * @deprecated please use `title` instead.
-   */
-  message?: React.ReactNode;
   /** Additional content of Alert */
   description?: React.ReactNode;
-  /**
-   * @deprecated please use `closable.onClose` instead.
-   */
-  onClose?: React.MouseEventHandler<HTMLButtonElement>;
-  /** Trigger when animation ending of Alert */
-  /**
-   * @deprecated please use `closable.afterClose` instead.
-   */
-  afterClose?: () => void;
   /** Whether to show icon */
   showIcon?: boolean;
   /** https://www.w3.org/TR/2014/REC-html5-20141028/dom.html#aria-role-attribute */
@@ -93,10 +75,6 @@ export interface AlertProps {
   rootClassName?: string;
   banner?: boolean;
   icon?: React.ReactNode;
-  /**
-   * @deprecated please use `closable.closeIcon` instead.
-   */
-  closeIcon?: React.ReactNode;
   action?: React.ReactNode;
   onMouseEnter?: React.MouseEventHandler<HTMLDivElement>;
   onMouseLeave?: React.MouseEventHandler<HTMLDivElement>;
@@ -136,8 +114,8 @@ const IconNode: React.FC<IconNodeProps> = (props) => {
 type CloseIconProps = {
   isClosable: boolean;
   prefixCls: AlertProps['prefixCls'];
-  closeIcon: AlertProps['closeIcon'];
-  handleClose: AlertProps['onClose'];
+  closeIcon: React.ReactNode;
+  handleClose: React.MouseEventHandler<HTMLButtonElement>;
   ariaProps: React.AriaAttributes;
   className?: string;
   style?: React.CSSProperties;
@@ -165,7 +143,6 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
   const {
     description,
     prefixCls: customizePrefixCls,
-    message,
     title,
     banner,
     className,
@@ -174,11 +151,8 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
     onMouseEnter,
     onMouseLeave,
     onClick,
-    afterClose,
     showIcon,
     closable,
-    closeText,
-    closeIcon,
     action,
     id,
     styles,
@@ -186,19 +160,7 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
     ...otherProps
   } = props;
 
-  const mergedTitle = title ?? message;
-
   const [closed, setClosed] = React.useState(false);
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Alert');
-    [
-      ['closeText', 'closable.closeIcon'],
-      ['message', 'title'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   const internalRef = React.useRef<HTMLDivElement>(null);
 
@@ -232,7 +194,7 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
 
   const handleClose = (e: React.MouseEvent<HTMLButtonElement>) => {
     setClosed(true);
-    (closableOnClose ?? props.onClose)?.(e);
+    closableOnClose?.(e);
   };
 
   const type = React.useMemo<AlertProps['type']>(() => {
@@ -250,19 +212,12 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
     if (isPlainObject(closable) && closable.closeIcon) {
       return true;
     }
-    if (closeText) {
-      return true;
-    }
     if (typeof closable === 'boolean') {
       return closable;
     }
-    // should be true when closeIcon is 0 or ''
-    if (closeIcon !== false && isNonNullable(closeIcon)) {
-      return true;
-    }
 
     return !!contextClosable;
-  }, [closeText, closeIcon, closable, contextClosable]);
+  }, [closable, contextClosable]);
 
   // banner mode defaults to Icon
   const isShowIcon = banner && showIcon === undefined ? true : showIcon;
@@ -312,17 +267,11 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
     if (isPlainObject(closable) && closable.closeIcon) {
       return closable.closeIcon;
     }
-    if (closeText) {
-      return closeText;
-    }
-    if (closeIcon !== undefined) {
-      return closeIcon;
-    }
     if (isPlainObject(contextClosable) && contextClosable.closeIcon) {
       return contextClosable.closeIcon;
     }
     return contextCloseIcon;
-  }, [closeIcon, closable, contextClosable, closeText, contextCloseIcon]);
+  }, [closable, contextClosable, contextCloseIcon]);
 
   const mergedAriaProps = React.useMemo<React.AriaAttributes>(() => {
     const merged = closable ?? contextClosable;
@@ -339,7 +288,7 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
       motionAppear={false}
       motionEnter={false}
       onLeaveStart={(node) => ({ maxHeight: node.offsetHeight })}
-      onLeaveEnd={closableAfterClose ?? afterClose}
+      onLeaveEnd={closableAfterClose}
     >
       {({ className: motionClassName, style: motionStyle }, setRef) => (
         <div
@@ -375,12 +324,12 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
             className={clsx(`${prefixCls}-section`, mergedClassNames.section)}
             style={mergedStyles.section}
           >
-            {mergedTitle ? (
+            {title ? (
               <div
                 className={clsx(`${prefixCls}-title`, mergedClassNames.title)}
                 style={mergedStyles.title}
               >
-                {mergedTitle}
+                {title}
               </div>
             ) : null}
             {description ? (

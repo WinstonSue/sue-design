@@ -20,9 +20,6 @@ import type { DeepNamePath } from './namePathType'
 
 export type Key = string | number
 
-/**
- * Use `start` or `end` instead. `left` or `right` is deprecated.
- */
 export type FixedType = 'start' | 'end' | 'left' | 'right' | boolean
 
 export type DefaultRecordType = Record<string, any>
@@ -133,8 +130,6 @@ export interface ColumnType<RecordType = Record<string, any>> extends ColumnShar
   width?: number | string
   minWidth?: number
   onCell?: GetComponentProps<RecordType>
-  /** @deprecated Please use `onCell` instead */
-  onCellClick?: (record: RecordType, e: MouseEvent) => void
 }
 
 export type ColumnsType<RecordType = Record<string, any>> = readonly (
@@ -209,34 +204,6 @@ export type GetComponent = (
 // =================== Expand ===================
 export type ExpandableType = false | 'row' | 'nest'
 
-export interface LegacyExpandableProps<RecordType> {
-  /** @deprecated Use `expandable.expandedRowKeys` instead */
-  expandedRowKeys?: Key[]
-  /** @deprecated Use `expandable.defaultExpandedRowKeys` instead */
-  defaultExpandedRowKeys?: Key[]
-  /** @deprecated Use `expandable.expandedRowRender` instead */
-  expandedRowRender?: ExpandedRowRender<RecordType>
-  /** @deprecated Use `expandable.expandRowByClick` instead */
-  expandRowByClick?: boolean
-  /** @deprecated Use `expandable.expandIcon` instead */
-  expandIcon?: RenderExpandIcon<RecordType>
-  /** @deprecated Use `expandable.onExpand` instead */
-  onExpand?: (expanded: boolean, record: RecordType) => void
-  /** @deprecated Use `expandable.onExpandedRowsChange` instead */
-  onExpandedRowsChange?: (expandedKeys: Key[]) => void
-  /** @deprecated Use `expandable.defaultExpandAllRows` instead */
-  defaultExpandAllRows?: boolean
-  /** @deprecated Use `expandable.indentSize` instead */
-  indentSize?: number
-  /** @deprecated Use `expandable.expandIconColumnIndex` instead */
-  expandIconColumnIndex?: number
-  /** @deprecated Use `expandable.expandedRowClassName` instead */
-  expandedRowClassName?: RowClassName<RecordType>
-  /** @deprecated Use `expandable.childrenColumnName` instead */
-  childrenColumnName?: string
-  title?: PanelRender<RecordType>
-}
-
 export type ExpandedRowRender<ValueType> = (
   record: ValueType,
   index: number,
@@ -267,7 +234,6 @@ export interface ExpandableConfig<RecordType> {
   onExpandedRowsChange?: (expandedKeys: readonly Key[]) => void
   defaultExpandAllRows?: boolean
   indentSize?: number
-  /** @deprecated Please use `EXPAND_COLUMN` in `columns` directly */
   expandIconColumnIndex?: number
   showExpandColumn?: boolean
   expandedRowClassName?: string | RowClassName<RecordType>

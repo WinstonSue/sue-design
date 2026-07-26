@@ -143,30 +143,36 @@ describe('Spin.Semantic', () => {
     expect(container.querySelector('.ant-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
   });
 
-  it('deprecated mask and tip still work for backward compatibility', () => {
+  it('classNames.root and styles.root apply on fullscreen spin', () => {
     const classNames = {
-      mask: 'custom-mask',
-      tip: 'custom-tip',
+      root: 'custom-root',
+      description: 'custom-description',
       indicator: 'custom-indicator',
     } as const;
     const styles = {
-      mask: { backgroundColor: 'rgb(0, 255, 0)' },
-      tip: { fontSize: '20px' },
+      root: { backgroundColor: 'rgb(0, 255, 0)' },
+      description: { fontSize: '20px' },
       indicator: { color: 'rgb(0, 0, 255)' },
     } as const;
 
     const { container } = render(
-      <Spin spinning fullscreen classNames={classNames} styles={styles} tip="Loading" />,
+      <Spin
+        spinning
+        fullscreen
+        classNames={classNames}
+        styles={styles}
+        description="Loading"
+      />,
     );
 
     const root = container.querySelector('.ant-spin')!;
     const indicator = container.querySelector(`.${classNames.indicator}`)!;
 
-    expect(root).toHaveClass('custom-mask');
-    expect(root).toHaveStyle(styles.mask);
+    expect(root).toHaveClass('custom-root');
+    expect(root).toHaveStyle(styles.root);
     expect(root).toHaveClass('ant-spin-fullscreen');
-    expect(container.querySelector('.ant-spin-description')).toHaveClass('custom-tip');
-    expect(container.querySelector('.ant-spin-description')).toHaveStyle(styles.tip);
+    expect(container.querySelector('.ant-spin-description')).toHaveClass('custom-description');
+    expect(container.querySelector('.ant-spin-description')).toHaveStyle(styles.description);
     expect(indicator).toHaveStyle(styles.indicator);
   });
 });

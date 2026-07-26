@@ -276,9 +276,6 @@ describe('Table.rowSelection', () => {
 
   it('fires selectMulti event', () => {
     const order: string[] = [];
-    const handleSelectMulti = jest.fn().mockImplementation(() => {
-      order.push('onSelectMultiple');
-    });
     const handleSelect = jest.fn().mockImplementation(() => {
       order.push('onSelect');
     });
@@ -288,7 +285,6 @@ describe('Table.rowSelection', () => {
     const rowSelection = {
       onChange: handleChange,
       onSelect: handleSelect,
-      onSelectMultiple: handleSelectMulti,
     };
     const { container } = render(createTable({ rowSelection }));
     fireEvent.click(container.querySelectorAll('tbody input[type="checkbox"]')[0], {
@@ -304,11 +300,6 @@ describe('Table.rowSelection', () => {
       shiftKey: true,
     });
 
-    expect(handleSelectMulti).toHaveBeenCalledWith(
-      true,
-      [data[0], data[1], data[2]],
-      [data[1], data[2]],
-    );
     expect(handleChange).toHaveBeenLastCalledWith(
       [0, 1, 2],
       [
@@ -322,17 +313,9 @@ describe('Table.rowSelection', () => {
     fireEvent.click(container.querySelectorAll('tbody input[type="checkbox"]')[0], {
       shiftKey: true,
     });
-    expect(handleSelectMulti).toHaveBeenCalledWith(false, [], [data[0], data[1], data[2]]);
     expect(handleChange).toHaveBeenLastCalledWith([], [], { type: 'multiple' });
 
-    expect(order).toEqual([
-      'onSelect',
-      'onChange',
-      'onSelectMultiple',
-      'onChange',
-      'onSelectMultiple',
-      'onChange',
-    ]);
+    expect(order).toEqual(['onSelect', 'onChange', 'onChange', 'onChange']);
   });
 
   it('reset last select key after deselect', async () => {
@@ -435,29 +418,23 @@ describe('Table.rowSelection', () => {
     jest.useRealTimers();
   });
 
-  it('fires selectAll event', () => {
+  it('fires selectAll via onChange', () => {
     const order: string[] = [];
-    const handleSelectAll = jest.fn().mockImplementation(() => {
-      order.push('onSelectAll');
-    });
-    const handleChange = jest.fn().mockImplementation(() => {
-      order.push('onChange');
+    const handleChange = jest.fn().mockImplementation((_keys, _rows, info) => {
+      order.push(`onChange:${info.type}`);
     });
     const rowSelection = {
       onChange: handleChange,
-      onSelectAll: handleSelectAll,
     };
     const { container } = render(createTable({ rowSelection }));
 
     const checkAll = container.querySelector('input[type="checkbox"]');
 
     fireEvent.click(checkAll!);
-    expect(handleSelectAll).toHaveBeenCalledWith(true, data, data);
-
-    expect(order).toEqual(['onSelectAll', 'onChange']);
+    expect(order).toEqual(['onChange:all']);
 
     fireEvent.click(checkAll!);
-    expect(handleSelectAll).toHaveBeenCalledWith(false, [], data);
+    expect(order).toEqual(['onChange:all', 'onChange:all']);
   });
 
   it('works with selectAll option inside selection menu', () => {
@@ -494,19 +471,15 @@ describe('Table.rowSelection', () => {
     expect(container.querySelector('.ant-dropdown')).toMatchSnapshot();
   });
 
-  it('fires selectInvert event', () => {
+  it('fires selectInvert via onChange', () => {
     jest.useFakeTimers();
 
     const order: string[] = [];
-    const handleSelectInvert = jest.fn().mockImplementation(() => {
-      order.push('onSelectInvert');
-    });
-    const handleChange = jest.fn().mockImplementation(() => {
-      order.push('onChange');
+    const handleChange = jest.fn().mockImplementation((_keys, _rows, info) => {
+      order.push(`onChange:${info.type}`);
     });
     const rowSelection = {
       onChange: handleChange,
-      onSelectInvert: handleSelectInvert,
       selections: true,
     };
     const { container } = render(createTable({ rowSelection }));
@@ -521,24 +494,19 @@ describe('Table.rowSelection', () => {
 
     fireEvent.click(container.querySelectorAll('li.ant-dropdown-menu-item')[1]);
 
-    expect(handleSelectInvert).toHaveBeenCalledWith([1, 2, 3]);
-    expect(order).toEqual(['onChange', 'onSelectInvert', 'onChange']);
+    expect(order).toEqual(['onChange:single', 'onChange:invert']);
 
     jest.useRealTimers();
   });
 
-  it('fires selectNone event', () => {
+  it('fires selectNone via onChange', () => {
     jest.useFakeTimers();
     const order: string[] = [];
-    const handleChange = jest.fn().mockImplementation(() => {
-      order.push('onChange');
-    });
-    const handleSelectNone = jest.fn().mockImplementation(() => {
-      order.push('onSelectNone');
+    const handleChange = jest.fn().mockImplementation((_keys, _rows, info) => {
+      order.push(`onChange:${info.type}`);
     });
     const rowSelection = {
       onChange: handleChange,
-      onSelectNone: handleSelectNone,
       selections: true,
     };
     const { container } = render(createTable({ rowSelection }));
@@ -552,8 +520,7 @@ describe('Table.rowSelection', () => {
     const dropdownMenuItems = container.querySelectorAll('.ant-dropdown-menu-item');
     fireEvent.click(dropdownMenuItems[dropdownMenuItems.length - 1]);
 
-    expect(handleSelectNone).toHaveBeenCalled();
-    expect(order).toEqual(['onChange', 'onSelectNone', 'onChange']);
+    expect(order).toEqual(['onChange:single', 'onChange:none']);
   });
 
   it('fires selection event', () => {
@@ -983,7 +950,7 @@ describe('Table.rowSelection', () => {
             value: 'Lucy',
           },
         ],
-        filterDropdownOpen: true,
+        filterDropdownProps: { open: true },
         onFilter: (value: any, record: any) => record.name.indexOf(value) === 0,
       },
     ];

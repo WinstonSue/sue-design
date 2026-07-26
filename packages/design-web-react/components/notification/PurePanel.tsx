@@ -13,7 +13,6 @@ import { pickClosable, useClosable } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isPlainObject, isReactRenderable } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
@@ -44,12 +43,8 @@ export interface PurePanelProps
   > {
   prefixCls?: string;
   icon?: React.ReactNode;
-  /** @deprecated Please use `title` instead */
-  message?: React.ReactNode;
   title?: React.ReactNode;
   description?: React.ReactNode;
-  /** @deprecated Please use `actions` instead */
-  btn?: React.ReactNode;
   actions?: React.ReactNode;
   type?: IconType;
   role?: 'alert' | 'status';
@@ -64,10 +59,8 @@ const PurePanel: React.FC<PurePanelProps> = (props) => {
     prefixCls: staticPrefixCls,
     icon,
     type,
-    message,
     title,
     description,
-    btn,
     actions,
     closeIcon: _closeIcon,
     className: notificationClassName,
@@ -94,19 +87,8 @@ const PurePanel: React.FC<PurePanelProps> = (props) => {
   );
 
   const { notification: notificationContext } = React.useContext(ConfigContext);
-  const mergedActions = actions ?? btn;
 
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Notification');
-    [
-      ['btn', 'actions'],
-      ['message', 'title'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
-  const mergedTitle = title ?? message;
-  const hasTitle = isReactRenderable(mergedTitle);
+  const hasTitle = isReactRenderable(title);
   const prefixCls = staticPrefixCls || getPrefixCls('notification');
   const noticePrefixCls = `${prefixCls}-notice`;
   const iconNode = icon || (type ? TypeIcon[type] : null);
@@ -154,10 +136,10 @@ const PurePanel: React.FC<PurePanelProps> = (props) => {
         duration={null}
         closable={mergedClosable}
         className={contextClassName}
-        title={hasTitle ? mergedTitle : null}
+        title={hasTitle ? title : null}
         description={description}
         icon={iconNode}
-        actions={mergedActions}
+        actions={actions}
         role={role}
         classNames={{
           ...contentClassNames,

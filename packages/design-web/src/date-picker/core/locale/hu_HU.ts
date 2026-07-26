@@ -18,7 +18,7 @@ const locale: Locale = {
   yearSelect: 'Év kiválasztása', // 'Choose a year',
   decadeSelect: 'Évtized kiválasztása', // 'Choose a decade',
 
-  dayFormat: 'DD', // 'D',
+  cellDateFormat: 'DD', // 'D',
 
   previousMonth: 'Előző hónap (PageUp)', // 'Previous month (PageUp)',
   nextMonth: 'Következő hónap (PageDown)', // 'Next month (PageDown)',

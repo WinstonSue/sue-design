@@ -11,7 +11,6 @@ import genPurePanel from '../_util/PurePanel';
 import type { InputStatus } from '../_util/statusUtils';
 import { getMergedStatus, getStatusClassNames } from '../_util/statusUtils';
 import toList from '../_util/toList';
-import { devUseWarning } from '../_util/warning';
 import { ConfigContext } from '../config-provider';
 import type { Variant } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
@@ -25,8 +24,6 @@ import useVariant from '../form/hooks/useVariants';
 import Spin from '../spin';
 import useStyle from './style';
 
-export const { Option } = RcMentions;
-
 function loadingFilterOption() {
   return true;
 }
@@ -35,12 +32,6 @@ export type MentionPlacement = 'top' | 'bottom';
 
 export type MentionsOptionProps = NonNullable<RcMentionsProps['options']>[number];
 type RcMentionsRef = React.ComponentRef<typeof RcMentions>;
-
-export interface OptionProps {
-  value: string;
-  children: React.ReactNode;
-  [key: string]: any;
-}
 
 export type MentionSemanticType = {
   classNames?: {
@@ -97,7 +88,6 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
     disabled: customDisabled,
     loading,
     filterOption,
-    children,
     notFoundContent,
     options,
     status: customStatus,
@@ -116,12 +106,6 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
 
   // ===================== Size =====================
   const mergedSize = useSize((ctx) => customSize ?? ctx);
-
-  // =================== Warning =====================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Mentions');
-    warning.deprecated(!children, 'Mentions.Option', 'options');
-  }
 
   const {
     getPrefixCls,
@@ -186,17 +170,6 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
     return renderEmpty?.('Select') || <DefaultRenderEmpty componentName="Select" />;
   }, [notFoundContent, renderEmpty]);
 
-  const mentionOptions = React.useMemo<React.ReactNode>(() => {
-    if (loading) {
-      return (
-        <Option value="ANTD_SEARCHING" disabled>
-          <Spin size="small" />
-        </Option>
-      );
-    }
-    return children;
-  }, [loading, children]);
-
   const mergedOptions = loading
     ? [
         {
@@ -213,7 +186,6 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
     allowClear,
     contextAllowClear,
     defaultAllowClear: false,
-    componentName: 'Mentions',
   });
 
   // Style
@@ -289,14 +261,11 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
         ),
         affixWrapper: hashId,
       }}
-    >
-      {mentionOptions}
-    </RcMentions>
+    />
   );
 });
 
 type CompoundedComponent = typeof InternalMentions & {
-  Option: typeof Option;
   _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel;
   getMentions: (value: string, config?: MentionsConfig) => MentionsEntity[];
 };
@@ -306,8 +275,6 @@ const Mentions = InternalMentions as CompoundedComponent;
 if (process.env.NODE_ENV !== 'production') {
   Mentions.displayName = 'Mentions';
 }
-
-Mentions.Option = Option;
 
 // We don't care debug panel
 /* istanbul ignore next */

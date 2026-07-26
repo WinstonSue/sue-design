@@ -107,7 +107,7 @@ describe('Statistic', () => {
     expect(container.querySelector('.ant-statistic')!.getAttribute('role')).toBe('status');
 
     const { container: countdownContainer } = render(
-      <Statistic.Countdown data-xyz="x" aria-label="y" role="contentinfo" />,
+      <Statistic.Timer type="countdown" data-xyz="x" aria-label="y" role="contentinfo" />,
     );
     expect(countdownContainer.querySelector('.ant-statistic')!.getAttribute('data-xyz')).toBe(
       'x',
@@ -168,14 +168,6 @@ describe('Statistic', () => {
       expect(onFinish).toHaveBeenCalled();
       expect(onFinish).toHaveBeenCalledTimes(1);
     });
-    it('should show warning when using countdown', () => {
-      const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      render(<Statistic.Countdown />);
-      expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Countdown] `<Statistic.Countdown />` is deprecated. Please use `<Statistic.Timer type="countdown" />` instead.',
-      );
-    });
-
     it('countup', async () => {
       const onChange = jest.fn();
       const onFinish = jest.fn();
@@ -235,7 +227,7 @@ describe('Statistic', () => {
     });
   });
 
-  describe('Deprecated Countdown', () => {
+  describe('Timer countdown formats', () => {
     it('render correctly', () => {
       const now = dayjs()
         .add(2, 'd')
@@ -250,7 +242,9 @@ describe('Statistic', () => {
         ['HH:mm:ss:SSS', '59:28:09:003'],
         ['DD-HH:mm:ss', '02-11:28:09'],
       ].forEach(([format, value]) => {
-        const { container } = render(<Statistic.Countdown format={format} value={now} />);
+        const { container } = render(
+          <Statistic.Timer type="countdown" format={format} value={now} />,
+        );
         expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(value);
       });
     });
@@ -260,7 +254,7 @@ describe('Statistic', () => {
       const now = Date.now() + 1000;
       const onFinish = jest.fn();
 
-      const { unmount } = render(<Statistic.Countdown value={now} onFinish={onFinish} />);
+      const { unmount } = render(<Statistic.Timer type="countdown" value={now} onFinish={onFinish} />);
 
       await waitFakeTimer(10);
 
@@ -282,11 +276,15 @@ describe('Statistic', () => {
       expect(onMouseLeave).toHaveBeenCalled();
     });
 
-    it('responses hover events for Countdown', () => {
+    it('responses hover events for Timer countdown', () => {
       const onMouseEnter = jest.fn();
       const onMouseLeave = jest.fn();
       const { container } = render(
-        <Statistic.Countdown onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />,
+        <Statistic.Timer
+          type="countdown"
+          onMouseEnter={onMouseEnter}
+          onMouseLeave={onMouseLeave}
+        />,
       );
       fireEvent.mouseEnter(container.firstChild!);
       expect(onMouseEnter).toHaveBeenCalled();
@@ -303,7 +301,7 @@ describe('Statistic', () => {
         const onChange: CountdownProps['onChange'] = (value) => {
           remainingTime = value;
         };
-        render(<Statistic.Countdown value={deadline} onChange={onChange} />);
+        render(<Statistic.Timer type="countdown" value={deadline} onChange={onChange} />);
         // container.update();
         await waitFakeTimer(100);
         expect(remainingTime).toBeGreaterThan(0);
@@ -316,7 +314,7 @@ describe('Statistic', () => {
       it('not call if time already passed', () => {
         const now = Date.now() - 1000;
         const onFinish = jest.fn();
-        render(<Statistic.Countdown value={now} onFinish={onFinish} />);
+        render(<Statistic.Timer type="countdown" value={now} onFinish={onFinish} />);
 
         expect(onFinish).not.toHaveBeenCalled();
       });
@@ -325,7 +323,7 @@ describe('Statistic', () => {
         jest.useFakeTimers();
         const now = Date.now() + 10;
         const onFinish = jest.fn();
-        render(<Statistic.Countdown value={now} onFinish={onFinish} />);
+        render(<Statistic.Timer type="countdown" value={now} onFinish={onFinish} />);
         await waitFakeTimer();
         expect(onFinish).toHaveBeenCalled();
         jest.clearAllTimers();

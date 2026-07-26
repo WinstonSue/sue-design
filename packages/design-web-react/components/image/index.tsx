@@ -6,7 +6,6 @@ import { clsx } from 'clsx';
 import type { MaskType } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
 import useMergedPreviewConfig from './hooks/useMergedPreviewConfig';
@@ -22,33 +21,9 @@ type OriginPreviewConfig = Omit<
   'maskClosable'
 >;
 
-export type DeprecatedPreviewConfig = {
-  /** @deprecated Use `open` instead */
-  visible?: boolean;
-  /** @deprecated Use `classNames.root` instead */
-  rootClassName?: string;
-  /**
-   * @deprecated This has been removed.
-   * Preview will always be rendered after show.
-   */
-  forceRender?: boolean;
-  /**
-   * @deprecated This has been removed.
-   * Preview will always be rendered after show.
-   */
-  destroyOnClose?: boolean;
-  /** @deprecated Use `actionsRender` instead */
-  toolbarRender?: OriginPreviewConfig['actionsRender'];
+export type PreviewConfig = OriginPreviewConfig & {
+  mask?: MaskType;
 };
-
-export type PreviewConfig = OriginPreviewConfig &
-  DeprecatedPreviewConfig & {
-    /** @deprecated Use `onOpenChange` instead */
-    onVisibleChange?: (visible: boolean, prevVisible: boolean) => void;
-    /** @deprecated Use `classNames.cover` instead */
-    maskClassName?: string;
-    mask?: MaskType | React.ReactNode;
-  };
 
 export interface CompositionImage<P> extends React.FC<P> {
   PreviewGroup: typeof PreviewGroup;
@@ -106,8 +81,6 @@ export type ImageSemanticAllType = GenerateSemantic<ImageSemanticType, ImageProp
 export interface ImageProps
   extends Omit<RcImageProps, 'preview' | 'classNames' | 'styles' | 'placeholder'> {
   preview?: boolean | PreviewConfig;
-  /** @deprecated Use `styles.root` instead */
-  wrapperStyle?: React.CSSProperties;
   classNames?: ImageSemanticAllType['classNamesAndFn'];
   styles?: ImageSemanticAllType['stylesAndFn'];
   placeholder?: PlaceholderType;
@@ -124,7 +97,6 @@ const Image: CompositionImage<ImageProps> = (props) => {
     style,
     styles,
     classNames,
-    wrapperStyle,
     fallback,
     placeholder,
     ...otherProps
@@ -145,12 +117,6 @@ const Image: CompositionImage<ImageProps> = (props) => {
 
   const prefixCls = getPrefixCls('image', customizePrefixCls);
 
-  // ============================= Warning ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Image');
-    warning.deprecated(!wrapperStyle, 'wrapperStyle', 'styles.root');
-  }
-
   // ============================== Styles ==============================
   const rootCls = useCSSVarCls(prefixCls);
   const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
@@ -160,9 +126,8 @@ const Image: CompositionImage<ImageProps> = (props) => {
   const mergedClassName = clsx(className, hashId, contextClassName);
 
   // ============================= Preview ==============================
-  const [previewConfig, previewRootClassName, previewMaskClassName] = usePreviewConfig(preview);
-  const [contextPreviewConfig, contextPreviewRootClassName, contextPreviewMaskClassName] =
-    usePreviewConfig(contextPreview);
+  const previewConfig = usePreviewConfig(preview);
+  const contextPreviewConfig = usePreviewConfig(contextPreview);
 
   const mergedPreviewConfig = useMergedPreviewConfig(
     // Preview config
@@ -185,19 +150,6 @@ const Image: CompositionImage<ImageProps> = (props) => {
   };
 
   // ============================= Semantic =============================
-  const mergedLegacyClassNames = React.useMemo(
-    () => ({
-      cover: clsx(contextPreviewMaskClassName, previewMaskClassName),
-      popup: { root: clsx(contextPreviewRootClassName, previewRootClassName) },
-    }),
-    [
-      previewRootClassName,
-      previewMaskClassName,
-      contextPreviewRootClassName,
-      contextPreviewMaskClassName,
-    ],
-  );
-
   const { mask: mergedMask, blurClassName } = mergedPreviewConfig ?? {};
 
   const mergedPopupClassNames = React.useMemo(
@@ -213,13 +165,13 @@ const Image: CompositionImage<ImageProps> = (props) => {
   );
 
   const internalClassNames = React.useMemo<ImageSemanticAllType['classNamesAndFn'][]>(
-    () => [contextClassNames, classNames, mergedLegacyClassNames, { popup: mergedPopupClassNames }],
-    [contextClassNames, classNames, mergedLegacyClassNames, mergedPopupClassNames],
+    () => [contextClassNames, classNames, { popup: mergedPopupClassNames }],
+    [contextClassNames, classNames, mergedPopupClassNames],
   );
 
   const [mergedClassNames, mergedStyles] = useMergeSemantic(
     internalClassNames,
-    [contextStyles, { root: wrapperStyle }, styles],
+    [contextStyles, styles],
     {
       props: mergedProps,
     },

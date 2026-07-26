@@ -103,11 +103,6 @@ export interface BasePickerPanelProps<DateType extends object = any>
   // Cell
   cellRender?: CellRender<DateType>
 
-  /** @deprecated use cellRender instead of dateRender */
-  dateRender?: (currentDate: DateType, today: DateType) => VueNode
-  /** @deprecated use cellRender instead of monthCellRender */
-  monthCellRender?: (currentDate: DateType, locale: Locale) => VueNode
-
   // Hover
   /** @private Used for Picker passing */
   hoverValue?: DateType[]
@@ -309,7 +304,7 @@ const PickerPanel = defineComponent<PickerPanelProps>(
     })
 
     // CellRender
-    const onInternalCellRender = useCellRender(toRef(props, 'cellRender'), toRef(props, 'dateRender') as any, toRef(props, 'monthCellRender') as any)
+    const onInternalCellRender = useCellRender(toRef(props, 'cellRender'))
 
     // Shared Context
     const sharedPanelContext = computed(() => ({

@@ -17,8 +17,8 @@ const PrevNext = defineComponent<PrevNextProps>(
       const { prefixCls, onActive, current, count, icons } = props
       const switchCls = `${prefixCls}-switch`
 
-      const prevIcon = (icons.prev ?? icons.left) as VueNode
-      const nextIcon = (icons.next ?? icons.right) as VueNode
+      const prevIcon = icons.prev as VueNode
+      const nextIcon = icons.next as VueNode
 
       const prevDisabled = current === 0
       const nextDisabled = current === count - 1

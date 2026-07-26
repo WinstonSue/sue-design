@@ -3,7 +3,6 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { h, nextTick } from 'vue'
 import Tabs from '..'
 import ConfigProvider from '../../config-provider'
-import TabPane from '../TabPane'
 import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
 import { mount } from '/@tests/utils'
@@ -73,59 +72,6 @@ describe('tabs', () => {
         attachTo: document.body,
       })
       expect(document.querySelectorAll('.yc-tabs-tab').length).toBe(0)
-      wrapper.unmount()
-    })
-  })
-
-  // ========================= TabPane (legacy) =========================
-  describe('tabPane', () => {
-    it('renders TabPane children as tabs', () => {
-      const wrapper = mount({
-        render() {
-          return (
-            <Tabs>
-              <TabPane key="1" tab="Tab 1">Content 1</TabPane>
-              <TabPane key="2" tab="Tab 2">Content 2</TabPane>
-            </Tabs>
-          )
-        },
-      }, { attachTo: document.body })
-      const tabs = document.querySelectorAll('.yc-tabs-tab')
-      expect(tabs.length).toBe(2)
-      expect(tabs[0]?.textContent).toContain('Tab 1')
-      wrapper.unmount()
-    })
-
-    it('filters non-TabPane children', () => {
-      const wrapper = mount({
-        render() {
-          return (
-            <Tabs>
-              <TabPane key="1" tab="Tab 1">Content 1</TabPane>
-              {null}
-              {undefined}
-              {false}
-              <div>not a tab</div>
-            </Tabs>
-          )
-        },
-      }, { attachTo: document.body })
-      expect(document.querySelectorAll('.yc-tabs-tab').length).toBe(1)
-      wrapper.unmount()
-    })
-
-    it('supports tabKey prop on TabPane', () => {
-      const wrapper = mount({
-        render() {
-          return (
-            <Tabs defaultActiveKey="custom-key">
-              <TabPane tabKey="custom-key" tab="Custom">Content</TabPane>
-            </Tabs>
-          )
-        },
-      }, { attachTo: document.body })
-      const activeTab = document.querySelector('.yc-tabs-tab-active')
-      expect(activeTab?.textContent).toContain('Custom')
       wrapper.unmount()
     })
   })
@@ -789,7 +735,7 @@ describe('tabs', () => {
       props: { items },
       attachTo: document.body,
     })
-    // Tab.class is mapped to VcTab.className in convertItem (useLegacyItems L25)
+    // Tab.class is mapped to VcTab.className in convertItem (useItems)
     // VcTabs applies it to the tab element
     const html = wrapper.html()
     expect(html).toContain('custom-tab-cls')

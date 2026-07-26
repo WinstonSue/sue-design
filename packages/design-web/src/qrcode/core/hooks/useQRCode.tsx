@@ -8,7 +8,6 @@ interface Options {
   value: string | string[]
   level: ErrorCorrectionLevel
   minVersion: number
-  includeMargin: boolean
   marginSize?: number
   imageSettings?: ImageSettings
   size: number
@@ -34,9 +33,9 @@ export function useQRCode(ctx: Ref<Options>) {
   })
 
   return computed(() => {
-    const { includeMargin, marginSize, size, imageSettings } = ctx.value
+    const { marginSize, size, imageSettings } = ctx.value
     const cs = memoizedQrcode.value.getModules()
-    const mg = getMarginSize(includeMargin, marginSize)
+    const mg = getMarginSize(marginSize)
     const ncs = cs.length + mg * 2
     const cis = getImageSettings(cs, size, mg, imageSettings)
     return {

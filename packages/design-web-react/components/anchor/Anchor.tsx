@@ -77,10 +77,6 @@ export interface AnchorProps {
   style?: React.CSSProperties;
   classNames?: AnchorSemanticAllType['classNamesAndFn'];
   styles?: AnchorSemanticAllType['stylesAndFn'];
-  /**
-   * @deprecated Please use `items` instead.
-   */
-  children?: React.ReactNode;
   offsetTop?: number;
   bounds?: number;
   affix?: boolean | Omit<AffixProps, 'offsetTop' | 'target' | 'children'>;
@@ -137,7 +133,6 @@ const Anchor: React.FC<AnchorProps> = (props) => {
     offsetTop,
     affix = true,
     showInkInFixed = false,
-    children,
     items,
     direction: anchorDirection = 'vertical',
     bounds,
@@ -151,11 +146,8 @@ const Anchor: React.FC<AnchorProps> = (props) => {
     styles,
   } = props;
 
-  // =================== Warning =====================
   if (process.env.NODE_ENV !== 'production') {
     const warning = devUseWarning('Anchor');
-
-    warning.deprecated(!children, 'Anchor children', 'items');
 
     warning(
       !(anchorDirection === 'horizontal' && items?.some((n) => 'children' in n)),
@@ -388,7 +380,7 @@ const Anchor: React.FC<AnchorProps> = (props) => {
     <div ref={wrapperRef} className={wrapperClass} style={wrapperStyle}>
       <div className={anchorClass}>
         <span className={inkClass} ref={spanLinkNodeRef} style={mergedStyles.indicator} />
-        {'items' in props ? createNestedLink(items) : children}
+        {createNestedLink(items)}
       </div>
     </div>
   );

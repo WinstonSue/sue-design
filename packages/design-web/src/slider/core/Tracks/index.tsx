@@ -18,7 +18,6 @@ const Tracks = defineComponent({
   name: 'Tracks',
   props: {
     prefixCls: { type: String, required: true },
-    trackStyle: { type: [Object, Array] as PropType<CSSProperties | CSSProperties[]> },
     values: { type: Array as PropType<number[]>, required: true },
     onStartMove: { type: Function as PropType<OnStartMove> },
     startPoint: { type: Number },
@@ -86,7 +85,7 @@ const Tracks = defineComponent({
             <Track
               index={index}
               prefixCls={props.prefixCls}
-              style={{ ...getIndex(props.trackStyle, index), ...styles?.track }}
+              style={styles?.track}
               start={start}
               end={end}
               key={index}

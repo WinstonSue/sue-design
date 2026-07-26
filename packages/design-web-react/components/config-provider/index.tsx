@@ -4,7 +4,7 @@ import IconContext from '@ant-design/icons/lib/components/Context';
 import { merge, useMemo } from '@rc-component/util';
 
 import { isFunction, isPlainObject } from '../_util/is';
-import warning, { devUseWarning, WarningContext } from '../_util/warning';
+import warning, { WarningContext } from '../_util/warning';
 import type { WarningContextProps } from '../_util/warning';
 import ValidateMessagesContext from '../form/validateMessagesContext';
 import type { Locale } from '../locale';
@@ -105,9 +105,8 @@ import { DisabledContextProvider } from './DisabledContext';
 import useConfig from './hooks/useConfig';
 import useTheme from './hooks/useTheme';
 import MotionWrapper from './MotionWrapper';
-import PropWarning from './PropWarning';
 import type { SizeType } from './SizeContext';
-import SizeContext, { SizeContextProvider } from './SizeContext';
+import { SizeContextProvider } from './SizeContext';
 import useStyle from './style';
 
 /**
@@ -163,7 +162,6 @@ export const configConsumerProps = [
   'getPrefixCls',
   'renderEmpty',
   'csp',
-  'autoInsertSpaceInButton',
   'locale',
 ];
 
@@ -190,8 +188,6 @@ export interface ConfigProviderProps {
   children?: React.ReactNode;
   renderEmpty?: RenderEmptyHandler;
   csp?: CSPConfig;
-  /** @deprecated Please use `{ button: { autoInsertSpace: boolean }}` instead */
-  autoInsertSpaceInButton?: boolean;
   variant?: Variant;
   form?: FormConfig;
   input?: InputConfig;
@@ -223,8 +219,6 @@ export interface ConfigProviderProps {
    * @default true
    */
   virtual?: boolean;
-  /** @deprecated Please use `popupMatchSelectWidth` instead */
-  dropdownMatchSelectWidth?: boolean;
   popupMatchSelectWidth?: boolean;
   popupOverflow?: PopupOverflow;
   theme?: ThemeConfig;
@@ -369,7 +363,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
   const {
     children,
     csp: customCsp,
-    autoInsertSpaceInButton,
     alert,
     affix,
     anchor,
@@ -381,7 +374,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     space,
     splitter,
     virtual,
-    dropdownMatchSelectWidth,
     popupMatchSelectWidth,
     popupOverflow,
     legacyLocale,
@@ -500,7 +492,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
 
   const baseConfig = {
     csp,
-    autoInsertSpaceInButton,
     alert,
     affix,
     anchor,
@@ -510,7 +501,7 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     space,
     splitter,
     virtual,
-    popupMatchSelectWidth: popupMatchSelectWidth ?? dropdownMatchSelectWidth,
+    popupMatchSelectWidth,
     popupOverflow,
     getPrefixCls,
     iconPrefixCls,
@@ -587,15 +578,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     watermark,
   };
 
-  if (process.env.NODE_ENV !== 'production') {
-    const warningFn = devUseWarning('ConfigProvider');
-    warningFn(
-      !('autoInsertSpaceInButton' in props),
-      'deprecated',
-      '`autoInsertSpaceInButton` is deprecated. Please use `{ button: { autoInsertSpace: boolean }}` instead.',
-    );
-  }
-
   const config: ConfigConsumerProps = {
     ...parentContext,
   };
@@ -614,14 +596,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
       (config as any)[propName] = propValue;
     }
   });
-
-  if (typeof autoInsertSpaceInButton !== 'undefined') {
-    // merge deprecated api
-    config.button = {
-      autoInsertSpace: autoInsertSpaceInButton,
-      ...config.button,
-    };
-  }
 
   // https://github.com/ant-design/ant-design/issues/27617
   const memoedConfig = useMemo(
@@ -652,7 +626,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
   let childNode = (
     <>
       <IconStyle iconPrefixCls={iconPrefixCls} csp={csp} />
-      <PropWarning dropdownMatchSelectWidth={dropdownMatchSelectWidth} />
       {children}
     </>
   );
@@ -771,8 +744,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
 const ConfigProvider: React.FC<ConfigProviderProps> & {
   /** @private internal Usage. do not use in your production */
   ConfigContext: typeof ConfigContext;
-  /** @deprecated Please use `ConfigProvider.useConfig().componentSize` instead */
-  SizeContext: typeof SizeContext;
   config: typeof setGlobalConfig;
   useConfig: typeof useConfig;
 } = (props) => {
@@ -782,20 +753,8 @@ const ConfigProvider: React.FC<ConfigProviderProps> & {
 };
 
 ConfigProvider.ConfigContext = ConfigContext;
-ConfigProvider.SizeContext = SizeContext;
 ConfigProvider.config = setGlobalConfig;
 ConfigProvider.useConfig = useConfig;
-
-Object.defineProperty(ConfigProvider, 'SizeContext', {
-  get: () => {
-    warning(
-      false,
-      'ConfigProvider',
-      'ConfigProvider.SizeContext is deprecated. Please use `ConfigProvider.useConfig().componentSize` instead.',
-    );
-    return SizeContext;
-  },
-});
 
 if (process.env.NODE_ENV !== 'production') {
   ConfigProvider.displayName = 'ConfigProvider';

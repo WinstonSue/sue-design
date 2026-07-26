@@ -87,17 +87,12 @@ describe('Space', () => {
   });
 
   it('should render vertical space width customize size', () => {
-    const warnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     const { container } = render(
-      <Space size={10} direction="vertical">
+      <Space size={10} orientation="vertical">
         <span>1</span>
         <span>2</span>
       </Space>,
     );
-    expect(warnSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Space] `direction` is deprecated. Please use `orientation` instead.',
-    );
-    warnSpy.mockRestore();
     const items = container.querySelectorAll<HTMLDivElement>('div.ant-space-item');
     expect(items[0]).toHaveStyle({ marginBottom: '' });
     expect(items[1]).toHaveStyle({ marginBottom: '' });
@@ -175,22 +170,6 @@ describe('Space', () => {
     );
 
     expect(container.children[0]).toMatchSnapshot();
-  });
-
-  it('legacy split', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    render(
-      <Space split="-">
-        text1<span>text1</span>
-        <>text3</>
-      </Space>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Space] `split` is deprecated. Please use `separator` instead.',
-    );
-
-    errorSpy.mockRestore();
   });
 
   // https://github.com/ant-design/ant-design/issues/35305
@@ -276,13 +255,12 @@ describe('Space', () => {
     const testCases: Array<[params: [undefined | Orientation, undefined | Orientation], string]> = [
       [[undefined, undefined], 'horizontal'],
       [[undefined, 'vertical'], 'vertical'],
-      [['vertical', 'horizontal'], 'vertical'],
       [['vertical', undefined], 'vertical'],
-      [['horizontal', 'vertical'], 'horizontal'],
+      [['horizontal', undefined], 'horizontal'],
     ];
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
-        <Space orientation={params[0]} direction={params[1]}>
+        <Space orientation={params[0] ?? params[1]}>
           <button type="button">1</button>
           <button type="button">2</button>
         </Space>,
@@ -292,7 +270,7 @@ describe('Space', () => {
     });
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
-        <Space.Compact orientation={params[0]} direction={params[1]}>
+        <Space.Compact orientation={params[0] ?? params[1]}>
           <button type="button">1</button>
           <button type="button">2</button>
         </Space.Compact>,

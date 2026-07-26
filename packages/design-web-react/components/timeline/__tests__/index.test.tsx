@@ -17,69 +17,38 @@ const renderFactory = (timeLineProps: TimelineProps) =>
 
 describe('TimeLine', () => {
   mountTest(TimeLine);
-  mountTest(TimeLine.Item);
   rtlTest(TimeLine);
-  rtlTest(TimeLine.Item);
 
   beforeEach(() => {
     resetWarned();
   });
 
-  describe('render TimeLine.Item', () => {
-    it('TimeLine.Item should correctly', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
+  describe('items API', () => {
+    it('renders items with reverse', () => {
       const { container } = render(
-        <TimeLine reverse>
-          <TimeLine.Item>foo</TimeLine.Item>
-          <TimeLine.Item>bar</TimeLine.Item>
-          <TimeLine.Item>baz</TimeLine.Item>
-        </TimeLine>,
+        <TimeLine
+          reverse
+          items={[{ content: 'foo' }, { content: 'bar' }, { content: 'baz' }]}
+        />,
       );
 
-      // has 3 timeline item
       expect(container.querySelectorAll('li.ant-timeline-item')).toHaveLength(3);
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Timeline] `Timeline.Item` is deprecated. Please use `items` instead.',
-      );
-      errSpy.mockRestore();
     });
 
-    it('legacy pending', () => {
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+    it('supports pending item via items', () => {
       const { container } = render(
-        <TimeLine pending="Little" pendingDot={'bamboo'} mode="alternate">
-          <TimeLine.Item>foo</TimeLine.Item>
-          <TimeLine.Item position="right">bar</TimeLine.Item>
-          <TimeLine.Item position="left">baz</TimeLine.Item>
-        </TimeLine>,
-      );
-
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Timeline] `Timeline.Item` is deprecated. Please use `items` instead.',
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Timeline] `pending` is deprecated. Please use `items` instead. You can create a `item` as pending node directly.',
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Timeline] `pendingDot` is deprecated. Please use `items` instead. You can create a `item` as pending node directly.',
+        <TimeLine
+          mode="alternate"
+          items={[
+            { content: 'foo' },
+            { content: 'bar', placement: 'end' },
+            { content: 'baz', placement: 'start' },
+            { content: 'Little', icon: 'bamboo', loading: true },
+          ]}
+        />,
       );
 
       expect(container.querySelectorAll('.ant-timeline-item')).toHaveLength(4);
-
-      errSpy.mockRestore();
-    });
-
-    it("has no pending dot if without passing a truthy 'pending' prop", () => {
-      const { queryByText } = render(
-        <TimeLine pendingDot={<i>dot</i>} reverse>
-          <TimeLine.Item>foo</TimeLine.Item>
-          <TimeLine.Item>bar</TimeLine.Item>
-          <TimeLine.Item position="right">baz</TimeLine.Item>
-        </TimeLine>,
-      );
-      expect(queryByText('dot')).toBeFalsy();
     });
   });
 
@@ -115,26 +84,26 @@ describe('TimeLine', () => {
     });
   });
 
-  it('renders Timeline item with label correctly', () => {
-    const label = '2020-01-01';
+  it('renders Timeline item with title correctly', () => {
+    const title = '2020-01-01';
     const { container } = render(
       <TimeLine
         items={[
           {
-            label,
-            children: 'foo',
+            title,
+            content: 'foo',
           },
           {
-            children: 'bar',
+            content: 'bar',
           },
           {
-            children: 'baz',
+            content: 'baz',
           },
         ]}
       />,
     );
     expect(container.querySelectorAll('.ant-timeline-item-title')).toHaveLength(1);
-    expect(container.querySelector('.ant-timeline-item-title')).toHaveTextContent(label);
+    expect(container.querySelector('.ant-timeline-item-title')).toHaveTextContent(title);
   });
 
   it('TimeLine className should correctly', () => {
@@ -151,7 +120,7 @@ describe('TimeLine', () => {
         items={[
           {
             className: 'test',
-            children: 'foo',
+            content: 'foo',
           },
         ]}
       />,
@@ -170,7 +139,7 @@ describe('TimeLine', () => {
             items={[
               {
                 color,
-                children: 'foo',
+                content: 'foo',
               },
             ]}
           />,
@@ -194,7 +163,7 @@ describe('TimeLine', () => {
             items={[
               {
                 color,
-                children: 'foo',
+                content: 'foo',
               },
             ]}
           />,
@@ -206,77 +175,28 @@ describe('TimeLine', () => {
     });
   });
 
-  it('legacy mode', () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    // Left
+  it('mode start and end', () => {
     const { container, rerender } = render(
-      <TimeLine items={[{ content: 'Create a services' }]} mode="left" />,
+      <TimeLine items={[{ content: 'Create a services' }]} mode="start" />,
     );
     expect(container.querySelector('.ant-timeline-item-placement-start')).toBeTruthy();
 
-    // Right
-    rerender(<TimeLine items={[{ content: 'Create a services' }]} mode="right" />);
+    rerender(<TimeLine items={[{ content: 'Create a services' }]} mode="end" />);
     expect(container.querySelector('.ant-timeline-item-placement-end')).toBeTruthy();
-
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Timeline] `mode=left|right` is deprecated. Please use `mode=start|end` instead.',
-    );
-
-    errSpy.mockRestore();
   });
-  describe('Timeline placement compatibility', () => {
-    let consoleErrorSpy: jest.SpyInstance;
 
-    beforeAll(() => {
-      consoleErrorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    });
-
-    afterEach(() => {
-      consoleErrorSpy.mockClear();
-    });
-
-    afterAll(() => {
-      consoleErrorSpy.mockRestore();
-    });
-
+  describe('Timeline placement', () => {
     const renderTimeline = (props: any = {}) => (
       <TimeLine items={[{ content: 'Create a services', ...props }]} />
     );
 
     it.each([
-      // [description, props, expectedClass, shouldWarn]
-      ['should use placement=end', { placement: 'end' }, '.ant-timeline-item-placement-end', false],
-      [
-        'should use placement=start',
-        { placement: 'start' },
-        '.ant-timeline-item-placement-start',
-        false,
-      ],
-      [
-        'should convert position=end to end',
-        { position: 'end' },
-        '.ant-timeline-item-placement-end',
-        true,
-      ],
-      [
-        'should prioritize placement over position',
-        { placement: 'end', position: 'start' },
-        '.ant-timeline-item-placement-end',
-        true,
-      ],
-      ['should default to no placement class', {}, '.ant-timeline-item-placement-start', false],
-    ])('%s', (_, props, expectedClass, shouldWarn) => {
+      ['should use placement=end', { placement: 'end' }, '.ant-timeline-item-placement-end'],
+      ['should use placement=start', { placement: 'start' }, '.ant-timeline-item-placement-start'],
+      ['should default to start placement class', {}, '.ant-timeline-item-placement-start'],
+    ])('%s', (_, props, expectedClass) => {
       const { container } = render(renderTimeline(props));
-
       expect(container.querySelector(expectedClass)).toBeTruthy();
-      if (shouldWarn) {
-        expect(consoleErrorSpy).toHaveBeenCalledWith(
-          'Warning: [antd: Timeline] `items.position` is deprecated. Please use `items.placement` instead.',
-        );
-      } else {
-        expect(consoleErrorSpy).not.toHaveBeenCalled();
-      }
     });
   });
 

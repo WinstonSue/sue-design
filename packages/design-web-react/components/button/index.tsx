@@ -4,7 +4,7 @@ import ButtonLoading from './ButtonLoading';
 
 export type { SizeType as ButtonSize } from '../config-provider/SizeContext';
 export type { ButtonProps } from './Button';
-export type { ButtonGroupProps } from './ButtonGroup';
+export type { ButtonGroupProps } from './types';
 export type {
   ButtonGroupConfirmButtonProps,
   ButtonGroupConfirmProps,

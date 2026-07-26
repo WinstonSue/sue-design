@@ -272,10 +272,8 @@ export function convertDataToEntities(
     childrenPropName?: string
     fieldNames?: FieldNames
   } = {},
-  /** @deprecated Use `config.externalGetKey` instead */
-  legacyExternalGetKey?: ExternalGetKey,
 ) {
-  const mergedExternalGetKey = externalGetKey || legacyExternalGetKey
+  const mergedExternalGetKey = externalGetKey
 
   const posEntities: Record<string, DataEntity> = {}
   const keyEntities: KeyEntities = {}

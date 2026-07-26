@@ -1,5 +1,4 @@
 import * as React from 'react';
-import { clsx } from 'clsx';
 
 import { useMergeSemantic } from '../../_util/hooks/useMergeSemantic';
 import type { AnyObject } from '../../_util/type';
@@ -9,8 +8,6 @@ const useMergedPickerSemantic = <P extends AnyObject = AnyObject>(
   pickerType: 'timePicker' | 'datePicker',
   classNames?: P['classNames'],
   styles?: P['styles'],
-  popupClassName?: string,
-  popupStyle?: React.CSSProperties,
   mergedProps?: P,
 ) => {
   const { classNames: contextClassNames, styles: contextStyles } = useComponentConfig(pickerType);
@@ -26,25 +23,10 @@ const useMergedPickerSemantic = <P extends AnyObject = AnyObject>(
     },
   );
 
-  return React.useMemo(() => {
-    // ClassNames
-    const filledClassNames = {
-      ...mergedClassNames,
-      popup: {
-        ...mergedClassNames.popup,
-        root: clsx(mergedClassNames.popup?.root, popupClassName),
-      },
-    };
-
-    // Styles
-    const filledStyles = {
-      ...mergedStyles,
-      popup: { ...mergedStyles.popup, root: { ...mergedStyles.popup?.root, ...popupStyle } },
-    };
-
-    // Return
-    return [filledClassNames, filledStyles];
-  }, [mergedClassNames, mergedStyles, popupClassName, popupStyle]);
+  return React.useMemo(
+    () => [mergedClassNames, mergedStyles] as const,
+    [mergedClassNames, mergedStyles],
+  );
 };
 
 export default useMergedPickerSemantic;

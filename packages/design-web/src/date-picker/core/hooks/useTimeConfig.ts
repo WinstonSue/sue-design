@@ -19,11 +19,6 @@ const showTimeKeys = [
   'secondStep',
   'millisecondStep',
   'hideDisabledOptions',
-  'defaultValue',
-  'disabledHours',
-  'disabledMinutes',
-  'disabledSeconds',
-  'disabledMilliseconds',
   'disabledTime',
   'changeOnScroll',
   'defaultOpenValue',
@@ -134,9 +129,9 @@ export function getTimeProps<DateType extends object>(
 
   const showTimeConfig = showTime && typeof showTime === 'object' ? showTime : {}
   const timeConfig = {
-    defaultOpenValue: showTimeConfig.defaultOpenValue || showTimeConfig.defaultValue,
     ...pickedProps,
     ...showTimeConfig,
+    defaultOpenValue: showTimeConfig.defaultOpenValue,
   }
 
   const { showMillisecond } = timeConfig

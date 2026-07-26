@@ -11,6 +11,7 @@ import ConfigProvider from '../../config-provider';
 import DatePicker from '../../date-picker';
 import Drawer from '../../drawer';
 import Dropdown from '../../dropdown';
+import DropdownButton from '../../dropdown/dropdown-button';
 import Input from '../../input';
 import InputNumber from '../../input-number';
 import Modal from '../../modal';
@@ -175,20 +176,15 @@ describe('Space.Compact', () => {
     expect(container.querySelector('.ant-input-search')).toHaveClass('ant-input-search-small');
   });
 
-  it('direction=vertical', () => {
-    const warnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('orientation=vertical', () => {
     const { container } = render(
-      <Space.Compact size="small" direction="vertical">
+      <Space.Compact size="small" orientation="vertical">
         <Button type="primary">Button 1</Button>
         <Button type="primary">Button 2</Button>
         <Button type="primary">Button 3</Button>
         <Button type="primary">Button 4</Button>
       </Space.Compact>,
     );
-    expect(warnSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Space.Compact] `direction` is deprecated. Please use `orientation` instead.',
-    );
-    warnSpy.mockRestore();
     expect(container.querySelector('.ant-space-compact')).toHaveClass('ant-space-compact-vertical');
     expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-compact-vertical-item');
 
@@ -225,9 +221,9 @@ describe('Space.Compact', () => {
   it('context for Dropdown', () => {
     render(
       <Space.Compact size="small">
-        <Dropdown.Button open menu={{ items: [{ key: '1', label: <Button>menu button</Button> }] }}>
-          debug Dropdown.Button context
-        </Dropdown.Button>
+        <DropdownButton open menu={{ items: [{ key: '1', label: <Button>menu button</Button> }] }}>
+          debug Dropdown context
+        </DropdownButton>
       </Space.Compact>,
     );
     expect(document.body.querySelector('.ant-dropdown .ant-btn')).not.toHaveClass(

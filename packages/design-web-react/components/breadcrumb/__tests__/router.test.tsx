@@ -44,72 +44,84 @@ describe('react router', () => {
     expect(location1).toEqual(location2);
   });
 
-  it('react router legacy', () => {
-    const routes = [
+  it('react router items', () => {
+    const items = [
       {
         name: 'home',
-        breadcrumbName: 'Home',
+        title: 'Home',
         path: '/',
-        childRoutes: [
-          {
-            name: 'apps',
-            breadcrumbName: 'Application List',
-            path: 'apps',
-            childRoutes: [
-              {
-                name: 'app',
-                breadcrumbName: 'Application:id',
-                path: ':id',
-                childRoutes: [
+        menu: {
+          items: [
+            {
+              name: 'apps',
+              title: 'Application List',
+              path: 'apps',
+              menu: {
+                items: [
+                  {
+                    name: 'app',
+                    title: 'Application:id',
+                    path: ':id',
+                    menu: {
+                      items: [
+                        {
+                          name: 'detail',
+                          title: 'Detail',
+                          path: 'detail',
+                        },
+                      ],
+                    },
+                  },
+                ],
+              },
+            },
+          ],
+        },
+      },
+      {
+        name: 'apps',
+        title: 'Application List',
+        path: 'apps',
+        menu: {
+          items: [
+            {
+              name: 'app',
+              title: 'Application:id',
+              path: ':id',
+              menu: {
+                items: [
                   {
                     name: 'detail',
-                    breadcrumbName: 'Detail',
+                    title: 'Detail',
                     path: 'detail',
                   },
                 ],
               },
-            ],
-          },
-        ],
-      },
-      {
-        name: 'apps',
-        breadcrumbName: 'Application List',
-        path: 'apps',
-        childRoutes: [
-          {
-            name: 'app',
-            breadcrumbName: 'Application:id',
-            path: ':id',
-            childRoutes: [
-              {
-                name: 'detail',
-                breadcrumbName: 'Detail',
-                path: 'detail',
-              },
-            ],
-          },
-        ],
+            },
+          ],
+        },
       },
       {
         name: 'app',
-        breadcrumbName: 'Application:id',
+        title: 'Application:id',
         path: ':id',
-        childRoutes: [
-          {
-            name: 'detail',
-            breadcrumbName: 'Detail',
-            path: 'detail',
-          },
-        ],
+        menu: {
+          items: [
+            {
+              name: 'detail',
+              title: 'Detail',
+              path: 'detail',
+            },
+          ],
+        },
       },
       {
         name: 'detail',
-        breadcrumbName: 'Detail',
+        title: 'Detail',
         path: 'detail',
       },
     ];
-    const { asFragment } = render(<Breadcrumb routes={routes} params={{ id: 1 }} />);
+    const { asFragment } = render(<Breadcrumb items={items} params={{ id: 1 }} />);
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 });

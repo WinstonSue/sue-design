@@ -228,7 +228,6 @@ export type TabsConfig = ComponentStyleConfig &
   Pick<
     TabsProps,
     | 'indicator'
-    | 'indicatorSize'
     | 'more'
     | 'moreIcon'
     | 'addIcon'
@@ -240,7 +239,7 @@ export type TabsConfig = ComponentStyleConfig &
 export type AnchorStyleConfig = ComponentStyleConfig & Pick<AnchorProps, 'classNames' | 'styles'>;
 
 export type AlertConfig = ComponentStyleConfig &
-  Pick<AlertProps, 'variant' | 'closable' | 'closeIcon' | 'classNames' | 'styles'> & {
+  Pick<AlertProps, 'variant' | 'closable' | 'classNames' | 'styles'> & {
     successIcon?: React.ReactNode;
     infoIcon?: React.ReactNode;
     warningIcon?: React.ReactNode;
@@ -564,8 +563,6 @@ export interface ConfigConsumerProps extends ConfigComponentProps {
    * @descEN Set the [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) config.
    */
   csp?: CSPConfig;
-  /** @deprecated Please use `{ button: { autoInsertSpace: boolean }}` instead */
-  autoInsertSpaceInButton?: boolean;
   variant?: Variant;
   virtual?: boolean;
   locale?: Locale;

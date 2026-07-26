@@ -44,10 +44,9 @@ export const getSize = (
   let height = -1;
   if (type === 'step') {
     const steps = extra!.steps!;
-    const strokeWidth = extra!.strokeWidth!;
     if (typeof size === 'string' || typeof size === 'undefined') {
       width = size === 'small' ? 2 : 14;
-      height = strokeWidth ?? 8;
+      height = 8;
     } else if (isNumber(size)) {
       [width, height] = [size, size];
     } else {
@@ -59,9 +58,8 @@ export const getSize = (
 
     width *= steps;
   } else if (type === 'line') {
-    const strokeWidth = extra?.strokeWidth;
     if (typeof size === 'string' || typeof size === 'undefined') {
-      height = strokeWidth || (size === 'small' ? 6 : 8);
+      height = size === 'small' ? 6 : 8;
     } else if (isNumber(size)) {
       [width, height] = [size, size];
     } else {

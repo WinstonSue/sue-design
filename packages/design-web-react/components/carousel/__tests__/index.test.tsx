@@ -96,11 +96,18 @@ describe('Carousel', () => {
     expect(spy).toHaveBeenCalled();
   });
 
-  describe('should works for dotPosition', () => {
-    (['left', 'right', 'top', 'bottom'] as const).forEach((dotPosition) => {
-      it(dotPosition, () => {
+  describe('should works for dotPlacement', () => {
+    (
+      [
+        ['start', 'start'],
+        ['end', 'end'],
+        ['top', 'top'],
+        ['bottom', 'bottom'],
+      ] as const
+    ).forEach(([dotPlacement, snapshotName]) => {
+      it(snapshotName, () => {
         const { container } = render(
-          <Carousel dotPosition={dotPosition}>
+          <Carousel dotPlacement={dotPlacement}>
             <div />
           </Carousel>,
         );
@@ -232,16 +239,6 @@ describe('Carousel', () => {
   });
 
   describe('Carousel dot placement', () => {
-    let consoleSpy: jest.SpyInstance;
-
-    beforeEach(() => {
-      consoleSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    });
-
-    afterEach(() => {
-      consoleSpy.mockRestore();
-    });
-
     const Demo: React.FC<CarouselProps> = (props) => (
       <Carousel {...props}>
         <div>1</div>
@@ -250,36 +247,18 @@ describe('Carousel', () => {
       </Carousel>
     );
 
-    const warningStr =
-      'Warning: [antd: Carousel] `dotPosition` is deprecated. Please use `dotPlacement` instead.';
-
     it.each<{
       props: {
-        dotPosition?: DotPlacement | 'left' | 'right';
         dotPlacement?: DotPlacement;
       };
       expectedClass: string;
-      shouldWarn: boolean;
     }>([
-      { props: { dotPosition: 'left' }, expectedClass: 'slick-dots-start', shouldWarn: true },
-      { props: { dotPosition: 'right' }, expectedClass: 'slick-dots-end', shouldWarn: true },
-      { props: { dotPlacement: 'start' }, expectedClass: 'slick-dots-start', shouldWarn: false },
-      { props: { dotPlacement: 'end' }, expectedClass: 'slick-dots-end', shouldWarn: false },
-      {
-        props: { dotPosition: 'left', dotPlacement: 'end' },
-        expectedClass: 'slick-dots-end',
-        shouldWarn: true,
-      },
-    ])('placement combinations', ({ props, expectedClass, shouldWarn }) => {
+      { props: { dotPlacement: 'start' }, expectedClass: 'slick-dots-start' },
+      { props: { dotPlacement: 'end' }, expectedClass: 'slick-dots-end' },
+    ])('placement combinations', ({ props, expectedClass }) => {
       const { container } = render(<Demo {...props} />);
       const carousel = container.querySelector('.slick-dots');
       expect(carousel).toHaveClass(expectedClass);
-
-      if (shouldWarn) {
-        expect(consoleSpy).toHaveBeenCalledWith(warningStr);
-      } else {
-        expect(consoleSpy).not.toHaveBeenCalled();
-      }
     });
 
     describe('vertical calculation', () => {
@@ -306,6 +285,7 @@ describe('Carousel', () => {
       });
     });
   });
+
   describe('RTL Direction', () => {
     it('should trigger correct slide change when clicking arrows in RTL', async () => {
       const { container } = render(

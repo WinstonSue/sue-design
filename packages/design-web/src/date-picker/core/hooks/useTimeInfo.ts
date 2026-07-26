@@ -81,9 +81,9 @@ export default function useTimeInfo<DateType extends object = any>(
     const disabledConfig = p.disabledTime?.(targetDate) || {}
 
     return [
-      disabledConfig.disabledHours || p.disabledHours || emptyDisabled,
-      disabledConfig.disabledMinutes || p.disabledMinutes || emptyDisabled,
-      disabledConfig.disabledSeconds || p.disabledSeconds || emptyDisabled,
+      disabledConfig.disabledHours || emptyDisabled,
+      disabledConfig.disabledMinutes || emptyDisabled,
+      disabledConfig.disabledSeconds || emptyDisabled,
       disabledConfig.disabledMilliseconds || emptyDisabled,
     ] as const
   }

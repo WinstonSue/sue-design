@@ -122,13 +122,11 @@ export interface SliderInternalProps extends SliderBaseProps,
 
 export interface SliderEmits {
   'change': (value: any) => void
-  'afterChange': (value: any) => void
   'update:value': (value: any) => void
   'changeComplete': (value: any) => void
 }
 export interface SliderEmitsProps {
   onChange?: SliderEmits['change']
-  onAfterChange?: SliderEmits['afterChange']
   'onUpdate:value'?: SliderEmits['update:value']
   onChangeComplete?: SliderEmits['changeComplete']
 }

@@ -13,11 +13,6 @@ export interface Locale {
   // ======================================================
 
   // ==================== Input Format ====================
-  // Input format
-  /** @deprecated Please use `fieldDateFormat` instead */
-  dateFormat?: string
-  /** @deprecated Please use `fieldDateTimeFormat` instead */
-  dateTimeFormat?: string
   /** Input field formatter like YYYY-MM-DD HH:mm:ss */
   fieldDateTimeFormat?: string
   /** Input field formatter like YYYY-MM-DD */
@@ -47,8 +42,6 @@ export interface Locale {
   cellYearFormat?: string
   /** quarter format in body panel */
   cellQuarterFormat?: string
-  /** @deprecated Please use `cellDateFormat` instead */
-  dayFormat?: string
   /** day format in body panel */
   cellDateFormat?: string
   /** meridiem format in body panel */
@@ -165,18 +158,8 @@ export interface SharedTimeProps<DateType extends object = any> {
   /** Only work in picker is `time` */
   hideDisabledOptions?: boolean
 
-  /** @deprecated Use `defaultOpenValue` instead */
-  defaultValue?: DateType
-
   /** Set default value template when empty selection */
   defaultOpenValue?: DateType
-
-  /** @deprecated Please use `disabledTime` instead. */
-  disabledHours?: DisabledTimes['disabledHours']
-  /** @deprecated Please use `disabledTime` instead. */
-  disabledMinutes?: DisabledTimes['disabledMinutes']
-  /** @deprecated Please use `disabledTime` instead. */
-  disabledSeconds?: DisabledTimes['disabledSeconds']
 
   /** Only work in picker is `time` */
   disabledTime?: (date: DateType) => DisabledTimes
@@ -187,10 +170,8 @@ export interface SharedTimeProps<DateType extends object = any> {
 
 export type RangeTimeProps<DateType extends object = any> = Omit<
   SharedTimeProps<DateType>,
-  'defaultValue' | 'defaultOpenValue' | 'disabledTime'
+  'defaultOpenValue' | 'disabledTime'
 > & {
-  /** @deprecated Use `defaultOpenValue` instead. */
-  defaultValue?: DateType[]
   defaultOpenValue?: DateType[]
 
   disabledTime?: (
@@ -387,9 +368,6 @@ export interface SharedPickerProps<DateType extends object = any>
       clearIcon?: VueNode
     }
 
-  /** @deprecated Please use `allowClear.clearIcon` instead */
-  clearIcon?: VueNode
-
   // Active
   onFocus?: PickerFocusEventHandler
   onBlur?: PickerFocusEventHandler
@@ -431,13 +409,6 @@ export interface SharedPickerProps<DateType extends object = any>
   needConfirm?: boolean
 
   /**
-   * @deprecated. This is removed and not work anymore.
-   * Value will always be update if user type correct date type.
-   * You can use `needConfirm` for confirm requirement.
-   */
-  changeOnBlur?: boolean
-
-  /**
    * When user input invalidate date, keep it in the input field.
    * This is only used for strong a11y requirement which do not want modify after blur.
    */
@@ -455,20 +426,12 @@ export interface SharedPickerProps<DateType extends object = any>
 
   // Render
   components?: Components<DateType>
-  /** @deprecated Please use `components.input` instead. */
-  inputRender?: (props: InputHTMLAttributes) => VueNode
   cellRender?: CellRender<DateType>
-  /** @deprecated use cellRender instead of dateRender */
-  dateRender?: (currentDate: DateType, today: DateType) => VueNode
-  /** @deprecated use cellRender instead of monthCellRender */
-  monthCellRender?: (currentDate: DateType, locale: Locale) => VueNode
   /**
    * When use `date` picker,
    * Show the button to set current datetime.
    */
   showNow?: boolean
-  /** @deprecated Please use `showNow` instead */
-  showToday?: boolean
   panelRender?: (originPanel: VueNode) => VueNode
   renderExtraFooter?: (mode: PanelMode) => VueNode
 }

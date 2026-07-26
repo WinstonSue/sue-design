@@ -5,7 +5,6 @@ import { toArray } from '@rc-component/util';
 import { clsx } from 'clsx';
 
 import { isPlainObject } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useStyle, { DotDuration } from './style';
 
@@ -21,8 +20,6 @@ export interface CarouselProps extends Omit<Settings, 'dots' | 'dotsClass' | 'au
   rootClassName?: string;
   id?: string;
   slickGoTo?: number;
-  /** @deprecated Please use `dotPlacement` instead  */
-  dotPosition?: DotPlacement | 'left' | 'right';
   dotPlacement?: DotPlacement;
   children?: React.ReactNode;
   dots?: boolean | { className?: string };
@@ -56,8 +53,7 @@ const Carousel = React.forwardRef<CarouselRef, CarouselProps>((props, ref) => {
     nextArrow,
     draggable = false,
     waitForAnimate = false,
-    dotPosition,
-    dotPlacement,
+    dotPlacement = 'bottom',
     vertical,
     rootClassName,
     className: customClassName,
@@ -69,17 +65,7 @@ const Carousel = React.forwardRef<CarouselRef, CarouselProps>((props, ref) => {
     ...otherProps
   } = props;
 
-  const mergedDotPlacement = React.useMemo(() => {
-    const placement: DotPlacement | 'left' | 'right' = dotPlacement ?? dotPosition ?? 'bottom';
-    switch (placement) {
-      case 'left':
-        return 'start';
-      case 'right':
-        return 'end';
-      default:
-        return placement;
-    }
-  }, [dotPosition, dotPlacement]);
+  const mergedDotPlacement = dotPlacement;
 
   const mergedVertical =
     vertical ?? (mergedDotPlacement === 'start' || mergedDotPlacement === 'end');
@@ -118,13 +104,6 @@ const Carousel = React.forwardRef<CarouselRef, CarouselProps>((props, ref) => {
       goTo(newIndex, false);
     }
   }, [count, initialSlide, isRTL]);
-
-  // ========================== Warn ==========================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Carousel');
-
-    warning.deprecated(!dotPosition, 'dotPosition', 'dotPlacement');
-  }
 
   const newProps = {
     vertical: mergedVertical,

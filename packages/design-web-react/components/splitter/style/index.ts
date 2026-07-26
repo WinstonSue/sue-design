@@ -10,12 +10,6 @@ export interface ComponentToken {
   /**
    * @desc 拖拽标识元素大小
    * @descEN Drag and drop the identity element size
-   * @deprecated Please use `splitBarDraggableSize` instead.
-   */
-  resizeSpinnerSize: number;
-  /**
-   * @desc 拖拽标识元素大小
-   * @descEN Drag and drop the identity element size
    */
   splitBarDraggableSize: number;
   /**
@@ -387,15 +381,12 @@ export const prepareComponentToken: GetDefaultToken<'Splitter'> = (token) => {
   const splitBarSize = token.splitBarSize || 2;
   const splitTriggerSize = token.splitTriggerSize || 6;
 
-  // https://github.com/ant-design/ant-design/pull/51223
-  const resizeSpinnerSize = token.resizeSpinnerSize || 20;
-  const splitBarDraggableSize = token.splitBarDraggableSize ?? resizeSpinnerSize;
+  const splitBarDraggableSize = token.splitBarDraggableSize ?? 20;
 
   return {
     splitBarSize,
     splitTriggerSize,
     splitBarDraggableSize,
-    resizeSpinnerSize,
   };
 };
 

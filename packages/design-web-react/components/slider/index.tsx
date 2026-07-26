@@ -10,7 +10,6 @@ import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeS
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isNumber } from '../_util/is';
 import type { GetProp } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import DisabledContext from '../config-provider/DisabledContext';
 import type { AbstractTooltipProps, TooltipPlacement } from '../tooltip';
@@ -106,15 +105,7 @@ export interface SliderSingleProps extends SliderBaseProps {
   value?: number;
   defaultValue?: number;
   onChange?: (value: number) => void;
-  /** @deprecated Please use `onChangeComplete` instead */
-  onAfterChange?: (value: number) => void;
   onChangeComplete?: (value: number) => void;
-  /** @deprecated Please use `styles.handle` instead */
-  handleStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.track` instead */
-  trackStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.rail` instead */
-  railStyle?: React.CSSProperties;
 }
 
 export interface SliderRangeProps extends SliderBaseProps {
@@ -122,15 +113,7 @@ export interface SliderRangeProps extends SliderBaseProps {
   value?: number[];
   defaultValue?: number[];
   onChange?: (value: number[]) => void;
-  /** @deprecated Please use `onChangeComplete` instead */
-  onAfterChange?: (value: number[]) => void;
   onChangeComplete?: (value: number[]) => void;
-  /** @deprecated Please use `styles.handle` instead */
-  handleStyle?: React.CSSProperties[];
-  /** @deprecated Please use `styles.track` instead */
-  trackStyle?: React.CSSProperties[];
-  /** @deprecated Please use `styles.rail` instead */
-  railStyle?: React.CSSProperties;
 }
 
 type SliderRange = Exclude<GetProp<RcSliderProps, 'range'>, boolean>;
@@ -262,22 +245,6 @@ const Slider = React.forwardRef<SliderRef, SliderSingleProps | SliderRangeProps>
     restProps.reverse = !restProps.reverse;
   }
 
-  // ============================= Warning ==============================
-  // Warning for deprecated usage
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Slider');
-
-    [
-      ['tooltipPrefixCls', 'prefixCls'],
-      ['getTooltipPopupContainer', 'getPopupContainer'],
-      ['tipFormatter', 'formatter'],
-      ['tooltipPlacement', 'placement'],
-      ['tooltipVisible', 'open'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, `tooltip.${newName}`);
-    });
-  }
-
   // ============================== Handle ==============================
 
   React.useEffect(() => {
@@ -404,7 +371,7 @@ const Slider = React.forwardRef<SliderRef, SliderSingleProps | SliderRangeProps>
 
   return (
     <RcSlider
-      {...(restProps as Omit<SliderProps, 'onAfterChange' | 'onChange'>)}
+      {...(restProps as Omit<SliderProps, 'onChange'>)}
       classNames={mergedClassNames}
       styles={mergedStyles}
       step={restProps.step}

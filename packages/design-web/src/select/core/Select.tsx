@@ -95,13 +95,7 @@ export interface SelectProps extends Omit<BaseSelectPropsWithoutPrivate, 'showSe
 
   // >>> Field Names
   fieldNames?: FieldNames
-  /**  @deprecated please use  showSearch.onSearch */
-  onSearch?: SearchConfig['onSearch']
   showSearch?: boolean | SearchConfig
-  /**  @deprecated please use  showSearch.searchValue */
-  searchValue?: SearchConfig['searchValue']
-  /**  @deprecated please use  showSearch.autoClearSearchValue */
-  autoClearSearchValue?: boolean
 
   // >>> Select
   onSelect?: SelectHandler<ArrayElementType<any>, any>
@@ -114,12 +108,6 @@ export interface SelectProps extends Omit<BaseSelectPropsWithoutPrivate, 'showSe
    * In TreeSelect, `false` will highlight match item.
    * It's by design.
    */
-  /**  @deprecated please use  showSearch.filterOption */
-  filterOption?: SearchConfig['filterOption']
-  /**  @deprecated please use  showSearch.filterSort */
-  filterSort?: SearchConfig['filterSort']
-  /**  @deprecated please use  showSearch.optionFilterProp */
-  optionFilterProp?: string
   optionLabelProp?: string
   options?: DefaultOptionType[]
   optionRender?: (oriOption: FlattenOptionData, info: { index: number }) => any
@@ -157,12 +145,6 @@ const omitKeyList: string[] = [
 
   // Search
   'showSearch',
-  'searchValue',
-  'onSearch',
-  'autoClearSearchValue',
-  'filterOption',
-  'optionFilterProp',
-  'filterSort',
 
   // Select
   'onSelect',
@@ -221,14 +203,6 @@ const Select = defineComponent<SelectProps>({
     // =========================== Search ===========================
     const [mergedShowSearch, searchConfig] = useSearchConfig(
       toRef(props, 'showSearch'),
-      {
-        filterOption: toRef(props, 'filterOption'),
-        searchValue: toRef(props, 'searchValue'),
-        optionFilterProp: toRef(props, 'optionFilterProp'),
-        filterSort: toRef(props, 'filterSort'),
-        onSearch: toRef(props, 'onSearch'),
-        autoClearSearchValue: toRef(props, 'autoClearSearchValue'),
-      },
       toRef(props, 'mode'),
     )
 

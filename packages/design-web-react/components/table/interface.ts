@@ -43,10 +43,6 @@ export interface TableLocale {
   filterConfirm?: React.ReactNode;
   filterReset?: React.ReactNode;
   filterEmptyText?: React.ReactNode;
-  /**
-   * @deprecated Please use `filterCheckAll` instead.
-   */
-  filterCheckall?: React.ReactNode;
   filterCheckAll?: React.ReactNode;
   filterSearchPlaceholder?: string;
   emptyText?: React.ReactNode | (() => React.ReactNode);
@@ -90,10 +86,6 @@ export interface ColumnFilterItem {
 }
 
 export interface ColumnTitleProps<RecordType = AnyObject> {
-  /** @deprecated Will be remove in v7, Please use `sorterColumns` instead. */
-  sortOrder?: SortOrder;
-  /** @deprecated Will be remove in v7, Please use `sorterColumns` instead. */
-  sortColumn?: ColumnType<RecordType>;
   sortColumns?: { column: ColumnType<RecordType>; order: SortOrder }[];
   filters?: Record<string, FilterValue>;
 }
@@ -115,9 +107,6 @@ export interface FilterResetProps {
   confirm?: boolean;
   closeDropdown?: boolean;
 }
-
-/** @deprecated Please use `FilterResetProps` instead. */
-export interface FilterRestProps extends FilterResetProps {}
 
 export interface FilterDropdownProps {
   prefixCls: string;
@@ -181,17 +170,6 @@ export interface ColumnType<RecordType = AnyObject>
   // Responsive
   responsive?: Breakpoint[];
 
-  // Deprecated
-  /**
-   * @deprecated Please use `filterDropdownProps.open` instead.
-   * @since 4.23.0
-   */
-  filterDropdownOpen?: boolean;
-  /**
-   * @deprecated Please use `filterDropdownProps.onOpenChange` instead.
-   * @since 4.23.0
-   */
-  onFilterDropdownOpenChange?: (visible: boolean) => void;
 }
 
 export interface ColumnGroupType<RecordType = AnyObject>
@@ -230,14 +208,6 @@ export interface TableRowSelection<T = AnyObject> {
     record: T,
   ) => Partial<Omit<CheckboxProps, 'checked' | 'defaultChecked'>> & React.AriaAttributes;
   onSelect?: SelectionSelectFn<T>;
-  /** @deprecated This function will be remove in v7 and should use `onChange` instead */
-  onSelectMultiple?: (selected: boolean, selectedRows: T[], changeRows: T[]) => void;
-  /** @deprecated This function will be remove in v7 and should use `onChange` instead */
-  onSelectAll?: (selected: boolean, selectedRows: T[], changeRows: T[]) => void;
-  /** @deprecated This function will be remove in v7 and should use `onChange` instead */
-  onSelectInvert?: (selectedRowKeys: Key[]) => void;
-  /** @deprecated This function will be remove in v7 and should use `onChange` instead */
-  onSelectNone?: () => void;
   selections?: INTERNAL_SELECTION_ITEM[] | boolean;
   hideSelectAll?: boolean;
   fixed?: FixedType;
@@ -284,17 +254,6 @@ export type TablePaginationPlacement =
   | 'bottomEnd'
   | 'none';
 
-export type TablePaginationPosition =
-  | 'topLeft'
-  | 'topCenter'
-  | 'topRight'
-  | 'bottomLeft'
-  | 'bottomCenter'
-  | 'bottomRight'
-  | 'none';
-
 export interface TablePaginationConfig extends PaginationProps {
   placement?: TablePaginationPlacement[];
-  /** @deprecated please use `placement` instead */
-  position?: TablePaginationPosition[];
 }

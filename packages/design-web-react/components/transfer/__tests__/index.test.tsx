@@ -587,8 +587,11 @@ describe('Transfer', () => {
       <Transfer
         {...listCommonProps}
         style={style}
-        listStyle={({ direction }) => (direction === 'left' ? leftStyle : rightStyle)}
-        operationStyle={operationStyle}
+        styles={{
+          source: { section: leftStyle },
+          target: { section: rightStyle },
+          actions: operationStyle,
+        }}
       />,
     );
 

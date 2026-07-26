@@ -84,9 +84,12 @@ describe('Image', () => {
     expect(baseElement.querySelector('.container')?.children.length).not.toBe(0);
   });
 
-  it('Preview should support rootClassName', () => {
+  it('Preview should support popup root classNames', () => {
     const { baseElement } = render(
-      <Image.PreviewGroup preview={{ open: true, rootClassName: 'test-root-class' }}>
+      <Image.PreviewGroup
+        preview={{ open: true }}
+        classNames={{ popup: { root: 'test-root-class' } }}
+      >
         <Image alt={alt} src={src} />
       </Image.PreviewGroup>,
     );
@@ -105,14 +108,14 @@ describe('Image', () => {
               src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
               preview={{
                 open: true,
-                rootClassName: 'test-image-preview-class',
               }}
+              classNames={{ popup: { root: 'test-image-preview-class' } }}
             />
             <Image.PreviewGroup
               preview={{
                 open: true,
-                rootClassName: 'test-image-preview-group-class',
               }}
+              classNames={{ popup: { root: 'test-image-preview-group-class' } }}
             >
               <Image
                 width={200}

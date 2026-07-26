@@ -23,7 +23,6 @@ export interface ComponentToken {
   /**
    * @desc 描述区域最大宽度
    * @descEN Max width of description area
-   * @deprecated This value has been removed by default since v6
    */
   descriptionMaxWidth?: number;
   /**
@@ -81,13 +80,6 @@ export interface ComponentToken {
    * @descEN Size of small steps icon
    */
   iconSizeSM: number | string;
-  /**
-   * TODO: deprecated warning since not used anymore
-   * @desc 标题行高
-   * @descEN Line height of title
-   * @deprecated Not used anymore
-   */
-  titleLineHeight: number | string;
 }
 
 export interface StepsToken extends FullToken<'Steps'> {
@@ -187,7 +179,6 @@ const genBasicStyle: GenerateStyle<StepsToken, CSSObject> = (token) => {
 
 // ============================== Export ==============================
 export const prepareComponentToken: GetDefaultToken<'Steps'> = (token) => ({
-  titleLineHeight: token.controlHeight,
   customIconSize: token.controlHeight,
   customIconTop: 0,
   customIconFontSize: token.controlHeightSM,

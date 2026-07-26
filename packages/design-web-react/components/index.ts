@@ -33,8 +33,6 @@ export type { BorderBeamColor, BorderBeamGradient, BorderBeamProps } from './bor
 
 import Breadcrumb from './breadcrumb';
 export { Breadcrumb };
-export const BreadcrumbItem = Breadcrumb.Item;
-export const BreadcrumbSeparator = Breadcrumb.Separator;
 export type { BreadcrumbItemProps, BreadcrumbProps } from './breadcrumb';
 
 export { default as Button, ButtonGroup, ButtonLoading } from './button';
@@ -172,7 +170,6 @@ export type { MasonryProps } from './masonry';
 
 import Mentions from './mentions';
 export { Mentions };
-export const MentionsOption = Mentions.Option;
 export type { MentionProps, MentionsProps } from './mentions';
 
 import Menu from './menu';
@@ -278,8 +275,7 @@ export type {
 
 import Tabs from './tabs';
 export { Tabs };
-export const TabPane = Tabs.TabPane;
-export type { TabPaneProps, TabsProps } from './tabs';
+export type { TabsProps } from './tabs';
 
 import Tag from './tag';
 export { Tag };
@@ -297,7 +293,6 @@ export type { TimePickerProps, TimeRangePickerProps } from './time-picker';
 
 import Timeline from './timeline';
 export { Timeline };
-export const TimelineItem = Timeline.Item;
 export type { TimelineItemProps, TimelineProps } from './timeline';
 
 import Tooltip from './tooltip';

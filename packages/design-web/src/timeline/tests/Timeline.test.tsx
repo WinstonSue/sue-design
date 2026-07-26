@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { h, nextTick, ref } from 'vue'
-import Timeline, { TimelineItem } from '..'
+import Timeline from '..'
 import ConfigProvider from '../../config-provider'
 import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
@@ -37,47 +37,15 @@ describe('timeline', () => {
     expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(0)
   })
 
-  it('should resolve timeline item props from default slot nodes', () => {
+  it('should render loading state on item', () => {
     const wrapper = mount(() => (
-      <Timeline>
-        <TimelineItem title="slot-title-1">
-          slot-content-1
-        </TimelineItem>
-        <TimelineItem color="green">
-          <span class="slot-content-2">slot-content-2</span>
-        </TimelineItem>
-      </Timeline>
-    ))
-
-    expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(2)
-    expect(wrapper.find('.yc-timeline-item-title').text()).toBe('slot-title-1')
-    expect(wrapper.find('.slot-content-2').exists()).toBe(true)
-    expect(wrapper.findAll('li.yc-timeline-item')[1].classes()).toContain('yc-timeline-item-color-green')
-  })
-
-  it('should resolve loading boolean prop from timeline item slot', () => {
-    const wrapper = mount(() => (
-      <Timeline>
-        <TimelineItem loading>
-          loading-item
-        </TimelineItem>
-      </Timeline>
+      <Timeline
+        items={[{ content: 'loading-item', loading: true }]}
+      />
     ))
 
     expect(wrapper.find('li.yc-timeline-item').classes()).toContain('yc-timeline-item-process')
     expect(wrapper.find('.anticon-loading').exists()).toBe(true)
-  })
-
-  it('should only treat timeline-item marked nodes as timeline items', () => {
-    const wrapper = mount(() => (
-      <Timeline>
-        <TimelineItem>slot-item</TimelineItem>
-        <div class="plain-node">plain-node</div>
-      </Timeline>
-    ))
-
-    expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(1)
-    expect(wrapper.find('.plain-node').exists()).toBe(false)
   })
 
   // ============================ Title & Content ============================
@@ -240,58 +208,6 @@ describe('timeline', () => {
       const item = wrapper.find('li.yc-timeline-item')
       expect(item.classes()).not.toContain('yc-timeline-item-color-rgb(255, 0, 0)')
     })
-  })
-
-  // ============================ Pending ============================
-  describe('pending', () => {
-    it('should add pending item when pending is truthy', () => {
-      const wrapper = mount(() => (
-        <Timeline
-          pending="Loading..."
-          items={[
-            { content: 'foo' },
-            { content: 'bar' },
-          ]}
-        />
-      ))
-      expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(3)
-    })
-
-    it('should not add pending item when pending is falsy', () => {
-      const wrapper = mount(() => (
-        <Timeline
-          items={[
-            { content: 'foo' },
-            { content: 'bar' },
-          ]}
-        />
-      ))
-      expect(wrapper.findAll('li.yc-timeline-item')).toHaveLength(2)
-    })
-
-    it('should render custom pendingDot when pending is truthy', () => {
-      const wrapper = mount(() => (
-        <Timeline
-          pending="Loading..."
-          pendingDot={<span class="custom-dot">dot</span>}
-          items={[{ content: 'foo' }]}
-        />
-      ))
-      expect(wrapper.find('.custom-dot').exists()).toBe(true)
-    })
-
-    it('should not render pendingDot when pending is falsy', () => {
-      const wrapper = mount(() => (
-        <Timeline
-          pendingDot={<span class="custom-dot">dot</span>}
-          items={[{ content: 'foo' }]}
-        />
-      ))
-      expect(wrapper.find('.custom-dot').exists()).toBe(false)
-    })
-
-    // Note: pending/pendingDot slots are declared in TimelineSlots type
-    // but not consumed by the internal steps core. Only props.pending works.
   })
 
   // ============================ Loading ============================

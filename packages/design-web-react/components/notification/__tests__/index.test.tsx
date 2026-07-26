@@ -484,29 +484,22 @@ describe('notification', () => {
     expect(document.querySelector('.icon-class')).toHaveStyle({ color: 'rgb(0, 0, 255)' });
   });
 
-  it('message API compatibility test', async () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('title API compatibility test', async () => {
     act(() => {
-      // @ts-ignore
       notification.warning({
-        message: 'Warning Message',
+        title: 'Warning Message',
         duration: 0,
         className: 'warning-message',
       });
     });
     await awaitPromise();
     expect(document.querySelector('.warning-message')).toHaveTextContent('Warning Message');
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Notification] `message` is deprecated. Please use `title` instead.',
-    );
-    errSpy.mockRestore();
   });
 
   it('dom should be correct when description is null', () => {
     act(() => {
       notification.open({
         title: 'Notification title',
-        message: 'Notification message',
       });
     });
     expect(document.querySelectorAll('.ant-notification-description').length).toBe(0);

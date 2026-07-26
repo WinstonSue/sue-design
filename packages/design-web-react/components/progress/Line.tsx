@@ -2,7 +2,6 @@ import * as React from 'react';
 import { presetPrimaryColors } from '@ant-design/colors';
 import { clsx } from 'clsx';
 
-import { devUseWarning } from '../_util/warning';
 import type { DirectionType } from '../config-provider';
 import type {
   PercentPositionType,
@@ -85,36 +84,26 @@ const Line: React.FC<LineProps> = (props) => {
     direction: directionConfig,
     percent,
     size,
-    strokeWidth,
     strokeColor,
     strokeLinecap = 'round',
     children,
     railColor,
-    trailColor,
     percentPosition,
     success,
   } = props;
 
   const { align: infoAlign, type: infoPosition } = percentPosition;
 
-  const mergedRailColor = railColor ?? trailColor;
-
   const borderRadius = strokeLinecap === 'square' || strokeLinecap === 'butt' ? 0 : undefined;
 
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Progress');
-
-    warning.deprecated(!('strokeWidth' in props), 'strokeWidth', 'size');
-  }
-
   // ========================= Size =========================
-  const mergedSize = size ?? [-1, strokeWidth || (size === 'small' ? 6 : 8)];
+  const mergedSize = size ?? [-1, size === 'small' ? 6 : 8];
 
-  const [width, height] = getSize(mergedSize, 'line', { strokeWidth });
+  const [width, height] = getSize(mergedSize, 'line');
 
   // ========================= Rail =========================
   const railStyle: React.CSSProperties = {
-    backgroundColor: mergedRailColor || undefined,
+    backgroundColor: railColor || undefined,
     borderRadius,
     height,
   };

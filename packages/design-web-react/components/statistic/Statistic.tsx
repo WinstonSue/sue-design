@@ -6,7 +6,6 @@ import type { HTMLAriaDataAttributes } from '../_util/aria-data-attrs';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isFunction } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import Skeleton from '../skeleton';
 import StatisticNumber from './Number';
@@ -48,8 +47,6 @@ interface StatisticReactProps extends FormatConfig {
   rootClassName?: string;
   style?: React.CSSProperties;
   value?: valueType;
-  /** @deprecated Please use `styles.content` instead */
-  valueStyle?: React.CSSProperties;
   valueRender?: (node: React.ReactNode) => React.ReactNode;
   title?: React.ReactNode;
   prefix?: React.ReactNode;
@@ -67,7 +64,6 @@ const Statistic = React.forwardRef<StatisticRef, StatisticProps>((props, ref) =>
     className,
     rootClassName,
     style,
-    valueStyle,
     value = 0,
     title,
     valueRender,
@@ -117,15 +113,6 @@ const Statistic = React.forwardRef<StatisticRef, StatisticProps>((props, ref) =>
   >([contextClassNames, classNames], [contextStyles, contextStyleRoot, styles, styleRoot], {
     props: mergedProps,
   });
-
-  // ============================= Warning ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Statistic');
-
-    [['valueStyle', 'styles.content']].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   const rootClassNames = clsx(
     prefixCls,
@@ -190,7 +177,7 @@ const Statistic = React.forwardRef<StatisticRef, StatisticProps>((props, ref) =>
         </div>
       )}
       <Skeleton paragraph={false} loading={loading} className={`${prefixCls}-skeleton`} active>
-        <div className={contentClassNames} style={{ ...valueStyle, ...mergedStyles.content }}>
+        <div className={contentClassNames} style={mergedStyles.content}>
           {prefix && (
             <span className={prefixClassNames} style={mergedStyles.prefix}>
               {prefix}

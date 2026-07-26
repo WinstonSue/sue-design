@@ -11,8 +11,6 @@ import type { AnchorDirection } from '../Anchor';
 
 const { resetWarned } = warning;
 
-const { Link } = Anchor;
-
 function createDiv() {
   const root = document.createElement('div');
   document.body.appendChild(root);
@@ -136,7 +134,7 @@ describe('Anchor Render', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  it('render items and ignore jsx children', () => {
+  it('render items only', () => {
     const { container, asFragment } = render(
       <Anchor
         items={[
@@ -146,9 +144,7 @@ describe('Anchor Render', () => {
             title: 'Item Basic Demo',
           },
         ]}
-      >
-        <Link href="#api" title="API" />
-      </Anchor>,
+      />,
     );
     expect(container.querySelectorAll('.ant-anchor .ant-anchor-link').length).toBe(1);
     expect(
@@ -560,17 +556,11 @@ describe('Anchor Render', () => {
     const root = createDiv();
     render(<h1 id={hash}>Hello</h1>, { container: root });
     const { container, rerender } = render(
-      <Anchor>
-        <Link href={`#${hash}`} title={hash} />
-      </Anchor>,
+      <Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
     );
 
     const setProps = (props: Record<string, any>) =>
-      rerender(
-        <Anchor {...props}>
-          <Link href={`#${hash}`} title={hash} />
-        </Anchor>,
-      );
+      rerender(<Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} {...props} />);
 
     fireEvent.click(container.querySelector(`a[href="#${hash}"]`)!);
     await waitFakeTimer();
@@ -601,16 +591,16 @@ describe('Anchor Render', () => {
     render(<h1 id={hash}>Hello</h1>, { container: root });
 
     const { container, rerender } = render(
-      <Anchor getContainer={() => document.body}>
-        <Link href={`#${hash}`} title={hash} />
-      </Anchor>,
+      <Anchor getContainer={() => document.body} items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
     );
 
     const setProps = (props: Record<string, any>) =>
       rerender(
-        <Anchor getContainer={() => document.body} {...props}>
-          <Link href={`#${hash}`} title={hash} />
-        </Anchor>,
+        <Anchor
+          getContainer={() => document.body}
+          items={[{ key: hash, href: `#${hash}`, title: hash }]}
+          {...props}
+        />,
       );
 
     fireEvent.click(container.querySelector(`a[href="#${hash}"]`)!);
@@ -858,26 +848,32 @@ describe('Anchor Render', () => {
 
     it('nested children via jsx should be filtered out when direction is horizontal', () => {
       const { container } = render(
-        <Anchor direction="horizontal">
-          <Link href="#anchor-demo-basic" title="Basic demo" />
-          <Link href="#anchor-demo-static" title="Static demo" />
-          <Link href="#api" title="API">
-            <Link href="#anchor-props" title="Anchor Props" />
-            <Link href="#link-props" title="Link Props" />
-          </Link>
-        </Anchor>,
+        <Anchor
+          direction="horizontal"
+          items={[
+            { key: '1', href: '#anchor-demo-basic', title: 'Basic demo' },
+            { key: '2', href: '#anchor-demo-static', title: 'Static demo' },
+            {
+              key: '3',
+              href: '#api',
+              title: 'API',
+              children: [
+                { key: '4', href: '#anchor-props', title: 'Anchor Props' },
+                { key: '5', href: '#link-props', title: 'Link Props' },
+              ],
+            },
+          ]}
+        />,
       );
       expect(container.querySelectorAll('.ant-anchor-link').length).toBe(3);
     });
   });
 
-  describe('deprecated/legacy jsx syntax', () => {
-    it('renders jsx correctly', () => {
+  describe('legacy jsx syntax', () => {
+    it('renders items correctly', () => {
       const hash = getHashUrl();
       const { container } = render(
-        <Anchor>
-          <Link href={`#${hash}`} title={hash} />
-        </Anchor>,
+        <Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
       );
       expect(container.querySelector(`a[href="#${hash}"]`)).not.toBe(null);
     });
@@ -885,9 +881,10 @@ describe('Anchor Render', () => {
     it('actives the target when clicking a link', async () => {
       const hash = getHashUrl();
       const { container } = render(
-        <Anchor prefixCls="ant-anchor">
-          <Link href={`http://www.example.com/#${hash}`} title={hash} />
-        </Anchor>,
+        <Anchor
+          prefixCls="ant-anchor"
+          items={[{ key: hash, href: `http://www.example.com/#${hash}`, title: hash }]}
+        />,
       );
       const link = container.querySelector(`a[href="http://www.example.com/#${hash}"]`)!;
       fireEvent.click(link);
@@ -900,9 +897,7 @@ describe('Anchor Render', () => {
       const scrollToSpy = jest.spyOn(window, 'scrollTo');
       render(<div id="/faq?locale=en#Q1">Q1</div>, { container: root });
       const { container } = render(
-        <Anchor>
-          <Link href="/#/faq?locale=en#Q1" title="Q1" />
-        </Anchor>,
+        <Anchor items={[{ key: 'q1', href: '/#/faq?locale=en#Q1', title: 'Q1' }]} />,
       );
       const link = container.querySelector(`a[href="/#/faq?locale=en#Q1"]`)!;
       fireEvent.click(link);
@@ -923,10 +918,13 @@ describe('Anchor Render', () => {
         { container: root },
       );
       const { container } = render(
-        <Anchor onChange={onChange}>
-          <Link href={`#${hash1}`} title={hash1} />
-          <Link href={`#${hash2}`} title={hash2} />
-        </Anchor>,
+        <Anchor
+          onChange={onChange}
+          items={[
+            { key: hash1, href: `#${hash1}`, title: hash1 },
+            { key: hash2, href: `#${hash2}`, title: hash2 },
+          ]}
+        />,
       );
       onChange.mockClear();
 
@@ -942,29 +940,23 @@ describe('Anchor Render', () => {
       expect(onChange).toHaveBeenCalledTimes(1);
     });
 
-    it('should update DOM when children are unmounted', () => {
+    it('should update DOM when items are unmounted', () => {
       const hash = getHashUrl();
       const { container, rerender } = render(
-        <Anchor>
-          <Link href={`#${hash}`} title={hash} />
-        </Anchor>,
+        <Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
       );
 
       expect(container.querySelectorAll('.ant-anchor-link-title')).toHaveLength(1);
       expect(container.querySelector('.ant-anchor-link-title')).toHaveAttribute('href', `#${hash}`);
 
-      rerender(<Anchor />);
+      rerender(<Anchor items={[]} />);
       expect(container.querySelector('.ant-anchor-link-title')).toBeFalsy();
     });
 
     it('should update DOM when link href is changed', async () => {
       const hash = getHashUrl();
       function AnchorUpdate({ href }: { href: string }) {
-        return (
-          <Anchor>
-            <Link href={href} title={hash} />
-          </Anchor>
-        );
+        return <Anchor items={[{ key: hash, href, title: hash }]} />;
       }
       const { container, rerender } = render(<AnchorUpdate href={`#${hash}`} />);
 
@@ -975,9 +967,7 @@ describe('Anchor Render', () => {
 
     it('handles invalid hash correctly', () => {
       const { container } = render(
-        <Anchor>
-          <Link href="nonexistent" title="title" />
-        </Anchor>,
+        <Anchor items={[{ key: 'invalid', href: 'nonexistent', title: 'title' }]} />,
       );
 
       const link = container.querySelector(`a[href="nonexistent"]`)!;
@@ -1098,45 +1088,6 @@ describe('Anchor Render', () => {
       );
     });
 
-    it('deprecated jsx style', () => {
-      render(
-        <Anchor direction="horizontal">
-          <Link href="#anchor-demo-basic" title="Basic demo" />
-          <Link href="#anchor-demo-static" title="Static demo" />
-        </Anchor>,
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Anchor] `Anchor children` is deprecated. Please use `items` instead.',
-      );
-    });
-
-    it('deprecated jsx style for direction#vertical', () => {
-      render(
-        <Anchor>
-          <Link href="#anchor-demo-basic" title="Basic demo" />
-          <Link href="#anchor-demo-static" title="Static demo" />
-        </Anchor>,
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Anchor] `Anchor children` is deprecated. Please use `items` instead.',
-      );
-    });
-
-    it('deprecated jsx style for direction#vertical 1: with nested children', () => {
-      render(
-        <Anchor direction="horizontal">
-          <Link href="#api" title="API">
-            <Link href="#anchor-props" title="Anchor Props" />
-          </Link>
-        </Anchor>,
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Anchor] `Anchor children` is deprecated. Please use `items` instead.',
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Anchor.Link] `Anchor.Link children` is not supported when `Anchor` direction is horizontal',
-      );
-    });
     it('switch direction', async () => {
       const Foo: React.FC = () => {
         const [direction, setDirection] = useState<AnchorDirection>('vertical');

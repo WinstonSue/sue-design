@@ -91,27 +91,38 @@ describe('breadcrumb', () => {
     expect(onClick).toHaveBeenCalled()
   })
 
-  it('should render with BreadcrumbItem children', () => {
-    const wrapper = mount(() => (
-      <Breadcrumb>
-        <Breadcrumb.Item>Home</Breadcrumb.Item>
-        <Breadcrumb.Item>Application</Breadcrumb.Item>
-      </Breadcrumb>
-    ))
-    expect(wrapper.find('.yc-breadcrumb').exists()).toBe(true)
-    expect(wrapper.findAll('li.yc-breadcrumb-item')).toHaveLength(2)
-    expect(wrapper.find('li.undefined-item').exists()).toBe(false)
+  it('should render separator item from items', () => {
+    const wrapper = mount(Breadcrumb, {
+      props: {
+        items: [
+          { title: 'Home' },
+          { type: 'separator', separator: '-' },
+          { title: 'Current' },
+        ],
+      },
+    })
+    expect(wrapper.text()).toContain('-')
   })
 
-  it('should render with custom BreadcrumbSeparator', () => {
-    const wrapper = mount(() => (
-      <Breadcrumb>
-        <Breadcrumb.Item>Home</Breadcrumb.Item>
-        <Breadcrumb.Separator>-</Breadcrumb.Separator>
-        <Breadcrumb.Item>Current</Breadcrumb.Item>
-      </Breadcrumb>
-    ))
-    expect(wrapper.text()).toContain('-')
+  it('should render dropdown icon when item has menu', () => {
+    const wrapper = mount(Breadcrumb, {
+      props: {
+        items: [
+          {
+            title: 'General',
+            menu: {
+              items: [
+                { key: '1', label: 'General' },
+              ],
+            },
+          },
+          { title: 'Button' },
+        ],
+      },
+    })
+
+    expect(wrapper.find('.yc-breadcrumb-overlay-link').exists()).toBe(true)
+    expect(wrapper.find('.anticon-down').exists()).toBe(true)
   })
 
   it('should render with icon in title', () => {
@@ -196,26 +207,6 @@ describe('breadcrumb', () => {
     })
     expect(wrapper.find('.yc-breadcrumb').exists()).toBe(true)
     expect(wrapper.findAll('.yc-breadcrumb-link').length).toBe(3)
-  })
-
-  it('should render dropdown icon when using BreadcrumbItem children with menu', () => {
-    const wrapper = mount(() => (
-      <Breadcrumb>
-        <Breadcrumb.Item
-          menu={{
-            items: [
-              { key: '1', label: 'General' },
-            ],
-          }}
-        >
-          General
-        </Breadcrumb.Item>
-        <Breadcrumb.Item>Button</Breadcrumb.Item>
-      </Breadcrumb>
-    ))
-
-    expect(wrapper.find('.yc-breadcrumb-overlay-link').exists()).toBe(true)
-    expect(wrapper.find('.anticon-down').exists()).toBe(true)
   })
 
   it('should support data attributes', () => {

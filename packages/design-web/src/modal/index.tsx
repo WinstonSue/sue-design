@@ -1,7 +1,7 @@
 import type { App } from 'vue'
 import type { InternalModalProps } from './Modal'
 import type useModal from './useModal'
-import confirm, { modalGlobalConfig, withError, withInfo, withSuccess, withWarn } from './confirm'
+import confirm, { withError, withInfo, withSuccess, withWarn } from './confirm'
 import destroyFns from './destroyFns'
 import ModalComponent from './Modal'
 import openModal from './open'
@@ -18,7 +18,6 @@ interface StaticModal {
   warning: typeof confirm
   warn: typeof confirm
   destroyAll: () => void
-  config: typeof modalGlobalConfig
 }
 
 const Modal = ModalComponent as typeof ModalComponent & StaticModal
@@ -37,8 +36,6 @@ Modal.destroyAll = () => {
     destroyFns.pop()?.()
   }
 }
-Modal.config = modalGlobalConfig
-
 ;(Modal as any).install = (app: App) => {
   app.component(Modal.name, Modal)
 }

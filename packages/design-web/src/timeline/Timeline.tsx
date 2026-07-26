@@ -9,12 +9,10 @@ import { computed, defineComponent } from 'vue'
 import { useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
 import isNonNullable from '../_util/isNonNullable.ts'
 import { toPropsRefs } from '../_util/tools'
-import { resolveSlotsNode } from '../_util/vnode'
 import { useBaseConfig, useComponentBaseConfig } from '../config-provider/context.ts'
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls'
 import { genCssVar } from '../theme/util/genStyleUtils.ts'
 import useStyle from './style'
-import { TIMELINE_ITEM_MARK, TimelineItem } from './TimelineItem'
 import useItems from './useItems'
 
 type Color = 'blue' | 'red' | 'green' | 'gray'
@@ -96,13 +94,11 @@ export type TimelineClassNamesType = SemanticClassNamesType<
   TimelineSemanticClassNames
 >
 
-export type TimelineMode = ItemPosition | 'alternate'
+export type TimelineMode = 'start' | 'end' | 'alternate'
 
 export interface TimelineProps extends ComponentBaseProps {
-  pending?: VueNode
-  pendingDot?: VueNode
   reverse?: boolean
-  mode?: 'left' | 'alternate' | 'right' | 'start' | 'end'
+  mode?: TimelineMode
   items?: TimelineItemType[]
   dotRender?: (params: { item: TimelineItemType, index: number }) => void
   labelRender?: (params: { item: TimelineItemType, index: number }) => void
@@ -117,8 +113,6 @@ export interface TimelineProps extends ComponentBaseProps {
 export type TimelineStylesType = SemanticStylesType<TimelineProps, TimelineSemanticStyles>
 
 export interface TimelineSlots {
-  pending?: () => void
-  pendingDot?: () => void
   dotRender?: (params: { item: TimelineItemType, index: number }) => void
   labelRender?: (params: { item: TimelineItemType, index: number }) => void
   contentRender?: (params: { item: TimelineItemType, index: number }) => void
@@ -153,19 +147,12 @@ const Timeline = defineComponent<
     const rootPrefixCls = computed(() => getPrefixCls())
 
     const { classes, styles } = toPropsRefs(props, 'classes', 'styles')
-    const items = computed(() => props.items || resolveSlotsNode(slots, 'default', undefined, TIMELINE_ITEM_MARK))
-    const pending = computed(() => props.pending)
-    const pendingDot = computed(() => props.pendingDot)
+    const items = computed(() => props.items)
 
     // ===================== Mode =======================
     const mergedMode = computed(() => {
-      const normalizedMode = props.mode === 'left'
-        ? 'start'
-        : props.mode === 'right'
-          ? 'end'
-          : props.mode
       const modeList: (string | undefined)[] = ['alternate', 'start', 'end']
-      return (modeList.includes(normalizedMode) ? normalizedMode : 'start') as TimelineMode
+      return (modeList.includes(props.mode) ? props.mode : 'start') as TimelineMode
     })
 
     // ==================== Styles ======================
@@ -174,7 +161,7 @@ const Timeline = defineComponent<
     const [varName] = genCssVar(rootPrefixCls.value, 'timeline')
 
     // ===================== Data =======================
-    const rawItems = useItems(rootPrefixCls, prefixCls, mergedMode, items, pending, pendingDot)
+    const rawItems = useItems(rootPrefixCls, prefixCls, mergedMode, items)
 
     const mergedItems = computed(() => {
       return props.reverse ? [...rawItems.value].reverse() : rawItems.value
@@ -370,7 +357,6 @@ const Timeline = defineComponent<
 
 ;(Timeline as any).install = (app: App) => {
   app.component(Timeline.name, Timeline)
-  app.component(TimelineItem.name, TimelineItem)
 }
 
 export default Timeline

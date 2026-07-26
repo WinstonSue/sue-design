@@ -13,7 +13,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isFunction } from '../_util/is';
 import type { InputStatus } from '../_util/statusUtils';
 import { getMergedStatus, getStatusClassNames } from '../_util/statusUtils';
-import { devUseWarning } from '../_util/warning';
 import type { Variant } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import DisabledContext from '../config-provider/DisabledContext';
@@ -46,8 +45,6 @@ export type TextAreaSemanticType = {
 export type TextAreaSemanticAllType = GenerateSemantic<TextAreaSemanticType, TextAreaProps>;
 
 export interface TextAreaProps extends Omit<RcTextAreaProps, 'suffix' | 'classNames' | 'styles'> {
-  /** @deprecated Use `variant` instead */
-  bordered?: boolean;
   size?: SizeType;
   status?: InputStatus;
   rootClassName?: string;
@@ -70,7 +67,6 @@ export interface TextAreaRef {
 const TextArea = forwardRef<TextAreaRef, TextAreaProps>((props, ref) => {
   const {
     prefixCls: customizePrefixCls,
-    bordered = true,
     size: customizeSize,
     disabled: customDisabled,
     status: customStatus,
@@ -86,11 +82,6 @@ const TextArea = forwardRef<TextAreaRef, TextAreaProps>((props, ref) => {
     onResize,
     ...rest
   } = props;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const { deprecated } = devUseWarning('TextArea');
-    deprecated(!('bordered' in props), 'bordered', 'variant');
-  }
 
   const {
     getPrefixCls,
@@ -151,12 +142,11 @@ const TextArea = forwardRef<TextAreaRef, TextAreaProps>((props, ref) => {
   // ===================== Size =====================
   const mergedSize = useSize((ctx) => customizeSize ?? compactSize ?? ctx);
 
-  const [variant, enableVariantCls] = useVariant('textArea', customVariant, bordered);
+  const [variant, enableVariantCls] = useVariant('textArea', customVariant);
 
   const mergedAllowClear = useAllowClear({
     allowClear,
     contextAllowClear,
-    componentName: 'TextArea',
   });
 
   // ==================== Resize ====================

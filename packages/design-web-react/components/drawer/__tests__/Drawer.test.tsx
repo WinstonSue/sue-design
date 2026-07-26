@@ -178,7 +178,7 @@ describe('Drawer', () => {
     expect(wrapper.firstChild).toMatchSnapshot();
   });
 
-  it('style/drawerStyle/headerStyle/bodyStyle should work', () => {
+  it('rootStyle and styles should work', () => {
     const style: React.CSSProperties = {
       backgroundColor: '#08c',
     };
@@ -186,9 +186,11 @@ describe('Drawer', () => {
       <Drawer
         open
         rootStyle={style}
-        drawerStyle={style}
-        headerStyle={style}
-        bodyStyle={style}
+        styles={{
+          section: style,
+          header: style,
+          body: style,
+        }}
         getContainer={false}
       >
         Here is content of Drawer
@@ -337,30 +339,6 @@ describe('Drawer', () => {
       errorSpy.mockRestore();
     });
 
-    it('warning with deprecated width prop', () => {
-      const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      resetWarned();
-
-      render(<Drawer width={400} />);
-      expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Drawer] `width` is deprecated. Please use `size` instead.',
-      );
-
-      errorSpy.mockRestore();
-    });
-
-    it('warning with deprecated height prop', () => {
-      const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      resetWarned();
-
-      render(<Drawer height={400} />);
-      expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Drawer] `height` is deprecated. Please use `size` instead.',
-      );
-
-      errorSpy.mockRestore();
-    });
-
     it('should hide close button when closeIcon is null or false', () => {
       const { baseElement, rerender } = render(
         <Drawer open closeIcon={null}>
@@ -428,12 +406,10 @@ describe('Drawer', () => {
       expect(baseElement.querySelector('.anticon-close')).not.toBeNull();
     });
 
-    it('match between styles and deprecated style prop', () => {
+    it('styles props apply to drawer sections', () => {
       const initialFontSize = 10;
       let fontSize1 = initialFontSize;
-      let fontSize2 = initialFontSize;
       const getStyle1 = () => ({ fontSize: fontSize1++ });
-      const getStyle2 = () => ({ fontSize: fontSize2++ });
       const { container: container1 } = render(
         <Drawer
           open
@@ -452,31 +428,10 @@ describe('Drawer', () => {
           <p>Some contents...</p>
         </Drawer>,
       );
-      const { container: container2 } = render(
-        <Drawer
-          open
-          forceRender
-          getContainer={false}
-          footer="footer"
-          headerStyle={getStyle2()}
-          bodyStyle={getStyle2()}
-          footerStyle={getStyle2()}
-          drawerStyle={getStyle2()}
-          contentWrapperStyle={getStyle2()}
-          maskStyle={getStyle2()}
-        >
-          <p>Some contents...</p>
-        </Drawer>,
-      );
       expect(container1).toMatchSnapshot();
-      expect(container2).toMatchSnapshot();
       for (let i = initialFontSize; i < fontSize1; i += 1) {
         expect(container1.outerHTML).toContain(`font-size: ${i}px`);
       }
-      for (let j = initialFontSize; j < fontSize2; j += 1) {
-        expect(container2.outerHTML).toContain(`font-size: ${j}px`);
-      }
-      expect(container1.outerHTML).toBe(container2.outerHTML);
     });
   });
   it('should support aria-* and closeIcon by closable', () => {

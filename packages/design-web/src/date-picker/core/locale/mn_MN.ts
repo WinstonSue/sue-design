@@ -19,7 +19,7 @@ const locale: Locale = {
   yearSelect: 'Жил сонгох',
   decadeSelect: 'Арван сонгох',
 
-  dayFormat: 'DD',
+  cellDateFormat: 'DD',
 
   previousMonth: 'Өмнөх сар (PageUp)',
   nextMonth: 'Дараа сар (PageDown)',

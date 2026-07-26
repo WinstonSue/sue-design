@@ -1,6 +1,6 @@
 import type { ComputedRef } from 'vue'
 
-import type { TimelineItemType, TimelineMode, TimelineProps } from './Timeline'
+import type { TimelineItemType, TimelineMode } from './Timeline'
 import { LoadingOutlined } from '../_util/icons'
 import { classNames as clsx } from '../_util/core'
 import { computed } from 'vue'
@@ -11,8 +11,6 @@ function useItems(
   prefixCls: ComputedRef<string>,
   mode: ComputedRef<TimelineMode>,
   items?: ComputedRef<TimelineItemType[] | undefined>,
-  pending?: ComputedRef<TimelineProps['pending']>,
-  pendingDot?: ComputedRef<TimelineProps['pendingDot']>,
 ) {
   const itemCls = computed(() => `${prefixCls.value}-item`)
 
@@ -25,7 +23,7 @@ function useItems(
   })
 
   return computed(() => {
-    const mergedItems = parseItems.value.map<TimelineItemType>((item, index) => {
+    return parseItems.value.map<TimelineItemType>((item, index) => {
       const {
         title,
         content,
@@ -36,7 +34,6 @@ function useItems(
         icon,
         placement,
         loading,
-        status,
         children,
         ...restProps
       } = item
@@ -47,7 +44,7 @@ function useItems(
 
       if (color) {
         if (['blue', 'red', 'green', 'gray'].includes(color)) {
-          mergedClass = clsx(className, `${itemCls.value}-color-${color}`)
+          mergedClass = clsx(className, itemClass, `${itemCls.value}-color-${color}`)
         }
         else {
           mergedStyle = {
@@ -57,14 +54,12 @@ function useItems(
         }
       }
 
-      // Placement
       const mergedPlacement
         = placement
           ?? (mode.value === 'alternate' ? (index % 2 === 0 ? 'start' : 'end') : mode.value)
 
       mergedClass = clsx(mergedClass, `${itemCls.value}-placement-${mergedPlacement}`)
 
-      // Icon
       let mergedIcon = icon
       if (!mergedIcon && loading) {
         mergedIcon = <LoadingOutlined />
@@ -77,19 +72,9 @@ function useItems(
         style: mergedStyle,
         class: mergedClass,
         icon: mergedIcon,
-        status: status ?? (loading ? 'process' : 'finish'),
+        status: loading ? 'process' : 'finish',
       }
     })
-
-    if (pending?.value) {
-      mergedItems.push({
-        icon: pendingDot?.value ?? <LoadingOutlined />,
-        content: pending.value,
-        status: 'process',
-      } as TimelineItemType)
-    }
-
-    return mergedItems
   })
 }
 

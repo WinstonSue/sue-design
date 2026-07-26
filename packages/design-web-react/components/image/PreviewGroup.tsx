@@ -10,7 +10,7 @@ import ZoomOutOutlined from '@ant-design/icons/ZoomOutOutlined';
 import RcImage from '@rc-component/image';
 import { clsx } from 'clsx';
 
-import type { DeprecatedPreviewConfig, ImageProps, ImageSemanticAllType } from '.';
+import type { ImageProps, ImageSemanticAllType, PreviewConfig } from '.';
 import type { MaskType } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GetProps } from '../_util/type';
@@ -39,12 +39,9 @@ type OriginPreviewConfig = Omit<
   'maskClosable'
 >;
 
-export type GroupPreviewConfig = OriginPreviewConfig &
-  DeprecatedPreviewConfig & {
-    /** @deprecated Use `onOpenChange` instead */
-    onVisibleChange?: (visible: boolean, prevVisible: boolean, current: number) => void;
-    mask?: MaskType;
-  };
+export type GroupPreviewConfig = OriginPreviewConfig & {
+  mask?: MaskType;
+};
 
 export interface PreviewGroupProps
   extends Omit<RcPreviewGroupProps, 'preview' | 'styles' | 'classNames'> {
@@ -81,9 +78,8 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
   const mergedRootClassName = clsx(hashId, cssVarCls, rootCls);
 
   // ============================= Preview ==============================
-  const [previewConfig, previewRootClassName, previewMaskClassName] = usePreviewConfig(preview);
-  const [contextPreviewConfig, contextPreviewRootClassName, contextPreviewMaskClassName] =
-    usePreviewConfig(contextPreview);
+  const previewConfig = usePreviewConfig(preview);
+  const contextPreviewConfig = usePreviewConfig(contextPreview);
 
   // ============================ Semantics =============================
 
@@ -122,9 +118,7 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
       contextClassNames,
       classNames,
       {
-        cover: clsx(contextPreviewMaskClassName, previewMaskClassName),
         popup: {
-          root: clsx(contextPreviewRootClassName, previewRootClassName),
           mask: clsx(
             {
               [`${prefixCls}-preview-mask-hidden`]: !mergedMask,

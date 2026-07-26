@@ -17,7 +17,7 @@ const locale: Locale = {
   yearSelect: 'አመት ምረጥ',
   decadeSelect: 'አስርት አመታት ምረጥ',
   yearFormat: 'YYYY',
-  dayFormat: 'D',
+  cellDateFormat: 'D',
   monthBeforeYear: true,
   previousMonth: 'ያለፈው ወር (PageUp)',
   nextMonth: 'ቀጣይ ወር (PageDown)',

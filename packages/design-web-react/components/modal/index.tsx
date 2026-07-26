@@ -1,6 +1,5 @@
 import type { ModalStaticFunctions } from './confirm';
 import confirm, {
-  modalGlobalConfig,
   withConfirm,
   withError,
   withInfo,
@@ -23,7 +22,6 @@ type ModalType = typeof OriginModal &
   ModalStaticFunctions & {
     useModal: typeof useModal;
     destroyAll: () => void;
-    config: typeof modalGlobalConfig;
     /** @private Internal Component. Do not use in your production. */
     _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel;
   };
@@ -46,8 +44,6 @@ Modal.error = function errorFn(props: ModalFuncProps) {
 
 Modal.warning = modalWarn;
 
-Modal.warn = modalWarn;
-
 Modal.confirm = function confirmFn(props: ModalFuncProps) {
   return confirm(withConfirm(props));
 };
@@ -60,8 +56,6 @@ Modal.destroyAll = function destroyAllFn() {
     }
   }
 };
-
-Modal.config = modalGlobalConfig;
 
 Modal._InternalPanelDoNotUseOrYouWillBeFired = PurePanel;
 

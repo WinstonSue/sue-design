@@ -507,50 +507,40 @@ describe('Calendar', () => {
     expect(onClick).toHaveBeenCalled();
   });
 
-  it('deprecated dateCellRender and monthCellRender', () => {
-    resetWarned();
-
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('cellRender for date and month views', () => {
     const { container } = render(
       <Calendar
-        dateCellRender={() => <div className="bamboo">Light</div>}
-        monthCellRender={() => <div className="bar">Bar</div>}
+        cellRender={(date, info) =>
+          info.type === 'date' ? (
+            <div className="bamboo">Light</div>
+          ) : (
+            <div className="bar">Bar</div>
+          )
+        }
       />,
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Calendar] `monthCellRender` is deprecated. Please use `cellRender` instead.',
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Calendar] `dateCellRender` is deprecated. Please use `cellRender` instead.',
     );
 
     expect(container.querySelector('.bamboo')).toBeTruthy();
 
     fireEvent.click(Array.from(container.querySelectorAll(`.ant-radio-button-input`))[1]!);
     expect(container.querySelector('.bar')).toBeTruthy();
-    errSpy.mockRestore();
   });
 
-  it('deprecated dateFullCellRender and monthFullCellRender', () => {
-    resetWarned();
-
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('fullCellRender for date and month views', () => {
     const { container } = render(
       <Calendar
-        dateFullCellRender={() => <div className="bamboo">Light</div>}
-        monthFullCellRender={() => <div className="bar">Bar</div>}
+        fullCellRender={(date, info) =>
+          info.type === 'date' ? (
+            <div className="bamboo">Light</div>
+          ) : (
+            <div className="bar">Bar</div>
+          )
+        }
       />,
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Calendar] `dateFullCellRender` is deprecated. Please use `fullCellRender` instead.',
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Calendar] `monthFullCellRender` is deprecated. Please use `fullCellRender` instead.',
     );
     expect(container.querySelector('.bamboo')).toBeTruthy();
     fireEvent.click(Array.from(container.querySelectorAll(`.ant-radio-button-input`))[1]!);
     expect(container.querySelector('.bar')).toBeTruthy();
-    errSpy.mockRestore();
   });
 
   it('support Calendar.generateCalendar', () => {

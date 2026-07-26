@@ -2,7 +2,6 @@ import * as React from 'react';
 import { clsx } from 'clsx';
 
 import { isNumber } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
 import type { SizeType } from '../config-provider/SizeContext';
 
 export type ElementSemanticType = {
@@ -21,10 +20,7 @@ export interface SkeletonElementProps {
   className?: string;
   rootClassName?: string;
   style?: React.CSSProperties;
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: SizeType | number | 'default';
+  size?: SizeType | number;
   shape?: 'circle' | 'square' | 'round' | 'default';
   active?: boolean;
   classNames?: ElementSemanticType['classNames'];
@@ -33,11 +29,6 @@ export interface SkeletonElementProps {
 
 const Element: React.FC<SkeletonElementProps> = (props) => {
   const { prefixCls, className, style, size, shape } = props;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Skeleton');
-    warning.deprecated(size !== 'default', 'size="default"', 'size="medium"');
-  }
 
   const sizeCls = clsx({
     [`${prefixCls}-lg`]: size === 'large',

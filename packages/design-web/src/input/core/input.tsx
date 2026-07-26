@@ -247,7 +247,6 @@ const Input = defineComponent<
         styles,
         suffix,
         type = defaults.type,
-        classes,
         readOnly,
         hidden,
         dataAttrs,
@@ -308,7 +307,6 @@ const Input = defineComponent<
           'defaultValue',
           'showCount',
           'count',
-          'classes',
           'htmlSize',
           'styles',
           'classNames',
@@ -386,7 +384,6 @@ const Input = defineComponent<
           components={components}
           hidden={hidden}
           onClear={props.onClear}
-          classes={classes}
         >
           {inputElement}
         </BaseInput>

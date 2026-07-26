@@ -173,42 +173,23 @@ describe('RangePicker', () => {
     });
   });
 
-  it('legacy dropdownClassName & popupClassName', () => {
-    resetWarned();
-
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('classNames.popup.root for dropdown class', () => {
     const { container, rerender } = render(
-      <DatePicker.RangePicker dropdownClassName="legacy" open />,
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: DatePicker.RangePicker] `dropdownClassName` is deprecated. Please use `classNames.popup.root` instead.',
+      <DatePicker.RangePicker classNames={{ popup: { root: 'legacy' } }} open />,
     );
     expect(container.querySelector('.legacy')).toBeTruthy();
 
-    rerender(<DatePicker.RangePicker popupClassName="legacy" open />);
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: DatePicker.RangePicker] `popupClassName` is deprecated. Please use `classNames.popup.root` instead.',
-    );
+    rerender(<DatePicker.RangePicker classNames={{ popup: { root: 'legacy' } }} open />);
     expect(container.querySelector('.legacy')).toBeTruthy();
-
-    errSpy.mockRestore();
   });
 
-  it('legacy popupStyle', () => {
-    resetWarned();
-
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('styles.popup.root for popup style', () => {
     const { container } = render(
-      <DatePicker.RangePicker popupStyle={{ backgroundColor: 'red' }} open />,
-    );
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: DatePicker.RangePicker] `popupStyle` is deprecated. Please use `styles.popup.root` instead.',
+      <DatePicker.RangePicker styles={{ popup: { root: { backgroundColor: 'red' } } }} open />,
     );
     expect(container.querySelector('.ant-picker-dropdown')).toHaveStyle(
       'background-color: rgb(255, 0, 0)',
     );
-
-    errSpy.mockRestore();
   });
 
   it('allows or prohibits clearing as applicable', async () => {

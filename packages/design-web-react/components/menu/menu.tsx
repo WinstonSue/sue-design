@@ -112,14 +112,6 @@ export interface MenuProps
   inlineIndent?: number;
   tooltip?: false | TooltipProps;
 
-  // >>>>> Private
-  /**
-   * @private Internal Usage. Not promise crash if used in production. Connect with chenshuai2144
-   *   for removing.
-   * @deprecated Will be removed in next version. Use `tooltip={false}` instead.
-   */
-  _internalDisableMenuItemTitleTooltip?: boolean;
-
   items?: ItemType[];
   classNames?: MenuClassNamesType;
   styles?: MenuStylesType;
@@ -140,7 +132,6 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
     style,
     theme = 'light',
     expandIcon,
-    _internalDisableMenuItemTitleTooltip,
     tooltip,
     inlineCollapsed,
     siderCollapsed,
@@ -168,7 +159,7 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
 
   const rootPrefixCls = getPrefixCls();
 
-  const passedProps = omit(restProps, ['collapsedWidth']);
+  const passedProps = omit(restProps, ['collapsedWidth', 'children']);
 
   // ======================== Warning ==========================
   if (process.env.NODE_ENV !== 'production') {
@@ -179,7 +170,6 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
       'usage',
       '`inlineCollapsed` should only be used when `mode` is inline.',
     );
-    warning.deprecated('items' in props && !props.children, 'children', 'items');
   }
 
   overrideObj.validator?.({ mode });
@@ -274,7 +264,7 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
       firstLevel: true,
       theme,
       mode: mergedMode,
-      disableMenuItemTitleTooltip: _internalDisableMenuItemTitleTooltip,
+      disableMenuItemTitleTooltip: tooltip === false,
       tooltip,
       classNames: mergedClassNames as MenuContextProps['classNames'],
       styles: mergedStyles as MenuContextProps['styles'],
@@ -283,7 +273,6 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
       prefixCls,
       mergedInlineCollapsed,
       direction,
-      _internalDisableMenuItemTitleTooltip,
       theme,
       mergedMode,
       mergedClassNames,

@@ -10,7 +10,6 @@ import { clsx } from 'clsx';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isPlainObject } from '../_util/is';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import type { SizeType } from '../config-provider/SizeContext';
 import Circle from './Circle';
@@ -41,10 +40,7 @@ export type ProgressSemanticAllType = GenerateSemantic<ProgressSemanticType, Pro
 export const ProgressTypes = ['line', 'circle', 'dashboard'] as const;
 export type ProgressType = (typeof ProgressTypes)[number];
 const ProgressStatuses = ['normal', 'exception', 'active', 'success'] as const;
-/**
- * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
- */
-export type ProgressSize = Exclude<SizeType, 'large'> | 'default';
+export type ProgressSize = Exclude<SizeType, 'large'>;
 export type StringGradients = Record<string, string>;
 type FromToGradients = { from: string; to: string };
 export type ProgressGradient = { direction?: string } & (StringGradients | FromToGradients);
@@ -76,20 +72,13 @@ export interface ProgressProps extends ProgressAriaProps {
   format?: (percent?: number, successPercent?: number) => React.ReactNode;
   status?: (typeof ProgressStatuses)[number];
   showInfo?: boolean;
-  strokeWidth?: number;
   strokeLinecap?: 'butt' | 'square' | 'round';
   strokeColor?: string | string[] | ProgressGradient;
-  /** @deprecated Please use `railColor` instead */
-  trailColor?: string;
   railColor?: string;
-  /** @deprecated Use `size` instead */
-  width?: number;
   success?: SuccessProps;
   style?: React.CSSProperties;
   gapDegree?: number;
   gapPlacement?: GapPlacement;
-  /** @deprecated please use `gapPlacement` instead */
-  gapPosition?: GapPosition;
   size?: number | [number | string, number] | ProgressSize | { width?: number; height?: number };
   steps?: number | { count: number; gap: number };
   percentPosition?: PercentPositionType;
@@ -239,35 +228,6 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>((props, ref) =>
     mergedStyles.indicator,
   ]);
 
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Progress');
-    [
-      ['width', 'size'],
-      ['trailColor', 'railColor'],
-      ['gapPosition', 'gapPlacement'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-
-    if (type === 'circle' || type === 'dashboard') {
-      if (Array.isArray(size)) {
-        warning(
-          false,
-          'usage',
-          'Type "circle" and "dashboard" do not accept array as `size`, please use number or preset size instead.',
-        );
-      } else if (isPlainObject(size)) {
-        warning(
-          false,
-          'usage',
-          'Type "circle" and "dashboard" do not accept object as `size`, please use number or preset size instead.',
-        );
-      }
-    }
-
-    warning.deprecated(size !== 'default', 'size="default"', 'size="medium"');
-  }
-
   // ======================== Render ========================
   const sharedProps = {
     ...props,
@@ -347,11 +307,7 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>((props, ref) =>
       aria-valuemax={100}
       {...omit(restProps, [
         'railColor',
-        'trailColor',
-        'strokeWidth',
-        'width',
         'gapDegree',
-        'gapPosition',
         'gapPlacement',
         'strokeLinecap',
         'success',

@@ -7,7 +7,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isNumber } from '../_util/is';
 import type { Breakpoint } from '../_util/responsiveObserver';
 import { matchScreen } from '../_util/responsiveObserver';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -64,27 +63,12 @@ export interface DescriptionsProps extends Omit<React.HTMLAttributes<HTMLDivElem
   prefixCls?: string;
   rootClassName?: string;
   bordered?: boolean;
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: SizeType | 'default';
-  /**
-   * @deprecated use `items` instead
-   */
-  children?: React.ReactNode;
+  size?: SizeType;
   title?: React.ReactNode;
   extra?: React.ReactNode;
   column?: number | Partial<Record<Breakpoint, number>>;
   layout?: 'horizontal' | 'vertical';
   colon?: boolean;
-  /**
-   * @deprecated use `styles.label` instead
-   */
-  labelStyle?: React.CSSProperties;
-  /**
-   * @deprecated use `styles.content` instead
-   */
-  contentStyle?: React.CSSProperties;
   classNames?: DescriptionsSemanticAllType['classNamesAndFn'];
   styles?: DescriptionsSemanticAllType['stylesAndFn'];
   items?: DescriptionsItemType[];
@@ -99,13 +83,10 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
     colon = true,
     bordered,
     layout,
-    children,
     className,
     rootClassName,
     style,
     size: customizeSize,
-    labelStyle,
-    contentStyle,
     styles,
     items,
     classNames,
@@ -122,19 +103,6 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
   const prefixCls = getPrefixCls('descriptions', customizePrefixCls);
   const screens = useBreakpoint();
 
-  // ============================== Warn ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Descriptions');
-
-    warning.deprecated(customizeSize !== 'default', 'size="default"', 'size="large"');
-
-    [
-      ['labelStyle', 'styles.label'],
-      ['contentStyle', 'styles.content'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
   // Column count
   // Mobile-first cascade: try the user-supplied map first (scanning large→small
   // over cumulative min-width screens, so a lower breakpoint like `md` is still
@@ -149,7 +117,7 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
   }, [screens, column]);
 
   // Items with responsive
-  const mergedItems = useItems(screens, items, children);
+  const mergedItems = useItems(screens, items);
 
   const mergedSize = useSize(customizeSize);
   const rows = useRow(mergedColumn, mergedItems);
@@ -178,8 +146,6 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
   // ======================== Render ========================
   const memoizedValue = React.useMemo<DescriptionsContextProps>(
     () => ({
-      labelStyle,
-      contentStyle,
       styles: {
         label: mergedStyles.label,
         content: mergedStyles.content,
@@ -189,14 +155,7 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
         content: mergedClassNames.content,
       },
     }),
-    [
-      labelStyle,
-      contentStyle,
-      mergedStyles.label,
-      mergedStyles.content,
-      mergedClassNames.label,
-      mergedClassNames.content,
-    ],
+    [mergedStyles.label, mergedStyles.content, mergedClassNames.label, mergedClassNames.content],
   );
 
   return (
@@ -207,7 +166,7 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
           contextClassName,
           mergedClassNames.root,
           {
-            [`${prefixCls}-medium`]: mergedSize === 'medium' || mergedSize === 'middle',
+            [`${prefixCls}-medium`]: mergedSize === 'medium',
             [`${prefixCls}-small`]: mergedSize === 'small',
             [`${prefixCls}-bordered`]: !!bordered,
             [`${prefixCls}-rtl`]: direction === 'rtl',

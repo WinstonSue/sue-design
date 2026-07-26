@@ -19,7 +19,6 @@ import { getTransitionName } from '../_util/motion';
 import genPurePanel from '../_util/PurePanel';
 import type { InputStatus } from '../_util/statusUtils';
 import { getMergedStatus, getStatusClassNames } from '../_util/statusUtils';
-import { devUseWarning } from '../_util/warning';
 import { ConfigContext } from '../config-provider';
 import type { Variant } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
@@ -147,14 +146,7 @@ export interface CascaderProps<
   > {
   multiple?: Multiple;
   size?: SizeType;
-  /**
-   * @deprecated `showArrow` is deprecated which will be removed in next major version. It will be a
-   *   default behavior, you can hide it by setting `suffixIcon` to null.
-   */
-  showArrow?: boolean;
   disabled?: boolean;
-  /** @deprecated Use `variant` instead. */
-  bordered?: boolean;
   placement?: SelectCommonPlacement;
   suffixIcon?: React.ReactNode;
   showSearch?:
@@ -164,23 +156,7 @@ export interface CascaderProps<
   status?: InputStatus;
 
   rootClassName?: string;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  popupClassName?: string;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  dropdownClassName?: string;
-  /** @deprecated Please use `styles.popup.root` instead */
-  dropdownStyle?: React.CSSProperties;
-  /** @deprecated Please use `popupRender` instead */
-  dropdownRender?: (menu: React.ReactElement) => React.ReactElement;
   popupRender?: (menu: React.ReactElement) => React.ReactElement;
-  /** @deprecated Please use `styles.popup.listItem` instead */
-  dropdownMenuColumnStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.popup.listItem` instead */
-  popupMenuColumnStyle?: React.CSSProperties;
-  /** @deprecated Please use `onOpenChange` instead */
-  onDropdownVisibleChange?: (visible: boolean) => void;
-  /** @deprecated Please use `onOpenChange` instead */
-  onPopupVisibleChange?: (visible: boolean) => void;
   onOpenChange?: (visible: boolean) => void;
   /**
    * @since 5.13.0
@@ -211,10 +187,8 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
     className,
     rootClassName,
     multiple,
-    bordered = true,
     transitionName,
     choiceTransitionName = '',
-    popupClassName,
     expandIcon,
     placement,
     showSearch,
@@ -223,18 +197,10 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
     direction,
     getPopupContainer,
     status: customStatus,
-    showArrow,
     builtinPlacements,
     style,
     variant: customVariant,
-    dropdownClassName,
-    dropdownRender,
-    onDropdownVisibleChange,
-    onPopupVisibleChange,
-    dropdownMenuColumnStyle,
     popupRender,
-    dropdownStyle,
-    popupMenuColumnStyle,
     onOpenChange,
     styles,
     classNames,
@@ -271,33 +237,6 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
   } = React.useContext(FormItemInputContext);
   const mergedStatus = getMergedStatus(contextStatus, customStatus);
 
-  // =================== Warning =====================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Cascader');
-
-    // v5 deprecated dropdown api
-    const deprecatedProps = {
-      dropdownClassName: 'classNames.popup.root',
-      dropdownStyle: 'styles.popup.root',
-      dropdownRender: 'popupRender',
-      dropdownMenuColumnStyle: 'styles.popup.listItem',
-      popupMenuColumnStyle: 'styles.popup.listItem',
-      onDropdownVisibleChange: 'onOpenChange',
-      onPopupVisibleChange: 'onOpenChange',
-      bordered: 'variant',
-    };
-
-    Object.entries(deprecatedProps).forEach(([oldProp, newProp]) => {
-      warning.deprecated(!(oldProp in props), oldProp, newProp);
-    });
-
-    warning(
-      !('showArrow' in props),
-      'deprecated',
-      '`showArrow` is deprecated which will be removed in next major version. It will be a default behavior, you can hide it by setting `suffixIcon` to null.',
-    );
-  }
-
   // ==================== Prefix =====================
   const [prefixCls, cascaderPrefixCls, mergedDirection, renderEmpty] = useBase(
     customizePrefixCls,
@@ -314,18 +253,14 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
 
   const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction);
 
-  const [variant, enableVariantCls] = useVariant('cascader', customVariant, bordered);
+  const [variant, enableVariantCls] = useVariant('cascader', customVariant);
 
   // =================== No Found ====================
   const mergedNotFoundContent = notFoundContent || renderEmpty?.('Cascader') || (
     <DefaultRenderEmpty componentName="Cascader" />
   );
 
-  const mergedPopupRender = usePopupRender(popupRender || dropdownRender);
-
-  const mergedPopupMenuColumnStyle = popupMenuColumnStyle || dropdownMenuColumnStyle;
-
-  const mergedOnOpenChange = onOpenChange || onPopupVisibleChange || onDropdownVisibleChange;
+  const mergedPopupRender = usePopupRender(popupRender);
 
   // ==================== Search =====================
   const mergedShowSearch = React.useMemo(() => {
@@ -364,7 +299,7 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
   const checkable = useCheckable(cascaderPrefixCls, multiple);
 
   // ===================== Icons =====================
-  const showSuffixIcon = useShowArrow(props.suffixIcon, showArrow);
+  const showSuffixIcon = useShowArrow(props.suffixIcon);
   const {
     suffixIcon: mergedSuffixIcon,
     removeIcon: mergedRemoveIcon,
@@ -426,13 +361,12 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
   );
 
   // =================== Dropdown ====================
-  const mergedPopupStyle = { ...mergedStyles.popup.root, ...dropdownStyle };
+  const mergedPopupStyle = { ...mergedStyles.popup.root };
 
   // ============================ zIndex ============================
   const [zIndex] = useZIndex('SelectLike', mergedPopupStyle?.zIndex as number);
 
   const mergedPopupClassName = clsx(
-    popupClassName || dropdownClassName,
     `${cascaderPrefixCls}-dropdown`,
     {
       [`${cascaderPrefixCls}-dropdown-rtl`]: mergedDirection === 'rtl',
@@ -489,8 +423,7 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
       popupPrefixCls={customizePrefixCls || cascaderPrefixCls}
       popupStyle={{ ...mergedPopupStyle, zIndex }}
       popupRender={mergedPopupRender}
-      popupMenuColumnStyle={mergedPopupMenuColumnStyle}
-      onPopupVisibleChange={mergedOnOpenChange}
+      onPopupVisibleChange={onOpenChange}
       choiceTransitionName={getTransitionName(rootPrefixCls, '', choiceTransitionName)}
       transitionName={getTransitionName(rootPrefixCls, 'slide-up', transitionName)}
       getPopupContainer={getPopupContainer || getContextPopupContainer}

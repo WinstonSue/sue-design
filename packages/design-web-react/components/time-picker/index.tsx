@@ -6,7 +6,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import genPurePanel from '../_util/PurePanel';
 import type { InputStatus } from '../_util/statusUtils';
 import type { AnyObject } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import DatePicker from '../date-picker';
 import type {
   GenericTimePickerProps,
@@ -66,12 +65,7 @@ export interface TimePickerLocale {
   rangePlaceholder?: [string, string];
 }
 
-export interface TimeRangePickerProps extends Omit<RangePickerTimeProps<Dayjs>, 'picker'> {
-  /** @deprecated Please use `classNames.popup` instead */
-  popupClassName?: string;
-  /** @deprecated Please use `styles.popup` instead */
-  popupStyle?: React.CSSProperties;
-}
+export interface TimeRangePickerProps extends Omit<RangePickerTimeProps<Dayjs>, 'picker'> {}
 
 const RangePicker = React.forwardRef<PickerRef, TimeRangePickerProps>((props, ref) => (
   <InternalRangePicker {...props} picker="time" mode={undefined} ref={ref} />
@@ -79,12 +73,7 @@ const RangePicker = React.forwardRef<PickerRef, TimeRangePickerProps>((props, re
 
 export interface TimePickerProps
   extends Omit<PickerTimeProps<Dayjs>, 'picker' | 'classNames' | 'styles'> {
-  addon?: () => React.ReactNode;
   status?: InputStatus;
-  /** @deprecated Please use `classNames.popup` instead */
-  popupClassName?: string;
-  /** @deprecated Please use `styles.popup` instead */
-  popupStyle?: React.CSSProperties;
   rootClassName?: string;
 
   classNames?: TimePickerSemanticAllType['classNamesAndFn'];
@@ -92,36 +81,10 @@ export interface TimePickerProps
 }
 
 const TimePicker = React.forwardRef<PickerRef, TimePickerProps>((props, ref) => {
-  const {
-    addon,
-    renderExtraFooter,
-    variant,
-    bordered,
-    classNames,
-    styles,
-    popupClassName,
-    popupStyle,
-    ...restProps
-  } = props;
-  // ====================== Warning =======================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('TimePicker');
+  const { renderExtraFooter, variant, classNames, styles, ...restProps } = props;
 
-    warning.deprecated(!addon, 'addon', 'renderExtraFooter');
-  }
+  const [mergedVariant] = useVariant('timePicker', variant);
 
-  const [mergedVariant] = useVariant('timePicker', variant, bordered);
-
-  const internalRenderExtraFooter = React.useMemo<TimePickerProps['renderExtraFooter']>(() => {
-    if (renderExtraFooter) {
-      return renderExtraFooter;
-    }
-
-    if (addon) {
-      return addon;
-    }
-    return undefined;
-  }, [addon, renderExtraFooter]);
   // =========== Merged Props for Semantic ===========
   const mergedProps: TimePickerProps = {
     ...props,
@@ -132,8 +95,6 @@ const TimePicker = React.forwardRef<PickerRef, TimePickerProps>((props, ref) => 
     'timePicker',
     classNames,
     styles,
-    popupClassName,
-    popupStyle,
     mergedProps,
   ) as [
     NonNullable<TimePickerSemanticAllType['classNames']>,
@@ -145,7 +106,7 @@ const TimePicker = React.forwardRef<PickerRef, TimePickerProps>((props, ref) => 
       {...restProps}
       mode={undefined}
       ref={ref}
-      renderExtraFooter={internalRenderExtraFooter}
+      renderExtraFooter={renderExtraFooter}
       variant={mergedVariant}
       classNames={mergedClassNames}
       styles={mergedStyles}

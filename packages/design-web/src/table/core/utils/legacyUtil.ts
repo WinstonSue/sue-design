@@ -1,46 +1,14 @@
-import type { ExpandableConfig, LegacyExpandableProps } from '../interface'
-import warning from '../../../_util/core/warning'
+import type { ExpandableConfig } from '../interface'
 
 export const INTERNAL_COL_DEFINE = 'VC_TABLE_INTERNAL_COL_DEFINE'
 
 export function getExpandableProps<RecordType>(
-  props: LegacyExpandableProps<RecordType> & {
+  props: {
     expandable?: ExpandableConfig<RecordType>
   },
 ): ExpandableConfig<RecordType> {
-  const { expandable, ...legacyExpandableConfig } = props
-  let config: ExpandableConfig<RecordType>
-
-  if (props.expandable !== undefined) {
-    config = {
-      ...legacyExpandableConfig,
-      ...expandable,
-    } as any
-  }
-  else {
-    if (
-      process.env.NODE_ENV !== 'production'
-      && [
-        'indentSize',
-        'expandedRowKeys',
-        'defaultExpandedRowKeys',
-        'defaultExpandAllRows',
-        'expandedRowRender',
-        'expandRowByClick',
-        'expandIcon',
-        'onExpand',
-        'onExpandedRowsChange',
-        'expandedRowClassName',
-        'expandIconColumnIndex',
-        'showExpandColumn',
-        'title',
-      ].some(prop => (props as any)[prop] !== undefined)
-    ) {
-      warning(false, 'expanded related props have been moved into `expandable`.')
-    }
-
-    config = legacyExpandableConfig as any
-  }
+  const { expandable } = props
+  let config: ExpandableConfig<RecordType> = expandable ? { ...expandable } : {}
 
   if (config.showExpandColumn === false) {
     config.expandIconColumnIndex = -1

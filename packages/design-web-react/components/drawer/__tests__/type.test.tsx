@@ -20,25 +20,6 @@ describe('Drawer.typescript', () => {
     expect(wrapper).toBeTruthy();
   });
 
-  it('deprecated style props', () => {
-    const style: React.CSSProperties = {
-      background: '#f00',
-    };
-    const wrapper = (
-      <Drawer
-        contentWrapperStyle={style}
-        drawerStyle={style}
-        headerStyle={style}
-        bodyStyle={style}
-        footerStyle={style}
-        maskStyle={style}
-      >
-        <p>Some contents...</p>
-      </Drawer>
-    );
-    expect(wrapper).toBeTruthy();
-  });
-
   it('style and styles props', () => {
     const style: React.CSSProperties = {
       background: '#f00',

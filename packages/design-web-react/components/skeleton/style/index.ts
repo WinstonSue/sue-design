@@ -5,10 +5,6 @@ import type { CSSUtil, FullToken, GenerateStyle, GetDefaultToken } from '../../t
 import { genStyleHooks, mergeToken } from '../../theme/internal';
 
 export interface ComponentToken {
-  /** @deprecated use gradientFromColor instead. */
-  color: string;
-  /** @deprecated use gradientToColor instead. */
-  colorGradientEnd: string;
   /**
    * @desc 渐变色起点颜色
    * @descEN Start color of gradient
@@ -394,8 +390,6 @@ export const prepareComponentToken: GetDefaultToken<'Skeleton'> = (token) => {
   const gradientFromColor = colorFillContent;
   const gradientToColor = colorFill;
   return {
-    color: gradientFromColor,
-    colorGradientEnd: gradientToColor,
     gradientFromColor,
     gradientToColor,
     titleHeight: token.controlHeight / 2,
@@ -426,10 +420,4 @@ export default genStyleHooks(
     return genBaseStyle(skeletonToken);
   },
   prepareComponentToken,
-  {
-    deprecatedTokens: [
-      ['color', 'gradientFromColor'],
-      ['colorGradientEnd', 'gradientToColor'],
-    ],
-  },
 );

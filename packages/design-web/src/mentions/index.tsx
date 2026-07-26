@@ -294,7 +294,6 @@ const InternalMentions = defineComponent<
     expose({
       focus: () => mentionsRef.value?.focus?.(),
       blur: () => mentionsRef.value?.blur?.(),
-      textarea: computed(() => mentionsRef.value?.textarea || null),
       nativeElement: computed(() => mentionsRef.value?.nativeElement),
     })
 
@@ -413,17 +412,13 @@ const InternalMentions = defineComponent<
 )
 
 const Mentions = InternalMentions as typeof InternalMentions & {
-  Option: typeof Option
   getMentions: (value: string, config?: MentionsConfig) => MentionsEntity[]
   install: (app: App) => void
   _InternalPanelDoNotUseOrYouWillBeFired: any
 }
 
-Mentions.Option = Option
-
 Mentions.install = (app: App): void => {
   app.component(Mentions.name, Mentions)
-  app.component('YcMentionsOption', Option)
 }
 
 Mentions.getMentions = (value = '', config: MentionsConfig = {}): MentionsEntity[] => {

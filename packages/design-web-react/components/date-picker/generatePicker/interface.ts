@@ -58,30 +58,6 @@ export type DatePickerSemanticAllType<P = any> = GenerateSemantic<
 export type PickerLocale = {
   lang: RcPickerLocale & AdditionalPickerLocaleLangProps;
   timePickerLocale: TimePickerLocale;
-} & AdditionalPickerLocaleProps;
-
-/** @deprecated **Useless**. */
-export type AdditionalPickerLocaleProps = {
-  /**
-   * @deprecated **Invalid**, Please use `lang.fieldDateFormat` instead.
-   * @see [Migration Guide](https://github.com/ant-design/ant-design/discussions/53011)
-   */
-  dateFormat?: string;
-  /**
-   * @deprecated **Invalid**, Please use `lang.fieldDateTimeFormat` instead,
-   * @see [Migration Guide](https://github.com/ant-design/ant-design/discussions/53011)
-   */
-  dateTimeFormat?: string;
-  /**
-   * @deprecated **Invalid**, Please use `lang.fieldWeekFormat` instead,
-   * @see [Migration Guide](https://github.com/ant-design/ant-design/discussions/53011)
-   */
-  weekFormat?: string;
-  /**
-   * @deprecated **Invalid**, Please use `lang.fieldWeekFormat` instead,
-   * @see [Migration Guide](https://github.com/ant-design/ant-design/discussions/53011)
-   */
-  monthFormat?: string;
 };
 
 export type AdditionalPickerLocaleLangProps = {
@@ -108,28 +84,13 @@ export type InjectDefaultProps<Props> = Omit<
   locale?: PickerLocale;
   size?: SizeType;
   placement?: DataPickerPlacement;
-  /** @deprecated Use `variant` instead */
-  bordered?: boolean;
   status?: InputStatus;
   /**
    * @since 5.13.0
    * @default "outlined"
    */
   variant?: Variant;
-  /**
-   * @deprecated `dropdownClassName` is deprecated which will be removed in next major
-   *   version.Please use `classNames.popup.root` instead.
-   */
-  dropdownClassName?: string;
-  /**
-   * @deprecated please use `classNames.popup.root` instead
-   */
-  popupClassName?: string;
   rootClassName?: string;
-  /**
-   * @deprecated please use `styles.popup.root` instead
-   */
-  popupStyle?: React.CSSProperties;
   classNames?: DatePickerSemanticAllType<Props>['classNamesAndFn'];
   styles?: DatePickerSemanticAllType<Props>['stylesAndFn'];
 };
@@ -147,10 +108,7 @@ export type RangePickerProps<DateType extends AnyObject = any> = InjectDefaultPr
 export type GenericTimePickerProps<DateType extends AnyObject = any> = Omit<
   PickerProps<DateType>,
   'picker' | 'showTime'
-> & {
-  /** @deprecated Please use `onCalendarChange` instead */
-  onSelect?: (value: DateType) => void;
-};
+>;
 
 type MultiValueType<ValueType, IsMultiple extends boolean = false> = IsMultiple extends true
   ? ValueType[]

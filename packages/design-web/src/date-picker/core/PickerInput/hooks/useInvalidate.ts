@@ -35,38 +35,26 @@ export default function useInvalidate<DateType extends object = any>(
       const { disabledHours, disabledMinutes, disabledSeconds, disabledMilliseconds }
         = (showTime.value as any).disabledTime?.(date, range, { from: outsideInfo.from }) || {}
 
-      const {
-        disabledHours: legacyDisabledHours,
-        disabledMinutes: legacyDisabledMinutes,
-        disabledSeconds: legacyDisabledSeconds,
-        disabledMilliseconds: legacyDisabledMilliseconds,
-      } = showTime.value as any
-
-      const mergedDisabledHours = disabledHours || legacyDisabledHours
-      const mergedDisabledMinutes = disabledMinutes || legacyDisabledMinutes
-      const mergedDisabledSeconds = disabledSeconds || legacyDisabledSeconds
-      const mergedDisabledMilliseconds = disabledMilliseconds || legacyDisabledMilliseconds
-
       const hour = generateConfig.value.getHour(date)
       const minute = generateConfig.value.getMinute(date)
       const second = generateConfig.value.getSecond(date)
       const millisecond = generateConfig.value.getMillisecond(date)
 
-      if (mergedDisabledHours && mergedDisabledHours().includes(hour)) {
+      if (disabledHours && disabledHours().includes(hour)) {
         return true
       }
 
-      if (mergedDisabledMinutes && mergedDisabledMinutes(hour).includes(minute)) {
+      if (disabledMinutes && disabledMinutes(hour).includes(minute)) {
         return true
       }
 
-      if (mergedDisabledSeconds && mergedDisabledSeconds(hour, minute).includes(second)) {
+      if (disabledSeconds && disabledSeconds(hour, minute).includes(second)) {
         return true
       }
 
       if (
-        mergedDisabledMilliseconds
-        && mergedDisabledMilliseconds(hour, minute, second).includes(millisecond)
+        disabledMilliseconds
+        && disabledMilliseconds(hour, minute, second).includes(millisecond)
       ) {
         return true
       }

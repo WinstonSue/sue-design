@@ -55,8 +55,6 @@ export interface FloatButtonProps extends React.DOMAttributes<FloatButtonElement
 
   // Others
   icon?: React.ReactNode;
-  /** @deprecated Please use `content` instead. */
-  description?: React.ReactNode;
   content?: React.ReactNode;
   type?: FloatButtonType;
   shape?: FloatButtonShape;
@@ -84,7 +82,6 @@ const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProp
     type = 'default',
     shape = 'circle',
     icon,
-    description,
     content,
     tooltip,
     badge = {},
@@ -107,7 +104,7 @@ const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProp
   const mergedShape = contextShape || shape;
   const mergedIndividual = contextIndividual ?? true;
 
-  const mergedContent = content ?? description;
+  const mergedContent = content;
 
   // =========== Merged Props for Semantic ==========
   const mergedProps: FloatButtonProps = {
@@ -166,8 +163,6 @@ const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProp
       'usage',
       'supported only when `shape` is `square`. Due to narrow space for text, short sentence is recommended.',
     );
-
-    warning.deprecated(!description, 'description', 'content');
   }
 
   // ============================ Render ============================

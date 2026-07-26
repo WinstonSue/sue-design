@@ -9,33 +9,17 @@ import { isPresetColor, isPresetStatusColor } from '../../_util/colors';
  * which is used to flatten the compatibility requirements.
  */
 export default function useColor(
-  props: Pick<TagProps, 'color' | 'variant' | 'bordered'>,
+  props: Pick<TagProps, 'color' | 'variant'>,
   contextVariant?: TagProps['variant'],
 ) {
-  const { color, variant, bordered } = props;
+  const { color, variant } = props;
 
   return React.useMemo(() => {
-    const isInverseColor = color?.endsWith('-inverse');
-
     // =================== Variant ===================
-    let nextVariant: TagProps['variant'];
-
-    if (variant) {
-      // `variant` first
-      nextVariant = variant;
-    } else if (isInverseColor) {
-      // Fallback if using inverse color
-      nextVariant = 'solid';
-    } else if (bordered === false) {
-      // Fallback if using filled
-      nextVariant = 'filled';
-    } else {
-      // Finally not conflict, use context
-      nextVariant = contextVariant || 'filled';
-    }
+    const nextVariant: TagProps['variant'] = (variant ?? contextVariant) || 'filled';
 
     // ==================== Color ====================
-    let nextColor = isInverseColor ? color?.replace('-inverse', '') : color;
+    let nextColor = color;
 
     if (nextColor === undefined && nextVariant === 'solid') {
       nextColor = 'default';
@@ -66,5 +50,5 @@ export default function useColor(
     }
 
     return [nextVariant, nextColor, nextIsPreset, nextIsStatus, tagStyle] as const;
-  }, [color, variant, bordered, contextVariant]);
+  }, [color, variant, contextVariant]);
 }

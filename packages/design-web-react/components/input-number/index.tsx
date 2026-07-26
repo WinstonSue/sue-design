@@ -11,7 +11,6 @@ import type {
 } from '@rc-component/input-number';
 import { clsx } from 'clsx';
 
-import ContextIsolator from '../_util/ContextIsolator';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { isPlainObject } from '../_util/is';
@@ -27,8 +26,7 @@ import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
 import { FormItemInputContext } from '../form/context';
 import useVariant from '../form/hooks/useVariants';
-import SpaceAddon from '../space/Addon';
-import Compact, { useCompactItemContext } from '../space/Compact';
+import { useCompactItemContext } from '../space/Compact';
 import useStyle from './style';
 
 export type InputNumberSemanticType = {
@@ -59,40 +57,10 @@ export interface InputNumberProps<T extends ValueType = ValueType>
   rootClassName?: string;
   classNames?: InputNumberSemanticAllType['classNamesAndFn'];
   styles?: InputNumberSemanticAllType['stylesAndFn'];
-  /**
-   * @deprecated Use `Space.Compact` instead.
-   *
-   * @example
-   * ```tsx
-   * import { Space, InputNumber } from 'antd';
-   *
-   * <Space.Compact>
-   *   {addon}
-   *   <InputNumber defaultValue={1} />
-   * </Space.Compact>
-   * ```
-   */
-  addonBefore?: React.ReactNode;
-  /**
-   * @deprecated Use `Space.Compact` instead.
-   *
-   * @example
-   * ```tsx
-   * import { Space, InputNumber } from 'antd';
-   *
-   * <Space.Compact>
-   *   <InputNumber defaultValue={1} />
-   *   {addon}
-   * </Space.Compact>
-   * ```
-   */
-  addonAfter?: React.ReactNode;
   prefix?: React.ReactNode;
   suffix?: React.ReactNode;
   size?: SizeType;
   disabled?: boolean;
-  /** @deprecated Use `variant` instead. */
-  bordered?: boolean;
   status?: InputStatus;
   controls?:
     | boolean
@@ -122,11 +90,8 @@ const InternalInputNumber = React.forwardRef<RcInputNumberRef, InternalInputNumb
       size: customizeSize,
       disabled: customDisabled,
       prefixCls,
-      addonBefore: _addonBefore,
-      addonAfter: _addonAfter,
       prefix,
       suffix,
-      bordered,
       readOnly,
       status,
       controls = true,
@@ -173,7 +138,7 @@ const InternalInputNumber = React.forwardRef<RcInputNumberRef, InternalInputNumb
 
     const mergedSize = useSize((ctx) => customizeSize ?? compactSize ?? ctx);
 
-    const [variant, enableVariantCls] = useVariant('inputNumber', customVariant, bordered);
+    const [variant, enableVariantCls] = useVariant('inputNumber', customVariant);
 
     const suffixNode = (hasFeedback || suffix) && (
       <>
@@ -244,8 +209,6 @@ const InternalInputNumber = React.forwardRef<RcInputNumberRef, InternalInputNumb
 // ===================================================================
 const InputNumber = React.forwardRef<RcInputNumberRef, InputNumberProps>((props, ref) => {
   const {
-    addonBefore,
-    addonAfter,
     prefixCls: customizePrefixCls,
     className,
     status: customStatus,
@@ -262,18 +225,8 @@ const InputNumber = React.forwardRef<RcInputNumberRef, InputNumberProps>((props,
   const rootCls = useCSSVarCls(prefixCls);
   const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
 
-  const hasLegacyAddon = addonBefore || addonAfter;
-
-  // ======================= Warn =======================
   if (process.env.NODE_ENV !== 'production') {
     const typeWarning = devUseWarning('InputNumber');
-    [
-      ['bordered', 'variant'],
-      ['addonAfter', 'Space.Compact'],
-      ['addonBefore', 'Space.Compact'],
-    ].forEach(([prop, newProp]) => {
-      typeWarning.deprecated(!(prop in props), prop, newProp);
-    });
     typeWarning(
       !(props.type === 'number' && props.changeOnWheel),
       'usage',
@@ -281,50 +234,16 @@ const InputNumber = React.forwardRef<RcInputNumberRef, InputNumberProps>((props,
     );
   }
 
-  // ====================== Render ======================
-  const inputNumberNode = (
+  return (
     <InternalInputNumber
       ref={ref}
       {...rest}
       prefixCls={prefixCls}
       status={mergedStatus}
       className={clsx(cssVarCls, rootCls, hashId, className)}
-      rootClassName={!hasLegacyAddon ? rootClassName : undefined}
+      rootClassName={rootClassName}
     />
   );
-
-  if (hasLegacyAddon) {
-    const renderAddon = (node?: React.ReactNode) => {
-      if (!node) {
-        return null;
-      }
-
-      return (
-        <SpaceAddon
-          className={clsx(`${prefixCls}-addon`, cssVarCls, hashId)}
-          variant={props.variant}
-          disabled={props.disabled}
-          status={mergedStatus}
-        >
-          <ContextIsolator form>{node}</ContextIsolator>
-        </SpaceAddon>
-      );
-    };
-
-    const addonBeforeNode = renderAddon(addonBefore);
-
-    const addonAfterNode = renderAddon(addonAfter);
-
-    return (
-      <Compact rootClassName={rootClassName}>
-        {addonBeforeNode}
-        {inputNumberNode}
-        {addonAfterNode}
-      </Compact>
-    );
-  }
-
-  return inputNumberNode;
 });
 
 const TypedInputNumber = InputNumber as unknown as (<T extends ValueType = ValueType>(

@@ -10,7 +10,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isFunction } from '../_util/is';
 import { cloneElement, replaceElement } from '../_util/reactNode';
 import type { LiteralUnion } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import Wave from '../_util/wave';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
@@ -54,8 +53,6 @@ export interface TagProps extends React.HTMLAttributes<HTMLSpanElement> {
   onClose?: (e: React.MouseEvent<HTMLElement>) => void;
   style?: React.CSSProperties;
   icon?: React.ReactNode;
-  /** @deprecated Please use `variant="filled"` instead */
-  bordered?: boolean;
   href?: string;
   target?: string;
   disabled?: boolean;
@@ -75,7 +72,6 @@ const InternalTag = React.forwardRef<HTMLSpanElement | HTMLAnchorElement, TagPro
       color,
       variant: _variant,
       onClose,
-      bordered,
       disabled: customDisabled,
       href,
       target,
@@ -93,13 +89,6 @@ const InternalTag = React.forwardRef<HTMLSpanElement | HTMLAnchorElement, TagPro
       classNames: contextClassNames,
       styles: contextStyles,
     } = useComponentConfig('tag');
-
-    // ===================== Warnings =====================
-    if (process.env.NODE_ENV !== 'production') {
-      const warning = devUseWarning('Tag');
-      warning.deprecated(bordered !== false, 'bordered={false}', 'variant="filled"');
-      warning.deprecated(!color?.endsWith('-inverse'), 'color="xxx-inverse"', 'variant="solid"');
-    }
 
     // ====================== Colors ======================
     const [mergedVariant, mergedColor, isPreset, isStatus, customTagStyle] = useColor(

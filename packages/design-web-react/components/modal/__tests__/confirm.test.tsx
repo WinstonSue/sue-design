@@ -592,14 +592,10 @@ describe('Modal.confirm triggers callbacks correctly', () => {
   });
 
   it('should be able to config rootPrefixCls', async () => {
-    resetWarned();
-
-    Modal.config({
-      rootPrefixCls: 'my',
+    ConfigProvider.config({
+      prefixCls: 'my',
+      theme: { token: { motion: false } },
     });
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Modal] Modal.config is deprecated. Please use ConfigProvider.config instead.',
-    );
 
     confirm({
       title: 'title',
@@ -610,8 +606,9 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     expect(document.querySelectorAll('.ant-btn').length).toBe(0);
     expect(document.querySelectorAll('.my-btn').length).toBe(2);
     expect(document.querySelectorAll('.my-modal-confirm').length).toBe(1);
-    Modal.config({
-      rootPrefixCls: 'your',
+    ConfigProvider.config({
+      prefixCls: 'your',
+      theme: { token: { motion: false } },
     });
     confirm({
       title: 'title',
@@ -620,12 +617,11 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     await waitFakeTimer();
 
     expect(document.querySelectorAll('.ant-btn').length).toBe(0);
-    expect(document.querySelectorAll('.my-btn').length).toBe(2);
-    expect(document.querySelectorAll('.my-modal-confirm').length).toBe(1);
     expect(document.querySelectorAll('.your-btn').length).toBe(2);
     expect(document.querySelectorAll('.your-modal-confirm').length).toBe(1);
-    Modal.config({
-      rootPrefixCls: '',
+    ConfigProvider.config({
+      prefixCls: defaultPrefixCls,
+      theme: { token: { motion: false } },
     });
   });
 
@@ -652,20 +648,6 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     expect(afterClose).not.toHaveBeenCalled();
     await waitFakeTimer(500);
     expect(afterClose).toHaveBeenCalled();
-  });
-
-  it('bodyStyle', async () => {
-    resetWarned();
-    const spy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    await open({ bodyStyle: { width: 500 } });
-
-    const { width } = $$('.ant-modal-confirm-content')[0].style;
-    expect(width).toBe('500px');
-    expect($$('.ant-modal-body')[0].style.width).toBe('');
-    expect(spy).toHaveBeenCalledWith(
-      'Warning: [antd: Modal] `bodyStyle` is deprecated. Please use `styles.body` instead.',
-    );
-    spy.mockRestore();
   });
 
   it('styles', async () => {
@@ -830,7 +812,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
         const mock = jest.fn();
 
         Modal[type]?.({
-          maskClosable: true,
+          mask: { closable: true },
           onCancel: (close) => mock(close),
         });
 
@@ -1054,13 +1036,13 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     expect($$('.prefix-2-btn')).toHaveLength(2);
     // level 3
     document.body.innerHTML = '';
-    Modal.config({ rootPrefixCls: 'prefix-3' });
+    ConfigProvider.config({ prefixCls: 'prefix-3', theme: { token: { motion: false } } });
     Modal.confirm({ content: 'hai' });
     await waitFakeTimer();
     expect(document.querySelectorAll('.prefix-3-modal-root')).toHaveLength(1);
     expect(document.querySelectorAll('.prefix-3-btn')).toHaveLength(2);
     // clear
-    Modal.config({ rootPrefixCls: '' });
+    ConfigProvider.config({ prefixCls: defaultPrefixCls, theme: { token: { motion: false } } });
     configWarp({ prefixCls: '', holderRender: undefined });
   });
   it('should be able to config holderRender antd locale', async () => {

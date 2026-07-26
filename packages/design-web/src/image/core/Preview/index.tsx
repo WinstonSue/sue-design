@@ -33,10 +33,6 @@ export interface OperationIcons {
   close?: VueNode
   prev?: VueNode
   next?: VueNode
-  /** @deprecated Please use `prev` instead */
-  left?: VueNode
-  /** @deprecated Please use `next` instead */
-  right?: VueNode
   flipX?: VueNode
   flipY?: VueNode
 }

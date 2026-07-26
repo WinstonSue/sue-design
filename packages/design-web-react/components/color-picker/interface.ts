@@ -117,7 +117,4 @@ export type ColorPickerProps = Omit<
   onClear?: () => void;
   onChangeComplete?: (value: AggregationColor) => void;
   disabledFormat?: boolean;
-} & Pick<
-    PopoverProps,
-    'getPopupContainer' | 'autoAdjustOverflow' | 'destroyTooltipOnHide' | 'destroyOnHidden'
-  >;
+} & Pick<PopoverProps, 'getPopupContainer' | 'autoAdjustOverflow' | 'destroyOnHidden'>;

@@ -105,7 +105,7 @@ const Footer = defineComponent<FooterProps>(
 
       const switchPrevNode = showSwitch
         ? renderOperation({
-            icon: (icons?.prev ?? icons?.left) as VueNode,
+            icon: icons?.prev as VueNode,
             onClick: () => onActive(-1),
             type: 'prev',
             disabled: current === 0,
@@ -114,7 +114,7 @@ const Footer = defineComponent<FooterProps>(
 
       const switchNextNode = showSwitch
         ? renderOperation({
-            icon: (icons?.next ?? icons?.right) as VueNode,
+            icon: icons?.next as VueNode,
             onClick: () => onActive(1),
             type: 'next',
             disabled: current === count - 1,

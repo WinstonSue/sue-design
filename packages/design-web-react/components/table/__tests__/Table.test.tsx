@@ -88,10 +88,12 @@ describe('Table', () => {
   // https://github.com/ant-design/ant-design/issues/22733
   it('support loading tip', async () => {
     jest.useFakeTimers();
-    const { container, rerender } = render(<Table loading={{ tip: 'loading...' }} />);
+    const { container, rerender } = render(<Table loading={{ description: 'loading...' }} />);
     await waitFakeTimer();
     rerender(
-      <Table loading={{ tip: 'loading...', loading: true } as TableProps<any>['loading']} />,
+      <Table
+        loading={{ description: 'loading...', spinning: true } as TableProps<any>['loading']}
+      />,
     );
     expect(container.querySelectorAll('.ant-spin')).toHaveLength(1);
     jest.clearAllTimers();

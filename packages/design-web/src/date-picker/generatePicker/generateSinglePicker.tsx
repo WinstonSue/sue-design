@@ -56,7 +56,6 @@ export interface DatePickerSlots {
   suffixIcon?: () => any
   renderExtraFooter?: (mode: PickerMode) => any
   panelRender?: (originPanel: VueNode) => any
-  inputRender?: (props: Record<string, any>) => any
   cellRender?: (ctx: { current: AnyObject, info: any }) => any
   [key: string]: any
 }
@@ -163,7 +162,7 @@ function generatePicker<DateType extends AnyObject = AnyObject>(generateConfig: 
         ))
 
         const additionalProps = {
-          showToday: true,
+          showNow: true,
         }
 
         const mergedPicker = computed(() => props.picker || picker)
@@ -314,9 +313,6 @@ function generatePicker<DateType extends AnyObject = AnyObject>(generateConfig: 
             ? (panel: VueNode) => resolveRender('panelRender', [panel], panel)
             : undefined
 
-          const inputRender = slots.inputRender || (props as any).inputRender
-            ? (inputProps: Record<string, any>) => resolveRender('inputRender', [inputProps], inputProps)
-            : undefined
           return (
             <ContextIsolator space>
               <Picker
@@ -369,7 +365,6 @@ function generatePicker<DateType extends AnyObject = AnyObject>(generateConfig: 
                 cellRender={cellRender}
                 renderExtraFooter={renderExtraFooter}
                 panelRender={panelRender}
-                inputRender={inputRender}
               />
             </ContextIsolator>
           )

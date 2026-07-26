@@ -107,13 +107,6 @@ export interface InternalSelectProps<
   size?: SizeType;
   disabled?: boolean;
   mode?: 'multiple' | 'tags' | 'SECRET_COMBOBOX_MODE_DO_NOT_USE' | 'combobox';
-  /** @deprecated Use `variant` instead. */
-  bordered?: boolean;
-  /**
-   * @deprecated `showArrow` is deprecated which will be removed in next major version. It will be a
-   *   default behavior, you can hide it by setting `suffixIcon` to null.
-   */
-  showArrow?: boolean;
   /**
    * @since 5.13.0
    * @default "outlined"
@@ -130,29 +123,11 @@ export interface SelectProps<
   OptionType extends BaseOptionType | DefaultOptionType = DefaultOptionType,
 > extends Omit<
     InternalSelectProps<ValueType, OptionType>,
-    | 'mode'
-    | 'getInputElement'
-    | 'getRawInputElement'
-    | 'backfill'
-    | 'placement'
-    | 'dropdownClassName'
-    | 'dropdownStyle'
+    'mode' | 'getInputElement' | 'getRawInputElement' | 'backfill' | 'placement'
   > {
   placement?: SelectCommonPlacement;
   mode?: 'multiple' | 'tags';
   status?: InputStatus;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  popupClassName?: string;
-  /** @deprecated Please use `classNames.popup.root` instead */
-  dropdownClassName?: string;
-  /** @deprecated Please use `styles.popup` instead */
-  dropdownStyle?: React.CSSProperties;
-  /** @deprecated Please use `popupRender` instead */
-  dropdownRender?: SelectProps['popupRender'];
-  /** @deprecated Please use `onOpenChange` instead */
-  onDropdownVisibleChange?: SelectProps['onPopupVisibleChange'];
-  /** @deprecated Please use `popupMatchSelectWidth` instead */
-  dropdownMatchSelectWidth?: boolean | number;
   popupMatchSelectWidth?: boolean | number;
   onOpenChange?: (visible: boolean) => void;
 }
@@ -168,12 +143,9 @@ const InternalSelect = <
 ) => {
   const {
     prefixCls: customizePrefixCls,
-    bordered,
     className,
     rootClassName,
     getPopupContainer,
-    popupClassName,
-    dropdownClassName,
     listHeight = 256,
     placement,
     listItemHeight: customListItemHeight,
@@ -182,31 +154,28 @@ const InternalSelect = <
     notFoundContent,
     status: customStatus,
     builtinPlacements,
-    dropdownMatchSelectWidth,
     popupMatchSelectWidth,
     direction: propDirection,
     style,
     allowClear,
     variant: customizeVariant,
     popupStyle,
-    dropdownStyle,
     transitionName,
     tagRender,
     maxCount,
     prefix,
-    dropdownRender,
-    /**
-     * @since 5.25.0
-     */
     popupRender,
-    onDropdownVisibleChange,
     onOpenChange,
     styles,
     classNames,
-    clearIcon,
     showSearch,
     ...rest
   } = props;
+
+  const clearIconFromAllowClear =
+    allowClear && typeof allowClear === 'object' && 'clearIcon' in allowClear
+      ? allowClear.clearIcon
+      : undefined;
 
   const {
     getPopupContainer: getContextPopupContainer,
@@ -242,7 +211,7 @@ const InternalSelect = <
 
   const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction);
 
-  const [variant, enableVariantCls] = useVariants('select', customizeVariant, bordered);
+  const [variant, enableVariantCls] = useVariants('select', customizeVariant);
 
   const rootCls = useCSSVarCls(prefixCls);
   const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
@@ -263,14 +232,11 @@ const InternalSelect = <
 
   const isMultiple = mode === 'multiple' || mode === 'tags';
 
-  const showSuffixIcon = useShowArrow(props.suffixIcon, props.showArrow);
+  const showSuffixIcon = useShowArrow(props.suffixIcon);
 
-  const mergedPopupMatchSelectWidth =
-    popupMatchSelectWidth ?? dropdownMatchSelectWidth ?? contextPopupMatchSelectWidth;
+  const mergedPopupMatchSelectWidth = popupMatchSelectWidth ?? contextPopupMatchSelectWidth;
 
-  const mergedPopupRender = usePopupRender(popupRender || dropdownRender);
-
-  const mergedOnOpenChange = onOpenChange || onDropdownVisibleChange;
+  const mergedPopupRender = usePopupRender(popupRender);
 
   // ===================== Form Status =====================
   const {
@@ -305,7 +271,7 @@ const InternalSelect = <
     showSuffixIcon,
     prefixCls,
     componentName: 'Select',
-    clearIcon,
+    clearIcon: clearIconFromAllowClear,
     searchIcon: normalizeIcon(showSearch, 'searchIcon'),
     contextClearIcon,
     contextLoadingIcon,
@@ -359,8 +325,6 @@ const InternalSelect = <
 
   const mergedPopupClassName = clsx(
     mergedClassNames.popup.root,
-    popupClassName,
-    dropdownClassName,
     {
       [`${prefixCls}-dropdown-${direction}`]: direction === 'rtl',
     },
@@ -372,7 +336,7 @@ const InternalSelect = <
 
   const mergedPopupStyle: React.CSSProperties = {
     ...mergedStyles.popup?.root,
-    ...(popupStyle ?? dropdownStyle),
+    ...popupStyle,
   };
 
   const mergedClassName = clsx(
@@ -405,26 +369,6 @@ const InternalSelect = <
   // ====================== Warning ======================
   if (process.env.NODE_ENV !== 'production') {
     const warning = devUseWarning('Select');
-
-    const deprecatedProps = {
-      dropdownMatchSelectWidth: 'popupMatchSelectWidth',
-      dropdownStyle: 'styles.popup.root',
-      dropdownClassName: 'classNames.popup.root',
-      popupClassName: 'classNames.popup.root',
-      dropdownRender: 'popupRender',
-      onDropdownVisibleChange: 'onOpenChange',
-      bordered: 'variant',
-    };
-
-    Object.entries(deprecatedProps).forEach(([oldProp, newProp]) => {
-      warning.deprecated(!(oldProp in props), oldProp, newProp);
-    });
-
-    warning(
-      !('showArrow' in props),
-      'deprecated',
-      '`showArrow` is deprecated which will be removed in next major version. It will be a default behavior, you can hide it by setting `suffixIcon` to null.',
-    );
 
     warning(
       !(typeof maxCount !== 'undefined' && !isMultiple),
@@ -472,7 +416,7 @@ const InternalSelect = <
       maxCount={isMultiple ? maxCount : undefined}
       tagRender={isMultiple ? tagRender : undefined}
       popupRender={mergedPopupRender}
-      onPopupVisibleChange={mergedOnOpenChange}
+      onPopupVisibleChange={onOpenChange}
     />
   );
 };
@@ -490,9 +434,7 @@ const Select = React.forwardRef(InternalSelect) as unknown as (<
 ) => React.ReactElement) & {
   displayName?: string;
   SECRET_COMBOBOX_MODE_DO_NOT_USE: string;
-  /** @deprecated Please use `options` instead. */
   Option: typeof Option;
-  /** @deprecated Please use `options` instead. */
   OptGroup: typeof OptGroup;
   _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel;
 };

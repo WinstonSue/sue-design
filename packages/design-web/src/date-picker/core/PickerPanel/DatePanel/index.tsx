@@ -53,7 +53,7 @@ const DatePanel = defineComponent<DatePanelProps>(
       const monthStartDate = generateConfig?.setDate(pickerValue, 1)
       const baseDate = getWeekStartDate(locale!.locale, generateConfig as any, monthStartDate)
       const month = generateConfig?.getMonth?.(pickerValue)
-      const cellDateFormat = locale?.cellDateFormat || locale?.dayFormat || 'D'
+      const cellDateFormat = locale?.cellDateFormat || 'D'
       const yearFormat = locale?.yearFormat || 'YYYY'
 
       // =========================== PrefixColumn ===========================

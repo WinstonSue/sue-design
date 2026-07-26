@@ -19,7 +19,7 @@ const locale: Locale = {
   yearSelect: 'Pasirinkti metus',
   decadeSelect: 'Pasirinkti dešimtmetį',
 
-  dayFormat: 'DD',
+  cellDateFormat: 'DD',
 
   previousMonth: 'Buvęs mėnesis (PageUp)',
   nextMonth: 'Kitas mėnesis (PageDown)',

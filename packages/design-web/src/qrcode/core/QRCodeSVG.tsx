@@ -26,14 +26,13 @@ export const QRCodeSVG = defineComponent<QRPropsSVG>({
       const {
         value,
         level = DEFAULT_LEVEL,
-        includeMargin = DEFAULT_NEED_MARGIN,
         minVersion = DEFAULT_MINVERSION,
         marginSize,
         imageSettings,
         size = DEFAULT_SIZE,
         boostLevel,
       } = props
-      return { value, level, minVersion, includeMargin, marginSize, imageSettings, size, boostLevel }
+      return { value, level, minVersion, marginSize, imageSettings, size, boostLevel }
     }))
 
     watchEffect(() => {

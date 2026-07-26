@@ -14,7 +14,6 @@ import useDirectionStyle from '../hooks/useDirectionStyle'
 import useMemoCallback from '../hooks/useMemoCallback'
 import Icon from '../Icon'
 import { parseChildren } from '../utils/commonUtil'
-import { warnItemProp } from '../utils/warnUtil'
 import InlineSubMenuList from './InlineSubMenuList'
 import PopupTrigger from './PopupTrigger'
 import SubMenuList from './SubMenuList'
@@ -160,7 +159,7 @@ const InternalSubMenu = defineComponent<SubMenuProps>(
 
     // >>>> Context for children click
     const onMergedItemClick = useMemoCallback((info: MenuInfo) => {
-      props?.onClick?.(warnItemProp(info))
+      props?.onClick?.(info)
       menuContext?.value?.onItemClick?.(info)
     })
 

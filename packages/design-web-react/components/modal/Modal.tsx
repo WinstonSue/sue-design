@@ -12,7 +12,6 @@ import { isNonNullable, isNumber, isPlainObject } from '../_util/is';
 import { getTransitionName } from '../_util/motion';
 import type { Breakpoint } from '../_util/responsiveObserver';
 import { canUseDocElement } from '../_util/styleChecker';
-import { devUseWarning } from '../_util/warning';
 import ZIndexContext from '../_util/zindexContext';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
@@ -80,17 +79,14 @@ const Modal: React.FC<ModalProps> = (props) => {
     okButtonProps,
     cancelButtonProps,
     destroyOnHidden,
-    destroyOnClose,
     panelRef = null,
     closable,
     mask: modalMask,
     modalRender,
-    maskClosable,
     _semanticOmit,
     scrollLock,
 
     // Focusable
-    focusTriggerAfterClose,
     focusable,
     _renderSemanticContent,
 
@@ -128,15 +124,10 @@ const Modal: React.FC<ModalProps> = (props) => {
     modalMask,
     contextMask,
     prefixCls,
-    maskClosable,
   );
 
   // ========================== Focusable =========================
-  const mergedFocusable = useFocusable(
-    { ...contextFocusable, ...focusable },
-    mergedMask,
-    focusTriggerAfterClose,
-  );
+  const mergedFocusable = useFocusable({ ...contextFocusable, ...focusable }, mergedMask);
 
   // ============================ Open ============================
   const handleCancel = (
@@ -153,21 +144,6 @@ const Modal: React.FC<ModalProps> = (props) => {
     onOk?.(e);
     onClose?.();
   };
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Modal');
-
-    [
-      ['bodyStyle', 'styles.body'],
-      ['maskStyle', 'styles.mask'],
-      ['destroyOnClose', 'destroyOnHidden'],
-      ['autoFocusButton', 'focusable.autoFocusButton'],
-      ['focusTriggerAfterClose', 'focusable.focusTriggerAfterClose'],
-      ['maskClosable', 'mask.closable'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   // Style
   const rootCls = useCSSVarCls(prefixCls);
@@ -310,7 +286,7 @@ const Modal: React.FC<ModalProps> = (props) => {
           }}
           styles={dialogStyles}
           panelRef={mergedPanelRef}
-          destroyOnHidden={destroyOnHidden ?? destroyOnClose}
+          destroyOnHidden={destroyOnHidden}
           modalRender={mergedModalRender}
           // Focusable
           focusTriggerAfterClose={mergedFocusable.focusTriggerAfterClose}

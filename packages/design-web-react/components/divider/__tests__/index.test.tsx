@@ -13,20 +13,20 @@ describe('Divider', () => {
   it('not show children when vertical', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
 
-    const { container } = render(<Divider type="vertical">Bamboo</Divider>);
+    const { container } = render(<Divider orientation="vertical">Bamboo</Divider>);
     expect(container.querySelector<HTMLSpanElement>('.ant-divider-inner-text')).toBeFalsy();
 
     errSpy.mockRestore();
   });
 
-  it('support string orientationMargin', () => {
+  it('support styles.content margin', () => {
     const { container } = render(
-      <Divider titlePlacement="end" orientationMargin="10">
+      <Divider titlePlacement="end" styles={{ content: { marginInlineEnd: 10 } }}>
         test test test
       </Divider>,
     );
     expect(container?.querySelector<HTMLSpanElement>('.ant-divider-inner-text')).toHaveStyle({
-      marginRight: 10,
+      marginInlineEnd: 10,
     });
   });
 
@@ -61,10 +61,10 @@ describe('Divider', () => {
   });
 
   it('support vertical size', () => {
-    const { container, rerender } = render(<Divider type="vertical" size="medium" />);
+    const { container, rerender } = render(<Divider orientation="vertical" size="medium" />);
     expect(container.querySelector<HTMLSpanElement>('.ant-divider-md')).toBeTruthy();
 
-    rerender(<Divider type="vertical" size="small" />);
+    rerender(<Divider orientation="vertical" size="small" />);
     expect(container.querySelector<HTMLSpanElement>('.ant-divider-sm')).toBeTruthy();
   });
 
@@ -75,9 +75,9 @@ describe('Divider', () => {
         params: [
           orientation?: Orientation | TitlePlacement,
           vertical?: boolean,
-          type?: Orientation,
+          layoutOrientation?: Orientation,
           titlePlacement?: TitlePlacement,
-          orientationMargin?: number,
+          contentMargin?: number,
         ],
         expected: string,
       ]
@@ -93,11 +93,12 @@ describe('Divider', () => {
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
         <Divider
-          orientation={params[0] as Orientation}
+          orientation={(params[2] ?? params[0]) as Orientation}
           vertical={params[1]}
-          type={params[2]}
           titlePlacement={params[3]}
-          {...(params[4] && { orientationMargin: params[4] })}
+          {...(params[4]
+            ? { styles: { content: { marginInlineStart: `${params[4]}px` } } }
+            : {})}
         >
           Bamboo
         </Divider>,

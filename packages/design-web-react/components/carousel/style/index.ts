@@ -26,8 +26,6 @@ export interface ComponentToken {
    * @descEN dot offset to Carousel edge
    */
   dotOffset: number;
-  /** @deprecated Use `dotActiveWidth` instead. */
-  dotWidthActive: number;
   /**
    * @desc 激活态指示点宽度
    * @descEN Width of active indicator
@@ -469,7 +467,6 @@ export const prepareComponentToken: GetDefaultToken<'Carousel'> = (token) => {
     dotHeight: 3,
     dotGap: token.marginXXS,
     dotOffset: 12,
-    dotWidthActive: dotActiveWidth,
     dotActiveWidth,
   };
 };
@@ -485,7 +482,4 @@ export default genStyleHooks(
     genCarouselRtlStyle(token),
   ],
   prepareComponentToken,
-  {
-    deprecatedTokens: [['dotWidthActive', 'dotActiveWidth']],
-  },
 );

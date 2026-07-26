@@ -2,7 +2,6 @@ import type { ComputedRef, Ref } from 'vue'
 import type { FormatType, InternalMode, PickerMode } from '../../interface'
 import type { RangePickerProps } from '../RangePicker'
 import type { PickerProps } from '../SinglePicker'
-import { warning } from '../../../../_util/core'
 import { computed } from 'vue'
 import useLocale from '../../hooks/useLocale'
 import { fillShowTimeConfig, getTimeProps } from '../../hooks/useTimeConfig'
@@ -82,7 +81,7 @@ type FilledProps<
  * Align the outer props with unique typed and fill undefined props.
  * This is shared with both RangePicker and Picker. This will do:
  * - Convert `value` & `defaultValue` to array
- * - handle the legacy props fill like `clearIcon` + `allowClear` = `clearIcon`
+ * - handle `allowClear` clear icon
  */
 export default function useFilledProps<
   InProps extends PickedProps,
@@ -107,7 +106,6 @@ export default function useFilledProps<
   const mergedClassNames = computed(() => props.value.classNames || {})
   const mergedOrder = computed(() => props.value.order ?? true)
   const mergedComponents = computed(() => ({
-    input: props.value.inputRender,
     ...props.value.components,
   }))
 
@@ -183,23 +181,6 @@ export default function useFilledProps<
   )
 
   // ======================= Warning ========================
-  if (process.env.NODE_ENV !== 'production') {
-    // Watch effect for warning? Or just check once?
-    // In Vue setup runs once.
-    if (mergedPicker.value === 'time') {
-      if (
-        ['disabledHours', 'disabledMinutes', 'disabledSeconds'].some(
-          key => (props as any)[key],
-        )
-      ) {
-        warning(
-          false,
-          `'disabledHours', 'disabledMinutes', 'disabledSeconds' will be removed in the next major version, please use 'disabledTime' instead.`,
-        )
-      }
-    }
-  }
-
   // ======================== Props =========================
   const filledProps = computed(() => ({
     ...props.value,
@@ -214,7 +195,6 @@ export default function useFilledProps<
     clearIcon: fillClearIcon(
       mergedPrefixCls.value,
       props.value.allowClear,
-      props.value.clearIcon,
     ),
     showTime: mergedShowTime.value,
     value: values.value,

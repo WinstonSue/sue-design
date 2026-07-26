@@ -106,8 +106,6 @@ export type RenderIconType = VueNode | ((props: RenderIconInfo) => VueNode) | bo
 export interface MenuInfo {
   key: string
   keyPath: string[]
-  /** @deprecated This will not support in future. You should avoid to use this */
-  item: VueNode
   domEvent: MouseEvent
   itemData: ItemData
 }

@@ -221,23 +221,4 @@ describe('Drawer.Semantic', () => {
     expect(closeElement).toHaveStyle({ color: 'rgb(90, 0, 0)' });
   });
 
-  it('warning with both deprecated classNames.content and styles.content props', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    resetWarned();
-
-    render(
-      <Drawer
-        open
-        classNames={{ content: 'custom-content' }}
-        styles={{ content: { color: 'red' } }}
-      >
-        Here is content of Drawer
-      </Drawer>,
-    );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Drawer] `classNames.content and styles.content` is deprecated. Please use `classNames.section and styles.section` instead.',
-    );
-
-    errorSpy.mockRestore();
-  });
 });

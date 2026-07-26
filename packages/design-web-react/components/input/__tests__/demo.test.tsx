@@ -1,6 +1,7 @@
 import * as React from 'react';
 
 import demoTest, { rootPropsTest } from '../../../tests/shared/demoTest';
+import Space from '../../space';
 
 demoTest('input', {
   skip: ['component-token.tsx'],
@@ -8,7 +9,13 @@ demoTest('input', {
 
 rootPropsTest(
   'input',
-  (Input, props) => <Input addonBefore="Bamboo" addonAfter="Light" {...props} />,
+  (Input, props) => (
+    <Space.Compact>
+      <Space.Addon>Bamboo</Space.Addon>
+      <Input {...props} />
+      <Space.Addon>Light</Space.Addon>
+    </Space.Compact>
+  ),
   {
     name: 'addon',
   },

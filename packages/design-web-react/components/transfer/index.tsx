@@ -149,10 +149,6 @@ export interface TransferProps<RecordType = any> extends Omit<
   className?: string;
   rootClassName?: string;
   style?: React.CSSProperties;
-  /** @deprecated Please use `styles.section` instead. */
-  listStyle?: ((style: ListStyle) => CSSProperties) | CSSProperties;
-  /** @deprecated Please use `styles.actions` instead. */
-  operationStyle?: CSSProperties;
   classNames?: TransferSemanticAllType['classNamesAndFn'];
   styles?: TransferSemanticAllType['stylesAndFn'];
 
@@ -169,8 +165,6 @@ export interface TransferProps<RecordType = any> extends Omit<
   onSelectChange?: (sourceSelectedKeys: TransferKey[], targetSelectedKeys: TransferKey[]) => void;
 
   titles?: React.ReactNode[];
-  /** @deprecated Please use `actions` instead. */
-  operations?: string[];
   actions?: React.ReactNode[];
   showSearch?: boolean | TransferSearchOption;
   filterOption?: (inputValue: string, item: RecordType, direction: TransferDirection) => boolean;
@@ -201,10 +195,6 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
     classNames,
     styles,
     style,
-    listStyle,
-    operationStyle,
-
-    operations,
     actions,
 
     dataSource,
@@ -257,7 +247,7 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
 
   const [hashId, cssVarCls] = useStyle(prefixCls);
 
-  const mergedActions = actions || operations || [];
+  const mergedActions = actions || [];
   const isRtl = dir === 'rtl';
 
   // Fill record with `key`
@@ -481,13 +471,6 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
     );
   };
 
-  const handleListStyle = (direction: TransferDirection): CSSProperties => {
-    if (isFunction(listStyle)) {
-      return listStyle({ direction });
-    }
-    return listStyle || {};
-  };
-
   const { hasFeedback, status } = useContext<FormItemStatusContextProps>(FormItemInputContext);
 
   const getLocale = (transferLocale: TransferLocale) => ({
@@ -600,14 +583,6 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
     const warning = devUseWarning('Transfer');
 
     warning(!pagination || !children, 'usage', '`pagination` not support customize render list.');
-
-    [
-      ['listStyle', 'styles.section'],
-      ['operationStyle', 'styles.actions'],
-      ['operations', 'actions'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
   }
 
   // ====================== Render ======================
@@ -615,7 +590,7 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
     <div {...rootProps} className={cls} style={mergedStyles.root}>
       <Section<KeyWise<RecordType>>
         prefixCls={prefixCls}
-        style={handleListStyle('left')}
+        style={sourceSectionStyles.section}
         classNames={sourceSectionClassNames}
         styles={sourceSectionStyles}
         titleText={leftTitle}
@@ -646,17 +621,14 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
         leftActive={leftActive}
         actions={mergedActions}
         moveToLeft={moveToLeft}
-        style={{
-          ...operationStyle,
-          ...mergedStyles.actions,
-        }}
+        style={mergedStyles.actions}
         disabled={mergedDisabled}
         direction={dir}
         oneWay={oneWay}
       />
       <Section<KeyWise<RecordType>>
         prefixCls={prefixCls}
-        style={handleListStyle('right')}
+        style={targetSectionStyles.section}
         classNames={targetSectionClassNames}
         styles={targetSectionStyles}
         titleText={rightTitle}

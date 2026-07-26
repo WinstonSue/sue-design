@@ -27,7 +27,7 @@ describe('Card', () => {
 
   it('should still have padding when card which set padding to 0 is loading', () => {
     const { container } = render(
-      <Card loading bodyStyle={{ padding: 0 }}>
+      <Card loading styles={{ body: { padding: 0 } }}>
         xxx
       </Card>,
     );

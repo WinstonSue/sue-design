@@ -5,7 +5,6 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -18,15 +17,10 @@ import useStyle from './style';
 
 export type CardType = 'inner';
 
-/**
- * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
- */
-export type CardSize = Exclude<SizeType, 'large'> | 'default';
+export type CardSize = Exclude<SizeType, 'large'>;
 
 export interface CardTabListType extends Omit<Tab, 'label'> {
   key: string;
-  /** @deprecated Please use `label` instead */
-  tab?: React.ReactNode;
   label?: React.ReactNode;
 }
 
@@ -57,12 +51,6 @@ export interface CardProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 't
   prefixCls?: string;
   title?: React.ReactNode;
   extra?: React.ReactNode;
-  /** @deprecated Please use `variant` instead */
-  bordered?: boolean;
-  /** @deprecated Please use `styles.header` instead */
-  headStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.body` instead */
-  bodyStyle?: React.CSSProperties;
   style?: React.CSSProperties;
   loading?: boolean;
   hoverable?: boolean;
@@ -115,11 +103,8 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
     rootClassName,
     style,
     extra,
-    headStyle = {},
-    bodyStyle = {},
     title,
     loading,
-    bordered,
     variant: customVariant,
     size: customizeSize,
     type,
@@ -144,12 +129,7 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
     classNames: contextClassNames,
     styles: contextStyles,
   } = useComponentConfig('card');
-  const [variant] = useVariant('card', customVariant, bordered);
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Card');
-    warning.deprecated(customizeSize !== 'default', 'size="default"', 'size="medium"');
-  }
+  const [variant] = useVariant('card', customVariant);
 
   const mergedSize = useSize(customizeSize);
 
@@ -170,18 +150,6 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
   >([contextClassNames, classNames], [contextStyles, contextStyleRoot, styles, styleRoot], {
     props: mergedProps,
   });
-
-  // =================Warning===================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Card');
-    [
-      ['headStyle', 'styles.header'],
-      ['bodyStyle', 'styles.body'],
-      ['bordered', 'variant'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   const onTabChange = (key: string) => {
     props.onTabChange?.(key);
@@ -220,7 +188,7 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
       {...extraProps}
       className={`${prefixCls}-head-tabs`}
       onChange={onTabChange}
-      items={tabList.map(({ tab, ...item }) => ({ label: tab, ...item }))}
+      items={tabList.map(({ label, ...item }) => ({ label, ...item }))}
     />
   ) : null;
   if (title || extra || tabs) {
@@ -228,7 +196,6 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
     const titleClasses = clsx(`${prefixCls}-head-title`, mergedClassNames.title);
     const extraClasses = clsx(`${prefixCls}-extra`, mergedClassNames.extra);
     const mergedHeadStyle: React.CSSProperties = {
-      ...headStyle,
       ...mergedStyles.header,
     };
     head = (
@@ -257,7 +224,6 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
   ) : null;
   const bodyClasses = clsx(`${prefixCls}-body`, mergedClassNames.body);
   const mergedBodyStyle: React.CSSProperties = {
-    ...bodyStyle,
     ...mergedStyles.body,
   };
   const body =

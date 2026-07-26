@@ -152,11 +152,11 @@ export function getImageSettings(cells: Modules, size: number, margin: number, i
  * @param marginSize Custom margin size
  * @returns
  */
-export function getMarginSize(needMargin: boolean, marginSize?: number) {
+export function getMarginSize(marginSize?: number) {
   if (marginSize != null) {
     return Math.max(Math.floor(marginSize), 0)
   }
-  return needMargin ? SPEC_MARGIN_SIZE : DEFAULT_MARGIN_SIZE
+  return DEFAULT_MARGIN_SIZE
 }
 
 /**

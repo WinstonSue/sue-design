@@ -14,7 +14,6 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -50,9 +49,6 @@ export interface PaginationProps
   totalBoundaryShowSizeChanger?: number;
   rootClassName?: string;
   showSizeChanger?: boolean | SelectProps;
-  /** @deprecated Not official support. Will be removed in next major version. */
-  selectComponentClass?: any;
-  /** `string` type will be removed in next major version. */
   pageSizeOptions?: (string | number)[];
   classNames?: PaginationSemanticAllType['classNamesAndFn'];
   styles?: PaginationSemanticAllType['stylesAndFn'];
@@ -78,7 +74,6 @@ const Pagination: React.FC<PaginationProps> = (props) => {
     locale: customLocale,
     responsive,
     showSizeChanger,
-    selectComponentClass,
     pageSizeOptions,
     styles,
     classNames,
@@ -142,7 +137,7 @@ const Pagination: React.FC<PaginationProps> = (props) => {
   const mergedShowSizeChangerSelectProps =
     propSizeChangerSelectProps ?? contextSizeChangerSelectProps;
 
-  const SizeChanger: typeof Select = selectComponentClass || Select;
+  const SizeChanger: typeof Select = Select;
 
   // Generate options
   const mergedPageSizeOptions = React.useMemo(() => {
@@ -193,16 +188,6 @@ const Pagination: React.FC<PaginationProps> = (props) => {
       />
     );
   };
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Pagination');
-
-    warning(
-      !selectComponentClass,
-      'usage',
-      '`selectComponentClass` is not official api which will be removed.',
-    );
-  }
 
   // ============================= Render =============================
   const iconsProps = React.useMemo<Record<PropertyKey, React.ReactNode>>(() => {
@@ -257,7 +242,6 @@ const Pagination: React.FC<PaginationProps> = (props) => {
       [`${prefixCls}-${align}`]: !!align,
       [`${prefixCls}-${mergedSize}`]: mergedSize,
       [`${prefixCls}-${inputVariant}`]: enableInputVariantCls && inputVariant !== 'outlined',
-      /** @deprecated Should be removed in v7 */
       [`${prefixCls}-mini`]: isSmall,
       [`${prefixCls}-rtl`]: direction === 'rtl',
       [`${prefixCls}-bordered`]: token.wireframe,

@@ -226,7 +226,7 @@ describe('Table.sorter', () => {
             ...column,
             filters: [{ text: 'J', value: 'J' }],
             onFilter: (value: any, record: any) => record.name.includes(value),
-            filterDropdownOpen: true,
+            filterDropdownProps: { open: true },
           },
         ],
       }),

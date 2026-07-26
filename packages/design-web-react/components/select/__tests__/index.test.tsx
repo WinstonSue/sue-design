@@ -230,111 +230,6 @@ describe('Select', () => {
       expect(asFragment().firstChild).toMatchSnapshot();
     });
 
-    it('legacy popupClassName', () => {
-      resetWarned();
-
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(<Select popupClassName="legacy" open />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `popupClassName` is deprecated. Please use `classNames.popup.root` instead.',
-      );
-      expect(container.querySelector('.legacy')).toBeTruthy();
-
-      errSpy.mockRestore();
-    });
-
-    it('legacy dropdownClassName', () => {
-      resetWarned();
-
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(<Select dropdownClassName="legacy" open />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `dropdownClassName` is deprecated. Please use `classNames.popup.root` instead.',
-      );
-      expect(container.querySelector('.legacy')).toBeTruthy();
-
-      errSpy.mockRestore();
-    });
-
-    it('legacy dropdownStyle', () => {
-      resetWarned();
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(<Select dropdownStyle={{ background: 'red' }} open />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `dropdownStyle` is deprecated. Please use `styles.popup.root` instead.',
-      );
-      const dropdown = container.querySelector('.ant-select-dropdown');
-      expect(dropdown?.getAttribute('style')).toMatch(/background:\s*red/);
-      errSpy.mockRestore();
-    });
-
-    it('legacy dropdownRender', () => {
-      resetWarned();
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(
-        <Select
-          open
-          dropdownRender={(menu) => <div className="custom-dropdown">{menu} custom render</div>}
-          options={[{ label: '1', value: '1' }]}
-        />,
-      );
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `dropdownRender` is deprecated. Please use `popupRender` instead.',
-      );
-      const customDropdown = container.querySelector('.custom-dropdown');
-      expect(customDropdown).toBeTruthy();
-      expect(customDropdown?.textContent).toContain('custom render');
-      errSpy.mockRestore();
-    });
-
-    it('legacy onDropdownVisibleChange', () => {
-      resetWarned();
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      render(<Select onDropdownVisibleChange={() => {}} open />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `onDropdownVisibleChange` is deprecated. Please use `onOpenChange` instead.',
-      );
-      errSpy.mockRestore();
-    });
-
-    it('warning for legacy dropdownMatchSelectWidth', () => {
-      resetWarned();
-
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      render(<Select dropdownMatchSelectWidth open />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `dropdownMatchSelectWidth` is deprecated. Please use `popupMatchSelectWidth` instead.',
-      );
-
-      errSpy.mockRestore();
-    });
-
-    it('deprecate showArrow', () => {
-      resetWarned();
-
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(<Select showArrow />);
-      expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `showArrow` is deprecated which will be removed in next major version. It will be a default behavior, you can hide it by setting `suffixIcon` to null.',
-      );
-      expect(container.querySelector('.ant-select-show-arrow')).toBeTruthy();
-
-      errSpy.mockRestore();
-    });
-
-    it('deprecate bordered', () => {
-      resetWarned();
-
-      const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-      const { container } = render(<Select bordered={false} />);
-      expect(errSpy).toHaveBeenCalledWith(
-        expect.stringContaining('Warning: [antd: Select] `bordered` is deprecated'),
-      );
-      expect(container.querySelector('.ant-select-borderless')).toBeTruthy();
-
-      errSpy.mockRestore();
-    });
-
     it('Select maxCount warning', () => {
       resetWarned();
       const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
@@ -393,33 +288,12 @@ describe('Select', () => {
       defaultValue: 'jack',
     };
 
-    it('should support clearIcon prop', () => {
-      const { container } = render(<Select {...props} allowClear clearIcon="clear" />);
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
-    });
-
-    it('should support clearIcon prop in allowClear', () => {
+    it('should support clearIcon in allowClear', () => {
       const { container } = render(<Select {...props} allowClear={{ clearIcon: 'clear' }} />);
       expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
     });
 
-    it('should prefer clearIcon from allowClear over clearIcon prop', () => {
-      const { container } = render(
-        <Select {...props} allowClear={{ clearIcon: 'allow' }} clearIcon="clear" />,
-      );
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('allow');
-    });
-
-    it('should support clearIcon prop in config provider', () => {
-      const { container } = render(
-        <ConfigProvider select={{ allowClear: true, clearIcon: 'clear' }}>
-          <Select {...props} />
-        </ConfigProvider>,
-      );
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
-    });
-
-    it('should support clearIcon prop in allowClear in config provider', () => {
+    it('should support clearIcon in config provider allowClear', () => {
       const { container } = render(
         <ConfigProvider select={{ allowClear: { clearIcon: 'clear' } }}>
           <Select {...props} />
@@ -428,21 +302,10 @@ describe('Select', () => {
       expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
     });
 
-    it('should prefer clearIcon from allowClear over clearIcon prop in config provider', () => {
+    it('should prefer clearIcon from component allowClear over config provider', () => {
       const { container } = render(
-        <ConfigProvider select={{ allowClear: { clearIcon: 'allow' }, clearIcon: 'clear' }}>
-          <Select {...props} />
-        </ConfigProvider>,
-      );
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('allow');
-    });
-
-    it('should prefer clearIcon from allowClear in config provider over config provider', () => {
-      const { container } = render(
-        <ConfigProvider
-          select={{ allowClear: { clearIcon: 'contextAllow' }, clearIcon: 'contextClear' }}
-        >
-          <Select {...props} allowClear={{ clearIcon: 'allow' }} clearIcon="clear" />
+        <ConfigProvider select={{ allowClear: { clearIcon: 'contextAllow' } }}>
+          <Select {...props} allowClear={{ clearIcon: 'allow' }} />
         </ConfigProvider>,
       );
       expect(container.querySelector('.ant-select-clear')!.textContent).toBe('allow');

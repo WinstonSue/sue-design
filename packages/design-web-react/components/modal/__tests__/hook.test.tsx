@@ -160,7 +160,7 @@ describe('Modal.hook', () => {
       const openBrokenModal = React.useCallback(() => {
         modal.info({
           okType: 'default',
-          maskClosable: true,
+          mask: { closable: true },
           okCancel: true,
           onCancel: () => {
             cancelCount += 1;
@@ -336,7 +336,7 @@ describe('Modal.hook', () => {
         modal.confirm({
           closable: true,
           keyboard: true,
-          maskClosable: true,
+          mask: { closable: true },
           onCancel: (close) => mockFn(close),
         });
       }, [modal]);
@@ -435,7 +435,7 @@ describe('Modal.hook', () => {
         });
       }, []);
 
-      return <ConfigWarp autoInsertSpaceInButton={false}>{contextHolder}</ConfigWarp>;
+      return <ConfigWarp button={{ autoInsertSpace: false }}>{contextHolder}</ConfigWarp>;
     };
 
     render(<Demo />);

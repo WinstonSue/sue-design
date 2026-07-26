@@ -7,10 +7,6 @@ export type {
   BreadcrumbProps,
   BreadcrumbSlots,
 } from './Breadcrumb'
-export {
-  BreadcrumbItem,
-  BreadcrumbSeparator,
-} from './Breadcrumb'
 
 export default Breadcrumb
 

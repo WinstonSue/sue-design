@@ -52,12 +52,8 @@ export type NotificationSemanticType = {
 export type NotificationSemanticAllType = GenerateSemantic<NotificationSemanticType, ArgsProps>;
 
 export interface ArgsProps {
-  /** @deprecated Please use `title` instead */
-  message?: React.ReactNode;
   title?: React.ReactNode;
   description?: React.ReactNode;
-  /** @deprecated Please use `actions` instead */
-  btn?: React.ReactNode;
   actions?: React.ReactNode;
   key?: React.Key;
   onClose?: () => void;

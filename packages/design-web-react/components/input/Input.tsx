@@ -5,7 +5,6 @@ import { composeRef, triggerFocus } from '@rc-component/util';
 import type { InputFocusOptions } from '@rc-component/util';
 import { clsx } from 'clsx';
 
-import ContextIsolator from '../_util/ContextIsolator';
 import { useAllowClear } from '../_util/hooks';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
@@ -66,36 +65,6 @@ export interface InputProps
   disabled?: boolean;
   status?: InputStatus;
   /**
-   * @deprecated Use `Space.Compact` instead.
-   *
-   * @example
-   * ```tsx
-   * import { Space, Input } from 'antd';
-   *
-   * <Space.Compact>
-   *   {addon}
-   *   <Input defaultValue="name" />
-   * </Space.Compact>
-   * ```
-   */
-  addonBefore?: React.ReactNode;
-  /**
-   * @deprecated Use `Space.Compact` instead.
-   *
-   * @example
-   * ```tsx
-   * import { Space, Input } from 'antd';
-   *
-   * <Space.Compact>
-   *   <Input defaultValue="name" />
-   *   {addon}
-   * </Space.Compact>
-   * ```
-   */
-  addonAfter?: React.ReactNode;
-  /** @deprecated Use `variant="borderless"` instead. */
-  bordered?: boolean;
-  /**
    * @since 5.13.0
    * @default "outlined"
    */
@@ -108,7 +77,6 @@ export interface InputProps
 const Input = forwardRef<InputRef, InputProps>((props, ref) => {
   const {
     prefixCls: customizePrefixCls,
-    bordered = true,
     status: customStatus,
     size: customSize,
     disabled: customDisabled,
@@ -116,8 +84,6 @@ const Input = forwardRef<InputRef, InputProps>((props, ref) => {
     onFocus,
     suffix,
     allowClear,
-    addonAfter,
-    addonBefore,
     className,
     style,
     styles,
@@ -127,17 +93,6 @@ const Input = forwardRef<InputRef, InputProps>((props, ref) => {
     variant: customVariant,
     ...rest
   } = props;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const { deprecated } = devUseWarning('Input');
-    [
-      ['bordered', 'variant'],
-      ['addonAfter', 'Space.Compact'],
-      ['addonBefore', 'Space.Compact'],
-    ].forEach(([prop, newProp]) => {
-      deprecated(!(prop in props), prop, newProp);
-    });
-  }
 
   const {
     getPrefixCls,
@@ -234,9 +189,9 @@ const Input = forwardRef<InputRef, InputProps>((props, ref) => {
     </>
   );
 
-  const mergedAllowClear = useAllowClear({ allowClear, contextAllowClear, componentName: 'Input' });
+  const mergedAllowClear = useAllowClear({ allowClear, contextAllowClear });
 
-  const [variant, enableVariantCls] = useVariant('input', customVariant, bordered);
+  const [variant, enableVariantCls] = useVariant('input', customVariant);
 
   return (
     <RcInput
@@ -261,20 +216,6 @@ const Input = forwardRef<InputRef, InputProps>((props, ref) => {
         mergedClassNames.root,
       )}
       onChange={handleChange}
-      addonBefore={
-        addonBefore && (
-          <ContextIsolator form space>
-            {addonBefore}
-          </ContextIsolator>
-        )
-      }
-      addonAfter={
-        addonAfter && (
-          <ContextIsolator form space>
-            {addonAfter}
-          </ContextIsolator>
-        )
-      }
       classNames={{
         ...mergedClassNames,
         input: clsx(

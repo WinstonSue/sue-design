@@ -591,12 +591,9 @@ describe('TextArea allowClear', () => {
     expect(container).toMatchSnapshot();
   });
 
-  it('legacy bordered should work', () => {
-    const errSpy = jest.spyOn(console, 'error');
-    const { container } = render(<TextArea bordered={false} />);
+  it('variant borderless should work', () => {
+    const { container } = render(<TextArea variant="borderless" />);
     expect(container.querySelector('textarea')).toHaveClass('ant-input-borderless');
-    expect(errSpy).toHaveBeenCalledWith(expect.stringContaining('`bordered` is deprecated'));
-    errSpy.mockRestore();
   });
 
   it('resize: both', async () => {

@@ -12,10 +12,6 @@ export type CellSemanticType = {
 };
 
 export interface DescriptionsContextProps {
-  /** @deprecated Please use `styles.label` instead */
-  labelStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.content` instead */
-  contentStyle?: React.CSSProperties;
   classNames?: CellSemanticType['classNames'];
   styles?: CellSemanticType['styles'];
 }

@@ -55,7 +55,7 @@ describe('Table.typescript', () => {
   });
 
   it('table pagination position support none', () => {
-    const table = <Table pagination={{ position: ['none', 'none'] }} />;
+    const table = <Table pagination={{ placement: ['none', 'none'] }} />;
     expect(table).toBeTruthy();
   });
 });

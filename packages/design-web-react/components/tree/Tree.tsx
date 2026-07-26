@@ -9,7 +9,6 @@ import { clsx } from 'clsx';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import initCollapseMotion from '../_util/motion';
-import { devUseWarning } from '../_util/warning';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import DisabledContext from '../config-provider/DisabledContext';
@@ -142,14 +141,11 @@ export interface TreeProps<T extends BasicDataNode = DataNode>
     | 'switcherIcon'
     | 'classNames'
     | 'styles'
-    | 'rootStyle'
   > {
   showLine?: boolean | { showLeafIcon: boolean | TreeLeafIcon };
   className?: string;
   classNames?: TreeSemanticAllType['classNamesAndFn'];
   styles?: TreeSemanticAllType['stylesAndFn'];
-  /** @deprecated Please use `styles.root` instead */
-  rootStyle?: React.CSSProperties;
   /** Whether to support multiple selection */
   multiple?: boolean;
   /** Whether to automatically expand the parent node */
@@ -218,16 +214,10 @@ const Tree = React.forwardRef<RcTree, TreeProps>((props, ref) => {
     motion: customMotion,
     style,
     rootClassName,
-    rootStyle,
     classNames,
     styles,
     icon,
   } = props;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Tree');
-    warning.deprecated(!rootStyle, 'rootStyle', 'styles.root');
-  }
 
   const contextDisabled = React.useContext(DisabledContext);
   const mergedDisabled = disabled ?? contextDisabled;
@@ -251,13 +241,11 @@ const Tree = React.forwardRef<RcTree, TreeProps>((props, ref) => {
     motion,
   };
 
-  const rootStyleRoot = useSemanticRootStyle(rootStyle);
-
   const [mergedClassNames, mergedStyles] = useMergeSemantic<
     TreeSemanticAllType['classNames'],
     TreeSemanticAllType['styles'],
     TreeProps
-  >([contextClassNames, classNames], [contextStyles, rootStyleRoot, styles], {
+  >([contextClassNames, classNames], [contextStyles, styles], {
     props: mergedProps,
   });
 

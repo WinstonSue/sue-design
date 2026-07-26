@@ -30,9 +30,7 @@ describe('ConfigProvider.getTargetContainer', () => {
     const getTargetContainer = jest.fn(() => window);
     render(
       <ConfigProvider getTargetContainer={getTargetContainer}>
-        <Anchor>
-          <Anchor.Link href="#API" title="API" />
-        </Anchor>
+        <Anchor items={[{ key: 'api', href: '#API', title: 'API' }]} />
       </ConfigProvider>,
     );
 

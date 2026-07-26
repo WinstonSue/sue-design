@@ -71,7 +71,6 @@ function fillLocale(
     // Cell format
     cellYearFormat,
     cellQuarterFormat,
-    dayFormat,
     cellDateFormat,
 
     // cellMeridiemFormat,
@@ -94,7 +93,7 @@ function fillLocale(
 
     cellYearFormat: cellYearFormat || 'YYYY',
     cellQuarterFormat: cellQuarterFormat || '[Q]Q',
-    cellDateFormat: cellDateFormat || dayFormat || 'D',
+    cellDateFormat: cellDateFormat || 'D',
   }
 }
 

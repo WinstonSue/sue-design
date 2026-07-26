@@ -17,9 +17,8 @@ import { useComponentBaseConfig } from '../config-provider/context.ts'
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls.ts'
 import { useSize } from '../config-provider/hooks/useSize.ts'
 import useAnimateConfig from './hooks/useAnimateConfig'
-import useLegacyItems from './hooks/useLegacyItems'
+import useItems from './hooks/useItems'
 import useStyle from './style'
-import TabPane from './TabPane'
 
 export type TabsType = 'line' | 'card' | 'editable-card'
 
@@ -125,7 +124,6 @@ export interface TabsProps extends BaseTabsProps, Omit<
 export type TabItem = Tab & Record<string, any>
 
 export interface TabsSlots {
-  default: () => any
   addIcon: () => any
   moreIcon: () => any
   removeIcon: () => any
@@ -190,7 +188,7 @@ const InternalTabs = defineComponent<
       }
     })
 
-    const mergedItems = useLegacyItems(() => props.items, slots)
+    const mergedItems = useItems(() => props.items, slots)
     const mergedProps = computed(() => {
       return {
         ...props,
@@ -405,13 +403,8 @@ const InternalTabs = defineComponent<
 
 const Tabs = InternalTabs
 
-;(Tabs as any).TabPane = TabPane
-
 ;(Tabs as any).install = (app: App) => {
   app.component(Tabs.name, Tabs)
-  app.component(TabPane.name, TabPane)
 }
 
-export { TabPane }
-export type { TabPaneProps } from './TabPane'
 export default Tabs

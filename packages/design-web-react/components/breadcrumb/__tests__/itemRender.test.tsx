@@ -3,7 +3,7 @@ import React from 'react';
 import Breadcrumb from '..';
 import { render } from '../../../tests/utils';
 
-describe('Breadcrumb.ItemRender', () => {
+describe('Breadcrumb itemRender', () => {
   it('render as expect', () => {
     const { container } = render(
       <Breadcrumb

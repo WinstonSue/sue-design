@@ -120,17 +120,6 @@ export interface AbstractTooltipProps extends LegacyTooltipProps {
    * @since 5.25.0
    */
   destroyOnHidden?: boolean;
-
-  // ===================== Legacy ==============================
-  /** @deprecated Please use `destroyOnHidden` instead */
-  destroyTooltipOnHide?: boolean | { keepParent?: boolean };
-
-  /** @deprecated Please use `styles.root` instead */
-  overlayStyle?: React.CSSProperties;
-  /** @deprecated Please use `styles.container` instead */
-  overlayInnerStyle?: React.CSSProperties;
-  /** @deprecated Please use `classNames.root` instead */
-  overlayClassName?: string;
 }
 
 export interface TooltipProps extends AbstractTooltipProps {
@@ -158,7 +147,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
     children,
     afterOpenChange,
     arrow: tooltipArrow,
-    destroyTooltipOnHide,
     destroyOnHidden,
     title,
     overlay,
@@ -176,11 +164,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
     styles,
     classNames,
     onOpenChange,
-
-    // Legacy
-    overlayInnerStyle,
-    overlayStyle,
-    overlayClassName,
 
     ...restProps
   } = props;
@@ -211,7 +194,7 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
   const mergedShowArrow = mergedArrow.show;
   const mergedTrigger = trigger || contextTrigger || 'hover';
   const mergedGetPopupContainer = getPopupContainer || getContextPopupContainer;
-  const mergedDestroyOnHidden = destroyOnHidden ?? !!destroyTooltipOnHide;
+  const mergedDestroyOnHidden = !!destroyOnHidden;
   const inTableMeasureRow = React.useContext(TableMeasureRowContext);
 
   // ============================== Ref ===============================
@@ -228,24 +211,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
     nativeElement: tooltipRef.current?.nativeElement!,
     popupElement: tooltipRef.current?.popupElement!,
   }));
-
-  // ============================== Warn ==============================
-  if (process.env.NODE_ENV !== 'production') {
-    [
-      ['overlayStyle', 'styles.root'],
-      ['overlayInnerStyle', 'styles.container'],
-      ['overlayClassName', 'classNames.root'],
-      ['destroyTooltipOnHide', 'destroyOnHidden'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-
-    warning(
-      !destroyTooltipOnHide || typeof destroyTooltipOnHide === 'boolean',
-      'usage',
-      '`destroyTooltipOnHide` no need config `keepParent` anymore. Please use `boolean` value directly.',
-    );
-  }
 
   // ============================== Open ==============================
   const [open, setOpen] = useControlledState(props.defaultOpen ?? false, props.open);
@@ -333,7 +298,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
   const themeCls = clsx(rootCls, hashId, cssVarCls);
 
   const rootClassNames = clsx(
-    overlayClassName,
     { [`${prefixCls}-rtl`]: direction === 'rtl' },
     colorInfo.className,
     rootClassName,
@@ -347,7 +311,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
 
   const containerStyle: React.CSSProperties = {
     ...mergedStyles.container,
-    ...overlayInnerStyle,
     ...colorInfo.overlayStyle,
   };
 
@@ -372,7 +335,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
           ...arrowContentStyle,
           ...mergedStyles.root,
           ...contextStyle,
-          ...overlayStyle,
         },
         container: containerStyle,
         uniqueContainer: containerStyle,

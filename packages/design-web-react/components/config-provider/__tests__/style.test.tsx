@@ -1581,7 +1581,8 @@ describe('ConfigProvider support style and className props', () => {
   it('Should Timeline className works', () => {
     const items = [
       {
-        children: 'test item',
+        title: 'test item',
+        content: 'test item',
       },
     ];
 
@@ -1601,7 +1602,8 @@ describe('ConfigProvider support style and className props', () => {
   it('Should Timeline style works', () => {
     const items = [
       {
-        children: 'test item',
+        title: 'test item',
+        content: 'test item',
       },
     ];
 

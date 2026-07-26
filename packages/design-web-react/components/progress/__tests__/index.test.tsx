@@ -36,8 +36,8 @@ describe('Progress', () => {
     expect(wrapper.firstChild).toMatchSnapshot();
   });
 
-  it('render strokeWidth of progress', () => {
-    const { container } = render(<Progress type="circle" percent={30} strokeWidth={50} />);
+  it('render circle size', () => {
+    const { container } = render(<Progress type="circle" percent={30} size={50} />);
     expect(container).toMatchSnapshot();
   });
 
@@ -87,17 +87,9 @@ describe('Progress', () => {
     expect(wrapper.firstChild).toMatchSnapshot();
   });
 
-  it('render trailColor progress', () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const { container: wrapper } = render(<Progress status="normal" trailColor="#ffffff" />);
+  it('render railColor progress', () => {
+    const { container: wrapper } = render(<Progress status="normal" railColor="#ffffff" />);
     expect(wrapper.firstChild).toMatchSnapshot();
-
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] `trailColor` is deprecated. Please use `railColor` instead.',
-    );
-
-    errSpy.mockRestore();
   });
 
   it('render successColor progress', () => {
@@ -199,8 +191,8 @@ describe('Progress', () => {
     expect(eles[1]).toHaveStyle({ backgroundColor: 'rgb(22, 119, 255)' });
   });
 
-  it('steps should support trailColor', () => {
-    const { container } = render(<Progress steps={5} percent={20} trailColor="#1890ee" />);
+  it('steps should support railColor', () => {
+    const { container } = render(<Progress steps={5} percent={20} railColor="#1890ee" />);
     expect(container.querySelectorAll<HTMLDivElement>('.ant-progress-steps-item')[1]).toHaveStyle({
       backgroundColor: 'rgb(24, 144, 238)',
     });
@@ -220,28 +212,9 @@ describe('Progress', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  it('should warnning if use `width` prop', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Progress percent={60} width={100} />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] `width` is deprecated. Please use `size` instead.',
-    );
-  });
-
-  it('should warnning if use `strokeWidth` prop in type Line', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Progress percent={60} strokeWidth={10} />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] `strokeWidth` is deprecated. Please use `size` instead.',
-    );
-  });
-
-  it('should warnning if pass number[] into `size` in type Circle', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Progress size={[60, 20]} type="circle" />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] Type "circle" and "dashboard" do not accept array as `size`, please use number or preset size instead.',
-    );
+  it('line progress supports size for bar height', () => {
+    const { container } = render(<Progress percent={60} size={[-1, 10]} />);
+    expect(container.querySelector('.ant-progress-rail')).toHaveStyle({ height: '10px' });
   });
 
   it('should not warning if not pass the `size` prop in type Circle', () => {
@@ -249,21 +222,7 @@ describe('Progress', () => {
     errorSpy.mockClear();
     render(<Progress type="circle" />);
     expect(errorSpy).not.toHaveBeenCalled();
-  });
-
-  it('should warnning if pass number[] into `size` in type dashboard', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Progress size={[60, 20]} type="dashboard" />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] Type "circle" and "dashboard" do not accept array as `size`, please use number or preset size instead.',
-    );
-  });
-  it('should warnning if pass object into `size` in type dashboard', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<Progress size={{ width: 60, height: 20 }} type="dashboard" />);
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Progress] Type "circle" and "dashboard" do not accept object as `size`, please use number or preset size instead.',
-    );
+    errorSpy.mockRestore();
   });
 
   it('should update the percentage based on the value of percent', () => {

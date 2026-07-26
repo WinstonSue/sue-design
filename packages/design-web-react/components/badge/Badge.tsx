@@ -10,7 +10,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isNonNullable, isNumber, isPlainObject, isReactRenderable, isString } from '../_util/is';
 import { cloneElement } from '../_util/reactNode';
 import type { LiteralUnion } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import type { SizeType } from '../config-provider/SizeContext';
 import type { PresetColorKey } from '../theme/internal';
@@ -46,10 +45,7 @@ export interface BadgeProps extends Omit<React.HTMLAttributes<HTMLSpanElement>, 
   status?: PresetStatusColorType;
   color?: LiteralUnion<PresetColorKey>;
   text?: React.ReactNode;
-  /**
-   * Note: `default` is deprecated and will be removed in v7, please use `medium` instead.
-   */
-  size?: Exclude<SizeType, 'large'> | 'default';
+  size?: Exclude<SizeType, 'large'>;
   offset?: [number | string, number | string];
   title?: string | null | false;
   children?: React.ReactNode;
@@ -91,11 +87,6 @@ const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>((props, ref) => {
   const prefixCls = getPrefixCls('badge', customizePrefixCls);
 
   const [hashId, cssVarCls] = useStyle(prefixCls);
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Badge');
-    warning.deprecated(size !== 'default', 'size="default"', 'size="medium"');
-  }
 
   // =========== Merged Props for Semantic ===========
   const mergedProps: BadgeProps = {

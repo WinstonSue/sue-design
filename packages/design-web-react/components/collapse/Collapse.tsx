@@ -11,7 +11,6 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isFunction } from '../_util/is';
 import initCollapseMotion from '../_util/motion';
 import { cloneElement } from '../_util/reactNode';
-import { devUseWarning } from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -45,8 +44,6 @@ export interface CollapseProps extends Pick<RcCollapseProps, 'items'> {
   defaultActiveKey?: Array<string | number> | string | number;
   /** 手风琴效果 */
   accordion?: boolean;
-  /** @deprecated Please use `destroyOnHidden` instead */
-  destroyInactivePanel?: boolean;
   /**
    * @since 5.25.0
    */
@@ -59,14 +56,9 @@ export interface CollapseProps extends Pick<RcCollapseProps, 'items'> {
   prefixCls?: string;
   expandIcon?: (panelProps: PanelProps) => React.ReactNode;
   expandIconPlacement?: ExpandIconPlacement;
-  /** @deprecated Please use `expandIconPlacement` instead */
-  expandIconPosition?: ExpandIconPlacement;
   ghost?: boolean;
   size?: SizeType;
   collapsible?: CollapsibleType;
-  /**
-   * @deprecated use `items` instead
-   */
   children?: React.ReactNode;
   classNames?: CollapseSemanticAllType['classNamesAndFn'];
   styles?: CollapseSemanticAllType['stylesAndFn'];
@@ -104,21 +96,19 @@ const Collapse = React.forwardRef<HTMLDivElement, CollapseProps>((props, ref) =>
     bordered = true,
     ghost,
     size: customizeSize,
-    expandIconPlacement,
-    expandIconPosition,
+    expandIconPlacement = 'start',
     children,
-    destroyInactivePanel,
     destroyOnHidden,
     expandIcon,
     classNames,
     styles,
   } = props;
 
-  const mergedSize = useSize((ctx) => customizeSize ?? ctx ?? 'middle');
+  const mergedSize = useSize((ctx) => customizeSize ?? ctx ?? 'medium');
   const prefixCls = getPrefixCls('collapse', customizePrefixCls);
   const rootPrefixCls = getPrefixCls();
   const [hashId, cssVarCls] = useStyle(prefixCls);
-  const mergedPlacement = expandIconPlacement ?? expandIconPosition ?? 'start';
+  const mergedPlacement = expandIconPlacement;
 
   // =========== Merged Props for Semantic ===========
   const mergedProps: CollapseProps = {
@@ -140,16 +130,6 @@ const Collapse = React.forwardRef<HTMLDivElement, CollapseProps>((props, ref) =>
   });
 
   const mergedExpandIcon = expandIcon ?? contextExpandIcon;
-
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Collapse');
-    [
-      ['destroyInactivePanel', 'destroyOnHidden'],
-      ['expandIconPosition', 'expandIconPlacement'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
 
   const renderExpandIcon = React.useCallback(
     (panelProps: PanelProps = {}) => {
@@ -213,7 +193,7 @@ const Collapse = React.forwardRef<HTMLDivElement, CollapseProps>((props, ref) =>
       style={mergedStyles.root}
       classNames={mergedClassNames}
       styles={mergedStyles}
-      destroyOnHidden={destroyOnHidden ?? destroyInactivePanel}
+      destroyOnHidden={destroyOnHidden}
     >
       {items}
     </RcCollapse>

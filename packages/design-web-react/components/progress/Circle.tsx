@@ -36,29 +36,21 @@ const Circle: React.FC<CircleProps> = (props) => {
     classNames,
     styles,
     railColor,
-    trailColor,
     strokeLinecap = 'round',
-    gapPosition,
     gapPlacement,
     gapDegree,
-    width: originWidth = 120,
     type,
     children,
     success,
-    size = originWidth,
+    size = 120,
     steps,
   } = props;
 
   const { direction } = useComponentConfig('progress');
 
-  const mergedRailColor = railColor ?? trailColor;
-
   const [width, height] = getSize(size, 'circle');
 
-  let { strokeWidth } = props;
-  if (strokeWidth === undefined) {
-    strokeWidth = Math.max(getMinPercent(width), 6);
-  }
+  const strokeWidth = Math.max(getMinPercent(width), 6);
 
   const circleStyle: React.CSSProperties = { width, height, fontSize: width * 0.15 + 6 };
 
@@ -75,8 +67,7 @@ const Circle: React.FC<CircleProps> = (props) => {
 
   const percentArray = getPercentage(props);
   const gapPos: GapPosition | undefined = React.useMemo(() => {
-    const mergedPlacement =
-      (gapPlacement ?? gapPosition) || (type === 'dashboard' && 'bottom') || undefined;
+    const mergedPlacement = gapPlacement || (type === 'dashboard' && 'bottom') || undefined;
     const isRTL = direction === 'rtl';
     switch (mergedPlacement) {
       case 'start':
@@ -86,7 +77,7 @@ const Circle: React.FC<CircleProps> = (props) => {
       default:
         return mergedPlacement;
     }
-  }, [direction, gapPlacement, gapPosition, type]);
+  }, [direction, gapPlacement, type]);
 
   // using className to style stroke color
   const isGradient = isPlainObject<ProgressGradient>(props.strokeColor);
@@ -106,7 +97,7 @@ const Circle: React.FC<CircleProps> = (props) => {
       railWidth={strokeWidth}
       strokeColor={steps ? strokeColor[1] : strokeColor}
       strokeLinecap={strokeLinecap}
-      railColor={mergedRailColor}
+      railColor={railColor}
       prefixCls={prefixCls}
       gapDegree={realGapDegree}
       gapPosition={gapPos}

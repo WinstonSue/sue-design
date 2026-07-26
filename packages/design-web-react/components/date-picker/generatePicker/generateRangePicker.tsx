@@ -11,7 +11,6 @@ import ContextIsolator from '../../_util/ContextIsolator';
 import { useAllowClear, useZIndex } from '../../_util/hooks';
 import { getMergedStatus, getStatusClassNames } from '../../_util/statusUtils';
 import type { AnyObject } from '../../_util/type';
-import { devUseWarning } from '../../_util/warning';
 import { ConfigContext } from '../../config-provider';
 import { useComponentConfig } from '../../config-provider/context';
 import DisabledContext from '../../config-provider/DisabledContext';
@@ -47,19 +46,14 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
       placement,
       size: customizeSize,
       disabled: customDisabled,
-      bordered = true,
       placeholder,
       status: customStatus,
       variant: customVariant,
       picker,
-      dropdownClassName,
-      popupClassName,
-      popupStyle,
       rootClassName,
       suffixIcon,
       separator,
       allowClear,
-      clearIcon,
       ...restProps
     } = props;
 
@@ -71,27 +65,10 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
       allowClear: contextAllowClear,
     } = useComponentConfig(pickerType);
 
-    // ====================== Warning =======================
-    if (process.env.NODE_ENV !== 'production') {
-      const warning = devUseWarning('DatePicker.RangePicker');
-      const deprecatedProps = {
-        dropdownClassName: 'classNames.popup.root',
-        popupClassName: 'classNames.popup.root',
-        popupStyle: 'styles.popup.root',
-        bordered: 'variant',
-        onSelect: 'onCalendarChange',
-      };
-      Object.entries(deprecatedProps).forEach(([oldProp, newProp]) => {
-        warning.deprecated(!(oldProp in props), oldProp, newProp);
-      });
-    }
-
     const [mergedClassNames, mergedStyles] = useMergedPickerSemantic(
       pickerType,
       classNames,
       styles,
-      popupClassName || dropdownClassName,
-      popupStyle,
     );
 
     const innerRef = React.useRef<PickerRef>(null);
@@ -102,7 +79,7 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
 
     const mergedSeparator = separator ?? rangePicker?.separator;
 
-    const [variant, enableVariantCls] = useVariant('rangePicker', customVariant, bordered);
+    const [variant, enableVariantCls] = useVariant('rangePicker', customVariant);
 
     const rootCls = useCSSVarCls(prefixCls);
     const [hashId, cssVarCls] = useStyle(prefixCls, rootCls);
@@ -111,9 +88,7 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
 
     // ===================== Icon =====================
     const mergedAllowClear = useAllowClear({
-      componentName: 'RangePicker',
       allowClear,
-      clearIcon,
       contextAllowClear,
       contextClearIcon,
       defaultAllowClear: true,

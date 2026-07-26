@@ -6,13 +6,6 @@ import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/inte
 import { genStyleHooks } from '../../theme/internal';
 
 export interface ComponentToken {
-  /** @deprecated Use headerBg instead */
-  colorBgHeader: string;
-  /** @deprecated Use bodyBg instead */
-  colorBgBody: string;
-  /** @deprecated Use triggerBg instead */
-  colorBgTrigger: string;
-
   /**
    * @desc 主体部分背景色
    * @descEN Background Color of body
@@ -193,11 +186,6 @@ export const prepareComponentToken: GetDefaultToken<'Layout'> = (token) => {
   const paddingInline = controlHeightLG * 1.25;
 
   return {
-    // Deprecated
-    colorBgHeader: '#001529',
-    colorBgBody: colorBgLayout,
-    colorBgTrigger: '#002140',
-
     bodyBg: colorBgLayout,
     headerBg: '#001529',
     headerHeight: controlHeight * 2,
@@ -218,12 +206,4 @@ export const prepareComponentToken: GetDefaultToken<'Layout'> = (token) => {
 };
 
 // ============================== Export ==============================
-export const DEPRECATED_TOKENS: [keyof ComponentToken, keyof ComponentToken][] = [
-  ['colorBgBody', 'bodyBg'],
-  ['colorBgHeader', 'headerBg'],
-  ['colorBgTrigger', 'triggerBg'],
-];
-
-export default genStyleHooks('Layout', genLayoutStyle, prepareComponentToken, {
-  deprecatedTokens: DEPRECATED_TOKENS,
-});
+export default genStyleHooks('Layout', genLayoutStyle, prepareComponentToken);

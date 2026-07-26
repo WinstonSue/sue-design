@@ -68,8 +68,6 @@ export interface NotificationProps {
   onClick?: (e: MouseEvent) => void
   onMouseEnter?: (e: MouseEvent) => void
   onMouseLeave?: (e: MouseEvent) => void
-  /** @deprecated Please use `closable.onClose` instead. */
-  onClose?: () => void
 }
 
 interface NoticeStyle extends CSSProperties {
@@ -93,7 +91,6 @@ const Notification = defineComponent<NotificationProps>(
 
     const onInternalClose = () => {
       closableConfig.value.onClose?.()
-      props.onClose?.()
     }
 
     // ======================== Duration ========================

@@ -19,7 +19,7 @@ const locale: Locale = {
   yearSelect: 'Velg år',
   decadeSelect: 'Velg tiår',
 
-  dayFormat: 'DD',
+  cellDateFormat: 'DD',
 
   previousMonth: 'Forrige måned (PageUp)',
   nextMonth: 'Neste måned (PageDown)',

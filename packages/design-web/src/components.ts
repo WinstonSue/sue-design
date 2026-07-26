@@ -23,7 +23,7 @@ export type { BadgeProps, BadgeSlots } from './badge'
 export type { RibbonProps as BadgeRibbonProps } from './badge/Ribbon'
 export { default as BorderBeam } from './border-beam'
 export type { BorderBeamColor, BorderBeamGradient, BorderBeamProps } from './border-beam'
-export { default as Breadcrumb, BreadcrumbItem, BreadcrumbSeparator } from './breadcrumb'
+export { default as Breadcrumb } from './breadcrumb'
 export type { BreadcrumbEmits, BreadcrumbItemProps, BreadcrumbItemType, BreadcrumbProps, BreadcrumbSlots } from './breadcrumb'
 export { default as Button, ButtonGroup, ButtonLoading } from './button'
 export type {
@@ -112,7 +112,7 @@ export { default as Layout, LayoutContent, LayoutFooter, LayoutHeader, LayoutSid
 export type { LayoutProps } from './layout'
 export { default as Masonry } from './masonry'
 export type { MasonryEmits, MasonryProps, MasonryRef, MasonrySlots } from './masonry'
-export { default as Mentions, Option as MentionsOption } from './mentions'
+export { default as Mentions } from './mentions'
 export type {
   MentionPlacement,
   MentionsClassNamesType,
@@ -193,8 +193,8 @@ export type {
   SortOrder as TableSortOrder,
   TableStylesType,
 } from './table'
-export { TabPane, default as Tabs } from './tabs'
-export type { TabPaneProps, TabsEmits, TabsProps, TabsRef, TabsSlots } from './tabs'
+export { default as Tabs } from './tabs'
+export type { TabsEmits, TabsProps, TabsRef, TabsSlots } from './tabs'
 export { CheckableTag, CheckableTagGroup, default as Tag } from './tag'
 export type { CheckableTagProps, TagProps, TagSlots } from './tag'
 export { default as TimePicker, TimeRangePicker } from './time-picker'
@@ -206,8 +206,8 @@ export type {
   TimeRangePickerEmits,
   TimeRangePickerProps,
 } from './time-picker'
-export { default as Timeline, TimelineItem } from './timeline'
-export type { TimelineItemProps, TimelineItemSlots, TimelineItemType, TimelineProps } from './timeline'
+export { default as Timeline } from './timeline'
+export type { TimelineItemType, TimelineProps } from './timeline'
 export { default as Tooltip, UniqueProvider } from './tooltip'
 export type { TooltipAlignConfig, TooltipEmits, TooltipPlacement, TooltipProps, TooltipRef, TooltipSlots } from './tooltip'
 export { default as Tour } from './tour'

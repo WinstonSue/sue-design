@@ -1,9 +1,6 @@
 import * as React from 'react';
 
-/**
- * Note: `middle` is deprecated and will be removed in v7, please use `medium` instead.
- */
-export type SizeType = 'small' | 'medium' | 'middle' | 'large' | undefined;
+export type SizeType = 'small' | 'medium' | 'large' | undefined;
 
 const SizeContext = React.createContext<SizeType>(undefined);
 

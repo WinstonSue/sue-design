@@ -11,7 +11,7 @@ describe('Steps.Semantic', () => {
       items={Array.from({ length: 3 }, (_, index) => ({
         title: `Step ${index + 1}`,
         subTitle: `SubTitle ${index + 1}`,
-        description: `Description ${index + 1}`,
+        content: `Description ${index + 1}`,
       }))}
       {...props}
     />

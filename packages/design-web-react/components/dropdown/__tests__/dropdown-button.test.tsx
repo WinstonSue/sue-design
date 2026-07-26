@@ -1,13 +1,10 @@
 import React from 'react';
-import { warning } from '@rc-component/util';
 
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
 import { render, waitFakeTimer } from '../../../tests/utils';
 import type { DropdownProps } from '../dropdown';
 import DropdownButton from '../dropdown-button';
-
-const { resetWarned } = warning;
 
 let dropdownProps: DropdownProps;
 
@@ -16,9 +13,7 @@ jest.mock('../dropdown', () => {
   const ActualDropdownComponent = ActualDropdown.default;
   const h: typeof React = jest.requireActual('react');
 
-  const MockedDropdown: React.FC<DropdownProps> & {
-    Button: typeof ActualDropdownComponent.Button;
-  } = (props) => {
+  const MockedDropdown: React.FC<DropdownProps> = (props) => {
     const clone: Record<string, any> = {};
     Object.keys(props).forEach((key) => {
       clone[key] = props[key as keyof typeof props];
@@ -28,7 +23,6 @@ jest.mock('../dropdown', () => {
     const { children, ...restProps } = props;
     return h.createElement(ActualDropdownComponent, { ...restProps }, children);
   };
-  MockedDropdown.Button = ActualDropdownComponent.Button;
 
   return {
     ...ActualDropdown,
@@ -108,12 +102,12 @@ describe('DropdownButton', () => {
     expect(dropdownProps.mouseLeaveDelay).toBe(2);
   });
 
-  it('should support overlayClassName and overlayStyle', () => {
+  it('should support classNames.root and styles.root', () => {
     const items = [{ label: 'foo', key: '1' }];
     const { container } = render(
       <DropdownButton
-        overlayClassName="test-className"
-        overlayStyle={{ padding: 20 }}
+        classNames={{ root: 'test-className' }}
+        styles={{ root: { padding: 20 } }}
         menu={{ items }}
         open
       />,
@@ -134,19 +128,10 @@ describe('DropdownButton', () => {
     expect(container.querySelector('.ant-dropdown-button .ant-btn-loading')).toHaveClass('ant-btn');
   });
 
-  it('deprecated warning', async () => {
-    const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-    render(<DropdownButton menu={{ items: [] }}>Submit</DropdownButton>);
-    expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Dropdown.Button] `Dropdown.Button` is deprecated. Please use `Space.Compact + Dropdown + Button` instead.',
-    );
-    errSpy.mockRestore();
-  });
-
-  it('should support dropdownRender', () => {
-    const dropdownRender = jest.fn((menu) => <div>Custom Menu {menu}</div>);
-    render(<DropdownButton open dropdownRender={dropdownRender} />);
-    expect(dropdownRender).toHaveBeenCalled();
+  it('should support popupRender', () => {
+    const popupRender = jest.fn((menu) => <div>Custom Menu {menu}</div>);
+    render(<DropdownButton open popupRender={popupRender} />);
+    expect(popupRender).toHaveBeenCalled();
   });
 
   it('should support focus menu when set autoFocus', async () => {
@@ -162,17 +147,12 @@ describe('DropdownButton', () => {
     expect(container.querySelector('.ant-dropdown-menu-item-active')).toBeTruthy();
   });
 
-  it('legacy destroyPopupOnHide with Dropdown.Button', () => {
-    resetWarned();
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  it('should support destroyOnHidden', () => {
     render(
-      <DropdownButton destroyPopupOnHide menu={{ items: [] }}>
+      <DropdownButton destroyOnHidden menu={{ items: [] }}>
         test
       </DropdownButton>,
     );
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Dropdown] `destroyPopupOnHide` is deprecated. Please use `destroyOnHidden` instead.',
-    );
-    errorSpy.mockRestore();
+    expect(dropdownProps.destroyOnHidden).toBe(true);
   });
 });

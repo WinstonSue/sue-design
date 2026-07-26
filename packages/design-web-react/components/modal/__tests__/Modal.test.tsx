@@ -285,7 +285,7 @@ describe('Modal', () => {
     expect(onCancel).not.toHaveBeenCalled();
   });
 
-  it('should support maskClosable prop over mask.closable global config', async () => {
+  it('should support mask.closable prop over mask.closable global config', async () => {
     jest.useFakeTimers();
 
     const Demo: React.FC<ModalProps> = ({ onCancel = () => {}, onOk = () => {}, ...restProps }) => {
@@ -306,7 +306,7 @@ describe('Modal', () => {
 
     render(
       <ConfigProvider modal={{ mask: { closable: false } }}>
-        <Demo onCancel={onCancel} onOk={onOk} maskClosable />
+        <Demo onCancel={onCancel} onOk={onOk} mask={{ closable: true }} />
       </ConfigProvider>,
     );
     await act(async () => {
@@ -533,47 +533,6 @@ describe('Modal', () => {
         }),
       }),
     );
-  });
-
-  it('should warning when using deprecated autoFocusButton', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const Test = () => {
-      const [modal, holder] = Modal.useModal();
-
-      React.useEffect(() => {
-        modal.confirm({
-          autoFocusButton: 'ok',
-          content: 'Here is content of Modal',
-        });
-      }, []);
-
-      return holder;
-    };
-
-    render(<Test />);
-
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Modal] `autoFocusButton` is deprecated. Please use `focusable.autoFocusButton` instead.',
-    );
-
-    errorSpy.mockRestore();
-  });
-
-  it('should warning when using deprecated focusTriggerAfterClose', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    render(
-      <Modal open focusTriggerAfterClose={false} getContainer={false}>
-        Here is content of Modal
-      </Modal>,
-    );
-
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Modal] `focusTriggerAfterClose` is deprecated. Please use `focusable.focusTriggerAfterClose` instead.',
-    );
-
-    errorSpy.mockRestore();
   });
 
   it('should not lock body scroll when scrollLock is false', () => {

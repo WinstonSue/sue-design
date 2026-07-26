@@ -59,10 +59,6 @@ export interface TriggerProps {
   defaultPopupVisible?: boolean
   onOpenChange?: (visible: boolean) => void
   afterOpenChange?: (visible: boolean) => void
-  /** @deprecated Use `onOpenChange` instead */
-  onPopupVisibleChange?: (visible: boolean) => void
-  /** @deprecated Use `afterOpenChange` instead */
-  afterPopupVisibleChange?: (visible: boolean) => void
 
   // =================== Portal ====================
   getPopupContainer?: ((node: HTMLElement) => HTMLElement) | false
@@ -322,7 +318,6 @@ export function generateTrigger(PortalComponent: any = Portal) {
         if (mergedOpen.value !== nextOpen) {
           internalOpen.value = nextOpen
           props?.onOpenChange?.(nextOpen)
-          props?.onPopupVisibleChange?.(nextOpen)
         }
       }
 
@@ -477,7 +472,6 @@ export function generateTrigger(PortalComponent: any = Portal) {
         inMotion.value = false
         onAlign()
         props?.afterOpenChange?.(visible)
-        props?.afterPopupVisibleChange?.(visible)
       }
 
       // We will trigger align when motion is in prepare

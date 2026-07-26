@@ -467,8 +467,8 @@ describe('Descriptions', () => {
   });
 
   // https://github.com/ant-design/ant-design/issues/50364
-  describe('bordered: labelStyle / contentStyle land on the cell with the matching class', () => {
-    it('horizontal bordered: applies labelStyle / contentStyle to <th>/<td>, not the inner <span>', () => {
+  describe('bordered: styles.label / styles.content land on the cell with the matching class', () => {
+    it('horizontal bordered: applies styles to <th>/<td>, not the inner <span>', () => {
       const { container } = render(
         <Descriptions
           bordered
@@ -477,8 +477,10 @@ describe('Descriptions', () => {
               key: '1',
               label: 'Product',
               children: 'Cloud Database',
-              labelStyle: { background: 'red' },
-              contentStyle: { background: 'green' },
+              styles: {
+                label: { background: 'red' },
+                content: { background: 'green' },
+              },
             },
           ]}
         />,
@@ -498,7 +500,7 @@ describe('Descriptions', () => {
       expect(contentSpan.getAttribute('style')).toBeNull();
     });
 
-    it('vertical bordered: applies labelStyle / contentStyle to <th>/<td>, not the inner <span>', () => {
+    it('vertical bordered: applies styles to <th>/<td>, not the inner <span>', () => {
       const { container } = render(
         <Descriptions
           bordered
@@ -508,8 +510,10 @@ describe('Descriptions', () => {
               key: '1',
               label: 'Product',
               children: 'Cloud Database',
-              labelStyle: { background: 'red' },
-              contentStyle: { background: 'green' },
+              styles: {
+                label: { background: 'red' },
+                content: { background: 'green' },
+              },
             },
           ]}
         />,
@@ -552,7 +556,7 @@ describe('Descriptions', () => {
       expect(contentCell.style.background).toBe('green');
     });
 
-    it('horizontal bordered: item-level labelStyle wins over root-level ConfigProvider styles', () => {
+    it('horizontal bordered: item-level styles win over root-level ConfigProvider styles', () => {
       // Regression guard: the bordered branch must not re-apply the
       // root-context label / content style in a way that overrides the
       // item-level override that Row.tsx already merged into the cell
@@ -573,8 +577,10 @@ describe('Descriptions', () => {
                 key: '1',
                 label: 'Product',
                 children: 'Cloud Database',
-                labelStyle: { color: 'blue' },
-                contentStyle: { color: 'blue' },
+                styles: {
+                  label: { color: 'blue' },
+                  content: { color: 'blue' },
+                },
               },
             ]}
           />
@@ -587,11 +593,7 @@ describe('Descriptions', () => {
       expect(contentCell.style.color).toBe('blue');
     });
 
-    it('vertical bordered: item `style` + `labelStyle` both land on the same cell with labelStyle winning', () => {
-      // In the vertical-bordered layout the label and content are rendered
-      // into separate <th>/<td> cells, so the per-item `style` and the
-      // per-type `labelStyle` / `contentStyle` end up on the same element.
-      // labelStyle / contentStyle (more specific) must win over style.
+    it('vertical bordered: item `style` + item styles both land on the same cell', () => {
       const { container } = render(
         <Descriptions
           bordered
@@ -602,8 +604,10 @@ describe('Descriptions', () => {
               label: 'Product',
               children: 'Cloud Database',
               style: { color: 'red', background: 'yellow' },
-              labelStyle: { color: 'blue' },
-              contentStyle: { color: 'green' },
+              styles: {
+                label: { color: 'blue' },
+                content: { color: 'green' },
+              },
             },
           ]}
         />,
@@ -611,10 +615,8 @@ describe('Descriptions', () => {
 
       const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
       const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
-      // `style` background flows through on both cells.
       expect(labelCell.style.background).toBe('yellow');
       expect(contentCell.style.background).toBe('yellow');
-      // labelStyle / contentStyle override `style.color` on the matching cell.
       expect(labelCell.style.color).toBe('blue');
       expect(contentCell.style.color).toBe('green');
     });

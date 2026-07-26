@@ -3,7 +3,6 @@ import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
 import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
 import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
 import InfoCircleFilled from '@ant-design/icons/InfoCircleFilled';
-import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
 import fallbackProp from '../_util/fallbackProp';
@@ -41,7 +40,6 @@ export interface ConfirmDialogProps extends ModalFuncProps {
    * Provider `onClose` for internal usage
    */
   onConfirm?: (confirmed: boolean) => void;
-  autoFocusButton?: null | 'ok' | 'cancel';
   rootPrefixCls?: string;
   iconPrefixCls?: string;
 
@@ -77,7 +75,6 @@ export const ConfirmContent: React.FC<
     footer,
     // Legacy for static function usage
     locale: staticLocale,
-    autoFocusButton,
     focusable,
     contentClassName,
     contentStyle,
@@ -120,9 +117,9 @@ export const ConfirmContent: React.FC<
   const mergedOkCancel = okCancel ?? type === 'confirm';
 
   const mergedAutoFocusButton = React.useMemo(() => {
-    const base = focusable?.autoFocusButton || autoFocusButton;
+    const base = focusable?.autoFocusButton;
     return base || base === null ? base : 'ok';
-  }, [autoFocusButton, focusable?.autoFocusButton]);
+  }, [focusable?.autoFocusButton]);
 
   const [locale] = useLocale('Modal');
 
@@ -197,18 +194,15 @@ const ConfirmDialog: React.FC<ConfirmDialogProps> = (props) => {
   const {
     close,
     zIndex,
-    maskStyle,
     direction,
     prefixCls,
     wrapClassName,
     rootPrefixCls,
-    bodyStyle,
     closable = false,
     onConfirm,
     styles,
     title,
     mask,
-    maskClosable,
     okButtonProps,
     cancelButtonProps,
   } = props;
@@ -216,25 +210,12 @@ const ConfirmDialog: React.FC<ConfirmDialogProps> = (props) => {
   const { cancelButtonProps: contextCancelButtonProps, okButtonProps: contextOkButtonProps } =
     useComponentConfig('modal');
 
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Modal');
-
-    [
-      ['bodyStyle', 'styles.body'],
-      ['maskStyle', 'styles.mask'],
-    ].forEach(([deprecatedName, newName]) => {
-      warning.deprecated(!(deprecatedName in props), deprecatedName, newName);
-    });
-  }
-
   const confirmPrefixCls = `${prefixCls}-confirm`;
 
   const width = props.width || 416;
   const style = props.style || {};
-  const semanticStyles = isFunction(styles)
-    ? (info: any) => ({ body: bodyStyle, mask: maskStyle, ...styles(info) })
-    : { body: bodyStyle, mask: maskStyle, ...styles };
-  const modalProps = omit(props, ['bodyStyle', 'maskStyle'] as const);
+  const semanticStyles = styles;
+  const modalProps = props;
 
   const classString = clsx(
     confirmPrefixCls,
@@ -246,12 +227,12 @@ const ConfirmDialog: React.FC<ConfirmDialogProps> = (props) => {
   // ========================== Mask ==========================
   // 默认为 false，保持旧版默认行为
   const mergedMask = React.useMemo(() => {
-    const nextMaskConfig = normalizeMaskConfig(mask, maskClosable);
+    const nextMaskConfig = normalizeMaskConfig(mask);
 
     nextMaskConfig.closable ??= false;
 
     return nextMaskConfig;
-  }, [mask, maskClosable]);
+  }, [mask]);
 
   // ========================= zIndex =========================
   const [, token] = useToken();

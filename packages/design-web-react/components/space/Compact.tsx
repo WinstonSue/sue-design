@@ -4,7 +4,6 @@ import { clsx } from 'clsx';
 
 import { useOrientation } from '../_util/hooks';
 import type { Orientation } from '../_util/hooks';
-import { devUseWarning } from '../_util/warning';
 import type { DirectionType } from '../config-provider';
 import { ConfigContext } from '../config-provider';
 import useSize from '../config-provider/hooks/useSize';
@@ -56,8 +55,6 @@ export const NoCompactStyle: React.FC<Readonly<React.PropsWithChildren>> = (prop
 export interface SpaceCompactProps extends React.HTMLAttributes<HTMLDivElement> {
   prefixCls?: string;
   size?: SizeType;
-  /** @deprecated please use `orientation` instead */
-  direction?: Orientation;
   orientation?: Orientation;
   vertical?: boolean;
   block?: boolean;
@@ -80,7 +77,6 @@ const Compact: React.FC<SpaceCompactProps> = (props) => {
 
   const {
     size,
-    direction,
     orientation,
     block,
     prefixCls: customizePrefixCls,
@@ -91,13 +87,7 @@ const Compact: React.FC<SpaceCompactProps> = (props) => {
     ...restProps
   } = props;
 
-  // ======================== Warning ==========================
-  if (process.env.NODE_ENV !== 'production') {
-    const warning = devUseWarning('Space.Compact');
-    warning.deprecated(!direction, 'direction', 'orientation');
-  }
-
-  const [mergedOrientation, mergedVertical] = useOrientation(orientation, vertical, direction);
+  const [mergedOrientation, mergedVertical] = useOrientation(orientation, vertical);
   const mergedSize = useSize((ctx) => size ?? ctx);
 
   const prefixCls = getPrefixCls('space-compact', customizePrefixCls);
