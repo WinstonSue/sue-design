@@ -11,7 +11,7 @@ const antd = (_antd as any).components_exports ?? _antd
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distOutput = path.resolve(__dirname, '../../dist/antd.css')
-const docsOutput = path.resolve(__dirname, '../../../../apps/docs/src/assets/antd.css')
+const docsOutput = path.resolve(__dirname, '../../../../apps/docs-vue/src/assets/antd.css')
 
 const blackList = ['ConfigProvider', 'Grid']
 

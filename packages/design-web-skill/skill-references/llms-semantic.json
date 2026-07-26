@@ -358,7 +358,7 @@
         "actions": "Actions element with layout and spacing styles for action buttons",
         "close": "Close button element with basic button styling"
       },
-      "sourceDemo": "apps/docs/src/pages/components/alert/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/alert/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -371,7 +371,7 @@
         "itemTitle": "Title text element with font styles, color changes, text decoration, transition effects and other styles",
         "indicator": "Indicator element with width, height, background color, position changes, transition animations and other styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/anchor/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/anchor/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -391,7 +391,7 @@
           "listItem": "Popup item element with option item padding, hover effects, selected states, disabled states and other option interactive styles"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/auto-complete/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/auto-complete/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -402,7 +402,7 @@
         "root": "Root element with relative positioning, inline-block display, and fit-content width for basic layout",
         "indicator": "Indicator element with positioning, z-index, dimensions, colors, fonts, text alignment, background, border-radius, box-shadow, and transition animations for complete badge styling"
       },
-      "sourceDemo": "apps/docs/src/pages/components/badge/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/badge/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -414,7 +414,7 @@
         "indicator": "Indicator element, set absolute positioning, padding, background color, border radius and ribbon styles",
         "content": "Content element, set text color and ribbon content display styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/badge/demo/_semantic_ribbon.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/badge/demo/_semantic_ribbon.vue",
       "variant": "ribbon"
     },
     {
@@ -426,7 +426,7 @@
         "item": "Item element with text color, link color transitions, hover effects, padding, border-radius, height, and margin styles",
         "separator": "Separator element with margin and color styles for the divider"
       },
-      "sourceDemo": "apps/docs/src/pages/components/breadcrumb/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/breadcrumb/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -438,7 +438,7 @@
         "icon": "Icon element with font-size, color inheritance, and SVG style reset for proper icon display",
         "content": "Content element that wraps button text with typography styles including nowrap, text-align center, and Chinese character spacing optimization"
       },
-      "sourceDemo": "apps/docs/src/pages/components/button/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/button/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -453,7 +453,7 @@
         "item": "Item element with background, border, hover state, selected state and other interactive styles for calendar cells",
         "itemContent": "Item content element with layout and styles for the calendar cell content area"
       },
-      "sourceDemo": "apps/docs/src/pages/components/calendar/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/calendar/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -469,7 +469,7 @@
         "body": "Card content area with padding, font-size and other content display styles",
         "actions": "Card bottom action group with flex layout, list-style reset, background, top border and bottom border-radius for action buttons container"
       },
-      "sourceDemo": "apps/docs/src/pages/components/card/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/card/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -493,7 +493,7 @@
         "itemContent": "Multiple selection item content area with text ellipsis styles",
         "itemRemove": "Multiple selection item remove button with font-related styles式"
       },
-      "sourceDemo": "apps/docs/src/pages/components/cascader/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/cascader/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -505,7 +505,7 @@
         "icon": "Checkbox icon element with size, direction, background, border, border-radius, transitions, and checked state checkmark styles",
         "label": "Label text element with padding and spacing styles relative to the checkbox"
       },
-      "sourceDemo": "apps/docs/src/pages/components/checkbox/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/checkbox/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -519,7 +519,7 @@
         "title": "Title element with flex auto layout and margin styles for title text layout and typography",
         "body": "Body element with padding, color, background color and other styles for panel content area display"
       },
-      "sourceDemo": "apps/docs/src/pages/components/collapse/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/collapse/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -535,7 +535,7 @@
           "root": "Popup panel root container with background color, shadow effects, color selection panel, slider controls and preset colors"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/color-picker/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/color-picker/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -557,7 +557,7 @@
           "footer": "Popup footer element with layout styles for bottom operation area including confirm/cancel buttons and shortcuts"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/date-picker/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/date-picker/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -572,7 +572,7 @@
         "label": "Label element with color, font weight, font size, line height, text align, colon styles and other label text styles",
         "content": "Content element with table cell layout, color, font size, line height, word break and other content display styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/descriptions/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/descriptions/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -584,7 +584,7 @@
         "rail": "Background rail element with border-top style and other divider connection line styles",
         "content": "Content element with inline-block display, padding and other divider text content styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/divider/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/divider/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -602,7 +602,7 @@
         "dragger": "Dragger element used to resize the drawer, with absolute positioning, transparent background, pointer events control, hover state styles, and dragging state styles",
         "close": "Close button element with basic button styling"
       },
-      "sourceDemo": "apps/docs/src/pages/components/drawer/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/drawer/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -616,7 +616,7 @@
         "itemContent": "Main content area of dropdown option, sets content layout and link styles",
         "itemIcon": "Icon area of dropdown option, sets icon size and spacing styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/dropdown/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/dropdown/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -629,7 +629,7 @@
         "action": "Individual action button element including copy, edit, expand, collapse button styles like padding, border radius, colors, etc.",
         "textarea": "TextArea element in editable mode, used to customize className and inline styles for the edit input"
       },
-      "sourceDemo": "apps/docs/src/pages/components/editable-text/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/editable-text/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -642,7 +642,7 @@
         "description": "Description element, sets text color styles",
         "footer": "Footer element, sets top margin and action button styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/empty/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/empty/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -654,7 +654,7 @@
         "icon": "Icon element with button icon size, color, line height, alignment and other icon display styles",
         "content": "Content element with button text content font size, color, alignment, line wrap and other text display styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/float-button/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/float-button/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -671,7 +671,7 @@
         "triggerIcon": "Trigger icon element with trigger button icon styles, rotation animation, toggle state and other icon interaction styles",
         "triggerContent": "Trigger content element with trigger button content area text, identifier, state indicator and other content styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/float-button/demo/_semantic_group.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/float-button/demo/_semantic_group.vue",
       "variant": "group"
     },
     {
@@ -686,7 +686,7 @@
         "helpItem": "Single help message item with typography styles for prompt, error, and warning text",
         "extra": "Extra prompt container element with spacing, color, and typography styles for supplementary text"
       },
-      "sourceDemo": "apps/docs/src/pages/components/form/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/form/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -706,7 +706,7 @@
           "close": "Preview close button element, sets basic button styles"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/image/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/image/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -721,7 +721,7 @@
         "actions": "Actions element, sets absolute positioning, width, flex layout and number adjustment button styles",
         "action": "Single action button element, sets button styling, hover effects and click interactions"
       },
-      "sourceDemo": "apps/docs/src/pages/components/input-number/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input-number/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -733,7 +733,7 @@
         "input": "Input element with core interactive styles and text input related styling",
         "separator": "Separator element, set separator display styles between OTP input boxes"
       },
-      "sourceDemo": "apps/docs/src/pages/components/input/demo/_semantic-otp.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input/demo/_semantic-otp.vue",
       "variant": "otp"
     },
     {
@@ -747,7 +747,7 @@
         "suffix": "Suffix wrapper element with layout and styling for suffix content",
         "count": "Character count element with font and color styles for count display"
       },
-      "sourceDemo": "apps/docs/src/pages/components/input/demo/_semantic-password.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input/demo/_semantic-password.vue",
       "variant": "password"
     },
     {
@@ -766,7 +766,7 @@
           "content": "Search button content element with text styles, hover effects and click interactions"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/input/demo/_semantic-search.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input/demo/_semantic-search.vue",
       "variant": "search"
     },
     {
@@ -778,7 +778,7 @@
         "textarea": "Textarea element with font, line height, padding, color, background, border, text input and multi-line text display styles",
         "count": "Count element with character count display position, font, color and numeric statistics styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/input/demo/_semantic-textarea.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input/demo/_semantic-textarea.vue",
       "variant": "textarea"
     },
     {
@@ -793,7 +793,7 @@
         "count": "Character count element with font and color styles for count display",
         "clear": "Clear button element with color, size, hover state and transition animation styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/input/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/input/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -804,7 +804,7 @@
         "root": "Root element, sets relative positioning, flex layout and masonry container styles",
         "item": "Item element, sets absolute positioning, width calculation, transition animation and masonry item styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/masonry/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/masonry/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -817,7 +817,7 @@
         "suffix": "Suffix element with layout and styling for suffix content like clear button, etc.",
         "popup": "Popup element, set absolute positioning, z-index, background color, border radius, shadow and dropdown options styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/mentions/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/mentions/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -840,7 +840,7 @@
         "list": "Menu list element (no effect in horizontal mode) with menu list layout and container styles",
         "popup": "Popup menu element (no effect in inline mode) with popup layer positioning, z-index, background and other styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/menu/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/menu/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -855,7 +855,7 @@
         "list": "Message list root element, set positioning, z-index, width, scroll area and placement styles",
         "listContent": "Message list content element, set notice layout, gap and height transition styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/message/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/message/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -873,7 +873,7 @@
         "footer": "Footer element with footer background color, padding, top border, border-radius and other footer area styles",
         "close": "Close button element with base button styles, positioning and interaction effects"
       },
-      "sourceDemo": "apps/docs/src/pages/components/modal/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/modal/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -893,7 +893,7 @@
         "list": "Notification list root element, set positioning, z-index, width, scroll area and placement styles",
         "listContent": "Notification list content element, set notice layout, gap and height transition styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/notification/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/notification/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -904,7 +904,7 @@
         "root": "Root element, set flex layout, alignment, flex wrap and list styles",
         "item": "Item element, set size, padding, border, background color, hover state and active state styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/pagination/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/pagination/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -919,7 +919,7 @@
         "icon": "Icon element, set icon size, color and margin styles",
         "arrow": "Arrow element with width, height, position, color and border styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/popconfirm/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/popconfirm/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -933,7 +933,7 @@
         "content": "Content element, set content text styles and layout",
         "arrow": "Arrow element with width, height, position, color and border styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/popover/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/popover/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -947,7 +947,7 @@
         "track": "Track element, set progress fill color and transition animation styles",
         "indicator": "Indicator element, set percentage text or icon position and font styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/progress/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/progress/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -958,7 +958,7 @@
         "root": "Root element, set flex layout, padding, background color, border, border radius and relative positioning styles",
         "cover": "Cover element, set absolute positioning, z-index, background color and loading state overlay styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/qr-code/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/qr-code/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -970,7 +970,7 @@
         "icon": "Icon element with border radius, transition animations, border styles, hover states, focus states and other interactive styles",
         "label": "Label element with padding, text color, disabled states, alignment and other text styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/radio/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/radio/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -983,7 +983,7 @@
         "label": "Label content element with min height, line height, padding, text ellipsis and content layout styles",
         "icon": "Icon element with icon size, color and text spacing styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/segmented/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/segmented/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1007,7 +1007,7 @@
         "itemContent": "Multiple selection item content area with text ellipsis styles",
         "itemRemove": "Multiple selection item remove button with font-related styless"
       },
-      "sourceDemo": "apps/docs/src/pages/components/select/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/select/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1022,7 +1022,7 @@
         "title": "Title element with width, height, background color, border radius and other title placeholder styles",
         "paragraph": "Paragraph element with padding, list item styles, background color, border radius and other paragraph placeholder styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/skeleton/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/skeleton/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1033,7 +1033,7 @@
         "root": "Root element",
         "content": "Content element"
       },
-      "sourceDemo": "apps/docs/src/pages/components/skeleton/demo/_semantic_element.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/skeleton/demo/_semantic_element.vue",
       "variant": "element"
     },
     {
@@ -1047,7 +1047,7 @@
         "rail": "Background rail element with absolute positioning, background color, border radius and transition animation styles",
         "handle": "Slider handle control element with absolute positioning, size, outline, user selection, background color, border shadow, border radius, cursor style and transition animation"
       },
-      "sourceDemo": "apps/docs/src/pages/components/slider/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/slider/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1059,7 +1059,7 @@
         "item": "Wrapped item element with spacing item layout and styles, providing wrapper for each child element for inline alignment",
         "separator": "Separator element with divider styling"
       },
-      "sourceDemo": "apps/docs/src/pages/components/space/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/space/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1070,7 +1070,7 @@
         "root": "Root element with absolute positioning, display control, color, font size, text alignment, vertical alignment, opacity and transition animation (effective when fullscreen is false)",
         "indicator": "Indicator element with width, height, font size, inline-block display, transition animation, transform origin, line height and color"
       },
-      "sourceDemo": "apps/docs/src/pages/components/spin/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/spin/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1082,7 +1082,7 @@
         "panel": "Panel element with flex basis, grow ratio and panel container styles",
         "dragger": "Drag control element with absolute positioning, user selection, z-index, center alignment, background color, hover and active states styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/splitter/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/splitter/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1098,7 +1098,7 @@
         "value": "Value element with text color, font size, font family and other statistic number display styles",
         "suffix": "Suffix element with inline-block display, left margin and other suffix content layout styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/statistic/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/statistic/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1110,7 +1110,7 @@
         "content": "Content element with block display, overflow hidden, border radius, height, padding, transition animations and other switch content area layout and styles",
         "indicator": "Indicator element with absolute positioning, width, height, background color, border radius, shadow, transition animations and other switch handle styles and interactive effects"
       },
-      "sourceDemo": "apps/docs/src/pages/components/switch/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/switch/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1138,7 +1138,7 @@
           "item": "Pagination item element with pagination item styling and interactive effects"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/table/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/table/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1155,7 +1155,7 @@
           "root": "Popup menu element with dropdown absolute positioning, z-index, display control, max-height, scrolling and other styles"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/tabs/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tabs/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1168,7 +1168,7 @@
         "content": "Content element with text content color, font styles and other content area styles",
         "close": "Close element with close button layout, cursor styles, transition animations and other interaction styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/tag/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tag/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1188,7 +1188,7 @@
           "footer": "Popup footer element with layout styles for bottom operation area including confirm/cancel buttons"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/time-picker/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/time-picker/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1206,7 +1206,7 @@
         "itemContent": "Item content element with node detail content relative positioning, top offset, left margin, text color, word break and other content styles",
         "itemRail": "Item rail element with timeline node connection track line absolute positioning, top offset, left offset, height, border color, width, style and other connection line styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/timeline/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/timeline/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1218,7 +1218,7 @@
         "container": "Content element with min width and height, padding, color, text alignment, background color, border radius, shadow and border styles",
         "arrow": "Arrow element with width, height, position, color and border styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/tooltip/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tooltip/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1239,7 +1239,7 @@
         "indicator": "Single indicator element with width/height size, inline-block display, border radius, background color, right margin, active state and other dot styles",
         "close": "Close button element with absolute positioning, size, color, hover state and interaction feedback styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/tour/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tour/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1261,7 +1261,7 @@
         "source": "Source-side (left) overrides nested under the same shared semantic keys (section/header/title/body/list/item/itemIcon/itemContent/footer); only the source list picks them up",
         "target": "Target-side (right) overrides nested under the same shared semantic keys (section/header/title/body/list/item/itemIcon/itemContent/footer); only the target list picks them up"
       },
-      "sourceDemo": "apps/docs/src/pages/components/transfer/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/transfer/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1285,7 +1285,7 @@
           "itemSwitcher": "Popup switcher element with tree node expand/collapse button styles and background"
         }
       },
-      "sourceDemo": "apps/docs/src/pages/components/tree-select/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tree-select/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1299,7 +1299,7 @@
         "itemTitle": "Title element with tree node title text display styles and text content",
         "itemSwitcher": "Switcher element with tree node expand/collapse button styles and background"
       },
-      "sourceDemo": "apps/docs/src/pages/components/tree/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/tree/demo/_semantic.vue",
       "variant": null
     },
     {
@@ -1311,14 +1311,14 @@
         "list": "File list container with layout arrangement, transition animations, spacing control and other styles",
         "item": "File item element with padding, background color, border styles, hover effects, status colors, transition animations and other styles"
       },
-      "sourceDemo": "apps/docs/src/pages/components/upload/demo/_semantic.vue",
+      "sourceDemo": "apps/docs-vue/src/pages/components/upload/demo/_semantic.vue",
       "variant": null
     }
   ],
   "generatedAt": "2026-06-30T01:30:00.231Z",
   "language": "en-US",
   "source": {
-    "componentsDir": "apps/docs/src/pages/components",
+    "componentsDir": "apps/docs-vue/src/pages/components",
     "repo": "repos/@sue/design-web-vue"
   },
   "totals": {

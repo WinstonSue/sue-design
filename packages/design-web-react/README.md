@@ -9,7 +9,7 @@
 - 维护 Ylib Design Web 侧 React 基础组件源码。
 - 对外保持统一入口 `@sue/design-web-react`。
 - 当前不拆分 `core` / `extended` 子路径。
-- 文档与示例见 monorepo 内 [`apps/docs-react`](../../apps/docs-react)（与 Vue 侧 [`apps/docs`](../../apps/docs) 并列）。
+- 文档与示例见 monorepo 内 [`apps/docs-react`](../../apps/docs-react)（与 Vue 侧 [`apps/docs-vue`](../../apps/docs-vue) 并列）。
 
 ## 分层说明
 

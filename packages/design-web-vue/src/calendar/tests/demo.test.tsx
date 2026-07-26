@@ -17,7 +17,7 @@ demoTest('calendar')
 describe('calendar lunar demo', () => {
   it('keeps lunar demo selected and out-of-panel colors aligned with React demo semantics', () => {
     const source = readFileSync(
-      resolve(__dirname, '../../../../../apps/docs/src/pages/components/calendar/demo/lunar.vue'),
+      resolve(__dirname, '../../../../../apps/docs-vue/src/pages/components/calendar/demo/lunar.vue'),
       'utf-8',
     )
 

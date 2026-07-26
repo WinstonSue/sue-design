@@ -223,7 +223,170 @@ importers:
         specifier: ^1.6.0
         version: 1.6.1(@types/node@20.19.41)(jsdom@24.1.3)(less@4.6.4)(lightningcss@1.32.0)
 
-  apps/docs:
+  apps/docs-react:
+    dependencies:
+      '@ant-design/colors':
+        specifier: ^8.0.1
+        version: 8.0.1
+      '@ant-design/cssinjs':
+        specifier: ^2.1.2
+        version: 2.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@ant-design/happy-work-theme':
+        specifier: ^2.0.0
+        version: 2.0.0(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@ant-design/icons':
+        specifier: ^6.3.2
+        version: 6.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@dnd-kit/core':
+        specifier: ^6.3.1
+        version: 6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@dnd-kit/modifiers':
+        specifier: ^9.0.0
+        version: 9.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@dnd-kit/sortable':
+        specifier: ^10.0.0
+        version: 10.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@dnd-kit/utilities':
+        specifier: ^3.2.2
+        version: 3.2.2(react@18.3.1)
+      '@rc-component/virtual-list':
+        specifier: ^1.4.0
+        version: 1.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@sue/design-web-react':
+        specifier: workspace:^
+        version: link:../../packages/design-web-react
+      antd-img-crop:
+        specifier: ^4.30.0
+        version: 4.30.0(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      antd-style:
+        specifier: ^4.1.0
+        version: 4.1.0(@types/react@18.3.31)(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      clsx:
+        specifier: ^2.1.1
+        version: 2.1.1
+      date-fns:
+        specifier: ^4.4.0
+        version: 4.4.0
+      dayjs:
+        specifier: catalog:prod
+        version: 1.11.21
+      lodash:
+        specifier: ^4.18.1
+        version: 4.18.1
+      lunar-typescript:
+        specifier: ^1.8.6
+        version: 1.8.6
+      luxon:
+        specifier: ^3.7.2
+        version: 3.7.2
+      moment:
+        specifier: ^2.30.1
+        version: 2.30.1
+      motion:
+        specifier: ^12.42.2
+        version: 12.42.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react:
+        specifier: ^18.3.1
+        version: 18.3.1
+      react-countup:
+        specifier: ^6.5.3
+        version: 6.5.3(react@18.3.1)
+      react-dom:
+        specifier: ^18.3.1
+        version: 18.3.1(react@18.3.1)
+      react-draggable:
+        specifier: ^4.7.0
+        version: 4.7.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-fast-marquee:
+        specifier: ^1.6.5
+        version: 1.6.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-highlight-words:
+        specifier: ^0.21.0
+        version: 0.21.0(react@18.3.1)
+      react-icons:
+        specifier: ^5.7.0
+        version: 5.7.0(react@18.3.1)
+      react-infinite-scroll-component:
+        specifier: ^7.2.1
+        version: 7.2.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-router-dom:
+        specifier: ^6.28.0
+        version: 6.30.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-sticky-box:
+        specifier: ^2.0.5
+        version: 2.0.5(react@18.3.1)
+      runes2:
+        specifier: ^1.1.4
+        version: 1.1.4
+    devDependencies:
+      '@mdit-vue/plugin-frontmatter':
+        specifier: catalog:docs
+        version: 3.0.2
+      '@mdit-vue/plugin-headers':
+        specifier: catalog:docs
+        version: 3.0.2
+      '@mdit-vue/plugin-title':
+        specifier: catalog:docs
+        version: 3.0.2
+      '@mdit-vue/plugin-toc':
+        specifier: catalog:docs
+        version: 3.0.2
+      '@mdit-vue/shared':
+        specifier: catalog:docs
+        version: 3.0.2
+      '@shikijs/markdown-it':
+        specifier: catalog:docs
+        version: 4.2.0(markdown-it-async@2.2.0)
+      '@shikijs/transformers':
+        specifier: catalog:docs
+        version: 4.2.0
+      '@types/node':
+        specifier: ^20.12.7
+        version: 20.19.41
+      '@types/react':
+        specifier: ^18.3.12
+        version: 18.3.31
+      '@types/react-dom':
+        specifier: ^18.3.1
+        version: 18.3.7(@types/react@18.3.31)
+      '@vitejs/plugin-react':
+        specifier: ^4.3.4
+        version: 4.7.0(vite@8.0.16(@types/node@20.19.41)(esbuild@0.28.0)(jiti@2.7.0)(less@4.6.4)(tsx@4.22.3))
+      markdown-it:
+        specifier: catalog:docs
+        version: 14.1.1
+      markdown-it-anchor:
+        specifier: catalog:docs
+        version: 9.2.0(@types/markdown-it@14.1.2)(markdown-it@14.1.1)
+      markdown-it-async:
+        specifier: catalog:docs
+        version: 2.2.0
+      markdown-it-attrs:
+        specifier: catalog:docs
+        version: 4.5.0(markdown-it@14.1.1)
+      markdown-it-container:
+        specifier: catalog:docs
+        version: 4.0.0
+      markdown-it-emoji:
+        specifier: catalog:docs
+        version: 3.0.0
+      pathe:
+        specifier: catalog:prod
+        version: 2.0.3
+      shiki:
+        specifier: catalog:docs
+        version: 4.2.0
+      tsx:
+        specifier: catalog:dev
+        version: 4.22.3
+      typescript:
+        specifier: catalog:dev
+        version: 5.9.3
+      vite:
+        specifier: catalog:dev
+        version: 8.0.16(@types/node@20.19.41)(esbuild@0.28.0)(jiti@2.7.0)(less@4.6.4)(tsx@4.22.3)
+
+  apps/docs-vue:
     dependencies:
       '@ant-design/colors':
         specifier: catalog:prod
@@ -427,169 +590,6 @@ importers:
       vue-tsc:
         specifier: catalog:dev
         version: 3.3.4(typescript@5.9.3)
-
-  apps/docs-react:
-    dependencies:
-      '@ant-design/colors':
-        specifier: ^8.0.1
-        version: 8.0.1
-      '@ant-design/cssinjs':
-        specifier: ^2.1.2
-        version: 2.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@ant-design/happy-work-theme':
-        specifier: ^2.0.0
-        version: 2.0.0(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@ant-design/icons':
-        specifier: ^6.3.2
-        version: 6.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@dnd-kit/core':
-        specifier: ^6.3.1
-        version: 6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@dnd-kit/modifiers':
-        specifier: ^9.0.0
-        version: 9.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      '@dnd-kit/sortable':
-        specifier: ^10.0.0
-        version: 10.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      '@dnd-kit/utilities':
-        specifier: ^3.2.2
-        version: 3.2.2(react@18.3.1)
-      '@rc-component/virtual-list':
-        specifier: ^1.4.0
-        version: 1.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@sue/design-web-react':
-        specifier: workspace:^
-        version: link:../../packages/design-web-react
-      antd-img-crop:
-        specifier: ^4.30.0
-        version: 4.30.0(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      antd-style:
-        specifier: ^4.1.0
-        version: 4.1.0(@types/react@18.3.31)(antd@6.5.2(date-fns@4.4.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
-      date-fns:
-        specifier: ^4.4.0
-        version: 4.4.0
-      dayjs:
-        specifier: catalog:prod
-        version: 1.11.21
-      lodash:
-        specifier: ^4.18.1
-        version: 4.18.1
-      lunar-typescript:
-        specifier: ^1.8.6
-        version: 1.8.6
-      luxon:
-        specifier: ^3.7.2
-        version: 3.7.2
-      moment:
-        specifier: ^2.30.1
-        version: 2.30.1
-      motion:
-        specifier: ^12.42.2
-        version: 12.42.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react:
-        specifier: ^18.3.1
-        version: 18.3.1
-      react-countup:
-        specifier: ^6.5.3
-        version: 6.5.3(react@18.3.1)
-      react-dom:
-        specifier: ^18.3.1
-        version: 18.3.1(react@18.3.1)
-      react-draggable:
-        specifier: ^4.7.0
-        version: 4.7.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react-fast-marquee:
-        specifier: ^1.6.5
-        version: 1.6.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react-highlight-words:
-        specifier: ^0.21.0
-        version: 0.21.0(react@18.3.1)
-      react-icons:
-        specifier: ^5.7.0
-        version: 5.7.0(react@18.3.1)
-      react-infinite-scroll-component:
-        specifier: ^7.2.1
-        version: 7.2.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react-router-dom:
-        specifier: ^6.28.0
-        version: 6.30.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react-sticky-box:
-        specifier: ^2.0.5
-        version: 2.0.5(react@18.3.1)
-      runes2:
-        specifier: ^1.1.4
-        version: 1.1.4
-    devDependencies:
-      '@mdit-vue/plugin-frontmatter':
-        specifier: catalog:docs
-        version: 3.0.2
-      '@mdit-vue/plugin-headers':
-        specifier: catalog:docs
-        version: 3.0.2
-      '@mdit-vue/plugin-title':
-        specifier: catalog:docs
-        version: 3.0.2
-      '@mdit-vue/plugin-toc':
-        specifier: catalog:docs
-        version: 3.0.2
-      '@mdit-vue/shared':
-        specifier: catalog:docs
-        version: 3.0.2
-      '@shikijs/markdown-it':
-        specifier: catalog:docs
-        version: 4.2.0(markdown-it-async@2.2.0)
-      '@shikijs/transformers':
-        specifier: catalog:docs
-        version: 4.2.0
-      '@types/node':
-        specifier: ^20.12.7
-        version: 20.19.41
-      '@types/react':
-        specifier: ^18.3.12
-        version: 18.3.31
-      '@types/react-dom':
-        specifier: ^18.3.1
-        version: 18.3.7(@types/react@18.3.31)
-      '@vitejs/plugin-react':
-        specifier: ^4.3.4
-        version: 4.7.0(vite@8.0.16(@types/node@20.19.41)(esbuild@0.28.0)(jiti@2.7.0)(less@4.6.4)(tsx@4.22.3))
-      markdown-it:
-        specifier: catalog:docs
-        version: 14.1.1
-      markdown-it-anchor:
-        specifier: catalog:docs
-        version: 9.2.0(@types/markdown-it@14.1.2)(markdown-it@14.1.1)
-      markdown-it-async:
-        specifier: catalog:docs
-        version: 2.2.0
-      markdown-it-attrs:
-        specifier: catalog:docs
-        version: 4.5.0(markdown-it@14.1.1)
-      markdown-it-container:
-        specifier: catalog:docs
-        version: 4.0.0
-      markdown-it-emoji:
-        specifier: catalog:docs
-        version: 3.0.0
-      pathe:
-        specifier: catalog:prod
-        version: 2.0.3
-      shiki:
-        specifier: catalog:docs
-        version: 4.2.0
-      tsx:
-        specifier: catalog:dev
-        version: 4.22.3
-      typescript:
-        specifier: catalog:dev
-        version: 5.9.3
-      vite:
-        specifier: catalog:dev
-        version: 8.0.16(@types/node@20.19.41)(esbuild@0.28.0)(jiti@2.7.0)(less@4.6.4)(tsx@4.22.3)
 
   apps/prototype:
     dependencies:

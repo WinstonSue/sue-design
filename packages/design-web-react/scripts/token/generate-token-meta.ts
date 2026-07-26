@@ -14,7 +14,7 @@ interface TokenMeta {
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const repoRoot = path.resolve(__dirname, '../../../../')
-const playgroundDir = path.resolve(repoRoot, 'apps/docs')
+const playgroundDir = path.resolve(repoRoot, 'apps/docs-vue')
 const packageRoot = path.resolve(repoRoot, 'packages/design-web-react')
 const srcRoot = path.resolve(packageRoot, 'components')
 const output = path.resolve(playgroundDir, 'src/assets/token-meta.json')
