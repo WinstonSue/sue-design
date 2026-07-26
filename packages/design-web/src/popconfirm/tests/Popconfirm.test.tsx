@@ -246,7 +246,7 @@ describe('popconfirm', () => {
     await wrapper.find('button').trigger('click')
     await nextTick()
     await nextTick()
-    const icon = document.querySelector('.yc-popconfirm-message-icon .ycicon')
+    const icon = document.querySelector('.yc-popconfirm-message-icon .anticon')
     expect(icon).toBeTruthy()
     wrapper.unmount()
   })

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of divider by passing 
 </docs>
 
 <script setup lang="ts">
-import type { DividerProps } from '@ylib/design-web'
+import type { DividerProps } from '@sue/design-web'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',

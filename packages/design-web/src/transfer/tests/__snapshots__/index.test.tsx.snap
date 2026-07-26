@@ -26,20 +26,27 @@ exports[`transfer > should render correctly 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -129,19 +136,26 @@ exports[`transfer > should render correctly 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-right"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="right"
+          class="anticon anticon-right"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_right"
-            xlink:href="#yuce-basic_arrow_right"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="right"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -156,19 +170,26 @@ exports[`transfer > should render correctly 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-left"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="left"
+          class="anticon anticon-left"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_left"
-            xlink:href="#yuce-basic_arrow_left"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="left"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -198,20 +219,27 @@ exports[`transfer > should render correctly 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -294,20 +322,27 @@ exports[`transfer > should show sorted targetKey 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -373,19 +408,26 @@ exports[`transfer > should show sorted targetKey 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-right"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="right"
+          class="anticon anticon-right"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_right"
-            xlink:href="#yuce-basic_arrow_right"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="right"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -400,19 +442,26 @@ exports[`transfer > should show sorted targetKey 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-left"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="left"
+          class="anticon anticon-left"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_left"
-            xlink:href="#yuce-basic_arrow_left"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="left"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -442,20 +491,27 @@ exports[`transfer > should show sorted targetKey 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -560,20 +616,27 @@ exports[`transfer > should support render value and label in item 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -639,19 +702,26 @@ exports[`transfer > should support render value and label in item 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-right"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="right"
+          class="anticon anticon-right"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_right"
-            xlink:href="#yuce-basic_arrow_right"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="right"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -666,19 +736,26 @@ exports[`transfer > should support render value and label in item 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-left"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="left"
+          class="anticon anticon-left"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_left"
-            xlink:href="#yuce-basic_arrow_left"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="left"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -709,20 +786,27 @@ exports[`transfer > should support render value and label in item 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -825,20 +909,27 @@ exports[`transfer immutable data > dataSource is frozen 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       
@@ -904,19 +995,26 @@ exports[`transfer immutable data > dataSource is frozen 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-right"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="right"
+          class="anticon anticon-right"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_right"
-            xlink:href="#yuce-basic_arrow_right"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="right"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -931,19 +1029,26 @@ exports[`transfer immutable data > dataSource is frozen 1`] = `
         class="yc-btn-icon"
       >
         
-        <svg
-          aria-hidden="true"
-          class="ycicon yuce-icon ycicon-left"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          width="1em"
+        <span
+          aria-label="left"
+          class="anticon anticon-left"
+          role="img"
         >
-          <use
-            href="#yuce-basic_arrow_left"
-            xlink:href="#yuce-basic_arrow_left"
-          />
-        </svg>
+          <svg
+            aria-hidden="true"
+            data-icon="left"
+            fill="currentColor"
+            focusable="false"
+            height="1em"
+            viewBox="64 64 896 896"
+            width="1em"
+          >
+            <path
+              d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
+            />
+          </svg>
+          <!---->
+        </span>
         
       </span>
       <!---->
@@ -974,20 +1079,27 @@ exports[`transfer immutable data > dataSource is frozen 1`] = `
         <!---->
       </label>
       
-      <svg
-        aria-hidden="true"
-        class="ycicon yuce-icon ycicon-down yc-dropdown-trigger"
+      <span
+        aria-label="down"
+        class="anticon anticon-down yc-dropdown-trigger"
         disabled="false"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        width="1em"
+        role="img"
       >
-        <use
-          href="#yuce-basic_arrow_down"
-          xlink:href="#yuce-basic_arrow_down"
-        />
-      </svg>
+        <svg
+          aria-hidden="true"
+          data-icon="down"
+          fill="currentColor"
+          focusable="false"
+          height="1em"
+          viewBox="64 64 896 896"
+          width="1em"
+        >
+          <path
+            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+          />
+        </svg>
+        <!---->
+      </span>
       <!---->
       
       

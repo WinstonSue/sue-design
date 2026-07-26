@@ -37,7 +37,7 @@ $ npm start
 
 ```tsx
 import React from 'react';
-import { Button } from '@ylib/design-web-react';
+import { Button } from '@sue/design-web-react';
 
 export function Main() {
   return (
@@ -56,7 +56,7 @@ export function Main() {
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@ylib/design-web-react';
+import { Button, ConfigProvider } from '@sue/design-web-react';
 
 export function Main() {
   return (

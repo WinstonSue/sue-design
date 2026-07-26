@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, QRCode, Segmented, Space } from '@ylib/design-web-react';
-import type { QRCodeProps } from '@ylib/design-web-react';
+import { Button, QRCode, Segmented, Space } from '@sue/design-web-react';
+import type { QRCodeProps } from '@sue/design-web-react';
 
 function doDownload(url: string, fileName: string) {
   const a = document.createElement('a');

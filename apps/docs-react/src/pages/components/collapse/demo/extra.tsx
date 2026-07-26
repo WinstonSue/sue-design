@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { SettingOutlined } from '@ant-design/icons';
-import type { CollapseProps } from '@ylib/design-web-react';
-import { Collapse, Select } from '@ylib/design-web-react';
+import type { CollapseProps } from '@sue/design-web-react';
+import { Collapse, Select } from '@sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

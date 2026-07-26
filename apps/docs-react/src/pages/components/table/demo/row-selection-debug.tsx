@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { InputNumber, Table } from '@ylib/design-web-react';
-import type { TableColumnsType, TableProps } from '@ylib/design-web-react';
+import { InputNumber, Table } from '@sue/design-web-react';
+import type { TableColumnsType, TableProps } from '@sue/design-web-react';
 
 type TableRowSelection<T extends object = object> = TableProps<T>['rowSelection'];
 

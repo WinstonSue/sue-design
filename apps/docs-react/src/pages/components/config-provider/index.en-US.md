@@ -11,7 +11,7 @@ This component provides a configuration to all React components underneath itsel
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (
@@ -231,7 +231,7 @@ antd will dynamic create React instance by `ReactDOM.render` when call message m
 
 Related issue: [#39045](https://github.com/yuce-design/yuce-design/issues/39045)
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@ylib/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 

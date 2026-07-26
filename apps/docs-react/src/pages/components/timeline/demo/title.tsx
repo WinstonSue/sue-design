@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent } from '@ylib/design-web-react';
-import { Radio, Timeline } from '@ylib/design-web-react';
+import type { RadioChangeEvent } from '@sue/design-web-react';
+import { Radio, Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [mode, setMode] = useState<'start' | 'alternate' | 'end'>('start');

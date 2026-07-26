@@ -8,7 +8,7 @@ The Drawer can appear from any edge of the screen.
 
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@ylib/design-web'
+import type { DrawerProps } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)

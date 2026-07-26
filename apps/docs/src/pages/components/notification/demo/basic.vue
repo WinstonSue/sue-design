@@ -7,7 +7,7 @@ Static methods cannot consume Context provided by `ConfigProvider`. When enable 
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 function openNotification() {
   notification.open({

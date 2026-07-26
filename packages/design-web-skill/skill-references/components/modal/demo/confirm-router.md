@@ -8,8 +8,8 @@
 
 ```vue
 <script setup lang="ts">
-import { ExclamationCircleOutlined } from '@ylib/design-web'
-import { Button, Modal } from '@ylib/design-web'
+import { ExclamationCircleOutlined } from '@sue/design-web'
+import { Button, Modal } from '@sue/design-web'
 import { h } from 'vue'
 
 const confirm = Modal.confirm

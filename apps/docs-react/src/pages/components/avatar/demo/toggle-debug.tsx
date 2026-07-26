@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Avatar, Button, Space } from '@ylib/design-web-react';
+import { Avatar, Button, Space } from '@sue/design-web-react';
 
 type SizeType = 'large' | 'small' | 'medium' | number;
 

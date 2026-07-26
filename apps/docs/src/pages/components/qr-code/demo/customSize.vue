@@ -7,7 +7,7 @@ Custom Size.
 </docs>
 
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@ylib/design-web'
+import { MinusOutlined, PlusOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const size = shallowRef(160)

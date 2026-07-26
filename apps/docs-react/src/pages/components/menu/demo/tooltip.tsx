@@ -8,8 +8,8 @@ import {
   MenuUnfoldOutlined,
   PieChartOutlined,
 } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Button, Menu, Space, Switch } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Button, Menu, Space, Switch } from '@sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

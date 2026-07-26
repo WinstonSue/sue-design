@@ -1,6 +1,6 @@
 import React from 'react';
 import { FrownOutlined, MehOutlined, SmileOutlined } from '@ant-design/icons';
-import { Flex, Rate } from '@ylib/design-web-react';
+import { Flex, Rate } from '@sue/design-web-react';
 
 const customIcons: Record<number, React.ReactNode> = {
   1: <FrownOutlined />,

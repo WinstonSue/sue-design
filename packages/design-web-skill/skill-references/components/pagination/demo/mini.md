@@ -8,7 +8,7 @@ Mini size pagination.
 
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@ylib/design-web'
+import type { PaginationProps } from '@sue/design-web'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>

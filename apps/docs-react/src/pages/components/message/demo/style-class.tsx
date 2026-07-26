@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, message, Space } from '@ylib/design-web-react';
-import type { GetProp, MessageArgsProps } from '@ylib/design-web-react';
+import { Button, message, Space } from '@sue/design-web-react';
+import type { GetProp, MessageArgsProps } from '@sue/design-web-react';
 
 const defaultStyles: GetProp<MessageArgsProps, 'styles', 'Return'> = {
   root: {

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Button, Checkbox, Form, Input } from '@ylib/design-web-react';
+import { Button, Checkbox, Form, Input } from '@sue/design-web-react';
 
 const formItemLayout = {
   labelCol: { span: 4 },

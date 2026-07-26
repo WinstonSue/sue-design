@@ -1,7 +1,7 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import { Button, Upload } from '@ylib/design-web-react';
-import type { UploadFile } from '@ylib/design-web-react';
+import { Button, Upload } from '@sue/design-web-react';
+import type { UploadFile } from '@sue/design-web-react';
 
 const fileList: UploadFile[] = [
   {

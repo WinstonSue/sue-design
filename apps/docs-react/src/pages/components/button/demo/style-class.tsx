@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Flex } from '@ylib/design-web-react';
-import type { ButtonProps, GetProp } from '@ylib/design-web-react';
+import { Button, Flex } from '@sue/design-web-react';
+import type { ButtonProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ cssVar }) => ({

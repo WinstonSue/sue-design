@@ -10,9 +10,9 @@ Click to upload user's avatar, and validate size and format of picture with `bef
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadProps } from '@ylib/design-web'
-import { LoadingOutlined, PlusOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { UploadEmits, UploadProps } from '@sue/design-web'
+import { LoadingOutlined, PlusOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

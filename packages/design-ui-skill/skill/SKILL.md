@@ -1,13 +1,13 @@
 ---
 name: ylib-design-ui
-description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图或 design-spec 语义节点转换为 Figma 设计稿结构，并复用 @ylib/design-spec 的组件、token 与设计侧渲染规则。
+description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图或 design-spec 语义节点转换为 Figma 设计稿结构，并复用 @sue/design-spec 的组件、token 与设计侧渲染规则。
 ---
 
 # Ylib Design UI Skill
 
 本 skill 面向设计师与设计稿生成任务。输入可以是产品意图、页面描述或已结构化的 design-spec 节点树；输出应是可落地到 Figma 的组件实例、Frame 层级、token 应用和布局策略。
 
-`@ylib/design-spec` 是设计规范事实源，本 skill 只维护设计稿生成流程与 Figma 渲染规则。
+`@sue/design-spec` 是设计规范事实源，本 skill 只维护设计稿生成流程与 Figma 渲染规则。
 
 ## 何时使用
 
@@ -22,7 +22,7 @@ description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图�
 - Components：`packages/design-spec/spec-assets/components.ts`
 - Figma Render Rules：`packages/design-ui-skill/skill-assets/figma-render-rules.ts`
 
-新增或修改组件/Token 规范时只改 `@ylib/design-spec`；新增或修改 Figma 生成策略时只改 `@ylib/design-ui-skill`。
+新增或修改组件/Token 规范时只改 `@sue/design-spec`；新增或修改 Figma 生成策略时只改 `@sue/design-ui-skill`。
 
 ## 子 skill 路由
 
@@ -43,13 +43,13 @@ description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图�
 
 ## 包边界
 
-- `@ylib/design-spec` 只包含中立设计规范资产。
-- `@ylib/design-ui-skill` 只包含设计稿生成流程与 Figma 规则。
-- 前端组件生成规则、Vue props 映射、事件映射放在 `@ylib/design-web-skill`。
+- `@sue/design-spec` 只包含中立设计规范资产。
+- `@sue/design-ui-skill` 只包含设计稿生成流程与 Figma 规则。
+- 前端组件生成规则、Vue props 映射、事件映射放在 `@sue/design-web-skill`。
 
 ## Token 命名规则
 
-- 以 `@ylib/design-spec` 当前 token 资产声明的合法键作为 SSOT。
+- 以 `@sue/design-spec` 当前 token 资产声明的合法键作为 SSOT。
 - 新增引用必须使用资产中声明的键（例如 `colorPrimary`、`borderRadius`、`controlHeight`、`Button.defaultBg`）。
 - 全局 token 使用 camelCase；组件 token 使用 `ComponentName.tokenKey`。
 - 历史本地命名（例如 `color.brand.primary`、`spacing.sm`、`radius.md`）已废弃，仅用于迁移映射提示，不应继续写入新规范。

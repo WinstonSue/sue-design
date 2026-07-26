@@ -8,7 +8,7 @@ Use virtual list through `height` prop.
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@ylib/design-web'
+import type { TreeDataNode } from '@sue/design-web'
 
 function dig(path = '0', level = 3) {
   const list: TreeDataNode[] = []

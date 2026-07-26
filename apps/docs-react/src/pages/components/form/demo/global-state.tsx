@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Form, Input, Typography } from '@ylib/design-web-react';
+import { Form, Input, Typography } from '@sue/design-web-react';
 
 const { Paragraph } = Typography;
 

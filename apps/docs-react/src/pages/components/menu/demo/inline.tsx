@@ -1,7 +1,7 @@
 import React from 'react';
 import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Menu } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Menu } from '@sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Tabs } from '@ylib/design-web-react';
-import type { GetProp, TabsProps } from '@ylib/design-web-react';
+import { Flex, Tabs } from '@sue/design-web-react';
+import type { GetProp, TabsProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

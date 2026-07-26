@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, Slider, Switch, Typography } from '@ylib/design-web-react';
+import { Flex, Slider, Switch, Typography } from '@sue/design-web-react';
 
 const App = () => {
   const [rows, setRows] = useState(2);

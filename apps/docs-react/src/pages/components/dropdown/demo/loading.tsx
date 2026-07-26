@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DownOutlined, EllipsisOutlined } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Button, Dropdown, Space } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Button, Dropdown, Space } from '@sue/design-web-react';
 
 const items: MenuProps['items'] = [
   {

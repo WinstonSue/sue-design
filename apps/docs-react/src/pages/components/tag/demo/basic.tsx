@@ -1,6 +1,6 @@
 import React from 'react';
 import { CloseCircleOutlined, DeleteOutlined } from '@ant-design/icons';
-import { Flex, Tag } from '@ylib/design-web-react';
+import { Flex, Tag } from '@sue/design-web-react';
 
 const preventDefault = (e: React.MouseEvent<HTMLElement>) => {
   e.preventDefault();

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Anchor, Col, Row } from '@ylib/design-web-react';
-import type { AnchorProps, GetProp } from '@ylib/design-web-react';
+import { Anchor, Col, Row } from '@sue/design-web-react';
+import type { AnchorProps, GetProp } from '@sue/design-web-react';
 
 const classNamesObject: AnchorProps['classNames'] = {
   root: 'demo-anchor-root',

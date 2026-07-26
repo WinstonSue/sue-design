@@ -68,7 +68,7 @@ We provide `antd.js` and `antd.min.js` `reset.css` under [dist](https://unpkg.co
 
 ```jsx
 import React from 'react';
-import { DatePicker } from '@ylib/design-web-react';
+import { DatePicker } from '@sue/design-web-react';
 
 const App = () => {
   return <DatePicker />;

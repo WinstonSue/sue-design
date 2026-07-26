@@ -1,5 +1,5 @@
 import React from 'react';
-import { Select } from '@ylib/design-web-react';
+import { Select } from '@sue/design-web-react';
 
 const handleChange = (value: { value: string; label: React.ReactNode }) => {
   console.log(value); // { value: "lucy", key: "lucy", label: "Lucy (101)" }

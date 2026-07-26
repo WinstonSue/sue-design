@@ -7,7 +7,7 @@ Get the value of the parent `Provider`. Such as `DisabledContextProvider`, `Size
 </docs>
 
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@ylib/design-web'
+import type { ConfigProviderProps } from '@sue/design-web'
 import { ref } from 'vue'
 import ConfigDisplay from './use-config-display.vue'
 

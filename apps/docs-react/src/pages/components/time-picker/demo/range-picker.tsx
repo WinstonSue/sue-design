@@ -1,5 +1,5 @@
 import React from 'react';
-import { TimePicker } from '@ylib/design-web-react';
+import { TimePicker } from '@sue/design-web-react';
 import dayjs from 'dayjs';
 
 const format = 'HH:mm:ss';

@@ -1,7 +1,7 @@
 import type { UploadToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { Keyframes } from '@ylib/cssinjs'
+import { Keyframes } from '@sue/cssinjs'
 import { initFadeMotion } from '../../style/motion'
 
 // =========================== Motion ===========================

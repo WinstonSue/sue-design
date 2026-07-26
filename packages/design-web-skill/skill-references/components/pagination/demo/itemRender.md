@@ -8,7 +8,7 @@ Use text link for prev and next button.
 
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@ylib/design-web'
+import type { PaginationProps } from '@sue/design-web'
 import { h } from 'vue'
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {

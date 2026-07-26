@@ -7,7 +7,7 @@ When you need to use a custom `Icon`, you can set the `Icon` component as the pr
 </docs>
 
 <script setup lang="ts">
-import { ArrowDownOutlined, ArrowUpOutlined } from '@ylib/design-web'
+import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web'
 </script>
 
 <template>

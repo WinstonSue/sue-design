@@ -165,7 +165,7 @@ describe('avatar', () => {
       },
     })
     expect(wrapper.find('.yc-avatar-icon').exists()).toBe(true)
-    expect(wrapper.find('.ycicon-user').exists()).toBe(true)
+    expect(wrapper.find('.anticon-user').exists()).toBe(true)
   })
 
   it('should render icon slot', () => {
@@ -174,7 +174,7 @@ describe('avatar', () => {
         icon: () => h(UserOutlined),
       },
     })
-    expect(wrapper.find('.ycicon-user').exists()).toBe(true)
+    expect(wrapper.find('.anticon-user').exists()).toBe(true)
   })
 
   it('should render text children with auto-scaling', () => {

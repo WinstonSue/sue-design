@@ -9,9 +9,9 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*xEDOTJx2DEkAAA
 
 ## How to use
 
-Before using icons, you need to install the [@ylib/design-web](https://www.npmjs.com/package/@ylib/design-web) package:
+Before using icons, you need to install the [@sue/design-web](https://www.npmjs.com/package/@sue/design-web) package:
 
-<InstallDependencies npm='npm install @ylib/design-web' yarn='yarn add @ylib/design-web' pnpm='pnpm install @ylib/design-web' bun='bun add @ylib/design-web'></InstallDependencies>
+<InstallDependencies npm='npm install @sue/design-web' yarn='yarn add @sue/design-web' pnpm='pnpm install @sue/design-web' bun='bun add @sue/design-web'></InstallDependencies>
 
 ## List of icons
 
@@ -43,7 +43,7 @@ We still have three different themes for icons, icon component name is the icon 
 
 ```vue
 <script setup>
-import { StarFilled, StarOutlined, StarTwoTone } from '@ylib/design-web'
+import { StarFilled, StarOutlined, StarTwoTone } from '@sue/design-web'
 </script>
 
 <template>
@@ -75,7 +75,7 @@ All the icons will render to `<svg>`. You can still set `style` and `class` for 
 
 ```vue
 <script lang="ts" setup>
-  import { MessageOutlined } from '@ylib/design-web'
+  import { MessageOutlined } from '@sue/design-web'
 </script>
 <template>
   <MessageOutlined style="fontSize: 16px; color: #08c" />
@@ -87,7 +87,7 @@ All the icons will render to `<svg>`. You can still set `style` and `class` for 
 When using the two-tone icons, you can use the static methods `getTwoToneColor` and `setTwoToneColor(colorString)` to specify the primary color.
 
 ```jsx
-import { getTwoToneColor, setTwoToneColor } from '@ylib/design-web'
+import { getTwoToneColor, setTwoToneColor } from '@sue/design-web'
 
 setTwoToneColor('#eb2f96')
 getTwoToneColor // #eb2f96
@@ -100,7 +100,7 @@ We added a `createFromIconfontCN` function to help developer use their own icons
 > This method is specified for [iconfont.cn](http://iconfont.cn/).
 
 ```js
-import { createFromIconfontCN } from '@ylib/design-web'
+import { createFromIconfontCN } from '@sue/design-web'
 
 const MyIcon = createFromIconfontCN({
   scriptUrl: '//at.alicdn.com/t/font_8d5l8fzk5b87iudi.js', // 在 iconfont.cn 上生成
@@ -168,7 +168,7 @@ When enable `layer`, icon style may deprioritize `@layer antd` and cause all com
 
 This problem can be resolved by two steps below:
 
-1. use `@ylib/design-web` with `@ylib/design-web`.
+1. use `@sue/design-web` with `@sue/design-web`.
 2. stop to use static methods of `message`, `Modal` and `notification`. use hooks version or `App` provided instance.
 
 If you must use static methods, you can put any of icon components just under `App`, what helps to avoid style impact caused by static methods.

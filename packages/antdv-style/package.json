@@ -14,8 +14,8 @@
   "module": "./src/index.ts",
   "types": "./src/index.ts",
   "dependencies": {
-    "@ylib/cssinjs": "workspace:^",
-    "@ylib/design-web": "workspace:^",
+    "@sue/cssinjs": "workspace:^",
+    "@sue/design-web": "workspace:^",
     "vue": "catalog:prod"
   }
 }

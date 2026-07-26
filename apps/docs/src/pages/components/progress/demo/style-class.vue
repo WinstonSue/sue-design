@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Progress by passing
 </docs>
 
 <script setup lang="ts">
-import type { ProgressProps } from '@ylib/design-web'
+import type { ProgressProps } from '@sue/design-web'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',

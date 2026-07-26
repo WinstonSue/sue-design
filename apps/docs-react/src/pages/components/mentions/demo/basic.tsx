@@ -1,6 +1,6 @@
 import React from 'react';
-import { Mentions } from '@ylib/design-web-react';
-import type { GetProp, MentionProps } from '@ylib/design-web-react';
+import { Mentions } from '@sue/design-web-react';
+import type { GetProp, MentionProps } from '@sue/design-web-react';
 
 type MentionsOptionProps = GetProp<MentionProps, 'options'>[number];
 

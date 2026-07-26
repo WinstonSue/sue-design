@@ -1,6 +1,6 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle } from '../../theme/internal'
-import { Keyframes } from '@ylib/cssinjs'
+import { Keyframes } from '@sue/cssinjs'
 import { genNoMotionStyle } from '../../style/motion'
 import { genStyleHooks } from '../../theme/internal'
 import { genCssVar } from '../../theme/util/genStyleUtils'

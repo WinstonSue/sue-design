@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type {
   AliasToken,
@@ -8,7 +8,7 @@ import type {
   GetDefaultToken,
 } from '../../theme/internal'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { resetComponent } from '../../style'
 import { genCollapseMotion, zoomIn } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

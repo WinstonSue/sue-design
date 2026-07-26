@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@ylib/design-web'
+import type { FormProps } from '@sue/design-web'
 import { reactive } from 'vue'
 
 const classes = {

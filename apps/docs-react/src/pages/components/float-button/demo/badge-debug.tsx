@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { ConfigProvider, FloatButton, Slider } from '@ylib/design-web-react';
-import type { ConfigProviderProps, GetProp } from '@ylib/design-web-react';
+import { ConfigProvider, FloatButton, Slider } from '@sue/design-web-react';
+import type { ConfigProviderProps, GetProp } from '@sue/design-web-react';
 
 type AliasToken = GetProp<ConfigProviderProps, 'theme'>['token'];
 

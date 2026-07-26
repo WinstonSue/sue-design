@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Tree } from '@ylib/design-web-react';
-import type { TreeDataNode, TreeProps } from '@ylib/design-web-react';
+import { Tree } from '@sue/design-web-react';
+import type { TreeDataNode, TreeProps } from '@sue/design-web-react';
 
 const x = 3;
 const y = 2;

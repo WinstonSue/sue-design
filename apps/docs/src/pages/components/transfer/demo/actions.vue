@@ -27,9 +27,9 @@ Note:
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits } from '@ylib/design-web'
-import { DoubleLeftOutlined, DoubleRightOutlined } from '@ylib/design-web'
-import { Button, message } from '@ylib/design-web'
+import type { TransferEmits } from '@sue/design-web'
+import { DoubleLeftOutlined, DoubleRightOutlined } from '@sue/design-web'
+import { Button, message } from '@sue/design-web'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {

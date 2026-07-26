@@ -6,7 +6,7 @@ import {
   UserOutlined,
   VideoCameraOutlined,
 } from '@ant-design/icons';
-import { Button, Layout, Menu, theme } from '@ylib/design-web-react';
+import { Button, Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Sider, Content } = Layout;
 

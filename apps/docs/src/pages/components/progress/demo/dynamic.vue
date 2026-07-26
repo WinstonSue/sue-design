@@ -7,7 +7,7 @@ A dynamic progress bar is better.
 </docs>
 
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@ylib/design-web'
+import { MinusOutlined, PlusOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const percent = ref(0)

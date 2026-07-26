@@ -22,7 +22,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@rc-component/virtual-list": "^1.4.0",
-    "@ylib/design-web-react": "workspace:^",
+    "@sue/design-web-react": "workspace:^",
     "antd-img-crop": "^4.30.0",
     "antd-style": "^4.1.0",
     "clsx": "^2.1.1",

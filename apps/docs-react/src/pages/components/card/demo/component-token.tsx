@@ -1,6 +1,6 @@
 import React from 'react';
 import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
-import { Card, ConfigProvider } from '@ylib/design-web-react';
+import { Card, ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider

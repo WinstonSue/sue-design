@@ -7,8 +7,8 @@ You can control the order of the expand and select columns by using `Table.EXPAN
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
-import { Table } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
+import { Table } from '@sue/design-web'
 
 interface DataType {
   key: number

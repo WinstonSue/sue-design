@@ -109,7 +109,7 @@ Vue 版本事件名省略 React 版本的 `on` 前缀，例如 React 的 `onValu
 ### 方法 {#form-methods}
 
 ```ts
-import { FormInstance } from '@ylib/design-web'
+import { FormInstance } from '@sue/design-web'
 
 const formRef = ref<FormInstance>()
 ```

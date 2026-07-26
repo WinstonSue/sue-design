@@ -107,7 +107,7 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@ylib/design-web`.
+You can also import `useDrawer` directly from `@sue/design-web`.
 
 ## Types
 

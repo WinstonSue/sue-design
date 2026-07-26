@@ -1,6 +1,6 @@
 import React from 'react';
-import { ConfigProvider, Radio } from '@ylib/design-web-react';
-import type { CheckboxGroupProps } from '@ylib/design-web-react/checkbox';
+import { ConfigProvider, Radio } from '@sue/design-web-react';
+import type { CheckboxGroupProps } from '@sue/design-web-react/checkbox';
 
 const options: CheckboxGroupProps<string | number>['options'] = [
   { value: 1, label: 'A' },

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Switch } from '@ylib/design-web-react';
-import type { GetProp, SwitchProps } from '@ylib/design-web-react';
+import { Flex, Switch } from '@sue/design-web-react';
+import type { GetProp, SwitchProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyle = createStyles((props) => {

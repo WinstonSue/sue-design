@@ -1,7 +1,7 @@
 import React, { useContext, useLayoutEffect } from 'react';
 import { StyleProvider } from '@ant-design/cssinjs';
 import { ExclamationCircleFilled } from '@ant-design/icons';
-import { App, Button, ConfigProvider, message, Modal, notification, Space } from '@ylib/design-web-react';
+import { App, Button, ConfigProvider, message, Modal, notification, Space } from '@sue/design-web-react';
 
 const Demo: React.FC = () => {
   const { locale, theme } = useContext(ConfigProvider.ConfigContext);

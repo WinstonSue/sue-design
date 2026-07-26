@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Flex, Radio, Space, Table, Tag } from '@ylib/design-web-react';
-import type { TableProps } from '@ylib/design-web-react';
+import { Flex, Radio, Space, Table, Tag } from '@sue/design-web-react';
+import type { TableProps } from '@sue/design-web-react';
 
 type ColumnsType<T extends object> = TableProps<T>['columns'];
 type TablePagination<T extends object> = NonNullable<Exclude<TableProps<T>['pagination'], boolean>>;

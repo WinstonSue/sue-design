@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Avatar, Col, Divider, Drawer, List, Row } from '@ylib/design-web-react';
+import { Avatar, Col, Divider, Drawer, List, Row } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

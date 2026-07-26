@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Button, Descriptions, Radio } from '@ylib/design-web-react';
-import type { DescriptionsProps, RadioChangeEvent } from '@ylib/design-web-react';
+import { Button, Descriptions, Radio } from '@sue/design-web-react';
+import type { DescriptionsProps, RadioChangeEvent } from '@sue/design-web-react';
 
 const borderedItems: DescriptionsProps['items'] = [
   {

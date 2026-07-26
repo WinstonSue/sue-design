@@ -30,7 +30,7 @@ title: 动效
  * inline: true
  */
 
-import { Col, Row } from '@ylib/design-web-react';
+import { Col, Row } from '@sue/design-web-react';
 
 const text = [
   {

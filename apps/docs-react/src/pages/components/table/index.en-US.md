@@ -311,8 +311,8 @@ Properties for row selection.
 
 ```tsx
 import React from 'react';
-import { Table } from '@ylib/design-web-react';
-import type { TableColumnsType } from '@ylib/design-web-react';
+import { Table } from '@sue/design-web-react';
+import type { TableColumnsType } from '@sue/design-web-react';
 
 interface User {
   key: number;

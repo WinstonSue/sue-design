@@ -1,7 +1,7 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { Tree } from '@ylib/design-web-react';
-import type { TreeDataNode, TreeProps } from '@ylib/design-web-react';
+import { Tree } from '@sue/design-web-react';
+import type { TreeDataNode, TreeProps } from '@sue/design-web-react';
 
 const treeData: TreeDataNode[] = [
   {

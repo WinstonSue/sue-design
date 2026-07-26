@@ -7,7 +7,7 @@ Customize header and body cells via the headerCell and bodyCell slots.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataItem {
   key: string

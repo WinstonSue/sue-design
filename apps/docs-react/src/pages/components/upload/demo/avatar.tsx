@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { LoadingOutlined, PlusOutlined } from '@ant-design/icons';
-import { Flex, message, Upload } from '@ylib/design-web-react';
-import type { GetProp, UploadProps } from '@ylib/design-web-react';
+import { Flex, message, Upload } from '@sue/design-web-react';
+import type { GetProp, UploadProps } from '@sue/design-web-react';
 
 type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];
 

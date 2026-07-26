@@ -7,7 +7,7 @@ import {
   SortableContext,
   useSortable,
 } from '@dnd-kit/sortable';
-import { Flex, Tag } from '@ylib/design-web-react';
+import { Flex, Tag } from '@sue/design-web-react';
 
 interface Item {
   id: number;

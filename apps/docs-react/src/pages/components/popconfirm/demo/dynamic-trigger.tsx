@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, message, Popconfirm, Switch } from '@ylib/design-web-react';
+import { Button, message, Popconfirm, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [messageApi, contextHolder] = message.useMessage();

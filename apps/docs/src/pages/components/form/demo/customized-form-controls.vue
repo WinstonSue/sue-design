@@ -8,7 +8,7 @@ Customized form controls.
 
 <script setup lang="ts">
 import type { PropType } from 'vue'
-import { InputNumber, Select } from '@ylib/design-web'
+import { InputNumber, Select } from '@sue/design-web'
 import { defineComponent, h, reactive, ref, watch } from 'vue'
 
 type Currency = 'rmb' | 'dollar'

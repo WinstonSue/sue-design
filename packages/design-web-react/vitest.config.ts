@@ -12,19 +12,19 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: /^@ylib\/design-web-react$/,
+        find: /^@sue\/design-web-react$/,
         replacement: r(`${baseDir}/index`),
       },
       {
-        find: /^@ylib\/design-web-react\/(.*)$/,
+        find: /^@sue\/design-web-react\/(.*)$/,
         replacement: r(`${baseDir}/$1`),
       },
       {
-        find: /^@ylib\/cssinjs$/,
+        find: /^@sue\/cssinjs$/,
         replacement: r('../cssinjs/src/index.ts'),
       },
       {
-        find: /^@ylib\/cssinjs\/(.*)$/,
+        find: /^@sue\/cssinjs\/(.*)$/,
         replacement: r('../cssinjs/src/$1'),
       },
       { find: /\.(css|less)$/, replacement: 'identity-obj-proxy' },

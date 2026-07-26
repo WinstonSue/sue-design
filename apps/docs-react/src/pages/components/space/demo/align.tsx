@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Space } from '@ylib/design-web-react';
+import { Button, Flex, Space } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

@@ -7,7 +7,7 @@ Customize semantic structure styles and class names. Supports both object and fu
 </docs>
 
 <script setup lang="ts">
-import type { SpaceProps } from '@ylib/design-web'
+import type { SpaceProps } from '@sue/design-web'
 
 const classNamesObject: SpaceProps['classes'] = {
   root: 'demo-space-root',

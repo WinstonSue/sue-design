@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 
 import type { ArrowOffsetToken } from '../../style/placementArrow'
 import type { ArrowToken } from '../../style/roundedArrow'

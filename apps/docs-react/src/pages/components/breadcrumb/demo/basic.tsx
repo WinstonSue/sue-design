@@ -1,5 +1,5 @@
 import React from 'react';
-import { Breadcrumb } from '@ylib/design-web-react';
+import { Breadcrumb } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   return (

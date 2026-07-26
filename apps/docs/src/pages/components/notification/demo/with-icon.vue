@@ -7,7 +7,7 @@ A notification box with a icon at the left side.
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const [api, ContextHolder] = notification.useNotification()
 

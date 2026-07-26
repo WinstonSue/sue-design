@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Flex, Rate } from '@ylib/design-web-react';
-import type { RateProps } from '@ylib/design-web-react';
+import { Flex, Rate } from '@sue/design-web-react';
+import type { RateProps } from '@sue/design-web-react';
 
 const desc: RateProps['tooltips'] = [
   'terrible',

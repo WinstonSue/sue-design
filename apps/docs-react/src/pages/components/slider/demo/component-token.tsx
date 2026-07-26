@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Slider } from '@ylib/design-web-react';
+import { ConfigProvider, Slider } from '@sue/design-web-react';
 
 const style: React.CSSProperties = {
   display: 'inline-block',

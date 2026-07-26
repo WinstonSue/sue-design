@@ -7,7 +7,7 @@ Use the `useBreakpoint` hook to build personalized layouts. `xs` only takes effe
 </docs>
 
 <script setup lang="ts">
-import { useBreakpoint } from '@ylib/design-web'
+import { useBreakpoint } from '@sue/design-web'
 import { computed } from 'vue'
 
 const screens = useBreakpoint()

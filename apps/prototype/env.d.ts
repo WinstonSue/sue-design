@@ -1,2 +1,2 @@
 /// <reference types="vite/client" />
-/// <reference types="@ylib/design-web/global" />
+/// <reference types="@sue/design-web/global" />

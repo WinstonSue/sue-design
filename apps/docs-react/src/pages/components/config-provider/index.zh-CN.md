@@ -12,7 +12,7 @@ ConfigProvider 使用 React 的 [context](https://zh-hans.react.dev/learn/passin
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (

@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { AlertProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { AlertProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

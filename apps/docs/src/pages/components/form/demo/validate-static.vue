@@ -7,7 +7,7 @@ Custom validation status display.
 </docs>
 
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
 </script>
 
 <template>

@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ylib/design-web'
+import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

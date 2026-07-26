@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MinusOutlined, PlusOutlined } from '@ant-design/icons';
-import { Button, Flex, Progress, Space } from '@ylib/design-web-react';
+import { Button, Flex, Progress, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [percent, setPercent] = useState<number>(0);

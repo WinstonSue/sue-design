@@ -1,6 +1,6 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import { Button, Space, Upload } from '@ylib/design-web-react';
+import { Button, Space, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }} size="large">

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Table, Watermark } from '@ylib/design-web-react';
-import type { TableColumnsType } from '@ylib/design-web-react';
+import { Table, Watermark } from '@sue/design-web-react';
+import type { TableColumnsType } from '@sue/design-web-react';
 
 interface DataType {
   key: React.Key;

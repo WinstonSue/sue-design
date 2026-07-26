@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { ConfigProvider, Space, Switch, Table, Tag, Transfer } from '@ylib/design-web-react';
-import type { GetProp, TableColumnsType, TableProps, TransferProps } from '@ylib/design-web-react';
+import { ConfigProvider, Space, Switch, Table, Tag, Transfer } from '@sue/design-web-react';
+import type { GetProp, TableColumnsType, TableProps, TransferProps } from '@sue/design-web-react';
 import difference from 'lodash/difference';
 
 type TableRowSelection<T> = TableProps<T>['rowSelection'];

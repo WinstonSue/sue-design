@@ -5,7 +5,7 @@ import { DndContext, PointerSensor, useSensor, useSensors } from '@dnd-kit/core'
 import { restrictToVerticalAxis } from '@dnd-kit/modifiers';
 import { SortableContext, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Button, Form, Input, Space } from '@ylib/design-web-react';
+import { Button, Form, Input, Space } from '@sue/design-web-react';
 
 const onFinish = (values: any) => {
   console.log('Received values of form:', values);

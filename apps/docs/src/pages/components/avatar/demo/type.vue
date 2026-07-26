@@ -7,7 +7,7 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@ylib/design-web'
+import { UserOutlined } from '@sue/design-web'
 
 const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
 </script>

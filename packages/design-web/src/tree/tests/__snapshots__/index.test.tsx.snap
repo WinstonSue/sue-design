@@ -22,7 +22,7 @@ exports[`tree > icon and switcherIcon of Tree with showLine should render correc
             <!----></span>
           </div>
           <div role="treeitem" id="test-id-0-2" aria-selected="false" aria-disabled="false" class="yc-tree-treenode yc-tree-treenode-switcher-close yc-tree-treenode-leaf-last" draggable="false" aria-expanded="false"><span aria-hidden="true" class="yc-tree-indent"></span>
-            <!----><span class="yc-tree-switcher yc-tree-switcher_close"><svg class="ycicon yuce-icon ycicon-plus-square yc-tree-switcher-line-icon" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_plus_r" xlink:href="#yuce-basic_plus_r"></use></svg></span>
+            <!----><span class="yc-tree-switcher yc-tree-switcher_close"><span role="img" aria-label="plus-square" class="anticon anticon-plus-square yc-tree-switcher-line-icon"><svg focusable="false" data-icon="plus-square" width="1em" height="1em" fill="currentColor" aria-hidden="true" viewBox="64 64 896 896"><path d="M328 544h152v152c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V544h152c4.4 0 8-3.6 8-8v-48c0-4.4-3.6-8-8-8H544V328c0-4.4-3.6-8-8-8h-48c-4.4 0-8 3.6-8 8v152H328c-4.4 0-8 3.6-8 8v48c0 4.4 3.6 8 8 8z"></path><path d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z"></path></svg><!----></span></span>
             <!----><span title="---" class="yc-tree-node-content-wrapper yc-tree-node-content-wrapper-close"><span class="yc-tree-iconEle yc-tree-icon__close"></span><span class="yc-tree-title">---</span>
             <!----></span>
           </div>
@@ -48,7 +48,7 @@ exports[`tree > showLine is object type should render correctly 1`] = `
       <div>
         <div style="display: flex; flex-direction: column;" class="yc-tree-list-holder-inner">
           <div role="treeitem" id="test-id-0-0" aria-selected="false" aria-disabled="false" class="yc-tree-treenode yc-tree-treenode-switcher-close yc-tree-treenode-leaf-last" draggable="false" aria-expanded="false"><span aria-hidden="true" class="yc-tree-indent"></span>
-            <!----><span class="yc-tree-switcher yc-tree-switcher_close"><svg class="ycicon yuce-icon ycicon-plus-square yc-tree-switcher-line-icon" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor"><use href="#yuce-basic_plus_r" xlink:href="#yuce-basic_plus_r"></use></svg></span>
+            <!----><span class="yc-tree-switcher yc-tree-switcher_close"><span role="img" aria-label="plus-square" class="anticon anticon-plus-square yc-tree-switcher-line-icon"><svg focusable="false" data-icon="plus-square" width="1em" height="1em" fill="currentColor" aria-hidden="true" viewBox="64 64 896 896"><path d="M328 544h152v152c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V544h152c4.4 0 8-3.6 8-8v-48c0-4.4-3.6-8-8-8H544V328c0-4.4-3.6-8-8-8h-48c-4.4 0-8 3.6-8 8v152H328c-4.4 0-8 3.6-8 8v48c0 4.4 3.6 8 8 8z"></path><path d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z"></path></svg><!----></span></span>
             <!----><span title="parent 1" class="yc-tree-node-content-wrapper yc-tree-node-content-wrapper-close"><!----><span class="yc-tree-title">parent 1</span>
             <!----></span>
           </div>

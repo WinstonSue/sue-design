@@ -1,7 +1,7 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { AliasToken, FullToken, GenerateStyle, GenStyleFn } from '../../theme/internal'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { CONTAINER_MAX_OFFSET } from '../../_util/hooks'
 import { resetComponent } from '../../style'
 import { genStyleHooks, genSubStyleComponent, mergeToken } from '../../theme/internal'

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { SliderSingleProps } from '@ylib/design-web-react';
-import { Slider } from '@ylib/design-web-react';
+import type { SliderSingleProps } from '@sue/design-web-react';
+import { Slider } from '@sue/design-web-react';
 
 const formatter: NonNullable<SliderSingleProps['tooltip']>['formatter'] = (value) => `${value}%`;
 

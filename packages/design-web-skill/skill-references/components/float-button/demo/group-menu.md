@@ -8,7 +8,7 @@ Open menu mode with `trigger`, which could be `hover` or `click`.
 
 ```vue
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@ylib/design-web'
+import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web'
 </script>
 
 <template>

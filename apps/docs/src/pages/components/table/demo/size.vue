@@ -9,7 +9,7 @@ There are two compacted table sizes: `medium` and `small`. The `small` size is u
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataType {
   key: string

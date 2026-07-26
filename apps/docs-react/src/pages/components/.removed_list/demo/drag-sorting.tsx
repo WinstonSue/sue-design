@@ -9,8 +9,8 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { List } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { List } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 const SortableListItem: React.FC<GetProps<typeof List.Item> & { itemKey: number }> = (props) => {
   const { itemKey, style, children, ...rest } = props;

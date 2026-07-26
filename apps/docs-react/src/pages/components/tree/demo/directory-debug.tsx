@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Tree } from '@ylib/design-web-react';
-import type { GetProps, TreeDataNode } from '@ylib/design-web-react';
+import { Flex, Tree } from '@sue/design-web-react';
+import type { GetProps, TreeDataNode } from '@sue/design-web-react';
 
 const { DirectoryTree } = Tree;
 

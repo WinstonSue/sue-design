@@ -8,7 +8,7 @@ Searchable Tree.
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@ylib/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web'
 import { computed, h, ref, watch } from 'vue'
 
 type Key = string | number

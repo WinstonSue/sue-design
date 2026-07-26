@@ -7,8 +7,8 @@ There are two built-in themes: `light` and `dark`. The default value is `light`.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const theme = ref<'dark' | 'light'>('dark')

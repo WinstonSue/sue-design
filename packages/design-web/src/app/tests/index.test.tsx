@@ -216,9 +216,11 @@ describe('app', () => {
 
     it('should work by default', async () => {
       const wrapper = mount(() => (
-        <App>
-          <SmileOutlined />
-        </App>
+        <ConfigProvider>
+          <App>
+            <SmileOutlined />
+          </App>
+        </ConfigProvider>
       ))
 
       await waitFakeTimer(0, 1)

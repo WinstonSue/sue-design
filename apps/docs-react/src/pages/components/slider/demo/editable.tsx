@@ -1,5 +1,5 @@
 import React from 'react';
-import { Slider } from '@ylib/design-web-react';
+import { Slider } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = React.useState([20, 80]);

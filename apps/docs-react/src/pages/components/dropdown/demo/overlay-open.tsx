@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import type { DropdownProps, MenuProps } from '@ylib/design-web-react';
-import { Dropdown, Space } from '@ylib/design-web-react';
+import type { DropdownProps, MenuProps } from '@sue/design-web-react';
+import { Dropdown, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Divider, Flex, Steps } from '@ylib/design-web-react';
-import type { StepsProps } from '@ylib/design-web-react';
+import { Divider, Flex, Steps } from '@sue/design-web-react';
+import type { StepsProps } from '@sue/design-web-react';
 
 const items = [
   {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Flex, Radio } from '@ylib/design-web-react';
+import { Badge, Flex, Radio } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="middle" align="start">

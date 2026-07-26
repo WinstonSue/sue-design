@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'

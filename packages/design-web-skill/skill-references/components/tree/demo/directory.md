@@ -8,7 +8,7 @@ Built-in directory tree. `multiple` support `ctrl(Windows)` / `command(Mac)` sel
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@ylib/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web'
 
 const treeData: TreeDataNode[] = [
   {

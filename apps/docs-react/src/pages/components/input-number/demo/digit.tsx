@@ -1,6 +1,6 @@
 import React from 'react';
-import type { InputNumberProps } from '@ylib/design-web-react';
-import { InputNumber } from '@ylib/design-web-react';
+import type { InputNumberProps } from '@sue/design-web-react';
+import { InputNumber } from '@sue/design-web-react';
 
 const onChange: InputNumberProps['onChange'] = (value) => {
   console.log('changed', value);

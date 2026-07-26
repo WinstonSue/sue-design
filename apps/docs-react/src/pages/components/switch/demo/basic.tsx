@@ -1,5 +1,5 @@
 import React from 'react';
-import { Switch } from '@ylib/design-web-react';
+import { Switch } from '@sue/design-web-react';
 
 const onChange = (checked: boolean) => {
   console.log(`switch to ${checked}`);

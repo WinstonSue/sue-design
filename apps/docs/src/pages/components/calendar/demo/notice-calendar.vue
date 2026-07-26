@@ -7,7 +7,7 @@ This component can be rendered by using `cellRender` with the data you need.
 </docs>
 
 <script setup lang="ts">
-import type { BadgeProps } from '@ylib/design-web'
+import type { BadgeProps } from '@sue/design-web'
 
 function getListData(value: any) {
   let listData: { type: string, content: string }[] = [] // Specify the type of listData

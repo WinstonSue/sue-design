@@ -1,5 +1,5 @@
 import React from 'react';
-import { Radio } from '@ylib/design-web-react';
+import { Radio } from '@sue/design-web-react';
 
 const options = [
   { label: 'Short', value: 'a' },

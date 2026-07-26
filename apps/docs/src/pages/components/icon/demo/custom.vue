@@ -7,7 +7,7 @@ Create a reusable Vue component by using `Icon`. The property / slot `component`
 </docs>
 
 <script setup lang="ts">
-import { HomeOutlined, Icon } from '@ylib/design-web'
+import { HomeOutlined, Icon } from '@sue/design-web'
 </script>
 
 <template>

@@ -1,8 +1,8 @@
 import React from 'react';
-import { Calendar, Col, Radio, Row, Select } from '@ylib/design-web-react';
-import type { CalendarProps } from '@ylib/design-web-react';
+import { Calendar, Col, Radio, Row, Select } from '@sue/design-web-react';
+import type { CalendarProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
-import type { DefaultOptionType } from '@ylib/design-web-react/select';
+import type { DefaultOptionType } from '@sue/design-web-react/select';
 import { clsx } from 'clsx';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';

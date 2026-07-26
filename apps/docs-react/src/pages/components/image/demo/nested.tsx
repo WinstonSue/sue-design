@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Divider, Image, Modal } from '@ylib/design-web-react';
+import { Button, Divider, Image, Modal } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [show1, setShow1] = useState(false);

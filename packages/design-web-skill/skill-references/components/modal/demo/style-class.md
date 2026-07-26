@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { ModalProps } from '@ylib/design-web'
+import type { ModalProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)

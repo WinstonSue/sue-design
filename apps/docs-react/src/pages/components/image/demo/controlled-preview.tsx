@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Image, InputNumber } from '@ylib/design-web-react';
+import { Button, Image, InputNumber } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

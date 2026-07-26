@@ -6,7 +6,7 @@ import type {
   TableProps,
   TourProps,
   UploadFile,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 import {
   Button,
   Calendar,
@@ -30,9 +30,9 @@ import {
   Tour,
   Transfer,
   Upload,
-} from '@ylib/design-web-react';
-import enUS from '@ylib/design-web-react/locale/en_US';
-import zhCN from '@ylib/design-web-react/locale/zh_CN';
+} from '@sue/design-web-react';
+import enUS from '@sue/design-web-react/locale/en_US';
+import zhCN from '@sue/design-web-react/locale/zh_CN';
 import dayjs from 'dayjs';
 
 import 'dayjs/locale/zh-cn';

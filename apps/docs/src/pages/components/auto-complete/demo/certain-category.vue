@@ -7,7 +7,7 @@ Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spe
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@ylib/design-web'
+import { UserOutlined } from '@sue/design-web'
 import { h } from 'vue'
 
 function renderTitle(title: string) {

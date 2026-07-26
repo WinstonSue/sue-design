@@ -1,5 +1,5 @@
-import type { ConfigProviderProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { ConfigProviderProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { createStyles } from 'antdv-style'
 import { computed } from 'vue'
 

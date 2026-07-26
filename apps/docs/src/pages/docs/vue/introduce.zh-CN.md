@@ -2,7 +2,7 @@
 title: Ant Design of Vue
 ---
 
-`@ylib/design-web` 是基于 Ant Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
+`@sue/design-web` 是基于 Ant Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
@@ -33,7 +33,7 @@ title: Ant Design of Vue
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `vue3` 之后不再支持 IE8。 `@ylib/design-web` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
+> `vue3` 之后不再支持 IE8。 `@sue/design-web` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
 
 ## 版本
 
@@ -45,7 +45,7 @@ title: Ant Design of Vue
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn] 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @ylib/design-web --save' yarn='$ yarn add @ylib/design-web' pnpm='$ pnpm install @ylib/design-web --save' bun='$ bun add @ylib/design-web'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web --save' yarn='$ yarn add @sue/design-web' pnpm='$ pnpm install @sue/design-web --save' bun='$ bun add @sue/design-web'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm]。
 
@@ -78,7 +78,7 @@ title: Ant Design of Vue
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + 所有依赖插件必须在 @ylib/design-web 之前加载 -->
+    <!-- dayjs + 所有依赖插件必须在 @sue/design-web 之前加载 -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -92,7 +92,7 @@ title: Ant Design of Vue
       const app = createApp({
         setup {
           return {
-            msg: "hello @ylib/design-web",
+            msg: "hello @sue/design-web",
           };
         },
       });
@@ -113,11 +113,11 @@ title: Ant Design of Vue
 
 ### 按需加载
 
-`@ylib/design-web` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
+`@sue/design-web` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
 
 ### TypeScript
 
-`@ylib/design-web` 使用 TypeScript 进行书写并提供了完整的定义文件。
+`@sue/design-web` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 

@@ -1,6 +1,6 @@
-import type { ButtonProps, ConfigProviderProps } from '@ylib/design-web'
+import type { ButtonProps, ConfigProviderProps } from '@sue/design-web'
 import { clsx } from 'antdv-next/_util/core'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { createStyles } from 'antdv-style'
 import { computed } from 'vue'
 

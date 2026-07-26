@@ -3,7 +3,7 @@
 ## 场景来源
 
 - 原标准步骤条的业务表达能力：展示流程阶段、当前进度、完成/错误/跳过状态，以及少量可控跳转。
-- `Step` / `Steps` 不再作为 `@ylib/design-web` 标准组件导出；命中本场景时，在宿主业务内用 Ylib 基础组件和本地语义 HTML/CSS 组合实现。
+- `Step` / `Steps` 不再作为 `@sue/design-web` 标准组件导出；命中本场景时，在宿主业务内用 Ylib 基础组件和本地语义 HTML/CSS 组合实现。
 
 ## 业务目标
 
@@ -61,7 +61,7 @@
 
 ## 反模式
 
-- 从 `@ylib/design-web` 或 `@ylib/design-web-scenarios` 导入名为 `Step`、`Steps`、`StepItem` 或 `StepsProps` 的组件或类型。
+- 从 `@sue/design-web` 或 `@sue/design-web-scenarios` 导入名为 `Step`、`Steps`、`StepItem` 或 `StepsProps` 的组件或类型。
 - 只生成静态步骤标题，不实现 `current`、状态、禁用、错误和提交中协议。
 - 点击任意步骤直接修改 `current`，绕过当前表单校验或业务校验。
 - 用完整页面步骤条塞进表格单元格，导致行高、换行和批量扫描体验失控。

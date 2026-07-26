@@ -1,6 +1,6 @@
 import React from 'react';
 import { HomeOutlined, UserOutlined } from '@ant-design/icons';
-import { Breadcrumb, ConfigProvider } from '@ylib/design-web-react';
+import { Breadcrumb, ConfigProvider } from '@sue/design-web-react';
 
 const menuItems = [
   {

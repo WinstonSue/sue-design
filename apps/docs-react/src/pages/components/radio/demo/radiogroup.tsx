@@ -5,8 +5,8 @@ import {
   LineChartOutlined,
   PieChartOutlined,
 } from '@ant-design/icons';
-import type { RadioChangeEvent } from '@ylib/design-web-react';
-import { Flex, Radio } from '@ylib/design-web-react';
+import type { RadioChangeEvent } from '@sue/design-web-react';
+import { Flex, Radio } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = useState(1);

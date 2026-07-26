@@ -1,6 +1,6 @@
 import React from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { DatePicker, Space } from '@ylib/design-web-react';
+import { DatePicker, Space } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const smileIcon = <SmileOutlined />;

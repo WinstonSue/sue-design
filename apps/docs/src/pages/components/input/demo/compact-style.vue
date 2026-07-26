@@ -7,7 +7,7 @@ Use Space.Compact create compact style, See the [Space.Compact](/components/spac
 </docs>
 
 <script setup lang="ts">
-import { SearchOutlined } from '@ylib/design-web'
+import { SearchOutlined } from '@sue/design-web'
 
 // const options = [
 //   {

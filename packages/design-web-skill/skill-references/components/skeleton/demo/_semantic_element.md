@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { SegmentedOptions } from '@ylib/design-web'
+import type { SegmentedOptions } from '@sue/design-web'
 import { computed, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

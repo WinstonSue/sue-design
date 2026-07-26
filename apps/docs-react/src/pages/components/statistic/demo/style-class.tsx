@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowUpOutlined } from '@ant-design/icons';
-import { Flex, Statistic } from '@ylib/design-web-react';
-import type { GetProp, StatisticProps } from '@ylib/design-web-react';
+import { Flex, Statistic } from '@sue/design-web-react';
+import type { GetProp, StatisticProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

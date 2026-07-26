@@ -8,7 +8,7 @@ Use ConfigProvider to customize empty content.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const customize = ref(true)

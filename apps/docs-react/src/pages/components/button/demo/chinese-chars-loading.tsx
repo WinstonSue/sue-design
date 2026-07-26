@@ -1,6 +1,6 @@
 import React from 'react';
 import { PoweroffOutlined } from '@ant-design/icons';
-import { Button, Flex } from '@ylib/design-web-react';
+import { Button, Flex } from '@sue/design-web-react';
 
 const Text1 = () => <>部署</>;
 const Text2 = () => <span>部署</span>;

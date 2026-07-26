@@ -7,8 +7,8 @@ Use the Table component as the customize render list.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@ylib/design-web'
-import { Table } from '@ylib/design-web'
+import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web'
+import { Table } from '@sue/design-web'
 import { ref } from 'vue'
 
 interface DataType {

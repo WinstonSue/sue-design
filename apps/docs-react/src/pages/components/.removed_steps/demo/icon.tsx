@@ -1,6 +1,6 @@
 import React from 'react';
 import { LoadingOutlined, SmileOutlined, SolutionOutlined, UserOutlined } from '@ant-design/icons';
-import { Steps } from '@ylib/design-web-react';
+import { Steps } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Steps

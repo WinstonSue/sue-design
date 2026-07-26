@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { CSSProperties } from 'vue'
 
 import type { DrawerToken } from '.'

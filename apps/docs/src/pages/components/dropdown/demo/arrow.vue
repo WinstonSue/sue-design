@@ -7,7 +7,7 @@ You could display an arrow.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

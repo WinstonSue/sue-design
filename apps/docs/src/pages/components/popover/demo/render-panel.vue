@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Popover } from '@ylib/design-web'
+import { Popover } from '@sue/design-web'
 
 const InternalPanel = Popover._InternalPanelDoNotUseOrYouWillBeFired
 </script>

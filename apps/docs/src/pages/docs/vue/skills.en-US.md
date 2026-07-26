@@ -51,7 +51,7 @@ We recommend using Antdv Next Skill together with [Antfu's Skills Collection] fo
 Install the Antdv Next skill set via Skills CLI:
 
 ```bash
-npx skills add @ylib/design-web/skills
+npx skills add @sue/design-web/skills
 ```
 
 ## Usage
@@ -59,7 +59,7 @@ npx skills add @ylib/design-web/skills
 Once installed, AI Agents will **automatically use** Skills when you make requests related to Antdv Next components. For the most stable results, it's recommended to explicitly declare:
 
 ```
-use @ylib/design-web skill, <your requirement>
+use @sue/design-web skill, <your requirement>
 ```
 
 This explicitly triggers the skill; otherwise, activation may be unstable due to insufficient matching.
@@ -68,22 +68,22 @@ This explicitly triggers the skill; otherwise, activation may be unstable due to
 
 **Basic Component Development**:
 ```
-use @ylib/design-web skill, create a login page with form validation
+use @sue/design-web skill, create a login page with form validation
 ```
 
 **Complex Interactions**:
 ```
-use @ylib/design-web skill, implement a data table with search, pagination, and filtering
+use @sue/design-web skill, implement a data table with search, pagination, and filtering
 ```
 
 **Component Customization**:
 ```
-use @ylib/design-web skill, refactor the Button component according to AGENTS.md specifications, ensuring Props/Emits/Slots are correctly defined
+use @sue/design-web skill, refactor the Button component according to AGENTS.md specifications, ensuring Props/Emits/Slots are correctly defined
 ```
 
 **Problem Diagnosis**:
 ```
-use @ylib/design-web skill, why isn't my Form component validation working?
+use @sue/design-web skill, why isn't my Form component validation working?
 ```
 
 ## Technical Implementation
@@ -94,7 +94,7 @@ Antdv Next Skills follows the standard Skill structure:
 
 ```yaml
 ---
-name: @ylib/design-web
+name: @sue/design-web
 description: Antdv Next component library development expert...
 ---
 

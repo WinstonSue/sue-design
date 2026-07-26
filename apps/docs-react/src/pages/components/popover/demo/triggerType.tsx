@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Popover, Space } from '@ylib/design-web-react';
+import { Button, Popover, Space } from '@sue/design-web-react';
 
 const content = (
   <div>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { AudioOutlined } from '@ant-design/icons';
-import { Input, Space } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Input, Space } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 type SearchProps = GetProps<typeof Input.Search>;
 

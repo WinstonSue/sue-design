@@ -1,5 +1,5 @@
 import React from 'react';
-import { AutoComplete, Flex, Select } from '@ylib/design-web-react';
+import { AutoComplete, Flex, Select } from '@sue/design-web-react';
 
 const AutoCompleteAndSelect = () => {
   return (

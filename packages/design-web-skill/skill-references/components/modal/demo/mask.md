@@ -8,7 +8,7 @@ mask effect.
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@ylib/design-web'
+import { Modal } from '@sue/design-web'
 
 const modalConfig = {
   title: 'Title',

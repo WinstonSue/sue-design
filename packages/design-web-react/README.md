@@ -1,13 +1,13 @@
-# @ylib/design-web-react
+# @sue/design-web-react
 
-公司内部 React 组件源码包，作为 `@ylib/design-web-react` 的统一组件库入口维护。
+公司内部 React 组件源码包，作为 `@sue/design-web-react` 的统一组件库入口维护。
 
-与 Vue 包 [`@ylib/design-web`](../design-web) 对齐：同一套公共导出、ConfigProvider、`yc` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
+与 Vue 包 [`@sue/design-web`](../design-web) 对齐：同一套公共导出、ConfigProvider、`yc` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
 
 ## 项目定位
 
 - 维护 Ylib Design Web 侧 React 基础组件源码。
-- 对外保持统一入口 `@ylib/design-web-react`。
+- 对外保持统一入口 `@sue/design-web-react`。
 - 当前不拆分 `core` / `extended` 子路径。
 - 文档与示例见 monorepo 内 [`apps/docs-react`](../../apps/docs-react)（与 Vue 侧 [`apps/docs`](../../apps/docs) 并列）。
 
@@ -24,22 +24,22 @@ extended 另含 Ylib 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.
 ## 常用命令
 
 ```bash
-pnpm --filter @ylib/design-web-react run build
-pnpm --filter @ylib/design-web-react test
+pnpm --filter @sue/design-web-react run build
+pnpm --filter @sue/design-web-react test
 pnpm --filter docs-react dev
 ```
 
 导出门禁：
 
 ```bash
-pnpm --filter @ylib/design-web-react exec vitest run tests/parity-exports.test.ts
+pnpm --filter @sue/design-web-react exec vitest run tests/parity-exports.test.ts
 ```
 
 ## 使用
 
 ```tsx
-import { Button, ButtonGroup, ConfigProvider, EditableText } from '@ylib/design-web-react'
-import zhCN from '@ylib/design-web-react/locale/zh_CN'
+import { Button, ButtonGroup, ConfigProvider, EditableText } from '@sue/design-web-react'
+import zhCN from '@sue/design-web-react/locale/zh_CN'
 
 export default () => (
   <ConfigProvider locale={zhCN}>
@@ -50,4 +50,4 @@ export default () => (
 )
 ```
 
-默认样式前缀为 `yc`（与 Vue 包 `@ylib/design-web` 一致）。
+默认样式前缀为 `yc`（与 Vue 包 `@sue/design-web` 一致）。

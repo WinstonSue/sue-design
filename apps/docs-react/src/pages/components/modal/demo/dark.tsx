@@ -18,9 +18,9 @@ import {
   Transfer,
   Tree,
   Typography,
-} from '@ylib/design-web-react';
-import type { TableProps, TransferProps } from '@ylib/design-web-react';
-import type { TransferKey } from '@ylib/design-web-react/transfer/interface';
+} from '@sue/design-web-react';
+import type { TableProps, TransferProps } from '@sue/design-web-react';
+import type { TransferKey } from '@sue/design-web-react/transfer/interface';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 import difference from 'lodash/difference';

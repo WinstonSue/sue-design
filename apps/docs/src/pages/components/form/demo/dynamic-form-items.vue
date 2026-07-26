@@ -7,7 +7,7 @@ Dynamic nested form items.
 </docs>
 
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@ylib/design-web'
+import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web'
 import { reactive } from 'vue'
 
 const model = reactive({

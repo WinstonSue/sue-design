@@ -8,7 +8,7 @@ A relevant icon makes information clearer and more friendly.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
 import { h } from 'vue'
 
 const icon = () => h(SmileOutlined)

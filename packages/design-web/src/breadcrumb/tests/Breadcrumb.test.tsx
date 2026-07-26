@@ -123,7 +123,7 @@ describe('breadcrumb', () => {
         ],
       },
     })
-    expect(wrapper.find('.ycicon-home').exists()).toBe(true)
+    expect(wrapper.find('.anticon-home').exists()).toBe(true)
   })
 
   it('should support itemRender', () => {
@@ -215,7 +215,7 @@ describe('breadcrumb', () => {
     ))
 
     expect(wrapper.find('.yc-breadcrumb-overlay-link').exists()).toBe(true)
-    expect(wrapper.find('.ycicon-down').exists()).toBe(true)
+    expect(wrapper.find('.anticon-down').exists()).toBe(true)
   })
 
   it('should support data attributes', () => {

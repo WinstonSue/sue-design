@@ -1,7 +1,7 @@
 import type { Ref } from 'vue'
 
 import type { CSPConfig } from '../../config-provider'
-import { useStyleRegister } from '@ylib/cssinjs'
+import { useStyleRegister } from '@sue/cssinjs'
 import { computed } from 'vue'
 import { genIconStyle } from '../../style'
 import useToken from '../useToken'

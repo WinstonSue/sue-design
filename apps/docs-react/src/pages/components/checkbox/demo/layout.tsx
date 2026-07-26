@@ -1,6 +1,6 @@
 import React from 'react';
-import { Checkbox, Col, Row } from '@ylib/design-web-react';
-import type { GetProp } from '@ylib/design-web-react';
+import { Checkbox, Col, Row } from '@sue/design-web-react';
+import type { GetProp } from '@sue/design-web-react';
 
 const onChange: GetProp<typeof Checkbox.Group, 'onChange'> = (checkedValues) => {
   console.log('checked = ', checkedValues);

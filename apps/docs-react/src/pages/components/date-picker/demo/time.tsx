@@ -1,6 +1,6 @@
 import React from 'react';
-import { DatePicker, Space } from '@ylib/design-web-react';
-import type { DatePickerProps, GetProps } from '@ylib/design-web-react';
+import { DatePicker, Space } from '@sue/design-web-react';
+import type { DatePickerProps, GetProps } from '@sue/design-web-react';
 
 type RangePickerProps = GetProps<typeof DatePicker.RangePicker>;
 

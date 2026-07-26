@@ -1,7 +1,7 @@
 import React from 'react';
 import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Breadcrumb, Layout, Menu, theme } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Breadcrumb, Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

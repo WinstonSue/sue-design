@@ -8,7 +8,7 @@ You can manually specify the position of the popup via `placement`.
 
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@ylib/design-web'
+import type { DatePickerProps } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 type PlacementType = DatePickerProps['placement']

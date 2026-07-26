@@ -237,18 +237,18 @@ importers:
       '@codesandbox/sandpack-themes':
         specifier: catalog:docs
         version: 2.0.21
+      '@sue/cssinjs':
+        specifier: workspace:^
+        version: link:../../packages/cssinjs
+      '@sue/design-web':
+        specifier: workspace:^
+        version: link:../../packages/design-web
       '@vue/compiler-sfc':
         specifier: catalog:docs
         version: 3.5.38
       '@vueuse/core':
         specifier: catalog:prod
         version: 14.3.0(vue@3.5.38(typescript@5.9.3))
-      '@ylib/cssinjs':
-        specifier: workspace:^
-        version: link:../../packages/cssinjs
-      '@ylib/design-web':
-        specifier: workspace:^
-        version: link:../../packages/design-web
       antdv-style:
         specifier: workspace:^
         version: link:../../packages/antdv-style
@@ -457,7 +457,7 @@ importers:
       '@rc-component/virtual-list':
         specifier: ^1.4.0
         version: 1.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@ylib/design-web-react':
+      '@sue/design-web-react':
         specifier: workspace:^
         version: link:../../packages/design-web-react
       antd-img-crop:
@@ -593,7 +593,7 @@ importers:
 
   apps/prototype:
     dependencies:
-      '@ylib/design-web':
+      '@sue/design-web':
         specifier: workspace:^
         version: link:../../packages/design-web
       vue:
@@ -618,10 +618,10 @@ importers:
 
   packages/antdv-style:
     dependencies:
-      '@ylib/cssinjs':
+      '@sue/cssinjs':
         specifier: workspace:^
         version: link:../cssinjs
-      '@ylib/design-web':
+      '@sue/design-web':
         specifier: workspace:^
         version: link:../design-web
       vue:
@@ -709,15 +709,18 @@ importers:
       '@ant-design/fast-color':
         specifier: ^3.0.1
         version: 3.0.1
+      '@ant-design/icons-svg':
+        specifier: ^4.5.0
+        version: 4.5.0
+      '@ant-design/icons-vue':
+        specifier: ^7.0.1
+        version: 7.0.1(vue@3.5.38(typescript@5.9.3))
+      '@sue/cssinjs':
+        specifier: workspace:^
+        version: link:../cssinjs
       '@vueuse/core':
         specifier: ^10.11.1
         version: 10.11.1(vue@3.5.38(typescript@5.9.3))
-      '@ylib/cssinjs':
-        specifier: ^1.0.7
-        version: 1.0.7(vue@3.5.38(typescript@5.9.3))
-      '@ylib/yucekj-icons':
-        specifier: ^0.1.4
-        version: 0.1.4(typescript@5.9.3)
       date-fns:
         specifier: '>= 2.x'
         version: 4.4.0
@@ -959,9 +962,6 @@ importers:
       '@rc-component/util':
         specifier: ^1.12.0
         version: 1.12.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@ylib/yucekj-icons':
-        specifier: ^0.1.4
-        version: 0.1.4(typescript@5.9.3)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1103,6 +1103,9 @@ packages:
   '@adobe/css-tools@4.5.0':
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
 
+  '@ant-design/colors@6.0.0':
+    resolution: {integrity: sha512-qAZRvPzfdWHtfameEGP2Qvuf838NhergR35o+EuVyB5XvSA98xod5r4utvi4TJ3ywmevm290g9nsCG5MryrdWQ==}
+
   '@ant-design/colors@7.2.1':
     resolution: {integrity: sha512-lCHDcEzieu4GA3n8ELeZ5VQ8pKQAWcGGLRTQ50aQM2iqPpq2evTxER84jfdPvsPAtEcZ7m44NI45edFMo8oOYQ==}
 
@@ -1145,6 +1148,11 @@ packages:
 
   '@ant-design/icons-svg@4.5.0':
     resolution: {integrity: sha512-1BTUFyKPTBZ53MuTP8s0k5SFEXL7o3VHEOwLgzaoWKwnBeqIcqUtVshc4SKzhI6uACfqhJqBwBUE9FsWR3uULA==}
+
+  '@ant-design/icons-vue@7.0.1':
+    resolution: {integrity: sha512-eCqY2unfZK6Fe02AwFlDHLfoyEFreP6rBwAZMIJ1LugmfMiVgwWDYlp1YsRugaPtICYOabV1iWxXdP12u9U43Q==}
+    peerDependencies:
+      vue: '>=3.0.3'
 
   '@ant-design/icons@6.3.2':
     resolution: {integrity: sha512-B6O5a5XJ4wjtNOfZejXYwHW5zvKV5gYkjGf11dHGLEbKn0ABDGndo41+gfIiXyTFhvESj4XTotuud33mUFid0g==}
@@ -1377,6 +1385,10 @@ packages:
   '@csstools/css-tokenizer@3.0.4':
     resolution: {integrity: sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==}
     engines: {node: '>=18'}
+
+  '@ctrl/tinycolor@3.6.1':
+    resolution: {integrity: sha512-SITSV6aIXsuVNV3f3O0f2n/cgyEDWoSqtZMYiAmcsYHydcKrOz3gUxB/iXd/Qf08+IZX4KpgNbvUdMBmWz+kcA==}
+    engines: {node: '>=10'}
 
   '@ctrl/tinycolor@4.2.0':
     resolution: {integrity: sha512-kzyuwOAQnXJNLS9PSyrk0CWk35nWJW/zl/6KvnTBMFK65gm7U1/Z5BqjxeapjZCIhQcM/DsrEmcbRwDyXyXK4A==}
@@ -3365,14 +3377,6 @@ packages:
     resolution: {integrity: sha512-bZpge9eSXwa4ToSiqJ7j6KRwhAsneMFoSz3LMWKQDkqimm3D/tbFlrklrs/IOqC8tEcYmXQZJ6N0UrjhBirVCg==}
     peerDependencies:
       vue: ^3.5.0
-
-  '@ylib/cssinjs@1.0.7':
-    resolution: {integrity: sha512-XSmvQKf6G0Z6Hm0hdKkhNBQgf8qE4MvZQlepxnjO2rS+JaWok8vIdrQ6mwdrbf4x9MoFWTehag/ZYC/mTdnbUg==, tarball: https://packages.aliyun.com/6141c43fdd62cdb60fbbdbda/npm/npm-registry/@ylib/cssinjs/-/@ylib/cssinjs-1.0.7.tgz}
-    peerDependencies:
-      vue: '>=3.2.0'
-
-  '@ylib/yucekj-icons@0.1.4':
-    resolution: {integrity: sha512-MpxUAvC2qnkxXVlMYApHkJjh+42khV3ohT5J3ov2inf0ZpsOVTXQfkOmFno8mD/gHpLmnRa5nwD9Lua1B3SphA==, tarball: https://packages.aliyun.com/6141c43fdd62cdb60fbbdbda/npm/npm-registry/@ylib/yucekj-icons/-/@ylib/yucekj-icons-0.1.4.tgz}
 
   abbrev@2.0.0:
     resolution: {integrity: sha512-6/mh1E2u2YgEsCHdY0Yx5oW+61gZU+1vXaoiHHrpKeuRNNgFvS+/jrwHiQhB5apAf5oB7UB7E19ol2R2LKH8hQ==}
@@ -5659,6 +5663,10 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
+  '@ant-design/colors@6.0.0':
+    dependencies:
+      '@ctrl/tinycolor': 3.6.1
+
   '@ant-design/colors@7.2.1':
     dependencies:
       '@ant-design/fast-color': 2.0.6
@@ -5718,6 +5726,12 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
 
   '@ant-design/icons-svg@4.5.0': {}
+
+  '@ant-design/icons-vue@7.0.1(vue@3.5.38(typescript@5.9.3))':
+    dependencies:
+      '@ant-design/colors': 6.0.0
+      '@ant-design/icons-svg': 4.5.0
+      vue: 3.5.38(typescript@5.9.3)
 
   '@ant-design/icons@6.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -6054,6 +6068,8 @@ snapshots:
       '@csstools/css-tokenizer': 3.0.4
 
   '@csstools/css-tokenizer@3.0.4': {}
+
+  '@ctrl/tinycolor@3.6.1': {}
 
   '@ctrl/tinycolor@4.2.0': {}
 
@@ -7875,20 +7891,6 @@ snapshots:
   '@vueuse/shared@14.3.0(vue@3.5.38(typescript@5.9.3))':
     dependencies:
       vue: 3.5.38(typescript@5.9.3)
-
-  '@ylib/cssinjs@1.0.7(vue@3.5.38(typescript@5.9.3))':
-    dependencies:
-      '@emotion/hash': 0.8.0
-      '@emotion/unitless': 0.7.5
-      csstype: 3.2.3
-      stylis: 4.4.0
-      vue: 3.5.38(typescript@5.9.3)
-
-  '@ylib/yucekj-icons@0.1.4(typescript@5.9.3)':
-    dependencies:
-      vue: 3.5.38(typescript@5.9.3)
-    transitivePeerDependencies:
-      - typescript
 
   abbrev@2.0.0: {}
 

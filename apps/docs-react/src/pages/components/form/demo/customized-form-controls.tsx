@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Form, Input, Select } from '@ylib/design-web-react';
+import { Button, Form, Input, Select } from '@sue/design-web-react';
 
 type Currency = 'rmb' | 'dollar';
 

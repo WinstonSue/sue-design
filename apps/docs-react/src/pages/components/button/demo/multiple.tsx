@@ -1,7 +1,7 @@
 import React from 'react';
 import { EllipsisOutlined } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Button, Dropdown, Flex, Space } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Button, Dropdown, Flex, Space } from '@sue/design-web-react';
 
 const onMenuClick: MenuProps['onClick'] = (e) => {
   console.log('click', e);

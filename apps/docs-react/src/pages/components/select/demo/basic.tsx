@@ -1,5 +1,5 @@
 import React from 'react';
-import { Select, Space } from '@ylib/design-web-react';
+import { Select, Space } from '@sue/design-web-react';
 
 const handleChange = (value: string) => {
   console.log(`selected ${value}`);

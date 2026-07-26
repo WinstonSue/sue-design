@@ -1,6 +1,6 @@
 import React from 'react';
 import { LikeOutlined } from '@ant-design/icons';
-import { Col, Row, Statistic } from '@ylib/design-web-react';
+import { Col, Row, Statistic } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Row gutter={16}>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Divider, Typography } from '@ylib/design-web-react';
+import { ConfigProvider, Divider, Typography } from '@sue/design-web-react';
 
 const { Title, Paragraph, Text, Link } = Typography;
 

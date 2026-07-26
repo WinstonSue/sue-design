@@ -1,6 +1,6 @@
 import React from 'react';
 import { ClockCircleOutlined } from '@ant-design/icons';
-import { Timeline } from '@ylib/design-web-react';
+import { Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Timeline

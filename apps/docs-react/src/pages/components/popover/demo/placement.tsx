@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, Flex, Popover } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Flex, Popover } from '@sue/design-web-react';
 
 const text = <span>Title</span>;
 

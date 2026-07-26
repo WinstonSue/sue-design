@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@ylib/design-web": "workspace:^",
+    "@sue/design-web": "workspace:^",
     "vue": "catalog:prod"
   },
   "devDependencies": {

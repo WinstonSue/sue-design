@@ -24,4 +24,4 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with @ylib/design-web dependent dayjs in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with @sue/design-web dependent dayjs in your project. That would be a problem cause locale not working.

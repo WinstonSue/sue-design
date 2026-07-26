@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Radio } from '@ylib/design-web-react';
+import { Button, Radio } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [disabled, setDisabled] = useState(true);

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { App } from '@ylib/design-web'
+import { App } from '@sue/design-web'
 
 const { message, modal, notification } = App.useApp()
 

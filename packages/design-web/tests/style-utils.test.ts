@@ -1,4 +1,4 @@
-import { genCalc } from '@ylib/cssinjs'
+import { genCalc } from '@sue/cssinjs'
 import { describe, expect, it } from 'vitest'
 
 import { genCompactItemStyle } from '../src/style/compact-item'

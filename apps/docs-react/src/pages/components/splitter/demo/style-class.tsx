@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Splitter, Typography } from '@ylib/design-web-react';
-import type { GetProp, SplitterProps } from '@ylib/design-web-react';
+import { Flex, Splitter, Typography } from '@sue/design-web-react';
+import type { GetProp, SplitterProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const Desc: React.FC<Readonly<{ text?: string | number; style?: React.CSSProperties }>> = (

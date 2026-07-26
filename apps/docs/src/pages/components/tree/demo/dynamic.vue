@@ -7,7 +7,7 @@ To load data asynchronously when click to expand a treeNode.
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@ylib/design-web'
+import type { TreeDataNode, TreeProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 type Key = string | number

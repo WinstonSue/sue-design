@@ -4,8 +4,8 @@
 
 ```vue
 <script setup lang="ts">
-import { AlertOutlined, BugOutlined, BulbOutlined } from '@ylib/design-web'
-import { FloatButton } from '@ylib/design-web'
+import { AlertOutlined, BugOutlined, BulbOutlined } from '@sue/design-web'
+import { FloatButton } from '@sue/design-web'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

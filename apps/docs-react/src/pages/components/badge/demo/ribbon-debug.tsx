@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Card, Space } from '@ylib/design-web-react';
+import { Badge, Card, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }}>

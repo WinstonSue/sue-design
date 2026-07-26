@@ -1,7 +1,7 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import type { UploadProps } from '@ylib/design-web-react';
-import { Button, message, Upload } from '@ylib/design-web-react';
+import type { UploadProps } from '@sue/design-web-react';
+import { Button, message, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [messageApi, contextHolder] = message.useMessage();

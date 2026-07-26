@@ -1,6 +1,6 @@
 import React from 'react';
-import { Checkbox } from '@ylib/design-web-react';
-import type { CheckboxOptionType } from '@ylib/design-web-react';
+import { Checkbox } from '@sue/design-web-react';
+import type { CheckboxOptionType } from '@sue/design-web-react';
 
 const options: CheckboxOptionType<string>[] = [
   { label: 'Short', value: 'a' },

@@ -1,7 +1,7 @@
 import React from 'react';
 import { InboxOutlined, PlusOutlined, UploadOutlined } from '@ant-design/icons';
-import { Button, Space, Upload } from '@ylib/design-web-react';
-import type { UploadFile } from '@ylib/design-web-react';
+import { Button, Space, Upload } from '@sue/design-web-react';
+import type { UploadFile } from '@sue/design-web-react';
 
 const { Dragger } = Upload;
 

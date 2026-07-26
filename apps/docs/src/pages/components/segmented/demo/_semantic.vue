@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@ylib/design-web'
+import { AppstoreOutlined, BarsOutlined } from '@sue/design-web'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

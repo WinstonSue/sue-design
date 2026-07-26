@@ -8,8 +8,8 @@ A notification box can appear from the `top` `bottom` `topLeft` `topRight` `bott
 
 ```vue
 <script lang="ts" setup>
-import { BorderBottomOutlined, BorderTopOutlined, RadiusBottomleftOutlined, RadiusBottomrightOutlined, RadiusUpleftOutlined, RadiusUprightOutlined } from '@ylib/design-web'
-import { notification } from '@ylib/design-web'
+import { BorderBottomOutlined, BorderTopOutlined, RadiusBottomleftOutlined, RadiusBottomrightOutlined, RadiusUpleftOutlined, RadiusUprightOutlined } from '@sue/design-web'
+import { notification } from '@sue/design-web'
 
 const [api, ContextHolder] = notification.useNotification()
 

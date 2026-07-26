@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const InternalPanel = notification._InternalPanelDoNotUseOrYouWillBeFired
 </script>

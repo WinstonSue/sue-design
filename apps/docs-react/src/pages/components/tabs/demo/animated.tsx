@@ -1,5 +1,5 @@
 import React from 'react';
-import { Space, Switch, Tabs } from '@ylib/design-web-react';
+import { Space, Switch, Tabs } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [inkBar, setInkBar] = React.useState(true);

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Progress } from '@ylib/design-web-react';
-import type { GetProp, ProgressProps } from '@ylib/design-web-react';
+import { Flex, Progress } from '@sue/design-web-react';
+import type { GetProp, ProgressProps } from '@sue/design-web-react';
 
 const classNames: ProgressProps['classNames'] = {
   root: 'demo-progress-root',

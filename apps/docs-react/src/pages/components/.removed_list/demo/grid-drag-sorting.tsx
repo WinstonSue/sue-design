@@ -3,8 +3,8 @@ import type { DragEndEvent } from '@dnd-kit/core';
 import { DndContext, PointerSensor, useSensor, useSensors } from '@dnd-kit/core';
 import { arrayMove, SortableContext, useSortable } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Card, List } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Card, List } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 const SortableListItem: React.FC<GetProps<typeof List.Item> & { itemKey: number }> = (props) => {
   const { itemKey, style, ...rest } = props;

@@ -10,7 +10,7 @@ You can customize the labels of the transfer buttons, the width and height of th
 
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@ylib/design-web'
+import type { TransferEmits, TransferProps } from '@sue/design-web'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {

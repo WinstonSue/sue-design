@@ -1,5 +1,5 @@
 import React from 'react';
-import { Image, Space } from '@ylib/design-web-react';
+import { Image, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   return (

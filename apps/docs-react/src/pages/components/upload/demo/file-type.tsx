@@ -8,8 +8,8 @@ import {
   PictureTwoTone,
   PlusOutlined,
 } from '@ant-design/icons';
-import { Image, Upload } from '@ylib/design-web-react';
-import type { GetProp, UploadFile, UploadProps } from '@ylib/design-web-react';
+import { Image, Upload } from '@sue/design-web-react';
+import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
 
 type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];
 

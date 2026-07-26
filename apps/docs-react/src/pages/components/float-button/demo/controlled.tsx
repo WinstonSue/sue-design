@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CommentOutlined, CustomerServiceOutlined } from '@ant-design/icons';
-import { FloatButton, Switch } from '@ylib/design-web-react';
+import { FloatButton, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState<boolean>(true);

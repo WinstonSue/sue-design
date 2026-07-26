@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ConfigProvider, TreeSelect } from '@ylib/design-web-react';
+import { ConfigProvider, TreeSelect } from '@sue/design-web-react';
 
 const treeData = [
   {

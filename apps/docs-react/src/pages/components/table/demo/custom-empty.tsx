@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { GetProp } from '@ylib/design-web-react';
-import { Button, ConfigProvider, Empty, Table } from '@ylib/design-web-react';
+import type { GetProp } from '@sue/design-web-react';
+import { Button, ConfigProvider, Empty, Table } from '@sue/design-web-react';
 
 interface DataType {
   key: number;

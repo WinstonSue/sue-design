@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, message } from '@ylib/design-web-react';
+import { ConfigProvider, message } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = message;

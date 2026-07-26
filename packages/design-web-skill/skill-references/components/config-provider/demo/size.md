@@ -8,7 +8,7 @@ Config component size globally.
 
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps, TableProps } from '@ylib/design-web'
+import type { ConfigProviderProps, TableProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 type SizeType = ConfigProviderProps['componentSize']

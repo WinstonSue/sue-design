@@ -8,7 +8,7 @@ Horizontal spacing between adjacent components.
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@ylib/design-web'
+import { UploadOutlined } from '@sue/design-web'
 </script>
 
 <template>

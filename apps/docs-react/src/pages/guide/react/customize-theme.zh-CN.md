@@ -124,7 +124,7 @@ fs.writeFileSync('/path/to/somewhere', cssText);
 当你需要非 React 生命周期消费 Token 变量时，可以通过静态方法 `getDesignToken` 将其导出：
 
 ```jsx
-import { theme } from '@ylib/design-web-react';
+import { theme } from '@sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -134,8 +134,8 @@ const globalToken = getDesignToken();
 `getDesignToken` 和 ConfigProvider 一样，支持传入 `theme` 属性，用于获取指定主题的 Design Token。
 
 ```tsx
-import type { ThemeConfig } from '@ylib/design-web-react';
-import { theme } from '@ylib/design-web-react';
+import type { ThemeConfig } from '@sue/design-web-react';
+import { theme } from '@sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -233,7 +233,7 @@ const theme = {
 基本算法用于将 Seed Token 展开为 Map Token，比如由一个基本色算出一个梯度色板，或者由一个基本的圆角算出各种大小的圆角。算法可以单独使用，也可以任意地组合使用，比如可以将暗色算法和紧凑算法组合使用，得到一个暗色和紧凑相结合的主题。
 
 ```tsx
-import { theme } from '@ylib/design-web-react';
+import { theme } from '@sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 

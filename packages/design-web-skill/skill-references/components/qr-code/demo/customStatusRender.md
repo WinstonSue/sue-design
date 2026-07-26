@@ -8,9 +8,9 @@ You can control the rendering logic of the QR code in different states through t
 
 ```vue
 <script setup lang="ts">
-import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@ylib/design-web'
+import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@sue/design-web'
 
-const value = 'https://@ylib/design-web.com'
+const value = 'https://@sue/design-web.com'
 </script>
 
 <template>

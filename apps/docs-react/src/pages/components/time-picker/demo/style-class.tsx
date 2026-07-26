@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, TimePicker } from '@ylib/design-web-react';
-import type { GetProp, TimePickerProps } from '@ylib/design-web-react';
+import { Flex, TimePicker } from '@sue/design-web-react';
+import type { GetProp, TimePickerProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Alert, Button } from '@ylib/design-web-react';
+import { Alert, Button } from '@sue/design-web-react';
 
 const { ErrorBoundary } = Alert;
 

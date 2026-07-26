@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Divider, InputNumber, message, Space, Switch } from '@ylib/design-web-react';
+import { Button, Divider, InputNumber, message, Space, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [enabled, setEnabled] = React.useState(true);

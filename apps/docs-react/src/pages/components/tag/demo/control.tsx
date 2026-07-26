@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { PlusOutlined } from '@ant-design/icons';
-import type { InputRef } from '@ylib/design-web-react';
-import { Flex, Input, Tag, theme, Tooltip } from '@ylib/design-web-react';
+import type { InputRef } from '@sue/design-web-react';
+import { Flex, Input, Tag, theme, Tooltip } from '@sue/design-web-react';
 
 const tagInputStyle: React.CSSProperties = {
   width: 64,

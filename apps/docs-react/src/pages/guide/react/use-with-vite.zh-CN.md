@@ -53,7 +53,7 @@ $ npm run dev
 
 ```jsx
 import React from 'react';
-import { Button } from '@ylib/design-web-react';
+import { Button } from '@sue/design-web-react';
 
 const App = () => (
   <div className="App">

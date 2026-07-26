@@ -312,7 +312,7 @@ describe('progress', () => {
     })
     // CheckCircleFilled icon should be rendered in indicator
     const indicator = wrapper.find('.yc-progress-indicator')
-    expect(indicator.find('.ycicon').exists()).toBe(true)
+    expect(indicator.find('.anticon').exists()).toBe(true)
   })
 
   it('shows icon for exception status on line', () => {
@@ -320,21 +320,21 @@ describe('progress', () => {
       props: { percent: 50, status: 'exception' },
     })
     const indicator = wrapper.find('.yc-progress-indicator')
-    expect(indicator.find('.ycicon').exists()).toBe(true)
+    expect(indicator.find('.anticon').exists()).toBe(true)
   })
 
   it('shows icon for success on circle', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 100, status: 'success' },
     })
-    expect(wrapper.find('.ycicon-check').exists()).toBe(true)
+    expect(wrapper.find('.anticon-check').exists()).toBe(true)
   })
 
   it('shows icon for exception on circle', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 50, status: 'exception' },
     })
-    expect(wrapper.find('.ycicon-close').exists()).toBe(true)
+    expect(wrapper.find('.anticon-close').exists()).toBe(true)
   })
 
   // ========================= Snapshot =========================

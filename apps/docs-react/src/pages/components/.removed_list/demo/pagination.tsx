@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Avatar, List, Radio, Space } from '@ylib/design-web-react';
+import { Avatar, List, Radio, Space } from '@sue/design-web-react';
 
 type PaginationPosition = 'top' | 'bottom' | 'both';
 

@@ -114,10 +114,10 @@ describe('editable-text', () => {
           })
 
           if (icon) {
-            expect(wrapper.find('.ycicon-smile').exists()).toBe(true)
+            expect(wrapper.find('.anticon-smile').exists()).toBe(true)
           }
           else {
-            expect(wrapper.find('.ycicon-copy').exists()).toBe(true)
+            expect(wrapper.find('.anticon-copy').exists()).toBe(true)
           }
 
           // Mouse enter to show tooltip
@@ -156,12 +156,12 @@ describe('editable-text', () => {
 
           expect(onCopy).toHaveBeenCalled()
 
-          let copiedIcon = '.ycicon-check'
+          let copiedIcon = '.anticon-check'
           if (icon && (icon as any).length > 1) {
-            copiedIcon = '.ycicon-like'
+            copiedIcon = '.anticon-like'
           }
           else {
-            copiedIcon = '.ycicon-check'
+            copiedIcon = '.anticon-check'
           }
 
           expect(wrapper.find(copiedIcon).exists()).toBe(true)

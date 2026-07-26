@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, Flex } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Flex } from '@sue/design-web-react';
 import { useResponsive } from 'antd-style';
 
 const App: React.FC = () => {

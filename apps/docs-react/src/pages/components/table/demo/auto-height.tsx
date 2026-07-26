@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Flex, Switch, Table } from '@ylib/design-web-react';
-import type { GetRef, TableColumnsType, TableProps } from '@ylib/design-web-react';
+import { Flex, Switch, Table } from '@sue/design-web-react';
+import type { GetRef, TableColumnsType, TableProps } from '@sue/design-web-react';
 
 // ===================== HOC =====================
 const measureClassNames = {

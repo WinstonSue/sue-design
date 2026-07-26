@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@ylib/design-web'
+import type { CollapseProps } from '@sue/design-web'
 import { h } from 'vue'
 
 const text

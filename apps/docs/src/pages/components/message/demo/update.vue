@@ -7,7 +7,7 @@ Update message content with unique `key`.
 </docs>
 
 <script setup lang="ts">
-import { message } from '@ylib/design-web'
+import { message } from '@sue/design-web'
 
 const key = 'updatable'
 

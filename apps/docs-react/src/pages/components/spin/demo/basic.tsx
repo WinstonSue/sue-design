@@ -1,5 +1,5 @@
 import React from 'react';
-import { Spin } from '@ylib/design-web-react';
+import { Spin } from '@sue/design-web-react';
 
 const App: React.FC = () => <Spin />;
 

@@ -1,5 +1,5 @@
 {
-  "name": "@ylib/design-spec",
+  "name": "@sue/design-spec",
   "version": "0.1.0",
   "description": "Ylib Design 规范资产包：中立设计规范、语义组件与 token 资产",
   "type": "module",

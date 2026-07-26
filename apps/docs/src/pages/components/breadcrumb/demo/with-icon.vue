@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@ylib/design-web'
+import { HomeOutlined, UserOutlined } from '@sue/design-web'
 import { h } from 'vue'
 
 const items = [

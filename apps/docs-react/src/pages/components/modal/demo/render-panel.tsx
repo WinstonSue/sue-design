@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Modal, Space, Typography } from '@ylib/design-web-react';
-import type { ModalFuncProps } from '@ylib/design-web-react';
+import { Button, Modal, Space, Typography } from '@sue/design-web-react';
+import type { ModalFuncProps } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = Modal;

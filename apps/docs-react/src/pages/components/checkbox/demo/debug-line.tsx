@@ -1,5 +1,5 @@
 import React from 'react';
-import { Checkbox, ConfigProvider, Radio, Space } from '@ylib/design-web-react';
+import { Checkbox, ConfigProvider, Radio, Space } from '@sue/design-web-react';
 
 const sharedStyle: React.CSSProperties = {
   border: '1px solid red',

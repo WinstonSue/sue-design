@@ -7,7 +7,7 @@ Shows a loading indicator while the contents of the card is being fetched.
 </docs>
 
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ylib/design-web'
+import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const loading = ref(true)

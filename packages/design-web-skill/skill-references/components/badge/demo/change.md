@@ -8,7 +8,7 @@ The count will be animated as it changes.
 
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@ylib/design-web'
+import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const count = ref(5)

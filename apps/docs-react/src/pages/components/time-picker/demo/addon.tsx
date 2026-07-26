@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, TimePicker } from '@ylib/design-web-react';
+import { Button, TimePicker } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

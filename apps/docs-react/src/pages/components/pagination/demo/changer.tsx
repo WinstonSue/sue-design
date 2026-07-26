@@ -1,6 +1,6 @@
 import React from 'react';
-import type { PaginationProps } from '@ylib/design-web-react';
-import { Pagination } from '@ylib/design-web-react';
+import type { PaginationProps } from '@sue/design-web-react';
+import { Pagination } from '@sue/design-web-react';
 
 const onShowSizeChange: PaginationProps['onShowSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize);

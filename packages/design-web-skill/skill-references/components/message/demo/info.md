@@ -8,7 +8,7 @@ Static methods cannot consume Context provided by `ConfigProvider`. When enable 
 
 ```vue
 <script setup lang="ts">
-import { message } from '@ylib/design-web'
+import { message } from '@sue/design-web'
 
 function info() {
   message.info('This is an info message')

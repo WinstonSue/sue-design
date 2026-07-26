@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@ylib/design-web'
+import type { ConfigProviderProps } from '@sue/design-web'
 
 interface Props {
   direction: ConfigProviderProps['direction']

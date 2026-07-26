@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { Button, Input, Tooltip } from '@ylib/design-web-react';
-import type { TextAreaRef } from '@ylib/design-web-react/input/TextArea';
+import { Button, Input, Tooltip } from '@sue/design-web-react';
+import type { TextAreaRef } from '@sue/design-web-react/input/TextArea';
 
 const { TextArea } = Input;
 

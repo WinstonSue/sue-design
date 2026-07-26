@@ -1,6 +1,6 @@
 import React from 'react';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Col, ConfigProvider, Flex, Menu, Row, Space, Typography } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Col, ConfigProvider, Flex, Menu, Row, Space, Typography } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const { Title, Paragraph } = Typography;

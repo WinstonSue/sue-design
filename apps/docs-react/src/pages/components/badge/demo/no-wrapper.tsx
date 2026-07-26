@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ClockCircleOutlined } from '@ant-design/icons';
-import { Badge, Space, Switch } from '@ylib/design-web-react';
+import { Badge, Space, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [show, setShow] = useState(true);

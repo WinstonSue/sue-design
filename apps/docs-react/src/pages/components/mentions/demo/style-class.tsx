@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Mentions } from '@ylib/design-web-react';
-import type { GetProp, MentionsProps } from '@ylib/design-web-react';
+import { Flex, Mentions } from '@sue/design-web-react';
+import type { GetProp, MentionsProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

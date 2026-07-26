@@ -1,7 +1,7 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genFocusOutline, genFocusStyle, resetComponent, textEllipsis } from '../../style'
 import { genNoMotionStyle } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { FrownOutlined, SmileOutlined } from '@ant-design/icons';
-import { Flex, Slider } from '@ylib/design-web-react';
+import { Flex, Slider } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import { clsx } from 'clsx';
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CloseSquareFilled } from '@ant-design/icons';
-import { Mentions } from '@ylib/design-web-react';
+import { Mentions } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = useState('hello world');

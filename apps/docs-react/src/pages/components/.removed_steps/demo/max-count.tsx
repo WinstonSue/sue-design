@@ -1,7 +1,7 @@
 import React from 'react';
 import { LeftOutlined, RightOutlined } from '@ant-design/icons';
-import type { InputNumberProps } from '@ylib/design-web-react';
-import { Button, Flex, InputNumber, Steps, Typography } from '@ylib/design-web-react';
+import type { InputNumberProps } from '@sue/design-web-react';
+import { Button, Flex, InputNumber, Steps, Typography } from '@sue/design-web-react';
 
 const genItems = (count: number) =>
   Array.from({ length: count }, (_, index) => ({ title: `Step ${index + 1}` }));

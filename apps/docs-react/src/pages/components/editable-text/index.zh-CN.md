@@ -13,7 +13,7 @@ group:
 - 需要在列表、详情页中直接编辑短文本时
 - 需要复制 / 省略展示时
 
-与 Vue 包 `@ylib/design-web` 的 `EditableText` / `EditableParagraph` 对齐。
+与 Vue 包 `@sue/design-web` 的 `EditableText` / `EditableParagraph` 对齐。
 
 ## 代码演示 {#examples}
 

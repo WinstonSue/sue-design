@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Drawer, Flex, Modal, Watermark } from '@ylib/design-web-react';
+import { Button, Drawer, Flex, Modal, Watermark } from '@sue/design-web-react';
 
 const style: React.CSSProperties = {
   height: 300,

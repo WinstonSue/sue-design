@@ -1,5 +1,10 @@
 import * as React from 'react';
 import { clsx } from 'clsx';
+import {
+  createFromIconfontCN as antCreateFromIconfontCN,
+  getTwoToneColor as antGetTwoToneColor,
+  setTwoToneColor as antSetTwoToneColor,
+} from '@ant-design/icons';
 
 /**
  * Icon layer for Vue `_util/icons` parity.
@@ -17,32 +22,18 @@ export interface DesignIconProps extends React.HTMLAttributes<HTMLSpanElement> {
   rotate?: number;
 }
 
-let twoToneColor = '#1677ff';
-let yuceIconSpriteLoaded = false;
-
-function ensureYuceIconSprite() {
-  if (yuceIconSpriteLoaded || typeof document === 'undefined') {
-    return;
-  }
-  yuceIconSpriteLoaded = true;
-  void import('@ylib/yucekj-icons').catch(() => {
-    yuceIconSpriteLoaded = false;
-  });
-}
-
 export function setTwoToneColor(color: string) {
-  twoToneColor = color;
+  antSetTwoToneColor(color);
 }
 
 export function getTwoToneColor() {
-  return twoToneColor;
+  return antGetTwoToneColor();
 }
 
 export const DesignIcon: React.FC<DesignIconProps> = (props) => {
-  const { name, legacyName, component: Comp, type, spin, rotate, className, style, twoToneColor: propColor, ...rest } = props;
+  const { name: _name, legacyName, component: Comp, type: _type, spin, rotate, className, style, twoToneColor: _propColor, ...rest } = props;
   const classes = clsx(
     'ycicon',
-    'yuce-icon',
     legacyName && `ycicon-${legacyName}`,
     spin && 'ycicon-spin',
     className,
@@ -53,26 +44,6 @@ export const DesignIcon: React.FC<DesignIconProps> = (props) => {
   };
   if (Comp) {
     return <Comp className={classes} style={mergedStyle} {...rest} />;
-  }
-
-  const iconKey = type || name;
-  if (iconKey) {
-    ensureYuceIconSprite();
-    const href = `#yuce-${iconKey}`;
-    return (
-      <svg
-        className={classes}
-        style={mergedStyle}
-        aria-hidden={(rest['aria-hidden'] as boolean | undefined) ?? true}
-        focusable="false"
-        width="1em"
-        height="1em"
-        fill={propColor || twoToneColor || 'currentColor'}
-        {...(rest as any)}
-      >
-        <use href={href} xlinkHref={href} />
-      </svg>
-    );
   }
 
   return (
@@ -89,13 +60,7 @@ DesignIcon.displayName = 'DesignIcon';
 export const Icon = DesignIcon;
 export default Icon;
 
-export function createFromIconfontCN() {
-  const IconFont: React.FC<{ type?: string; className?: string; style?: React.CSSProperties }> = (props) => (
-    <DesignIcon {...props} name={props.type} legacyName={props.type?.replace(/^icon-/, '')} />
-  );
-  IconFont.displayName = 'YcIconFont';
-  return IconFont;
-}
+export const createFromIconfontCN = antCreateFromIconfontCN;
 
 export { default as AppstoreOutlined } from '@ant-design/icons/AppstoreOutlined';
 export { default as AlertOutlined } from '@ant-design/icons/AlertOutlined';
@@ -230,8 +195,8 @@ export { default as SwapRightOutlined } from '@ant-design/icons/SwapRightOutline
 export { default as SyncOutlined } from '@ant-design/icons/SyncOutlined';
 export { default as TeamOutlined } from '@ant-design/icons/TeamOutlined';
 export { default as ThunderboltOutlined } from '@ant-design/icons/ThunderboltOutlined';
-export { default as TwitterOutlined } from '@ant-design/icons/TwitterOutlined';
 export { default as UndoOutlined } from '@ant-design/icons/UndoOutlined';
+export { default as TwitterOutlined } from '@ant-design/icons/TwitterOutlined';
 export { default as UpOutlined } from '@ant-design/icons/UpOutlined';
 export { default as UploadOutlined } from '@ant-design/icons/UploadOutlined';
 export { default as UserOutlined } from '@ant-design/icons/UserOutlined';

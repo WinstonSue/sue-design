@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Mentions } from '@ylib/design-web-react';
+import { ConfigProvider, Mentions } from '@sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalMentions } = Mentions;
 

@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { MenuToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 
 const getHorizontalStyle: GenerateStyle<MenuToken, CSSObject> = (token) => {
   const {

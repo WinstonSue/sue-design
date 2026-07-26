@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { InputToken } from './token'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { mergeToken } from '../../theme/internal'
 
 export const genHoverStyle: GenerateStyle<InputToken, CSSObject> = token => ({

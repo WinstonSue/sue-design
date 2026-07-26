@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CarryOutOutlined } from '@ant-design/icons';
-import { Space, Switch, TreeSelect } from '@ylib/design-web-react';
+import { Space, Switch, TreeSelect } from '@sue/design-web-react';
 
 const treeData = [
   {

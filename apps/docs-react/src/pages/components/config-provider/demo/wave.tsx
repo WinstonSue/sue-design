@@ -1,7 +1,7 @@
 import React from 'react';
 import { HappyProvider } from '@ant-design/happy-work-theme';
-import { Button, ConfigProvider, Flex } from '@ylib/design-web-react';
-import type { ConfigProviderProps, GetProp } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Flex } from '@sue/design-web-react';
+import type { ConfigProviderProps, GetProp } from '@sue/design-web-react';
 
 type WaveConfig = GetProp<ConfigProviderProps, 'wave'>;
 

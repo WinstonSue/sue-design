@@ -1319,7 +1319,7 @@
   "language": "en-US",
   "source": {
     "componentsDir": "apps/docs/src/pages/components",
-    "repo": "repos/@ylib/design-web"
+    "repo": "repos/@sue/design-web"
   },
   "totals": {
     "components": 56,

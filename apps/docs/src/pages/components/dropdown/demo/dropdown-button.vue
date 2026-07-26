@@ -7,9 +7,9 @@ A button is on the left, and a related functional menu is on the right. You can 
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

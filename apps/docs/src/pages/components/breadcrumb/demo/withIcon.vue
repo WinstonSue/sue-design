@@ -7,8 +7,8 @@ The icon should be placed in front of the text.
 </docs>
 
 <script lang="ts" setup>
-import type { BreadcrumbItemType } from '@ylib/design-web'
-import { HomeOutlined, UserOutlined } from '@ylib/design-web'
+import type { BreadcrumbItemType } from '@sue/design-web'
+import { HomeOutlined, UserOutlined } from '@sue/design-web'
 
 const items: BreadcrumbItemType[] = [
   {

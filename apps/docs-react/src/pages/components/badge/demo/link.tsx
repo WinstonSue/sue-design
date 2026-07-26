@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar, Badge } from '@ylib/design-web-react';
+import { Avatar, Badge } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <a href="#">

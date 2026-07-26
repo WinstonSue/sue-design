@@ -1,6 +1,6 @@
 import React from 'react';
 import { CloseCircleOutlined, SyncOutlined } from '@ant-design/icons';
-import { ConfigProvider, Flex, Tag, theme } from '@ylib/design-web-react';
+import { ConfigProvider, Flex, Tag, theme } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="small" align="start">

@@ -1,6 +1,6 @@
 import React from 'react';
 import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@ant-design/icons';
-import { Input, Tooltip } from '@ylib/design-web-react';
+import { Input, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

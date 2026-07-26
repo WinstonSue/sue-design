@@ -7,7 +7,7 @@ Using `info.from` of `disabledDate` to limit the dynamic date range selection.
 </docs>
 
 <script setup lang="ts">
-import type { DatePickerProps } from '@ylib/design-web'
+import type { DatePickerProps } from '@sue/design-web'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()

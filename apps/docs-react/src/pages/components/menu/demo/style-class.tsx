@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Menu } from '@ylib/design-web-react';
-import type { GetProp, MenuProps } from '@ylib/design-web-react';
+import { Flex, Menu } from '@sue/design-web-react';
+import type { GetProp, MenuProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

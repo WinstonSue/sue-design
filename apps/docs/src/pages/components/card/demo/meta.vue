@@ -7,7 +7,7 @@ A Card that supports `cover`, `avatar`, `title` and `description`.
 </docs>
 
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ylib/design-web'
+import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web'
 </script>
 
 <template>

@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { TimePickerProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { TimePickerProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { useToken } = theme
 const { token } = useToken()

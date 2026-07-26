@@ -11,7 +11,7 @@ treeData Table using CheckStrictly: false & preserveSelectedRowKeys: true exampl
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 interface DataType {

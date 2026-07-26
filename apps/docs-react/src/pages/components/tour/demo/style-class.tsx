@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { Button, Divider, Flex, Space, Tour } from '@ylib/design-web-react';
-import type { GetProp, TourProps, TourStepProps } from '@ylib/design-web-react';
+import { Button, Divider, Flex, Space, Tour } from '@sue/design-web-react';
+import type { GetProp, TourProps, TourStepProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const btnProps: {

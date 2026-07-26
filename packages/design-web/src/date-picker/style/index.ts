@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { ComponentToken, PanelComponentToken, PickerPanelToken, PickerToken } from './token'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genPlaceholderStyle, initInputToken } from '../../input/style'
 import { genFocusOutline, resetComponent, textEllipsis } from '../../style'
 import { genCompactItemStyle } from '../../style/compact-item'

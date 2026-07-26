@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import * as DesignWeb from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import * as DesignWeb from '@sue/design-web'
+import { message } from '@sue/design-web'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 

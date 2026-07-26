@@ -11,7 +11,7 @@ Rows can be selectable by making first column as a selectable column. You can us
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 interface DataType {

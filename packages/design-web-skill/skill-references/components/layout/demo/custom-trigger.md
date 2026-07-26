@@ -8,15 +8,15 @@ If you want to use a customized trigger, you can hide the default one.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 import {
   MenuFoldOutlined,
   MenuUnfoldOutlined,
   UploadOutlined,
   UserOutlined,
   VideoCameraOutlined,
-} from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+} from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

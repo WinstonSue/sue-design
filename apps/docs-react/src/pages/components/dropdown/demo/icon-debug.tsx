@@ -1,6 +1,6 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { Button, Dropdown, Space } from '@ylib/design-web-react';
+import { Button, Dropdown, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

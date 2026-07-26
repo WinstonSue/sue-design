@@ -8,7 +8,7 @@ description: Display the current location within a hierarchy. And allow going ba
 - Use Breadcrumb to show the current page location inside a hierarchy. See `demo/basic.md`.
 - Use icons, params, or custom separators when route labels need richer context. See `demo/withIcon.md`, `demo/withParams.md`, and `demo/separator.md`.
 - Use dropdown breadcrumb items when a hierarchy level has sibling navigation choices. See `demo/overlay.md`.
-- For process progress, use the `step` scenario in `@ylib/design-web-scenarios`; prefer Anchor for in-page section navigation.
+- For process progress, use the `step` scenario in `@sue/design-web-scenarios`; prefer Anchor for in-page section navigation.
 
 ## Demos
 

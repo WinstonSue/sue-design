@@ -8,8 +8,8 @@ Generating a set of Tags by array, you can add and remove dynamically.
 
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { PlusOutlined } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import { PlusOutlined } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { ref, watch } from 'vue'
 
 const tagInputStyle: CSSProperties = {

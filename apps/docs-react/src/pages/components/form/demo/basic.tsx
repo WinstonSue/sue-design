@@ -1,6 +1,6 @@
 import React from 'react';
-import type { FormProps } from '@ylib/design-web-react';
-import { Button, Checkbox, Form, Input } from '@ylib/design-web-react';
+import type { FormProps } from '@sue/design-web-react';
+import { Button, Checkbox, Form, Input } from '@sue/design-web-react';
 
 type FieldType = {
   username?: string;

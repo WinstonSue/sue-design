@@ -1,6 +1,6 @@
 import React from 'react';
 import ClockCircleOutlined from '@ant-design/icons/ClockCircleOutlined';
-import { Input, Space } from '@ylib/design-web-react';
+import { Input, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }}>

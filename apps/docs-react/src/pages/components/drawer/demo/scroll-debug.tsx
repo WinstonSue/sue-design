@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Drawer, Modal, Space, Switch } from '@ylib/design-web-react';
+import { Drawer, Modal, Space, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [drawer, setDrawer] = useState(false);

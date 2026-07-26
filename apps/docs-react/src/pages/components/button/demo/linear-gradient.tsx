@@ -1,6 +1,6 @@
 import React from 'react';
 import { AntDesignOutlined } from '@ant-design/icons';
-import { Button, ConfigProvider, Space } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Space } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyle = createStyles(({ prefixCls, css }) => ({

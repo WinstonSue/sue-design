@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ExclamationCircleOutlined } from '@ant-design/icons';
-import { Button, Modal, Space } from '@ylib/design-web-react';
+import { Button, Modal, Space } from '@sue/design-web-react';
 
 const LocalizedModal = () => {
   const [open, setOpen] = useState(false);

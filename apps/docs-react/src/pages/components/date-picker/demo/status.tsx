@@ -1,5 +1,5 @@
 import React from 'react';
-import { DatePicker, Space } from '@ylib/design-web-react';
+import { DatePicker, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }}>

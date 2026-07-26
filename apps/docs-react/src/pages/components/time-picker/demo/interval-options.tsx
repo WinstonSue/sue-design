@@ -1,5 +1,5 @@
 import React from 'react';
-import { TimePicker } from '@ylib/design-web-react';
+import { TimePicker } from '@sue/design-web-react';
 
 const App: React.FC = () => <TimePicker minuteStep={15} secondStep={10} hourStep={1} />;
 

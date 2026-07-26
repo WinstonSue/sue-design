@@ -1,6 +1,6 @@
 import React from 'react';
-import { Cascader } from '@ylib/design-web-react';
-import type { CascaderProps, GetProp } from '@ylib/design-web-react';
+import { Cascader } from '@sue/design-web-react';
+import type { CascaderProps, GetProp } from '@sue/design-web-react';
 
 type DefaultOptionType = GetProp<CascaderProps, 'options'>[number];
 

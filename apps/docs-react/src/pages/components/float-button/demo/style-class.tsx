@@ -1,7 +1,7 @@
 import React from 'react';
 import { QuestionCircleOutlined } from '@ant-design/icons';
-import { FloatButton } from '@ylib/design-web-react';
-import type { FloatButtonProps, GetProp } from '@ylib/design-web-react';
+import { FloatButton } from '@sue/design-web-react';
+import type { FloatButtonProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

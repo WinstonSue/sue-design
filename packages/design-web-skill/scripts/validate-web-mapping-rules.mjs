@@ -21,8 +21,8 @@ for (const [index, rule] of webMappingRules.rules.entries()) {
     continue;
   }
 
-  if (rule.importSource !== "@ylib/design-web") {
-    errors.push(`${label} importSource must be @ylib/design-web`);
+  if (rule.importSource !== "@sue/design-web") {
+    errors.push(`${label} importSource must be @sue/design-web`);
   }
 
   if (!validRenderStrategies.has(rule.renderStrategy)) {

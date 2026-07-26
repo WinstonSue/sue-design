@@ -1,6 +1,6 @@
 import React from 'react';
-import { Select, Tag } from '@ylib/design-web-react';
-import type { SelectProps } from '@ylib/design-web-react';
+import { Select, Tag } from '@sue/design-web-react';
+import type { SelectProps } from '@sue/design-web-react';
 
 type TagRender = SelectProps['tagRender'];
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import { EyeInvisibleOutlined, EyeTwoTone } from '@ant-design/icons';
-import { Button, Input, Space } from '@ylib/design-web-react';
+import { Button, Input, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [passwordVisible, setPasswordVisible] = React.useState(false);

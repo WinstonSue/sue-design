@@ -8,7 +8,7 @@ Update content with a unique key.
 
 ```vue
 <script setup lang="ts">
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const key = 'updatable'
 

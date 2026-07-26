@@ -1,7 +1,7 @@
 import React from 'react';
-import { Collapse, ConfigProvider } from '@ylib/design-web-react';
+import { Collapse, ConfigProvider } from '@sue/design-web-react';
 /** Test usage. Do not use in your production. */
-import type { CollapseProps } from '@ylib/design-web-react';
+import type { CollapseProps } from '@sue/design-web-react';
 
 const text = `Ant Design! `.repeat(26);
 

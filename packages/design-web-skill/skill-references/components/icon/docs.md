@@ -105,7 +105,7 @@ When enable `layer`, icon style may deprioritize `@layer antd` and cause all com
 
 This problem can be resolved by two steps below:
 
-1. use `@ylib/design-web` with `@@ylib/design-web`.
+1. use `@sue/design-web` with `@@sue/design-web`.
 2. stop to use static methods of `message`, `Modal` and `notification`. use hooks version or `App` provided instance.
 
 If you must use static methods, you can put any of icon components just under `App`, what helps to avoid style impact caused by static methods.

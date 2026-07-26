@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Switch by passing o
 </docs>
 
 <script setup lang="ts">
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

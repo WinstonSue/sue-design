@@ -7,12 +7,12 @@ Components which need localization support are listed here, you can toggle the l
 </docs>
 
 <script setup lang="ts">
-import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@ylib/design-web'
+import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web'
 
-import { EllipsisOutlined } from '@ylib/design-web'
-import { Modal, theme } from '@ylib/design-web'
-import enUS from '@ylib/design-web/locale/en_US'
-import zhCN from '@ylib/design-web/locale/zh_CN'
+import { EllipsisOutlined } from '@sue/design-web'
+import { Modal, theme } from '@sue/design-web'
+import enUS from '@sue/design-web/locale/en_US'
+import zhCN from '@sue/design-web/locale/zh_CN'
 import dayjs from 'dayjs'
 import { reactive, ref, shallowRef, watch } from 'vue'
 import 'dayjs/locale/zh-cn'

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, InputNumber, Space } from '@ylib/design-web-react';
+import { ConfigProvider, InputNumber, Space } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider

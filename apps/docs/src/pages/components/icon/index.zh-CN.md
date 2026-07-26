@@ -10,9 +10,9 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*xEDOTJx2DEkAAA
 
 ## 使用方法 {#how-to-use}
 
-使用图标组件，你需要安装 [@ylib/design-web](https://www.npmjs.com/package/@ylib/design-web) 图标组件包：
+使用图标组件，你需要安装 [@sue/design-web](https://www.npmjs.com/package/@sue/design-web) 图标组件包：
 
-<InstallDependencies npm='npm install @ylib/design-web' yarn='yarn add @ylib/design-web' pnpm='pnpm install @ylib/design-web' bun='bun add @ylib/design-web'></InstallDependencies>
+<InstallDependencies npm='npm install @sue/design-web' yarn='yarn add @sue/design-web' pnpm='pnpm install @sue/design-web' bun='bun add @sue/design-web'></InstallDependencies>
 
 ## 图标列表 {#list-of-icons}
 
@@ -44,7 +44,7 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*xEDOTJx2DEkAAA
 
 ```vue
 <script setup>
-import { StarFilled, StarOutlined, StarTwoTone } from '@ylib/design-web'
+import { StarFilled, StarOutlined, StarTwoTone } from '@sue/design-web'
 </script>
 
 <template>
@@ -76,7 +76,7 @@ import { StarFilled, StarOutlined, StarTwoTone } from '@ylib/design-web'
 
 ```vue
 <script lang="ts" setup>
-    import { MessageOutlined } from '@ylib/design-web'
+    import { MessageOutlined } from '@sue/design-web'
 </script>
 <template>
     <MessageOutlined style="fontSize: 16px; color: #08c" />
@@ -88,7 +88,7 @@ import { StarFilled, StarOutlined, StarTwoTone } from '@ylib/design-web'
 对于双色图标，可以通过使用 `getTwoToneColor` 和 `setTwoToneColor(colorString)` 来全局设置图标主色。
 
 ```jsx
-import { getTwoToneColor, setTwoToneColor } from '@ylib/design-web'
+import { getTwoToneColor, setTwoToneColor } from '@sue/design-web'
 
 setTwoToneColor('#eb2f96')
 getTwoToneColor // #eb2f96
@@ -99,7 +99,7 @@ getTwoToneColor // #eb2f96
 我们提供了一个 `createFromIconfontCN` 方法，方便开发者调用在 [iconfont.cn](http://iconfont.cn/) 上自行管理的图标。
 
 ```js
-import { createFromIconfontCN } from '@ylib/design-web'
+import { createFromIconfontCN } from '@sue/design-web'
 
 const MyIcon = createFromIconfontCN({
   scriptUrl: '//at.alicdn.com/t/font_8d5l8fzk5b87iudi.js', // 在 iconfont.cn 上生成
@@ -167,7 +167,7 @@ module.exports = {
 
 这个问题可以通过以下两步解决：
 
-1. 使用 `@ylib/design-web` 配合 `@ylib/design-web`。
+1. 使用 `@sue/design-web` 配合 `@sue/design-web`。
 2. 停止使用 `message`, `Modal` 和 `notification` 的静态方法，改为使用 hooks 版本或 App 提供的实例。
 
 如果无法避免使用静态方法，可以在 App 组件下立刻使用任一一个 icon 组件，以规避静态方法对样式的影响。

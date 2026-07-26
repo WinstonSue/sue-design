@@ -7,8 +7,8 @@ If you need several buttons, we recommend that you use 1 primary button + n seco
 </docs>
 
 <script setup lang="ts">
-import type { MenuEmits } from '@ylib/design-web'
-import { EllipsisOutlined } from '@ylib/design-web'
+import type { MenuEmits } from '@sue/design-web'
+import { EllipsisOutlined } from '@sue/design-web'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)

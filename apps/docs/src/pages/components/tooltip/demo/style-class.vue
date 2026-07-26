@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of Tooltip by passing 
 </docs>
 
 <script setup lang="ts">
-import type { TooltipProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { TooltipProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

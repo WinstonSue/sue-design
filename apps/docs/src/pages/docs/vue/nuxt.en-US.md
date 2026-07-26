@@ -2,35 +2,35 @@
 title: Nuxt
 ---
 
-`@ylib/design-web/nuxt` is the official Nuxt module for `@ylib/design-web`.
+`@sue/design-web/nuxt` is the official Nuxt module for `@sue/design-web`.
 
 ## Version Requirements
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @ylib/design-web >= 1.0.4
-- @ylib/design-web >= 1.0.1
+- @sue/design-web >= 1.0.4
+- @sue/design-web >= 1.0.1
 
 ## Installation
 
 ```shell
-npx nuxi@latest module add @ylib/design-web/nuxt
+npx nuxi@latest module add @sue/design-web/nuxt
 ```
 
 Or install dependencies manually:
 
 <InstallDependencies
-  npm='$ npm i -D @ylib/design-web/nuxt @ylib/design-web @ylib/design-web'
-  yarn='$ yarn add -D @ylib/design-web/nuxt @ylib/design-web @ylib/design-web'
-  pnpm='$ pnpm add -D @ylib/design-web/nuxt @ylib/design-web @ylib/design-web'
-  bun='$ bun add -D @ylib/design-web/nuxt @ylib/design-web @ylib/design-web'
+  npm='$ npm i -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
+  yarn='$ yarn add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
+  pnpm='$ pnpm add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
+  bun='$ bun add -D @sue/design-web/nuxt @sue/design-web @sue/design-web'
 />
 
 ## Configuration
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@ylib/design-web/nuxt'],
+  modules: ['@sue/design-web/nuxt'],
   antd: {
     icon: true,
   },
@@ -56,7 +56,7 @@ Add reset styles:
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@ylib/design-web/dist/reset.css'],
+  css: ['@sue/design-web/dist/reset.css'],
 })
 ```
 
@@ -65,8 +65,8 @@ If you use zero-runtime theme mode (recommended), also include:
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@ylib/design-web/dist/reset.css',
-    '@ylib/design-web/dist/antd.css',
+    '@sue/design-web/dist/reset.css',
+    '@sue/design-web/dist/antd.css',
   ],
 })
 ```
@@ -75,7 +75,7 @@ export default defineNuxtConfig({
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `icon` | `boolean` | `false` | Enable auto-registration for `@ylib/design-web`. |
+| `icon` | `boolean` | `false` | Enable auto-registration for `@sue/design-web`. |
 | `prefix` | `string` | `'A'` | Prefix for all auto-registered components. |
 | `include` | `ComponentName[]` | `undefined` | Only register listed components. Higher priority than `exclude`. |
 | `exclude` | `ComponentName[]` | `undefined` | Exclude listed components when `include` is not set. |
@@ -92,13 +92,13 @@ Notes:
 `assets/entry.css`
 
 ```css
-@import "@ylib/design-web/dist/reset.css";
+@import "@sue/design-web/dist/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@ylib/design-web/nuxt'],
+  modules: ['@sue/design-web/nuxt'],
   css: ['~/assets/entry.css'],
   antd: {
     prefix: 'A',

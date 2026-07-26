@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Segmented } from '@ylib/design-web-react';
+import { Segmented } from '@sue/design-web-react';
 
 const Demo: React.FC = () => {
   const [foo, setFoo] = useState<string | number>('AND');

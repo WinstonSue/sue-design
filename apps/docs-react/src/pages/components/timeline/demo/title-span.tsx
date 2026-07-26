@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Timeline, Typography } from '@ylib/design-web-react';
-import type { TimelineProps } from '@ylib/design-web-react';
+import { Flex, Timeline, Typography } from '@sue/design-web-react';
+import type { TimelineProps } from '@sue/design-web-react';
 
 const items: TimelineProps['items'] = [
   { title: '05:10', content: 'Create a services' },

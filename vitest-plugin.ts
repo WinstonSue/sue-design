@@ -27,9 +27,9 @@ export default defineConfig({
       '@vue/test-utils': resolvePath('./packages/design-web/node_modules/@vue/test-utils/dist/vue-test-utils.esm-bundler.mjs'),
       'vue/server-renderer': resolvePath('./packages/design-web/node_modules/vue/server-renderer/index.js'),
       'vue': resolvePath('./packages/design-web/node_modules/vue/dist/vue.runtime.esm-bundler.js'),
-      '@ylib/cssinjs/cssinjs-utils': resolvePath('./packages/cssinjs/src/cssinjs-utils/index.ts'),
-      '@ylib/cssinjs': resolvePath('./packages/cssinjs/src/index.ts'),
-      '@ylib/design-web': resolvePath('./packages/design-web/src/index.ts'),
+      '@sue/cssinjs/cssinjs-utils': resolvePath('./packages/cssinjs/src/cssinjs-utils/index.ts'),
+      '@sue/cssinjs': resolvePath('./packages/cssinjs/src/index.ts'),
+      '@sue/design-web': resolvePath('./packages/design-web/src/index.ts'),
     },
   },
 })

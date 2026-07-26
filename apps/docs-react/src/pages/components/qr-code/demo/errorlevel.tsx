@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { QRCodeProps } from '@ylib/design-web-react';
-import { QRCode, Segmented } from '@ylib/design-web-react';
+import type { QRCodeProps } from '@sue/design-web-react';
+import { QRCode, Segmented } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [level, setLevel] = useState<QRCodeProps['errorLevel']>('L');

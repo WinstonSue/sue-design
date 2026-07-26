@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Slider, Typography } from '@ylib/design-web-react';
+import { Slider, Typography } from '@sue/design-web-react';
 
 const { Paragraph } = Typography;
 

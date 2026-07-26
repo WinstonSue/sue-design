@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { BadgeToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { prepareComponentToken, prepareToken } from '.'
 import { resetComponent } from '../../style'
 import { genPresetColor, genStyleHooks } from '../../theme/internal'

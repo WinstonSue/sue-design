@@ -6,7 +6,7 @@ import {
   ExclamationCircleOutlined,
   SyncOutlined,
 } from '@ant-design/icons';
-import { Divider, Flex, Tag } from '@ylib/design-web-react';
+import { Divider, Flex, Tag } from '@sue/design-web-react';
 
 const variants = ['filled', 'solid', 'outlined'] as const;
 const presets = [

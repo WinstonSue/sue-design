@@ -1,5 +1,5 @@
 import React from 'react';
-import { Form, InputNumber } from '@ylib/design-web-react';
+import { Form, InputNumber } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Form layout="vertical" style={{ maxWidth: 320 }}>

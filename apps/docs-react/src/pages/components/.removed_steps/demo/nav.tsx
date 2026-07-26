@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, Steps } from '@ylib/design-web-react';
+import { Flex, Steps } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [current, setCurrent] = useState(0);

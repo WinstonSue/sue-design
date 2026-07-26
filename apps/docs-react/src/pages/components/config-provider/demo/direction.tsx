@@ -8,7 +8,7 @@ import {
   SearchOutlined as SearchIcon,
   SmileOutlined,
 } from '@ant-design/icons';
-import type { ConfigProviderProps, RadioChangeEvent } from '@ylib/design-web-react';
+import type { ConfigProviderProps, RadioChangeEvent } from '@sue/design-web-react';
 import {
   Badge,
   Button,
@@ -30,7 +30,7 @@ import {
   Switch,
   Tree,
   TreeSelect,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 type DirectionType = ConfigProviderProps['direction'];

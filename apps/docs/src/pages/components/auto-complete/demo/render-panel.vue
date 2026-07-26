@@ -7,7 +7,7 @@ Debug usage. Do not use in your production.
 </docs>
 
 <script setup lang="ts">
-import { AutoComplete } from '@ylib/design-web'
+import { AutoComplete } from '@sue/design-web'
 import { ref } from 'vue'
 
 const InternalAutoComplete = AutoComplete._InternalPanelDoNotUseOrYouWillBeFired

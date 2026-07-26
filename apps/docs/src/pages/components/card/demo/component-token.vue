@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ylib/design-web'
+import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web'
 
 const tabList = [
   {

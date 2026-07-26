@@ -7,7 +7,7 @@ Transfer with a search box.
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@ylib/design-web'
+import type { TransferEmits, TransferProps } from '@sue/design-web'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {

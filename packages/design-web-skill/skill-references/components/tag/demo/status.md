@@ -14,7 +14,7 @@ import {
   CloseCircleOutlined,
   ExclamationCircleOutlined,
   SyncOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 
 const variants = ['filled', 'solid', 'outlined'] as const
 const presets = [

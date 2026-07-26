@@ -7,7 +7,7 @@ Fixed column only when scroll some distance, and scroll to stack other columns. 
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataType {
   key: string

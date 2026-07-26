@@ -1,6 +1,6 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import { Button, Popconfirm, Space, Upload } from '@ylib/design-web-react';
+import { Button, Popconfirm, Space, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

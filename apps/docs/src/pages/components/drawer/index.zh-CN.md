@@ -127,7 +127,7 @@ drawer.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@ylib/design-web'
+import { Drawer } from '@sue/design-web'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -156,7 +156,7 @@ function openDrawer() {
 - `destroy`：关闭并销毁当前抽屉。
 - `update`：更新当前抽屉，支持对象更新和函数式更新。
 
-也可以从 `@ylib/design-web` 直接命名导入 `useDrawer`。
+也可以从 `@sue/design-web` 直接命名导入 `useDrawer`。
 
 ## 类型 {#types}
 

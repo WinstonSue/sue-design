@@ -1,5 +1,5 @@
 import React from 'react'
-import { EditableParagraph, EditableText, Space } from '@ylib/design-web-react'
+import { EditableParagraph, EditableText, Space } from '@sue/design-web-react'
 
 const App: React.FC = () => (
   <Space orientation="vertical" size="middle">

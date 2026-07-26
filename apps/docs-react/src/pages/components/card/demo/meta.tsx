@@ -1,6 +1,6 @@
 import React from 'react';
 import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
-import { Avatar, Card } from '@ylib/design-web-react';
+import { Avatar, Card } from '@sue/design-web-react';
 
 const { Meta } = Card;
 

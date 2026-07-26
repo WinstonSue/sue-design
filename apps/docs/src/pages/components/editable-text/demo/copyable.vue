@@ -7,7 +7,7 @@ Makes EditableText copyable with the click of a button.
 </docs>
 
 <script setup lang="ts">
-import { SmileFilled, SmileOutlined } from '@ylib/design-web'
+import { SmileFilled, SmileOutlined } from '@sue/design-web'
 import { h } from 'vue'
 
 const customCopyConfig = {

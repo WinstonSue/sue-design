@@ -8,7 +8,7 @@ Display a global loading indicator, which is dismissed by itself asynchronously.
 
 ```vue
 <script setup lang="ts">
-import { message } from '@ylib/design-web'
+import { message } from '@sue/design-web'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {

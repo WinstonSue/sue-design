@@ -132,7 +132,7 @@ describe('button', () => {
       },
       slots: { default: () => 'Search' },
     })
-    expect(wrapper.find('.ycicon-search').exists()).toBe(true)
+    expect(wrapper.find('.anticon-search').exists()).toBe(true)
   })
 
   it('should render icon slot', () => {
@@ -142,7 +142,7 @@ describe('button', () => {
         default: () => 'Search',
       },
     })
-    expect(wrapper.find('.ycicon-search').exists()).toBe(true)
+    expect(wrapper.find('.anticon-search').exists()).toBe(true)
   })
 
   it('should support icon placement end', () => {

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { MoonOutlined, SunOutlined } from '@ant-design/icons';
-import { Flex, Segmented } from '@ylib/design-web-react';
-import type { SegmentedProps } from '@ylib/design-web-react';
+import { Flex, Segmented } from '@sue/design-web-react';
+import type { SegmentedProps } from '@sue/design-web-react';
 
 type SizeType = NonNullable<SegmentedProps['size']>;
 

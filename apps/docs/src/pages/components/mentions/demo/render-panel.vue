@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Mentions } from '@ylib/design-web'
+import { Mentions } from '@sue/design-web'
 
 const InternalMentions = Mentions._InternalPanelDoNotUseOrYouWillBeFired
 

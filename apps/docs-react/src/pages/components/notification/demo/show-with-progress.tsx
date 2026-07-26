@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, notification, Space } from '@ylib/design-web-react';
+import { Button, notification, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [api, contextHolder] = notification.useNotification();

@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { ComponentToken, InputToken } from './token'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { clearFix, genFocusOutline, resetComponent } from '../../style'
 import { genCompactItemStyle } from '../../style/compact-item'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

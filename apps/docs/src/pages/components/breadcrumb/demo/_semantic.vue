@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@ylib/design-web'
+import { HomeOutlined, UserOutlined } from '@sue/design-web'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

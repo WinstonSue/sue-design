@@ -6,8 +6,8 @@ import {
   MailOutlined,
   SettingOutlined,
 } from '@ant-design/icons';
-import { ConfigProvider, Menu, Switch, Typography } from '@ylib/design-web-react';
-import type { MenuProps } from '@ylib/design-web-react';
+import { ConfigProvider, Menu, Switch, Typography } from '@sue/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

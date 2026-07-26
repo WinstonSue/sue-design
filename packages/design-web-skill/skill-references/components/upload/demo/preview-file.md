@@ -8,8 +8,8 @@ Customize local preview. Can handle with non-image format files such as video.
 
 ```vue
 <script setup lang="ts">
-import type { UploadProps } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
+import type { UploadProps } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)

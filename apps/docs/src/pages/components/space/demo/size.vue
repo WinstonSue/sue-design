@@ -7,7 +7,7 @@ Customize space size.
 </docs>
 
 <script setup lang="ts">
-import type { SizeType } from '@ylib/design-web'
+import type { SizeType } from '@sue/design-web'
 import { ref } from 'vue'
 
 const size = ref<SizeType | 'customize'>('small')

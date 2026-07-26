@@ -7,8 +7,8 @@ Use `showUploadList` for custom action icons and extra information of files.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@ylib/design-web'
-import { StarOutlined, UploadOutlined } from '@ylib/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
+import { StarOutlined, UploadOutlined } from '@sue/design-web'
 import { h } from 'vue'
 
 const defaultFileList: UploadFile[] = [

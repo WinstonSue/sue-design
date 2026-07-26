@@ -98,7 +98,7 @@ const item = {
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@ylib/design-web'
+import type { BreadcrumbProps } from '@sue/design-web'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [

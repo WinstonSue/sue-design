@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@ylib/design-web'
+import type { MenuItemType, MenuProps } from '@sue/design-web'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()

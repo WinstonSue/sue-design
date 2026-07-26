@@ -7,8 +7,8 @@ The default trigger mode is `hover`, you can change it to `contextMenu`. The pop
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

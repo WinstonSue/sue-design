@@ -8,8 +8,8 @@ A group of radio components.
 
 ```vue
 <script setup lang="ts">
-import type { RadioOptionType } from '@ylib/design-web'
-import { BarChartOutlined, DotChartOutlined, LineChartOutlined, PieChartOutlined } from '@ylib/design-web'
+import type { RadioOptionType } from '@sue/design-web'
+import { BarChartOutlined, DotChartOutlined, LineChartOutlined, PieChartOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const iconsMap: any = {

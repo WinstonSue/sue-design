@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { StatisticProps } from '@ylib/design-web'
-import { ArrowDownOutlined, ArrowUpOutlined } from '@ylib/design-web'
+import type { StatisticProps } from '@sue/design-web'
+import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web'
 
 const classes = {
   root: 'custom-statistic-root',

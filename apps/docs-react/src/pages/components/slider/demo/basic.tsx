@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Slider, Switch } from '@ylib/design-web-react';
+import { Slider, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [disabled, setDisabled] = useState(false);

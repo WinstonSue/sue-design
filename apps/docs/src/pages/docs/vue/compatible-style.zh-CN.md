@@ -9,12 +9,12 @@ title: 样式兼容
 
 Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
-| 特性 | @ylib/design-web 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
+| 特性 | @sue/design-web 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- |---------------| --- | --- | --- |
 | [:where 选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=1.0.0`     | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS 逻辑属性](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=1.0.0`     | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-如果你需要兼容旧版浏览器，请根据实际需求使用 `@ylib/cssinjs` 的 [StyleProvider] 降级处理。
+如果你需要兼容旧版浏览器，请根据实际需求使用 `@sue/cssinjs` 的 [StyleProvider] 降级处理。
 
 ## `:where` 选择器
 
@@ -24,7 +24,7 @@ Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@ylib/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
+Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
 
 ```vue
 <template>
@@ -68,11 +68,11 @@ Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优�
 - Chrome 最低支持版本：89
 - 默认启用：是
 
-为了统一 LTR 和 RTL 样式，Antdv Next 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@ylib/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
+为了统一 LTR 和 RTL 样式，Antdv Next 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
 
 ```vue
 <script lang="ts" setup>
-import { legacyLogicalPropertiesTransformer } from '@ylib/cssinjs'
+import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
 </script>
 
 <template>
@@ -105,7 +105,7 @@ import { legacyLogicalPropertiesTransformer } from '@ylib/cssinjs'
 
 ```vue
 <script lang="ts" setup>
-import { autoPrefixTransformer } from '@ylib/cssinjs'
+import { autoPrefixTransformer } from '@sue/cssinjs'
 </script>
 
 <template>
@@ -183,7 +183,7 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```vue
 <script lang="ts" setup>
-import { px2remTransformer } from '@ylib/cssinjs'
+import { px2remTransformer } from '@sue/cssinjs'
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -231,10 +231,10 @@ const px2rem = px2remTransformer({
 
 ## Shadow DOM 场景
 
-在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@ylib/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
+在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@sue/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
 
 ```tsx
-import { StyleProvider } from '@ylib/cssinjs'
+import { StyleProvider } from '@sue/cssinjs'
 import { render } from 'vue'
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' })

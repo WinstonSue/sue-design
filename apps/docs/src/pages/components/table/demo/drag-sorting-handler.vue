@@ -7,7 +7,7 @@ Implement a drag-and-drop operation column using native browser APIs.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 interface DataType {

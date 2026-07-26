@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Select, Tabs } from '@ylib/design-web-react';
+import { Select, Tabs } from '@sue/design-web-react';
 
 const placementList = ['start', 'end', 'top', 'bottom'];
 

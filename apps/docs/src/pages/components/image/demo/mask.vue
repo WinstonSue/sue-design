@@ -24,7 +24,7 @@ mask effect, default `blur`.
   <yc-image
     :width="100"
     alt="Dimmed mask"
-    src="https://www.@ylib/design-web.com/antdv-next.svg"
+    src="https://www.@sue/design-web.com/antdv-next.svg"
     :preview="{
       mask: { blur: false },
     }"

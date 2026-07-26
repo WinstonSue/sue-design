@@ -1,6 +1,6 @@
 import React from 'react';
 import { AntDesignOutlined, UserOutlined } from '@ant-design/icons';
-import { Avatar, Badge, ConfigProvider, Space, Tooltip } from '@ylib/design-web-react';
+import { Avatar, Badge, ConfigProvider, Space, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider

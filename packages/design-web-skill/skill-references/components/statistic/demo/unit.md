@@ -8,7 +8,7 @@ Add unit through `prefix` and `suffix`.
 
 ```vue
 <script lang="ts" setup>
-import { LikeOutlined } from '@ylib/design-web'
+import { LikeOutlined } from '@sue/design-web'
 </script>
 
 <template>

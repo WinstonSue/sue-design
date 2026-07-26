@@ -37,7 +37,7 @@ Modify `src/main.tsx`, import Button component from `antd`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@ylib/design-web-react';
+import { Button } from '@sue/design-web-react';
 
 export function Main() {
   return (
@@ -56,7 +56,7 @@ Ref to the [Customize Theme documentation](/docs/react/customize-theme). Modify 
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@ylib/design-web-react';
+import { Button, ConfigProvider } from '@sue/design-web-react';
 
 export function Main() {
   return (

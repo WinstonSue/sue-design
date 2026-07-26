@@ -8,7 +8,7 @@ Customize semantic structure styles and class names. Supports both object and fu
 
 ```vue
 <script setup lang="ts">
-import type { SplitterProps } from '@ylib/design-web'
+import type { SplitterProps } from '@sue/design-web'
 
 const stylesObject: SplitterProps['styles'] = {
   root: { backgroundColor: '#fffbe6' },

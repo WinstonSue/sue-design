@@ -1,6 +1,6 @@
 import React from 'react';
 import { MinusCircleOutlined, PlusOutlined } from '@ant-design/icons';
-import { Button, Form, Input, Space } from '@ylib/design-web-react';
+import { Button, Form, Input, Space } from '@sue/design-web-react';
 
 const onFinish = (values: any) => {
   console.log('Received values of form:', values);

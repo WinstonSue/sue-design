@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Empty, Typography } from '@ylib/design-web-react';
+import { Button, Empty, Typography } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Empty

@@ -7,7 +7,7 @@ Static methods cannot consume Context provided by ConfigProvider. When enable `l
 </docs>
 
 <script setup lang="ts">
-import { Modal } from '@ylib/design-web'
+import { Modal } from '@sue/design-web'
 import { h } from 'vue'
 
 function info() {

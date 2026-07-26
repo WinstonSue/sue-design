@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AntDesignOutlined } from '@ylib/design-web'
+import { AntDesignOutlined } from '@sue/design-web'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { TreeSelect } from '@ylib/design-web-react';
-import type { TreeSelectProps } from '@ylib/design-web-react';
+import { TreeSelect } from '@sue/design-web-react';
+import type { TreeSelectProps } from '@sue/design-web-react';
 
 const treeData = [
   {

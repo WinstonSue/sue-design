@@ -1,6 +1,6 @@
 import React from 'react';
-import { Select } from '@ylib/design-web-react';
-import type { SelectProps } from '@ylib/design-web-react';
+import { Select } from '@sue/design-web-react';
+import type { SelectProps } from '@sue/design-web-react';
 
 type LabelRender = SelectProps['labelRender'];
 

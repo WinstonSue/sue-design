@@ -1,5 +1,5 @@
 {
-  "name": "@ylib/design-web",
+  "name": "@sue/design-web",
   "type": "module",
   "version": "0.0.3-beta",
   "description": "Ylib Design Vue3 Component Library",
@@ -178,19 +178,20 @@
     "build:token": "run-p build:token-meta build:token-statistic",
     "build:style": "cross-env NODE_ENV=production  tsx ./scripts/style/build-style.ts",
     "prepublish": "pnpm build",
-    "bump": "bumpp --commit \"chore(release): @ylib/design-web %s\" --push --tag \"@ylib/design-web@%s\""
+    "bump": "bumpp --commit \"chore(release): @sue/design-web %s\" --push --tag \"@sue/design-web@%s\""
   },
   "dependencies": {
     "@ant-design/colors": "^7.2.1",
     "@ant-design/fast-color": "^3.0.1",
-    "@ylib/cssinjs": "^1.0.7",
-    "@ylib/yucekj-icons": "^0.1.4",
+    "@ant-design/icons-svg": "^4.5.0",
+    "@ant-design/icons-vue": "^7.0.1",
+    "@sue/cssinjs": "workspace:^",
     "@vueuse/core": "^10.11.1",
     "dayjs": "^1.11.21",
     "es-toolkit": "^1.49.0",
+    "resize-observer-polyfill": "^1.5.1",
     "scroll-into-view-if-needed": "^3.1.0",
-    "throttle-debounce": "^5.0.2",
-    "resize-observer-polyfill": "^1.5.1"
+    "throttle-debounce": "^5.0.2"
   },
   "browserslist": [
     "> 1%",
@@ -198,9 +199,12 @@
     "not op_mini all"
   ],
   "devDependencies": {
+    "@ctrl/tinycolor": "^4.2.0",
     "@mdit-vue/plugin-frontmatter": "^2.1.4",
     "@mdit-vue/shared": "^2.1.4",
     "@testing-library/jest-dom": "^6.9.1",
+    "@types/luxon": "^3.7.2",
+    "@types/nise": "^1.4.5",
     "@types/node": "^20.12.7",
     "@types/throttle-debounce": "^5.0.2",
     "@vitejs/plugin-vue": "^5.2.4",
@@ -213,6 +217,7 @@
     "jsdom": "^24.1.3",
     "less": "^4.2.0",
     "markdown-it": "^14.2.0",
+    "nise": "^6.1.5",
     "npm-run-all2": "^6.2.6",
     "tinyglobby": "^0.2.17",
     "tsdown": "^0.15.5",
@@ -221,11 +226,7 @@
     "vite": "^5.4.21",
     "vite-plugin-tsx-resolve-types": "workspace:^",
     "vitest": "^1.6.0",
-    "vue": "^3.5.38",
-    "@ctrl/tinycolor": "^4.2.0",
-    "@types/luxon": "^3.7.2",
-    "@types/nise": "^1.4.5",
-    "nise": "^6.1.5"
+    "vue": "^3.5.38"
   },
   "peerDependencies": {
     "date-fns": ">= 2.x",

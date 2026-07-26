@@ -7,7 +7,7 @@ Allows the selection of only parent options.
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@ylib/design-web'
+import type { CascaderEmits } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 interface Option {

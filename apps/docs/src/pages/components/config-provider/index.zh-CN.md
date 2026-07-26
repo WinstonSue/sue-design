@@ -83,7 +83,7 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 设置 `Modal`、`Message`、`Notification` 静态方法配置，只会对非 hooks 的静态方法调用生效。
 
 ```ts
-import { App, ConfigProvider } from '@ylib/design-web'
+import { App, ConfigProvider } from '@sue/design-web'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -104,7 +104,7 @@ ConfigProvider.config({
 获取父级 `Provider` 的值，如 `DisabledContextProvider`、`SizeContextProvider`。
 
 ```ts
-import { useConfig } from '@ylib/design-web/config-provider/context'
+import { useConfig } from '@sue/design-web/config-provider/context'
 
 const config = useConfig
 const { componentDisabled, componentSize } = config.value
@@ -228,7 +228,7 @@ const { componentDisabled, componentSize } = config.value
 
 相关 issue: [#39045]
 
-Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `es/` 目录引入，如 `import enUS from '@ylib/design-web/locale/en_US'`，保证开发和生产一致。
+Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `es/` 目录引入，如 `import enUS from '@sue/design-web/locale/en_US'`，保证开发和生产一致。
 
 ### `prefixCls` 的优先级（前者会被后者覆盖） {#faq-prefixcls-priority}
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Cascader } from '@ylib/design-web'
+import { Cascader } from '@sue/design-web'
 
 interface Option {
   value: string | number

@@ -7,7 +7,7 @@ Replace the default star to other character like alphabet, digit, iconfont or ev
 </docs>
 
 <script lang="ts" setup>
-import { HeartOutlined } from '@ylib/design-web'
+import { HeartOutlined } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const value1 = ref(0)

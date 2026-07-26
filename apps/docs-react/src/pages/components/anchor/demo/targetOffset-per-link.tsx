@@ -1,5 +1,5 @@
 import React from 'react';
-import { Anchor, Col, Row } from '@ylib/design-web-react';
+import { Anchor, Col, Row } from '@sue/design-web-react';
 const style: React.CSSProperties = {
   height: '20px',
   backgroundColor: 'rgba(0, 0, 0, 0.85)',

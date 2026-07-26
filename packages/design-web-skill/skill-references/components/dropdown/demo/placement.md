@@ -8,7 +8,7 @@ Support 6 placements.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

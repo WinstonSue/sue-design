@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Icon } from '@ylib/design-web'
+import { Icon } from '@sue/design-web'
 
 defineOptions({ name: 'TwoToneIcon' })
 </script>

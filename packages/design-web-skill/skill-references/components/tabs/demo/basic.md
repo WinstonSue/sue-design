@@ -8,7 +8,7 @@ Default activate first tab.
 
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@ylib/design-web'
+import type { TabsProps } from '@sue/design-web'
 
 const items: TabsProps['items'] = [
   {

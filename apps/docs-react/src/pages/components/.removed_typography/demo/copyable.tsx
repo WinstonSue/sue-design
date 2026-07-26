@@ -1,6 +1,6 @@
 import React from 'react';
 import { SmileFilled, SmileOutlined } from '@ant-design/icons';
-import { Typography } from '@ylib/design-web-react';
+import { Typography } from '@sue/design-web-react';
 
 const { Paragraph, Text } = Typography;
 

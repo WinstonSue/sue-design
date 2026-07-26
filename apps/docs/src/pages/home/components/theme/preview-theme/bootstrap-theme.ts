@@ -1,5 +1,5 @@
-import type { ButtonProps, ConfigProviderProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { ButtonProps, ConfigProviderProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { createStyles, cx } from 'antdv-style'
 import { computed } from 'vue'
 

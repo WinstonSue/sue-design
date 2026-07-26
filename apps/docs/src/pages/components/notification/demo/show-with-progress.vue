@@ -7,7 +7,7 @@ Show progress bar for auto-closing notification.
 </docs>
 
 <script lang="ts" setup>
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const [api, ContextHolder] = notification.useNotification()
 

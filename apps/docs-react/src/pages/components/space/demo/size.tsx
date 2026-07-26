@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Button, Radio, Slider, Space } from '@ylib/design-web-react';
-import type { ConfigProviderProps } from '@ylib/design-web-react';
+import { Button, Radio, Slider, Space } from '@sue/design-web-react';
+import type { ConfigProviderProps } from '@sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 

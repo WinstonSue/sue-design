@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@ylib/design-web'
+import type { MentionsProps } from '@sue/design-web'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },

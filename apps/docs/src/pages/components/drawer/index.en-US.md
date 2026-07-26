@@ -126,7 +126,7 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@ylib/design-web'
+import { Drawer } from '@sue/design-web'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -155,7 +155,7 @@ function openDrawer() {
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@ylib/design-web`.
+You can also import `useDrawer` directly from `@sue/design-web`.
 
 ## Types
 

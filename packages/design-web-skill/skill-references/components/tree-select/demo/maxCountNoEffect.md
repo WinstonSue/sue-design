@@ -8,8 +8,8 @@ When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `tr
 
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@ylib/design-web'
-import { TreeSelect } from '@ylib/design-web'
+import { DownOutlined } from '@sue/design-web'
+import { TreeSelect } from '@sue/design-web'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2

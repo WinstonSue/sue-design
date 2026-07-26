@@ -25,7 +25,7 @@ App 组件通过 `Context` 提供上下文方法调用，因而 useApp 需要作
 
 ```tsx
 import React from 'react';
-import { App } from '@ylib/design-web-react';
+import { App } from '@sue/design-web-react';
 
 const MyPage: React.FC = () => {
   const { message, notification, modal } = App.useApp();
@@ -75,10 +75,10 @@ App 组件只能在 `ConfigProvider` 之下才能使用 Design Token，如果需
 
 ```tsx
 // Entry component
-import { App } from '@ylib/design-web-react';
-import type { MessageInstance } from '@ylib/design-web-react/es/message/interface';
-import type { ModalStaticFunctions } from '@ylib/design-web-react/es/modal/confirm';
-import type { NotificationInstance } from '@ylib/design-web-react/es/notification/interface';
+import { App } from '@sue/design-web-react';
+import type { MessageInstance } from '@sue/design-web-react/es/message/interface';
+import type { ModalStaticFunctions } from '@sue/design-web-react/es/modal/confirm';
+import type { NotificationInstance } from '@sue/design-web-react/es/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -98,7 +98,7 @@ export { message, notification, modal };
 ```tsx
 // sub page
 import React from 'react';
-import { Button, Space } from '@ylib/design-web-react';
+import { Button, Space } from '@sue/design-web-react';
 
 import { message } from './store';
 

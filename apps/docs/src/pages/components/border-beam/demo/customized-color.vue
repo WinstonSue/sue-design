@@ -7,7 +7,7 @@ Use the `color` prop to feed BorderBeam a solid color string or an array of grad
 </docs>
 
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@ylib/design-web'
+import type { BorderBeamGradient } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 interface Preset {

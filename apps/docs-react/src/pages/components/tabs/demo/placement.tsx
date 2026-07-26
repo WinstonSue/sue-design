@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent, TabsProps } from '@ylib/design-web-react';
-import { Radio, Space, Tabs } from '@ylib/design-web-react';
+import type { RadioChangeEvent, TabsProps } from '@sue/design-web-react';
+import { Radio, Space, Tabs } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [tabPlacement, setTabPlacement] = useState<TabsProps['tabPlacement']>('start');

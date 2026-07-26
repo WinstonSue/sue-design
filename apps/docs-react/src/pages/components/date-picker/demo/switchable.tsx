@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { DatePickerProps, TimePickerProps } from '@ylib/design-web-react';
-import { DatePicker, Select, Space, TimePicker } from '@ylib/design-web-react';
+import type { DatePickerProps, TimePickerProps } from '@sue/design-web-react';
+import { DatePicker, Select, Space, TimePicker } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 type PickerType = 'time' | 'date';

@@ -1,4 +1,4 @@
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 
 export type AntdvMenuItem = MenuItemType & {
   tag?: string

@@ -1,4 +1,4 @@
-import type { CSSObject, Keyframes } from '@ylib/cssinjs'
+import type { CSSObject, Keyframes } from '@sue/cssinjs'
 
 function initMotionCommon(duration: string): CSSObject {
   return {

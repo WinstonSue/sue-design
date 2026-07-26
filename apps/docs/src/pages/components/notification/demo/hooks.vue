@@ -12,8 +12,8 @@ import {
   RadiusBottomrightOutlined,
   RadiusUpleftOutlined,
   RadiusUprightOutlined,
-} from '@ylib/design-web'
-import { notification } from '@ylib/design-web'
+} from '@sue/design-web'
+import { notification } from '@sue/design-web'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')

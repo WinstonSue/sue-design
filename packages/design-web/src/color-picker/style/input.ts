@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { ColorPickerToken } from './index'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 
 const genInputStyle: GenerateStyle<ColorPickerToken, CSSObject> = (token) => {
   const {

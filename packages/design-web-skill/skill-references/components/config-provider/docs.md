@@ -55,7 +55,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 Setting `Modal`, `Message`, `Notification` static config. Not work on hooks.
 
 ```ts
-import { App, ConfigProvider } from '@ylib/design-web'
+import { App, ConfigProvider } from '@sue/design-web'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -76,7 +76,7 @@ ConfigProvider.config({
 Get the value of the parent `Provider`, such as `DisabledContextProvider`, `SizeContextProvider`.
 
 ```ts
-import { useConfig } from '@ylib/design-web/config-provider/context'
+import { useConfig } from '@sue/design-web/config-provider/context'
 
 const config = useConfig()
 const { componentDisabled, componentSize } = config.value
@@ -130,7 +130,7 @@ Static methods create independent instances which cannot consume ConfigProvider 
 ### Locale is not working with Vite in production mode? 
 Related issue: [#39045]
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@ylib/design-web/es/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web/es/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) 
 1. ConfigProvider.config with prefixCls = prefix-1

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { CollapseProps } from '@ylib/design-web-react';
-import { Collapse } from '@ylib/design-web-react';
+import type { CollapseProps } from '@sue/design-web-react';
+import { Collapse } from '@sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

@@ -107,7 +107,7 @@ Yuce Design supports configuring `@layer` for unified css priority downgrade sin
 
 ```tsx
 import { StyleProvider } from '@yuce-design/cssinjs';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>

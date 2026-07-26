@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { DownOutlined, FrownFilled, FrownOutlined, MehOutlined, SmileOutlined } from '@ylib/design-web'
+import { DownOutlined, FrownFilled, FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

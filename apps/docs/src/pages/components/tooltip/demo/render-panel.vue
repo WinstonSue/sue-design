@@ -7,7 +7,7 @@ Debug usage. Do not use in your production.
 </docs>
 
 <script setup lang="ts">
-import { Tooltip } from '@ylib/design-web'
+import { Tooltip } from '@sue/design-web'
 
 const InternalTooltip = Tooltip._InternalPanelDoNotUseOrYouWillBeFired
 </script>

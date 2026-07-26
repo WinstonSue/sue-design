@@ -1,7 +1,7 @@
-import type { CSSInterpolation, CSSObject } from '@ylib/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
 import type { AliasToken, CSSUtil, FullToken, GetDefaultToken } from '../../theme/internal'
 
-import { Keyframes, unit } from '@ylib/cssinjs'
+import { Keyframes, unit } from '@sue/cssinjs'
 import { getStyle as getCheckboxStyle } from '../../checkbox/style'
 import { genFocusOutline, resetComponent } from '../../style'
 import { genCollapseMotion } from '../../style/motion'

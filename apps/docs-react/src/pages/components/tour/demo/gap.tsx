@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { Button, Col, Row, Slider, Space, Tour, Typography } from '@ylib/design-web-react';
-import type { TourProps } from '@ylib/design-web-react';
+import { Button, Col, Row, Slider, Space, Tour, Typography } from '@sue/design-web-react';
+import type { TourProps } from '@sue/design-web-react';
 
 const { Text } = Typography;
 

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Breadcrumb, Flex } from '@ylib/design-web-react';
-import type { BreadcrumbProps, GetProp } from '@ylib/design-web-react';
+import { Breadcrumb, Flex } from '@sue/design-web-react';
+import type { BreadcrumbProps, GetProp } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

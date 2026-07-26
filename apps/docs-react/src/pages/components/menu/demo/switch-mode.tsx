@@ -6,8 +6,8 @@ import {
   MailOutlined,
   SettingOutlined,
 } from '@ant-design/icons';
-import { Divider, Menu, Switch } from '@ylib/design-web-react';
-import type { GetProp, MenuProps } from '@ylib/design-web-react';
+import { Divider, Menu, Switch } from '@sue/design-web-react';
+import type { GetProp, MenuProps } from '@sue/design-web-react';
 
 type MenuTheme = GetProp<MenuProps, 'theme'>;
 

@@ -2,7 +2,7 @@ import React from 'react';
 import type { DragEndEvent } from '@dnd-kit/core';
 import { DndContext, PointerSensor, useDraggable, useSensor, useSensors } from '@dnd-kit/core';
 import { CSS } from '@dnd-kit/utilities';
-import { FloatButton } from '@ylib/design-web-react';
+import { FloatButton } from '@sue/design-web-react';
 
 interface Position {
   x: number;

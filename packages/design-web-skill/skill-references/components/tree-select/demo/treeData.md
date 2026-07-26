@@ -8,7 +8,7 @@ The tree structure can be populated using `treeData` property. This is a quick a
 
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@ylib/design-web'
+import type { TreeSelectEmits } from '@sue/design-web'
 import { ref } from 'vue'
 
 const treeData = [

@@ -7,7 +7,7 @@ Customize the progress bar color by configuring the component token.
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 

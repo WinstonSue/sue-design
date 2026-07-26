@@ -45,7 +45,7 @@ describe('ButtonLoading', () => {
       </ButtonLoading>
     ))
 
-    expect(wrapper.find('.ycicon-search').exists()).toBe(true)
+    expect(wrapper.find('.anticon-search').exists()).toBe(true)
     await wrapper.find('.yc-btn').trigger('click')
     expect(wrapper.find('.custom-loading').exists()).toBe(true)
 

@@ -424,7 +424,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .ycicon-delete').trigger('click')
+    await wrapper.find('div.yc-upload-list-item .anticon-delete').trigger('click')
 
     await waitFakeTimer()
 
@@ -456,7 +456,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .ycicon-delete').trigger('click')
+    await wrapper.find('div.yc-upload-list-item .anticon-delete').trigger('click')
 
     // Delay return true for remove
     await waitFakeTimer()
@@ -492,7 +492,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.yc-upload-list-item .ycicon-download').trigger('click')
+    await wrapper.find('div.yc-upload-list-item .anticon-download').trigger('click')
 
     await waitFakeTimer()
     expect(props.fileList).toHaveLength(1)

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { TableColumnsType, TableProps } from '@ylib/design-web-react';
-import { Button, Space, Table } from '@ylib/design-web-react';
+import type { TableColumnsType, TableProps } from '@sue/design-web-react';
+import { Button, Space, Table } from '@sue/design-web-react';
 
 type OnChange = NonNullable<TableProps<DataType>['onChange']>;
 type Filters = Parameters<OnChange>[1];

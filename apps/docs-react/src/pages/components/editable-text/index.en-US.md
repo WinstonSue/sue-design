@@ -9,7 +9,7 @@ group:
 
 ## When To Use
 
-Use when text needs inline editing, copy, or ellipsis — aligned with Vue `@ylib/design-web`.
+Use when text needs inline editing, copy, or ellipsis — aligned with Vue `@sue/design-web`.
 
 ## Examples
 

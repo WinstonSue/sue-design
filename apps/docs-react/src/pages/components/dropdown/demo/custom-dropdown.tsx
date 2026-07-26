@@ -1,7 +1,7 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { Button, Divider, Dropdown, Space, theme } from '@ylib/design-web-react';
-import type { MenuProps } from '@ylib/design-web-react';
+import { Button, Divider, Dropdown, Space, theme } from '@sue/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
 
 const { useToken } = theme;
 

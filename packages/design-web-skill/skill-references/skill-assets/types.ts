@@ -3,7 +3,7 @@ export type RenderStrategy = "component" | "manual" | "service";
 export interface WebMappingRule {
   componentType: string;
   aliases?: string[];
-  importSource: "@ylib/design-web";
+  importSource: "@sue/design-web";
   importName: string | null;
   renderStrategy: RenderStrategy;
   props: Record<string, string>;

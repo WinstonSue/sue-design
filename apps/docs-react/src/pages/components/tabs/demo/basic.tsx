@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tabs } from '@ylib/design-web-react';
-import type { TabsProps } from '@ylib/design-web-react';
+import { Tabs } from '@sue/design-web-react';
+import type { TabsProps } from '@sue/design-web-react';
 
 const onChange = (key: string) => {
   console.log(key);

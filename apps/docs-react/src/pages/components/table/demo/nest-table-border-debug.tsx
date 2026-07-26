@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import type { TableColumnsType, TableProps } from '@ylib/design-web-react';
-import { Badge, Dropdown, Form, Space, Switch, Table } from '@ylib/design-web-react';
+import type { TableColumnsType, TableProps } from '@sue/design-web-react';
+import { Badge, Dropdown, Form, Space, Switch, Table } from '@sue/design-web-react';
 
 interface DataType {
   key: React.Key;

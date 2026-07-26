@@ -1,5 +1,5 @@
 import React from 'react';
-import { Slider } from '@ylib/design-web-react';
+import { Slider } from '@sue/design-web-react';
 
 const onChange = (value: number | number[]) => {
   console.log('onChange: ', value);

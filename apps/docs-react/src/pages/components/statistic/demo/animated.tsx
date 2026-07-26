@@ -1,6 +1,6 @@
 import React from 'react';
-import type { StatisticProps } from '@ylib/design-web-react';
-import { Col, Row, Statistic } from '@ylib/design-web-react';
+import type { StatisticProps } from '@sue/design-web-react';
+import { Col, Row, Statistic } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import CountUp from 'react-countup';
 

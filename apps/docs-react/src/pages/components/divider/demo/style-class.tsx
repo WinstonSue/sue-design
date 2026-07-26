@@ -1,6 +1,6 @@
 import React from 'react';
-import { Divider } from '@ylib/design-web-react';
-import type { DividerProps, GetProp } from '@ylib/design-web-react';
+import { Divider } from '@sue/design-web-react';
+import type { DividerProps, GetProp } from '@sue/design-web-react';
 
 const classNamesObject: DividerProps['classNames'] = {
   root: 'demo-divider-root',

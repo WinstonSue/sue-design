@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@ylib/design-web'
+import type { FormInstance } from '@sue/design-web'
 import { computed, onMounted, shallowRef } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

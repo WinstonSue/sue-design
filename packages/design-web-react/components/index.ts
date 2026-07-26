@@ -344,7 +344,7 @@ export const unstableSetRender: any = () => {
   warning(
     false,
     'compatible',
-    `@ylib/design-web-react supports React 18+ already; unstableSetRender is a no-op compatibility stub.`,
+    `@sue/design-web-react supports React 18+ already; unstableSetRender is a no-op compatibility stub.`,
   );
 };
 
@@ -353,6 +353,6 @@ if (process.env.NODE_ENV !== 'production') {
   warning(
     majorVersion >= 18,
     'version',
-    `@ylib/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.`,
+    `@sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.`,
   );
 }

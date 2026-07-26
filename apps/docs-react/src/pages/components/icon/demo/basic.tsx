@@ -6,7 +6,7 @@ import {
   SmileOutlined,
   SyncOutlined,
 } from '@ant-design/icons';
-import { Space } from '@ylib/design-web-react';
+import { Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

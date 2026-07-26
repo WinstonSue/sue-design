@@ -1,7 +1,7 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import { Button, Flex, Upload } from '@ylib/design-web-react';
-import type { GetProp, UploadProps } from '@ylib/design-web-react';
+import { Button, Flex, Upload } from '@sue/design-web-react';
+import type { GetProp, UploadProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

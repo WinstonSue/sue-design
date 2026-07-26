@@ -1,5 +1,5 @@
 import React from 'react';
-import { Col, Row } from '@ylib/design-web-react';
+import { Col, Row } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

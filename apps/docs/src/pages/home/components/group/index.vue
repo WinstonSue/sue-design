@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 
 const props = defineProps<{
   id?: string

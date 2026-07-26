@@ -8,7 +8,7 @@ Custom Size.
 
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@ylib/design-web'
+import { MinusOutlined, PlusOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const size = shallowRef(160)
@@ -56,7 +56,7 @@ function decline() {
     error-level="H"
     :size="size"
     :icon-size="size / 4"
-    value="https://@ylib/design-web.com/"
+    value="https://@sue/design-web.com/"
     icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
   />
 </template>

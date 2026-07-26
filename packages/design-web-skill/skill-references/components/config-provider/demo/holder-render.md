@@ -8,9 +8,9 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 
 ```vue
 <script setup lang="ts">
-import { StyleProvider } from '@ylib/cssinjs'
-import { ExclamationCircleFilled } from '@ylib/design-web'
-import { App, ConfigProvider, message, Modal, notification } from '@ylib/design-web'
+import { StyleProvider } from '@sue/cssinjs'
+import { ExclamationCircleFilled } from '@sue/design-web'
+import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
 function holderRender(children: any) {

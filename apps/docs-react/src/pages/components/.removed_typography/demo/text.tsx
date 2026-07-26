@@ -1,5 +1,5 @@
 import React from 'react';
-import { Space, Typography } from '@ylib/design-web-react';
+import { Space, Typography } from '@sue/design-web-react';
 
 const { Text, Link } = Typography;
 

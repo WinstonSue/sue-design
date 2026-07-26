@@ -8,7 +8,7 @@ export default {
     themeEditor: '主题编辑器',
     aiThemeModal: {
       title: 'AI 主题编辑器',
-      content: '@ylib/design-web 与 Ant Design 使用了相同的主题变量体系，您可以直接使用 Ant Design 的 AI 主题编辑器为 @ylib/design-web 项目定制主题',
+      content: '@sue/design-web 与 Ant Design 使用了相同的主题变量体系，您可以直接使用 Ant Design 的 AI 主题编辑器为 @sue/design-web 项目定制主题',
       okText: '前往',
       cancelText: '取消',
     },
@@ -63,7 +63,7 @@ export default {
 
   geoRedirect: {
     title: '访问国内优化通道',
-    content: '检测到你正在中国访问，是否切换到 www.@ylib/design-web.cn 国内优化通道？',
+    content: '检测到你正在中国访问，是否切换到 www.@sue/design-web.cn 国内优化通道？',
     okText: '立即切换',
     cancelText: '继续访问当前站点',
   },

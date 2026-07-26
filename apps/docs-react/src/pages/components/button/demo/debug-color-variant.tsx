@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, ConfigProvider, Flex } from '@ylib/design-web-react';
-import type { ThemeConfig } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Flex } from '@sue/design-web-react';
+import type { ThemeConfig } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const specClassNames = createStaticStyles(({ css }) => ({

@@ -8,9 +8,9 @@ Nested inside a container element for rendering in limited space.
 
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@ylib/design-web'
+import type { CalendarProps } from '@sue/design-web'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

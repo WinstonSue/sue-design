@@ -2,8 +2,9 @@ import type { App, AppContext, SlotsType, VNodeChild } from 'vue'
 import type { Locale } from '../locale'
 import type { ConfigConsumerProps, Theme, ThemeConfig } from './context'
 import type { ConfigProviderProps as BaseConfigProviderProps, ConfigProviderEmits, ConfigProviderSlots } from './define'
-import { createTheme } from '@ylib/cssinjs'
-import { computed, defineComponent, shallowReactive } from 'vue'
+import { createTheme } from '@sue/cssinjs'
+import { useProvideIconContext } from '@ant-design/icons-vue/es/components/Context'
+import { computed, defineComponent, ref, shallowReactive } from 'vue'
 import { ANT_MARK, LocaleProvider, useLocaleContext } from '../locale'
 import { defaultTheme, DesignTokenProvider } from '../theme/context.ts'
 import defaultSeedToken from '../theme/themes/seed'
@@ -195,6 +196,12 @@ const ProviderChildren = defineComponent<
     }
     const iconPrefixCls = computed(() => props.iconPrefixCls ?? props?.parentContext?.iconPrefixCls ?? defaultIconPrefixCls)
     const csp = computed(() => props.csp ?? props?.parentContext?.csp)
+    const iconRootClassName = ref('')
+    useProvideIconContext({
+      prefixCls: iconPrefixCls,
+      rootClassName: iconRootClassName,
+      csp,
+    })
     useStyle(iconPrefixCls, csp)
     const mergedTheme = useTheme(
       theme,

@@ -7,8 +7,8 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 </docs>
 
 <script setup lang="ts">
-import type { UploadFile } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
+import type { UploadFile } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
 
 const defaultFileList: UploadFile[] = [
   {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card } from '@ylib/design-web-react';
+import { Card } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Card title="Card title" variant="borderless" style={{ width: 300 }}>

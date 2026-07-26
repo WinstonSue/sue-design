@@ -8,7 +8,7 @@ set Error Level.
 
 ```vue
 <script setup lang="ts">
-import type { QRCodeProps } from '@ylib/design-web'
+import type { QRCodeProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 const level = ref<QRCodeProps['errorLevel']>('M')

@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@ylib/design-web'
+import type { TourProps, TourStepItem } from '@sue/design-web'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()

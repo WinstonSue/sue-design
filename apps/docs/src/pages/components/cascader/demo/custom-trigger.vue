@@ -7,7 +7,7 @@ Separate trigger button and result.
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@ylib/design-web'
+import type { CascaderEmits } from '@sue/design-web'
 import { ref } from 'vue'
 
 interface Option {

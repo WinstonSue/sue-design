@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Form by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { FormProps } from '@ylib/design-web'
+import type { FormProps } from '@sue/design-web'
 import { reactive } from 'vue'
 
 const classes = {

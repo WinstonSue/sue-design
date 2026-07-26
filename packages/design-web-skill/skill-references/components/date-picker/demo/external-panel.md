@@ -8,9 +8,9 @@ Custom menu, external selection panel.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 import type { Dayjs } from 'dayjs'
-import { DownOutlined } from '@ylib/design-web'
+import { DownOutlined } from '@sue/design-web'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 

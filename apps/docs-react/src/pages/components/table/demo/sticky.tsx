@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Switch, Table } from '@ylib/design-web-react';
-import type { TableColumnsType } from '@ylib/design-web-react';
+import { Switch, Table } from '@sue/design-web-react';
+import type { TableColumnsType } from '@sue/design-web-react';
 
 interface DataType {
   key: React.Key;

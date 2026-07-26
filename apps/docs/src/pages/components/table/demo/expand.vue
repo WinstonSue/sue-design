@@ -7,7 +7,7 @@ When there's too much information to show and the table can't display all at onc
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataType {
   key: number

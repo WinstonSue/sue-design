@@ -1,6 +1,6 @@
 import React from 'react';
 import { UploadOutlined, UserOutlined, VideoCameraOutlined } from '@ant-design/icons';
-import { Layout, Menu, theme } from '@ylib/design-web-react';
+import { Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

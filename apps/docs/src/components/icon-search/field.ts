@@ -1,4 +1,4 @@
-import * as DesignWeb from '@ylib/design-web'
+import * as DesignWeb from '@sue/design-web'
 
 export const all = Object.keys(DesignWeb)
   .filter(n => /(Outlined|Filled|TwoTone)$/.test(n))

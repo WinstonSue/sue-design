@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of DatePicker by passi
 </docs>
 
 <script setup lang="ts">
-import type { DatePickerProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { DatePickerProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { useToken } = theme
 const { token } = useToken()

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Timeline } from '@ylib/design-web-react';
+import { Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Timeline

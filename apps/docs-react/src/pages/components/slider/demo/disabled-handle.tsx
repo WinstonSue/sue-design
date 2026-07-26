@@ -1,5 +1,5 @@
 import React from 'react';
-import { Checkbox, Flex, Slider } from '@ylib/design-web-react';
+import { Checkbox, Flex, Slider } from '@sue/design-web-react';
 
 const handleOptions = [
   { key: 'start', label: 'Disabled Handle 1' },

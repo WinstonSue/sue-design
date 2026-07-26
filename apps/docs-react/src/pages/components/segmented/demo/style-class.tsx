@@ -1,7 +1,7 @@
 import React from 'react';
 import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@ant-design/icons';
-import { Flex, Segmented } from '@ylib/design-web-react';
-import type { GetProp, SegmentedProps } from '@ylib/design-web-react';
+import { Flex, Segmented } from '@sue/design-web-react';
+import type { GetProp, SegmentedProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

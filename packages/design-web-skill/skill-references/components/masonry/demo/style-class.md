@@ -8,7 +8,7 @@ Customize semantic structure styles and class names. Supports both object and fu
 
 ```vue
 <script setup lang="ts">
-import type { MasonryProps } from '@ylib/design-web'
+import type { MasonryProps } from '@sue/design-web'
 
 interface MasonryItemType<T = any> {
   key: string

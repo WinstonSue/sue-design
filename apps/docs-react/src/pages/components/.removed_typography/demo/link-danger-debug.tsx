@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Divider, Typography } from '@ylib/design-web-react';
+import { Button, Divider, Typography } from '@sue/design-web-react';
 
 const { Text, Link } = Typography;
 

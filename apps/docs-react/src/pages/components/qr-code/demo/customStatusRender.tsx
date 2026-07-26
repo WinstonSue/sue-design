@@ -1,7 +1,7 @@
 import React from 'react';
 import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@ant-design/icons';
-import type { QRCodeProps } from '@ylib/design-web-react';
-import { Button, Flex, QRCode, Space, Spin } from '@ylib/design-web-react';
+import type { QRCodeProps } from '@sue/design-web-react';
+import { Button, Flex, QRCode, Space, Spin } from '@sue/design-web-react';
 
 const value = 'https://ant.design';
 

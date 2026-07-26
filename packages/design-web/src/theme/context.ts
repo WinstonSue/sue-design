@@ -1,4 +1,4 @@
-import type { Theme } from '@ylib/cssinjs'
+import type { Theme } from '@sue/cssinjs'
 import type { InjectionKey, Ref } from 'vue'
 
 import type { AliasToken, MapToken, OverrideToken, SeedToken } from './interface'

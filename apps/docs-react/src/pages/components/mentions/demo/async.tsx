@@ -1,5 +1,5 @@
 import React, { useCallback, useRef, useState } from 'react';
-import { Mentions } from '@ylib/design-web-react';
+import { Mentions } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import debounce from 'lodash/debounce';
 

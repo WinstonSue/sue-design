@@ -1,6 +1,6 @@
 import React from 'react';
 import { LoadingOutlined, SmileOutlined, SolutionOutlined, UserOutlined } from '@ant-design/icons';
-import { ConfigProvider, Steps } from '@ylib/design-web-react';
+import { ConfigProvider, Steps } from '@sue/design-web-react';
 
 const content = 'This is a content.';
 const App: React.FC = () => (

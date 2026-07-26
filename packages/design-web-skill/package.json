@@ -1,5 +1,5 @@
 {
-  "name": "@ylib/design-web-skill",
+  "name": "@sue/design-web-skill",
   "version": "0.0.3-beta",
   "description": "Ylib Design Web skills：Vue3 TSX 执行策略与组件 API 资料库",
   "type": "module",

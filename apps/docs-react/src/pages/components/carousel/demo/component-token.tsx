@@ -1,5 +1,5 @@
 import React from 'react';
-import { Carousel, ConfigProvider } from '@ylib/design-web-react';
+import { Carousel, ConfigProvider } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const contentStyle: React.CSSProperties = {

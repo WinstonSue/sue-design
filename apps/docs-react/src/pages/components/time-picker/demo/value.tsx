@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { TimePicker } from '@ylib/design-web-react';
+import { TimePicker } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const App: React.FC = () => {

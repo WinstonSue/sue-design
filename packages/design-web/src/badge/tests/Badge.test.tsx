@@ -157,7 +157,7 @@ describe('badge', () => {
         count: () => h(ClockCircleOutlined, { style: { color: '#f5222d' } }),
       },
     })
-    expect(wrapper.find('.ycicon-clock-circle').exists()).toBe(true)
+    expect(wrapper.find('.anticon-clock-circle').exists()).toBe(true)
   })
 
   it('should render as standalone without wrapper', () => {

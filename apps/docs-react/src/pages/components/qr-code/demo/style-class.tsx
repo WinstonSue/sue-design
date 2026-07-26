@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, QRCode } from '@ylib/design-web-react';
-import type { GetProp, QRCodeProps } from '@ylib/design-web-react';
+import { Flex, QRCode } from '@sue/design-web-react';
+import type { GetProp, QRCodeProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

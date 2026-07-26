@@ -1,8 +1,8 @@
 import type { CSSProperties } from 'react';
 import React from 'react';
 import { CaretRightOutlined } from '@ant-design/icons';
-import type { CollapseProps } from '@ylib/design-web-react';
-import { Collapse, theme } from '@ylib/design-web-react';
+import type { CollapseProps } from '@sue/design-web-react';
+import { Collapse, theme } from '@sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

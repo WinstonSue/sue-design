@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
-import { Avatar, Card, Flex, Switch } from '@ylib/design-web-react';
+import { Avatar, Card, Flex, Switch } from '@sue/design-web-react';
 
 const actions: React.ReactNode[] = [
   <EditOutlined key="edit" />,

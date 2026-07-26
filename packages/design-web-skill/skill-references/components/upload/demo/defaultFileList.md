@@ -8,8 +8,8 @@ Use `defaultFileList` for uploaded files when page init.
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
+import type { UploadEmits, UploadFile } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
 
 const defaultFileList: UploadFile[] = [
   {

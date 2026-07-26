@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Button, Form, Input, Radio } from '@ylib/design-web-react';
-import type { FormProps } from '@ylib/design-web-react';
+import { Button, Form, Input, Radio } from '@sue/design-web-react';
+import type { FormProps } from '@sue/design-web-react';
 
 type LayoutType = Parameters<typeof Form>[0]['layout'];
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Masonry } from '@ylib/design-web-react';
+import { Masonry } from '@sue/design-web-react';
 
 const imageList = [
   'https://images.unsplash.com/photo-1510001618818-4b4e3d86bf0f',

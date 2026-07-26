@@ -1,6 +1,6 @@
 import React from 'react';
 import { SearchOutlined } from '@ant-design/icons';
-import { AutoComplete, Button, Form, Input, TreeSelect } from '@ylib/design-web-react';
+import { AutoComplete, Button, Form, Input, TreeSelect } from '@sue/design-web-react';
 
 const formItemLayout = {
   labelCol: {

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Divider, Radio, Table } from '@ylib/design-web-react';
-import type { TableColumnsType, TableProps } from '@ylib/design-web-react';
+import { Divider, Radio, Table } from '@sue/design-web-react';
+import type { TableColumnsType, TableProps } from '@sue/design-web-react';
 
 interface DataType {
   key: React.Key;

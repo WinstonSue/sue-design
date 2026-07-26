@@ -8,7 +8,7 @@ With text and icon.
 
 ```vue
 <script setup lang="ts">
-import { CheckOutlined, CloseOutlined } from '@ylib/design-web'
+import { CheckOutlined, CloseOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const checked = shallowRef(true)

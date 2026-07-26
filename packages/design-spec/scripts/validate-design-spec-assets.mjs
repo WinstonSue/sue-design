@@ -72,7 +72,7 @@ async function assertNoImplementationAssets() {
   for (const file of files) {
     const basename = path.basename(file);
     if (basename === "mapping-rules.json" || basename === "figma-render-rules.ts") {
-      errors.push(`${path.relative(packageRoot, file)} must not exist in @ylib/design-spec`);
+      errors.push(`${path.relative(packageRoot, file)} must not exist in @sue/design-spec`);
     }
   }
 }

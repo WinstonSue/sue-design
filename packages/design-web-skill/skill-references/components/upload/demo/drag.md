@@ -10,9 +10,9 @@ We can upload several files at once in modern browsers by giving the input the `
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits } from '@ylib/design-web'
-import { InboxOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { UploadEmits } from '@sue/design-web'
+import { InboxOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file

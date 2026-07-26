@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Space } from '@ylib/design-web-react';
+import { Card, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space orientation="vertical" size="medium" style={{ display: 'flex' }}>

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Checkbox, Flex } from '@ylib/design-web-react';
-import type { CheckboxProps, GetProp } from '@ylib/design-web-react';
+import { Checkbox, Flex } from '@sue/design-web-react';
+import type { CheckboxProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import { clsx } from 'clsx';
 

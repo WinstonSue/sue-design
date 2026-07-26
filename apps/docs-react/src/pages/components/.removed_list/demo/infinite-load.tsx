@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Avatar, Divider, List, Skeleton } from '@ylib/design-web-react';
+import { Avatar, Divider, List, Skeleton } from '@sue/design-web-react';
 import InfiniteScroll from 'react-infinite-scroll-component';
 
 interface DataType {

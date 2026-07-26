@@ -7,7 +7,7 @@ Manually updating and destroying a modal through instance.
 </docs>
 
 <script setup lang="ts">
-import { Modal } from '@ylib/design-web'
+import { Modal } from '@sue/design-web'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {

@@ -1,7 +1,7 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import type { TableColumnsType } from '@ylib/design-web-react';
-import { Badge, Dropdown, Space, Table } from '@ylib/design-web-react';
+import type { TableColumnsType } from '@sue/design-web-react';
+import { Badge, Dropdown, Space, Table } from '@sue/design-web-react';
 
 interface ExpandedDataType {
   key: React.Key;

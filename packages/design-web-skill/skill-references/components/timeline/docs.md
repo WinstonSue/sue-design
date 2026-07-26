@@ -7,7 +7,7 @@ description: Vertical display timeline.
 
 - Use Timeline for chronological events, audit trails, histories, or progress narratives. See `demo/basic.md`.
 - Use alternate, pending, custom, variant, horizontal, or title demos for different event presentations. See `demo/alternate.md`, `demo/pending.md`, `demo/custom.md`, `demo/variant.md`, `demo/horizontal.md`, and `demo/title.md`.
-- For a known process with current progress, use the `step` scenario in `@ylib/design-web-scenarios`.
+- For a known process with current progress, use the `step` scenario in `@sue/design-web-scenarios`.
 
 ## Demos
 

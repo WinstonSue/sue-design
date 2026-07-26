@@ -1,5 +1,5 @@
 import React from 'react';
-import { AutoComplete } from '@ylib/design-web-react';
+import { AutoComplete } from '@sue/design-web-react';
 
 const options = [
   { value: 'Burns Bay Road' },

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Tour } from '@ylib/design-web-react';
+import { Tour } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = Tour;

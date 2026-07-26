@@ -1,6 +1,6 @@
 import React from 'react';
-import type { TooltipProps } from '@ylib/design-web-react';
-import { Button, Tooltip, Typography } from '@ylib/design-web-react';
+import type { TooltipProps } from '@sue/design-web-react';
+import { Button, Tooltip, Typography } from '@sue/design-web-react';
 
 const Block = React.forwardRef<HTMLDivElement, Partial<TooltipProps>>((props, ref) => (
   <div

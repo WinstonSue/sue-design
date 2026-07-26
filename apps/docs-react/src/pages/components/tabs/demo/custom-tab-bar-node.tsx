@@ -8,8 +8,8 @@ import {
   useSortable,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Tabs } from '@ylib/design-web-react';
-import type { TabsProps } from '@ylib/design-web-react';
+import { Tabs } from '@sue/design-web-react';
+import type { TabsProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

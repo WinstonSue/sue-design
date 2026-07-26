@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { CheckOutlined, HighlightOutlined } from '@ant-design/icons';
-import { Radio, Typography } from '@ylib/design-web-react';
+import { Radio, Typography } from '@sue/design-web-react';
 
 const { Paragraph } = Typography;
 

@@ -153,7 +153,7 @@ notification.config({
 
 ```vue
 <script setup>
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -170,9 +170,9 @@ const [api, ContextHolder] = notification.useNotification()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@ylib/design-web'
+import { App, ConfigProvider } from '@sue/design-web'
 import { h } from 'vue'
-import zhCN from '@ylib/design-web/locale/zh_CN'
+import zhCN from '@sue/design-web/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

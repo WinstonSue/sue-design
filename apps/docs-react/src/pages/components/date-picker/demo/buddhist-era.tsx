@@ -1,8 +1,8 @@
 import React from 'react';
-import { ConfigProvider, DatePicker, Space, Typography } from '@ylib/design-web-react';
-import type { DatePickerProps } from '@ylib/design-web-react';
-import en from '@ylib/design-web-react/date-picker/locale/en_US';
-import enUS from '@ylib/design-web-react/locale/en_US';
+import { ConfigProvider, DatePicker, Space, Typography } from '@sue/design-web-react';
+import type { DatePickerProps } from '@sue/design-web-react';
+import en from '@sue/design-web-react/date-picker/locale/en_US';
+import enUS from '@sue/design-web-react/locale/en_US';
 import dayjs from 'dayjs';
 import buddhistEra from 'dayjs/plugin/buddhistEra';
 

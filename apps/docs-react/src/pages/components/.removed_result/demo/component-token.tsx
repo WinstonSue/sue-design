@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, Result } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Result } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider

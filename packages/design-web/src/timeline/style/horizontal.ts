@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { TimelineToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genCssVar } from '../../theme/util/genStyleUtils'
 
 const genHorizontalStyle: GenerateStyle<TimelineToken, CSSObject> = (token) => {

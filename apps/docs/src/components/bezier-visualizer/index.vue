@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { LinkOutlined } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import { LinkOutlined } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 

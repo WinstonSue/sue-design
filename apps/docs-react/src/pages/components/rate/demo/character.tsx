@@ -1,6 +1,6 @@
 import React from 'react';
 import { HeartOutlined } from '@ant-design/icons';
-import { Flex, Rate } from '@ylib/design-web-react';
+import { Flex, Rate } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

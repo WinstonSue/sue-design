@@ -1,6 +1,6 @@
 import React from 'react';
 import { ClockCircleOutlined } from '@ant-design/icons';
-import { theme, Timeline } from '@ylib/design-web-react';
+import { theme, Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const { token } = theme.useToken();

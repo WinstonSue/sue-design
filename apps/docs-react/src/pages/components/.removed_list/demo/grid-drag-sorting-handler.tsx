@@ -5,8 +5,8 @@ import { DndContext } from '@dnd-kit/core';
 import type { SyntheticListenerMap } from '@dnd-kit/core/dist/hooks/utilities';
 import { arrayMove, SortableContext, useSortable } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Button, Card, List } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Button, Card, List } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 interface SortableListItemContextProps {
   setActivatorNodeRef?: (element: HTMLElement | null) => void;

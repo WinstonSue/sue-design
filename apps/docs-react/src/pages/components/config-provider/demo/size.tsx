@@ -11,8 +11,8 @@ import {
   Space,
   Table,
   Tabs,
-} from '@ylib/design-web-react';
-import type { ConfigProviderProps } from '@ylib/design-web-react';
+} from '@sue/design-web-react';
+import type { ConfigProviderProps } from '@sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 

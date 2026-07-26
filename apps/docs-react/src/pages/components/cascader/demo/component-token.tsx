@@ -1,6 +1,6 @@
 import React from 'react';
-import type { CascaderProps } from '@ylib/design-web-react';
-import { Cascader, ConfigProvider } from '@ylib/design-web-react';
+import type { CascaderProps } from '@sue/design-web-react';
+import { Cascader, ConfigProvider } from '@sue/design-web-react';
 
 interface Option {
   value: string;

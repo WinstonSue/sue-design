@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { SpinProps } from '@ylib/design-web'
+import type { SpinProps } from '@sue/design-web'
 
 const classes: SpinProps['classes'] = {
   root: 'demo-spin-root',

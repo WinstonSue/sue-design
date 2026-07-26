@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MinusOutlined, PlusOutlined } from '@ant-design/icons';
-import { Button, QRCode, Space } from '@ylib/design-web-react';
+import { Button, QRCode, Space } from '@sue/design-web-react';
 
 const MIN_SIZE = 48;
 const MAX_SIZE = 300;

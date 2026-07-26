@@ -1,5 +1,5 @@
 import React from 'react';
-import { BorderBeam, Card, Tag, Typography } from '@ylib/design-web-react';
+import { BorderBeam, Card, Tag, Typography } from '@sue/design-web-react';
 
 const sizes: Array<{
   name: string;

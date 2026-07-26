@@ -1,5 +1,5 @@
 import React from 'react';
-import { Anchor } from '@ylib/design-web-react';
+import { Anchor } from '@sue/design-web-react';
 
 const { Link } = Anchor;
 

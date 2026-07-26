@@ -17,7 +17,7 @@ describe('floatButton', () => {
 
   it('should render default icon (FileTextOutlined) when no content', () => {
     const wrapper = mount(FloatButton)
-    expect(wrapper.find('.ycicon-file-text').exists()).toBe(true)
+    expect(wrapper.find('.anticon-file-text').exists()).toBe(true)
   })
 
   it('should render primary type', () => {
@@ -38,9 +38,9 @@ describe('floatButton', () => {
     const wrapper = mount(FloatButton, {
       props: { icon: h(QuestionCircleOutlined) },
     })
-    expect(wrapper.find('.ycicon-question-circle').exists()).toBe(true)
+    expect(wrapper.find('.anticon-question-circle').exists()).toBe(true)
     // default icon should not exist
-    expect(wrapper.find('.ycicon-file-text').exists()).toBe(false)
+    expect(wrapper.find('.anticon-file-text').exists()).toBe(false)
   })
 
   it('should render icon via slot', () => {
@@ -49,7 +49,7 @@ describe('floatButton', () => {
         icon: () => h(CustomerServiceOutlined),
       },
     })
-    expect(wrapper.find('.ycicon-customer-service').exists()).toBe(true)
+    expect(wrapper.find('.anticon-customer-service').exists()).toBe(true)
   })
 
   it('should render content via prop', () => {
@@ -328,7 +328,7 @@ describe('floatButtonGroup', () => {
     // When open, trigger shows close icon
     // rootClass is on the same element as yc-float-btn
     const triggerEl = wrapper.find('.yc-float-btn-group-trigger')
-    expect(triggerEl.find('.ycicon-question-circle').exists()).toBe(true)
+    expect(triggerEl.find('.anticon-question-circle').exists()).toBe(true)
   })
 
   it('should render close icon via slot', () => {
@@ -421,14 +421,14 @@ describe('backTop', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0 },
     })
-    expect(wrapper.find('.ycicon-vertical-align-top').exists()).toBe(true)
+    expect(wrapper.find('.anticon-vertical-align-top').exists()).toBe(true)
   })
 
   it('should render custom icon', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0, icon: h(QuestionCircleOutlined) },
     })
-    expect(wrapper.find('.ycicon-question-circle').exists()).toBe(true)
+    expect(wrapper.find('.anticon-question-circle').exists()).toBe(true)
   })
 
   it('should render icon via slot', () => {
@@ -438,7 +438,7 @@ describe('backTop', () => {
         icon: () => h(CustomerServiceOutlined),
       },
     })
-    expect(wrapper.find('.ycicon-customer-service').exists()).toBe(true)
+    expect(wrapper.find('.anticon-customer-service').exists()).toBe(true)
   })
 
   it('should be hidden by default (visibilityHeight=400)', () => {

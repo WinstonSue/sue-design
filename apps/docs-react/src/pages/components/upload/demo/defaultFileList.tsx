@@ -1,7 +1,7 @@
 import React from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import type { UploadProps } from '@ylib/design-web-react';
-import { Button, Upload } from '@ylib/design-web-react';
+import type { UploadProps } from '@sue/design-web-react';
+import { Button, Upload } from '@sue/design-web-react';
 
 const props: UploadProps = {
   action: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',

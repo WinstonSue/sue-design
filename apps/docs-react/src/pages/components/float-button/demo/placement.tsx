@@ -6,7 +6,7 @@ import {
   RightOutlined,
   UpOutlined,
 } from '@ant-design/icons';
-import { Flex, FloatButton } from '@ylib/design-web-react';
+import { Flex, FloatButton } from '@sue/design-web-react';
 
 const BOX_SIZE = 100;
 const BUTTON_SIZE = 40;

@@ -8,7 +8,7 @@ Interact with form fields through form instance methods.
 
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@ylib/design-web'
+import type { FormInstance } from '@sue/design-web'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()

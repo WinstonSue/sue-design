@@ -8,10 +8,10 @@ Customize the background, border, margin styles and icon for each panel.
 
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@ylib/design-web'
+import type { CollapseProps } from '@sue/design-web'
 import type { CSSProperties } from 'vue'
-import { CaretRightOutlined } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import { CaretRightOutlined } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { computed, h } from 'vue'
 
 const text = `

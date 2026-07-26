@@ -8,7 +8,7 @@ The `style` and `class` are available to customize Message.
 
 ```vue
 <script setup lang="ts">
-import { message } from '@ylib/design-web'
+import { message } from '@sue/design-web'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

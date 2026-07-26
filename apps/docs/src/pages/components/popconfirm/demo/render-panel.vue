@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Popconfirm } from '@ylib/design-web'
+import { Popconfirm } from '@sue/design-web'
 
 const InternalPopconfirm = Popconfirm._InternalPanelDoNotUseOrYouWillBeFired
 </script>

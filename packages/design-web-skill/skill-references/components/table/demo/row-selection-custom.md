@@ -8,8 +8,8 @@ Use `rowSelection.selections` custom selections, default no select dropdown, sho
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
-import { Table } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
+import { Table } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']

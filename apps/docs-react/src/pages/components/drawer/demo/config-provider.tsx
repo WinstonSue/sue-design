@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { Button, ConfigProvider, Drawer } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Drawer } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const domRef = useRef<HTMLDivElement>(null);

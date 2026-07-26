@@ -1,6 +1,6 @@
 import React from 'react';
-import type { FormInstance } from '@ylib/design-web-react';
-import { Button, Form, Input, Space } from '@ylib/design-web-react';
+import type { FormInstance } from '@sue/design-web-react';
+import { Button, Form, Input, Space } from '@sue/design-web-react';
 
 interface SubmitButtonProps {
   form: FormInstance;

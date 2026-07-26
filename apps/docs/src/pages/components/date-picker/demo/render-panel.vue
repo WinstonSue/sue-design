@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { DatePicker } from '@ylib/design-web'
+import { DatePicker } from '@sue/design-web'
 
 const InternalDatePicker = DatePicker._InternalPanelDoNotUseOrYouWillBeFired
 </script>

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Spin by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { SpinProps } from '@ylib/design-web'
+import type { SpinProps } from '@sue/design-web'
 
 const classes: SpinProps['classes'] = {
   root: 'demo-spin-root',

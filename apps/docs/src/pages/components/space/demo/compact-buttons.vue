@@ -18,7 +18,7 @@ import {
   ShareAltOutlined,
   StarOutlined,
   WarningOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { h } from 'vue'
 </script>
 

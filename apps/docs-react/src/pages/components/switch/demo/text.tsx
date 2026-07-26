@@ -1,6 +1,6 @@
 import React from 'react';
 import { CheckOutlined, CloseOutlined, FrownOutlined, SmileOutlined } from '@ant-design/icons';
-import { Flex, Switch } from '@ylib/design-web-react';
+import { Flex, Switch } from '@sue/design-web-react';
 
 const Demo: React.FC = () => (
   <Flex gap="medium" align="flex-start" justify="flex-start" vertical>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { InboxOutlined } from '@ant-design/icons';
-import type { UploadProps } from '@ylib/design-web-react';
-import { message, Upload } from '@ylib/design-web-react';
+import type { UploadProps } from '@sue/design-web-react';
+import { message, Upload } from '@sue/design-web-react';
 
 const { Dragger } = Upload;
 

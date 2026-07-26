@@ -1,7 +1,7 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { ColorPickerToken } from './index'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 
 /**
  * @private Internal usage only

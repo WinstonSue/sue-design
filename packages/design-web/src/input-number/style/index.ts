@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { ComponentToken, InputNumberToken } from './token'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genBasicInputStyle, genPlaceholderStyle, initInputToken } from '../../input/style'
 import {
   genBorderlessStyle,

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Input, InputNumber, Select } from '@ylib/design-web-react';
+import { Flex, Input, InputNumber, Select } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap={16}>

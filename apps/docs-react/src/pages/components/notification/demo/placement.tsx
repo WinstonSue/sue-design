@@ -7,8 +7,8 @@ import {
   RadiusUpleftOutlined,
   RadiusUprightOutlined,
 } from '@ant-design/icons';
-import { Button, Divider, notification, Space } from '@ylib/design-web-react';
-import type { NotificationArgsProps } from '@ylib/design-web-react';
+import { Button, Divider, notification, Space } from '@sue/design-web-react';
+import type { NotificationArgsProps } from '@sue/design-web-react';
 
 type NotificationPlacement = NotificationArgsProps['placement'];
 

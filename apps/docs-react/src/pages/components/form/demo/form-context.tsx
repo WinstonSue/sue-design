@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { SmileOutlined, UserOutlined } from '@ant-design/icons';
-import { Avatar, Button, Flex, Form, Input, InputNumber, Modal, Space, Typography } from '@ylib/design-web-react';
-import type { GetRef } from '@ylib/design-web-react';
+import { Avatar, Button, Flex, Form, Input, InputNumber, Modal, Space, Typography } from '@sue/design-web-react';
+import type { GetRef } from '@sue/design-web-react';
 
 type FormInstance = GetRef<typeof Form>;
 

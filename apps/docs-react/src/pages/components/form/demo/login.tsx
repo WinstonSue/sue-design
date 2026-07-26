@@ -1,6 +1,6 @@
 import React from 'react';
 import { LockOutlined, UserOutlined } from '@ant-design/icons';
-import { Button, Checkbox, Flex, Form, Input } from '@ylib/design-web-react';
+import { Button, Checkbox, Flex, Form, Input } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const onFinish = (values: any) => {

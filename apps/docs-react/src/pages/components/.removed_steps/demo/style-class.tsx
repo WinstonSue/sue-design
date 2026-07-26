@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Steps } from '@ylib/design-web-react';
-import type { GetProp, StepsProps } from '@ylib/design-web-react';
+import { Flex, Steps } from '@sue/design-web-react';
+import type { GetProp, StepsProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

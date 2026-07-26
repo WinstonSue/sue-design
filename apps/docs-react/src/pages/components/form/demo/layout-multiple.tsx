@@ -1,5 +1,5 @@
 import React from 'react';
-import { Divider, Form, Input } from '@ylib/design-web-react';
+import { Divider, Form, Input } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { CarryOutOutlined, CheckOutlined, FormOutlined } from '@ant-design/icons';
-import { Select, Switch, Tree } from '@ylib/design-web-react';
-import type { TreeDataNode } from '@ylib/design-web-react';
+import { Select, Switch, Tree } from '@sue/design-web-react';
+import type { TreeDataNode } from '@sue/design-web-react';
 
 const treeData: TreeDataNode[] = [
   {

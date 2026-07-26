@@ -8,7 +8,7 @@ Login form example.
 
 ```vue
 <script setup lang="ts">
-import { LockOutlined, UserOutlined } from '@ylib/design-web'
+import { LockOutlined, UserOutlined } from '@sue/design-web'
 import { reactive } from 'vue'
 
 const model = reactive({

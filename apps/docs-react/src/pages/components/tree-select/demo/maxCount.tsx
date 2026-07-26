@@ -1,6 +1,6 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { TreeSelect } from '@ylib/design-web-react';
+import { TreeSelect } from '@sue/design-web-react';
 
 const MAX_COUNT = 3;
 

@@ -1,5 +1,5 @@
 {
-  "name": "@ylib/cssinjs",
+  "name": "@sue/cssinjs",
   "type": "module",
   "version": "1.0.7",
   "description": "cssinjs solution for ant-design-vue",
@@ -36,7 +36,7 @@
     "prepublish": "pnpm build",
     "build": "tsdown",
     "dev": "tsdown --watch",
-    "bump": "bumpp --commit \"chore(release): @ylib/cssinjs %s\" --push --tag \"@ylib/cssinjs@%s\""
+    "bump": "bumpp --commit \"chore(release): @sue/cssinjs %s\" --push --tag \"@sue/cssinjs@%s\""
   },
   "peerDependencies": {
     "vue": ">=3.2.0"

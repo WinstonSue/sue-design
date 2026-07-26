@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Timeline } from '@ylib/design-web-react';
-import type { GetProp, TimelineProps } from '@ylib/design-web-react';
+import { Flex, Timeline } from '@sue/design-web-react';
+import type { GetProp, TimelineProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

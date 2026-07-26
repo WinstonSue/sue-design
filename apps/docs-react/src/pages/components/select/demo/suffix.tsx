@@ -1,6 +1,6 @@
 import React from 'react';
 import { MehOutlined, SmileOutlined } from '@ant-design/icons';
-import { Select, Space } from '@ylib/design-web-react';
+import { Select, Space } from '@sue/design-web-react';
 
 const smileIcon = <SmileOutlined />;
 const mehIcon = <MehOutlined />;

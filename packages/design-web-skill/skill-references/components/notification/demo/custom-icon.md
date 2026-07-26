@@ -8,8 +8,8 @@ The icon can be customized to any VueNode.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
-import { notification } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
+import { notification } from '@sue/design-web'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()

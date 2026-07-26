@@ -52,19 +52,19 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: /^@ylib\/design-web$/,
+        find: /^@sue\/design-web$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web/src'),
       },
       {
-        find: /^@ylib\/design-web\//,
+        find: /^@sue\/design-web\//,
         replacement: `${path.resolve(baseUrl, '../../packages/design-web/src')}/`,
       },
       {
-        find: /^@ylib\/cssinjs$/,
+        find: /^@sue\/cssinjs$/,
         replacement: path.resolve(baseUrl, '../../packages/cssinjs/src'),
       },
       {
-        find: /^@ylib\/cssinjs\//,
+        find: /^@sue\/cssinjs\//,
         replacement: `${path.resolve(baseUrl, '../../packages/cssinjs/src')}/`,
       },
       {

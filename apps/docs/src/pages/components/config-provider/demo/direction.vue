@@ -7,7 +7,7 @@ Components which support rtl direction are listed here, you can toggle the direc
 </docs>
 
 <script setup lang="ts">
-import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@ylib/design-web'
+import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web'
 import {
   DownloadOutlined,
   LeftOutlined,
@@ -16,7 +16,7 @@ import {
   RightOutlined,
   SearchOutlined,
   SmileOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 type DirectionType = ConfigProviderProps['direction']

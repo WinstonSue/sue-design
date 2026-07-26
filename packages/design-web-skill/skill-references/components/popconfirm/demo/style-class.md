@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { PopconfirmProps } from '@ylib/design-web'
+import type { PopconfirmProps } from '@sue/design-web'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',

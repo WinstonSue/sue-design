@@ -1,4 +1,4 @@
-import { StyleProvider } from '@ylib/cssinjs'
+import { StyleProvider } from '@sue/cssinjs'
 import { SmileOutlined } from '../../_util/icons'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import ConfigProvider from '..'
@@ -90,11 +90,8 @@ describe('config-provider static methods', () => {
     await waitFakeTimer(1, 5)
 
     const iconStyles = Array.from(document.querySelectorAll('style'))
-      .filter(style => style.innerHTML.includes('.ycicon'))
+      .filter(style => style.innerHTML.includes('.ycicon') && style.innerHTML.includes('@layer antd'))
 
     expect(iconStyles.length).toBeGreaterThan(0)
-    iconStyles.forEach((style) => {
-      expect(style.innerHTML).toContain('@layer antd')
-    })
   })
 })

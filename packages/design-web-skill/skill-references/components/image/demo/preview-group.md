@@ -12,7 +12,7 @@ Click the left and right switch buttons to preview multiple images.
     <yc-image
       alt="svg image"
       :width="200"
-      src="https://www.@ylib/design-web.com/@ylib/design-web.svg"
+      src="https://www.@sue/design-web.com/@sue/design-web.svg"
     />
     <yc-image
       :width="200"

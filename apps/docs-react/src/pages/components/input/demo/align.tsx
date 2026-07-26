@@ -12,7 +12,7 @@ import {
   TimePicker,
   TreeSelect,
   Typography,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 
 const { Text } = Typography;
 const { RangePicker } = DatePicker;

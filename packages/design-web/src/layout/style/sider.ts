@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { LayoutToken } from '.'
 
 import type { GenerateStyle } from '../../theme/interface'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { prepareComponentToken } from '.'
 import { genStyleHooks } from '../../theme/internal'
 

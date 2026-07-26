@@ -1,6 +1,6 @@
 import React from 'react';
-import type { StepsProps } from '@ylib/design-web-react';
-import { Avatar, List, Steps } from '@ylib/design-web-react';
+import type { StepsProps } from '@sue/design-web-react';
+import { Avatar, List, Steps } from '@sue/design-web-react';
 
 const data = [
   {

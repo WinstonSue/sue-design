@@ -1,6 +1,6 @@
 import React from 'react';
-import type { TimePickerProps } from '@ylib/design-web-react';
-import { Space, TimePicker } from '@ylib/design-web-react';
+import type { TimePickerProps } from '@sue/design-web-react';
+import { Space, TimePicker } from '@sue/design-web-react';
 
 const onChange: TimePickerProps['onChange'] = (time, timeString) => {
   console.log(time, timeString);

@@ -12,7 +12,7 @@ We provide a new way to customize themes. With CSS-in-JS, the ability of theming
 ## Configure Theme
 
 :::warning
-`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @ylib/design-web will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
+`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @sue/design-web will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
 
 When you need context information (such as the content configured by ConfigProvider), you can use the `Modal.useModal` method to return the modal entity and the contextHolder node. Just insert it where you need to get the context, or you can use [App Component](../../components/app/docs.md) to simplify the problem of using Modal and other methods that need to manually implant the contextHolder.
 :::
@@ -72,7 +72,7 @@ You can switch algorithms by modifying the `algorithm` property of `theme` in Co
 </template>
 
 <script setup lang="ts">
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 </script>
 ```
 
@@ -132,7 +132,7 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
 
 ### Disable Motion
 
-@ylib/design-web has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
+@sue/design-web has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
 
 ```stackblitz {title="Disable Motion"}
 <template>
@@ -188,7 +188,7 @@ This configuration is static and cannot be dynamically configured through `Confi
 Import the style file in `main.ts`:
 
 ```ts
-import '@ylib/design-web/dist/antd.css'
+import '@sue/design-web/dist/antd.css'
 ```
 
 Configure the theme in `App.vue`:
@@ -200,7 +200,7 @@ Configure the theme in `App.vue`:
 </template>
 ```
 
-`@ylib/design-web/dist/antd.css` contains all @ylib/design-web component styles, but does not include hashed className.
+`@sue/design-web/dist/antd.css` contains all @sue/design-web component styles, but does not include hashed className.
 
 ### Switch Themes Dynamically
 
@@ -277,7 +277,7 @@ const primary = ref('#1677ff')
 </template>
 
 <script setup lang="ts">
-import { theme } from '@ylib/design-web' // or yc-design-vue
+import { theme } from '@sue/design-web' // or yc-design-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -289,10 +289,10 @@ const { token } = useToken()
 #### Installation
 
 ```shell
-npm install -D @@ylib/design-web/unocss
+npm install -D @@sue/design-web/unocss
 
 # or
-pnpm add -D @@ylib/design-web/unocss
+pnpm add -D @@sue/design-web/unocss
 
 ```
 
@@ -300,7 +300,7 @@ pnpm add -D @@ylib/design-web/unocss
 
 Import the plugin in `uno.config.ts`:
 ```ts
-import { presetAntd } from '@@ylib/design-web/unocss'
+import { presetAntd } from '@@sue/design-web/unocss'
 
 export default defineConfig({
   presets: [
@@ -313,7 +313,7 @@ export default defineConfig({
 
 Please install the `unocss` extension in `vscode` or `webstorm` for better hints.
 
-By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@ylib/design-web` tokens, you can use the `yc-` prefix for class names:
+By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@sue/design-web` tokens, you can use the `yc-` prefix for class names:
 
 ```vue
 <template>
@@ -369,7 +369,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 
 const { darkAlgorithm, compactAlgorithm } = theme
 

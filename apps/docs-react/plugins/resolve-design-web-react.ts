@@ -5,10 +5,10 @@ import fs from 'node:fs'
 const componentsRoot = path.resolve(import.meta.dirname, '../../../packages/design-web-react/components')
 
 function resolveDesignWebReact(id: string): string | null {
-  if (id === '@ylib/design-web-react')
+  if (id === '@sue/design-web-react')
     return path.join(componentsRoot, 'index.ts')
-  if (id.startsWith('@ylib/design-web-react/')) {
-    const sub = id.slice('@ylib/design-web-react/'.length)
+  if (id.startsWith('@sue/design-web-react/')) {
+    const sub = id.slice('@sue/design-web-react/'.length)
     const candidates = [
       path.join(componentsRoot, `${sub}.ts`),
       path.join(componentsRoot, `${sub}.tsx`),

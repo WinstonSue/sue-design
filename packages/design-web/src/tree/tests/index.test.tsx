@@ -314,7 +314,7 @@ describe('tree', () => {
           draggable: { icon: false },
         },
       })
-      expect(wrapper.find('.ycicon-holder').exists()).toBeFalsy()
+      expect(wrapper.find('.anticon-holder').exists()).toBeFalsy()
     })
 
     it('customize icon', () => {

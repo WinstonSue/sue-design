@@ -8,7 +8,7 @@ Multiple and checkable.
 
 ```vue
 <script setup lang="ts">
-import { TreeSelect } from '@ylib/design-web'
+import { TreeSelect } from '@sue/design-web'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT

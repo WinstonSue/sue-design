@@ -1,4 +1,4 @@
-import { createTheme } from '@ylib/cssinjs'
+import { createTheme } from '@sue/cssinjs'
 import defaultDerivative from './index'
 
 const defaultTheme = createTheme(defaultDerivative)

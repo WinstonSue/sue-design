@@ -8,7 +8,7 @@ You can add an icon using the `icon`/`slot` property.
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@ylib/design-web'
+import { SearchOutlined } from '@sue/design-web'
 </script>
 
 <template>

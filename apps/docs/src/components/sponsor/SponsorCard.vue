@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Sponsor, SponsorLocale } from '@/config/sponsors'
-import { HeartOutlined } from '@ylib/design-web'
+import { HeartOutlined } from '@sue/design-web'
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { getSponsorDescription, getSponsorUrl } from '@/config/sponsors'

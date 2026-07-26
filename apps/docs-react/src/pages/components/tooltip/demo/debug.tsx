@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Tooltip } from '@ylib/design-web-react';
+import { Button, Flex, Tooltip } from '@sue/design-web-react';
 
 const zeroWidthEle = <div />;
 

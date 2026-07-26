@@ -1,4 +1,4 @@
-import type { DerivativeFunc } from '@ylib/cssinjs'
+import type { DerivativeFunc } from '@sue/cssinjs'
 import type { MapToken, SeedToken } from '../../interface'
 import defaultAlgorithm from '../default'
 import genControlHeight from '../shared/genControlHeight'

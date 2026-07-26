@@ -1,5 +1,5 @@
 import React from 'react';
-import { TreeSelect } from '@ylib/design-web-react';
+import { TreeSelect } from '@sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalTreeSelect } = TreeSelect;
 

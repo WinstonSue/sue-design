@@ -22,16 +22,16 @@ function transformMarkdown(content: string): string {
   out = out.replace(/<!--\s*prettier-ignore\s*-->/g, '')
   out = out.replace(/\bAnt Design\b/g, 'Yuce Design')
   out = out.replace(/\bant-design\b/g, 'yuce-design')
-  out = out.replace(/from ['"]antd['"]/g, 'from \'@ylib/design-web-react\'')
-  out = out.replace(/from ['"]antd\/([^'"]+)['"]/g, 'from \'@ylib/design-web-react/$1\'')
+  out = out.replace(/from ['"]antd['"]/g, 'from \'@sue/design-web-react\'')
+  out = out.replace(/from ['"]antd\/([^'"]+)['"]/g, 'from \'@sue/design-web-react/$1\'')
   return out
 }
 
 function transformDemo(content: string): string {
   return content
-    .replace(/from ['"]antd['"]/g, 'from \'@ylib/design-web-react\'')
-    .replace(/from ['"]antd\/([^'"]+)['"]/g, 'from \'@ylib/design-web-react/$1\'')
-    .replace(/from ['"]@ylib\/design-web-react\/es\/([^'"]+)['"]/g, 'from \'@ylib/design-web-react/$1\'')
+    .replace(/from ['"]antd['"]/g, 'from \'@sue/design-web-react\'')
+    .replace(/from ['"]antd\/([^'"]+)['"]/g, 'from \'@sue/design-web-react/$1\'')
+    .replace(/from ['"]@sue\/design-web-react\/es\/([^'"]+)['"]/g, 'from \'@sue/design-web-react/$1\'')
 }
 
 async function copyFile(src: string, dest: string, transform?: (s: string) => string) {

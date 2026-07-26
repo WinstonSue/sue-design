@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@ant-design/icons';
-import { Avatar, Badge, Button, Space, Switch } from '@ylib/design-web-react';
+import { Avatar, Badge, Button, Space, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [count, setCount] = useState(5);

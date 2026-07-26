@@ -1,6 +1,6 @@
 /* eslint-disable react/no-array-index-key */
 import React from 'react';
-import { Flex } from '@ylib/design-web-react';
+import { Flex } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

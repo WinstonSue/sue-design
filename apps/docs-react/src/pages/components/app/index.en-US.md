@@ -24,7 +24,7 @@ App provides upstream and downstream method calls through `Context`, because use
 
 ```tsx
 import React from 'react';
-import { App } from '@ylib/design-web-react';
+import { App } from '@sue/design-web-react';
 
 const MyPage: React.FC = () => {
   const { message, notification, modal } = App.useApp();
@@ -74,10 +74,10 @@ The App component can only use the token in the `ConfigProvider`, if you need to
 
 ```tsx
 // Entry component
-import { App } from '@ylib/design-web-react';
-import type { MessageInstance } from '@ylib/design-web-react/es/message/interface';
-import type { ModalStaticFunctions } from '@ylib/design-web-react/es/modal/confirm';
-import type { NotificationInstance } from '@ylib/design-web-react/es/notification/interface';
+import { App } from '@sue/design-web-react';
+import type { MessageInstance } from '@sue/design-web-react/es/message/interface';
+import type { ModalStaticFunctions } from '@sue/design-web-react/es/modal/confirm';
+import type { NotificationInstance } from '@sue/design-web-react/es/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -97,7 +97,7 @@ export { message, modal, notification };
 ```tsx
 // sub page
 import React from 'react';
-import { Button, Space } from '@ylib/design-web-react';
+import { Button, Space } from '@sue/design-web-react';
 
 import { message } from './store';
 

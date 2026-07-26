@@ -1,6 +1,6 @@
 import React from 'react';
 import { AlertFilled, CloseSquareFilled } from '@ant-design/icons';
-import { Button, Form, Input, Mentions, Tooltip } from '@ylib/design-web-react';
+import { Button, Form, Input, Mentions, Tooltip } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import uniqueId from 'lodash/uniqueId';
 

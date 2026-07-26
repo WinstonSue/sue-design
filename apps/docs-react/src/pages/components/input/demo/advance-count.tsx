@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Input, Typography } from '@ylib/design-web-react';
+import { Flex, Input, Typography } from '@sue/design-web-react';
 import { runes } from 'runes2';
 
 const App: React.FC = () => (

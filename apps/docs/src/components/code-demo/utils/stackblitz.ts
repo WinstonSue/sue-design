@@ -14,7 +14,7 @@ function genFilesMap(title: string, code: string) {
       version: antdvPkg.version,
       private: true,
       dependencies: {
-        '@ylib/design-web': antdvPkg.version,
+        '@sue/design-web': antdvPkg.version,
         'dayjs': `^${dayjsPkg.version}`,
         'vue': `^${vuePkg.version}`,
       },
@@ -53,8 +53,8 @@ export default defineConfig({
 })`,
     'src/main.ts': `import { createApp } from 'vue';
 import App from './App.vue';
-import antd from '@ylib/design-web';
-import '@ylib/design-web/dist/reset.css';
+import antd from '@sue/design-web';
+import '@sue/design-web/dist/reset.css';
 
 const app = createApp(App);
 app.use(antd);
@@ -80,7 +80,7 @@ import Demo from './Demo.vue'
       extends: '@vue/tsconfig/tsconfig.dom.json',
       compilerOptions: {
         baseUrl: '.',
-        types: ['vite/client', '@ylib/design-web/global'],
+        types: ['vite/client', '@sue/design-web/global'],
         strict: true,
         noFallthroughCasesInSwitch: true,
         noUnusedLocals: true,

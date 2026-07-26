@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { StepsProps } from '@ylib/design-web-react';
-import { Button, Space, Steps } from '@ylib/design-web-react';
+import type { StepsProps } from '@sue/design-web-react';
+import { Button, Space, Steps } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [percent, setPercent] = useState<number | undefined>(0);

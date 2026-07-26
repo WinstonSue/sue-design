@@ -14,7 +14,7 @@ import {
   LinkOutlined,
   MailOutlined,
   SettingOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { computed, ref, shallowRef, watch } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')
@@ -151,7 +151,7 @@ const selectedKeys = shallowRef(['1'])
           <LinkOutlined />
         </template>
         <a
-          href="https://@ylib/design-web.com"
+          href="https://@sue/design-web.com"
           target="_blank"
           rel="noopener noreferrer"
         >

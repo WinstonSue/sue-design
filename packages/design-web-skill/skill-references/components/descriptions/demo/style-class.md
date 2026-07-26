@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import type { DescriptionsProps } from '@ylib/design-web'
+import type { DescriptionsProps } from '@sue/design-web'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',

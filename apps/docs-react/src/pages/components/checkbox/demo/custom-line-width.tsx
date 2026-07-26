@@ -1,5 +1,5 @@
 import React from 'react';
-import { Checkbox, ConfigProvider } from '@ylib/design-web-react';
+import { Checkbox, ConfigProvider } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

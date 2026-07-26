@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar, ConfigProvider, Divider, List, Typography } from '@ylib/design-web-react';
+import { Avatar, ConfigProvider, Divider, List, Typography } from '@sue/design-web-react';
 
 const data = [
   'Racing car sprays burning fuel into crowd.',

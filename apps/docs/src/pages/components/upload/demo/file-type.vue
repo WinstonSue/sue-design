@@ -7,7 +7,7 @@ Displays the corresponding by default by type icon
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@ylib/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
 import {
   FileExcelTwoTone,
   FilePdfTwoTone,
@@ -16,7 +16,7 @@ import {
   PaperClipOutlined,
   PictureTwoTone,
   PlusOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { h, ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

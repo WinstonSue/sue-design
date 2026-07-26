@@ -65,7 +65,7 @@ describe('timeline', () => {
     ))
 
     expect(wrapper.find('li.yc-timeline-item').classes()).toContain('yc-timeline-item-process')
-    expect(wrapper.find('.ycicon-loading').exists()).toBe(true)
+    expect(wrapper.find('.anticon-loading').exists()).toBe(true)
   })
 
   it('should only treat timeline-item marked nodes as timeline items', () => {
@@ -325,7 +325,7 @@ describe('timeline', () => {
     const wrapper = mount(() => (
       <Timeline items={[{ content: 'item', loading: true }]} />
     ))
-    expect(wrapper.find('.ycicon-loading').exists()).toBe(true)
+    expect(wrapper.find('.anticon-loading').exists()).toBe(true)
   })
 
   it('should not render LoadingOutlined when loading with custom icon', () => {
@@ -335,7 +335,7 @@ describe('timeline', () => {
       />
     ))
     expect(wrapper.find('.my-icon').exists()).toBe(true)
-    expect(wrapper.find('.ycicon-loading').exists()).toBe(false)
+    expect(wrapper.find('.anticon-loading').exists()).toBe(false)
   })
 
   // ============================ Orientation ============================

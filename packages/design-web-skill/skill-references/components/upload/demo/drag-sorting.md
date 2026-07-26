@@ -14,8 +14,8 @@ By using `itemRender`, we can integrate upload with [dnd-kit] to implement drag 
 
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
+import type { UploadEmits, UploadFile } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([

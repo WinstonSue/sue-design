@@ -1,5 +1,5 @@
 import React from 'react';
-import { message } from '@ylib/design-web-react';
+import { message } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = message;

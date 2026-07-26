@@ -1,6 +1,6 @@
 import React from 'react';
 import { AndroidOutlined, AppleOutlined } from '@ant-design/icons';
-import { Tabs } from '@ylib/design-web-react';
+import { Tabs } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Tabs

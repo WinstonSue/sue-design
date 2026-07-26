@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { PlusOutlined } from '@ant-design/icons';
-import { Button, Col, DatePicker, Drawer, Form, Input, Row, Select, Space } from '@ylib/design-web-react';
-import type { InputProps } from '@ylib/design-web-react';
+import { Button, Col, DatePicker, Drawer, Form, Input, Row, Select, Space } from '@sue/design-web-react';
+import type { InputProps } from '@sue/design-web-react';
 
 const UrlInput: React.FC<InputProps> = (props) => {
   return (

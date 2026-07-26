@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { TreeSelect } from '@ylib/design-web-react';
+import { TreeSelect } from '@sue/design-web-react';
 
 const icon = <SmileOutlined />;
 const treeData = [

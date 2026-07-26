@@ -1,11 +1,11 @@
 ---
 name: design-web-components
-description: Ylib Design Web 组件 API 参考。用于查询 @ylib/design-web 组件的 props、events、slots、方法、示例、组件 Token、全局 ConfigProvider 主题 Token、语义 DOM 说明或具体组件用法。
+description: Ylib Design Web 组件 API 参考。用于查询 @sue/design-web 组件的 props、events、slots、方法、示例、组件 Token、全局 ConfigProvider 主题 Token、语义 DOM 说明或具体组件用法。
 ---
 
 # Ylib Design Web 组件参考
 
-本技能是 `@ylib/design-web` 的离线组件 API 参考。
+本技能是 `@sue/design-web` 的离线组件 API 参考。
 
 当任务需要将设计稿映射为 Vue3 TSX、决定渲染策略，或规划组件／服务／手动实现时，请使用 `design-web-skill`。
 
@@ -17,9 +17,9 @@ description: Ylib Design Web 组件 API 参考。用于查询 @ylib/design-web �
 
 ## 使用方式
 
-- 从统一入口 `@ylib/design-web` 导入可用组件。
+- 从统一入口 `@sue/design-web` 导入可用组件。
 - 在 Vue 模板中，全局注册的组件默认使用 `yc-` 标签前缀，例如 `<yc-button>` 和 `<yc-config-provider>`。
-- 在 JSX／TSX 中，优先使用 `import { Button } from '@ylib/design-web'` 这样的具名导入并渲染 `<Button />`；除非宿主项目明确如此配置，否则不要在 TSX 中依赖全局 `yc-*` 注册。
+- 在 JSX／TSX 中，优先使用 `import { Button } from '@sue/design-web'` 这样的具名导入并渲染 `<Button />`；除非宿主项目明确如此配置，否则不要在 TSX 中依赖全局 `yc-*` 注册。
 - 先查看每个组件的 `docs.md`，了解组件选择、`When To Use` 指引、相关组件取舍、props、events、slots、方法与示例索引。
 - 加载示例前，使用 `docs.md` 中的 `When To Use` 要点选择最相关的示例路径。
 - 只有在需要具体 Vue 用法代码时才查看组件的 `demo/` 目录。`demo/*.md` 是完整示例代码的来源；除小型 API／类型／配置片段外，`docs.md` 有意不包含完整用法示例。
@@ -36,7 +36,7 @@ description: Ylib Design Web 组件 API 参考。用于查询 @ylib/design-web �
 | faq                        | references/docs/vue/faq.md                        |
 | getting-started            | references/docs/vue/getting-started.md            |
 | i18n                       | references/docs/vue/i18n.md                       |
-| migration-@ylib/design-web | references/docs/vue/migration-@ylib/design-web.md |
+| migration-@sue/design-web | references/docs/vue/migration-@sue/design-web.md |
 | nuxt                       | references/docs/vue/nuxt.md                       |
 | tailwindcss                | references/docs/vue/tailwindcss.md                |
 | unocss                     | references/docs/vue/unocss.md                     |
@@ -126,5 +126,5 @@ description: Ylib Design Web 组件 API 参考。用于查询 @ylib/design-web �
 ## 生成／更新
 
 ```bash
-pnpm --filter @ylib/design-web-skill run skill:aggregate
+pnpm --filter @sue/design-web-skill run skill:aggregate
 ```

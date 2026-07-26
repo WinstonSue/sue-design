@@ -1,6 +1,6 @@
 import React from 'react';
-import { AutoComplete } from '@ylib/design-web-react';
-import type { AutoCompleteProps } from '@ylib/design-web-react';
+import { AutoComplete } from '@sue/design-web-react';
+import type { AutoCompleteProps } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [options, setOptions] = React.useState<AutoCompleteProps['options']>([]);

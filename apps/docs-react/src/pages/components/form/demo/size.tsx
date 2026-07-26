@@ -10,8 +10,8 @@ import {
   Select,
   Switch,
   TreeSelect,
-} from '@ylib/design-web-react';
-import type { FormProps } from '@ylib/design-web-react';
+} from '@sue/design-web-react';
+import type { FormProps } from '@sue/design-web-react';
 
 type SizeType = Parameters<typeof Form>[0]['size'];
 

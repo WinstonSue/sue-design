@@ -1,5 +1,5 @@
 import React from 'react';
-import { BorderBeam } from '@ylib/design-web-react';
+import { BorderBeam } from '@sue/design-web-react';
 
 const panelStyle: React.CSSProperties = {
   position: 'relative',

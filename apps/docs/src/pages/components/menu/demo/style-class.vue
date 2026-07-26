@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Menu by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@ylib/design-web'
+import type { MenuItemType, MenuProps } from '@sue/design-web'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()

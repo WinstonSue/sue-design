@@ -29,4 +29,4 @@ description: 维护 design-spec 到 Figma 的渲染规则资产，定义语义�
 
 ## 维护命令
 
-- 运行 `pnpm --filter @ylib/design-ui-skill run skill:validate` 校验渲染规则覆盖组件资产且默认变体合法。
+- 运行 `pnpm --filter @sue/design-ui-skill run skill:validate` 校验渲染规则覆盖组件资产且默认变体合法。

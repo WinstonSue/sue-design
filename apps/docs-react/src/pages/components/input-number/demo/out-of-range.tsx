@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, InputNumber, Space } from '@ylib/design-web-react';
+import { Button, InputNumber, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = useState<string | number | null>('99');

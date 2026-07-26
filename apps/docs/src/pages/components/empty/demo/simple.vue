@@ -7,7 +7,7 @@ Choose built-in image.
 </docs>
 
 <script setup lang="ts">
-import { Empty } from '@ylib/design-web'
+import { Empty } from '@sue/design-web'
 </script>
 
 <template>

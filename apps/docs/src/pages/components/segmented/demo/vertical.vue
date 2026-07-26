@@ -7,7 +7,7 @@ Make it vertical.
 </docs>
 
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@ylib/design-web'
+import { AppstoreOutlined, BarsOutlined } from '@sue/design-web'
 
 const iconObj: Record<string, any> = {
   List: BarsOutlined,

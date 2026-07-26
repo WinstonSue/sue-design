@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Popconfirm } from '@ylib/design-web-react';
+import { Button, Popconfirm } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const confirm = () =>

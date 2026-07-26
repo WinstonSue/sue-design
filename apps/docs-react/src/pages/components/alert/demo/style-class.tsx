@@ -1,6 +1,6 @@
 import React from 'react';
-import { Alert, Button, Flex } from '@ylib/design-web-react';
-import type { AlertProps, GetProp } from '@ylib/design-web-react';
+import { Alert, Button, Flex } from '@sue/design-web-react';
+import type { AlertProps, GetProp } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

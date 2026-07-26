@@ -7,8 +7,8 @@ After users upload picture, the thumbnail will be shown in list. The upload butt
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@ylib/design-web'
-import { PlusOutlined } from '@ylib/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
+import { PlusOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

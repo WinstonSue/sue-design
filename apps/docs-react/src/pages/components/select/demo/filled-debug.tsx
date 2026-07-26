@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Select } from '@ylib/design-web-react';
-import type { SelectProps } from '@ylib/design-web-react';
+import { Flex, Select } from '@sue/design-web-react';
+import type { SelectProps } from '@sue/design-web-react';
 
 const sharedSelectProps: SelectProps<string> = {
   value: 'lucy',

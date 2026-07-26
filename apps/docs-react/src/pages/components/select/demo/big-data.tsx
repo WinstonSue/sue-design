@@ -1,6 +1,6 @@
 import React from 'react';
-import type { SelectProps } from '@ylib/design-web-react';
-import { Select, Typography } from '@ylib/design-web-react';
+import type { SelectProps } from '@sue/design-web-react';
+import { Select, Typography } from '@sue/design-web-react';
 
 const { Title } = Typography;
 

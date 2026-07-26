@@ -8,7 +8,7 @@ There are 4 position options available.
 
 ```vue
 <script setup lang="ts">
-import type { CarouselProps } from '@ylib/design-web'
+import type { CarouselProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 type DotPlacement = CarouselProps['dotPlacement']

@@ -1,7 +1,7 @@
 import React from 'react';
 import { DownloadOutlined } from '@ant-design/icons';
-import { Button, Tooltip } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Button, Tooltip } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 type ButtonGroupProps = GetProps<typeof Button.Group>;
 

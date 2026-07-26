@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar, ConfigProvider, List } from '@ylib/design-web-react';
+import { Avatar, ConfigProvider, List } from '@sue/design-web-react';
 
 const data = [
   {

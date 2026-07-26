@@ -11,7 +11,7 @@ import {
   Table,
   Transfer,
   TreeSelect,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 
 const customizeRenderEmpty = () => (
   <div style={{ textAlign: 'center' }}>

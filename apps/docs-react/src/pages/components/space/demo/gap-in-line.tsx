@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Space, Switch } from '@ylib/design-web-react';
+import { Space, Switch } from '@sue/design-web-react';
 
 const style: React.CSSProperties = {
   width: 150,

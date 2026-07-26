@@ -1,5 +1,5 @@
 import React from 'react';
-import { Watermark } from '@ylib/design-web-react';
+import { Watermark } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Watermark content={['Ant Design', { text: 'Happy Working', font: { fontSize: 12 } }]}>

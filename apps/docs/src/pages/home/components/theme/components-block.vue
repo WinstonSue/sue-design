@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@ylib/design-web'
+import type { ConfigProviderProps } from '@sue/design-web'
 import type { CSSProperties } from 'vue'
 import {
   CheckOutlined,
   CloseOutlined,
   DownOutlined,
-} from '@ylib/design-web'
-import { Modal } from '@ylib/design-web'
+} from '@sue/design-web'
+import { Modal } from '@sue/design-web'
 import { createStyles } from 'antdv-style'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'

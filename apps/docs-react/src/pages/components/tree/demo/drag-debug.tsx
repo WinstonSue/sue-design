@@ -1,7 +1,7 @@
 import React from 'react';
 import { CarryOutOutlined } from '@ant-design/icons';
-import type { TreeDataNode, TreeProps } from '@ylib/design-web-react';
-import { Switch, Tree } from '@ylib/design-web-react';
+import type { TreeDataNode, TreeProps } from '@sue/design-web-react';
+import { Switch, Tree } from '@sue/design-web-react';
 
 const x = 3;
 const y = 2;

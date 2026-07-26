@@ -8,7 +8,7 @@ You can manually specify the position of the popup via `placement`.
 
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@ylib/design-web'
+import type { TreeSelectProps } from '@sue/design-web'
 import { ref, shallowRef } from 'vue'
 
 type Placement = NonNullable<TreeSelectProps['placement']>

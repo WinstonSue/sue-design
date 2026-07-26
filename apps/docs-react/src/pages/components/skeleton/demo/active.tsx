@@ -1,5 +1,5 @@
 import React from 'react';
-import { Skeleton } from '@ylib/design-web-react';
+import { Skeleton } from '@sue/design-web-react';
 
 const App: React.FC = () => <Skeleton active />;
 

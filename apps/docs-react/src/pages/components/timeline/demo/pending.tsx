@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Flex, Timeline } from '@ylib/design-web-react';
+import { Button, Flex, Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [reverse, setReverse] = useState(false);

@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 
 import type { FullToken, GenerateStyle } from '../../theme/internal'
 import { genCompactItemStyle } from '../../style/compact-item'

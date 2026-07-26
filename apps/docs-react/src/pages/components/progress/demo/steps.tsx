@@ -1,6 +1,6 @@
 import React from 'react';
 import { green, red } from '@ant-design/colors';
-import { Flex, Progress } from '@ylib/design-web-react';
+import { Flex, Progress } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" vertical>

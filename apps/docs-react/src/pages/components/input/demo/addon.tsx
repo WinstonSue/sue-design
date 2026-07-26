@@ -1,6 +1,6 @@
 import React from 'react';
 import { SettingOutlined } from '@ant-design/icons';
-import { Cascader, Input, Select, Space } from '@ylib/design-web-react';
+import { Cascader, Input, Select, Space } from '@sue/design-web-react';
 
 const selectBefore = (
   <Select

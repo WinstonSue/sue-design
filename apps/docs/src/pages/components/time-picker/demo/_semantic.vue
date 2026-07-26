@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
 import { computed, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

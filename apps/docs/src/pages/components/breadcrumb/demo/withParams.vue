@@ -7,7 +7,7 @@ With route params.
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@ylib/design-web'
+import type { BreadcrumbItemType } from '@sue/design-web'
 
 const items: BreadcrumbItemType[] = [
   {

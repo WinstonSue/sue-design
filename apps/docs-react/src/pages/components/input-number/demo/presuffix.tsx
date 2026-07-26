@@ -1,6 +1,6 @@
 import React from 'react';
 import { UserOutlined } from '@ant-design/icons';
-import { Flex, InputNumber, Space } from '@ylib/design-web-react';
+import { Flex, InputNumber, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DownloadOutlined } from '@ant-design/icons';
-import { Button, Divider, Flex, Radio } from '@ylib/design-web-react';
-import type { ConfigProviderProps } from '@ylib/design-web-react';
+import { Button, Divider, Flex, Radio } from '@sue/design-web-react';
+import type { ConfigProviderProps } from '@sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 

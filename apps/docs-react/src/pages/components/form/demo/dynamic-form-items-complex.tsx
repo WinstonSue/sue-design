@@ -1,6 +1,6 @@
 import React from 'react';
 import { CloseOutlined } from '@ant-design/icons';
-import { Button, Card, Form, Input, Space, Typography } from '@ylib/design-web-react';
+import { Button, Card, Form, Input, Space, Typography } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [form] = Form.useForm();

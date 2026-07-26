@@ -8,7 +8,7 @@ Add a prefix or suffix inside input.
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@ylib/design-web'
+import { UserOutlined } from '@sue/design-web'
 </script>
 
 <template>

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, TreeSelect } from '@ylib/design-web-react';
-import type { GetProp, TreeSelectProps } from '@ylib/design-web-react';
+import { Flex, TreeSelect } from '@sue/design-web-react';
+import type { GetProp, TreeSelectProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

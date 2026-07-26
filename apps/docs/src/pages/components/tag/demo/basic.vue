@@ -7,7 +7,7 @@ Usage of basic Tag, and it could be closable and customize close button by set `
 </docs>
 
 <script setup lang="ts">
-import { CloseCircleOutlined, DeleteOutlined } from '@ylib/design-web'
+import { CloseCircleOutlined, DeleteOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 function preventDefault() {

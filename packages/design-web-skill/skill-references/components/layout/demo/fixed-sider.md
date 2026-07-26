@@ -8,7 +8,7 @@ When dealing with long content, a sticky sider can provide a better user experie
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 import type { CSSProperties } from 'vue'
 import {
   AppstoreOutlined,
@@ -19,8 +19,8 @@ import {
   UploadOutlined,
   UserOutlined,
   VideoCameraOutlined,
-} from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+} from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

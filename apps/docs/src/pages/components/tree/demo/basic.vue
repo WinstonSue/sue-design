@@ -7,7 +7,7 @@ The most basic usage, tell you how to use checkable, selectable, disabled, defau
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@ylib/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

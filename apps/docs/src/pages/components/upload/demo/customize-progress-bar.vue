@@ -7,9 +7,9 @@ Use `progress` for customize progress bar.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { UploadEmits } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {

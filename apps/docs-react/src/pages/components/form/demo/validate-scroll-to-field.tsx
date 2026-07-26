@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Form, Input, Select } from '@ylib/design-web-react';
+import { Button, Flex, Form, Input, Select } from '@sue/design-web-react';
 
 const App = () => {
   const [form] = Form.useForm();

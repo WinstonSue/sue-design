@@ -457,9 +457,9 @@ main() {
   done
 
   log "Building packages"
-  run_build @ylib/design-web || fail_before_publish "Build failed for @ylib/design-web." "$?"
-  run_build @ylib/design-web-scenarios || fail_before_publish "Build failed for @ylib/design-web-scenarios." "$?"
-  run_build @ylib/design-web-skill || fail_before_publish "Build failed for @ylib/design-web-skill." "$?"
+  run_build @sue/design-web || fail_before_publish "Build failed for @sue/design-web." "$?"
+  run_build @sue/design-web-scenarios || fail_before_publish "Build failed for @sue/design-web-scenarios." "$?"
+  run_build @sue/design-web-skill || fail_before_publish "Build failed for @sue/design-web-skill." "$?"
 
   PUBLISH_STARTED=true
   for package_dir in "${PACKAGE_DIRS[@]}"; do

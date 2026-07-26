@@ -8,7 +8,7 @@ Open a regular drawer imperatively with `Drawer.open`, then update and destroy i
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@ylib/design-web'
+import { Drawer } from '@sue/design-web'
 
 function openDrawer() {
   const instance = Drawer.open({

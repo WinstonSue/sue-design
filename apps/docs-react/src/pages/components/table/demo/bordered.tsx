@@ -1,6 +1,6 @@
 import React from 'react';
-import { Table } from '@ylib/design-web-react';
-import type { TableProps } from '@ylib/design-web-react';
+import { Table } from '@sue/design-web-react';
+import type { TableProps } from '@sue/design-web-react';
 
 interface DataType {
   key: string;

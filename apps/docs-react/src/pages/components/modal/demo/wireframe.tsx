@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Modal } from '@ylib/design-web-react';
+import { ConfigProvider, Modal } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = Modal;

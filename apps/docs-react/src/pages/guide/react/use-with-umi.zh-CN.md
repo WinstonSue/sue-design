@@ -132,8 +132,8 @@ export default defineConfig({
 
 ```tsx
 import React from 'react';
-import { Button, Popconfirm, Table } from '@ylib/design-web-react';
-import type { TableProps } from '@ylib/design-web-react';
+import { Button, Popconfirm, Table } from '@sue/design-web-react';
+import type { TableProps } from '@sue/design-web-react';
 
 interface DataType {
   id: string;

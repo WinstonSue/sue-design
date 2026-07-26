@@ -20,7 +20,7 @@ Visit [Antdv Next Start Template](https://stackblitz.com/edit/vitejs-vite-stk21c
 
 ### 2. Use a Component
 
-Replace the contents of `App.vue` with the following code. As you can see, you can directly use `@ylib/design-web` components with the SFC approach.
+Replace the contents of `App.vue` with the following code. As you can see, you can directly use `@sue/design-web` components with the SFC approach.
 
 ```vue
 <script setup lang="ts">
@@ -44,29 +44,29 @@ Find the first example in the code demo section and click the icon in the bottom
 
 ### Tree Shaking Import
 
-`@ylib/design-web` supports tree shaking of ES modules by default, so using `import { Button } from '@ylib/design-web';` would drop js code you didn't use.
+`@sue/design-web` supports tree shaking of ES modules by default, so using `import { Button } from '@sue/design-web';` would drop js code you didn't use.
 
 ### Auto Import with `unplugin-vue-components`
 
 You can use [unplugin-vue-components] to achieve automatic on-demand import.
 
-We provide a library adapter `@ylib/design-web/auto-import-resolver`.
+We provide a library adapter `@sue/design-web/auto-import-resolver`.
 
 #### Installation
 
 <InstallDependencies
-  npm='$ npm i @ylib/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  yarn='$ yarn add @ylib/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  pnpm='$ pnpm add @ylib/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  bun='$ bun add @ylib/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  npm='$ npm i @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  yarn='$ yarn add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  pnpm='$ pnpm add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  bun='$ bun add @sue/design-web/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
 />
 
 #### Usage
 
-> This section only introduces usage with Vite. For more details, please refer to [@ylib/design-web/auto-import-resolver](https://www.npmjs.com/package/@ylib/design-web/auto-import-resolver).
+> This section only introduces usage with Vite. For more details, please refer to [@sue/design-web/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web/auto-import-resolver).
 
 ```ts
-import { AntdvNextResolver } from '@ylib/design-web/auto-import-resolver'
+import { AntdvNextResolver } from '@sue/design-web/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 

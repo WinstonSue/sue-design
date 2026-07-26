@@ -7,8 +7,8 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { ClockCircleFilled } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { ClockCircleFilled } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

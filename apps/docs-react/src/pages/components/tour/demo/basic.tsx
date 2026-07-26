@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { EllipsisOutlined } from '@ant-design/icons';
-import { Button, Divider, Space, Tour } from '@ylib/design-web-react';
-import type { TourProps } from '@ylib/design-web-react';
+import { Button, Divider, Space, Tour } from '@sue/design-web-react';
+import type { TourProps } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const ref1 = useRef(null);

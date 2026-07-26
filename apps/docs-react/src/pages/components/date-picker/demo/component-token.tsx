@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, DatePicker, Divider, Flex, Space, TimePicker } from '@ylib/design-web-react';
+import { ConfigProvider, DatePicker, Divider, Flex, Space, TimePicker } from '@sue/design-web-react';
 import dayjs from 'dayjs';
 
 /** Test usage. Do not use in your production. */

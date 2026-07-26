@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert } from '@ylib/design-web-react';
+import { Alert } from '@sue/design-web-react';
 
 const onClose: React.MouseEventHandler<HTMLButtonElement> = (e) => {
   console.log(e, 'I was closed.');

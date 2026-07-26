@@ -18,12 +18,12 @@ async function ensureDependencies() {
   }
   if (!modulesReady) {
     const [icons, antdv, dayjs] = await Promise.all([
-      import('@ylib/design-web'),
-      import('@ylib/design-web'),
+      import('@sue/design-web'),
+      import('@sue/design-web'),
       import('dayjs'),
     ])
-    modulesMap['@ylib/design-web'] = icons
-    modulesMap['@ylib/design-web'] = antdv
+    modulesMap['@sue/design-web'] = icons
+    modulesMap['@sue/design-web'] = antdv
     modulesMap.dayjs = dayjs.default || dayjs
     modulesReady = true
   }

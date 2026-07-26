@@ -11,7 +11,7 @@ Click the left and right switch buttons to preview multiple images.
     <yc-image
       alt="svg image"
       :width="200"
-      src="https://www.@ylib/design-web.com/antdv-next.svg"
+      src="https://www.@sue/design-web.com/antdv-next.svg"
     />
     <yc-image
       :width="200"

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { Flex, Radio, Splitter, Typography } from '@ylib/design-web-react';
-import type { RadioChangeEvent } from '@ylib/design-web-react';
-import type { CheckboxGroupProps } from '@ylib/design-web-react/checkbox';
+import { Flex, Radio, Splitter, Typography } from '@sue/design-web-react';
+import type { RadioChangeEvent } from '@sue/design-web-react';
+import type { CheckboxGroupProps } from '@sue/design-web-react/checkbox';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>

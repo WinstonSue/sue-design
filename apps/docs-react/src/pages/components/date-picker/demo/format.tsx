@@ -1,6 +1,6 @@
 import React from 'react';
-import type { DatePickerProps } from '@ylib/design-web-react';
-import { DatePicker, Space } from '@ylib/design-web-react';
+import type { DatePickerProps } from '@sue/design-web-react';
+import { DatePicker, Space } from '@sue/design-web-react';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 

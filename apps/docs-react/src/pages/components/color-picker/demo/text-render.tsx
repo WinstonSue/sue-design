@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { ColorPicker, Space } from '@ylib/design-web-react';
+import { ColorPicker, Space } from '@sue/design-web-react';
 
 const Demo = () => {
   const [open, setOpen] = useState(false);

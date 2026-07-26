@@ -19,9 +19,7 @@ exports[`tabs > matches snapshot 1`] = `
         <div class="yc-tabs-ink-bar yc-tabs-ink-bar-animated"></div>
       </div>
     </div>
-    <div class="yc-tabs-nav-operations yc-tabs-nav-operations-hidden"><button id="null-more" type="button" class="yc-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><svg class="ycicon yuce-icon ycicon-ellipsis" aria-hidden="true" focusable="false" width="1em" height="1em" fill="currentColor">
-          <use href="#yuce-basic_more" xlink:href="#yuce-basic_more"></use>
-        </svg></button>
+    <div class="yc-tabs-nav-operations yc-tabs-nav-operations-hidden"><button id="null-more" type="button" class="yc-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><span role="img" aria-label="ellipsis" class="anticon anticon-ellipsis"><svg focusable="false" data-icon="ellipsis" width="1em" height="1em" fill="currentColor" aria-hidden="true" viewBox="64 64 896 896"><path d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"></path></svg><!----></span></button>
       <!---->
       <!--v-if-->
     </div>

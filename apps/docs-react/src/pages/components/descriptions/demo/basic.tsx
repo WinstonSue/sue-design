@@ -1,6 +1,6 @@
 import React from 'react';
-import { Descriptions } from '@ylib/design-web-react';
-import type { DescriptionsProps } from '@ylib/design-web-react';
+import { Descriptions } from '@sue/design-web-react';
+import type { DescriptionsProps } from '@sue/design-web-react';
 
 const items: DescriptionsProps['items'] = [
   {

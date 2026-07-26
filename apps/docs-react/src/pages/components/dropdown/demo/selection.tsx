@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Dropdown, message } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Dropdown, message } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
-import type { ItemType } from '@ylib/design-web-react/menu/interface';
+import type { ItemType } from '@sue/design-web-react/menu/interface';
 
 interface SelectionInfo {
   text: string;

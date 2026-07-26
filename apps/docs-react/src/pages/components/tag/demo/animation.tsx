@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { PlusOutlined } from '@ant-design/icons';
-import type { InputRef } from '@ylib/design-web-react';
-import { Input, Tag, theme } from '@ylib/design-web-react';
+import type { InputRef } from '@sue/design-web-react';
+import { Input, Tag, theme } from '@sue/design-web-react';
 import { AnimatePresence, motion } from 'motion/react';
 
 const tagGroupStyle: React.CSSProperties = {

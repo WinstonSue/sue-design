@@ -7,7 +7,7 @@
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@ylib/design-web'
+import { message } from '@sue/design-web'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

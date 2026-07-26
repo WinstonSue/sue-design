@@ -137,7 +137,7 @@ Yuce Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降�
 
 ```tsx | pure
 import { StyleProvider } from '@yuce-design/cssinjs';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>

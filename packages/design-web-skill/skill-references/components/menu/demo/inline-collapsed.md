@@ -10,7 +10,7 @@ Here is [a complete demo](../../layout/docs.md/#layout-demo-side) with sider lay
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 import {
   AppstoreOutlined,
   ContainerOutlined,
@@ -19,7 +19,7 @@ import {
   MenuFoldOutlined,
   MenuUnfoldOutlined,
   PieChartOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { ref } from 'vue'
 
 const collapsed = ref(false)

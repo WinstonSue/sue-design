@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Popover } from '@ylib/design-web-react';
-import type { GetProp } from '@ylib/design-web-react';
+import { Flex, Popover } from '@sue/design-web-react';
+import type { GetProp } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

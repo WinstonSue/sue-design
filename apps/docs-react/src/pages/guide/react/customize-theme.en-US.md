@@ -124,7 +124,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 When you need token out of React life cycle, you can use static function to get them:
 
 ```jsx
-import { theme } from '@ylib/design-web-react';
+import { theme } from '@sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -134,8 +134,8 @@ const globalToken = getDesignToken();
 Same as ConfigProvider, `getDesignToken` could also accept a config object as `theme`:
 
 ```tsx
-import type { ThemeConfig } from '@ylib/design-web-react';
-import { theme } from '@ylib/design-web-react';
+import type { ThemeConfig } from '@sue/design-web-react';
+import { theme } from '@sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -233,7 +233,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@ylib/design-web-react';
+import { theme } from '@sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 

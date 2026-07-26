@@ -7,8 +7,8 @@ Use `measureRowRender` to fix  .
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
-import { FilterFilled, SearchOutlined } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
+import { FilterFilled, SearchOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 interface DataType {

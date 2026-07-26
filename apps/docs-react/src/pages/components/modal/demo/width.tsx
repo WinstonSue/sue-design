@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Flex, Modal } from '@ylib/design-web-react';
+import { Button, Flex, Modal } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

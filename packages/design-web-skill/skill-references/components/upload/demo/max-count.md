@@ -8,7 +8,7 @@ Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@ylib/design-web'
+import { UploadOutlined } from '@sue/design-web'
 </script>
 
 <template>

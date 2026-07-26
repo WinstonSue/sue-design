@@ -1,7 +1,7 @@
 import React from 'react';
 import { CheckCircleOutlined, CloseCircleOutlined } from '@ant-design/icons';
-import { Flex, Space, Tag } from '@ylib/design-web-react';
-import type { GetProp, GetProps, TagProps } from '@ylib/design-web-react';
+import { Flex, Space, Tag } from '@sue/design-web-react';
+import type { GetProp, GetProps, TagProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 type CheckableTagGroupProps = GetProps<typeof Tag.CheckableTagGroup>;

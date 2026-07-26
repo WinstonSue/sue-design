@@ -7,9 +7,9 @@ Upload files manually after `beforeUpload` returns `false`.
 </docs>
 
 <script setup lang="ts">
-import type { UploadFile, UploadProps } from '@ylib/design-web'
-import { UploadOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { UploadFile, UploadProps } from '@sue/design-web'
+import { UploadOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])

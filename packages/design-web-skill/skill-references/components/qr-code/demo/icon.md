@@ -10,7 +10,7 @@ QRCode with Icon.
 <template>
   <yc-qrcode
     error-level="H"
-    value="'https://www.@ylib/design-web.com"
+    value="'https://www.@sue/design-web.com"
     icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
   />
 </template>

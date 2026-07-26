@@ -1,6 +1,6 @@
 import React from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { Alert } from '@ylib/design-web-react';
+import { Alert } from '@sue/design-web-react';
 
 const icon = <SmileOutlined />;
 

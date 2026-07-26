@@ -1,5 +1,5 @@
 {
-  "name": "@ylib/design-ui-skill",
+  "name": "@sue/design-ui-skill",
   "version": "0.1.0",
   "description": "Ylib Design 设计稿生成 skill：基于 design-spec 生成 Figma 设计稿",
   "type": "module",

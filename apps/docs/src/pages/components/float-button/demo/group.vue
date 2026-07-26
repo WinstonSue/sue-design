@@ -7,7 +7,7 @@ When multiple buttons are used together, `<yc-float-button-group />` is recommen
 </docs>
 
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@ylib/design-web'
+import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web'
 </script>
 
 <template>

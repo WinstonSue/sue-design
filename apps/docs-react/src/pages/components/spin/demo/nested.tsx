@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Flex, Spin, Switch } from '@ylib/design-web-react';
+import { Alert, Flex, Spin, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [loading, setLoading] = React.useState<boolean>(false);

@@ -1,6 +1,6 @@
 import React from 'react';
 import { CommentOutlined, CustomerServiceOutlined } from '@ant-design/icons';
-import { FloatButton } from '@ylib/design-web-react';
+import { FloatButton } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

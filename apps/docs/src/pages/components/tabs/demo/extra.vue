@@ -7,7 +7,7 @@ You can add extra actions to the right or left or even both side of Tabs.
 </docs>
 
 <script setup lang="ts">
-import type { TabsProps } from '@ylib/design-web'
+import type { TabsProps } from '@sue/design-web'
 import { computed, h, ref, resolveComponent } from 'vue'
 
 type PositionType = 'left' | 'right'

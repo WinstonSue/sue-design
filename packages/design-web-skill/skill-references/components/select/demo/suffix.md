@@ -8,7 +8,7 @@ Custom `prefix` and `suffixIcon`.
 
 ```vue
 <script setup lang="ts">
-import { MehOutlined, SmileOutlined } from '@ylib/design-web'
+import { MehOutlined, SmileOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const options = [

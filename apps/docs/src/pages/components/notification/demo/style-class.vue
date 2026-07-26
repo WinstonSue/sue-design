@@ -8,7 +8,7 @@ You can customize the [semantic dom](#semantic-dom) style of Notification by pas
 
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@ylib/design-web'
+import { notification } from '@sue/design-web'
 
 const [api, ContextHolder] = notification.useNotification()
 

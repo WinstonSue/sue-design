@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Input, Typography } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Flex, Input, Typography } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 type OTPProps = GetProps<typeof Input.OTP>;
 

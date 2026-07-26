@@ -7,8 +7,8 @@ import {
   PieChartOutlined,
   TeamOutlined,
 } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { Layout, Menu, theme } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

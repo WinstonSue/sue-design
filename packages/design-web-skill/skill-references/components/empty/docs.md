@@ -8,7 +8,7 @@ description: Empty state placeholder.
 - Use Empty when a list, table, chart, or panel has no data to show. See `demo/basic.md`.
 - Use simple, no-description, or custom variants to match the density and tone of the host surface. See `demo/simple.md`, `demo/description.md`, and `demo/customize.md`.
 - Use ConfigProvider when empty state should be configured globally. See `demo/config-provider.md`.
-- For full-page success, error, or exception states, use the `result` scenario in `@ylib/design-web-scenarios`.
+- For full-page success, error, or exception states, use the `result` scenario in `@sue/design-web-scenarios`.
 
 ## Demos
 

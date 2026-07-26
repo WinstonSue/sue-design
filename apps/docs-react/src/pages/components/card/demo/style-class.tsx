@@ -1,7 +1,7 @@
 import React from 'react';
 import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@ant-design/icons';
-import { Avatar, Button, Card, Flex } from '@ylib/design-web-react';
-import type { CardMetaProps, CardProps, GetProp } from '@ylib/design-web-react';
+import { Avatar, Button, Card, Flex } from '@sue/design-web-react';
+import type { CardMetaProps, CardProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const { Meta } = Card;

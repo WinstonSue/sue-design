@@ -8,7 +8,7 @@ The `block` property will make a Radio.Group fit to its parent width.
 
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@ylib/design-web'
+import type { CheckboxOptionType } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { InputNumberProps } from '@ylib/design-web-react';
-import { Form, InputNumber } from '@ylib/design-web-react';
+import type { InputNumberProps } from '@sue/design-web-react';
+import { Form, InputNumber } from '@sue/design-web-react';
 
 type ValidateStatus = Parameters<typeof Form.Item>[0]['validateStatus'];
 

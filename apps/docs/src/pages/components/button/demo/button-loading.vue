@@ -7,7 +7,7 @@
 </docs>
 
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@ylib/design-web'
+import { SyncOutlined, UploadOutlined } from '@sue/design-web'
 
 function delay() {
   return new Promise<void>((resolve) => {

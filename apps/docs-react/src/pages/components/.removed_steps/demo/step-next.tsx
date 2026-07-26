@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, message, Steps, theme } from '@ylib/design-web-react';
+import { Button, message, Steps, theme } from '@sue/design-web-react';
 
 const steps = [
   {

@@ -8,8 +8,8 @@ Advanced search form with expand/collapse.
 
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@ylib/design-web'
-import { DownOutlined } from '@ylib/design-web'
+import type { FormInstance } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web'
 import { computed, reactive, ref, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()

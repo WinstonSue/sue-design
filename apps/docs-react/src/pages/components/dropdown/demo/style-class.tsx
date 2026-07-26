@@ -1,7 +1,7 @@
 import React from 'react';
 import { DownOutlined, LogoutOutlined, SettingOutlined } from '@ant-design/icons';
-import { Button, Dropdown, Flex, Space } from '@ylib/design-web-react';
-import type { DropdownProps, GetProp, MenuProps } from '@ylib/design-web-react';
+import { Button, Dropdown, Flex, Space } from '@sue/design-web-react';
+import type { DropdownProps, GetProp, MenuProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

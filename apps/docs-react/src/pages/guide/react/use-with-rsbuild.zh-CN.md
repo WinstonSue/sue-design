@@ -36,7 +36,7 @@ $ npm run dev
 
 ```tsx
 import React from 'react';
-import { Button } from '@ylib/design-web-react';
+import { Button } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <div className="App">
@@ -55,7 +55,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider theme={{ token: { colorPrimary: '#00b96b' } }}>

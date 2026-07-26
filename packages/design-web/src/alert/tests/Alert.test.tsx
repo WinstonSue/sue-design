@@ -65,7 +65,7 @@ describe('alert', () => {
         showIcon: true,
       },
     })
-    expect(wrapper.find('.ycicon-smile').exists()).toBe(true)
+    expect(wrapper.find('.anticon-smile').exists()).toBe(true)
   })
 
   it('should be closable', async () => {
@@ -91,7 +91,7 @@ describe('alert', () => {
         closable: { closeIcon: h(SmileOutlined) },
       },
     })
-    expect(wrapper.find('.ycicon-smile').exists()).toBe(true)
+    expect(wrapper.find('.anticon-smile').exists()).toBe(true)
   })
 
   it('should support banner mode', () => {

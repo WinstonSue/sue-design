@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import type { ConfigProviderProps, GetProp, RadioChangeEvent, TableProps } from '@ylib/design-web-react';
-import { ConfigProvider, Form, Radio, Space, Switch, Table } from '@ylib/design-web-react';
+import type { ConfigProviderProps, GetProp, RadioChangeEvent, TableProps } from '@sue/design-web-react';
+import { ConfigProvider, Form, Radio, Space, Switch, Table } from '@sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 type ColumnsType<T extends object> = GetProp<TableProps<T>, 'columns'>;

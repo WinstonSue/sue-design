@@ -1,6 +1,6 @@
 import React from 'react';
 import { ExclamationCircleOutlined } from '@ant-design/icons';
-import { Button, Modal } from '@ylib/design-web-react';
+import { Button, Modal } from '@sue/design-web-react';
 
 const { confirm } = Modal;
 

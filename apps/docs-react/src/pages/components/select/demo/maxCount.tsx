@@ -1,6 +1,6 @@
 import React from 'react';
 import { DownOutlined } from '@ant-design/icons';
-import { Select } from '@ylib/design-web-react';
+import { Select } from '@sue/design-web-react';
 
 const MAX_COUNT = 3;
 

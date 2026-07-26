@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { Avatar, Select, Spin } from '@ylib/design-web-react';
-import type { SelectProps } from '@ylib/design-web-react';
+import { Avatar, Select, Spin } from '@sue/design-web-react';
+import type { SelectProps } from '@sue/design-web-react';
 import debounce from 'lodash/debounce';
 
 export interface DebounceSelectProps<ValueType = any>

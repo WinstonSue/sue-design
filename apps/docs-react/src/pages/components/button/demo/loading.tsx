@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { PoweroffOutlined, SyncOutlined } from '@ant-design/icons';
-import { Button, Flex } from '@ylib/design-web-react';
+import { Button, Flex } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [loadings, setLoadings] = useState<boolean[]>([]);

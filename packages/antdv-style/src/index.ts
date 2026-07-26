@@ -1,8 +1,8 @@
-import type { CSSInterpolation } from '@ylib/cssinjs'
-import type { GlobalToken } from '@ylib/design-web'
+import type { CSSInterpolation } from '@sue/cssinjs'
+import type { GlobalToken } from '@sue/design-web'
 import type { Component } from 'vue'
 import { updateCSS } from '../../cssinjs/src/util/dynamicCSS'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 type ClassName = string | null | undefined | false | Record<string, unknown>

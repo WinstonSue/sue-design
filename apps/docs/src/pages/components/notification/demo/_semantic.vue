@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, notification } from '@ylib/design-web'
+import { Button, notification } from '@sue/design-web'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

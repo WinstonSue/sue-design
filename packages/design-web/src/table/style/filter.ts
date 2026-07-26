@@ -1,7 +1,7 @@
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { TableToken } from './index'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { resetComponent } from '../../style'
 
 const genFilterStyle: GenerateStyle<TableToken> = (token) => {

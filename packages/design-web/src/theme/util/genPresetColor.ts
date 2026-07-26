@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 
 import type { AliasToken, PresetColorKey, TokenWithCommonCls } from '../internal'
 import { PresetColors } from '../interface'

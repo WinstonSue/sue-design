@@ -30,4 +30,4 @@ description: 维护和校验 Ylib Design 的设计 token 规范资产，定义�
 
 ## 维护命令
 
-- 运行 `pnpm --filter @ylib/design-spec run design-spec:validate` 校验 token 引用与资产结构。
+- 运行 `pnpm --filter @sue/design-spec run design-spec:validate` 校验 token 引用与资产结构。

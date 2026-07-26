@@ -47,9 +47,12 @@ export default defineConfig({
   ],
   external: [
     'vue',
-    '@ylib/yucekj-icons',
-    '@ylib/cssinjs/cssinjs-utils',
-    '@ylib/cssinjs',
+    '@ant-design/icons-vue',
+    /^@ant-design\/icons-vue\//,
+    '@ant-design/icons-svg',
+    /^@ant-design\/icons-svg\//,
+    '@sue/cssinjs/cssinjs-utils',
+    '@sue/cssinjs',
     'csstype',
   ],
 })

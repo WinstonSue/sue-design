@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 
 import type { FormToken } from '.'
 import type { GenerateStyle } from '../../theme/internal'

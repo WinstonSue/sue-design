@@ -1,4 +1,4 @@
-import type { DerivativeFunc } from '@ylib/cssinjs'
+import type { DerivativeFunc } from '@sue/cssinjs'
 import type { MapToken, PresetColorType, SeedToken } from '../../interface'
 
 import { generate } from '@ant-design/colors'

@@ -8,7 +8,7 @@ Table pagination settings.
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 type TablePagination = NonNullable<Exclude<TableProps['pagination'], boolean>>

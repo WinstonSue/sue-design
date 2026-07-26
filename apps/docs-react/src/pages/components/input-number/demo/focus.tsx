@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
-import type { GetRef } from '@ylib/design-web-react';
-import { Button, InputNumber, Space } from '@ylib/design-web-react';
+import type { GetRef } from '@sue/design-web-react';
+import { Button, InputNumber, Space } from '@sue/design-web-react';
 
 type InputNumberRef = GetRef<typeof InputNumber>;
 

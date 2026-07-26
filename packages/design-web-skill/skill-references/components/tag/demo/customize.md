@@ -8,7 +8,7 @@ The close icon can be customized using `closeIcon`.
 
 ```vue
 <script setup lang="ts">
-import { CloseCircleOutlined } from '@ylib/design-web'
+import { CloseCircleOutlined } from '@sue/design-web'
 </script>
 
 <template>

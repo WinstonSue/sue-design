@@ -1,6 +1,6 @@
 import React from 'react';
-import { Descriptions, Flex } from '@ylib/design-web-react';
-import type { DescriptionsProps, GetProp } from '@ylib/design-web-react';
+import { Descriptions, Flex } from '@sue/design-web-react';
+import type { DescriptionsProps, GetProp } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

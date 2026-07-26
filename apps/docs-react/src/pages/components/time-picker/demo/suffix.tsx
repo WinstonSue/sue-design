@@ -1,7 +1,7 @@
 import React from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { Space, TimePicker } from '@ylib/design-web-react';
-import type { TimePickerProps } from '@ylib/design-web-react';
+import { Space, TimePicker } from '@sue/design-web-react';
+import type { TimePickerProps } from '@sue/design-web-react';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 

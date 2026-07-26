@@ -7,7 +7,7 @@ Set the component to controlled mode through `open`, which need to be used toget
 </docs>
 
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@ylib/design-web'
+import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const open = ref(true)

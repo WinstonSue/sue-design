@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Descriptions, Divider, Radio, Switch } from '@ylib/design-web-react';
-import type { DescriptionsProps } from '@ylib/design-web-react';
+import { Descriptions, Divider, Radio, Switch } from '@sue/design-web-react';
+import type { DescriptionsProps } from '@sue/design-web-react';
 
 const labelStyle: React.CSSProperties = { background: 'red' };
 const contentStyle: React.CSSProperties = { background: 'green' };

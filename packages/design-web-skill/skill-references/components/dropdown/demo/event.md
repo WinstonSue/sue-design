@@ -8,9 +8,9 @@ An event will be triggered when you click menu items, in which you can make diff
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { DownOutlined } from '@ylib/design-web'
-import { message } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web'
+import { message } from '@sue/design-web'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

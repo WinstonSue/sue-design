@@ -1,6 +1,6 @@
 import React from 'react';
-import type { TabsProps } from '@ylib/design-web-react';
-import { Tabs, theme } from '@ylib/design-web-react';
+import type { TabsProps } from '@sue/design-web-react';
+import { Tabs, theme } from '@sue/design-web-react';
 import StickyBox from 'react-sticky-box';
 
 const items = Array.from({ length: 3 }).map((_, i) => {

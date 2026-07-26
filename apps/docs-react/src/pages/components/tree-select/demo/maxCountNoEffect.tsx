@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { TreeSelect } from '@ylib/design-web-react';
+import { TreeSelect } from '@sue/design-web-react';
 import { DownOutlined } from '@ant-design/icons';
 
 const treeData = [

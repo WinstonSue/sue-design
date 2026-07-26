@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Drawer } from '@ylib/design-web'
+import { Drawer } from '@sue/design-web'
 
 const InternalDrawer = (Drawer as any)._InternalPanelDoNotUseOrYouWillBeFired
 </script>

@@ -30,7 +30,7 @@ Different from animations usage in typical front-office applications, animations
  * inline: true
  */
 
-import { Col, Row } from '@ylib/design-web-react';
+import { Col, Row } from '@sue/design-web-react';
 
 const text = [
   {

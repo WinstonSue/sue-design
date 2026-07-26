@@ -1,6 +1,6 @@
 import React from 'react';
-import type { StepsProps } from '@ylib/design-web-react';
-import { Popover, Steps } from '@ylib/design-web-react';
+import type { StepsProps } from '@sue/design-web-react';
+import { Popover, Steps } from '@sue/design-web-react';
 
 const customDot: StepsProps['progressDot'] = (dot, { status, index }) => (
   <Popover

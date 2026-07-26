@@ -5,7 +5,7 @@ import type {
   GlobalToken as GlobalTokenTypeUtil,
   OverrideTokenMap as OverrideTokenTypeUtil,
   TokenMapKey,
-} from '@ylib/cssinjs/cssinjs-utils'
+} from '@sue/cssinjs/cssinjs-utils'
 
 import type { AliasToken } from './alias'
 import type { ComponentTokenMap } from './components'

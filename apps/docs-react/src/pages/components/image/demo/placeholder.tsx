@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Button, Flex, Image, theme } from '@ylib/design-web-react';
+import { Button, Flex, Image, theme } from '@sue/design-web-react';
 
 const GeneratingProgress: React.FC = () => {
   const { token } = theme.useToken();

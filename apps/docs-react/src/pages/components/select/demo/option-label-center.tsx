@@ -9,7 +9,7 @@ import {
   Space,
   TreeSelect,
   Typography,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 
 const options = [
   { value: 'long', label: <Typography>long, long, long piece of text</Typography> },

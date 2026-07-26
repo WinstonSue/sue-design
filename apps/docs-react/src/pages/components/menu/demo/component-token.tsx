@@ -7,8 +7,8 @@ import {
   PieChartOutlined,
   SettingOutlined,
 } from '@ant-design/icons';
-import type { MenuProps } from '@ylib/design-web-react';
-import { ConfigProvider, Menu, Space, theme } from '@ylib/design-web-react';
+import type { MenuProps } from '@sue/design-web-react';
+import { ConfigProvider, Menu, Space, theme } from '@sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Checkbox, Popover } from '@ylib/design-web-react';
+import { Checkbox, Popover } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <div style={{ padding: 56 }}>

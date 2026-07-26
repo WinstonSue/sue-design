@@ -1,7 +1,7 @@
-import type { CSSInterpolation } from '@ylib/cssinjs'
+import type { CSSInterpolation } from '@sue/cssinjs'
 import type { AliasToken, TokenWithCommonCls } from '../../theme/internal'
 
-import { Keyframes } from '@ylib/cssinjs'
+import { Keyframes } from '@sue/cssinjs'
 import { initMotion } from './motion'
 
 export const zoomIn = new Keyframes('antZoomIn', {

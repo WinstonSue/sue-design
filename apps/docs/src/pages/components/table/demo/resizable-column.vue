@@ -7,7 +7,7 @@ Resizable column width.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { computed, defineComponent, h, onBeforeUnmount, ref } from 'vue'
 
 interface DataType {

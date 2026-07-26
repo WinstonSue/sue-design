@@ -11,9 +11,9 @@ a-layout-sider supports responsive layout.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { BarsOutlined, UploadOutlined, UserOutlined, VideoCameraOutlined } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { BarsOutlined, UploadOutlined, UserOutlined, VideoCameraOutlined } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import VirtualList from '@rc-component/virtual-list';
-import { Avatar, List, message } from '@ylib/design-web-react';
+import { Avatar, List, message } from '@sue/design-web-react';
 
 interface UserItem {
   email: string;

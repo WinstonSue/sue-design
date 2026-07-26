@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { CategoriesKeys } from './field'
-import { App } from '@ylib/design-web'
+import { App } from '@sue/design-web'
 import { computed, onBeforeUnmount, ref } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import CopyableIcon from './CopyableIcon.vue'

@@ -7,8 +7,8 @@ The most basic usage.
 </docs>
 
 <script setup lang="ts">
-import type { TourStepItem } from '@ylib/design-web'
-import { EllipsisOutlined } from '@ylib/design-web'
+import type { TourStepItem } from '@sue/design-web'
+import { EllipsisOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()

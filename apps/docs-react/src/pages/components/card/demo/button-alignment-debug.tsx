@@ -1,7 +1,7 @@
 import React from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { Button, Card, ConfigProvider, Flex, Popconfirm } from '@ylib/design-web-react';
-import type { GetProp } from '@ylib/design-web-react';
+import { Button, Card, ConfigProvider, Flex, Popconfirm } from '@sue/design-web-react';
+import type { GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPopconfirm } = Popconfirm;

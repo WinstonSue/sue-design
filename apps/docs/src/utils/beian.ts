@@ -7,6 +7,6 @@ export function shouldShowBeian(hostname: string): boolean {
 
   return normalizedHostname === 'localhost'
     || normalizedHostname === '127.0.0.1'
-    || normalizedHostname === '@ylib/design-web.cn'
-    || normalizedHostname.endsWith('.@ylib/design-web.cn')
+    || normalizedHostname === '@sue/design-web.cn'
+    || normalizedHostname.endsWith('.@sue/design-web.cn')
 }

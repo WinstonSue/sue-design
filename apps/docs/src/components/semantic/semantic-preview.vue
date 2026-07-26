@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { InfoCircleOutlined, PushpinOutlined } from '@ylib/design-web'
+import { InfoCircleOutlined, PushpinOutlined } from '@sue/design-web'
 import vueLang from '@shikijs/langs/vue-html'
 import darkTheme from '@shikijs/themes/vitesse-dark'
 import lightTheme from '@shikijs/themes/vitesse-light'
 import { set } from 'antdv-next/_util/core'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { createHighlighterCoreSync } from 'shiki/core'
 import { createJavaScriptRegexEngine } from 'shiki/engine/javascript'
 import { computed, ref } from 'vue'

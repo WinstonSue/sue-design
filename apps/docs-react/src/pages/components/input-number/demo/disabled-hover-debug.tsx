@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, InputNumber, Typography } from '@ylib/design-web-react';
+import { Flex, InputNumber, Typography } from '@sue/design-web-react';
 
 const sharedProps = {
   min: 0,

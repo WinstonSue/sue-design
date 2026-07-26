@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Input, Segmented, Select } from '@ylib/design-web-react';
+import { Button, Flex, Input, Segmented, Select } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" vertical>

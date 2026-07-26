@@ -1,6 +1,6 @@
 import React from 'react';
 import { DownloadOutlined } from '@ant-design/icons';
-import { Button, Form } from '@ylib/design-web-react';
+import { Button, Form } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Form>

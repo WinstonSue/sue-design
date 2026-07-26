@@ -1,5 +1,5 @@
 import React from 'react'
-import { ButtonGroup, Flex, message } from '@ylib/design-web-react'
+import { ButtonGroup, Flex, message } from '@sue/design-web-react'
 
 const App: React.FC = () => (
   <Flex gap="middle" vertical>

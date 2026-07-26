@@ -12,7 +12,7 @@ To fix some columns and scroll inside other columns, and you must set `scroll.x`
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataType {
   key: string

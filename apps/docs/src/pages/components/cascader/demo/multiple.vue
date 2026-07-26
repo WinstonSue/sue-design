@@ -7,7 +7,7 @@ Select multiple options. Disable the `checkbox` by adding the `disableCheckbox` 
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@ylib/design-web'
+import type { CascaderEmits } from '@sue/design-web'
 
 interface Option {
   value: string | number

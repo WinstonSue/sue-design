@@ -1,5 +1,5 @@
 import React from 'react';
-import { BorderBeam, Card } from '@ylib/design-web-react';
+import { BorderBeam, Card } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

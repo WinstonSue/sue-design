@@ -1,6 +1,6 @@
 import React from 'react';
 import { NotificationOutlined } from '@ant-design/icons';
-import { Badge, Space } from '@ylib/design-web-react';
+import { Badge, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

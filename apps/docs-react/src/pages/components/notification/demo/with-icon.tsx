@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, notification } from '@ylib/design-web-react';
+import { Button, Flex, notification } from '@sue/design-web-react';
 
 type NotificationType = 'success' | 'info' | 'warning' | 'error';
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Collapse, Space } from '@ylib/design-web-react';
+import { Collapse, Space } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const text = `

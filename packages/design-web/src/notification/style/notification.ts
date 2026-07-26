@@ -1,7 +1,7 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { NotificationToken } from '.'
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genFocusStyle } from '../../style'
 import { genCssVar } from '../../theme/util/genStyleUtils'
 

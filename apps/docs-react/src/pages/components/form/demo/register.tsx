@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import type { CascaderProps, FormItemProps, FormProps } from '@ylib/design-web-react';
+import type { CascaderProps, FormItemProps, FormProps } from '@sue/design-web-react';
 import {
   AutoComplete,
   Button,
@@ -12,8 +12,8 @@ import {
   Row,
   Select,
   Space,
-} from '@ylib/design-web-react';
-import type { DefaultOptionType } from '@ylib/design-web-react/select';
+} from '@sue/design-web-react';
+import type { DefaultOptionType } from '@sue/design-web-react/select';
 
 interface FormCascaderOption {
   value: string;

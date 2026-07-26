@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { CascaderProps } from '@ylib/design-web-react';
-import { Cascader, Flex, Switch } from '@ylib/design-web-react';
+import type { CascaderProps } from '@sue/design-web-react';
+import { Cascader, Flex, Switch } from '@sue/design-web-react';
 
 interface Option {
   value: string | number;

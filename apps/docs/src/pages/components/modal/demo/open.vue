@@ -7,7 +7,7 @@ Open a regular modal imperatively with `Modal.open`, then update and destroy it 
 </docs>
 
 <script setup lang="ts">
-import { Modal } from '@ylib/design-web'
+import { Modal } from '@sue/design-web'
 
 function openModal() {
   const instance = Modal.open({

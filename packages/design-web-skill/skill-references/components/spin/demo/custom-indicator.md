@@ -8,7 +8,7 @@ Use custom loading indicator.
 
 ```vue
 <script setup lang="ts">
-import { LoadingOutlined } from '@ylib/design-web'
+import { LoadingOutlined } from '@sue/design-web'
 </script>
 
 <template>

@@ -18,11 +18,11 @@ import {
   UndoOutlined,
   ZoomInOutlined,
   ZoomOutOutlined,
-} from '@ylib/design-web'
+} from '@sue/design-web'
 import { ref } from 'vue'
 
 const imageList = [
-  'https://www.@ylib/design-web.com/@ylib/design-web.svg',
+  'https://www.@sue/design-web.com/@sue/design-web.svg',
   'https://cn.vuejs.org/logo.svg',
 ]
 const current = ref(0)

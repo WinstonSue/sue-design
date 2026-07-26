@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Skeleton, Space } from '@ylib/design-web-react';
+import { Button, Skeleton, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [loading, setLoading] = useState<boolean>(false);

@@ -8,7 +8,7 @@ Customize animation placement, providing four preset placement: `top`, `right`, 
 
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@ylib/design-web'
+import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@sue/design-web'
 
 const BOX_SIZE = 100
 const BUTTON_SIZE = 40

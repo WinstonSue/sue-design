@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Popconfirm, Space } from '@ylib/design-web-react';
+import { Button, Popconfirm, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

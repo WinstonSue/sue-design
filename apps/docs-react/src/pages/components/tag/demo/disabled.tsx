@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, message, Tag } from '@ylib/design-web-react';
+import { Flex, message, Tag } from '@sue/design-web-react';
 import { CheckCircleOutlined, CloseCircleOutlined } from '@ant-design/icons';
 
 const { CheckableTag } = Tag;

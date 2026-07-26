@@ -1,5 +1,5 @@
 import React from 'react';
-import { Slider } from '@ylib/design-web-react';
+import { Slider } from '@sue/design-web-react';
 
 const App: React.FC = () => <Slider defaultValue={30} tooltip={{ open: true }} />;
 

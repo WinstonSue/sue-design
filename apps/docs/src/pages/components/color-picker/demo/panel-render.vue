@@ -8,7 +8,7 @@ Rendering of the free control panel via `panelRender`.
 
 <script setup lang="ts">
 import { cyan, generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme

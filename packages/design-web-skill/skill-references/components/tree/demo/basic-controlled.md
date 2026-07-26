@@ -8,7 +8,7 @@ Controlled mode lets parent nodes reflect the status of child nodes more intelli
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@ylib/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

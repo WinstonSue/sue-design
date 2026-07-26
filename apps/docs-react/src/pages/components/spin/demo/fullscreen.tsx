@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Spin } from '@ylib/design-web-react';
+import { Button, Spin } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [spinning, setSpinning] = React.useState(false);

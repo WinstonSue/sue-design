@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { DotChartOutlined } from '@ant-design/icons';
-import type { RadioChangeEvent } from '@ylib/design-web-react';
-import { Divider, Flex, Form, Radio, Skeleton, Space, Switch } from '@ylib/design-web-react';
+import type { RadioChangeEvent } from '@sue/design-web-react';
+import { Divider, Flex, Form, Radio, Skeleton, Space, Switch } from '@sue/design-web-react';
 
 type SizeType = 'large' | 'medium' | 'small';
 type ButtonShapeType = 'circle' | 'square' | 'round' | 'default';

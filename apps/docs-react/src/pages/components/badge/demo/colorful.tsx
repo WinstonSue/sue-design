@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Divider, Space } from '@ylib/design-web-react';
+import { Badge, Divider, Space } from '@sue/design-web-react';
 
 const colors = [
   'pink',

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { Button, Checkbox, ConfigProvider, Radio, Select } from '@ylib/design-web-react';
+import { Button, Checkbox, ConfigProvider, Radio, Select } from '@sue/design-web-react';
 
 // Ant Design site use `es` module for view
 // but do not replace related lib `lib` with `es`

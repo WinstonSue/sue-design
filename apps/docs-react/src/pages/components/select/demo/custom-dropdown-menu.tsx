@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { PlusOutlined } from '@ant-design/icons';
-import { Button, Divider, Input, Select, Space } from '@ylib/design-web-react';
-import type { InputRef } from '@ylib/design-web-react';
+import { Button, Divider, Input, Select, Space } from '@sue/design-web-react';
+import type { InputRef } from '@sue/design-web-react';
 
 let index = 0;
 

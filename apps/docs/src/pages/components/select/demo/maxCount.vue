@@ -7,7 +7,7 @@ You can set the `maxCount` prop to control the max number of items can be select
 </docs>
 
 <script setup lang="ts">
-import { DownOutlined } from '@ylib/design-web'
+import { DownOutlined } from '@sue/design-web'
 import { shallowRef } from 'vue'
 
 const MAX_COUNT = 3

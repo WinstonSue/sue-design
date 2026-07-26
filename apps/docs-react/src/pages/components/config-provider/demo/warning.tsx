@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, ConfigProvider, Input, Typography } from '@ylib/design-web-react';
+import { Alert, ConfigProvider, Input, Typography } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

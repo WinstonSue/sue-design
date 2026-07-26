@@ -6,7 +6,7 @@ import {
   CaretUpOutlined,
   ColumnWidthOutlined,
 } from '@ant-design/icons';
-import { ConfigProvider, Divider, Flex, Splitter, Typography } from '@ylib/design-web-react';
+import { ConfigProvider, Divider, Flex, Splitter, Typography } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

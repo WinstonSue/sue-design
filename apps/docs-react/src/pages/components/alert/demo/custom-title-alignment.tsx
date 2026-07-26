@@ -1,6 +1,6 @@
 import React from 'react';
-import { Alert, Button, Flex } from '@ylib/design-web-react';
-import type { AlertProps } from '@ylib/design-web-react';
+import { Alert, Button, Flex } from '@sue/design-web-react';
+import type { AlertProps } from '@sue/design-web-react';
 
 const wrapperStyle: React.CSSProperties = {
   width: 360,

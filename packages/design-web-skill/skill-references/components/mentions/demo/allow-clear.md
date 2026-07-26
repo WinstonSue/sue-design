@@ -8,7 +8,7 @@ Customize clear button.
 
 ```vue
 <script setup lang="ts">
-import { CloseSquareFilled } from '@ylib/design-web'
+import { CloseSquareFilled } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const value = ref('hello world')

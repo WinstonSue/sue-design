@@ -1,9 +1,9 @@
-import type { CSSInterpolation } from '@ylib/cssinjs'
+import type { CSSInterpolation } from '@sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type { FullToken, GenerateStyle, GenStyleFn, GetDefaultToken } from '../../theme/internal'
 import { FastColor } from '@ant-design/fast-color'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { AggregationColor } from '../../color-picker/color'
 import { isBright } from '../../color-picker/components/ColorPresets'
 import { resetComponent } from '../../style'

@@ -7,8 +7,8 @@ Disabled Style Debug.
 </docs>
 
 <script setup lang="ts">
-import type { UploadFile } from '@ylib/design-web'
-import { InboxOutlined, PlusOutlined, UploadOutlined } from '@ylib/design-web'
+import type { UploadFile } from '@sue/design-web'
+import { InboxOutlined, PlusOutlined, UploadOutlined } from '@sue/design-web'
 
 const fileList: UploadFile[] = [
   {

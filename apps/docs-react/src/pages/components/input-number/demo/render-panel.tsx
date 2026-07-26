@@ -1,5 +1,5 @@
 import React from 'react';
-import { InputNumber } from '@ylib/design-web-react';
+import { InputNumber } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalInputNumber } = InputNumber;

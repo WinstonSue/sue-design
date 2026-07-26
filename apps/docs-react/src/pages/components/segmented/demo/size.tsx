@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Segmented } from '@ylib/design-web-react';
+import { Flex, Segmented } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" align="flex-start" vertical>

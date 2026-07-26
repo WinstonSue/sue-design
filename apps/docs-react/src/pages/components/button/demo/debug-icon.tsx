@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowDownOutlined, MinusSquareOutlined, SearchOutlined } from '@ant-design/icons';
-import { Button, ConfigProvider, Divider, Flex, Input, Radio, Tooltip } from '@ylib/design-web-react';
-import type { ConfigProviderProps } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Divider, Flex, Input, Radio, Tooltip } from '@sue/design-web-react';
+import type { ConfigProviderProps } from '@sue/design-web-react';
 import { FiColumns } from 'react-icons/fi';
 
 type SizeType = ConfigProviderProps['componentSize'];

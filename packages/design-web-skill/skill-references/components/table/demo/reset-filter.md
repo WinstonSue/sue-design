@@ -12,7 +12,7 @@ Control filters and sorters by `filteredValue` and `sortOrder`.
 
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@ylib/design-web'
+import type { TableEmits, TableProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 type OnChange = NonNullable<TableEmits['change']>

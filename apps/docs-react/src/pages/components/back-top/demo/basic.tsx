@@ -1,5 +1,5 @@
 import React from 'react';
-import { BackTop } from '@ylib/design-web-react';
+import { BackTop } from '@sue/design-web-react';
 
 const Demo = () => (
   <>

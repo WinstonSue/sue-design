@@ -7,8 +7,8 @@ Render extra element in the top-right corner of each panel.
 </docs>
 
 <script setup lang="ts">
-import type { CollapseProps } from '@ylib/design-web'
-import { SettingOutlined } from '@ylib/design-web'
+import type { CollapseProps } from '@sue/design-web'
+import { SettingOutlined } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const text = `

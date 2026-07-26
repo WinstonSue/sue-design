@@ -7,9 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of FloatButton by pass
 </docs>
 
 <script setup lang="ts">
-import type { FloatButtonProps } from '@ylib/design-web'
-import { QuestionCircleOutlined } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { FloatButtonProps } from '@sue/design-web'
+import { QuestionCircleOutlined } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

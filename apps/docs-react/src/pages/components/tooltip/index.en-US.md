@@ -50,7 +50,7 @@ You can configure global unique display for Tooltip through ConfigProvider. When
 Note: After configuration, properties like `getContainer`, `arrow` etc. will be ignored.
 
 ```tsx
-import { Button, ConfigProvider, Space, Tooltip } from '@ylib/design-web-react';
+import { Button, ConfigProvider, Space, Tooltip } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider

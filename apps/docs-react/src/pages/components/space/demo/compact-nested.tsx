@@ -1,6 +1,6 @@
 import React from 'react';
 import { CopyOutlined, SearchOutlined } from '@ant-design/icons';
-import { Button, Cascader, Flex, Input, InputNumber, Select, Space, TimePicker } from '@ylib/design-web-react';
+import { Button, Cascader, Flex, Input, InputNumber, Select, Space, TimePicker } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

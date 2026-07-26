@@ -7,7 +7,7 @@ Example of creating a search box by grouping a standard input with a search butt
 </docs>
 
 <script setup lang="ts">
-import { AudioOutlined } from '@ylib/design-web'
+import { AudioOutlined } from '@sue/design-web'
 
 function onSearch(value: string, _e?: Event, info?: { source?: string }) {
   console.log(info?.source, value)

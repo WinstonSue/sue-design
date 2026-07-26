@@ -7,7 +7,7 @@ Multiple selections. Does not support `showTime` and `picker="time"`.
 </docs>
 
 <script setup lang="ts">
-import type { DatePickerEmits } from '@ylib/design-web/date-picker/generatePicker/generateSinglePicker.tsx'
+import type { DatePickerEmits } from '@sue/design-web/date-picker/generatePicker/generateSinglePicker.tsx'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { shallowRef } from 'vue'

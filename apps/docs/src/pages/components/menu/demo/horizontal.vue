@@ -7,8 +7,8 @@ Horizontal top navigation menu.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const current = ref('mail')

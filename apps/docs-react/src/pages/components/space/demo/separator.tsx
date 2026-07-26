@@ -1,5 +1,5 @@
 import React from 'react';
-import { Divider, Space, Typography } from '@ylib/design-web-react';
+import { Divider, Space, Typography } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space separator={<Divider vertical />}>

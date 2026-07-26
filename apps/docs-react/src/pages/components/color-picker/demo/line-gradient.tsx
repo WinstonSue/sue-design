@@ -1,5 +1,5 @@
 import React from 'react';
-import { ColorPicker, Space } from '@ylib/design-web-react';
+import { ColorPicker, Space } from '@sue/design-web-react';
 
 const DEFAULT_COLOR = [
   {

@@ -1,9 +1,28 @@
 import type { CSSProperties } from 'vue'
+import MoonOutlinedSvg from '@ant-design/icons-svg/es/asn/MoonOutlined'
+import SunOutlinedSvg from '@ant-design/icons-svg/es/asn/SunOutlined'
+import AntdIcon from '@ant-design/icons-vue/es/components/AntdIcon'
 import { computed, defineComponent, h } from 'vue'
 
-type IconComponent = ReturnType<typeof defineComponent>
+/**
+ * Icon layer for design-web.
+ * Named icons re-export `@ant-design/icons-vue` (same public names as design-web-react).
+ * DesignIcon provides a lightweight `ycicon` class wrapper for custom components.
+ */
 
-let twoToneColor = '#1677ff'
+/** icons-vue@7 尚未打包 Moon/Sun，用 icons-svg + AntdIcon 补齐以对齐 React `@ant-design/icons`。 */
+function createAntdIconFromSvg(displayName: string, icon: any) {
+  const Comp = (props: any, context: any) => {
+    const p = { ...props, ...context.attrs }
+    return h(AntdIcon, { ...p, icon })
+  }
+  Comp.displayName = displayName
+  Comp.inheritAttrs = false
+  return Comp as any
+}
+
+export const MoonOutlined = createAntdIconFromSvg('MoonOutlined', MoonOutlinedSvg)
+export const SunOutlined = createAntdIconFromSvg('SunOutlined', SunOutlinedSvg)
 
 export interface DesignIconProps {
   name?: string
@@ -19,30 +38,6 @@ export interface DesignIconProps {
 
 function mergeClass(input: any, baseClass: string[]) {
   return [baseClass, input]
-}
-
-function normalizeIconName(value: string) {
-  return value
-    .replace(/([a-z0-9])([A-Z])/g, '$1-$2')
-    .replace(/_/g, '-')
-    .toLowerCase()
-}
-
-let yuceIconSpriteLoaded = false
-
-function ensureYuceIconSprite() {
-  if (
-    yuceIconSpriteLoaded
-    || typeof document === 'undefined'
-    || typeof DOMParser === 'undefined'
-  ) {
-    return
-  }
-
-  yuceIconSpriteLoaded = true
-  void import('@ylib/yucekj-icons').catch(() => {
-    yuceIconSpriteLoaded = false
-  })
 }
 
 export const DesignIcon = defineComponent({
@@ -61,7 +56,7 @@ export const DesignIcon = defineComponent({
   },
   setup(props, { attrs, slots }) {
     const classes = computed(() => {
-      const base = ['ycicon', 'yuce-icon']
+      const base = ['ycicon']
       if (props.legacyName) {
         base.push(`ycicon-${props.legacyName}`)
       }
@@ -91,24 +86,12 @@ export const DesignIcon = defineComponent({
         })
       }
 
-      ensureYuceIconSprite()
-      const iconName = `#yuce-${props.type || props.name || ''}`
-
-      return h('svg', {
+      return h('span', {
         ...restAttrs,
         class: classes.value,
         style: styles.value,
         'aria-hidden': restAttrs['aria-hidden'] ?? 'true',
-        focusable: restAttrs.focusable ?? 'false',
-        width: '1em',
-        height: '1em',
-        fill: props.twoToneColor || 'currentColor',
-      }, [
-        h('use', {
-          href: iconName,
-          'xlink:href': iconName,
-        }),
-      ])
+      })
     }
   },
 }) as any
@@ -116,200 +99,153 @@ export const DesignIcon = defineComponent({
 export const Icon = DesignIcon
 export default Icon
 
-function createDesignIcon(name: string, legacyName: string): IconComponent {
-  return defineComponent({
-    name: legacyName.split('-').map(part => part.charAt(0).toUpperCase() + part.slice(1)).join('') + 'Icon',
-    inheritAttrs: false,
-    props: {
-      twoToneColor: String,
-      spin: Boolean,
-      rotate: Number,
-      class: null,
-      style: [String, Object],
-    },
-    setup(props, { attrs }) {
-      return () => h(DesignIcon, {
-        ...attrs,
-        ...props,
-        name,
-        legacyName,
-      })
-    },
-  }) as any
-}
+export {
+  createFromIconfontCN,
+  setTwoToneColor,
+  getTwoToneColor,
+} from '@ant-design/icons-vue'
 
-export function createFromIconfontCN() {
-  return defineComponent({
-    name: 'YcIconFont',
-    inheritAttrs: false,
-    props: {
-      type: String,
-      class: null,
-      style: [String, Object],
-    },
-    setup(props, { attrs }) {
-      return () => h(DesignIcon, {
-        ...attrs,
-        class: (attrs as any).class ?? props.class,
-        style: (attrs as any).style ?? props.style,
-        name: props.type ? normalizeIconName(props.type) : '',
-        legacyName: props.type ? normalizeIconName(props.type).replace(/^icon-/, '') : undefined,
-      })
-    },
-  }) as any
-}
-
-export function setTwoToneColor(color: string) {
-  twoToneColor = color
-}
-
-export function getTwoToneColor() {
-  return twoToneColor
-}
-
-export const AppstoreOutlined = createDesignIcon('basic_menu_grid', 'appstore')
-export const AlertOutlined = createDesignIcon('basic_alert_circle', 'alert')
-export const AlertFilled = AlertOutlined
-export const AlipayCircleOutlined = createDesignIcon('basic_wallet', 'alipay-circle')
-export const AndroidOutlined = createDesignIcon('basic_robot', 'android')
-export const AntDesignOutlined = createDesignIcon('basic_a', 'ant-design')
-export const AppleOutlined = createDesignIcon('basic_apple', 'apple')
-export const ArrowDownOutlined = createDesignIcon('basic_arrow_long_down', 'arrow-down')
-export const ArrowUpOutlined = createDesignIcon('basic_arrow_long_up', 'arrow-up')
-export const AudioOutlined = createDesignIcon('basic_microphone', 'audio')
-export const BarChartOutlined = createDesignIcon('basic_graph', 'bar-chart')
-export const BarsOutlined = createDesignIcon('basic_list', 'bars')
-export const BgColorsOutlined = createDesignIcon('basic_color_palette', 'bg-colors')
-export const BorderBottomOutlined = createDesignIcon('basic_arrow_down_r', 'border-bottom')
-export const BorderTopOutlined = createDesignIcon('basic_arrow_up_r', 'border-top')
-export const BugOutlined = createDesignIcon('basic_diagnose', 'bug')
-export const BulbOutlined = createDesignIcon('basic_flash', 'bulb')
-export const CalendarOutlined = createDesignIcon('basic_calendar', 'calendar')
-export const CaretDownFilled = createDesignIcon('basic_triangle_down', 'caret-down')
-export const CaretDownOutlined = createDesignIcon('basic_triangle_down', 'caret-down')
-export const CaretRightOutlined = createDesignIcon('basic_triangle_right', 'caret-right')
-export const CaretUpOutlined = createDesignIcon('basic_triangle_up', 'caret-up')
-export const CarryOutOutlined = createDesignIcon('basic_calendar', 'carry-out')
-export const CheckCircleFilled = createDesignIcon('basic_check_circle', 'check-circle')
-export const CheckCircleOutlined = CheckCircleFilled
-export const CheckCircleTwoTone = createDesignIcon('basic_check_circle', 'check-circle')
-export const CheckOutlined = createDesignIcon('basic_check', 'check')
-export const ClockCircleFilled = createDesignIcon('basic_time', 'clock-circle')
-export const ClockCircleOutlined = createDesignIcon('basic_time', 'clock-circle')
-export const CloseCircleFilled = createDesignIcon('basic_clear', 'close-circle')
-export const CloseCircleOutlined = CloseCircleFilled
-export const CloseOutlined = createDesignIcon('basic_close', 'close')
-export const CloseSquareFilled = createDesignIcon('basic_clear', 'close-square')
-export const CloudOutlined = createDesignIcon('basic_cloud', 'cloud')
-export const CommentOutlined = createDesignIcon('basic_chat_smile_filled', 'comment')
-export const CompressOutlined = createDesignIcon('basic_collapse', 'compress')
-export const ContainerOutlined = createDesignIcon('basic_box', 'container')
-export const CopyOutlined = createDesignIcon('basic_duplicate', 'copy')
-export const CustomerServiceOutlined = createDesignIcon('basic_headset', 'customer-service')
-export const DeleteOutlined = createDesignIcon('basic_delete', 'delete')
-export const DesktopOutlined = createDesignIcon('basic_data_screen', 'desktop')
-export const DotChartOutlined = createDesignIcon('basic_graph', 'dot-chart')
-export const DoubleLeftOutlined = createDesignIcon('basic_chevron_double_left', 'double-left')
-export const DoubleRightOutlined = createDesignIcon('basic_chevron_double_right', 'double-right')
-export const DownOutlined = createDesignIcon('basic_arrow_down', 'down')
-export const DownloadOutlined = createDesignIcon('basic_download_record', 'download')
-export const EditOutlined = createDesignIcon('basic_edit', 'edit')
-export const EllipsisOutlined = createDesignIcon('basic_more', 'ellipsis')
-export const EnterOutlined = createDesignIcon('basic_signin', 'enter')
-export const ExclamationCircleFilled = createDesignIcon('basic_alert_circle', 'exclamation-circle')
-export const ExclamationCircleOutlined = ExclamationCircleFilled
-export const EyeInvisibleOutlined = createDesignIcon('basic_eye_off', 'eye-invisible')
-export const EyeOutlined = createDesignIcon('basic_eye', 'eye')
-export const EyeTwoTone = EyeOutlined
-export const FacebookOutlined = createDesignIcon('basic_share', 'facebook')
-export const FileExcelTwoTone = createDesignIcon('colored_xlsx', 'file-excel')
-export const FileOutlined = createDesignIcon('basic_file', 'file')
-export const FilePdfTwoTone = createDesignIcon('colored_pdf', 'file-pdf')
-export const FileTextOutlined = createDesignIcon('basic_file_edit', 'file-text')
-export const FileTwoTone = createDesignIcon('basic_file', 'file')
-export const FileWordTwoTone = createDesignIcon('basic_file_edit', 'file-word')
-export const FilterFilled = createDesignIcon('basic_filter', 'filter')
-export const FormOutlined = createDesignIcon('basic_file_edit', 'form')
-export const FolderOpenOutlined = createDesignIcon('basic_folder_new', 'folder-open')
-export const FolderOutlined = createDesignIcon('basic_folder', 'folder')
-export const FrownFilled = createDesignIcon('basic_info', 'frown')
-export const FrownOutlined = FrownFilled
-export const HeartOutlined = createDesignIcon('basic_star', 'heart')
-export const HeartTwoTone = HeartOutlined
-export const HighlightOutlined = createDesignIcon('basic_edit', 'highlight')
-export const HolderOutlined = createDesignIcon('basic_handle', 'holder')
-export const HomeOutlined = createDesignIcon('basic_home_filled', 'home')
-export const InfoCircleFilled = createDesignIcon('basic_info', 'info-circle')
-export const InboxOutlined = createDesignIcon('basic_box', 'inbox')
-export const InfoCircleOutlined = InfoCircleFilled
-export const LaptopOutlined = createDesignIcon('basic_dashboard', 'laptop')
-export const LeftOutlined = createDesignIcon('basic_arrow_left', 'left')
-export const LikeOutlined = createDesignIcon('basic_thumb_up', 'like')
-export const LineChartOutlined = createDesignIcon('basic_timeline', 'line-chart')
-export const LinkOutlined = createDesignIcon('basic_link', 'link')
-export const LinkedinOutlined = createDesignIcon('basic_share', 'linkedin')
-export const LoadingOutlined = createDesignIcon('colored_loader', 'loading')
-export const LockOutlined = createDesignIcon('basic_lock', 'lock')
-export const LogoutOutlined = createDesignIcon('basic_exit', 'logout')
-export const MailOutlined = createDesignIcon('basic_mail', 'mail')
-export const MehOutlined = createDesignIcon('basic_info', 'meh')
-export const MenuFoldOutlined = createDesignIcon('basic_format_indent_decrease', 'menu-fold')
-export const MenuUnfoldOutlined = createDesignIcon('basic_format_indent_increase', 'menu-unfold')
-export const MessageOutlined = createDesignIcon('basic_chat_smile_filled', 'message')
-export const MinusCircleOutlined = createDesignIcon('basic_minus_c', 'minus-circle')
-export const MinusOutlined = createDesignIcon('basic_minus', 'minus')
-export const MinusSquareOutlined = createDesignIcon('basic_minus_r', 'minus-square')
-export const MobileOutlined = createDesignIcon('basic_phone', 'mobile')
-export const MoonOutlined = createDesignIcon('basic_moon', 'moon')
-export const NotificationOutlined = createDesignIcon('basic_bell', 'notification')
-export const PaperClipOutlined = createDesignIcon('basic_link', 'paper-clip')
-export const PictureTwoTone = createDesignIcon('basic_pic', 'picture')
-export const PieChartOutlined = createDesignIcon('basic_graph', 'pie-chart')
-export const PlusOutlined = createDesignIcon('basic_plus', 'plus')
-export const PlusSquareOutlined = createDesignIcon('basic_plus_r', 'plus-square')
-export const PoweroffOutlined = createDesignIcon('basic_exit', 'poweroff')
-export const ProfileOutlined = createDesignIcon('basic_file_text', 'profile')
-export const PushpinOutlined = createDesignIcon('basic_pin', 'pushpin')
-export const QuestionCircleOutlined = createDesignIcon('basic_question', 'question-circle')
-export const QuestionOutlined = createDesignIcon('basic_question', 'question')
-export const RadiusBottomleftOutlined = createDesignIcon('basic_corner_down_left', 'radius-bottomleft')
-export const RadiusBottomrightOutlined = createDesignIcon('basic_corner_down_right', 'radius-bottomright')
-export const RadiusUpleftOutlined = createDesignIcon('basic_corner_left_up', 'radius-upleft')
-export const RadiusUprightOutlined = createDesignIcon('basic_corner_right_up', 'radius-upright')
-export const ReloadOutlined = createDesignIcon('basic_refresh', 'reload')
-export const RightOutlined = createDesignIcon('basic_arrow_right', 'right')
-export const RocketOutlined = createDesignIcon('basic_begin', 'rocket')
-export const RotateLeftOutlined = createDesignIcon('basic_undo', 'rotate-left')
-export const RotateRightOutlined = createDesignIcon('basic_redo', 'rotate-right')
-export const SaveOutlined = createDesignIcon('basic_save', 'save')
-export const SearchOutlined = createDesignIcon('basic_search', 'search')
-export const SettingFilled = createDesignIcon('basic_setting', 'setting')
-export const SettingOutlined = createDesignIcon('basic_setting', 'setting')
-export const ShareAltOutlined = createDesignIcon('basic_share', 'share-alt')
-export const ShopOutlined = createDesignIcon('basic_store', 'shop')
-export const SmileFilled = createDesignIcon('basic_chat_smile_filled', 'smile')
-export const SmileOutlined = createDesignIcon('basic_chat_smile_filled', 'smile')
-export const SmileTwoTone = SmileOutlined
-export const SolutionOutlined = createDesignIcon('basic_approval', 'solution')
-export const StarFilled = createDesignIcon('basic_star', 'star')
-export const StarOutlined = StarFilled
-export const StarTwoTone = StarFilled
-export const SunOutlined = createDesignIcon('basic_sun', 'sun')
-export const SwapOutlined = createDesignIcon('basic_exchange', 'swap')
-export const SwapRightOutlined = createDesignIcon('basic_arrow_long_right', 'swap-right')
-export const SyncOutlined = createDesignIcon('basic_sync', 'sync')
-export const TeamOutlined = createDesignIcon('basic_users_filled', 'team')
-export const ThunderboltOutlined = createDesignIcon('basic_flash', 'thunderbolt')
-export const TwitterOutlined = createDesignIcon('basic_share', 'twitter')
-export const UndoOutlined = createDesignIcon('basic_undo', 'undo')
-export const UpOutlined = createDesignIcon('basic_arrow_up', 'up')
-export const UploadOutlined = createDesignIcon('basic_upload', 'upload')
-export const UserOutlined = createDesignIcon('basic_user', 'user')
-export const VideoCameraOutlined = createDesignIcon('basic_video', 'video-camera')
-export const VerticalAlignTopOutlined = createDesignIcon('basic_arrow_to_top', 'vertical-align-top')
-export const WarningFilled = createDesignIcon('basic_caution', 'warning')
-export const WarningOutlined = WarningFilled
-export const WechatOutlined = createDesignIcon('basic_chat_smile_filled', 'wechat')
-export const YoutubeOutlined = createDesignIcon('basic_video', 'youtube')
-export const ZoomInOutlined = createDesignIcon('basic_focus', 'zoom-in')
-export const ZoomOutOutlined = createDesignIcon('basic_zoomout', 'zoom-out')
+export { default as AppstoreOutlined } from '@ant-design/icons-vue/AppstoreOutlined'
+export { default as AlertOutlined } from '@ant-design/icons-vue/AlertOutlined'
+export { default as AlertFilled } from '@ant-design/icons-vue/AlertOutlined'
+export { default as AlipayCircleOutlined } from '@ant-design/icons-vue/AlipayCircleOutlined'
+export { default as AndroidOutlined } from '@ant-design/icons-vue/AndroidOutlined'
+export { default as AntDesignOutlined } from '@ant-design/icons-vue/AntDesignOutlined'
+export { default as AppleOutlined } from '@ant-design/icons-vue/AppleOutlined'
+export { default as ArrowDownOutlined } from '@ant-design/icons-vue/ArrowDownOutlined'
+export { default as ArrowUpOutlined } from '@ant-design/icons-vue/ArrowUpOutlined'
+export { default as AudioOutlined } from '@ant-design/icons-vue/AudioOutlined'
+export { default as BarChartOutlined } from '@ant-design/icons-vue/BarChartOutlined'
+export { default as BarsOutlined } from '@ant-design/icons-vue/BarsOutlined'
+export { default as BgColorsOutlined } from '@ant-design/icons-vue/BgColorsOutlined'
+export { default as BorderBottomOutlined } from '@ant-design/icons-vue/BorderBottomOutlined'
+export { default as BorderTopOutlined } from '@ant-design/icons-vue/BorderTopOutlined'
+export { default as BugOutlined } from '@ant-design/icons-vue/BugOutlined'
+export { default as BulbOutlined } from '@ant-design/icons-vue/BulbOutlined'
+export { default as CalendarOutlined } from '@ant-design/icons-vue/CalendarOutlined'
+export { default as CaretDownFilled } from '@ant-design/icons-vue/CaretDownFilled'
+export { default as CaretDownOutlined } from '@ant-design/icons-vue/CaretDownOutlined'
+export { default as CaretRightOutlined } from '@ant-design/icons-vue/CaretRightOutlined'
+export { default as CaretUpOutlined } from '@ant-design/icons-vue/CaretUpOutlined'
+export { default as CarryOutOutlined } from '@ant-design/icons-vue/CarryOutOutlined'
+export { default as CheckCircleFilled } from '@ant-design/icons-vue/CheckCircleFilled'
+export { default as CheckCircleOutlined } from '@ant-design/icons-vue/CheckCircleFilled'
+export { default as CheckCircleTwoTone } from '@ant-design/icons-vue/CheckCircleTwoTone'
+export { default as CheckOutlined } from '@ant-design/icons-vue/CheckOutlined'
+export { default as ClockCircleFilled } from '@ant-design/icons-vue/ClockCircleFilled'
+export { default as ClockCircleOutlined } from '@ant-design/icons-vue/ClockCircleOutlined'
+export { default as CloseCircleFilled } from '@ant-design/icons-vue/CloseCircleFilled'
+export { default as CloseCircleOutlined } from '@ant-design/icons-vue/CloseCircleFilled'
+export { default as CloseOutlined } from '@ant-design/icons-vue/CloseOutlined'
+export { default as CloseSquareFilled } from '@ant-design/icons-vue/CloseSquareFilled'
+export { default as CloudOutlined } from '@ant-design/icons-vue/CloudOutlined'
+export { default as CommentOutlined } from '@ant-design/icons-vue/CommentOutlined'
+export { default as CompressOutlined } from '@ant-design/icons-vue/CompressOutlined'
+export { default as ContainerOutlined } from '@ant-design/icons-vue/ContainerOutlined'
+export { default as CopyOutlined } from '@ant-design/icons-vue/CopyOutlined'
+export { default as CustomerServiceOutlined } from '@ant-design/icons-vue/CustomerServiceOutlined'
+export { default as DeleteOutlined } from '@ant-design/icons-vue/DeleteOutlined'
+export { default as DesktopOutlined } from '@ant-design/icons-vue/DesktopOutlined'
+export { default as DotChartOutlined } from '@ant-design/icons-vue/DotChartOutlined'
+export { default as DoubleLeftOutlined } from '@ant-design/icons-vue/DoubleLeftOutlined'
+export { default as DoubleRightOutlined } from '@ant-design/icons-vue/DoubleRightOutlined'
+export { default as DownOutlined } from '@ant-design/icons-vue/DownOutlined'
+export { default as DownloadOutlined } from '@ant-design/icons-vue/DownloadOutlined'
+export { default as EditOutlined } from '@ant-design/icons-vue/EditOutlined'
+export { default as EllipsisOutlined } from '@ant-design/icons-vue/EllipsisOutlined'
+export { default as EnterOutlined } from '@ant-design/icons-vue/EnterOutlined'
+export { default as ExclamationCircleFilled } from '@ant-design/icons-vue/ExclamationCircleFilled'
+export { default as ExclamationCircleOutlined } from '@ant-design/icons-vue/ExclamationCircleFilled'
+export { default as EyeInvisibleOutlined } from '@ant-design/icons-vue/EyeInvisibleOutlined'
+export { default as EyeOutlined } from '@ant-design/icons-vue/EyeOutlined'
+export { default as EyeTwoTone } from '@ant-design/icons-vue/EyeOutlined'
+export { default as FacebookOutlined } from '@ant-design/icons-vue/FacebookOutlined'
+export { default as FileExcelTwoTone } from '@ant-design/icons-vue/FileExcelTwoTone'
+export { default as FileOutlined } from '@ant-design/icons-vue/FileOutlined'
+export { default as FilePdfTwoTone } from '@ant-design/icons-vue/FilePdfTwoTone'
+export { default as FileTextOutlined } from '@ant-design/icons-vue/FileTextOutlined'
+export { default as FileTwoTone } from '@ant-design/icons-vue/FileTwoTone'
+export { default as FileWordTwoTone } from '@ant-design/icons-vue/FileWordTwoTone'
+export { default as FilterFilled } from '@ant-design/icons-vue/FilterFilled'
+export { default as FormOutlined } from '@ant-design/icons-vue/FormOutlined'
+export { default as FolderOpenOutlined } from '@ant-design/icons-vue/FolderOpenOutlined'
+export { default as FolderOutlined } from '@ant-design/icons-vue/FolderOutlined'
+export { default as FrownFilled } from '@ant-design/icons-vue/FrownFilled'
+export { default as FrownOutlined } from '@ant-design/icons-vue/FrownFilled'
+export { default as HeartOutlined } from '@ant-design/icons-vue/HeartOutlined'
+export { default as HeartTwoTone } from '@ant-design/icons-vue/HeartOutlined'
+export { default as HighlightOutlined } from '@ant-design/icons-vue/HighlightOutlined'
+export { default as HolderOutlined } from '@ant-design/icons-vue/HolderOutlined'
+export { default as HomeOutlined } from '@ant-design/icons-vue/HomeOutlined'
+export { default as InfoCircleFilled } from '@ant-design/icons-vue/InfoCircleFilled'
+export { default as InboxOutlined } from '@ant-design/icons-vue/InboxOutlined'
+export { default as InfoCircleOutlined } from '@ant-design/icons-vue/InfoCircleFilled'
+export { default as LaptopOutlined } from '@ant-design/icons-vue/LaptopOutlined'
+export { default as LeftOutlined } from '@ant-design/icons-vue/LeftOutlined'
+export { default as LikeOutlined } from '@ant-design/icons-vue/LikeOutlined'
+export { default as LineChartOutlined } from '@ant-design/icons-vue/LineChartOutlined'
+export { default as LinkOutlined } from '@ant-design/icons-vue/LinkOutlined'
+export { default as LinkedinOutlined } from '@ant-design/icons-vue/LinkedinOutlined'
+export { default as LoadingOutlined } from '@ant-design/icons-vue/LoadingOutlined'
+export { default as LockOutlined } from '@ant-design/icons-vue/LockOutlined'
+export { default as LogoutOutlined } from '@ant-design/icons-vue/LogoutOutlined'
+export { default as MailOutlined } from '@ant-design/icons-vue/MailOutlined'
+export { default as MehOutlined } from '@ant-design/icons-vue/MehOutlined'
+export { default as MenuFoldOutlined } from '@ant-design/icons-vue/MenuFoldOutlined'
+export { default as MenuUnfoldOutlined } from '@ant-design/icons-vue/MenuUnfoldOutlined'
+export { default as MessageOutlined } from '@ant-design/icons-vue/MessageOutlined'
+export { default as MinusCircleOutlined } from '@ant-design/icons-vue/MinusCircleOutlined'
+export { default as MinusOutlined } from '@ant-design/icons-vue/MinusOutlined'
+export { default as MinusSquareOutlined } from '@ant-design/icons-vue/MinusSquareOutlined'
+export { default as MobileOutlined } from '@ant-design/icons-vue/MobileOutlined'
+export { default as NotificationOutlined } from '@ant-design/icons-vue/NotificationOutlined'
+export { default as PaperClipOutlined } from '@ant-design/icons-vue/PaperClipOutlined'
+export { default as PictureTwoTone } from '@ant-design/icons-vue/PictureTwoTone'
+export { default as PieChartOutlined } from '@ant-design/icons-vue/PieChartOutlined'
+export { default as PlusOutlined } from '@ant-design/icons-vue/PlusOutlined'
+export { default as PlusSquareOutlined } from '@ant-design/icons-vue/PlusSquareOutlined'
+export { default as PoweroffOutlined } from '@ant-design/icons-vue/PoweroffOutlined'
+export { default as ProfileOutlined } from '@ant-design/icons-vue/ProfileOutlined'
+export { default as PushpinOutlined } from '@ant-design/icons-vue/PushpinOutlined'
+export { default as QuestionCircleOutlined } from '@ant-design/icons-vue/QuestionCircleOutlined'
+export { default as QuestionOutlined } from '@ant-design/icons-vue/QuestionOutlined'
+export { default as RadiusBottomleftOutlined } from '@ant-design/icons-vue/RadiusBottomleftOutlined'
+export { default as RadiusBottomrightOutlined } from '@ant-design/icons-vue/RadiusBottomrightOutlined'
+export { default as RadiusUpleftOutlined } from '@ant-design/icons-vue/RadiusUpleftOutlined'
+export { default as RadiusUprightOutlined } from '@ant-design/icons-vue/RadiusUprightOutlined'
+export { default as ReloadOutlined } from '@ant-design/icons-vue/ReloadOutlined'
+export { default as RightOutlined } from '@ant-design/icons-vue/RightOutlined'
+export { default as RocketOutlined } from '@ant-design/icons-vue/RocketOutlined'
+export { default as RotateLeftOutlined } from '@ant-design/icons-vue/RotateLeftOutlined'
+export { default as RotateRightOutlined } from '@ant-design/icons-vue/RotateRightOutlined'
+export { default as SaveOutlined } from '@ant-design/icons-vue/SaveOutlined'
+export { default as SearchOutlined } from '@ant-design/icons-vue/SearchOutlined'
+export { default as SettingFilled } from '@ant-design/icons-vue/SettingFilled'
+export { default as SettingOutlined } from '@ant-design/icons-vue/SettingOutlined'
+export { default as ShareAltOutlined } from '@ant-design/icons-vue/ShareAltOutlined'
+export { default as ShopOutlined } from '@ant-design/icons-vue/ShopOutlined'
+export { default as SmileFilled } from '@ant-design/icons-vue/SmileFilled'
+export { default as SmileOutlined } from '@ant-design/icons-vue/SmileOutlined'
+export { default as SmileTwoTone } from '@ant-design/icons-vue/SmileOutlined'
+export { default as SolutionOutlined } from '@ant-design/icons-vue/SolutionOutlined'
+export { default as StarFilled } from '@ant-design/icons-vue/StarFilled'
+export { default as StarOutlined } from '@ant-design/icons-vue/StarFilled'
+export { default as StarTwoTone } from '@ant-design/icons-vue/StarFilled'
+export { default as SwapOutlined } from '@ant-design/icons-vue/SwapOutlined'
+export { default as SwapRightOutlined } from '@ant-design/icons-vue/SwapRightOutlined'
+export { default as SyncOutlined } from '@ant-design/icons-vue/SyncOutlined'
+export { default as TeamOutlined } from '@ant-design/icons-vue/TeamOutlined'
+export { default as ThunderboltOutlined } from '@ant-design/icons-vue/ThunderboltOutlined'
+export { default as TwitterOutlined } from '@ant-design/icons-vue/TwitterOutlined'
+export { default as UndoOutlined } from '@ant-design/icons-vue/UndoOutlined'
+export { default as UpOutlined } from '@ant-design/icons-vue/UpOutlined'
+export { default as UploadOutlined } from '@ant-design/icons-vue/UploadOutlined'
+export { default as UserOutlined } from '@ant-design/icons-vue/UserOutlined'
+export { default as VideoCameraOutlined } from '@ant-design/icons-vue/VideoCameraOutlined'
+export { default as VerticalAlignTopOutlined } from '@ant-design/icons-vue/VerticalAlignTopOutlined'
+export { default as WarningFilled } from '@ant-design/icons-vue/WarningFilled'
+export { default as WarningOutlined } from '@ant-design/icons-vue/WarningFilled'
+export { default as WechatOutlined } from '@ant-design/icons-vue/WechatOutlined'
+export { default as YoutubeOutlined } from '@ant-design/icons-vue/YoutubeOutlined'
+export { default as ZoomInOutlined } from '@ant-design/icons-vue/ZoomInOutlined'
+export { default as ZoomOutOutlined } from '@ant-design/icons-vue/ZoomOutOutlined'

@@ -7,7 +7,7 @@ Display of the entire line.
 </docs>
 
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@ylib/design-web'
+import type { DescriptionsItemType } from '@sue/design-web'
 
 const items: DescriptionsItemType[] = [
   {

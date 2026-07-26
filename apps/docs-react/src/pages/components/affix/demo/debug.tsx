@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Affix, Button } from '@ylib/design-web-react';
+import { Affix, Button } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [top, setTop] = useState(10);

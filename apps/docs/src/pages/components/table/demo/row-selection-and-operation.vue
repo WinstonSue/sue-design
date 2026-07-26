@@ -7,7 +7,7 @@ To perform operations and clear selections after selecting some rows, use `rowSe
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']

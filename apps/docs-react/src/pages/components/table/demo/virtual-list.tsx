@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Segmented, Space, Switch, Table, Typography } from '@ylib/design-web-react';
-import type { TableProps } from '@ylib/design-web-react';
+import { Button, Segmented, Space, Switch, Table, Typography } from '@sue/design-web-react';
+import type { TableProps } from '@sue/design-web-react';
 
 interface RecordType {
   id: number;

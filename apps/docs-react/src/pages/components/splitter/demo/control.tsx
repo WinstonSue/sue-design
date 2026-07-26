@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Splitter, Switch, Typography } from '@ylib/design-web-react';
+import { Button, Flex, Splitter, Switch, Typography } from '@sue/design-web-react';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>

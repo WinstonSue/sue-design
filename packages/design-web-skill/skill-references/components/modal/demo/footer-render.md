@@ -8,7 +8,7 @@ Customize the `Modal.confirm` footer render function to extend the default confi
 
 ```vue
 <script setup lang="ts">
-import { Button, Modal } from '@ylib/design-web'
+import { Button, Modal } from '@sue/design-web'
 import { h } from 'vue'
 
 function handleConfirm() {

@@ -1,6 +1,6 @@
 ---
 name: ylib-design-ui-components
-description: Ylib Design 设计稿生成中的组件规范入口。Use when 需要查询 @ylib/design-spec 的 componentType、variant、size、state、slotSchema、props 与 tokenUsage。
+description: Ylib Design 设计稿生成中的组件规范入口。Use when 需要查询 @sue/design-spec 的 componentType、variant、size、state、slotSchema、props 与 tokenUsage。
 ---
 
 # Ylib Design UI Components
@@ -48,4 +48,4 @@ description: Ylib Design 设计稿生成中的组件规范入口。Use when 需�
 - 新增组件时直接在 `packages/design-spec/spec-assets/components.ts` 增加同名条目，并更新本索引。
 - 不在组件规范层写框架专有细节（如 Vue 指令、React Hook、DOM 属性实现）。
 - 禁止写入前端生成映射字段，例如组件实现 ID、标签名、prop 映射或事件映射。
-- 运行 `pnpm --filter @ylib/design-spec run design-spec:validate` 校验组件资产与 tokenUsage。
+- 运行 `pnpm --filter @sue/design-spec run design-spec:validate` 校验组件资产与 tokenUsage。

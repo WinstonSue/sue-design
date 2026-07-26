@@ -1,5 +1,5 @@
 import React from 'react';
-import { Breadcrumb, Layout, Menu, theme } from '@ylib/design-web-react';
+import { Breadcrumb, Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Content, Footer } = Layout;
 

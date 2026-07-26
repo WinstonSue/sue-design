@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Spin, Switch } from '@ylib/design-web-react';
+import { Flex, Spin, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [auto, setAuto] = React.useState(false);

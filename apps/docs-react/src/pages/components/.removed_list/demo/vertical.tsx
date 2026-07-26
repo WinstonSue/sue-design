@@ -1,6 +1,6 @@
 import React from 'react';
 import { LikeOutlined, MessageOutlined, StarOutlined } from '@ant-design/icons';
-import { Avatar, List, Space } from '@ylib/design-web-react';
+import { Avatar, List, Space } from '@sue/design-web-react';
 
 const data = Array.from({ length: 23 }).map((_, i) => ({
   href: 'https://ant.design',

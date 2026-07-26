@@ -1,7 +1,7 @@
 import React from 'react';
 import { MehOutlined } from '@ant-design/icons';
-import { Flex, Select } from '@ylib/design-web-react';
-import type { GetProp, SelectProps } from '@ylib/design-web-react';
+import { Flex, Select } from '@sue/design-web-react';
+import type { GetProp, SelectProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

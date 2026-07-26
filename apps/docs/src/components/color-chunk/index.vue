@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { FastColor } from '@ant-design/fast-color'
-import { Popover, theme } from '@ylib/design-web'
+import { Popover, theme } from '@sue/design-web'
 import { computed } from 'vue'
 
 defineOptions({

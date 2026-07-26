@@ -8,7 +8,7 @@ Makes EditableText editable.
 
 ```vue
 <script setup lang="ts">
-import { HighlightOutlined } from '@ylib/design-web'
+import { HighlightOutlined } from '@sue/design-web'
 import { computed, h, ref } from 'vue'
 
 const editableStr = ref('This is an editable text.')

@@ -7,7 +7,7 @@ support sfc mode
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleFilled } from '@ylib/design-web'
+import { ClockCircleFilled } from '@sue/design-web'
 </script>
 
 <template>

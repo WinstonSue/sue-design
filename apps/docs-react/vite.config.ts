@@ -30,17 +30,17 @@ export default defineConfig({
       { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
       { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },
       {
-        find: /^@ylib\/design-web-react$/,
+        find: /^@sue\/design-web-react$/,
         replacement: path.join(componentsRoot, 'index.ts'),
       },
       {
-        find: /^@ylib\/design-web-react\/(.*)$/,
+        find: /^@sue\/design-web-react\/(.*)$/,
         replacement: `${componentsRoot}/$1`,
       },
     ],
   },
   optimizeDeps: {
     include: ['@ant-design/cssinjs', '@ant-design/cssinjs-utils', 'react', 'react-dom'],
-    exclude: ['@ylib/design-web-react'],
+    exclude: ['@sue/design-web-react'],
   },
 })

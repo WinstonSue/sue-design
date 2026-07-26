@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { message, Modal, notification, Select } from '@ylib/design-web'
+import { message, Modal, notification, Select } from '@sue/design-web'
 import { h, ref } from 'vue'
 
 const options = [

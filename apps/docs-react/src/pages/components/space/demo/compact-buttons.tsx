@@ -11,7 +11,7 @@ import {
   StarOutlined,
   WarningOutlined,
 } from '@ant-design/icons';
-import { Button, Dropdown, Space, Tooltip } from '@ylib/design-web-react';
+import { Button, Dropdown, Space, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <div>

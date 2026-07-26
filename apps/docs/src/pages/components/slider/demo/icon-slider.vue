@@ -7,7 +7,7 @@ You can add an icon beside the slider to make it meaningful.
 </docs>
 
 <script setup lang="ts">
-import { FrownOutlined, SmileOutlined } from '@ylib/design-web'
+import { FrownOutlined, SmileOutlined } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 const props = defineProps<{

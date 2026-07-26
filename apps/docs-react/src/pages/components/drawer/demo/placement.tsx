@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { DrawerProps, RadioChangeEvent } from '@ylib/design-web-react';
-import { Button, Drawer, Radio, Space } from '@ylib/design-web-react';
+import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-react';
+import { Button, Drawer, Radio, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

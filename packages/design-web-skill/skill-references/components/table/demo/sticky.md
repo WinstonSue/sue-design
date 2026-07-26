@@ -8,7 +8,7 @@ For long table，need to scroll to view the header and scroll bar，then you can
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 interface DataType {

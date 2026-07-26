@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { ConfigProvider, theme } from '@ylib/design-web'
-import en from '@ylib/design-web/locale/en_US'
-import cn from '@ylib/design-web/locale/zh_CN'
+import { ConfigProvider, theme } from '@sue/design-web'
+import en from '@sue/design-web/locale/en_US'
+import cn from '@sue/design-web/locale/zh_CN'
 import dayjs from 'dayjs'
 import { isFunction } from 'es-toolkit'
 import { storeToRefs } from 'pinia'

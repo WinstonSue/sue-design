@@ -93,7 +93,7 @@ fs.writeFileSync(outputPath, css);
 import fs from 'fs';
 import React from 'react';
 import { extractStyle } from '@yuce-design/static-style-extract';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 const outputPath = './public/antd.min.css';
 
@@ -176,7 +176,7 @@ export default function App({ Component, pageProps }: AppProps) {
 
 ```tsx
 import { extractStyle } from '@yuce-design/static-style-extract';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <ConfigProvider
@@ -197,7 +197,7 @@ const cssText = extractStyle((node) => (
 
 ```tsx
 import { extractStyle } from '@yuce-design/static-style-extract';
-import { ConfigProvider } from '@ylib/design-web-react';
+import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <>

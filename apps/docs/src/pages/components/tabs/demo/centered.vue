@@ -7,7 +7,7 @@ Centered tabs.
 </docs>
 
 <script setup lang="ts">
-import type { TabsProps } from '@ylib/design-web'
+import type { TabsProps } from '@sue/design-web'
 
 const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
   const id = String(i + 1)

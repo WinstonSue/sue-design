@@ -42,7 +42,7 @@ Let take a look at Yuce Design usage in the one of the example component generat
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
-import { Form, Input } from '@ylib/design-web-react';
+import { Form, Input } from '@sue/design-web-react';
 
 export const CategoryCreate = () => {
   const { formProps, saveButtonProps } = useForm();

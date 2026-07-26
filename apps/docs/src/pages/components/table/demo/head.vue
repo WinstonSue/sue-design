@@ -27,7 +27,7 @@ If a `sortOrder` or `defaultSortOrder` is specified with the value `ascend` or `
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 
 interface DataType {
   key: string

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Calendar, ConfigProvider } from '@ylib/design-web-react';
-import type { CalendarProps } from '@ylib/design-web-react';
+import { Calendar, ConfigProvider } from '@sue/design-web-react';
+import type { CalendarProps } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 /** Test usage. Do not use in your production. */

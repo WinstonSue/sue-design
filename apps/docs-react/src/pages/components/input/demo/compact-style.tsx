@@ -1,6 +1,6 @@
 import React from 'react';
 import { SearchOutlined } from '@ant-design/icons';
-import { Button, Input, Select, Space } from '@ylib/design-web-react';
+import { Button, Input, Select, Space } from '@sue/design-web-react';
 
 const { Search } = Input;
 

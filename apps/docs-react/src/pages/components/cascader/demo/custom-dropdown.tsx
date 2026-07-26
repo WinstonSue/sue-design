@@ -1,5 +1,5 @@
 import React from 'react';
-import { Cascader, Divider } from '@ylib/design-web-react';
+import { Cascader, Divider } from '@sue/design-web-react';
 
 interface Option {
   value: string;

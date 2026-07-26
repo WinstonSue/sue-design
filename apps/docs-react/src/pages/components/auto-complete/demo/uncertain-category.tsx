@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { AutoComplete, Input } from '@ylib/design-web-react';
-import type { AutoCompleteProps } from '@ylib/design-web-react';
+import { AutoComplete, Input } from '@sue/design-web-react';
+import type { AutoCompleteProps } from '@sue/design-web-react';
 
 const getRandomInt = (max: number, min = 0) => Math.floor(Math.random() * (max - min + 1)) + min;
 

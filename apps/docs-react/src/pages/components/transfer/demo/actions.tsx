@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { Button, message, Transfer } from '@ylib/design-web-react';
+import { Button, message, Transfer } from '@sue/design-web-react';
 import { DoubleLeftOutlined, DoubleRightOutlined } from '@ant-design/icons';
-import type { TransferProps } from '@ylib/design-web-react';
+import type { TransferProps } from '@sue/design-web-react';
 
 interface RecordType {
   key: string;

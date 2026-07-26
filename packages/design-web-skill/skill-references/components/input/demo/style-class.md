@@ -8,7 +8,7 @@ You can customize the [semantic dom](#semantic-input) style of Input by passing 
 
 ```vue
 <script setup lang="ts">
-import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@ylib/design-web'
+import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@sue/design-web'
 
 const classes: InputProps['classes'] = {
   root: 'effect',

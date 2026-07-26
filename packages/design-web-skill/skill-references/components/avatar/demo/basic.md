@@ -8,7 +8,7 @@ Three sizes and two shapes are available.
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@ylib/design-web'
+import { UserOutlined } from '@sue/design-web'
 </script>
 
 <template>

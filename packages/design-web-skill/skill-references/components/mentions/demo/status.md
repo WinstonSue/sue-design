@@ -8,7 +8,7 @@ Add status to Mentions with `status`, which could be `error` or `warning`.
 
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@ylib/design-web'
+import type { MentionsEmits, MentionsProps } from '@sue/design-web'
 
 const options: MentionsProps['options'] = [
   {

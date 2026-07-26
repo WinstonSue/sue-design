@@ -1,5 +1,5 @@
 import React from 'react';
-import { Grid, Tag } from '@ylib/design-web-react';
+import { Grid, Tag } from '@sue/design-web-react';
 
 const { useBreakpoint } = Grid;
 

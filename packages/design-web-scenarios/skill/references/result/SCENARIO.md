@@ -2,7 +2,7 @@
 
 ## 场景来源
 
-- 原 `@ylib/design-web` Result 组件的状态展示能力：`success`、`error`、`info`、`warning`、`403`、`404`、`500`。
+- 原 `@sue/design-web` Result 组件的状态展示能力：`success`、`error`、`info`、`warning`、`403`、`404`、`500`。
 - `Result` 不再作为标准组件导出；命中本场景时，在宿主业务内用 Ylib 基础组件组合实现结果状态。
 
 ## 业务目标
@@ -53,7 +53,7 @@
 
 ## 反模式
 
-- 从 `@ylib/design-web` 或 `@ylib/design-web-scenarios` 导入不存在的 `Result` 组件。
+- 从 `@sue/design-web` 或 `@sue/design-web-scenarios` 导入不存在的 `Result` 组件。
 - 把所有接口错误都跳成 500，导致用户失去当前上下文。
 - 403 和未登录混用，导致用户无法通过登录恢复。
 - 404 没有返回入口，或返回动作回到同一个缺失状态。

@@ -1,5 +1,5 @@
 import pro from './pro'
-import antd from '@ylib/design-web'
+import antd from '@sue/design-web'
 import { createPinia } from 'pinia'
 import { createApp } from 'vue'
 import DocHeading from '@/components/docs/heading.vue'

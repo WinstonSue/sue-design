@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, InputNumber } from '@ylib/design-web-react';
-import type { GetProp, InputNumberProps } from '@ylib/design-web-react';
+import { Flex, InputNumber } from '@sue/design-web-react';
+import type { GetProp, InputNumberProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyle = createStyles(({ token }) => ({

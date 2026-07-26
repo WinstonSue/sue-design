@@ -1,5 +1,5 @@
 import React from 'react';
-import { BorderBeam, Card, ConfigProvider, Flex, Typography } from '@ylib/design-web-react';
+import { BorderBeam, Card, ConfigProvider, Flex, Typography } from '@sue/design-web-react';
 
 const Panel: React.FC<{ title: string; desc: string }> = ({ title, desc }) => {
   return (

@@ -355,7 +355,7 @@ pnpm add @yuce-design/icons@6
 - v6.0.0 ~ v6.2.x 默认开启模糊，v6.3.0 起**改为默认关闭**。如需开启模糊：
 
 ```tsx
-import { ConfigProvider, Drawer, Modal } from '@ylib/design-web-react';
+import { ConfigProvider, Drawer, Modal } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider
@@ -381,7 +381,7 @@ export default () => (
 v6 移除了 `Tag` 组件末尾的默认外边距（以前 Tag 末尾会额外留出一段 `margin-inline-end`）。如果你的布局或自定义样式依赖这一行为，请使用 `ConfigProvider` 的 `tag.styles` 进行补充：
 
 ```tsx
-import { ConfigProvider, Tag } from '@ylib/design-web-react';
+import { ConfigProvider, Tag } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider

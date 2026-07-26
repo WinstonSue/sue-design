@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Drawer, Space } from '@ylib/design-web-react';
+import { Button, Drawer, Space } from '@sue/design-web-react';
 
 type MaskType = 'blur' | 'dimmed' | 'none';
 type DrawerConfig = {

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Transfer } from '@ylib/design-web-react';
-import type { TransferProps } from '@ylib/design-web-react';
+import { Transfer } from '@sue/design-web-react';
+import type { TransferProps } from '@sue/design-web-react';
 
 interface RecordType {
   key: string;

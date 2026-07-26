@@ -10,7 +10,7 @@ Setting `rowSelection.preserveSelectedRowKeys` to keep the `key` when enable sel
 
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@ylib/design-web'
+import type { TableProps } from '@sue/design-web'
 import { reactive, ref } from 'vue'
 
 interface DataType {

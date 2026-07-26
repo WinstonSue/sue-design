@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Radio } from '@ylib/design-web-react';
-import type { GetProp, RadioProps } from '@ylib/design-web-react';
+import { Flex, Radio } from '@sue/design-web-react';
+import type { GetProp, RadioProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import { clsx } from 'clsx';
 

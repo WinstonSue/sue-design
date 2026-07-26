@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Segmented } from '@ylib/design-web-react';
+import { ConfigProvider, Segmented } from '@sue/design-web-react';
 
 const Demo: React.FC = () => (
   <>

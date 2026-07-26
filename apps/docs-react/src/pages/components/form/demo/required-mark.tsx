@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { InfoCircleOutlined } from '@ant-design/icons';
-import { Button, Form, Input, Radio, Tag } from '@ylib/design-web-react';
-import type { FormProps } from '@ylib/design-web-react';
+import { Button, Form, Input, Radio, Tag } from '@sue/design-web-react';
+import type { FormProps } from '@sue/design-web-react';
 
 type RequiredMark = boolean | 'optional' | 'customize';
 

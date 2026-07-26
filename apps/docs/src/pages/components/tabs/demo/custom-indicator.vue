@@ -7,7 +7,7 @@ Set `indicator` prop to custom indicator size and align.
 </docs>
 
 <script setup lang="ts">
-import type { TabsProps } from '@ylib/design-web'
+import type { TabsProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 const items: TabsProps['items'] = [

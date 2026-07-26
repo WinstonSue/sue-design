@@ -6,12 +6,12 @@ title: CSS Compatible
 
 Antdv Next supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
 
-| Feature | @ylib/design-web version | Compatibility | Minimum Chrome Version | Compatibility workaround |
+| Feature | @sue/design-web version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- |-------------------| --- | --- | --- |
 | [:where Selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=1.0.0`         | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=1.0.0`         | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-If you need to support older browsers, please use `@ylib/cssinjs` [StyleProvider] for degradation handling according to your actual requirements.
+If you need to support older browsers, please use `@sue/cssinjs` [StyleProvider] for degradation handling according to your actual requirements.
 
 ## `:where` Selector
 
@@ -21,7 +21,7 @@ If you need to support older browsers, please use `@ylib/cssinjs` [StyleProvider
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Antdv Next uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@ylib/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Antdv Next uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
 
 ```vue
 <template>
@@ -65,11 +65,11 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Antdv Next uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@ylib/cssinjs`:
+To unify LTR and RTL styles, Antdv Next uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
 
 ```vue
 <script lang="ts" setup>
-import { legacyLogicalPropertiesTransformer } from '@ylib/cssinjs'
+import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
 </script>
 
 <template>
@@ -152,7 +152,7 @@ Some styles rely on browser prefixes for compatibility. The `autoPrefixer` trans
 
 ```vue
 <script lang="ts" setup>
-import { autoPrefixTransformer } from '@ylib/cssinjs'
+import { autoPrefixTransformer } from '@sue/cssinjs'
 </script>
 
 <template>
@@ -180,7 +180,7 @@ In responsive web development, there is a need for a convenient and flexible way
 
 ```vue
 <script lang="ts" setup>
-import { px2remTransformer } from '@ylib/cssinjs'
+import { px2remTransformer } from '@sue/cssinjs'
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -228,10 +228,10 @@ For more details, please refer to: [px2rem.ts#Options]
 
 ## Shadow DOM Usage
 
-Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@ylib/cssinjs` to configure the `container` property to set the insertion position:
+Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@sue/cssinjs` to configure the `container` property to set the insertion position:
 
 ```tsx
-import { StyleProvider } from '@ylib/cssinjs'
+import { StyleProvider } from '@sue/cssinjs'
 import { render } from 'vue'
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' })

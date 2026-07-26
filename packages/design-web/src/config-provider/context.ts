@@ -1,4 +1,4 @@
-import type { DerivativeFunc } from '@ylib/cssinjs'
+import type { DerivativeFunc } from '@sue/cssinjs'
 import type { CSSProperties, InjectionKey, Ref } from 'vue'
 import type { MaskType } from '../_util/hooks'
 import type { AnyObject, VueNode } from '../_util/type.ts'
@@ -179,7 +179,7 @@ export interface ThemeConfig {
    * @example
    * ```tsx
    * import { ConfigProvider } from 'antd';
-   * import '@ylib/design-web/dist/antd.css';
+   * import '@sue/design-web/dist/antd.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

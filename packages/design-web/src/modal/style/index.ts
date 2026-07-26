@@ -1,4 +1,4 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type {
   AliasToken,
@@ -9,7 +9,7 @@ import type {
   TokenWithCommonCls,
 } from '../../theme/internal'
 
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { getMediaSize } from '../../grid/style'
 import { genFocusOutline, genFocusStyle, resetComponent } from '../../style'
 import { initFadeMotion, initZoomMotion } from '../../style/motion'

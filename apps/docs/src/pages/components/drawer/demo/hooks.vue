@@ -7,7 +7,7 @@ Use `Drawer.useDrawer` to create a context-aware `contextHolder` and open or upd
 </docs>
 
 <script setup lang="ts">
-import { Drawer } from '@ylib/design-web'
+import { Drawer } from '@sue/design-web'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import { HomeOutlined, UserOutlined } from '@ant-design/icons';
-import { Breadcrumb } from '@ylib/design-web-react';
+import { Breadcrumb } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Breadcrumb

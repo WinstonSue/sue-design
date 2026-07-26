@@ -6,8 +6,8 @@
 
 ```vue
 <script setup lang="ts">
-import type { ButtonProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { ButtonProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 
 const { token } = theme.useToken()
 

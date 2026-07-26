@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Button, ColorPicker } from '@ylib/design-web-react';
-import type { ColorPickerProps, GetProp } from '@ylib/design-web-react';
+import { Button, ColorPicker } from '@sue/design-web-react';
+import type { ColorPickerProps, GetProp } from '@sue/design-web-react';
 
 type Color = Extract<GetProp<ColorPickerProps, 'value'>, string | { cleared: any }>;
 

@@ -7,7 +7,7 @@ autoSize debug
 </docs>
 
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@ylib/design-web'
+import type { MentionsEmits, MentionsProps } from '@sue/design-web'
 
 const options: MentionsProps['options'] = [
   {

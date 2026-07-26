@@ -9,7 +9,7 @@ Customize Calendar header content.
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import dayjs from 'dayjs'
 import dayLocaleData from 'dayjs/plugin/localeData'
 import 'dayjs/locale/zh-cn'

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Divider, Flex, Timeline } from '@ylib/design-web-react';
-import type { TimelineProps } from '@ylib/design-web-react';
+import { Divider, Flex, Timeline } from '@sue/design-web-react';
+import type { TimelineProps } from '@sue/design-web-react';
 
 const longText = 'Long Text '.repeat(5);
 

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Result } from '@ylib/design-web-react';
-import type { GetProp, ResultProps } from '@ylib/design-web-react';
+import { Button, Result } from '@sue/design-web-react';
+import type { GetProp, ResultProps } from '@sue/design-web-react';
 
 const classNamesObject: ResultProps['classNames'] = {
   root: 'demo-result-root',

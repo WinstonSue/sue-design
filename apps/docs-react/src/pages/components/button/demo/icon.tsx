@@ -1,6 +1,6 @@
 import React from 'react';
 import { SearchOutlined } from '@ant-design/icons';
-import { Button, Flex, Tooltip } from '@ylib/design-web-react';
+import { Button, Flex, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" vertical>

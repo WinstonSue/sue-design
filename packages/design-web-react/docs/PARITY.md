@@ -1,6 +1,6 @@
 # design-web-react ↔ design-web parity
 
-SSOT: [`@ylib/design-web`](../../design-web) Vue package (`src/components.ts` + README core/extended).
+SSOT: [`@sue/design-web`](../../design-web) Vue package (`src/components.ts` + README core/extended).
 
 ## Status legend
 
@@ -70,7 +70,7 @@ SSOT: [`@ylib/design-web`](../../design-web) Vue package (`src/components.ts` + 
 | BorderBeam / Masonry | export-ok | Already present |
 | useMessage / useModal / useNotification / useDrawer / useConfig / useLayoutSider | aligned | Named barrel exports |
 | UniqueProvider | export-ok | From tooltip |
-| Icons (`_util/icons`) | aligned | Named exports match Vue; DesignIcon + `@ant-design/icons`; `@ylib/yucekj-icons` peer-ready |
+| Icons (`_util/icons`) | aligned | Named exports match Vue; DesignIcon + `@ant-design/icons` / `@ant-design/icons-vue` |
 | extended barrel symbols | export-ok | All Vue `components.ts` value exports present; deeper per-component behavior tracked above |
 
 ## Infra
@@ -79,7 +79,7 @@ SSOT: [`@ylib/design-web`](../../design-web) Vue package (`src/components.ts` + 
 |------|--------|
 | prefix `yc` | aligned |
 | Static `yc.css` full extract | intentional-skip — `@rc-component` ESM blocks SSR extract; stub + runtime CSS-in-JS (documented in build-style.ts) |
-| `@ylib/cssinjs` migration | intentional-skip for now — vitest alias ready; runtime still `@ant-design/cssinjs` (follow-up) |
+| `@sue/cssinjs` migration | intentional-skip for now — vitest alias ready; runtime still `@ant-design/cssinjs` (follow-up) |
 | Shrink List/Result/Steps/Typography/Grid from barrel | aligned |
 | docs-react menu / EditableText / ButtonGroup demos | aligned |
 

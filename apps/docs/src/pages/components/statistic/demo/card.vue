@@ -7,7 +7,7 @@ Display statistic data in Card.
 </docs>
 
 <script setup lang="ts">
-import { ArrowDownOutlined, ArrowUpOutlined } from '@ylib/design-web'
+import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web'
 </script>
 
 <template>

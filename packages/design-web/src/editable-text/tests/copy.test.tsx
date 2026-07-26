@@ -153,8 +153,8 @@ describe('editable text copy', () => {
           4
         </>
       )
-      const copy = '.ycicon-copy'
-      const check = '.ycicon-check'
+      const copy = '.anticon-copy'
+      const check = '.anticon-check'
 
       copyTest({
         name: 'icon basic copy',
@@ -169,12 +169,12 @@ describe('editable text copy', () => {
       copyTest({
         name: 'icon custom icon',
         icon: <SmileOutlined />,
-        iconClassNames: ['.ycicon-smile', check],
+        iconClassNames: ['.anticon-smile', check],
       })
       copyTest({
         name: 'icon custom icon2',
         icon: [<SmileOutlined key="a" />, <LikeOutlined key="b" />],
-        iconClassNames: ['.ycicon-smile', '.ycicon-like'],
+        iconClassNames: ['.anticon-smile', '.anticon-like'],
       })
       copyTest({
         name: 'icon custom icon3',
@@ -185,7 +185,7 @@ describe('editable text copy', () => {
           ],
           <LikeOutlined key="c" />,
         ],
-        iconClassNames: ['.ycicon-smile', '.ycicon-like'],
+        iconClassNames: ['.anticon-smile', '.anticon-like'],
       })
       copyTest({
         name: 'icon custom icon4',
@@ -195,7 +195,7 @@ describe('editable text copy', () => {
             <LikeOutlined />
           </>
         ),
-        iconClassNames: ['.ycicon-smile', check],
+        iconClassNames: ['.anticon-smile', check],
       })
       copyTest({
         name: 'icon custom icon5',
@@ -205,7 +205,7 @@ describe('editable text copy', () => {
             <LikeOutlined />
           </>
         ),
-        iconClassNames: ['.ycicon-like', check],
+        iconClassNames: ['.anticon-like', check],
       })
       copyTest({
         name: 'tooltips true',
@@ -332,11 +332,11 @@ describe('editable text copy', () => {
         },
       })
       await wrapper.find('.yc-editable-text-copy').trigger('click')
-      expect(wrapper.find('.ycicon-loading').exists()).toBeTruthy()
+      expect(wrapper.find('.anticon-loading').exists()).toBeTruthy()
       await waitFakeTimer()
       expect(copyMock.mock.calls![0]![0]).toEqual('Request text')
       copyMock.mockClear()
-      expect(wrapper.find('.ycicon-loading').exists()).toBeFalsy()
+      expect(wrapper.find('.anticon-loading').exists()).toBeFalsy()
     })
 
     it('useCopyClick error', async () => {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ColorPicker } from '@ylib/design-web-react';
+import { ColorPicker } from '@sue/design-web-react';
 
 const PRESET_COLORS = [
   ['rgb(42, 188, 191)', 'rgb(56, 54, 221)'],

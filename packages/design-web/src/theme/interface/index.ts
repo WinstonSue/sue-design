@@ -1,4 +1,4 @@
-import type { CSSInterpolation, DerivativeFunc } from '@ylib/cssinjs'
+import type { CSSInterpolation, DerivativeFunc } from '@sue/cssinjs'
 import type { AnyObject } from '../../_util/type'
 import type { AliasToken } from './alias'
 import type { MapToken } from './maps'

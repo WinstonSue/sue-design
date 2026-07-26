@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card } from '@ylib/design-web-react';
+import { Card } from '@sue/design-web-react';
 
 const gridStyle: React.CSSProperties = {
   width: '25%',

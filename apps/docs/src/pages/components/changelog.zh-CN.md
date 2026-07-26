@@ -6,7 +6,7 @@ title: 更新日志
 
 ### Breaking Changes
 
-- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@ylib/design-web-scenarios` 的 `step` 场景。
+- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@sue/design-web-scenarios` 的 `step` 场景。
 
 ## V1.3.3
 

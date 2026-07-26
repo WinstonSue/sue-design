@@ -1,8 +1,8 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { CascaderToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { prepareComponentToken } from '.'
 import { genComponentStyleHook } from '../../theme/internal'
 import getColumnsStyle from './columns'

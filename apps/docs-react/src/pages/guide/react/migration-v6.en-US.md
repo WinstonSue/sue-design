@@ -357,7 +357,7 @@ If you encounter build errors during the upgrade, please verify that your `@yuce
 - v6.0.0 – v6.2.x enabled blur by default; starting from v6.3.0, **blur is disabled by default**. To enable blur:
 
 ```tsx
-import { ConfigProvider, Drawer, Modal } from '@ylib/design-web-react';
+import { ConfigProvider, Drawer, Modal } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider
@@ -383,7 +383,7 @@ export default () => (
 v6 removes the trailing default margin from the `Tag` component (previously a horizontal list of Tags left an extra `margin-inline-end` on the last one). If your layout or custom styles relied on that implicit spacing, reintroduce it via `ConfigProvider` `tag.styles`:
 
 ```tsx
-import { ConfigProvider, Tag } from '@ylib/design-web-react';
+import { ConfigProvider, Tag } from '@sue/design-web-react';
 
 export default () => (
   <ConfigProvider

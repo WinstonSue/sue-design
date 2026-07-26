@@ -3,10 +3,21 @@ import { classNames } from './core'
 import { filterEmpty } from './core/props-util'
 import { toRef } from 'vue'
 
+function isVueComponentType(val: any) {
+  // `@ant-design/icons-vue` 导出的是带 displayName / inheritAttrs 的 functional component，
+  // 不能当作普通 slot/render 函数直接调用。
+  return typeof val === 'function' && (
+    !!val.displayName
+    || !!val.setup
+    || !!val.render
+    || val.inheritAttrs === false
+  )
+}
+
 export function getSlotPropFn(slots: any, props: any, key: string) {
   // TODO: 需要考虑 function slot
   const fn = slots[key] || props[key]
-  if (typeof fn === 'function') {
+  if (typeof fn === 'function' && !isVueComponentType(fn)) {
     return fn
   }
   return () => [fn]

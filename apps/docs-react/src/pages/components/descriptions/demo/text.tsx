@@ -1,6 +1,6 @@
 import React from 'react';
-import { Badge, Descriptions, Table } from '@ylib/design-web-react';
-import type { DescriptionsProps, TableProps } from '@ylib/design-web-react';
+import { Badge, Descriptions, Table } from '@sue/design-web-react';
+import type { DescriptionsProps, TableProps } from '@sue/design-web-react';
 
 interface DataType {
   key: React.Key;

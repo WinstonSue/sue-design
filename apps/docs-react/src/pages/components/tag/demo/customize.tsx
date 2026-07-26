@@ -1,6 +1,6 @@
 import React from 'react';
 import { CloseCircleOutlined } from '@ant-design/icons';
-import { Flex, Tag } from '@ylib/design-web-react';
+import { Flex, Tag } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" align="center" wrap>

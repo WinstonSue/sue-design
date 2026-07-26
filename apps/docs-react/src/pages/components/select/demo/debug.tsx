@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex, Input, Select, Space } from '@ylib/design-web-react';
+import { Button, Flex, Input, Select, Space } from '@sue/design-web-react';
 
 const style: React.CSSProperties = {
   width: 500,

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { DatePickerProps } from '@ylib/design-web-react';
-import { DatePicker, Space, theme } from '@ylib/design-web-react';
+import type { DatePickerProps } from '@sue/design-web-react';
+import { DatePicker, Space, theme } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const App: React.FC = () => {

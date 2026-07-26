@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Form, Input, Typography } from '@ylib/design-web-react';
+import { Alert, Form, Input, Typography } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [form] = Form.useForm();

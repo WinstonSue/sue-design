@@ -8,7 +8,7 @@ Change `pageSize`.
 
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@ylib/design-web'
+import type { PaginationEmits } from '@sue/design-web'
 
 const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize)

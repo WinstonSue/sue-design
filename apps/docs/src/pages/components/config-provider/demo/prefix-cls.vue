@@ -7,7 +7,7 @@ Config component and icon prefixCls.
 </docs>
 
 <script setup lang="ts">
-import { SmileOutlined } from '@ylib/design-web'
+import { SmileOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const prefixCls = ref('light')

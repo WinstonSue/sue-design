@@ -1,11 +1,11 @@
 ---
 name: design-web-skill
-description: Ylib Design Web 的 Vue3 TSX 实现策略。用于基于 @ylib/design-web 开发或评审 Vue3 TSX、将设计稿语义组件映射为实际导入与渲染策略及 props、slots、events，或决定使用组件、服务 API 还是手动实现。
+description: Ylib Design Web 的 Vue3 TSX 实现策略。用于基于 @sue/design-web 开发或评审 Vue3 TSX、将设计稿语义组件映射为实际导入与渲染策略及 props、slots、events，或决定使用组件、服务 API 还是手动实现。
 ---
 
 # Ylib Design Web 实现策略
 
-本技能提供将 Ylib 设计稿语义或产品需求转化为使用 `@ylib/design-web` 的 Vue3 TSX 的实现策略。
+本技能提供将 Ylib 设计稿语义或产品需求转化为使用 `@sue/design-web` 的 Vue3 TSX 的实现策略。
 
 如果任务仅需查询组件 API、示例、插槽、事件、方法或主题 Token 表，请使用 `design-web-components`。
 
@@ -20,16 +20,16 @@ description: Ylib Design Web 的 Vue3 TSX 实现策略。用于基于 @ylib/desi
 
 ## 工作流程
 
-1. 先阅读宿主项目：框架约定、路由／布局外壳、数据获取、状态管理、国际化、图标、样式，以及现有的 `@ylib/design-web` 用法。
+1. 先阅读宿主项目：框架约定、路由／布局外壳、数据获取、状态管理、国际化、图标、样式，以及现有的 `@sue/design-web` 用法。
 2. 将设计稿交互语义映射为 Vue3 TSX 前，先读取 `references/skill-assets/web-mapping-rules.ts`。组件导入名、渲染策略、props、slots 和 events 映射均以它为准。
 3. 识别控件的交互语义，并在编写交互标记前对照映射规则。不要将 Figma 图层名或组件名作为组件选型依据，也不要仅因选项动态生成便改用原生按钮。
 4. 使用规则中的 `renderStrategy` 选择实现方式：
-   - `component`：从 `@ylib/design-web` 导入具名导出并渲染为 TSX。
+   - `component`：从 `@sue/design-web` 导入具名导出并渲染为 TSX。
    - `service`：调用 `message`、`notification` 等服务 API；不要把它们渲染为 JSX 组件。
-   - `manual`：通过项目代码、原生元素或认可的本地辅助工具实现该语义；不要虚构不存在的 `@ylib/design-web` 导出。
+   - `manual`：通过项目代码、原生元素或认可的本地辅助工具实现该语义；不要虚构不存在的 `@sue/design-web` 导出。
 5. 为常见交互控件选择 `manual` 前，先查阅对应的 `design-web-components` 文档和示例。说明组件不匹配或能力缺失的原因；动态数据、筛选和受控状态本身不足以作为理由。
 6. 需要精确的 props、events、slots、方法、示例、语义 DOM 或 Token 表时，切换至 `design-web-components`，并且只读取当前任务所需的组件文件。
-7. 实现后，确认每个 `@ylib/design-web` 导入都存在，服务 API 以调用方式使用而非渲染，手动概念具备明确的本地实现和例外记录，并保留宿主项目的布局与无障碍约定。
+7. 实现后，确认每个 `@sue/design-web` 导入都存在，服务 API 以调用方式使用而非渲染，手动概念具备明确的本地实现和例外记录，并保留宿主项目的布局与无障碍约定。
 
 ## 控件映射约束
 
@@ -58,5 +58,5 @@ description: Ylib Design Web 的 Vue3 TSX 实现策略。用于基于 @ylib/desi
 ## 维护
 
 - 当某个语义组件新增、移除或变更实际 Vue 实现策略时，更新 `packages/design-web-skill/skill-references/skill-assets/web-mapping-rules.ts`。
-- 策略变更后运行 `pnpm --filter @ylib/design-web-skill run skill:validate`。
-- 打包或安装技能前运行 `pnpm --filter @ylib/design-web-skill run skill:aggregate`。
+- 策略变更后运行 `pnpm --filter @sue/design-web-skill run skill:validate`。
+- 打包或安装技能前运行 `pnpm --filter @sue/design-web-skill run skill:aggregate`。

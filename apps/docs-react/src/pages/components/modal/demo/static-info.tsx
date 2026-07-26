@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Modal, Space } from '@ylib/design-web-react';
+import { Button, Modal, Space } from '@sue/design-web-react';
 
 const info = () => {
   Modal.info({

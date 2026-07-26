@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of Drawer by passing o
 </docs>
 
 <script setup lang="ts">
-import type { DrawerProps } from '@ylib/design-web'
-import { theme } from '@ylib/design-web'
+import type { DrawerProps } from '@sue/design-web'
+import { theme } from '@sue/design-web'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Tabs } from '@ylib/design-web-react';
+import { Tabs } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyle = createStyles((props) => {

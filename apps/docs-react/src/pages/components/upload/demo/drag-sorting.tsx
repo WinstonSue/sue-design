@@ -9,8 +9,8 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Button, Upload } from '@ylib/design-web-react';
-import type { UploadFile, UploadProps } from '@ylib/design-web-react';
+import { Button, Upload } from '@sue/design-web-react';
+import type { UploadFile, UploadProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

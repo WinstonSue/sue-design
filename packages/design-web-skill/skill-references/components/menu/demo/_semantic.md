@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { MailOutlined } from '@ylib/design-web'
+import { MailOutlined } from '@sue/design-web'
 import { computed, h, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

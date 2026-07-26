@@ -8,8 +8,8 @@ Divider and disabled menu item.
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
-import { DownOutlined } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { PopconfirmProps } from '@ylib/design-web-react';
-import { Button, message, Popconfirm } from '@ylib/design-web-react';
+import type { PopconfirmProps } from '@sue/design-web-react';
+import { Button, message, Popconfirm } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [messageApi, holder] = message.useMessage();

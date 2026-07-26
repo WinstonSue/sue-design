@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Popconfirm } from '@ylib/design-web-react';
+import { ConfigProvider, Popconfirm } from '@sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPopconfirm } = Popconfirm;
 

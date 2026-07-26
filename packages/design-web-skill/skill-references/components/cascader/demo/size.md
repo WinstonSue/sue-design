@@ -8,7 +8,7 @@ Cascade selection box of different sizes.
 
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@ylib/design-web'
+import type { CascaderEmits } from '@sue/design-web'
 
 interface Option {
   value: string

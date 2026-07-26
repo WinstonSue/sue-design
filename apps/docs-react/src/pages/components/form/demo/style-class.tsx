@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Form, Input, Space } from '@ylib/design-web-react';
-import type { FormProps, GetProp } from '@ylib/design-web-react';
+import { Button, Form, Input, Space } from '@sue/design-web-react';
+import type { FormProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

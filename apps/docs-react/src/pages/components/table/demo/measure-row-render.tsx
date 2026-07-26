@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
 import { SearchOutlined } from '@ant-design/icons';
-import type { InputRef, TableColumnsType, TableColumnType } from '@ylib/design-web-react';
-import { Button, Input, Space, Table } from '@ylib/design-web-react';
-import type { FilterDropdownProps } from '@ylib/design-web-react/table/interface';
+import type { InputRef, TableColumnsType, TableColumnType } from '@sue/design-web-react';
+import { Button, Input, Space, Table } from '@sue/design-web-react';
+import type { FilterDropdownProps } from '@sue/design-web-react/table/interface';
 import Highlighter from 'react-highlight-words';
 
 interface DataType {

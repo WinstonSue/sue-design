@@ -13,7 +13,7 @@ Render in current dom. custom container, check `getContainer`.
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@ylib/design-web'
+import { theme } from '@sue/design-web'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()

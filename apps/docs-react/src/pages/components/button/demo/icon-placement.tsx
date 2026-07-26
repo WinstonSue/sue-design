@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { SearchOutlined } from '@ant-design/icons';
-import { Button, Divider, Flex, Radio, Space, Tooltip } from '@ylib/design-web-react';
+import { Button, Divider, Flex, Radio, Space, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [position, setPosition] = useState<'start' | 'end'>('end');

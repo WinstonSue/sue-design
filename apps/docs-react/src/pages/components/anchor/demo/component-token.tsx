@@ -1,5 +1,5 @@
 import React from 'react';
-import { Anchor, Col, ConfigProvider, Row } from '@ylib/design-web-react';
+import { Anchor, Col, ConfigProvider, Row } from '@sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 

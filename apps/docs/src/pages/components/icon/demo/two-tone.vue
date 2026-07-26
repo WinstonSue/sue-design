@@ -7,7 +7,7 @@ You can set the `twoToneColor` prop to a specific primary color for two-tone ico
 </docs>
 
 <script setup lang="ts">
-import { CheckCircleTwoTone, HeartTwoTone, SmileTwoTone } from '@ylib/design-web'
+import { CheckCircleTwoTone, HeartTwoTone, SmileTwoTone } from '@sue/design-web'
 </script>
 
 <template>

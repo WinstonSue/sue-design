@@ -11,7 +11,7 @@ import {
   Row,
   Select,
   Tooltip,
-} from '@ylib/design-web-react';
+} from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

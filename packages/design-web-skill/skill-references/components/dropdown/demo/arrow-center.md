@@ -8,7 +8,7 @@ Set `arrow` with `pointAtCenter: true`, the arrow will point to the center of th
 
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@ylib/design-web'
+import type { MenuItemType } from '@sue/design-web'
 
 const items: MenuItemType[] = [
   {

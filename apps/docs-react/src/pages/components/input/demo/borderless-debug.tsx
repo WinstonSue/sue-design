@@ -1,5 +1,5 @@
 import React from 'react';
-import { Input } from '@ylib/design-web-react';
+import { Input } from '@sue/design-web-react';
 
 const { TextArea } = Input;
 

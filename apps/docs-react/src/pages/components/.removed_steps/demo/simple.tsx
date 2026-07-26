@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Steps } from '@ylib/design-web-react';
+import { Flex, Steps } from '@sue/design-web-react';
 
 const content = 'This is a content.';
 const items = [

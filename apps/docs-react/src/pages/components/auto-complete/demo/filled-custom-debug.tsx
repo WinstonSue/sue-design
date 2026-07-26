@@ -1,5 +1,5 @@
 import React from 'react';
-import { AutoComplete, Flex, Form, Input } from '@ylib/design-web-react';
+import { AutoComplete, Flex, Form, Input } from '@sue/design-web-react';
 
 const options = [{ value: 'Burnaby' }, { value: 'Seattle' }, { value: 'Los Angeles' }];
 

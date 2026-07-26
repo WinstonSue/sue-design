@@ -8,13 +8,13 @@ FloatButton with Badge.
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@ylib/design-web'
+import { QuestionCircleOutlined } from '@sue/design-web'
 </script>
 
 <template>
   <yc-float-button shape="circle" style="inset-inline-end: calc(24px + 70px + 70px)" :badge="{ dot: true }" />
   <yc-float-button-group shape="circle" style="inset-inline-end: calc(24px + 70px)">
-    <yc-float-button href="https://@ylib/design-web.com" :badge="{ count: 5, color: 'blue' }">
+    <yc-float-button href="https://@sue/design-web.com" :badge="{ count: 5, color: 'blue' }">
       <template #tooltip>
         <div>Custom badge color</div>
       </template>

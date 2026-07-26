@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Button, Checkbox, Divider, Tabs } from '@ylib/design-web-react';
+import { Button, Checkbox, Divider, Tabs } from '@sue/design-web-react';
 
 const CheckboxGroup = Checkbox.Group;
 

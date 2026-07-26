@@ -1,6 +1,6 @@
 import React from 'react';
 import { AntDesignOutlined, UserOutlined } from '@ant-design/icons';
-import { Avatar, Divider, Tooltip } from '@ylib/design-web-react';
+import { Avatar, Divider, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>

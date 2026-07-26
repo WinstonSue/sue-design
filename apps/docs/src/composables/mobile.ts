@@ -1,5 +1,5 @@
 import { createSharedComposable } from '@vueuse/core'
-import { useBreakpoint } from '@ylib/design-web'
+import { useBreakpoint } from '@sue/design-web'
 import { computed } from 'vue'
 
 export const useMobile = createSharedComposable(() => {

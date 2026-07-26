@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, List } from '@ylib/design-web-react';
+import { Card, List } from '@sue/design-web-react';
 
 const data = [
   {

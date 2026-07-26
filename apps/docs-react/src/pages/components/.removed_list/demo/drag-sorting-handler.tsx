@@ -11,8 +11,8 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Button, List } from '@ylib/design-web-react';
-import type { GetProps } from '@ylib/design-web-react';
+import { Button, List } from '@sue/design-web-react';
+import type { GetProps } from '@sue/design-web-react';
 
 interface SortableListItemContextProps {
   setActivatorNodeRef?: (element: HTMLElement | null) => void;

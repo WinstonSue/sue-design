@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Space, Table, Tag } from '@ylib/design-web-react';
+import { Flex, Space, Table, Tag } from '@sue/design-web-react';
 
 const { Column, ColumnGroup } = Table;
 

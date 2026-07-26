@@ -1,6 +1,6 @@
 import React from 'react';
 import { SmileOutlined } from '@ant-design/icons';
-import { Button, Result } from '@ylib/design-web-react';
+import { Button, Result } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Result

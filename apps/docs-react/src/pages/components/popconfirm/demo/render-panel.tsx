@@ -1,5 +1,5 @@
 import React from 'react';
-import { Popconfirm } from '@ylib/design-web-react';
+import { Popconfirm } from '@sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPopconfirm } = Popconfirm;
 

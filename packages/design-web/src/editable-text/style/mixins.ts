@@ -1,9 +1,9 @@
-import type { CSSObject } from '@ylib/cssinjs'
+import type { CSSObject } from '@sue/cssinjs'
 import type { EditableTextToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
 import { gold } from '@ant-design/colors'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 
 function getTitleStyle(fontSize: number | string, lineHeight: number, color: string, token: EditableTextToken) {
   const { titleMarginBottom, fontWeightStrong } = token

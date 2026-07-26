@@ -3,7 +3,7 @@ import type { ArrowOffsetToken } from '../../style/placementArrow'
 
 import type { ArrowToken } from '../../style/roundedArrow'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
-import { unit } from '@ylib/cssinjs'
+import { unit } from '@sue/cssinjs'
 import { genFocusStyle, resetComponent } from '../../style'
 import {
   initMoveMotion,

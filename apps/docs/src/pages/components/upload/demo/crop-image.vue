@@ -7,7 +7,7 @@ Use [antd-img-crop] to crop image before uploading.
 </docs>
 
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@ylib/design-web'
+import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]

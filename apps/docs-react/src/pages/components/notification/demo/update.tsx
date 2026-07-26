@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, notification } from '@ylib/design-web-react';
+import { Button, notification } from '@sue/design-web-react';
 
 const key = 'updatable';
 

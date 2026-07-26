@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import type { UploadFile, UploadProps } from '@ylib/design-web-react';
-import { App, Button, Form, Upload } from '@ylib/design-web-react';
+import type { UploadFile, UploadProps } from '@sue/design-web-react';
+import { App, Button, Form, Upload } from '@sue/design-web-react';
 
 interface OSSDataType {
   dir: string;

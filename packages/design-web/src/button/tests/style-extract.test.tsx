@@ -1,4 +1,4 @@
-import { createCache, extractStyle, StyleProvider } from '@ylib/cssinjs'
+import { createCache, extractStyle, StyleProvider } from '@sue/cssinjs'
 import { SearchOutlined } from '../../_util/icons'
 import { describe, expect, it } from 'vitest'
 import { createSSRApp, h } from 'vue'

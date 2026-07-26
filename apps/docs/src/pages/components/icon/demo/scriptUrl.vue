@@ -7,7 +7,7 @@ You can use `scriptUrl`  to manage icons in one icon from multiple [iconfont.cn]
 </docs>
 
 <script setup lang="ts">
-import { createFromIconfontCN } from '@ylib/design-web'
+import { createFromIconfontCN } from '@sue/design-web'
 
 const IconFont = createFromIconfontCN({
   scriptUrl: [

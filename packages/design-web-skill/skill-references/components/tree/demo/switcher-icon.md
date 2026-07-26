@@ -8,8 +8,8 @@ customize collapse/expand icon of tree node
 
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@ylib/design-web'
-import { DownOutlined } from '@ylib/design-web'
+import type { TreeDataNode, TreeEmits } from '@sue/design-web'
+import { DownOutlined } from '@sue/design-web'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

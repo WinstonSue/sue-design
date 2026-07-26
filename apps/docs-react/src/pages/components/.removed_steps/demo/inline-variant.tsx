@@ -1,6 +1,6 @@
 import React from 'react';
-import type { StepsProps } from '@ylib/design-web-react';
-import { Flex, Steps, theme } from '@ylib/design-web-react';
+import type { StepsProps } from '@sue/design-web-react';
+import { Flex, Steps, theme } from '@sue/design-web-react';
 
 const items: StepsProps['items'] = Array.from({ length: 5 }, (_, index) => ({
   title: `Step ${index + 1}`,

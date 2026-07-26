@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Image } from '@ylib/design-web-react';
-import type { GetProp, ImageProps } from '@ylib/design-web-react';
+import { Flex, Image } from '@sue/design-web-react';
+import type { GetProp, ImageProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

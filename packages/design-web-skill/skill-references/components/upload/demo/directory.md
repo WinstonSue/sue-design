@@ -8,7 +8,7 @@ You can select and upload a whole directory. [Can still select files when upload
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@ylib/design-web'
+import { UploadOutlined } from '@sue/design-web'
 </script>
 
 <template>

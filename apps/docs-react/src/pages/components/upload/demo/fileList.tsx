@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { UploadOutlined } from '@ant-design/icons';
-import type { UploadFile, UploadProps } from '@ylib/design-web-react';
-import { Button, Upload } from '@ylib/design-web-react';
+import type { UploadFile, UploadProps } from '@sue/design-web-react';
+import { Button, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [fileList, setFileList] = useState<UploadFile[]>([
