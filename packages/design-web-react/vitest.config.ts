@@ -34,7 +34,7 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: [r('vitest.setup.ts')],
-    include: ['tests/**/*.test.ts'],
+    include: ['tests/**/*.test.ts', 'tests/**/*.test.tsx'],
     exclude: [
       '**/node_modules/**',
       '**/demo.test.*',

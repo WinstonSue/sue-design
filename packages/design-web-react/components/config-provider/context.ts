@@ -498,6 +498,8 @@ export interface ConfigComponentProps {
   floatButton?: FloatButtonConfig;
   floatButtonGroup?: FloatButtonGroupConfig;
   typography?: TypographyConfig;
+  /** Ylib EditableText / EditableParagraph defaults (Vue parity). */
+  editableText?: ComponentStyleConfig;
   skeleton?: SkeletonConfig;
   spin?: SpinConfig;
   segmented?: SegmentedConfig;

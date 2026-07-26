@@ -13,6 +13,7 @@ import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
 import { useCompactItemContext } from '../space/Compact';
 import Group, { GroupSizeContext } from './ButtonGroup';
+import type ButtonLoadingType from './ButtonLoading';
 import type {
   ButtonColorType,
   ButtonHTMLType,
@@ -499,6 +500,8 @@ const InternalCompoundedButton = React.forwardRef<
 type CompoundedComponent = typeof InternalCompoundedButton & {
   /** @deprecated Please use `Space.Compact` */
   Group: typeof Group;
+  /** Ylib: auto-loading button when onClick returns a Promise (attached in button/index) */
+  Loading?: typeof ButtonLoadingType;
   /** @internal */
   __ANT_BUTTON: boolean;
 };

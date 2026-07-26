@@ -40,6 +40,8 @@ group:
 <demo src="./demo/size.tsx">按钮尺寸</demo>
 <demo src="./demo/disabled.tsx">不可用状态</demo>
 <demo src="./demo/loading.tsx">加载中状态</demo>
+<demo src="./demo/loading-button.tsx">ButtonLoading / Button.Loading</demo>
+<demo src="./demo/confirm.tsx">ButtonGroup.Confirm</demo>
 <demo src="./demo/multiple.tsx">多个按钮组合</demo>
 <demo src="./demo/ghost.tsx">幽灵按钮</demo>
 <demo src="./demo/danger.tsx">危险按钮</demo>

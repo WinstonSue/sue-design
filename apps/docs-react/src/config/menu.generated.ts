@@ -50,6 +50,12 @@ export const menuEntries: MenuEntry[] = [
     "order": 7
   },
   {
+    "key": "/components/editable-text",
+    "label": "EditableText",
+    "group": "数据展示",
+    "order": 12
+  },
+  {
     "key": "/components/overview",
     "label": "组件总览",
     "group": "其他",
@@ -176,12 +182,6 @@ export const menuEntries: MenuEntry[] = [
     "order": 99
   },
   {
-    "key": "/components/grid",
-    "label": "Grid",
-    "group": "其他",
-    "order": 99
-  },
-  {
     "key": "/components/icon",
     "label": "Icon",
     "group": "其他",
@@ -208,12 +208,6 @@ export const menuEntries: MenuEntry[] = [
   {
     "key": "/components/layout",
     "label": "Layout",
-    "group": "其他",
-    "order": 99
-  },
-  {
-    "key": "/components/list",
-    "label": "List",
     "group": "其他",
     "order": 99
   },
@@ -290,12 +284,6 @@ export const menuEntries: MenuEntry[] = [
     "order": 99
   },
   {
-    "key": "/components/result",
-    "label": "Result",
-    "group": "其他",
-    "order": 99
-  },
-  {
     "key": "/components/segmented",
     "label": "Segmented",
     "group": "其他",
@@ -340,12 +328,6 @@ export const menuEntries: MenuEntry[] = [
   {
     "key": "/components/statistic",
     "label": "Statistic",
-    "group": "其他",
-    "order": 99
-  },
-  {
-    "key": "/components/steps",
-    "label": "Steps",
     "group": "其他",
     "order": 99
   },
@@ -412,12 +394,6 @@ export const menuEntries: MenuEntry[] = [
   {
     "key": "/components/tree-select",
     "label": "TreeSelect",
-    "group": "其他",
-    "order": 99
-  },
-  {
-    "key": "/components/typography",
-    "label": "Typography",
     "group": "其他",
     "order": 99
   },

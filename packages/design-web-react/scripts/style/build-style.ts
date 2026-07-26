@@ -10,6 +10,10 @@ const resetSource = path.resolve(__dirname, '../../components/style/reset.css')
 /**
  * Full SSR style extraction via @ant-design/static-style-extract is blocked by Node ESM
  * resolution for some @rc-component/* entry points. Docs rely on runtime CSS-in-JS instead.
+ *
+ * Parity note (see docs/PARITY.md): Vue `@ylib/design-web` ships a full `dist/antd.css`.
+ * React `dist/yc.css` remains a stub until extract is unblocked — intentional-skip, not
+ * pretend-full parity.
  */
 async function buildStyle() {
   let styleText = ''

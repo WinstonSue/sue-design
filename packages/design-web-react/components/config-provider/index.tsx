@@ -242,6 +242,7 @@ export interface ConfigProviderProps {
   divider?: DividerConfig;
   drawer?: DrawerConfig;
   typography?: TypographyConfig;
+  editableText?: ComponentStyleConfig;
   skeleton?: SkeletonConfig;
   spin?: SpinConfig;
   segmented?: SegmentedConfig;
@@ -396,6 +397,7 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     cascader,
     collapse,
     typography,
+    editableText,
     checkbox,
     descriptions,
     divider,
@@ -521,6 +523,7 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     cascader,
     collapse,
     typography,
+    editableText,
     checkbox,
     descriptions,
     divider,
