@@ -114,6 +114,9 @@ async function syncGuide() {
         await walk(srcRoot, destRoot, path.join(rel, entry))
       }
       else if (entry.endsWith('.md')) {
+        // Skip version migration guides — this project starts fresh, no upgrade docs.
+        if (/^migration-v\d+/.test(entry) || entry.startsWith('migration-'))
+          continue
         const dest = path.join(PAGES, destRoot, rel, entry)
         await copyFile(s, dest, transformMarkdown)
       }

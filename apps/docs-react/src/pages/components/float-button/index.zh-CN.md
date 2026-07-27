@@ -39,7 +39,6 @@ description: 悬浮于页面上方的按钮。
 | icon | 自定义图标 | ReactNode | - |  | FloatButton: ×，BackTop: 5.27.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | content | 文字及其它内容 | ReactNode | - |  | × |
-| ~~description~~ | 请使用 `content` 代替 | ReactNode | - |  | × |
 | tooltip | 气泡卡片的内容 | ReactNode \| [TooltipProps](/components/tooltip-cn#api) | - | TooltipProps: 5.25.0 | × |
 | type | 设置按钮类型 | `default` \| `primary` | `default` |  | × |
 | shape | 设置按钮形状 | `circle` \| `square` | `circle` |  | × |

@@ -9,48 +9,40 @@ export interface MaskConfig {
 }
 export type MaskType = MaskConfig | boolean;
 
-export const normalizeMaskConfig = (mask?: MaskType, maskClosable?: boolean): MaskConfig => {
-  let maskConfig: MaskConfig = {};
-
+export const normalizeMaskConfig = (mask?: MaskType): MaskConfig => {
   if (isPlainObject(mask)) {
-    maskConfig = mask;
+    return mask;
   }
   if (typeof mask === 'boolean') {
-    maskConfig = {
+    return {
       enabled: mask,
     };
   }
-
-  if (maskConfig.closable === undefined && maskClosable !== undefined) {
-    maskConfig.closable = maskClosable;
-  }
-
-  return maskConfig;
+  return {};
 };
 
 export const useMergedMask = (
   mask?: MaskType,
   contextMask?: MaskType,
   prefixCls?: string,
-  maskClosable?: boolean,
 ): [
   config: boolean,
   maskBlurClassName: { [key: string]: string | undefined },
   maskClosable: boolean,
 ] => {
   return useMemo(() => {
-    const maskConfig = normalizeMaskConfig(mask, maskClosable);
+    const maskConfig = normalizeMaskConfig(mask);
     const contextMaskConfig = normalizeMaskConfig(contextMask);
 
     const mergedConfig: MaskConfig = {
       blur: false,
       ...contextMaskConfig,
       ...maskConfig,
-      closable: maskConfig.closable ?? maskClosable ?? contextMaskConfig.closable ?? true,
+      closable: maskConfig.closable ?? contextMaskConfig.closable ?? true,
     };
 
     const className = mergedConfig.blur ? `${prefixCls}-mask-blur` : undefined;
 
     return [mergedConfig.enabled !== false, { mask: className }, !!mergedConfig.closable];
-  }, [mask, contextMask, prefixCls, maskClosable]);
+  }, [mask, contextMask, prefixCls]);
 };

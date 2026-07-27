@@ -1,15 +1,15 @@
 # AI
 
-This guide explains how to use `@yuce-design/cli` to query Yuce Design component knowledge, analyze project usage, and guide migrations from the command line.
+This guide explains how to use `@yuce-design/cli` to query Yuce Design component knowledge and analyze project usage from the command line.
 
 ## What is Yuce Design CLI?
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) is an official command-line tool that brings Yuce Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
+[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) is an official command-line tool that brings Yuce Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
 
 ## Highlights
 
 - **Fully offline** — All metadata ships with the package. No network calls, no latency, no API keys.
-- **Version-accurate** — 55+ per-minor snapshots across v3/v4/v5/v6. Query the exact API surface of any version.
+- **Version-accurate** — Query current APIs and historical changelog entries with precise version info.
 - **Agent-optimized** — `--format json` on every command. Structured errors with codes and suggestions.
 - **Bilingual** — Every component name, description, and doc has both English and Chinese. Switch with `--lang zh`.
 - **Smart matching** — Typo `Buttn`? The CLI suggests `Button` using Levenshtein distance.
@@ -38,8 +38,6 @@ antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
 antd usage ./src                    # Analyze antd imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
-antd migrate 3 4                    # v3 to v4 migration guide
-antd migrate 4 5 --apply ./src      # Agent-ready migration prompt
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
 antd upgrade                        # Upgrade CLI to latest version
@@ -92,7 +90,6 @@ The file is also published at [ant.design/design.md](https://ant.design/design.m
 | `antd env [dir]` | Collect all antd-related environment information for bug reports or AI diagnosis |
 | `antd usage [dir]` | Import stats, sub-component breakdown (`Form.Item`), non-component exports |
 | `antd lint [target]` | Deprecated APIs, accessibility gaps, performance issues, best practices |
-| `antd migrate <from> <to>` | Migration checklist with auto-fixable/manual split and `--apply` agent prompt |
 
 ### Issue Reporting
 

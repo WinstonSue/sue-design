@@ -43,6 +43,7 @@ export interface DrawerProps
       | 'maskStyle'
       | 'destroyOnClose'
       | 'mask'
+      | 'maskClosable'
       | 'resizable'
       | 'classNames'
       | 'styles'
@@ -190,7 +191,6 @@ const Drawer: React.FC<DrawerProps> & {
     zIndex,
     panelRef,
     mask: mergedMask,
-    maskClosable: mergedMaskClosable,
     defaultSize,
     push,
     focusable: mergedFocusable,

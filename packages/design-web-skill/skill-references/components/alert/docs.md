@@ -37,9 +37,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | type | Type of Alert styles, options: `success`, `info`, `warning`, `error` | 'success' \| 'info' \| 'warning' \| 'error' | `info`, in `banner` mode default is `warning` | - |
 | closable | The config of closable, &gt;=5.15.0: support `aria-*` | ClosableType | `false` | - |
 | title | Content of Alert | VueNode | - | - |
-| message | Content of Alert, please use `title` instead | VueNode | - | - |
 | description | Additional content of Alert | VueNode | - | - |
-| afterClose | Called when close animation is finished, please use `closable.afterClose` instead | () =&gt; void | - | - |
 | showIcon | Whether to show icon | boolean | false, in `banner` mode default is true | - |
 | role | https://www.w3.org/TR/2014/REC-html5-20141028/dom.html#aria-role-attribute | string | - | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function | AlertClassNamesType | - | - |
@@ -61,7 +59,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 ### Slots 
 | Slot        | Description | Type | Version |
 |-------------| --- | --- | --- |
-| message     | Content of Alert, please use `title` instead | () =&gt; any | - |
 | title       | Content of Alert| () =&gt; any | - |
 | description | Additional content of Alert | () =&gt; any | - |
 | icon        | Custom icon, effective when `showIcon` is true | () =&gt; any | - |

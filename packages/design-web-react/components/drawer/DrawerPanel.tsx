@@ -20,7 +20,6 @@ export type DrawerSemanticType = {
     extra?: string;
     section?: string;
     body?: string;
-    footer?: string;
     wrapper?: string;
     dragger?: string;
     close?: string;
@@ -33,7 +32,6 @@ export type DrawerSemanticType = {
     extra?: React.CSSProperties;
     section?: React.CSSProperties;
     body?: React.CSSProperties;
-    footer?: React.CSSProperties;
     wrapper?: React.CSSProperties;
     dragger?: React.CSSProperties;
     close?: React.CSSProperties;
@@ -46,7 +44,6 @@ export interface DrawerPanelProps {
   prefixCls: string;
   ariaId?: string;
   title?: React.ReactNode;
-  footer?: React.ReactNode;
   extra?: React.ReactNode;
   size?: DrawerProps['size'];
   /**
@@ -71,7 +68,6 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
     prefixCls,
     ariaId,
     title,
-    footer,
     extra,
     closable,
     loading,
@@ -176,20 +172,6 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
     );
   };
 
-  const renderFooter = () => {
-    if (!footer) {
-      return null;
-    }
-    return (
-      <div
-        className={clsx(`${prefixCls}-footer`, mergedClassNames.footer)}
-        style={mergedStyles.footer}
-      >
-        {footer}
-      </div>
-    );
-  };
-
   return (
     <>
       {renderHeader()}
@@ -208,7 +190,6 @@ const DrawerPanel: React.FC<DrawerPanelProps> = (props) => {
           children
         )}
       </div>
-      {renderFooter()}
     </>
   );
 };

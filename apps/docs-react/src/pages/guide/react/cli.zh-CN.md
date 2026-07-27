@@ -7,16 +7,16 @@ title: CLI
 tag: New
 ---
 
-本指南介绍如何使用 `@yuce-design/cli` 从命令行查询 Yuce Design 组件知识、分析项目用量和指导版本迁移。
+本指南介绍如何使用 `@yuce-design/cli` 从命令行查询 Yuce Design 组件知识并分析项目用量。
 
 ## 什么是 Yuce Design CLI？ {#what-is-yuce-design-cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 是官方命令行工具，将 Yuce Design 知识带到你的终端。所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
+[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 是官方命令行工具，将 Yuce Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
 
 ## 亮点 {#highlights}
 
 - **完全离线** — 所有元数据随包安装，无需网络请求，无延迟，无 API Key。
-- **版本精确** — 跨 v3/v4/v5/v6 的 55+ 小版本快照，查询任意版本的精确 API。
+- **版本精确** — 支持当前版本及历史 Changelog 查询，获取精确 API 信息。
 - **Agent 优化** — 所有命令支持 `--format json`，结构化错误码与修复建议。
 - **双语输出** — 每个组件名、描述和文档均有中英文，通过 `--lang zh` 切换。
 - **智能纠错** — 输入 `Buttn`？CLI 基于 Levenshtein 距离建议 `Button`。
@@ -45,8 +45,6 @@ antd doctor                         # 诊断项目配置问题
 antd env                            # 收集环境信息用于 Bug 报告
 antd usage ./src                    # 分析项目中的 antd 导入
 antd lint ./src                     # 检查废弃 API 和最佳实践
-antd migrate 3 4                    # v3 到 v4 迁移指南
-antd migrate 4 5 --apply ./src      # 生成 Agent 迁移提示
 antd mcp                            # 启动 MCP 服务，供 IDE 集成
 antd setup --client claude          # 为 AI Agent 接入 MCP/Skill
 antd upgrade                        # 升级 CLI 到最新版本
@@ -99,7 +97,6 @@ antd design.md --lang zh      # 中文描述
 | `antd env [dir]`           | 一键收集 antd 相关环境信息，用于 Bug 报告或 AI 辅助诊断           |
 | `antd usage [dir]`         | 导入统计、子组件分布（`Form.Item`）、非组件导出                   |
 | `antd lint [target]`       | 废弃 API、无障碍缺陷、性能问题、最佳实践                          |
-| `antd migrate <from> <to>` | 迁移清单，区分自动修复/手动处理，`--apply` 生成 Agent 提示        |
 
 ### 问题反馈 {#issue-reporting}
 

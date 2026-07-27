@@ -89,7 +89,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | picker | Set picker type | `date` \| `week` \| `month` \| `quarter` \| `year` | `date` | - |
 | placeholder | The placeholder of date input | string \| [string, string] | - | - |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft | - |
-| ~~popupStyle~~ | To customize the style of the popup calendar, use `styles.popup.root` instead | CSSProperties | {} | - |
 | prefix | The custom prefix | VueNode | - | - |
 | presets | The preset ranges for quick selection, Since `5.8.0`, preset value supports callback function. | { label: VueNode, value: Dayjs \| ( => Dayjs) }[] | - | - |
 | prevIcon | The custom prev icon | VueNode | - | - |
@@ -121,7 +120,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | renderExtraFooter | Render extra footer in panel | (mode) => VueNode | - | - |
 | showNow | Show the fast access of current datetime | boolean | - | - |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](../time-picker/docs.md/#api) | - |
-| ~~showTime.defaultValue~~ | Use `showTime.defaultOpenValue` instead | [dayjs](https://day.js.org/) | dayjs | - |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/) | dayjs | - |
 | showWeek | Show week info when in DatePicker | boolean | false | - |
 | value | To set date, support `v-model:value` | [dayjs](https://day.js.org/) | - | - |
@@ -186,7 +184,6 @@ Added in `4.1.0`.
 | renderExtraFooter | Render extra footer in panel |  => VueNode | - | - |
 | separator | Set separator between inputs | VueNode | `<SwapRightOutlined />` | - |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](../time-picker/docs.md/#api) | - |
-| ~~showTime.defaultValue~~ | Use `showTime.defaultOpenValue` instead | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | value | To set date, support `v-model:value` | [dayjs](https://day.js.org/)[] | - | - |
 

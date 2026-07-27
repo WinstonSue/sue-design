@@ -36,8 +36,6 @@ antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
 antd usage ./src                    # Analyze antd imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
-antd migrate 3 4                    # v3 to v4 migration guide
-antd migrate 4 5 --apply ./src      # Agent-ready migration prompt
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
 antd upgrade                        # Upgrade CLI to latest version

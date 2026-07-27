@@ -56,7 +56,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | open | Whether to popup panel | boolean | false |  |
 | placeholder | Display when there's no value | string \| \[string, string] | `Select a time` |  |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  |
-| ~~popupStyle~~ | The style of panel, please use `styles.popup` instead | CSSProperties | - |  |
 | prefix | The custom prefix | VueNode | - | 5.22.0 |
 | previewValue | When the user selects the time hover option, the value of the input field undergoes a temporary change | false \| hover | hover | 6.0.0 |
 | renderExtraFooter | Called from time picker panel to render some addon to its bottom | () => VueNode | - |  |

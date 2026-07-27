@@ -201,17 +201,6 @@ describe('Drawer', () => {
     expect(wrapper.firstChild).toMatchSnapshot();
   });
 
-  it('have a footer', () => {
-    const { container: wrapper } = render(
-      <Drawer open footer="Test Footer" getContainer={false}>
-        Here is content of Drawer
-      </Drawer>,
-    );
-
-    triggerMotion();
-    expect(wrapper.firstChild).toMatchSnapshot();
-  });
-
   it('forceRender works', () => {
     const { baseElement, rerender } = render(
       <Drawer>
@@ -415,11 +404,9 @@ describe('Drawer', () => {
           open
           forceRender
           getContainer={false}
-          footer="footer"
           styles={{
             header: getStyle1(),
             body: getStyle1(),
-            footer: getStyle1(),
             section: getStyle1(),
             wrapper: getStyle1(),
             mask: getStyle1(),

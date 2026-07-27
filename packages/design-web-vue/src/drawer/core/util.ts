@@ -24,11 +24,6 @@ export function parseWidthHeight(value?: number | string) {
 
 export function warnCheck(props: DrawerProps) {
   warning(
-    !(props.wrapperClassName),
-    `'wrapperClassName' is removed. Please use 'rootClassName' instead.`,
-  )
-
-  warning(
     canUseDom() || !props.open,
     `Drawer with 'open' in SSR is not work since no place to createPortal. Please move to 'useEffect' instead.`,
   )

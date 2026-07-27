@@ -33,21 +33,13 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Customize clear icon | boolean \| { clearIcon?: ReactNode } | false | 5.8.0: Support object type | × |
-| ~~autoClearSearchValue~~ | If auto clear search input value when multiple select is selected/deselected | boolean | true |  | × |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultOpen | Initial open state of dropdown | boolean | - |  | × |
 | defaultValue | To set the initial selected treeNode(s) | string \| string\[] | - |  | × |
 | disabled | Disabled or not | boolean | false |  | × |
-| ~~dropdownClassName~~ | The className of dropdown menu, please use `classNames.popup.root` instead | string | - | - | × |
-| ~~dropdownMatchSelectWidth~~ | Determine whether the popup menu and the select input are the same width, please use `popupMatchSelectWidth` instead | boolean \| number | true | - | × |
-| ~~popupClassName~~ | The className of dropdown menu, use `classNames.popup.root` instead | string | - | 4.23.0 | × |
 | popupMatchSelectWidth | Determine whether the popup menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | true | 5.5.0 | × |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (originNode: ReactNode, props) => ReactNode | - |  | × |
 | popupRender | Customize dropdown content | (originNode: ReactNode, props) => ReactNode | - |  | × |
-| ~~dropdownStyle~~ | To set the style of the dropdown menu, use `styles.popup.root` instead | CSSProperties | - |  | × |
 | fieldNames | Customize node label, value, children field name | object | { label: `label`, value: `value`, children: `children` } | 4.17.0 | × |
-| ~~filterTreeNode~~ | Whether to filter treeNodes by input value. The value of `treeNodeFilterProp` is used for filtering by default | boolean \| function(inputValue: string, treeNode: TreeNode) (should return boolean) | function |  | × |
 | getPopupContainer | To set the container of the dropdown menu. The default is to create a `div` element in `body`, you can reset it to the scrolling area and make a relative reposition. [example](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | function(triggerNode) | () => document.body |  | × |
 | labelInValue | Whether to embed label in value, turn the format of value from `string` to {value: string, label: ReactNode, halfChecked: boolean (Is the option list in a semi selected state and not displayed in the values)} | boolean | false |  | × |
 | listHeight | Config popup height | number | 256 |  | × |
@@ -62,8 +54,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | placeholder | Placeholder of the select input | string | - |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
-| ~~searchValue~~ | Work with `onSearch` to make search value controlled | string | - |  | × |
-| ~~showArrow~~ | Whether to show the arrow icon, please use `suffixIcon={null}` instead | boolean | true | - | × |
 | showCheckedStrategy | The way show selected item in box when `treeCheckable` set. **Default:** just show child nodes. **`TreeSelect.SHOW_ALL`:** show all checked treeNodes (include parent treeNode). **`TreeSelect.SHOW_PARENT`:** show checked treeNodes (just show parent treeNode) | `TreeSelect.SHOW_ALL` \| `TreeSelect.SHOW_PARENT` \| `TreeSelect.SHOW_CHILD` | `TreeSelect.SHOW_CHILD` |  | × |
 | showSearch | Support search or not | boolean \| [Object](#showsearch) | single: false \| multiple: true |  | × |
 | size | To set the size of the select input | `large` \| `medium` \| `small` | - |  | × |
@@ -83,7 +73,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | treeIcon | Shows the icon before a TreeNode's title. There is no default style; you must set a custom style for it if set to `true` | boolean | false |  | × |
 | treeLine | Show the line. Ref [Tree - showLine](/components/tree/#tree-demo-line) | boolean \| object | false | 4.17.0 | × |
 | treeLoadedKeys | (Controlled) Set loaded tree nodes, work with `loadData` only | string[] | [] |  | × |
-| ~~treeNodeFilterProp~~ | Will be used for filtering if `filterTreeNode` returns true | string | `value` |  | × |
 | treeNodeLabelProp | Will render as content of select | string | `title` |  | × |
 | treeTitleRender | Customize tree node title render | (nodeData) => ReactNode | - | 5.12.0 | × |
 | value | To set the current selected treeNode(s) | string \| string\[] | - |  | × |
@@ -91,10 +80,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | virtual | Disable virtual scroll when set to false | boolean | true | 4.1.0 | × |
 | onChange | A callback function, can be executed when selected treeNodes or input value change | function(value, label, extra) | - |  | × |
 | onClear | Called when clear | () => void | - | - | × |
-| ~~onDropdownVisibleChange~~ | Called when dropdown open, use `onOpenChange` instead | function(open) | - |  | × |
 | onOpenChange | Called when dropdown open | (open: boolean) => void | - |  | × |
 | onPopupScroll | Called when dropdown scrolls | (event: UIEvent) => void | - | 5.17.0 | × |
-| ~~onSearch~~ | A callback function, can be executed when the search input changes | function(value: string) | - |  | × |
 | onSelect | A callback function, can be executed when you select a treeNode | function(value, node, extra) | - |  | × |
 | onTreeExpand | A callback function, can be executed when treeNode expanded | function(expandedKeys) | - |  | × |
 

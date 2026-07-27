@@ -1,5 +1,6 @@
 import * as React from 'react';
 
+import type { DrawerInstance } from '..';
 import Drawer from '..';
 
 describe('Drawer.typescript', () => {
@@ -20,6 +21,14 @@ describe('Drawer.typescript', () => {
     expect(wrapper).toBeTruthy();
   });
 
+  it('Drawer.open returns DrawerInstance', () => {
+    const openFn: typeof Drawer.open = Drawer.open;
+    type OpenResult = ReturnType<typeof Drawer.open>;
+    const _instanceCheck: OpenResult extends DrawerInstance ? true : false = true;
+    expect(typeof openFn).toBe('function');
+    expect(_instanceCheck).toBe(true);
+  });
+
   it('style and styles props', () => {
     const style: React.CSSProperties = {
       background: '#f00',
@@ -31,7 +40,6 @@ describe('Drawer.typescript', () => {
         styles={{
           header: style,
           body: style,
-          footer: style,
           section: style,
           wrapper: style,
           mask: style,

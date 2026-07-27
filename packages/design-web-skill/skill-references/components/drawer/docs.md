@@ -10,7 +10,7 @@ description: A panel that slides out from the edge of the screen.
 - Use placement, size, mask, loading, or resizable options for different overlay layouts. See `demo/placement.md`, `demo/size.md`, `demo/mask.md`, `demo/loading.md`, and `demo/resizable.md`.
 - Use Drawer forms or user profiles for contextual editing and inspection. See `demo/form-in-drawer.md` and `demo/user-profile.md`.
 - When the design shows a bottom action area, use Flex inside the body. See `demo/drawer-bottom-actions.md` and [Content layout](#content-layout).
-- Use hooks when the drawer lifecycle should be controlled from composition logic. See `demo/hooks.md`.
+- Use hooks when the drawer lifecycle should be controlled from composition logic and needs current ConfigProvider context. See `demo/hooks.md`.
 - Prefer Modal for short blocking decisions and full pages for complex multi-step tasks.
 
 ## Demos
@@ -53,7 +53,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | keyboard | Whether support press esc to close | boolean | true | - |
 | loading | Show the Skeleton | boolean | false | - |
 | mask | Mask effect | MaskType | true | - |
-| maskClosable | Clicking on the mask (area outside the Drawer) to close the Drawer or not | boolean | true | - |
 | placement | The placement of the Drawer | `top` \| `right` \| `bottom` \| `left` | `right` | - |
 | push | Nested drawers push behavior | boolean \| \{ distance: string \| number \} | \{ distance: 180 \} | - |
 | resizable | Enable resizable by dragging | boolean \| [ResizableConfig](#resizableconfig) | - | - |
@@ -90,7 +89,11 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 ### Drawer.open()
 `Drawer.open(config)` imperatively opens a regular Drawer. Use it when composition logic or non-template code needs to show drawer content without rendering a `ContextHolder`.
 
-`config` supports Drawer props except controlled `open` and `onUpdate:open`, adds `content` as the Drawer body, and can receive `appContext` to specify the Vue app context used by the static Drawer. Static calls do not inherit the current component tree context by default. Use `Drawer.useDrawer()` when the drawer needs current ConfigProvider context, or configure `ConfigProvider.config({ holderRender })` to wrap static overlays globally.
+**Vue:** `config` supports Drawer props except controlled `open` and `onUpdate:open`, adds `content` as the Drawer body, and can receive `appContext` to specify the Vue app context used by the static Drawer.
+
+**React:** `config` supports Drawer props except controlled `open`, adds `content` as the Drawer body (`ReactNode`). There is no `appContext`; static calls rely on `ConfigProvider.config` / `globalConfig` (prefix, iconPrefix, theme) and optional `holderRender`.
+
+Static calls do not inherit the current component tree context by default. Use `Drawer.useDrawer()` / `useDrawer()` when the drawer needs current ConfigProvider context, or configure `ConfigProvider.config({ holderRender })` to wrap static overlays globally.
 
 The returned instance contains:
 
@@ -99,7 +102,7 @@ The returned instance contains:
 
 ### Drawer.useDrawer()
 
-Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still reading context from `ConfigProvider`. The created Drawer will get all context from where `ContextHolder` is rendered.
+Use `Drawer.useDrawer()` (Vue) or `Drawer.useDrawer()` / `useDrawer()` (React) when you need to open a Drawer imperatively while still reading context from `ConfigProvider`. The created Drawer will get all context from where `ContextHolder` / `contextHolder` is rendered.
 
 
 `drawer.open(config)` returns:
@@ -107,25 +110,25 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@sue/design-web-vue`.
+You can also import `useDrawer` directly from `@sue/design-web-vue` or `@sue/design-web-react`.
 
 ## Types
 
 ### DrawerFuncProps
 
-`DrawerFuncProps` supports Drawer props except controlled `open` and `onUpdate:open`, and adds `content` as the Drawer body.
+`DrawerFuncProps` supports Drawer props except controlled `open` (and Vue `onUpdate:open`), and adds `content` as the Drawer body.
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| content | Drawer body content in imperative calls | VueNode | - | - |
+| content | Drawer body content in imperative calls | VueNode \| ReactNode | - | - |
 
 ### DrawerOpenProps
 
-`DrawerOpenProps` extends `DrawerFuncProps`, and additionally supports `appContext` to specify the Vue app context used by the static Drawer.
+`DrawerOpenProps` extends `DrawerFuncProps`. On Vue it additionally supports `appContext` to specify the Vue app context used by the static Drawer. On React it is the same as `DrawerFuncProps` (no `appContext`).
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| appContext | Vue app context used by the static Drawer | AppContext | - | - |
+| appContext | Vue only: app context used by the static Drawer | AppContext | - | - |
 
 ### ResizableConfig
 

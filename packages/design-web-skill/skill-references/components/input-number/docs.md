@@ -39,8 +39,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | size | The height of input box | SizeType | - | - |
 | status | Set validation status | InputStatus | - | - |
 | disabled | If the input is disabled | boolean | false | - |
-| addonBefore | The label text displayed before (on the left side of) the input field, please use Space.Compact instead | VueNode | - | - |
-| addonAfter | The label text displayed after (on the right side of) the input field, please use Space.Compact instead | VueNode | - | - |
 | prefix | The prefix icon for the Input | VueNode | - | - |
 | suffix | The suffix icon for the Input | VueNode | - | - |
 | variant | Variants of Input | Variant | `outlined` | - |
@@ -80,8 +78,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | --- | --- | --- | --- |
 | prefix | The prefix icon for the Input | () =&gt; any | - |
 | suffix | The suffix icon for the Input | () =&gt; any | - |
-| addonBefore | The label text displayed before (on the left side of) the input field, please use Space.Compact instead | () =&gt; any | - |
-| addonAfter | The label text displayed after (on the right side of) the input field, please use Space.Compact instead | () =&gt; any | - |
 
 ## Semantic DOM 
 | _semantic | demo/_semantic.md |

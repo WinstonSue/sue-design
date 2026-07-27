@@ -6,7 +6,7 @@ const { _InternalPanelDoNotUseOrYouWillBeFired: InternalDrawer } = Drawer;
 
 export default () => (
   <div style={{ padding: 32, background: '#e6e6e6' }}>
-    <InternalDrawer title="Hello Title" style={{ height: 300 }} footer="Footer!">
+    <InternalDrawer title="Hello Title" style={{ height: 300 }}>
       Hello Content
     </InternalDrawer>
   </div>

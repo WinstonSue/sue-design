@@ -201,10 +201,8 @@ const Modal: React.FC<ModalProps> = (props) => {
     ...props,
     width,
     panelRef,
-    focusTriggerAfterClose: mergedFocusable.focusTriggerAfterClose,
     focusable: mergedFocusable,
     mask: mergedMask,
-    maskClosable: mergeMaskClosable,
     zIndex,
   };
 

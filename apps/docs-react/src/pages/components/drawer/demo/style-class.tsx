@@ -37,22 +37,14 @@ const styles: DrawerProps['styles'] = {
   },
 };
 
-const stylesFn: DrawerProps['styles'] = (info): GetProp<DrawerProps, 'styles', 'Return'> => {
-  if (info.props.footer) {
-    return {
-      header: {
-        padding: 16,
-      },
-      body: {
-        padding: 16,
-      },
-      footer: {
-        padding: '16px 10px',
-        backgroundColor: '#fafafa',
-      },
-    };
-  }
-};
+const stylesFn: DrawerProps['styles'] = (): GetProp<DrawerProps, 'styles', 'Return'> => ({
+  header: {
+    padding: 16,
+  },
+  body: {
+    padding: 16,
+  },
+});
 
 const App: React.FC = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -63,24 +55,6 @@ const App: React.FC = () => {
     size: 500,
   };
 
-  const footer: React.ReactNode = (
-    <Flex gap="medium" justify="flex-end">
-      <Button
-        onClick={() => setDrawerFnOpen(false)}
-        styles={{ root: { borderColor: '#ccc', color: '#171717', backgroundColor: '#fff' } }}
-      >
-        Cancel
-      </Button>
-      <Button
-        type="primary"
-        styles={{ root: { backgroundColor: '#171717' } }}
-        onClick={() => setDrawerOpen(true)}
-      >
-        Submit
-      </Button>
-    </Flex>
-  );
-
   return (
     <Flex gap="medium">
       <Button onClick={() => setDrawerOpen(true)}>Open Style Drawer</Button>
@@ -89,7 +63,6 @@ const App: React.FC = () => {
       </Button>
       <Drawer
         {...sharedProps}
-        footer={null}
         title="Custom Style Drawer"
         styles={styles}
         open={drawerOpen}
@@ -99,14 +72,21 @@ const App: React.FC = () => {
       </Drawer>
       <Drawer
         {...sharedProps}
-        footer={footer}
         title="Custom Function drawer"
         styles={stylesFn}
         mask={{ enabled: true, blur: true }}
         open={drawerFnOpen}
         onClose={() => setDrawerFnOpen(false)}
       >
-        {sharedContent}
+        <Flex vertical gap="medium" style={{ height: '100%' }}>
+          <div style={{ flex: 1, overflow: 'auto' }}>{sharedContent}</div>
+          <Flex gap="medium" justify="flex-end">
+            <Button onClick={() => setDrawerFnOpen(false)}>Cancel</Button>
+            <Button type="primary" onClick={() => setDrawerOpen(true)}>
+              Submit
+            </Button>
+          </Flex>
+        </Flex>
       </Drawer>
     </Flex>
   );

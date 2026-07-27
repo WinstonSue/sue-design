@@ -38,7 +38,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | --- | --- | --- | --- | --- |
 | title | Card title | VueNode | - | - |
 | extra | Content to render in the top-right corner of the card | VueNode | - | - |
-| bordered | Toggles rendering of the border around the card, please use `variant` instead | boolean | true | - |
 | loading | Shows a loading indicator while the contents of the card are being fetched | boolean | false | - |
 | hoverable | Lift up when hovering card | boolean | false | - |
 | id | - | string | - | - |

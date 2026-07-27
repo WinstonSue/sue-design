@@ -19,7 +19,6 @@ export interface DrawerProps extends Omit<DrawerPopupProps, 'prefixCls' | 'inlin
   destroyOnHidden?: boolean
   getContainer?: PortalProps['getContainer']
   panelRef?: any
-  wrapperClassName?: string
   classNames?: DrawerClassNames
   styles?: DrawerStyles
   focusTriggerAfterClose?: boolean

@@ -1,17 +1,14 @@
 import * as React from 'react';
 
 import { usePatchElement } from '../../_util/hooks';
-import type { DrawerProps } from '../Drawer';
-import Drawer from '../Drawer';
+import HookDrawer from './HookDrawer';
+import type {
+  DrawerConfigUpdate,
+  DrawerFuncProps,
+  HookDrawerRef,
+} from './HookDrawer';
 
-export type DrawerFuncProps = Omit<DrawerProps, 'open' | 'onClose'> & {
-  content?: React.ReactNode;
-  onClose?: DrawerProps['onClose'];
-};
-
-export type DrawerConfigUpdate =
-  | DrawerFuncProps
-  | ((prevConfig: DrawerFuncProps) => DrawerFuncProps);
+export type { DrawerConfigUpdate, DrawerFuncProps } from './HookDrawer';
 
 export interface DrawerInstance {
   destroy: () => void;
@@ -35,51 +32,6 @@ const ElementsHolder = React.memo(
     return <>{elements}</>;
   }),
 );
-
-interface HookDrawerProps {
-  config: DrawerFuncProps;
-  afterClose: () => void;
-}
-
-interface HookDrawerRef {
-  destroy: () => void;
-  update: (configUpdate: DrawerConfigUpdate) => void;
-}
-
-const HookDrawer = React.forwardRef<HookDrawerRef, HookDrawerProps>((props, ref) => {
-  const [open, setOpen] = React.useState(true);
-  const [config, setConfig] = React.useState(props.config);
-
-  React.useImperativeHandle(ref, () => ({
-    destroy: () => setOpen(false),
-    update: (configUpdate) => {
-      setConfig((prev) =>
-        typeof configUpdate === 'function' ? configUpdate(prev) : { ...prev, ...configUpdate },
-      );
-    },
-  }));
-
-  const { content, onClose, afterOpenChange, ...rest } = config;
-
-  return (
-    <Drawer
-      {...rest}
-      open={open}
-      onClose={(e) => {
-        setOpen(false);
-        onClose?.(e);
-      }}
-      afterOpenChange={(next) => {
-        afterOpenChange?.(next);
-        if (!next) {
-          props.afterClose();
-        }
-      }}
-    >
-      {content ?? rest.children}
-    </Drawer>
-  );
-});
 
 export default function useDrawer(): readonly [DrawerHookAPI, React.ReactElement] {
   const holderRef = React.useRef<ElementsHolderRef>(null);
@@ -115,8 +67,7 @@ export default function useDrawer(): readonly [DrawerHookAPI, React.ReactElement
             const destroyAction = () => drawerRef.current?.destroy();
             if (drawerRef.current) {
               destroyAction();
-            }
-            else {
+            } else {
               setActionQueue((queue) => [...queue, destroyAction]);
             }
           },
@@ -124,8 +75,7 @@ export default function useDrawer(): readonly [DrawerHookAPI, React.ReactElement
             const updateAction = () => drawerRef.current?.update(newConfig);
             if (drawerRef.current) {
               updateAction();
-            }
-            else {
+            } else {
               setActionQueue((queue) => [...queue, updateAction]);
             }
           },

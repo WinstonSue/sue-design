@@ -62,7 +62,6 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | --- | --- | --- | --- | --- |
 | icon | Set the icon component of button | VueNode | - | - |
 | content | Text and other | VueNode | - | - |
-| ~~description~~ | Please use `content` instead | VueNode | - | - |
 | tooltip | The text shown in the tooltip | VueNode \| TooltipProps | - | - |
 | type | Setting button type | `default` \| `primary` | `default` | - |
 | shape | Setting button shape | `circle` \| `square` | `circle` | - |

@@ -17,7 +17,6 @@ describe('Drawer.Semantic', () => {
       extra: 'custom-extra',
       section: 'custom-section',
       body: 'custom-body',
-      footer: 'custom-footer',
       close: 'custom-close',
     };
 
@@ -29,7 +28,6 @@ describe('Drawer.Semantic', () => {
       extra: { color: 'rgb(255, 0, 0)' },
       section: { padding: '24px' },
       body: { color: 'rgb(0, 255, 0)' },
-      footer: { color: 'rgb(255, 255, 0)' },
       close: { color: 'rgb(0, 0, 255)' },
     };
 
@@ -40,7 +38,6 @@ describe('Drawer.Semantic', () => {
         styles={customStyles}
         title="title"
         placement="right"
-        footer={'Footer'}
         getContainer={false}
         extra={'Cancel'}
       >
@@ -55,10 +52,8 @@ describe('Drawer.Semantic', () => {
     const extraElement = container.querySelector<HTMLElement>('.ant-drawer-extra');
     const sectionElement = container.querySelector<HTMLElement>('.ant-drawer-section');
     const bodyElement = container.querySelector<HTMLElement>('.ant-drawer-body');
-    const footerElement = container.querySelector<HTMLElement>('.ant-drawer-footer');
     const closeElement = container.querySelector<HTMLElement>('.ant-drawer-close');
 
-    // check classNames
     expect(rootElement).toHaveClass('custom-root');
     expect(maskElement).toHaveClass('custom-mask');
     expect(headerElement).toHaveClass('custom-header');
@@ -66,10 +61,8 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveClass('custom-extra');
     expect(sectionElement).toHaveClass('custom-section');
     expect(bodyElement).toHaveClass('custom-body');
-    expect(footerElement).toHaveClass('custom-footer');
     expect(closeElement).toHaveClass('custom-close');
 
-    // check styles
     expect(rootElement).toHaveStyle({ 'font-size': '24px' });
     expect(maskElement).toHaveStyle({ 'background-color': 'rgba(0, 0, 0, 0.5)' });
     expect(headerElement).toHaveStyle({ 'border-bottom': '1px solid rgb(232, 232, 232)' });
@@ -77,7 +70,6 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveStyle({ color: 'rgb(255, 0, 0)' });
     expect(sectionElement).toHaveStyle({ padding: '24px' });
     expect(bodyElement).toHaveStyle({ color: 'rgb(0, 255, 0)' });
-    expect(footerElement).toHaveStyle({ color: 'rgb(255, 255, 0)' });
     expect(closeElement).toHaveStyle({ color: 'rgb(0, 0, 255)' });
   });
 
@@ -92,7 +84,6 @@ describe('Drawer.Semantic', () => {
             extra: 'custom-extra-default',
             section: 'custom-section-default',
             body: 'custom-body-default',
-            footer: 'custom-footer-default',
             close: 'custom-close-default',
           }
         : {
@@ -103,7 +94,6 @@ describe('Drawer.Semantic', () => {
             extra: 'custom-extra-large',
             section: 'custom-section-large',
             body: 'custom-body-large',
-            footer: 'custom-footer-large',
             close: 'custom-close-large',
           };
     };
@@ -118,7 +108,6 @@ describe('Drawer.Semantic', () => {
             extra: { color: 'rgb(0, 0, 255)' },
             section: { padding: '18px' },
             body: { color: 'rgb(0, 200, 0)' },
-            footer: { color: 'rgb(100, 0, 0)' },
             close: { color: 'rgb(80, 0, 0)' },
           }
         : {
@@ -129,7 +118,6 @@ describe('Drawer.Semantic', () => {
             extra: { color: 'rgb(255, 0, 0)' },
             section: { padding: '22px' },
             body: { color: 'rgb(0, 255, 0)' },
-            footer: { color: 'rgb(255, 255, 0)' },
             close: { color: 'rgb(90, 0, 0)' },
           };
     };
@@ -142,7 +130,6 @@ describe('Drawer.Semantic', () => {
         styles={customStyles}
         title="title"
         placement="right"
-        footer={'Footer'}
         getContainer={false}
         extra={'Cancel'}
       >
@@ -157,10 +144,8 @@ describe('Drawer.Semantic', () => {
     const extraElement = container.querySelector<HTMLElement>('.ant-drawer-extra');
     const sectionElement = container.querySelector<HTMLElement>('.ant-drawer-section');
     const bodyElement = container.querySelector<HTMLElement>('.ant-drawer-body');
-    const footerElement = container.querySelector<HTMLElement>('.ant-drawer-footer');
     const closeElement = container.querySelector<HTMLElement>('.ant-drawer-close');
 
-    // check classNames
     expect(rootElement).toHaveClass('custom-root-default');
     expect(maskElement).toHaveClass('custom-mask-default');
     expect(headerElement).toHaveClass('custom-header-default');
@@ -168,10 +153,8 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveClass('custom-extra-default');
     expect(sectionElement).toHaveClass('custom-section-default');
     expect(bodyElement).toHaveClass('custom-body-default');
-    expect(footerElement).toHaveClass('custom-footer-default');
     expect(closeElement).toHaveClass('custom-close-default');
 
-    // check styles
     expect(rootElement).toHaveStyle({ padding: '20px' });
     expect(maskElement).toHaveStyle({ 'background-color': 'rgba(0, 0, 0, 0.8)' });
     expect(headerElement).toHaveStyle({ 'border-bottom': '1px solid rgb(250, 250, 250)' });
@@ -179,7 +162,6 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveStyle({ color: 'rgb(0, 0, 255)' });
     expect(sectionElement).toHaveStyle({ padding: '18px' });
     expect(bodyElement).toHaveStyle({ color: 'rgb(0, 200, 0)' });
-    expect(footerElement).toHaveStyle({ color: 'rgb(100, 0, 0)' });
     expect(closeElement).toHaveStyle({ color: 'rgb(80, 0, 0)' });
 
     rerender(
@@ -190,7 +172,6 @@ describe('Drawer.Semantic', () => {
         styles={customStyles}
         title="title"
         placement="right"
-        footer={'Footer'}
         getContainer={false}
         extra={'Cancel'}
       >
@@ -198,7 +179,6 @@ describe('Drawer.Semantic', () => {
       </Drawer>,
     );
 
-    // check classNames
     expect(rootElement).toHaveClass('custom-root-large');
     expect(maskElement).toHaveClass('custom-mask-large');
     expect(headerElement).toHaveClass('custom-header-large');
@@ -206,10 +186,8 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveClass('custom-extra-large');
     expect(sectionElement).toHaveClass('custom-section-large');
     expect(bodyElement).toHaveClass('custom-body-large');
-    expect(footerElement).toHaveClass('custom-footer-large');
     expect(closeElement).toHaveClass('custom-close-large');
 
-    // check styles
     expect(rootElement).toHaveStyle({ padding: '24px' });
     expect(maskElement).toHaveStyle({ 'background-color': 'rgba(0, 0, 0, 0.5)' });
     expect(headerElement).toHaveStyle({ 'border-bottom': '1px solid rgb(232, 232, 232)' });
@@ -217,8 +195,10 @@ describe('Drawer.Semantic', () => {
     expect(extraElement).toHaveStyle({ color: 'rgb(255, 0, 0)' });
     expect(sectionElement).toHaveStyle({ padding: '22px' });
     expect(bodyElement).toHaveStyle({ color: 'rgb(0, 255, 0)' });
-    expect(footerElement).toHaveStyle({ color: 'rgb(255, 255, 0)' });
     expect(closeElement).toHaveStyle({ color: 'rgb(90, 0, 0)' });
   });
 
+  afterEach(() => {
+    resetWarned();
+  });
 });

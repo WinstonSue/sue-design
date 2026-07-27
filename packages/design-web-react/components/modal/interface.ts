@@ -46,6 +46,7 @@ interface ModalCommonProps
     | 'transitionName'
     | 'maskTransitionName'
     | 'mask'
+    | 'maskClosable'
     | 'classNames'
     | 'styles'
     | OmitFocusType

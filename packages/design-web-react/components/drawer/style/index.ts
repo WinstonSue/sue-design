@@ -13,16 +13,6 @@ export interface ComponentToken {
    */
   zIndexPopup: number;
   /**
-   * @desc 底部区域纵向内间距
-   * @descEN Vertical padding of footer
-   */
-  footerPaddingBlock: number;
-  /**
-   * @desc 底部区域横向内间距
-   * @descEN Horizontal padding of footer
-   */
-  footerPaddingInline: number;
-  /**
    * @desc 拖拽手柄大小
    * @descEN Size of resize handle
    */
@@ -56,8 +46,6 @@ const genDrawerStyle: GenerateStyle<DrawerToken, CSSObject> = (token) => {
     colorBgTextActive,
     colorText,
     fontWeightStrong,
-    footerPaddingBlock,
-    footerPaddingInline,
     draggerSize,
     calc,
   } = token;
@@ -250,13 +238,6 @@ const genDrawerStyle: GenerateStyle<DrawerToken, CSSObject> = (token) => {
         },
       },
 
-      // Footer
-      [`${componentCls}-footer`]: {
-        flexShrink: 0,
-        padding: `${unit(footerPaddingBlock)} ${unit(footerPaddingInline)}`,
-        borderTop: `${unit(lineWidth)} ${lineType} ${colorSplit}`,
-      },
-
       // ==================== Resizable ===================
       [draggerCls]: {
         position: 'absolute',
@@ -337,8 +318,6 @@ const genDrawerStyle: GenerateStyle<DrawerToken, CSSObject> = (token) => {
 
 export const prepareComponentToken: GetDefaultToken<'Drawer'> = (token) => ({
   zIndexPopup: token.zIndexPopupBase,
-  footerPaddingBlock: token.paddingXS,
-  footerPaddingInline: token.padding,
   draggerSize: 4,
 });
 

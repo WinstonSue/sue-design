@@ -176,8 +176,6 @@ If you want to use in preprocess style framework like less, use less-loader for 
 }
 ```
 
-Compatible package provide convert function to transform to v4 less variable. Read [this](/docs/react/migration-v5) for detail.
-
 ### Theme editor
 
 We provide tools to help users debug themes: [Theme Editor](/theme-editor)
