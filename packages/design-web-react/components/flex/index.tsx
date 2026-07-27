@@ -68,7 +68,7 @@ const Flex = React.forwardRef<HTMLElement, React.PropsWithChildren<FlexProps>>((
       ref={ref}
       className={mergedCls}
       style={mergedStyle}
-      {...omit(othersProps, ['justify', 'wrap', 'align'])}
+      {...omit(othersProps, ['justify', 'wrap', 'align', 'container'])}
     >
       {children}
     </Component>

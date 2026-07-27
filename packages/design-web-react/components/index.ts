@@ -116,7 +116,7 @@ export type {
 export { default as Empty } from './empty';
 export type { EmptyProps } from './empty';
 export { default as Flex } from './flex';
-export type { FlexProps } from './flex/interface';
+export type { FlexProps, FlexContainer } from './flex/interface';
 
 export { BackTop, default as FloatButton, FloatButtonGroup } from './float-button';
 export type { FloatButtonGroupProps, FloatButtonProps, FloatButtonRef } from './float-button';

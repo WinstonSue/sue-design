@@ -106,6 +106,16 @@ describe('Flex', () => {
     });
   });
 
+  // ============================= container =============================
+  describe('container', () => {
+    it.each(['full', 'fixed', 'fill'] as const)('should apply %s container class', (value) => {
+      const { container } = render(<Flex container={value}>test</Flex>);
+      const flex = container.querySelector<HTMLDivElement>(`.ant-flex-container-${value}`);
+      expect(flex).not.toBeNull();
+      expect(flex).not.toHaveAttribute('container');
+    });
+  });
+
   // ============================= orientation =============================
   describe('orientation attribute', () => {
     it('vertical=true orientation=horizontal, result orientation=horizontal', () => {

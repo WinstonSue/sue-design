@@ -69,6 +69,28 @@ const genFlexGapStyle: GenerateStyle<FlexToken, CSSObject> = (token) => {
   };
 };
 
+const genFlexContainerStyle: GenerateStyle<FlexToken, CSSObject> = (token) => {
+  const { componentCls } = token;
+  const containerStyle: CSSInterpolation = {
+    [`${componentCls}-container-full`]: {
+      width: '100%',
+      height: '100%',
+    },
+    [`${componentCls}-container-fixed`]: {
+      flexGrow: 0,
+      flexShrink: 0,
+    },
+    [`${componentCls}-container-fill`]: {
+      width: '100%',
+      height: '100%',
+      flex: '1 1 content',
+      minWidth: 0,
+      minHeight: 0,
+    },
+  };
+  return containerStyle;
+};
+
 const genFlexWrapStyle: GenerateStyle<FlexToken, CSSObject> = (token) => {
   const { componentCls } = token;
   const wrapStyle: CSSInterpolation = {};
@@ -110,6 +132,7 @@ export default genStyleHooks(
     return [
       genFlexStyle(flexToken),
       genFlexGapStyle(flexToken),
+      genFlexContainerStyle(flexToken),
       genFlexWrapStyle(flexToken),
       genAlignItemsStyle(flexToken),
       genJustifyContentStyle(flexToken),

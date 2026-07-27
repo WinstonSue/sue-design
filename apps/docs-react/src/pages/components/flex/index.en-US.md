@@ -22,6 +22,7 @@ description: A flex layout container for alignment.
 <demo src="./demo/gap.tsx">gap</demo>
 <demo src="./demo/wrap.tsx">Wrap</demo>
 <demo src="./demo/combination.tsx">combination</demo>
+<demo src="./demo/container.tsx">container</demo>
 
 ## API
 
@@ -37,8 +38,17 @@ Common props ref：[Common props](/docs/react/common-props)
 | align | Sets the alignment of elements in the direction of the cross axis | [align-items](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items) | normal |  | × |
 | flex | flex CSS shorthand properties | [flex](https://developer.mozilla.org/en-US/docs/Web/CSS/flex) | normal |  | × |
 | gap | Sets the gap between grids | `small` \| `medium` \| `large` \| string \| number | - |  | × |
+| container | Sets the size and flex behavior of the Flex root container | `full` \| `fixed` \| `fill` | - | - | × |
 | component | custom element type | React.ComponentType | `div` |  | × |
 | orientation | direction of the flex | `horizontal` \| `vertical` | `horizontal` | - | × |
+
+### Container {#container}
+
+| Value | Style effect | Use case |
+| --- | --- | --- |
+| `full` | `width: 100%; height: 100%` | A container sized by its parent |
+| `fixed` | `flex-grow: 0; flex-shrink: 0` | A flex item that keeps its own size without growing or shrinking |
+| `fill` | `width: 100%; height: 100%; flex: 1 1 content; min-width: 0; min-height: 0` | A flex item that fills the remaining space |
 
 ## Design Token
 

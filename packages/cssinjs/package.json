@@ -1,7 +1,7 @@
 {
   "name": "@sue/cssinjs",
   "type": "module",
-  "version": "1.0.7",
+  "version": "0.0.1",
   "description": "cssinjs solution for ant-design-vue",
   "exports": {
     ".": {

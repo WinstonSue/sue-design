@@ -17,6 +17,7 @@
 <demo src="./demo/gap.tsx">设置间隙</demo>
 <demo src="./demo/wrap.tsx">自动换行</demo>
 <demo src="./demo/combination.tsx">组合使用</demo>
+<demo src="./demo/container.tsx">容器模式</demo>
 
 ## API
 
@@ -32,8 +33,17 @@
 | align | 设置元素在交叉轴方向上的对齐方式 | [align-items](https://developer.mozilla.org/zh-CN/docs/Web/CSS/align-items) | normal |  | × |
 | flex | flex CSS 简写属性 | [flex](https://developer.mozilla.org/zh-CN/docs/Web/CSS/flex) | normal |  | × |
 | gap | 设置网格之间的间隙 | `small` \| `medium` \| `large` \| string \| number | - |  | × |
+| container | 设置 Flex 根容器的尺寸和伸缩模式 | `full` \| `fixed` \| `fill` | - | - | × |
 | component | 自定义元素类型 | React.ComponentType | `div` |  | × |
 | orientation | 主轴的方向类型 | `horizontal` \| `vertical` | `horizontal` | - | × |
+
+### 容器模式 {#container}
+
+| 值 | 样式效果 | 使用场景 |
+| --- | --- | --- |
+| `full` | `width: 100%; height: 100%` | 作为被外部尺寸撑开的容器 |
+| `fixed` | `flex-grow: 0; flex-shrink: 0` | 作为 flex 子项时保持自身尺寸，不被拉伸或压缩 |
+| `fill` | `width: 100%; height: 100%; flex: 1 1 content; min-width: 0; min-height: 0` | 作为 flex 子项时占满剩余空间 |
 
 ## Design Token
 

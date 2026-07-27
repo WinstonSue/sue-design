@@ -1,6 +1,6 @@
 {
-  "name": "ui-skill",
-  "version": "0.1.0",
+  "name": "ui-design",
+  "version": "0.0.1",
   "private": true,
   "description": "Ylib Design skill workspace：设计规范、设计稿生成与 Vue3 TSX 页面代码生成",
   "type": "module",

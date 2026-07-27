@@ -1,7 +1,7 @@
 {
   "name": "vite-plugin-tsx-resolve-types",
   "type": "module",
-  "version": "1.0.1-local",
+  "version": "0.0.1",
   "description": "Local workspace copy of the TSX runtime type resolver plugin.",
   "private": true,
   "exports": {

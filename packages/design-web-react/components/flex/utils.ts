@@ -32,6 +32,8 @@ export const alignItemsValues: React.CSSProperties['alignItems'][] = [
   'stretch',
 ];
 
+export const flexContainerValues = ['full', 'fixed', 'fill'] as const;
+
 const genClsWrap = (prefixCls: string, props: FlexProps) => {
   const wrap = props.wrap === true ? 'wrap' : props.wrap;
   return {
@@ -56,11 +58,19 @@ const genClsJustify = (prefixCls: string, props: FlexProps) => {
   return justifyCls;
 };
 
+const genClsContainer = (prefixCls: string, props: FlexProps) => {
+  return {
+    [`${prefixCls}-container-${props.container}`]:
+      !!props.container && flexContainerValues.includes(props.container),
+  };
+};
+
 const createFlexClassNames = (prefixCls: string, props: FlexProps) => {
   return clsx({
     ...genClsWrap(prefixCls, props),
     ...genClsAlign(prefixCls, props),
     ...genClsJustify(prefixCls, props),
+    ...genClsContainer(prefixCls, props),
   });
 };
 

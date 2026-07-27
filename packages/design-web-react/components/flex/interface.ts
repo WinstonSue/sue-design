@@ -4,6 +4,8 @@ import type { Orientation } from '../_util/hooks';
 import type { AnyObject, CustomComponent, LiteralUnion } from '../_util/type';
 import type { SizeType } from '../config-provider/SizeContext';
 
+export type FlexContainer = 'full' | 'fixed' | 'fill';
+
 export interface FlexProps<P = AnyObject> extends React.HTMLAttributes<HTMLElement> {
   prefixCls?: string;
   rootClassName?: string;
@@ -14,5 +16,6 @@ export interface FlexProps<P = AnyObject> extends React.HTMLAttributes<HTMLEleme
   align?: React.CSSProperties['alignItems'];
   flex?: React.CSSProperties['flex'];
   gap?: LiteralUnion<SizeType, React.CSSProperties['gap']>;
+  container?: FlexContainer;
   component?: CustomComponent<P>;
 }

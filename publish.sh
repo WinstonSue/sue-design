@@ -17,7 +17,6 @@ ORIGINAL_PACKAGE_VERSIONS=()
 DIST_TAG=""
 RELEASE_TYPE=""
 PUBLISH_STARTED=false
-BUILD_TIMEOUT_SECONDS="${PUBLISH_BUILD_TIMEOUT_SECONDS:-900}"
 NPM_TIMEOUT_SECONDS="${PUBLISH_NPM_TIMEOUT_SECONDS:-1200}"
 
 die() {
@@ -112,20 +111,6 @@ cleanup_before_publish_failure() {
   local status=$?
 
   if [[ "$PUBLISH_STARTED" != "true" && ${#ORIGINAL_PACKAGE_NAMES[@]} -gt 0 ]]; then
-    echo "==> Restoring package versions because publish did not start." >&2
-    restore_package_versions
-  fi
-
-  exit "$status"
-}
-
-fail_before_publish() {
-  local message="$1"
-  local status="${2:-1}"
-
-  echo "Error: $message" >&2
-
-  if [[ ${#ORIGINAL_PACKAGE_NAMES[@]} -gt 0 ]]; then
     echo "==> Restoring package versions because publish did not start." >&2
     restore_package_versions
   fi
@@ -326,7 +311,7 @@ print_process_snapshot() {
           if [[ -n "${header:-}" ]]; then
             echo "$header" >&2
           fi
-          grep -E '[p]ublish\.sh|[p]npm|[n]pm|[n]ode|[v]ite|[t]sdown|[t]sx|[r]un-[sp]|[n]pm-run-all' >&2 || true
+          grep -E '[b]uild\.sh|[p]ublish\.sh|[p]npm|[n]pm|[n]ode|[v]ite|[t]sdown|[t]sx|[r]un-[sp]|[n]pm-run-all' >&2 || true
         }
   else
     log_error "ps command is not available; skipping process snapshot."
@@ -389,12 +374,6 @@ run_with_timeout() {
   return "$status"
 }
 
-run_build() {
-  local package_name="$1"
-
-  run_with_timeout "Building $package_name" "$BUILD_TIMEOUT_SECONDS" pnpm --filter "$package_name" run build
-}
-
 main() {
   [[ $# -eq 0 ]] || die "publish.sh does not accept arguments. Run ./publish.sh and choose a release type."
 
@@ -402,7 +381,6 @@ main() {
   require_command npm
   require_command pnpm
 
-  assert_positive_integer PUBLISH_BUILD_TIMEOUT_SECONDS "$BUILD_TIMEOUT_SECONDS"
   assert_positive_integer PUBLISH_NPM_TIMEOUT_SECONDS "$NPM_TIMEOUT_SECONDS"
 
   [[ -f "$NPMRC_PATH" ]] || die "Missing root .npmrc: $NPMRC_PATH"
@@ -437,8 +415,8 @@ main() {
   log "Target version: $target_version"
   log "Selected release type: $RELEASE_TYPE"
   log "Selected npm dist-tag: $DIST_TAG"
-  log "Build timeout: ${BUILD_TIMEOUT_SECONDS}s per package."
   log "npm publish timeout: ${NPM_TIMEOUT_SECONDS}s per package."
+  log "Publish does not run builds; run ./build.sh first if packages are not built."
 
   local package_dir package_manifest package_name
   if [[ "$RELEASE_TYPE" != "beta" ]]; then
@@ -455,11 +433,6 @@ main() {
   for package_dir in "${PACKAGE_DIRS[@]}"; do
     update_package_version "$ROOT_DIR/$package_dir/package.json" "$target_version"
   done
-
-  log "Building packages"
-  run_build @sue/design-web-vue || fail_before_publish "Build failed for @sue/design-web-vue." "$?"
-  run_build @sue/design-web-scenarios || fail_before_publish "Build failed for @sue/design-web-scenarios." "$?"
-  run_build @sue/design-web-skill || fail_before_publish "Build failed for @sue/design-web-skill." "$?"
 
   PUBLISH_STARTED=true
   for package_dir in "${PACKAGE_DIRS[@]}"; do
