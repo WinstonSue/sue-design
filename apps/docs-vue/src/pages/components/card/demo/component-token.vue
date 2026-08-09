@@ -19,14 +19,17 @@ const tabList = [
       components: {
         Card: {
           headerBg: '#e6f4ff',
-          bodyPaddingSM: 22,
+          bodyPaddingSM: '20px 22px',
           headerPaddingSM: 20,
           headerPadding: 18,
-          bodyPadding: 26,
+          bodyPadding: '24px 26px',
+          bodyPaddingLG: '28px 30px',
+          headerPaddingLG: 28,
           headerFontSize: 20,
           headerFontSizeSM: 20,
           headerHeight: 60,
           headerHeightSM: 60,
+          headerHeightLG: 60,
           actionsBg: '#e6f4ff',
           actionsLiMargin: `2px 0`,
           tabsMarginBottom: 0,
@@ -46,6 +49,14 @@ const tabList = [
       <p>Card content</p>
     </sue-card>
     <sue-card size="small" title="Small size card" style="width: 300px">
+      <template #extra>
+        <a href="#">More</a>
+      </template>
+      <p>Card content</p>
+      <p>Card content</p>
+      <p>Card content</p>
+    </sue-card>
+    <sue-card size="large" title="Large size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>

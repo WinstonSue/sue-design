@@ -10,7 +10,7 @@ const locales = {
     mask: '遮罩层元素，包含绝对定位、层级、背景色、指针事件等遮罩层的样式和交互控制',
     section: 'Drawer 容器元素，包含flex布局、宽高、溢出控制、背景色、指针事件等抽屉主体的样式',
     header: '头部元素，包含flex布局、对齐方式、内边距、字体大小、行高、下边框等头部区域的样式',
-    body: '内容元素，包含flex占比、最小尺寸、内边距、溢出滚动等内容区域的展示和布局样式',
+    body: '内容元素，包含flex占比、最小尺寸、溢出滚动等内容区域的展示和布局样式；无默认内边距，请在内容容器上自行设置 padding',
     title: '标题元素，包含flex占比、外边距、字体权重、字体大小、行高等标题文字的样式',
     extra: '额外元素，包含flex固定布局等额外操作内容的样式控制',
     dragger:
@@ -24,7 +24,7 @@ const locales = {
       'Drawer container element with flex layout, width/height, overflow control, background color, pointer events and other drawer body styles',
     header:
       'Header element with flex layout, alignment, padding, font size, line height, bottom border and other header area styles',
-    body: 'Body element with flex ratio, minimum size, padding, overflow scroll and other content area display and layout styles',
+    body: 'Body element with flex ratio, minimum size, overflow scroll and other content area display and layout styles; no default padding — apply padding on inner content containers',
     title:
       'Title element with flex ratio, margin, font weight, font size, line height and other title text styles',
     extra:

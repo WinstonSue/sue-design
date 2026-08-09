@@ -3,7 +3,10 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-NPMRC_PATH="$ROOT_DIR/.npmrc"
+PROJECT_NPMRC_PATH="$ROOT_DIR/.npmrc"
+GLOBAL_NPMRC_PATH="${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+NPMRC_PATH="$PROJECT_NPMRC_PATH"
+PUBLISH_NPMRC_PATH=""
 
 PACKAGE_DIRS=(
   "packages/design-web-vue"
@@ -107,8 +110,171 @@ restore_package_versions() {
   done
 }
 
+cleanup_publish_npmrc() {
+  if [[ -n "$PUBLISH_NPMRC_PATH" && -f "$PUBLISH_NPMRC_PATH" ]]; then
+    rm -f "$PUBLISH_NPMRC_PATH"
+    PUBLISH_NPMRC_PATH=""
+  fi
+}
+
+prepare_publish_npmrc() {
+  PUBLISH_NPMRC_PATH="$(mktemp "${TMPDIR:-/tmp}/publish-npmrc.XXXXXX")"
+
+  local merge_output
+  merge_output="$(node - "$PROJECT_NPMRC_PATH" "$GLOBAL_NPMRC_PATH" "$PUBLISH_NPMRC_PATH" <<'NODE'
+const fs = require('fs');
+
+const [projectPath, globalPath, outputPath] = process.argv.slice(2);
+
+function parseNpmrc(content) {
+  const entries = [];
+
+  for (const line of content.split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#') || trimmed.startsWith(';')) {
+      continue;
+    }
+
+    const separator = trimmed.indexOf('=');
+    if (separator === -1) {
+      continue;
+    }
+
+    entries.push({
+      key: trimmed.slice(0, separator),
+      value: trimmed.slice(separator + 1),
+    });
+  }
+
+  return entries;
+}
+
+function entriesToMap(entries) {
+  return new Map(entries.map((entry) => [entry.key, entry.value]));
+}
+
+function registryToAuthPrefix(registryUrl) {
+  const normalized = registryUrl.endsWith('/') ? registryUrl : `${registryUrl}/`;
+  const url = new URL(normalized);
+  return `//${url.host}${url.pathname}`;
+}
+
+function getRegistries(entries) {
+  const registries = new Set();
+
+  for (const { key, value } of entries) {
+    if (key === 'registry' || key.endsWith(':registry')) {
+      registries.add(value.trim());
+    }
+  }
+
+  return [...registries];
+}
+
+function hasAuthForPrefix(map, prefix) {
+  return (
+    map.has(`${prefix}:_authToken`) ||
+    (map.has(`${prefix}:username`) && map.has(`${prefix}:_password`))
+  );
+}
+
+const projectContent = fs.readFileSync(projectPath, 'utf8');
+const projectEntries = parseNpmrc(projectContent);
+const projectMap = entriesToMap(projectEntries);
+
+let globalEntries = [];
+if (fs.existsSync(globalPath)) {
+  globalEntries = parseNpmrc(fs.readFileSync(globalPath, 'utf8'));
+}
+const globalMap = entriesToMap(globalEntries);
+
+const authKeysToAdd = [];
+const authSources = [];
+
+for (const registry of getRegistries(projectEntries)) {
+  let prefix;
+
+  try {
+    prefix = registryToAuthPrefix(registry);
+  } catch {
+    authSources.push(`${registry}|invalid`);
+    continue;
+  }
+
+  if (hasAuthForPrefix(projectMap, prefix)) {
+    authSources.push(`${registry}|project`);
+    continue;
+  }
+
+  const suffixes = ['_authToken', 'username', '_password', 'email'];
+  let copied = false;
+
+  for (const suffix of suffixes) {
+    const key = `${prefix}:${suffix}`;
+    if (globalMap.has(key) && !projectMap.has(key)) {
+      authKeysToAdd.push({ key, value: globalMap.get(key) });
+      projectMap.set(key, globalMap.get(key));
+      copied = true;
+    }
+  }
+
+  authSources.push(`${registry}|${copied ? 'global' : 'missing'}`);
+}
+
+if (
+  authKeysToAdd.length > 0 &&
+  !projectMap.has('always-auth') &&
+  globalMap.has('always-auth')
+) {
+  authKeysToAdd.push({ key: 'always-auth', value: globalMap.get('always-auth') });
+}
+
+const mergedContent = [
+  projectContent.trimEnd(),
+  authKeysToAdd.length
+    ? [
+        '',
+        '# Auth merged from global npmrc when missing in project .npmrc',
+        ...authKeysToAdd.map(({ key, value }) => `${key}=${value}`),
+      ].join('\n')
+    : '',
+  '',
+].join('\n');
+
+fs.writeFileSync(outputPath, mergedContent);
+
+for (const source of authSources) {
+  process.stdout.write(`${source}\n`);
+}
+NODE
+)" || die "Could not prepare publish npmrc."
+
+  local registry auth_source
+  while IFS='|' read -r registry auth_source; do
+    [[ -n "$registry" ]] || continue
+    case "$auth_source" in
+      project)
+        log "Registry auth for $registry: using project .npmrc"
+        ;;
+      global)
+        log "Registry auth for $registry: using global npmrc fallback"
+        ;;
+      missing)
+        log "Registry auth for $registry: not found in project or global npmrc"
+        ;;
+      invalid)
+        log "Registry auth for $registry: invalid registry URL in .npmrc"
+        ;;
+    esac
+  done <<<"$merge_output"
+
+  NPMRC_PATH="$PUBLISH_NPMRC_PATH"
+}
+
 cleanup_before_publish_failure() {
   local status=$?
+
+  cleanup_publish_npmrc
 
   if [[ "$PUBLISH_STARTED" != "true" && ${#ORIGINAL_PACKAGE_NAMES[@]} -gt 0 ]]; then
     echo "==> Restoring package versions because publish did not start." >&2
@@ -383,7 +549,10 @@ main() {
 
   assert_positive_integer PUBLISH_NPM_TIMEOUT_SECONDS "$NPM_TIMEOUT_SECONDS"
 
-  [[ -f "$NPMRC_PATH" ]] || die "Missing root .npmrc: $NPMRC_PATH"
+  [[ -f "$PROJECT_NPMRC_PATH" ]] || die "Missing root .npmrc: $PROJECT_NPMRC_PATH"
+
+  prepare_publish_npmrc
+  trap cleanup_publish_npmrc EXIT
 
   for package_dir in "${PACKAGE_DIRS[@]}"; do
     [[ -f "$ROOT_DIR/$package_dir/package.json" ]] || die "Missing package manifest: $package_dir/package.json"

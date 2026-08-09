@@ -28,6 +28,16 @@
 <Card title="卡片标题">卡片内容</Card>
 ```
 
+### 尺寸
+
+未传入 `size` 时，Card 使用 `medium` 尺寸。
+
+| 尺寸 | Body 内边距 | Header 内边距 | Header 最小高度 |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium`（默认） | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | 卡片操作组，位置在卡片底部 | Array&lt;ReactNode> | - |  | × |
@@ -42,7 +52,7 @@
 | hoverable | 鼠标移过时可浮起 | boolean | false |  | × |
 | ~~headStyle~~ | 卡片头部样式，请使用 `styles.header` 替代 | CSSProperties | - | - | × |
 | loading | 当卡片内容还在加载中时，可以用 loading 展示一个占位 | boolean | false |  | × |
-| size | card 的尺寸 | `medium` \| `small` | `medium` |  | × |
+| size | card 的尺寸 | `small` \| `medium` \| `large` | `medium` |  | × |
 | tabBarExtraContent | tab bar 上额外的元素 | ReactNode | - |  | × |
 | tabList | 页签标题列表 | [TabItemType](/components/tabs-cn#tabitemtype)[] | - |  | × |
 | tabProps | [Tabs](/components/tabs-cn#tabs) | - | - |  | × |

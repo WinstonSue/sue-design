@@ -17,7 +17,7 @@ import useStyle from './style';
 
 export type CardType = 'inner';
 
-export type CardSize = Exclude<SizeType, 'large'>;
+export type CardSize = Extract<SizeType, 'small' | 'medium' | 'large'>;
 
 export interface CardTabListType extends Omit<Tab, 'label'> {
   key: string;
@@ -254,6 +254,8 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
       [`${prefixCls}-contain-grid`]: isContainGrid,
       [`${prefixCls}-contain-tabs`]: tabList?.length,
       [`${prefixCls}-small`]: mergedSize === 'small',
+      [`${prefixCls}-medium`]: mergedSize === 'medium',
+      [`${prefixCls}-large`]: mergedSize === 'large',
       [`${prefixCls}-type-${type}`]: !!type,
       [`${prefixCls}-rtl`]: direction === 'rtl',
     },

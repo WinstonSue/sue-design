@@ -86,7 +86,23 @@ describe('card', () => {
     expect(wrapper.find('.sue-card-small').exists()).toBe(true)
   })
 
-  it('should not add medium class from ConfigProvider size', () => {
+  it('should support size large', () => {
+    const wrapper = mount(Card, {
+      props: { size: 'large' },
+      slots: { default: () => 'Card content' },
+    })
+    expect(wrapper.find('.sue-card-large').exists()).toBe(true)
+  })
+
+  it('should support size medium', () => {
+    const wrapper = mount(Card, {
+      props: { size: 'medium' },
+      slots: { default: () => 'Card content' },
+    })
+    expect(wrapper.find('.sue-card-medium').exists()).toBe(true)
+  })
+
+  it('should add medium class from ConfigProvider size', () => {
     const wrapper = mount(ConfigProvider, {
       props: { componentSize: 'medium' },
       slots: {
@@ -95,7 +111,7 @@ describe('card', () => {
     })
     const card = wrapper.find('.sue-card')
     expect(card.classes()).not.toContain('sue-card-small')
-    expect(card.classes()).not.toContain('sue-card-medium')
+    expect(card.classes()).toContain('sue-card-medium')
     expect(card.classes()).not.toContain('sue-card-large')
   })
 

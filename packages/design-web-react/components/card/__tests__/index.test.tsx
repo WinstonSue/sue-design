@@ -34,6 +34,23 @@ describe('Card', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
+  it('should add a size class for each explicit Card size', () => {
+    const { container } = render(
+      <>
+        <Card>Default</Card>
+        <Card size="medium">Medium</Card>
+        <Card size="small">Small</Card>
+        <Card size="large">Large</Card>
+      </>,
+    );
+
+    const cards = container.querySelectorAll('.ant-card');
+    expect(cards[0]).not.toHaveClass('ant-card-small', 'ant-card-large', 'ant-card-medium');
+    expect(cards[1]).toHaveClass('ant-card-medium');
+    expect(cards[2]).toHaveClass('ant-card-small');
+    expect(cards[3]).toHaveClass('ant-card-large');
+  });
+
   it('title should be vertically aligned', () => {
     const { container } = render(
       <Card title="Card title" extra={<Button>Button</Button>} style={{ width: 300 }}>

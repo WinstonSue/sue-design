@@ -220,7 +220,7 @@ const genSharedBadgeStyle: GenerateStyle<BadgeToken, CSSObject> = (token) => {
       },
 
       [`${componentCls}-multiple-words`]: {
-        paddingInline: token.paddingInline,
+        padding: `0 ${unit(token.paddingInline)}`,
 
         bdi: {
           unicodeBidi: 'plaintext',
@@ -268,7 +268,7 @@ const genSharedBadgeStyle: GenerateStyle<BadgeToken, CSSObject> = (token) => {
         },
         [`${componentCls}-status-processing`]: {
           overflow: 'visible',
-          color: token.colorInfoTextHover,
+          color: token.colorInfo,
           backgroundColor: token.colorInfo,
           borderColor: 'currentcolor',
 

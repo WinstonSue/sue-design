@@ -7,11 +7,11 @@
 ## 示例 {#examples}
 
 ### 典型卡片
-包含标题、内容、操作区域。
+包含标题、内容、操作区域，支持 small、medium（默认）和 large 三种尺寸。
 ```vue
 <template>
   <sue-space vertical :size="16">
-    <sue-card title="Default size card" style="width: 300px">
+    <sue-card title="Medium (default) size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
@@ -20,6 +20,14 @@
       <p>Card content</p>
     </sue-card>
     <sue-card size="small" title="Small size card" style="width: 300px">
+      <template #extra>
+        <a href="#">More</a>
+      </template>
+      <p>Card content</p>
+      <p>Card content</p>
+      <p>Card content</p>
+    </sue-card>
+    <sue-card size="large" title="Large size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
@@ -492,6 +500,14 @@ const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
 
 ### Card
 
+未传入 `size` 时，Card 使用 `medium` 尺寸。
+
+| 尺寸 | Body 内边距 | Header 内边距 | Header 最小高度 |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium`（默认） | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 #### 属性 {#card-props}
 
 | 属性 | 说明 | 类型 | 默认值 | 版本 |
@@ -502,7 +518,7 @@ const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
 | loading | 当卡片内容还在加载中时，可以用 loading 展示一个占位 | boolean | false | - |
 | hoverable | 鼠标移过时可浮起 | boolean | false | - |
 | id | - | string | - | - |
-| size | card 的尺寸 | CardSize | `medium` | - |
+| size | card 的尺寸 | `small` \| `medium` \| `large` | `medium` | - |
 | type | 卡片类型，可设置为 `inner` 或 不设置 | CardType | - | - |
 | cover | 卡片封面 | VueNode | - | - |
 | actions | 卡片操作组，位置在卡片底部 | VueNode[] | - | - |

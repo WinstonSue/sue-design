@@ -35,6 +35,14 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*5WDvQp_H7LUAAA
 
 ### Card
 
+未传入 `size` 时，Card 使用 `medium` 尺寸。
+
+| 尺寸 | Body 内边距 | Header 内边距 | Header 最小高度 |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium`（默认） | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 #### 属性 {#card-props}
 
 | 属性 | 说明 | 类型 | 默认值 | 版本 |
@@ -45,7 +53,7 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*5WDvQp_H7LUAAA
 | loading | 当卡片内容还在加载中时，可以用 loading 展示一个占位 | boolean | false | - |
 | hoverable | 鼠标移过时可浮起 | boolean | false | - |
 | id | - | string | - | - |
-| size | card 的尺寸 | CardSize | `medium` | - |
+| size | card 的尺寸 | `small` \| `medium` \| `large` | `medium` | - |
 | type | 卡片类型，可设置为 `inner` 或 不设置 | CardType | - | - |
 | cover | 卡片封面 | VueNode | - | - |
 | actions | 卡片操作组，位置在卡片底部 | VueNode[] | - | - |

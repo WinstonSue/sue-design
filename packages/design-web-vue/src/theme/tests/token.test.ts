@@ -2,6 +2,10 @@ import { describe, expect, it } from 'vitest'
 import theme from '..'
 
 describe('theme tokens', () => {
+  it('uses 500 as the default strong font weight', () => {
+    expect(theme.getDesignToken().fontWeightStrong).toBe(500)
+  })
+
   it('derives shadow aliases from the dark theme shadow token', () => {
     const token = theme.getDesignToken({
       algorithm: theme.darkAlgorithm,

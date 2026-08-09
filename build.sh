@@ -4,14 +4,20 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-# Same build order as the former publish.sh flow (design-web-react is publish-only if already built).
 BUILD_PACKAGE_NAMES=(
   "@sue/design-web-vue"
+  "@sue/design-web-react"
   "@sue/design-web-scenarios"
   "@sue/design-web-skill"
 )
 
-BUILD_TIMEOUT_SECONDS="${PUBLISH_BUILD_TIMEOUT_SECONDS:-900}"
+USING_LEGACY_BUILD_TIMEOUT=false
+if [[ -z "${BUILD_TIMEOUT_SECONDS:-}" && -n "${PUBLISH_BUILD_TIMEOUT_SECONDS:-}" ]]; then
+  USING_LEGACY_BUILD_TIMEOUT=true
+fi
+
+BUILD_TIMEOUT_SECONDS="${BUILD_TIMEOUT_SECONDS:-${PUBLISH_BUILD_TIMEOUT_SECONDS:-900}}"
+BUILD_HEARTBEAT_SECONDS=60
 
 die() {
   echo "Error: $*" >&2
@@ -114,6 +120,7 @@ run_with_timeout() {
   "$@" &
   local pid=$!
   local elapsed=0
+  local last_heartbeat=0
   local status=0
   local duration=0
 
@@ -138,6 +145,11 @@ run_with_timeout() {
       wait "$pid" 2>/dev/null || true
       log_error "Failed: $label (exit code 124, duration: ${duration}s)"
       return 124
+    fi
+
+    if (( elapsed >= BUILD_HEARTBEAT_SECONDS && elapsed - last_heartbeat >= BUILD_HEARTBEAT_SECONDS )); then
+      log "Still running: $label (elapsed: ${elapsed}s, PID: $pid)"
+      last_heartbeat=$elapsed
     fi
 
     sleep 1
@@ -168,7 +180,11 @@ main() {
 
   require_command pnpm
 
-  assert_positive_integer PUBLISH_BUILD_TIMEOUT_SECONDS "$BUILD_TIMEOUT_SECONDS"
+  assert_positive_integer BUILD_TIMEOUT_SECONDS "$BUILD_TIMEOUT_SECONDS"
+
+  if [[ "$USING_LEGACY_BUILD_TIMEOUT" == "true" ]]; then
+    log "PUBLISH_BUILD_TIMEOUT_SECONDS is deprecated; use BUILD_TIMEOUT_SECONDS instead."
+  fi
 
   log "Build timeout: ${BUILD_TIMEOUT_SECONDS}s per package."
   log "Building publish packages (run this before ./publish.sh)."

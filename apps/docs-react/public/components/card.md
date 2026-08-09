@@ -28,6 +28,16 @@ Common props ref：[Common props](/docs/react/common-props)
 <Card title="Card title">Card content</Card>
 ```
 
+### Size
+
+When `size` is omitted, Card uses `medium` spacing.
+
+| Size | Body padding | Header padding | Header min height |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium` (default) | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | The action list, shows at the bottom of the Card | Array&lt;ReactNode> | - |  | × |
@@ -42,7 +52,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | hoverable | Lift up when hovering card | boolean | false |  | × |
 | ~~headStyle~~ | Style of card head, please use `styles.header` instead | CSSProperties | - | - | × |
 | loading | Shows a loading indicator while the contents of the card are being fetched | boolean | false |  | × |
-| size | Size of card | `medium` \| `small` | `medium` |  | × |
+| size | Size of card | `small` \| `medium` \| `large` | `medium` |  | × |
 | tabBarExtraContent | Extra content in tab bar | ReactNode | - |  | × |
 | tabList | List of TabPane's head | [TabItemType](/components/tabs#tabitemtype)[] | - |  | × |
 | tabProps | [Tabs](/components/tabs/#tabs) | - | - |  | × |

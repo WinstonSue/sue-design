@@ -155,6 +155,7 @@ const genSegmentedStyle: GenerateStyle<SegmentedToken, CSSObject> = (token) => {
         '&-selected': {
           ...getItemSelectedStyle(token),
           color: token.itemSelectedColor,
+          fontWeight: 500,
         },
 
         '&-focused': genFocusOutline(token),
@@ -192,15 +193,14 @@ const genSegmentedStyle: GenerateStyle<SegmentedToken, CSSObject> = (token) => {
         },
 
         '&-label': {
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
           minHeight: labelHeight,
           lineHeight: unit(labelHeight),
           padding: `0 ${unit(token.segmentedPaddingHorizontal)}`,
+          gap: token.calc(token.marginSM).div(2).equal(),
           ...segmentedTextEllipsisCss,
-        },
-
-        // syntactic sugar to add `icon` for Segmented Item
-        '&-icon + *': {
-          marginInlineStart: token.calc(token.marginSM).div(2).equal(),
         },
 
         '&-input': {
@@ -299,7 +299,7 @@ export const prepareComponentToken: GetDefaultToken<'Segmented'> = (token) => {
     itemHoverBg: colorFillSecondary,
     itemSelectedBg: colorBgElevated,
     itemActiveBg: colorFill,
-    itemSelectedColor: colorText,
+    itemSelectedColor: token.colorPrimary,
   };
 };
 

@@ -58,7 +58,7 @@ export interface ComponentToken {
   /** @internal */
   headerMarginBottom: number;
   /** @internal */
-  bodyPadding: number;
+  bodyPadding: number | string;
   /** @internal */
   footerPadding: string | number;
   /** @internal */
@@ -466,16 +466,20 @@ export const prepareComponentToken = (token: GlobalToken) => ({
   titleColor: token.colorTextHeading,
 
   // internal
-  contentPadding: token.wireframe
-    ? 0
-    : `${unit(token.paddingMD)} ${unit(token.paddingContentHorizontalLG)}`,
-  headerPadding: token.wireframe ? `${unit(token.padding)} ${unit(token.paddingLG)}` : 0,
+  contentPadding: 0,
+  headerPadding: token.wireframe
+    ? `${unit(token.padding)} ${unit(token.paddingLG)}`
+    : `${unit(token.paddingContentVerticalLG)} ${unit(token.paddingContentHorizontalLG)}`,
   headerBorderBottom: token.wireframe
     ? `${unit(token.lineWidth)} ${token.lineType} ${token.colorSplit}`
     : 'none',
-  headerMarginBottom: token.wireframe ? 0 : token.marginXS,
-  bodyPadding: token.wireframe ? token.paddingLG : 0,
-  footerPadding: token.wireframe ? `${unit(token.paddingXS)} ${unit(token.padding)}` : 0,
+  headerMarginBottom: 0,
+  bodyPadding: token.wireframe
+    ? token.paddingLG
+    : `0 ${unit(token.paddingContentHorizontalLG)} ${unit(token.paddingContentVerticalLG)} ${unit(token.paddingContentHorizontalLG)}`,
+  footerPadding: token.wireframe
+    ? `${unit(token.paddingXS)} ${unit(token.padding)}`
+    : `0 ${unit(token.paddingContentHorizontalLG)}`,
   footerBorderTop: token.wireframe
     ? `${unit(token.lineWidth)} ${token.lineType} ${token.colorSplit}`
     : 'none',

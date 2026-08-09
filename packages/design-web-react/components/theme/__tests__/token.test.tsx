@@ -255,6 +255,7 @@ describe('Theme', () => {
       const token = theme.getDesignToken();
       const { token: hookToken } = getHookToken();
       expect(token).toEqual(hookToken);
+      expect(token.fontWeightStrong).toBe(500);
     });
 
     it('with custom token', () => {

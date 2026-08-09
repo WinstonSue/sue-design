@@ -8,14 +8,17 @@ export default () => (
       components: {
         Card: {
           headerBg: '#e6f4ff',
-          bodyPaddingSM: 22,
+          bodyPaddingSM: '20px 22px',
           headerPaddingSM: 20,
           headerPadding: 18,
-          bodyPadding: 26,
+          bodyPadding: '24px 26px',
+          bodyPaddingLG: '28px 30px',
+          headerPaddingLG: 28,
           headerFontSize: 20,
           headerFontSizeSM: 20,
           headerHeight: 60,
           headerHeightSM: 60,
+          headerHeightLG: 60,
           actionsBg: '#e6f4ff',
           actionsLiMargin: `2px 0`,
           tabsMarginBottom: 0,
@@ -48,6 +51,11 @@ export default () => (
       <p>Card content</p>
     </Card>
     <Card size="small" title="Small size card" extra={<a href="#">More</a>} style={{ width: 300 }}>
+      <p>Card content</p>
+      <p>Card content</p>
+      <p>Card content</p>
+    </Card>
+    <Card size="large" title="Large size card" extra={<a href="#">More</a>} style={{ width: 300 }}>
       <p>Card content</p>
       <p>Card content</p>
       <p>Card content</p>

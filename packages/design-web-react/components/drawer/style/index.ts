@@ -228,7 +228,7 @@ const genDrawerStyle: GenerateStyle<DrawerToken, CSSObject> = (token) => {
         flex: 1,
         minWidth: 0,
         minHeight: 0,
-        padding: paddingLG,
+        padding: 0,
         overflow: 'auto',
         [`${componentCls}-body-skeleton`]: {
           width: '100%',

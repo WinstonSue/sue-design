@@ -585,7 +585,7 @@ export const prepareComponentToken: GetDefaultToken<'Form'> = (token) => ({
   labelColor: token.colorTextHeading,
   labelFontSize: token.fontSize,
   labelHeight: token.controlHeight,
-  verticalLabelHeight: token.labelHeight ?? 'auto',
+  verticalLabelHeight: 'auto',
   labelColonMarginInlineStart: token.marginXXS / 2,
   labelColonMarginInlineEnd: token.marginXS,
   itemMarginBottom: token.marginLG,

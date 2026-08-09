@@ -1439,8 +1439,8 @@ describe('Form', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/55523
-  it('should apply custom labelHeight token in vertical layout across themes', () => {
+  // Aligned with Vue: vertical label height defaults to auto (not labelHeight).
+  it('should use auto verticalLabelHeight by default and allow override', () => {
     const cache = createCache();
 
     render(
@@ -1455,7 +1455,7 @@ describe('Form', () => {
             theme={{
               components: {
                 Form: {
-                  labelHeight: 100,
+                  verticalLabelHeight: 100,
                 },
               },
             }}
@@ -1472,6 +1472,7 @@ describe('Form', () => {
 
     const styleText = extractStyle(cache, { plain: true });
 
+    expect(styleText).toContain('--ant-form-vertical-label-height:auto;');
     expect(styleText).toContain('--ant-form-vertical-label-height:100px;');
     expect(styleText).toContain(
       '.ant-form-item-vertical .ant-form-item-label>label{height:var(--ant-form-vertical-label-height);}',

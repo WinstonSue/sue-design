@@ -7,11 +7,11 @@ A card can be used to display content related to a single subject. The content c
 ## Examples {#examples}
 
 ### Basic card片
-A basic card containing a title, content and an extra corner content. Supports two sizes: `medium` and `small`.
+A basic card containing a title, content and an extra corner content. Supports `small`, `medium` (default), and `large` sizes.
 ```vue
 <template>
   <sue-space vertical :size="16">
-    <sue-card title="Default size card" style="width: 300px">
+    <sue-card title="Medium (default) size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
@@ -20,6 +20,14 @@ A basic card containing a title, content and an extra corner content. Supports t
       <p>Card content</p>
     </sue-card>
     <sue-card size="small" title="Small size card" style="width: 300px">
+      <template #extra>
+        <a href="#">More</a>
+      </template>
+      <p>Card content</p>
+      <p>Card content</p>
+      <p>Card content</p>
+    </sue-card>
+    <sue-card size="large" title="Large size card" style="width: 300px">
       <template #extra>
         <a href="#">More</a>
       </template>
@@ -492,6 +500,14 @@ Common props ref：[Common props](/docs/vue/common-props)
 
 ### Card
 
+When `size` is omitted, Card uses `medium` spacing.
+
+| Size | Body padding | Header padding | Header min height |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium` (default) | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 #### Props {#card-props}
 
 | Property | Description | Type | Default | Version |
@@ -502,7 +518,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | loading | Shows a loading indicator while the contents of the card are being fetched | boolean | false | - |
 | hoverable | Lift up when hovering card | boolean | false | - |
 | id | - | string | - | - |
-| size | Size of card | CardSize | `medium` | - |
+| size | Size of card | `small` \| `medium` \| `large` | `medium` | - |
 | type | Card style type, can be set to `inner` or not set | CardType | - | - |
 | cover | Card cover | VueNode | - | - |
 | actions | The action list, shows at the bottom of the Card | VueNode[] | - | - |

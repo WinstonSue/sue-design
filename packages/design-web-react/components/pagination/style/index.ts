@@ -400,7 +400,7 @@ const genPaginationInputVariantStyle: GenerateStyle<PaginationToken, CSSObject> 
 };
 
 const genPaginationJumpStyle: GenerateStyle<PaginationToken, CSSObject> = (token) => {
-  const { componentCls, iconCls, sizeLG, antCls } = token;
+  const { componentCls, antCls } = token;
 
   const [, varRef] = genCssVar(antCls, 'pagination');
 
@@ -428,18 +428,19 @@ const genPaginationJumpStyle: GenerateStyle<PaginationToken, CSSObject> = (token
 
         [`${componentCls}-item-ellipsis`]: {
           position: 'absolute',
-          inset: 0,
-          display: 'inline-flex',
-          justifyContent: 'center',
-          alignItems: 'center',
+          top: 0,
+          insetInlineEnd: 0,
+          bottom: 0,
+          insetInlineStart: 0,
+          display: 'block',
           margin: 'auto',
           color: token.colorTextDisabled,
           textAlign: 'center',
           opacity: 1,
           transition: `all ${token.motionDurationMid}`,
-          [`${iconCls}-ellipsis > svg`]: {
-            width: sizeLG,
-            height: sizeLG,
+          svg: {
+            transform: 'scale(2)',
+            transformOrigin: 'center',
           },
         },
       },

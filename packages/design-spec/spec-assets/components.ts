@@ -214,7 +214,7 @@ export const components = {
             "inner",
             "borderless"
         ],
-        sizes: sizePresets.smallMedium,
+        sizes: sizePresets.standard,
         states: [
             "default",
             "hover"

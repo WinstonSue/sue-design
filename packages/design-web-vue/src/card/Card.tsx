@@ -303,6 +303,8 @@ const Card = defineComponent<
           [`${prefixCls.value}-contain-grid`]: isContainGrid,
           [`${prefixCls.value}-contain-tabs`]: tabList?.length,
           [`${prefixCls.value}-small`]: mergedSize.value === 'small',
+          [`${prefixCls.value}-medium`]: mergedSize.value === 'medium',
+          [`${prefixCls.value}-large`]: mergedSize.value === 'large',
           [`${prefixCls.value}-type-${type}`]: !!type,
           [`${prefixCls.value}-rtl`]: direction.value === 'rtl',
         },

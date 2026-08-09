@@ -105,7 +105,7 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     borderRadiusSM: mergedToken.borderRadiusSM,
     borderRadiusLG: mergedToken.borderRadiusLG,
 
-    fontWeightStrong: 600,
+    fontWeightStrong: 500,
 
     opacityLoading: 0.65,
 

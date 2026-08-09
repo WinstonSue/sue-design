@@ -1,4 +1,5 @@
 import type { CSSObject } from '@sue/cssinjs'
+import type { CSSProperties } from 'vue'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
@@ -32,10 +33,15 @@ export interface ComponentToken {
    */
   headerHeightSM: number | string
   /**
+   * @desc 大号卡片头部高度
+   * @descEN Height of large card header
+   */
+  headerHeightLG: number | string
+  /**
    * @desc 小号卡片内边距
    * @descEN Padding of small card body
    */
-  bodyPaddingSM: number
+  bodyPaddingSM: CSSProperties['padding']
   /**
    * @desc 小号卡片头部内边距
    * @descEN Padding of small card head
@@ -45,12 +51,22 @@ export interface ComponentToken {
    * @desc 卡片内边距
    * @descEN Padding of card body
    */
-  bodyPadding: number
+  bodyPadding: CSSProperties['padding']
   /**
    * @desc 卡片头部内边距
    * @descEN Padding of card head
    */
   headerPadding: number
+  /**
+   * @desc 大号卡片内边距
+   * @descEN Padding of large card body
+   */
+  bodyPaddingLG: CSSProperties['padding']
+  /**
+   * @desc 大号卡片头部内边距
+   * @descEN Padding of large card head
+   */
+  headerPaddingLG: number
   /**
    * @desc 操作区背景色
    * @descEN Background color of card actions
@@ -287,7 +303,7 @@ const genCardTypeInnerStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
     },
 
     [`${componentCls}-body`]: {
-      padding: `${unit(token.padding)} ${unit(bodyPadding)}`,
+      padding: bodyPadding,
     },
   }
 }
@@ -431,7 +447,16 @@ const genCardStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
 
 // ============================== Size ==============================
 const genCardSizeStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
-  const { componentCls, bodyPaddingSM, headerPaddingSM, headerHeightSM, headerFontSizeSM } = token
+  const {
+    componentCls,
+    bodyPaddingSM,
+    headerPaddingSM,
+    bodyPaddingLG,
+    headerPaddingLG,
+    headerHeightSM,
+    headerHeightLG,
+    headerFontSizeSM,
+  } = token
 
   return {
     [`${componentCls}-small`]: {
@@ -460,6 +485,15 @@ const genCardSizeStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
         },
       },
     },
+    [`${componentCls}-large`]: {
+      [`> ${componentCls}-head`]: {
+        minHeight: headerHeightLG,
+        padding: `0 ${unit(headerPaddingLG)}`,
+      },
+      [`> ${componentCls}-body`]: {
+        padding: bodyPaddingLG,
+      },
+    },
   }
 }
 
@@ -467,16 +501,19 @@ export const prepareComponentToken: GetDefaultToken<'Card'> = token => ({
   headerBg: 'transparent',
   headerFontSize: token.fontSizeLG,
   headerFontSizeSM: token.fontSize,
-  headerHeight: token.fontSizeLG * token.lineHeightLG + token.padding * 2,
+  headerHeight: token.fontSizeLG * token.lineHeightLG + token.paddingSM * 2,
   headerHeightSM: token.fontSize * token.lineHeight + token.paddingXS * 2,
+  headerHeightLG: token.fontSizeLG * token.lineHeightLG + token.padding * 2,
   actionsBg: token.colorBgContainer,
   actionsLiMargin: `${token.paddingSM}px 0`,
   tabsMarginBottom: -token.padding - token.lineWidth,
   extraColor: token.colorText,
-  bodyPaddingSM: 12, // Fixed padding.
-  headerPaddingSM: 12,
-  bodyPadding: token.bodyPadding ?? token.paddingLG,
-  headerPadding: token.headerPadding ?? token.paddingLG,
+  bodyPaddingSM: token.bodyPaddingSM ?? `${unit(token.paddingXS)} ${unit(token.paddingSM)}`,
+  headerPaddingSM: token.headerPaddingSM ?? token.paddingSM,
+  bodyPadding: token.bodyPadding ?? `${unit(token.paddingSM)} ${unit(token.padding)}`,
+  headerPadding: token.headerPadding ?? token.padding,
+  bodyPaddingLG: token.bodyPaddingLG ?? `${unit(token.padding)} ${unit(token.paddingLG)}`,
+  headerPaddingLG: token.headerPaddingLG ?? token.paddingLG,
 })
 
 // ============================== Export ==============================

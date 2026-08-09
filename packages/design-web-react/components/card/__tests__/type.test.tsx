@@ -7,7 +7,7 @@ describe('Card.typescript', () => {
     function Demo() {
       const cardRef = React.useRef<HTMLDivElement>(null);
 
-      return <Card ref={cardRef} />;
+      return <Card ref={cardRef} size="large" />;
     }
 
     expect(Demo).toBeTruthy();

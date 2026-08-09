@@ -215,6 +215,7 @@ export const genBaseStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => 
         [`> ${componentCls}-item`]: {
           [`> ${componentCls}-header`]: {
             padding: headerPaddingSM,
+            paddingInlineStart: paddingXS,
 
             [`> ${componentCls}-expand-icon`]: {
               // Arrow offset
@@ -233,6 +234,7 @@ export const genBaseStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => 
           lineHeight: lineHeightLG,
           [`> ${componentCls}-header`]: {
             padding: headerPaddingLG,
+            paddingInlineStart: padding,
 
             [`> ${componentCls}-expand-icon`]: {
               height: fontHeightLG,
@@ -351,8 +353,8 @@ const genGhostStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => {
 export const prepareComponentToken: GetDefaultToken<'Collapse'> = (token) => {
   const componentToken: ComponentToken = {
     headerPadding: `${unit(token.paddingSM)} ${unit(token.padding)}`,
-    headerPaddingSM: `${unit(token.paddingXS)} ${unit(token.paddingSM)} ${unit(token.paddingXS)} ${unit(token.paddingXS)}`,
-    headerPaddingLG: `${unit(token.padding)} ${unit(token.paddingLG)} ${unit(token.padding)} ${unit(token.padding)}`,
+    headerPaddingSM: `${unit(token.paddingXS)} ${unit(token.paddingSM)}`,
+    headerPaddingLG: `${unit(token.padding)} ${unit(token.paddingLG)}`,
     headerBg: token.colorFillAlter,
     contentPadding: `${unit(token.padding)} ${unit(16)}`, // Fixed Value
     contentPaddingSM: token.paddingSM,

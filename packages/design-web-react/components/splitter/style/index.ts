@@ -357,10 +357,12 @@ const genSplitterStyle: GenerateStyle<SplitterToken, CSSObject> = (token) => {
       // ========================= Panels =========================
       [splitPanelCls]: {
         overflow: 'auto',
+        padding: '0 1px',
         scrollbarWidth: 'thin',
         boxSizing: 'border-box',
 
         '&-hidden': {
+          padding: 0,
           overflow: 'hidden',
         },
 

@@ -304,6 +304,59 @@ const genTableStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
         padding: `${unit(tablePaddingVertical)} ${unit(tablePaddingHorizontal)}`,
       },
 
+      // ============================= Full =============================
+      [`&-full`]: {
+        display: 'flex',
+        flexDirection: 'column',
+        height: '100%',
+        minHeight: 0,
+
+        [`${token.antCls}-spin`]: {
+          flex: 'auto',
+          minHeight: 0,
+        },
+
+        [`${token.antCls}-spin-container`]: {
+          display: 'flex',
+          flex: 'auto',
+          flexDirection: 'column',
+          minHeight: 0,
+        },
+
+        [componentCls]: {
+          display: 'flex',
+          flex: 'auto',
+          flexDirection: 'column',
+          minHeight: 0,
+        },
+
+        [`${componentCls}-container`]: {
+          display: 'flex',
+          flex: 'auto',
+          flexDirection: 'column',
+          minHeight: 0,
+        },
+
+        [`${componentCls}-content`]: {
+          flex: 'auto',
+          minHeight: 0,
+        },
+
+        [`${componentCls}-header`]: {
+          flex: 'none',
+        },
+
+        [`${componentCls}-body`]: {
+          flex: 'auto',
+          height: '100%',
+          minHeight: 0,
+        },
+
+        [`${componentCls}-pagination`]: {
+          flex: 'none',
+        },
+      },
+
       // ============================ Header ============================
       [`${componentCls}-thead`]: {
         '> tr > th, > tr > td': {

@@ -56,6 +56,20 @@ const genSpinStyle: GenerateStyle<SpinToken, CSSObject> = (token) => {
         direction: 'rtl',
       },
 
+      '&-full': {
+        width: '100%',
+        height: '100%',
+
+        [`&${sectionCls}`]: {
+          justifyContent: 'center',
+        },
+
+        [`${componentCls}-container`]: {
+          width: '100%',
+          height: '100%',
+        },
+      },
+
       // ========================== Section ===========================
       [`&${sectionCls}, ${sectionCls}`]: {
         display: 'flex',

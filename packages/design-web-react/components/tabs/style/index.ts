@@ -483,6 +483,8 @@ const genPositionStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
 
         [`${componentCls}-ink-bar`]: {
           bottom: 0,
+          height: 3,
+          borderRadius: token.borderRadius,
         },
       },
     },
@@ -865,18 +867,18 @@ const genRtlStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
             },
             marginLeft: {
               _skip_check_: true,
-              value: token.marginSM,
+              value: unit(token.marginSM),
             },
           },
 
           [`${componentCls}-tab-remove`]: {
             marginRight: {
               _skip_check_: true,
-              value: token.marginXS,
+              value: unit(token.marginXS),
             },
             marginLeft: {
               _skip_check_: true,
-              value: calc(token.marginXXS).mul(-1).equal(),
+              value: unit(calc(token.marginXXS).mul(-1).equal()),
             },
 
             [iconCls]: {
@@ -1123,7 +1125,7 @@ export const prepareComponentToken: GetDefaultToken<'Tabs'> = (token) => {
     titleFontSizeLG: token.fontSizeLG,
     titleFontSizeSM: token.fontSize,
     inkBarColor: token.colorPrimary,
-    horizontalMargin: `0 0 ${token.margin}px 0`,
+    horizontalMargin: '0',
     horizontalItemGutter: 32, // Fixed Value
     // Initialize with empty string, because horizontalItemMargin will be calculated with horizontalItemGutter by default.
     horizontalItemMargin: ``,
