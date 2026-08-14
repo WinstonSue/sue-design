@@ -267,16 +267,27 @@ describe('select', () => {
     expect(select.attributes('data-id')).toBe('12345')
   })
 
-  it('should support Option children', () => {
+  it('should support Option children', async () => {
     const wrapper = mount(Select, {
+      props: {
+        open: true,
+      },
       slots: {
         default: () => [
           h(SelectOption, { value: 'test1' }, () => 'Test 1'),
           h(SelectOption, { value: 'test2' }, () => 'Test 2'),
         ],
       },
+      attachTo: document.body,
     })
-    expect(wrapper.find('.sue-select').exists()).toBe(true)
+
+    await nextTick()
+    const options = document.querySelectorAll('.sue-select-item-option')
+    expect(options.length).toBe(2)
+    expect(options[0].textContent).toContain('Test 1')
+    expect(options[1].textContent).toContain('Test 2')
+
+    wrapper.unmount()
   })
 
   it('should support OptGroup', async () => {

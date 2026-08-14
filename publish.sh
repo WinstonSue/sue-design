@@ -321,8 +321,8 @@ NODE
 assert_supported_version_format() {
   local version="$1"
 
-  if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-beta)?$ ]]; then
-    die "Unsupported version format: $version. Expected x.y.z or x.y.z-beta. Please update package versions before publishing."
+  if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-beta(\.[0-9]+)?)?$ ]]; then
+    die "Unsupported version format: $version. Expected x.y.z, x.y.z-beta, or x.y.z-beta.N. Please update package versions before publishing."
   fi
 }
 
@@ -332,31 +332,32 @@ calculate_next_version() {
 
   node - "$version" "$release_type" <<'NODE'
 const [version, releaseType] = process.argv.slice(2);
-const match = /^(\d+)\.(\d+)\.(\d+)(-beta)?$/.exec(version);
+const match = /^(\d+)\.(\d+)\.(\d+)(?:-beta(?:\.(\d+))?)?$/.exec(version);
 
 if (!match) {
-  console.error(`Unsupported version format: ${version}. Expected x.y.z or x.y.z-beta. Please update package versions before publishing.`);
+  console.error(`Unsupported version format: ${version}. Expected x.y.z, x.y.z-beta, or x.y.z-beta.N. Please update package versions before publishing.`);
   process.exit(1);
 }
 
-let [, major, minor, patch, beta] = match;
+let [, major, minor, patch, betaNumber] = match;
 major = Number(major);
 minor = Number(minor);
 patch = Number(patch);
-const isBeta = beta !== undefined;
+const isBeta = version.includes('-beta');
+const betaIndex = betaNumber === undefined ? (isBeta ? 0 : null) : Number(betaNumber);
 
 let next;
 
 switch (releaseType) {
   case 'beta':
+    // 0.0.3 -> 0.0.3-beta.1; 0.0.3-beta / 0.0.3-beta.1 -> 0.0.3-beta.2
     next = isBeta
-      ? `${major}.${minor}.${patch}-beta`
-      : `${major}.${minor}.${patch + 1}-beta`;
+      ? `${major}.${minor}.${patch}-beta.${betaIndex + 1}`
+      : `${major}.${minor}.${patch}-beta.1`;
     break;
   case 'patch':
-    next = isBeta
-      ? `${major}.${minor}.${patch}`
-      : `${major}.${minor}.${patch + 1}`;
+    // 0.0.3 / 0.0.3-beta.N -> 0.0.4
+    next = `${major}.${minor}.${patch + 1}`;
     break;
   case 'minor':
     next = `${major}.${minor + 1}.0`;
@@ -377,7 +378,7 @@ select_release_type() {
   local choice
 
   echo "请选择发布类型："
-  echo "  1) beta   -> 自动提升 beta 版本，npm publish --tag beta"
+  echo "  1) beta   -> 自动提升 beta 序号（x.y.z-beta.N），npm publish --tag beta"
   echo "  2) patch  -> 自动提升 patch 正式版本，npm publish --tag latest"
   echo "  3) minor  -> 自动提升 minor 正式版本，npm publish --tag latest"
   echo "  4) major  -> 自动提升 major 正式版本，npm publish --tag latest"

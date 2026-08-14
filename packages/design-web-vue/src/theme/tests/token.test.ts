@@ -6,6 +6,13 @@ describe('theme tokens', () => {
     expect(theme.getDesignToken().fontWeightStrong).toBe(500)
   })
 
+  it('derives control heights with a 4px interval', () => {
+    const token = theme.getDesignToken()
+    expect(token.controlHeightSM).toBe(28)
+    expect(token.controlHeight).toBe(32)
+    expect(token.controlHeightLG).toBe(36)
+  })
+
   it('derives shadow aliases from the dark theme shadow token', () => {
     const token = theme.getDesignToken({
       algorithm: theme.darkAlgorithm,

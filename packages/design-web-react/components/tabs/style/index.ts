@@ -1067,6 +1067,7 @@ const genTabsStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
       [`${componentCls}-body`]: {
         position: 'relative',
         width: '100%',
+        height: '100%',
       },
 
       [`${componentCls}-body-holder`]: {
@@ -1076,6 +1077,7 @@ const genTabsStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
       },
 
       [`${componentCls}-content`]: {
+        height: '100%',
         ...genFocusStyle(token),
         '&-hidden': {
           display: 'none',

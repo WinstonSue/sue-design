@@ -223,6 +223,7 @@ export interface SelectEmitsProps {
 type OptionParams = Parameters<NonNullable<VcSelectProps['optionRender']>>
 
 export interface SelectSlots {
+  default?: () => any
   suffixIcon?: () => any
   prefix?: () => any
   tagRender?: SelectProps['tagRender']
@@ -571,6 +572,9 @@ const Select = defineComponent<
           tagRender={isMultiple.value ? tagRender : undefined}
           popupRender={mergedPopupRender}
           onPopupVisibleChange={mergedOnOpenChange}
+          v-slots={{
+            default: slots.default,
+          }}
         />
       )
     }

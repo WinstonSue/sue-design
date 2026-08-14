@@ -45,14 +45,14 @@ const tabs = computed<Tab[]>(() => ctx?.value.tabs || [])
 const prefixCls = computed(() => ctx?.value.prefixCls || '')
 
 const tabPaneAnimated = computed(() => animated.value?.tabPane === true)
-const tabPanePrefixCls = computed(() => `${prefixCls.value}-tabpane`)
+const contentPrefixCls = computed(() => `${prefixCls.value}-content`)
 const transitionProps = computed(() => {
   if (!tabPaneAnimated.value)
     return {}
 
   if (animated.value?.tabPaneMotion)
     return animated.value.tabPaneMotion
-  return getTransitionProps(tabPanePrefixCls.value)
+  return getTransitionProps(contentPrefixCls.value)
 })
 
 function shouldDestroyOnHidden(item: Tab) {
@@ -90,13 +90,13 @@ function shouldRender(item: Tab) {
 
 return (_ctx: any,_cache: any) => {
   return (_openBlock(), _createElementBlock("div", {
-    class: _normalizeClass([`${prefixCls.value}-content-holder`])
+    class: _normalizeClass([`${prefixCls.value}-body-holder`])
   }, [
     _createElementVNode("div", {
       class: _normalizeClass([
-        `${prefixCls.value}-content`,
-        `${prefixCls.value}-content-${_unref(tabPosition)}`,
-        { [`${prefixCls.value}-content-animated`]: tabPaneAnimated.value },
+        `${prefixCls.value}-body`,
+        `${prefixCls.value}-body-${_unref(tabPosition)}`,
+        { [`${prefixCls.value}-body-animated`]: tabPaneAnimated.value },
         _unref(bodyClassName)]
       ),
       style: _normalizeStyle(_unref(bodyStyle))
@@ -115,12 +115,12 @@ return (_ctx: any,_cache: any) => {
                     ? _withDirectives((_openBlock(), _createBlock(TabPane, {
                         key: 0,
                         id: _unref(id),
-                        "prefix-cls": tabPanePrefixCls.value,
+                        "prefix-cls": contentPrefixCls.value,
                         "tab-key": item.key,
                         animated: tabPaneAnimated.value,
                         active: item.key === _unref(activeKey),
                         style: _normalizeStyle({ ...(_unref(contentStyle) || {}), ...(item.style || {}) }),
-                        "class-name": [_unref(contentClassName), item.className, item.key !== _unref(activeKey) && `${tabPanePrefixCls.value}-hidden`]
+                        "class-name": [_unref(contentClassName), item.className, item.key !== _unref(activeKey) && `${contentPrefixCls.value}-hidden`]
                       }, {
                         default: _withCtx(() => [
                           _createVNode(_unref(RenderComponent), {
@@ -140,12 +140,12 @@ return (_ctx: any,_cache: any) => {
             ? _withDirectives((_openBlock(), _createBlock(TabPane, {
                 key: 1,
                 id: _unref(id),
-                "prefix-cls": tabPanePrefixCls.value,
+                "prefix-cls": contentPrefixCls.value,
                 "tab-key": item.key,
                 animated: tabPaneAnimated.value,
                 active: item.key === _unref(activeKey),
                 style: _normalizeStyle({ ...(_unref(contentStyle) || {}), ...(item.style || {}) }),
-                "class-name": [_unref(contentClassName), item.className, item.key !== _unref(activeKey) && `${tabPanePrefixCls.value}-hidden`]
+                "class-name": [_unref(contentClassName), item.className, item.key !== _unref(activeKey) && `${contentPrefixCls.value}-hidden`]
               }, {
                 default: _withCtx(() => [
                   _createVNode(_unref(RenderComponent), {

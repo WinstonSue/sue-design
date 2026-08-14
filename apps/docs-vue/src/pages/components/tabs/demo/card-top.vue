@@ -24,7 +24,7 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 
 <style scoped>
 .card-top-tabs :deep(.sue-tabs.sue-tabs-card) {
-  .sue-tabs-content {
+  .sue-tabs-body {
     padding: 16px;
     background: var(--sue-color-bg-container);
   }

@@ -27,6 +27,7 @@ describe('tabs.semantic', () => {
             item: 'custom-item',
             indicator: 'custom-indicator',
             header: 'custom-header',
+            body: 'custom-body',
             content: 'custom-content',
           },
           styles: {
@@ -34,6 +35,7 @@ describe('tabs.semantic', () => {
             item: { color: 'blue' },
             indicator: { color: 'yellow' },
             header: { color: 'green' },
+            body: { color: 'orange' },
             content: { color: 'purple' },
           },
         } as any,
@@ -56,7 +58,11 @@ describe('tabs.semantic', () => {
       expect(header?.classList.contains('custom-header')).toBe(true)
       expect((header as HTMLElement)?.style.color).toBe('green')
 
-      const content = document.querySelector('.sue-tabs-tabpane')
+      const body = document.querySelector('.sue-tabs-body')
+      expect(body?.classList.contains('custom-body')).toBe(true)
+      expect((body as HTMLElement)?.style.color).toBe('orange')
+
+      const content = document.querySelector('.sue-tabs-content')
       expect(content?.classList.contains('custom-content')).toBe(true)
       expect((content as HTMLElement)?.style.color).toBe('purple')
 

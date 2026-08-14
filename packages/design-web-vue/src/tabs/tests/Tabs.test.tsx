@@ -61,7 +61,7 @@ describe('tabs', () => {
         props: { items: defaultItems, defaultActiveKey: '1' },
         attachTo: document.body,
       })
-      const content = document.querySelector('.sue-tabs-tabpane-active')
+      const content = document.querySelector('.sue-tabs-content-active')
       expect(content?.textContent).toContain('Content 1')
       wrapper.unmount()
     })
@@ -448,8 +448,8 @@ describe('tabs', () => {
         props: { items: defaultItems, destroyOnHidden: true, defaultActiveKey: '1' },
         attachTo: document.body,
       })
-      // only the active tabpane should be in the DOM
-      const panes = document.querySelectorAll('.sue-tabs-tabpane')
+      // only the active content panel should be in the DOM
+      const panes = document.querySelectorAll('.sue-tabs-content')
       const visiblePanes = Array.from(panes).filter(p => p.textContent?.trim())
       expect(visiblePanes.length).toBe(1)
       wrapper.unmount()

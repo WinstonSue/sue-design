@@ -25,10 +25,10 @@ exports[`tabs > matches snapshot 1`] = `
     </div>
     <!--v-if-->
   </div>
-  <div class="sue-tabs-content-holder" rtl="false" mobile="false">
-    <div class="sue-tabs-content sue-tabs-content-top">
+  <div class="sue-tabs-body-holder" rtl="false" mobile="false">
+    <div class="sue-tabs-body sue-tabs-body-top">
       <!--v-if-->
-      <div role="tabpanel" tabindex="0" aria-hidden="false" class="sue-tabs-tabpane sue-tabs-tabpane-active">Content 1</div>
+      <div role="tabpanel" tabindex="0" aria-hidden="false" class="sue-tabs-content sue-tabs-content-active">Content 1</div>
       <!--v-if-->
       <!--v-if-->
       <!--v-if-->
