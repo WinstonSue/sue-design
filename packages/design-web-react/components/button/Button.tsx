@@ -490,7 +490,7 @@ const InternalCompoundedButton = React.forwardRef<
 });
 
 type CompoundedComponent = typeof InternalCompoundedButton & {
-  /** Ylib: auto-loading button when onClick returns a Promise (attached in button/index) */
+  /** Sue: auto-loading button when onClick returns a Promise (attached in button/index) */
   Loading?: typeof ButtonLoadingType;
   /** @internal */
   __ANT_BUTTON: boolean;

@@ -48,6 +48,7 @@ export const VUE_COMPONENT_VALUE_EXPORTS = [
   'Divider',
   'Drawer',
   'useDrawer',
+  'ContextMenu',
   'Dropdown',
   'Empty',
   'Flex',

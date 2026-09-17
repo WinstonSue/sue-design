@@ -100,6 +100,12 @@ export const menuEntries: MenuEntry[] = [
     "order": 4
   },
   {
+    "key": "/components/context-menu",
+    "label": "ContextMenu",
+    "group": "导航",
+    "order": 4
+  },
+  {
     "key": "/components/dropdown",
     "label": "Dropdown",
     "group": "导航",

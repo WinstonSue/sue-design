@@ -13,7 +13,7 @@ const result = spawnSync(process.execPath, [installer, ...process.argv.slice(2)]
   env: {
     ...process.env,
     SKILL_DIR: skillDir,
-    SKILL_NAME: "ylib-design-ui",
+    SKILL_NAME: "sue-design-ui",
   },
 });
 

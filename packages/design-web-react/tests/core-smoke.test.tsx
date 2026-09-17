@@ -32,7 +32,7 @@ describe('core component smoke (Vue parity exports)', () => {
     expect(container.querySelector('.sue-select')).toBeTruthy()
   })
 
-  it('exposes Ylib Button helpers and EditableText', () => {
+  it('exposes Sue Button helpers and EditableText', () => {
     expect(ButtonGroup.Confirm).toBeTruthy()
     expect(ButtonLoading).toBeTruthy()
     const { container } = render(

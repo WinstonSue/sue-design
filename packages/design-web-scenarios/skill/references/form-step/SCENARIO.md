@@ -31,7 +31,7 @@
 - `submitting`：最终提交状态。
 - `resultData`：成功后的业务摘要。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Form`、`FormItem`、`Select`、`Input`、`InputNumber`。
 - 步骤进度区复用 `references/step/SCENARIO.md`：用 `Flex`、`Space`、`Tag`、`Badge`、`Progress`、`Tooltip`、`Button`、本地语义 HTML/CSS 组合表达当前阶段、可跳转状态和错误提示。
@@ -41,7 +41,7 @@
 
 ## 复用建议
 
-- 多个流程共享“步骤推进、当前步校验、完成重置”时，可复用 `code/use-step-flow.ts` 的思路。
+- 多个流程共享“步骤推进、当前步校验、完成重置”时，可复用 `code/use-step-flow.vue.ts` / `code/use-step-flow.react.ts` 的思路。
 - 步骤内容保持业务定制，不要把每一步做成复杂通用插槽框架。
 - 不允许用户任意点击未来步骤，除非业务允许跳过校验。
 
@@ -55,4 +55,5 @@
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
 - `PATTERNS.md`：步骤生命周期、确认页和完成页协议。
-- `code/use-step-flow.ts`：步骤推进 composable 骨架。
+- `code/use-step-flow.vue.ts`：Vue 步骤推进 composable 骨架。
+- `code/use-step-flow.react.ts`：React 步骤推进 hook 骨架。

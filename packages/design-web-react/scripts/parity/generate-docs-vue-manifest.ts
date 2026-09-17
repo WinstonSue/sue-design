@@ -47,6 +47,7 @@ export const VUE_COMPONENT_MENU = [
       '/components/anchor',
       '/components/breadcrumb',
       '/components/dropdown',
+      '/components/context-menu',
       '/components/menu',
       '/components/pagination',
       '/components/tabs',

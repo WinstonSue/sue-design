@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 
-import { readFile, stat } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const allowedFrontmatterKeys = new Set(["name", "description"]);
+const vueForbiddenInReact = [/@sue\/design-web-vue/, /<sue-/];
 
 const requiredSkills = [
   {
@@ -24,6 +25,7 @@ const requiredSkills = [
 
 const requiredFiles = [
   "skill-references/skill-assets/web-mapping-rules.ts",
+  "skill-references/skill-assets/web-mapping-rules.react.ts",
   "skill-references/skill-assets/index.ts",
   "skill-references/skill-assets/types.ts",
   "skill-references/global-token.md",
@@ -31,6 +33,18 @@ const requiredFiles = [
   "skill-references/components/button/docs.md",
   "skill-references/components/button/demo/basic.md",
   "skill-references/docs/vue/getting-started.md",
+  "skill-references/react/INDEX.md",
+  "skill-references/react/global-token.md",
+  "skill-references/react/docs/react/getting-started.md",
+  "skill-references/react/docs/react/common-props.md",
+  "skill-references/react/docs/react/customize-theme.md",
+  "skill-references/react/docs/react/i18n.md",
+  "skill-references/react/components/form/docs.md",
+  "skill-references/react/components/form/demo/basic.md",
+  "skill-references/react/components/flex/docs.md",
+  "skill-references/react/components/table/docs.md",
+  "skill-references/react/components/empty/docs.md",
+  "skill-references/react/components/segmented/docs.md",
 ];
 
 const forbiddenPaths = [
@@ -61,8 +75,8 @@ function parseFrontmatter(content, label) {
 
 function unquoteYamlScalar(value) {
   if (
-    (value.startsWith('"') && value.endsWith('"')) ||
-    (value.startsWith("'") && value.endsWith("'"))
+    (value.startsWith('"') && value.endsWith('"'))
+    || (value.startsWith("'") && value.endsWith("'"))
   ) {
     try {
       return JSON.parse(value);
@@ -138,6 +152,58 @@ async function validateSkill(skill) {
   }
 }
 
+async function collectFiles(rootDir) {
+  const files = [];
+
+  async function walk(dir) {
+    for (const entry of await readdir(dir, { withFileTypes: true })) {
+      const fullPath = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        await walk(fullPath);
+      } else if (entry.isFile()) {
+        files.push(fullPath);
+      }
+    }
+  }
+
+  await walk(rootDir);
+  return files;
+}
+
+async function validateReactReferences() {
+  const reactRoot = path.join(packageRoot, "skill-references/react");
+  const files = await collectFiles(reactRoot);
+
+  for (const file of files) {
+    if (!file.endsWith(".md") && !file.endsWith(".tsx") && !file.endsWith(".ts")) {
+      continue;
+    }
+
+    const content = await readFile(file, "utf8");
+    const relative = path.relative(packageRoot, file).split(path.sep).join("/");
+    for (const pattern of vueForbiddenInReact) {
+      if (pattern.test(content)) {
+        throw new Error(`${relative} contains forbidden Vue artifact: ${pattern}`);
+      }
+    }
+  }
+
+  const sampled = [
+    "skill-references/react/components/form/demo/basic.md",
+    "skill-references/react/components/flex/docs.md",
+    "skill-references/react/components/table/demo/basic.md",
+    "skill-references/react/components/empty/demo/basic.md",
+    "skill-references/react/components/segmented/demo/basic.md",
+  ];
+
+  for (const relativePath of sampled) {
+    const content = await readFile(path.join(packageRoot, relativePath), "utf8");
+    if (relativePath.endsWith(".md") && relativePath.includes("/demo/") && !content.includes("@sue/design-web-react") && !content.includes("from 'react'")) {
+      throw new Error(`${relativePath} should be a React demo.`);
+    }
+  }
+}
+
 async function main() {
   for (const skill of requiredSkills) {
     await validateSkill(skill);
@@ -150,6 +216,8 @@ async function main() {
   for (const relativePath of forbiddenPaths) {
     await assertMissing(relativePath);
   }
+
+  await validateReactReferences();
 
   console.log(`web skill structure validation passed: ${requiredSkills.length} skills.`);
 }

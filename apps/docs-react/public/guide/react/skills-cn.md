@@ -18,7 +18,9 @@ Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供
 通过 Skills CLI 安装（包路径以仓库实际发布为准）：
 
 ```bash
-npx skills add @sue/design-web-react/skills
+npx @sue/design-web-skill
+npx --package @sue/design-web-skill design-web-components
+npx @sue/design-web-scenarios
 ```
 
 若团队使用 Cursor 项目级 skill，也可将相关 `SKILL.md` 放到仓库的 `.cursor/skills` 或约定目录中，由 Agent 自动发现。
@@ -50,7 +52,7 @@ use @sue/design-web-react skill, 为什么我的 Form 校验不生效？
 
 ## 与 Vue Skills 的关系
 
-Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。React 与 Vue **共享设计语言与组件清单**，但 API（Props / hooks / JSX）不同——请使用本页对应的 React Skill，避免混用 Vue SFC 示例。
+Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。请安装同一套 `@sue/design-web-skill`，由 skill 按宿主框架分流。React 与 Vue **共享设计语言与组件清单**，但 API（Props / hooks / JSX）不同，避免混用 Vue SFC 示例。
 
 ## 支持的平台
 

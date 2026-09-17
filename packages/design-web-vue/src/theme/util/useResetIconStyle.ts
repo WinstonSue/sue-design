@@ -15,7 +15,7 @@ function useResetIconStyle(iconPrefixCls: Ref<string>, csp?: Ref<CSPConfig | und
       theme: theme.value!,
       token: token.value,
       hashId: '',
-      path: ['ylib-design-icons', iconPrefixCls.value],
+      path: ['sue-design-icons', iconPrefixCls.value],
       nonce: () => csp?.value?.nonce ?? '',
       layer: {
         name: 'antd',

@@ -1,11 +1,11 @@
 {
   "name": "@sue/design-ui-skill",
   "version": "0.0.1",
-  "description": "Ylib Design 设计稿生成 skill：基于 design-spec 生成 Figma 设计稿",
+  "description": "Sue Design 设计稿生成 skill：基于 design-spec 生成 Figma 设计稿",
   "type": "module",
   "bin": {
     "design-ui-skill": "./bin/install.mjs",
-    "ylib-design-ui-skill": "./bin/install.mjs"
+    "sue-design-ui-skill": "./bin/install.mjs"
   },
   "exports": {
     ".": {

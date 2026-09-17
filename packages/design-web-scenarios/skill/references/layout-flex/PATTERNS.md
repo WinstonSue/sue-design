@@ -22,9 +22,9 @@
 </Flex>
 ```
 
-## 常见表格示例
+## Vue TSX recipe
 
-表格只是该布局的常见内容之一。列表、详情、画布、编辑区也可以使用同一套 `full -> fixed + fill` 结构；表格通常放在填充区内，并和 loading、empty、pagination 一起维护局部状态：
+Vue 列表把响应式字段留在 `.value` 上。若表格导出 `full`，可让 table body 自己滚动：
 
 ```tsx
 <Flex vertical container="full">
@@ -41,7 +41,9 @@
 </Flex>
 ```
 
-普通 `Table full` 会自行让 body 成为垂直滚动区；如果表格组件自身已经管理分页和滚动，可只把表格整体放进 `container="fill"`，不要重复制造外层和内层两个互相竞争的滚动区。
+## React recipe
+
+React 不要使用 Vue `.value`。`Table full` 若未从 `@sue/design-web-react` 导出，就把表格放进 `container="fill"`，用 `scroll.y` 或填充区滚动，不要虚构 `full`。完整片段见 `code/toolbar-fill.react.tsx`。
 
 ## 使用前检查
 

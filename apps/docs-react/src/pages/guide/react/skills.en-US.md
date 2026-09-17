@@ -25,7 +25,9 @@ Agent Skills are reusable, file-system based resources that provide domain workf
 Install via the Skills CLI (adjust the package path to match your registry):
 
 ```bash
-npx skills add @sue/design-web-react/skills
+npx @sue/design-web-skill
+npx --package @sue/design-web-skill design-web-components
+npx @sue/design-web-scenarios
 ```
 
 For Cursor project skills, you can also place a `SKILL.md` under `.cursor/skills` (or your team's skill directory) so the agent can discover it.
@@ -57,7 +59,7 @@ use @sue/design-web-react skill, why isn't my Form validation working?
 
 ## Relation to Vue Skills
 
-The Vue docs site ships Skills for `@sue/design-web-vue`. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Use the React Skill from this page; do not mix Vue SFC examples into React work.
+The Vue docs site ships Skills for `@sue/design-web-vue`. Install the same `@sue/design-web-skill` package; the skill routes by host framework. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Do not mix Vue SFC examples into React work.
 
 ## Supported platforms
 

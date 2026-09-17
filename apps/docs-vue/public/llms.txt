@@ -1,6 +1,6 @@
-# Ylib Design - Vue 3 UI library
+# Sue Design - Vue 3 UI library
 
-- Ylib Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.
+- Sue Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.
 
 ## Navigation
 
@@ -187,8 +187,8 @@
 
 ## Semantic (EN)
 
-- [Ylib Design Component Semantic Descriptions](https://www.ylib.design/llms-semantic.md)
+- [Sue Design Component Semantic Descriptions](https://www.ylib.design/llms-semantic.md)
 
 ## Semantic (CN)
 
-- [Ylib Design 组件语义化描述](https://www.ylib.design/llms-semantic-cn.md)
+- [Sue Design 组件语义化描述](https://www.ylib.design/llms-semantic-cn.md)

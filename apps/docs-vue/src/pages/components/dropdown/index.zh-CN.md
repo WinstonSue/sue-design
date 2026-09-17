@@ -16,6 +16,7 @@ demo:
 
 - 用于收罗一组命令操作。
 - Select 用于选择，而 Dropdown 是命令集合。
+- 需要独立的右键菜单时，可使用 [ContextMenu](/components/context-menu)。
 
 ## 代码演示 {#examples}
 

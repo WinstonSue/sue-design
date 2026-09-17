@@ -16,7 +16,7 @@ const requiredScenarioHeadings = [
   "## 场景结构",
   "## 核心交互",
   "## 状态与数据流",
-  "## Ylib 组件组合",
+  "## Sue 组件组合",
   "## 复用建议",
   "## 反模式",
   "## 本场景相关 `PATTERNS.md` / `code/` 链接",
@@ -238,6 +238,39 @@ async function main() {
     const target = path.join(skillRoot, ...reference.split("/"));
     if (!(await pathExists(target))) {
       throw new Error(`src/index.ts references missing skill file: ${reference}`);
+    }
+  }
+
+  for (const scenario of scenarioDirs) {
+    const patternsFile = path.join(referencesRoot, scenario, "PATTERNS.md");
+    const patternsContent = await readFile(patternsFile, "utf8");
+    const codeDir = path.join(referencesRoot, scenario, "code");
+    const codeFiles = (await pathExists(codeDir))
+      ? (await readdir(codeDir)).filter((name) => /\.(tsx|ts|jsx|js)$/.test(name))
+      : [];
+    const hasReactCode = codeFiles.some((name) => /\.react\.(tsx|ts)$/.test(name));
+    if (!hasReactCode && !patternsContent.includes("## React recipe")) {
+      throw new Error(`references/${scenario} must provide a React recipe in PATTERNS.md or code/*.react.ts(x)`);
+    }
+
+    for (const fileName of codeFiles) {
+      const relative = `references/${scenario}/code/${fileName}`;
+      const isReactCode = /\.react\.(tsx|ts)$/.test(fileName);
+      const isVueCode = /\.vue\.(tsx|ts)$/.test(fileName);
+      if (!isReactCode && !isVueCode) {
+        throw new Error(`${relative} must use *.vue.ts(x) or *.react.ts(x).`);
+      }
+      const codeContent = await readFile(path.join(codeDir, fileName), "utf8");
+      if (isReactCode) {
+        if (/@sue\/design-web-vue/.test(codeContent) || /from ["']vue["']/.test(codeContent)) {
+          throw new Error(`${relative} is a React recipe but contains Vue imports.`);
+        }
+      }
+      if (isVueCode) {
+        if (/@sue\/design-web-react/.test(codeContent) || /from ["']react["']/.test(codeContent)) {
+          throw new Error(`${relative} is a Vue recipe but contains React imports.`);
+        }
+      }
     }
   }
 

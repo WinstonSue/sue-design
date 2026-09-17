@@ -11,7 +11,7 @@ export interface ButtonGroupComponent {
 }
 
 /**
- * Ylib ButtonGroup namespace (Vue parity).
+ * Sue ButtonGroup namespace (Vue parity).
  * Not the deprecated `Button.Group` layout helper.
  */
 const ButtonGroup = {

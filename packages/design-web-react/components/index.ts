@@ -107,6 +107,9 @@ export type { DividerProps } from './divider';
 export { default as Drawer, useDrawer } from './drawer';
 export type { DrawerProps } from './drawer';
 
+export { default as ContextMenu } from './context-menu';
+export type { ContextMenuProps } from './context-menu';
+
 export { default as Dropdown } from './dropdown';
 export type {
   DropdownProps as DropDownProps,

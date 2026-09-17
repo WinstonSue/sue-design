@@ -34,9 +34,10 @@ const ComponentCustomizeRender: Record<string, RenderFn> = {
     h(Cascader, { options: [] }),
     (antd as any).CascaderPanel ? h((antd as any).CascaderPanel, { options: [] }) : null,
   ]),
+  ContextMenu: ContextMenu => h(ContextMenu, { menu: { items: [] } }, { default: () => h('div') }),
   Dropdown: Dropdown => h(Dropdown, { menu: { items: [] } }, { default: () => h('div') }),
   Menu: Menu => h(Menu, { items: [] }),
-  QRCode: QRCode => h(QRCode, { value: 'https://ylib.design' }),
+  QRCode: QRCode => h(QRCode, { value: 'https://sue.design' }),
   Tree: Tree => h(Tree, { treeData: [] }),
   Tag: Tag => h(Fragment, null, [
     h(Tag, { color: 'blue' }, { default: () => 'Tag' }),

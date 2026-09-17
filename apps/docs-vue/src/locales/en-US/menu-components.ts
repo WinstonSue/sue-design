@@ -23,6 +23,7 @@ export default {
     anchor: 'Anchor',
     breadcrumb: 'Breadcrumb',
     dropdown: 'Dropdown',
+    contextMenu: 'ContextMenu',
     menu: 'Menu',
     pagination: 'Pagination',
     tabs: 'Tabs',

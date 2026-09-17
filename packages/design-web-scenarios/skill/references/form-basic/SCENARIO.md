@@ -31,7 +31,7 @@
 - `submitting`：提交状态。
 - `submitResult` 或导航目标：提交完成后的反馈路径。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Form`、`FormItem`、`Input`、`TextArea`、`InputNumber`。
 - `DatePicker` / `DateRangePicker`、`RadioGroup`、`Select`。
@@ -54,4 +54,4 @@
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
 - `PATTERNS.md`：字段映射、依赖字段和提交生命周期。
-- 暂无 `code/`。
+- `code/basic-form.react.tsx`：React `Form.useForm` + `onFinish` 骨架。

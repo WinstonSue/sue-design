@@ -1,9 +1,9 @@
 ---
-name: ylib-design-ui-components
-description: Ylib Design 设计稿生成中的组件规范入口。Use when 需要查询 @sue/design-spec 的 componentType、variant、size、state、slotSchema、props 与 tokenUsage。
+name: sue-design-ui-components
+description: Sue Design 设计稿生成中的组件规范入口。Use when 需要查询 @sue/design-spec 的 componentType、variant、size、state、slotSchema、props 与 tokenUsage。
 ---
 
-# Ylib Design UI Components
+# Sue Design UI Components
 
 本入口负责在设计稿生成过程中查询组件层协议边界与组件资产索引。
 所有组件规范均以 `packages/design-spec/spec-assets/components.ts` 的 TS 源资产形式维护，通过 `defineComponent` 与 presets 展开为完整组件对象（SSOT）。

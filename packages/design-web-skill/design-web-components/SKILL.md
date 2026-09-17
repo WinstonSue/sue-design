@@ -1,29 +1,35 @@
 ---
 name: design-web-components
-description: Ylib Design Web 组件 API 参考。用于查询 @sue/design-web-vue 组件的 props、events、slots、方法、示例、组件 Token、全局 ConfigProvider 主题 Token、语义 DOM 说明或具体组件用法。
+description: Sue Design Web 组件 API 参考。用于查询 @sue/design-web-vue 或 @sue/design-web-react 组件的 props、events、slots 或 children、方法、示例、组件 Token、全局 ConfigProvider 主题 Token、语义 DOM 说明或具体组件用法。
 ---
 
-# Ylib Design Web 组件参考
+# Sue Design Web 组件参考
 
-本技能是 `@sue/design-web-vue` 的离线组件 API 参考。
+本技能是 Sue Design Web 的离线组件 API 参考，按宿主框架分流。
 
-当任务需要将设计稿映射为 Vue3 TSX、决定渲染策略，或规划组件／服务／手动实现时，请使用 `design-web-skill`。
-
-> 组件参考基于 Antdv Next 的文档和示例，于 2026-05-18 生成。
+当任务需要将设计稿映射为 Vue3 TSX 或 React、决定渲染策略，或规划组件／服务／手动实现时，请使用 `design-web-skill`。
 
 语言：en-US
 
 文档和示例已复制至 `references/`，可离线使用。
 
+## 框架分流
+
+先锁定宿主唯一组件包，再只打开对应资料树：
+
+- `@sue/design-web-react`：只读 `references/react/`。组件清单见 `references/react/INDEX.md`。全局 Token 用 `references/react/global-token.md`。禁止打开 Vue 的 `references/components/`、`references/docs/vue/` 或 Vue `demo/*.md`。
+- `@sue/design-web-vue`：只读下方 Vue 文档表、`references/components/`、`references/docs/vue/` 和 `references/global-token.md`。禁止打开 `references/react/`。
+
+React 任务不得生成 `@sue/design-web-vue` 导入、`v-model`、`#slot` 或 `<sue-*>` 标签。
+
 ## 使用方式
 
-- 从统一入口 `@sue/design-web-vue` 导入可用组件。
-- 在 Vue 模板中，全局注册的组件默认使用 `sue-` 标签前缀，例如 `<sue-button>` 和 `<sue-config-provider>`。
-- 在 JSX／TSX 中，优先使用 `import { Button } from '@sue/design-web-vue'` 这样的具名导入并渲染 `<Button />`；除非宿主项目明确如此配置，否则不要在 TSX 中依赖全局 `sue-*` 注册。
-- 先查看每个组件的 `docs.md`，了解组件选择、`When To Use` 指引、相关组件取舍、props、events、slots、方法与示例索引。
+- 从当前框架的统一入口导入可用组件：`@sue/design-web-vue` 或 `@sue/design-web-react`。
+- Vue 模板中，全局注册的组件默认使用 `sue-` 标签前缀，例如 `<sue-button>`。React 与 Vue TSX 一律使用具名导入并渲染 `<Button />`。
+- 先查看每个组件的 `docs.md`，了解组件选择、`When To Use` 指引、相关组件取舍、props、events、slots/children、方法与示例索引。
 - 加载示例前，使用 `docs.md` 中的 `When To Use` 要点选择最相关的示例路径。
-- 只有在需要具体 Vue 用法代码时才查看组件的 `demo/` 目录。`demo/*.md` 是完整示例代码的来源；除小型 API／类型／配置片段外，`docs.md` 有意不包含完整用法示例。
-- 只有通过 `ConfigProvider` 配置主题 Token 时，才使用组件 `token.md` 文件和 `references/global-token.md`。
+- 只有在需要具体用法代码时才查看组件的 `demo/` 目录。`demo/*.md` 是完整示例代码的来源；除小型 API／类型／配置片段外，`docs.md` 有意不包含完整用法示例。
+- 只有通过 `ConfigProvider` 配置主题 Token 时，才使用组件 `token.md` 和对应框架的 `global-token.md`。
 - 如需服务 API、手动语义概念或设计稿映射例外，请切换至 `design-web-skill`，由该技能选择其策略资源。
 
 ## Vue 文档
@@ -71,6 +77,7 @@ description: Ylib Design Web 组件 API 参考。用于查询 @sue/design-web-vu
 | collapse        | references/components/collapse/docs.md        | references/components/collapse/demo/        | references/components/collapse/token.md      | 1 条 |
 | color-picker    | references/components/color-picker/docs.md    | references/components/color-picker/demo/    | 无                                           | 1 条      |
 | config-provider | references/components/config-provider/docs.md | references/components/config-provider/demo/ | 无                                           | 无        |
+| context-menu    | references/components/context-menu/docs.md    | references/components/context-menu/demo/    | references/components/context-menu/token.md  | 1 条 |
 | date-picker     | references/components/date-picker/docs.md     | references/components/date-picker/demo/     | references/components/date-picker/token.md   | 1 条 |
 | descriptions    | references/components/descriptions/docs.md    | references/components/descriptions/demo/    | references/components/descriptions/token.md  | 1 条 |
 | divider         | references/components/divider/docs.md         | references/components/divider/demo/         | references/components/divider/token.md       | 1 条 |
@@ -126,5 +133,6 @@ description: Ylib Design Web 组件 API 参考。用于查询 @sue/design-web-vu
 ## 生成／更新
 
 ```bash
+pnpm --filter @sue/design-web-skill run skill:generate:react
 pnpm --filter @sue/design-web-skill run skill:aggregate
 ```

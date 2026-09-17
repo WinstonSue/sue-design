@@ -9,7 +9,7 @@ export interface GenerateLlmsOptions {
   pagesDir: string
   siteDir: string
   docsDirs: string[]
-  /** e.g. "Ylib Design - Vue 3 UI library" */
+  /** e.g. "Sue Design - Vue 3 UI library" */
   frameworkTitle: string
   /** One-line description under the title in llms.txt */
   frameworkDescription: string
@@ -284,7 +284,7 @@ export async function generateLlms(options: GenerateLlmsOptions) {
 
   const fullContent = [
     '---',
-    'Title: Ylib Design Component Semantic Descriptions',
+    'Title: Sue Design Component Semantic Descriptions',
     `URL: ${semanticUrl}`,
     '---',
     '',
@@ -296,7 +296,7 @@ export async function generateLlms(options: GenerateLlmsOptions) {
 
   const fullContentCn = [
     '---',
-    'Title: Ylib Design 组件语义化描述',
+    'Title: Sue Design 组件语义化描述',
     `URL: ${semanticUrlCn}`,
     '---',
     '',
@@ -336,11 +336,11 @@ export async function generateLlms(options: GenerateLlmsOptions) {
     '',
     '## Semantic (EN)',
     '',
-    `- [Ylib Design Component Semantic Descriptions](${semanticUrl})`,
+    `- [Sue Design Component Semantic Descriptions](${semanticUrl})`,
     '',
     '## Semantic (CN)',
     '',
-    `- [Ylib Design 组件语义化描述](${semanticUrlCn})`,
+    `- [Sue Design 组件语义化描述](${semanticUrlCn})`,
     '',
   ].join('\n')
 

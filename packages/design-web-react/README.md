@@ -2,11 +2,11 @@
 
 公司内部 React 组件源码包，作为 `@sue/design-web-react` 的统一组件库入口维护。
 
-与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`sue` 前缀与 Ylib 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
+与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`sue` 前缀与 Sue 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
 
 ## 项目定位
 
-- 维护 Ylib Design Web 侧 React 基础组件源码。
+- 维护 Sue Design Web 侧 React 基础组件源码。
 - 对外保持统一入口 `@sue/design-web-react`。
 - 当前不拆分 `core` / `extended` 子路径。
 - 文档与示例见 monorepo 内 [`apps/docs-react`](../../apps/docs-react)（与 Vue 侧 [`apps/docs-vue`](../../apps/docs-vue) 并列）。
@@ -17,7 +17,7 @@
 
 core（高频）：`Button`, `Tooltip`, `Select`, `Radio`, `Input`, `Form`, `Table`, `Checkbox`, `Popover`, `InputNumber`, `Menu`, `Divider`, `Dropdown`, `Switch`, `Tag`, `Col`, `Spin`, `Alert`, `Tabs`, `DatePicker`, `Empty`, `Row`, `Card`, `Tree`。
 
-extended 另含 Ylib 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.Confirm`, `ButtonLoading`, `BorderBeam`, `Masonry` 等（完整清单以 Vue README / `scripts/parity/vue-value-exports.ts` 为准）。
+extended 另含 Sue 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.Confirm`, `ButtonLoading`, `BorderBeam`, `Masonry` 等（完整清单以 Vue README / `scripts/parity/vue-value-exports.ts` 为准）。
 
 **不对外导出**（相对上游 antd）：`List`, `Result`, `Steps`, `Typography`, `Grid`（源码可保留；请用 `EditableText` / `Row`+`Col` 等）。
 

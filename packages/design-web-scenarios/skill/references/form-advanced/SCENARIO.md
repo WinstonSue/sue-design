@@ -32,7 +32,7 @@
 - `submitting`：提交状态。
 - `rowKeySeed`：新增行稳定 key。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Form`、`FormItem`、`Card`、`Row`、`Col`。
 - `Table` 承载可编辑明细。
@@ -44,7 +44,7 @@
 
 - 错误摘要、粘性提交栏、可编辑行状态可在多张高级表单间复用。
 - 表单字段和分区强业务定制，优先保留在场景实现内。
-- 使用 `code/error-summary.tsx` 可快速建立错误摘要结构。
+- 使用 `code/error-summary.vue.tsx`（Vue）或 `code/error-summary.react.tsx`（React）可快速建立错误摘要结构。
 
 ## 反模式
 
@@ -56,4 +56,5 @@
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
 - `PATTERNS.md`：高级表单、可编辑表格、错误摘要和粘性提交栏。
-- `code/error-summary.tsx`：错误摘要渲染骨架。
+- `code/error-summary.vue.tsx`：Vue 错误摘要渲染骨架。
+- `code/error-summary.react.tsx`：React 错误摘要渲染骨架。

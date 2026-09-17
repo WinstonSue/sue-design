@@ -1,9 +1,9 @@
 ---
-name: ylib-design-ui-tokens
-description: 维护和校验 Ylib Design 的设计 token 规范资产，定义合法 token 键与取值。Use when 需要解析 token 引用、检查 token 合法性、或更新设计系统 token。
+name: sue-design-ui-tokens
+description: 维护和校验 Sue Design 的设计 token 规范资产，定义合法 token 键与取值。Use when 需要解析 token 引用、检查 token 合法性、或更新设计系统 token。
 ---
 
-# Ylib Design UI Tokens
+# Sue Design UI Tokens
 
 ## 何时使用
 

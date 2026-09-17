@@ -4,7 +4,7 @@
 
 ## 项目定位
 
-- 维护 Ylib Design Web 侧基础组件源码。
+- 维护 Sue Design Web 侧基础组件源码。
 - 对外保持统一入口 `@sue/design-web-vue`。
 - 当前不拆分 `@sue/design-web-vue/core` 或 `@sue/design-web-vue/extended` 子路径。
 - 场景侧最佳实现由 `@sue/design-web-scenarios` 承载。

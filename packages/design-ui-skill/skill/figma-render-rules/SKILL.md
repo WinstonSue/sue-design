@@ -1,9 +1,9 @@
 ---
-name: ylib-design-ui-figma-render-rules
+name: sue-design-ui-figma-render-rules
 description: 维护 design-spec 到 Figma 的渲染规则资产，定义语义组件的实例化策略、子布局策略和降级行为。Use when 需要根据 design-spec 生成设计稿、或调整 Figma 渲染策略。
 ---
 
-# Ylib Design UI Figma Render Rules
+# Sue Design UI Figma Render Rules
 
 ## 何时使用
 

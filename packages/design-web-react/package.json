@@ -1,8 +1,8 @@
 {
   "name": "@sue/design-web-react",
   "type": "module",
-  "version": "0.0.3-beta.1",
-  "description": "Ylib Design React Component Library",
+  "version": "0.0.5-beta.3",
+  "description": "Sue Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [
     "./dist/sue.css",

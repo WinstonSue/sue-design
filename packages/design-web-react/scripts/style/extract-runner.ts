@@ -12,7 +12,7 @@ const ComponentCustomizeRender: Record<string, RenderFn> = {
   Cascader: Cascader => createElement(Cascader, { options: [] }),
   Dropdown: Dropdown => createElement(Dropdown, { menu: { items: [] } }, createElement('div')),
   Menu: Menu => createElement(Menu, { items: [] }),
-  QRCode: QRCode => createElement(QRCode, { value: 'https://ylib.design' }),
+  QRCode: QRCode => createElement(QRCode, { value: 'https://sue.design' }),
   Tree: Tree => createElement(Tree, { treeData: [] }),
   TreeSelect: TreeSelect => createElement(TreeSelect, { treeData: [] }),
   Transfer: Transfer => createElement(Transfer, { dataSource: [], targetKeys: [] }),
@@ -37,6 +37,7 @@ const ComponentCustomizeRender: Record<string, RenderFn> = {
     return createElement(Fragment, null,
       createElement(Modal),
       Pure ? createElement(Pure) : null,
+      Pure ? createElement(Pure, { type: 'confirm' }) : null,
     )
   },
   message: (messageApi: any) => {

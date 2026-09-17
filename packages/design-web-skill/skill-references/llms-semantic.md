@@ -1,6 +1,6 @@
-# Ylib Design Component Semantic Descriptions
+# Sue Design Component Semantic Descriptions
 
-This document contains semantic DOM descriptions for Ylib Design components.
+This document contains semantic DOM descriptions for Sue Design components.
 
 > Total 65 components with semantic descriptions
 

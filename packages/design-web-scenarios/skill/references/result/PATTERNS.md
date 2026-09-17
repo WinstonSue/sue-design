@@ -30,3 +30,19 @@
 - 失败详情可展示可修复错误项，不展示内部异常堆栈。
 - 500 详情可展示 trace id，并提供复制或联系支持入口。
 - 权限详情可展示缺少角色或权限点，但不要泄露不可见资源的敏感信息。
+
+## React recipe
+
+不要导入不存在的 `Result`。用 `Flex` + 状态图标/插画 + 标题 + 动作区组合。Vue 与 React 结构相同，React 从 `@sue/design-web-react` 导入：
+
+```tsx
+<Flex vertical align="center" gap="middle" style={{ padding: 48 }}>
+  <Alert type="success" showIcon message={title} description={subTitle} />
+  <Space>
+    <Button type="primary" onClick={onPrimary}>
+      {primaryLabel}
+    </Button>
+    <Button onClick={onSecondary}>{secondaryLabel}</Button>
+  </Space>
+</Flex>
+```

@@ -1,6 +1,6 @@
-# Ylib Design 组件语义化描述
+# Sue Design 组件语义化描述
 
-本文档包含 Ylib Design 组件的语义化 DOM 描述信息。
+本文档包含 Sue Design 组件的语义化 DOM 描述信息。
 
 > 总计 63 个组件包含语义化描述
 

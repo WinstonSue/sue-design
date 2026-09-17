@@ -14,6 +14,8 @@
 
 简单流程可使用一个聚合模型；复杂流程可按步骤拆 model，但最终提交前在 service 边界组装 payload。
 
+Vue 使用 `code/use-step-flow.vue.ts`（`ref`）。React 使用 `code/use-step-flow.react.ts`（`useState`），并在 `next` 前调用当前步骤 `form.validateFields()`。
+
 ## 禁止跳步
 
 除非业务允许，否则按 `references/step/SCENARIO.md` 生成的步骤进度只作为进度展示，不要让用户点击未来步骤绕过校验。

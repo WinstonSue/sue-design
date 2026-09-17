@@ -23,6 +23,7 @@ export default {
     anchor: 'Anchor 锚点',
     breadcrumb: 'Breadcrumb 面包屑',
     dropdown: 'Dropdown 下拉菜单',
+    contextMenu: 'ContextMenu 右键菜单',
     menu: 'Menu 导航菜单',
     pagination: 'Pagination 分页',
     tabs: 'Tabs 标签页',

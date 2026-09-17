@@ -312,14 +312,14 @@ export async function generateLlmsSemantic(options: GenerateLlmsSemanticOptions)
   }
 
   const markdownContentEn = renderSemanticMarkdown(semanticDescriptionsEn, {
-    title: '# Ylib Design Component Semantic Descriptions',
-    intro: 'This document contains semantic DOM descriptions for Ylib Design components.',
+    title: '# Sue Design Component Semantic Descriptions',
+    intro: 'This document contains semantic DOM descriptions for Sue Design components.',
     totalLabel: 'Total {count} components with semantic descriptions',
   })
 
   const markdownContentCn = renderSemanticMarkdown(semanticDescriptionsCn, {
-    title: '# Ylib Design 组件语义化描述',
-    intro: '本文档包含 Ylib Design 组件的语义化 DOM 描述信息。',
+    title: '# Sue Design 组件语义化描述',
+    intro: '本文档包含 Sue Design 组件的语义化 DOM 描述信息。',
     totalLabel: '总计 {count} 个组件包含语义化描述',
   })
 

@@ -2,7 +2,7 @@
   "name": "ui-design",
   "version": "0.0.1",
   "private": true,
-  "description": "Ylib Design skill workspace：设计规范、设计稿生成与 Vue3 TSX 页面代码生成",
+  "description": "Sue Design skill workspace：设计规范、设计稿生成与 Vue3 TSX / React 页面代码生成",
   "type": "module",
   "engines": {
     "node": ">=18"
@@ -14,6 +14,7 @@
     "design-ui-skill:validate": "pnpm --filter @sue/design-ui-skill run skill:validate",
     "design-web-skill:validate": "pnpm --filter @sue/design-web-skill run skill:validate",
     "design-web-scenarios:validate": "pnpm --filter @sue/design-web-scenarios run skill:validate",
+    "skill:generate:react": "pnpm --filter @sue/design-web-skill run skill:generate:react",
     "skill:aggregate": "pnpm --filter @sue/design-ui-skill --filter @sue/design-web-skill --filter @sue/design-web-scenarios run skill:aggregate",
     "skill:validate": "pnpm run design-spec:validate && pnpm run design-ui-skill:validate && pnpm run design-web-skill:validate && pnpm run design-web-scenarios:validate",
     "typecheck": "pnpm -r --if-present run typecheck",
@@ -23,9 +24,12 @@
     "docs-vue:build": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue build",
     "docs-vue:preview": "pnpm --filter docs-vue preview",
     "docs-react:dev": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react dev",
-    "docs-react:build": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react build"
+    "docs-react:build": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react build",
+    "build:packages": "ylib-npm-publish build",
+    "publish:packages": "ylib-npm-publish publish"
   },
   "devDependencies": {
+    "@ylib/npm-publish": "workspace:^",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/node": "^20.12.7",
     "tinyglobby": "^0.2.17",

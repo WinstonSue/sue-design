@@ -11,9 +11,9 @@ async function main() {
     pagesDir: path.resolve(repoRoot, 'apps/docs-vue/src/pages'),
     siteDir: path.resolve(repoRoot, 'apps/docs-vue/public'),
     docsDirs: ['components', 'docs'],
-    frameworkTitle: 'Ylib Design - Vue 3 UI library',
+    frameworkTitle: 'Sue Design - Vue 3 UI library',
     frameworkDescription:
-      'Ylib Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.',
+      'Sue Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.',
     defaultDemoExt: 'vue',
   })
 }

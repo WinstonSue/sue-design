@@ -34,6 +34,9 @@ const genModalConfirmStyle: GenerateStyle<ModalToken, CSSObject> = (token) => {
       [`${confirmComponentCls}-body-wrapper`]: {
         ...clearFix(),
       },
+      [`&${componentCls} ${componentCls}-container`]: {
+        padding: `${unit(token.paddingContentVerticalLG)} ${unit(token.paddingContentHorizontalLG)}`,
+      },
       [`&${componentCls} ${componentCls}-body`]: {
         padding: confirmBodyPadding,
       },

@@ -3,7 +3,7 @@
 ## 场景来源
 
 - 原 `@sue/design-web-vue` Result 组件的状态展示能力：`success`、`error`、`info`、`warning`、`403`、`404`、`500`。
-- `Result` 不再作为标准组件导出；命中本场景时，在宿主业务内用 Ylib 基础组件组合实现结果状态。
+- `Result` 不再作为标准组件导出；命中本场景时，在宿主业务内用 Sue 基础组件组合实现结果状态。
 
 ## 业务目标
 
@@ -35,7 +35,7 @@
 - `details`：可选的业务摘要、错误清单、追踪号、权限说明或帮助链接。
 - `loading` / `retrying`：用于禁用重复点击并反馈重试状态。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Flex` 或 `Card` 承载居中或区域内布局，按宿主页面密度决定是否使用边框容器。
 - `Button`、`Space` 组织主次动作。
@@ -53,7 +53,7 @@
 
 ## 反模式
 
-- 从 `@sue/design-web-vue` 或 `@sue/design-web-scenarios` 导入不存在的 `Result` 组件。
+- 从 `@sue/design-web-vue`、`@sue/design-web-react` 或 `@sue/design-web-scenarios` 导入不存在的 `Result` 组件。
 - 把所有接口错误都跳成 500，导致用户失去当前上下文。
 - 403 和未登录混用，导致用户无法通过登录恢复。
 - 404 没有返回入口，或返回动作回到同一个缺失状态。
@@ -62,5 +62,5 @@
 
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
-- `PATTERNS.md`：状态选型、403/404/500 边界、动作和详情区组合协议。
+- `PATTERNS.md`：状态选型、403/404/500 边界、动作和详情区组合协议，以及 React recipe。
 - 暂无 `code/`。

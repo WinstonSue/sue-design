@@ -11,9 +11,9 @@ async function main() {
     pagesDir: path.resolve(repoRoot, 'apps/docs-react/src/pages'),
     siteDir: path.resolve(repoRoot, 'apps/docs-react/public'),
     docsDirs: ['components', 'guide'],
-    frameworkTitle: 'Ylib Design - React UI library',
+    frameworkTitle: 'Sue Design - React UI library',
     frameworkDescription:
-      'Ylib Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.',
+      'Sue Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.',
     defaultDemoExt: 'tsx',
   })
 }

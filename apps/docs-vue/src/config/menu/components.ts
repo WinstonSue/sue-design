@@ -90,6 +90,7 @@ export const components: AntdvMenuItem[] = [
       { key: '/components/anchor', label: '/components/anchor' },
       { key: '/components/breadcrumb', label: '/components/breadcrumb' },
       { key: '/components/dropdown', label: '/components/dropdown' },
+      { key: '/components/context-menu', label: '/components/context-menu' },
       { key: '/components/menu', label: '/components/menu' },
       { key: '/components/pagination', label: '/components/pagination' },
       { key: '/components/tabs', label: '/components/tabs' },

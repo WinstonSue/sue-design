@@ -1,9 +1,9 @@
 ---
-name: ylib-design-ui
-description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图或 design-spec 语义节点转换为 Figma 设计稿结构，并复用 @sue/design-spec 的组件、token 与设计侧渲染规则。
+name: sue-design-ui
+description: Sue Design 设计稿生成 skill。Use when 需要把产品意图或 design-spec 语义节点转换为 Figma 设计稿结构，并复用 @sue/design-spec 的组件、token 与设计侧渲染规则。
 ---
 
-# Ylib Design UI Skill
+# Sue Design UI Skill
 
 本 skill 面向设计师与设计稿生成任务。输入可以是产品意图、页面描述或已结构化的 design-spec 节点树；输出应是可落地到 Figma 的组件实例、Frame 层级、token 应用和布局策略。
 
@@ -11,7 +11,7 @@ description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图�
 
 ## 何时使用
 
-- 需要根据产品意图生成 Ylib Design 风格的 Figma 设计稿。
+- 需要根据产品意图生成 Sue Design 风格的 Figma 设计稿。
 - 需要把 design-spec 的 `componentType`、variant、size、state 映射为 Figma 组件或 Frame。
 - 需要查询设计 token、语义组件约束或 Figma 渲染策略。
 
@@ -26,11 +26,11 @@ description: Ylib Design 设计稿生成 skill。Use when 需要把产品意图�
 
 ## 子 skill 路由
 
-- Tokens：`ylib-design-ui-tokens`
+- Tokens：`sue-design-ui-tokens`
   - 负责 token 键与取值资产。
-- Components：`ylib-design-ui-components`
+- Components：`sue-design-ui-components`
   - 负责语义组件、变体、尺寸、状态和插槽约束。
-- Figma Render Rules：`ylib-design-ui-figma-render-rules`
+- Figma Render Rules：`sue-design-ui-figma-render-rules`
   - 负责 design-spec 节点到 Figma 的渲染策略与降级规则。
 
 ## 生成约束

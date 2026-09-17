@@ -3,7 +3,7 @@
 ## 场景来源
 
 - 原标准步骤条的业务表达能力：展示流程阶段、当前进度、完成/错误/跳过状态，以及少量可控跳转。
-- `Step` / `Steps` 不再作为 `@sue/design-web-vue` 标准组件导出；命中本场景时，在宿主业务内用 Ylib 基础组件和本地语义 HTML/CSS 组合实现。
+- `Step` / `Steps` 不再作为 `@sue/design-web-vue` 标准组件导出；命中本场景时，在宿主业务内用 Sue 基础组件和本地语义 HTML/CSS 组合实现。
 
 ## 业务目标
 
@@ -40,7 +40,7 @@
 - `loading` / `submitting`：提交、保存、重试期间禁用推进动作，避免重复请求。
 - validation-before-next：`next` 必须先完成当前表单、权限、风险确认或异步校验，再推进到下一步。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Flex`、`Space`：组织水平、垂直、紧凑行内步骤布局。
 - `Tag`、`Badge`：表达完成、当前、错误、跳过、禁用、审批状态、风险等级。
@@ -61,7 +61,7 @@
 
 ## 反模式
 
-- 从 `@sue/design-web-vue` 或 `@sue/design-web-scenarios` 导入名为 `Step`、`Steps`、`StepItem` 或 `StepsProps` 的组件或类型。
+- 从 `@sue/design-web-vue`、`@sue/design-web-react` 或 `@sue/design-web-scenarios` 导入名为 `Step`、`Steps`、`StepItem` 或 `StepsProps` 的组件或类型。
 - 只生成静态步骤标题，不实现 `current`、状态、禁用、错误和提交中协议。
 - 点击任意步骤直接修改 `current`，绕过当前表单校验或业务校验。
 - 用完整页面步骤条塞进表格单元格，导致行高、换行和批量扫描体验失控。
@@ -71,4 +71,4 @@
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
 - `PATTERNS.md`：业务模式、状态协议、跳转校验、紧凑行内进度和反导入规则。
-- 暂无 `code/`。
+- 暂无 `code/`。宿主实现时 Vue / React 都用基础组件组合，不要虚构 `Steps` 导入。

@@ -2,7 +2,7 @@
 
 ## 业务目标
 
-让 agent 在遇到“固定区域 + 剩余区域”的需求时，稳定选择 Ylib `Flex` 的 `full -> fixed + fill` 组合，而不是手写高度计算或只用普通纵向堆叠。
+让 agent 在遇到“固定区域 + 剩余区域”的需求时，稳定选择 Sue `Flex` 的 `full -> fixed + fill` 组合，而不是手写高度计算或只用普通纵向堆叠。
 
 ## 场景结构
 
@@ -26,7 +26,7 @@
 - `contentState`：表格、列表、画布、详情体或编辑区的业务状态。
 - 布局状态不应依赖 magic number；高度关系交给 `Flex container` 语义表达。
 
-## Ylib 组件组合
+## Sue 组件组合
 
 - `Flex vertical container="full"`：外层纵向工作区。
 - `Flex container="fixed"`：固定区，承载筛选、工具条、摘要、页脚操作或其他自适应高度内容。
@@ -48,5 +48,5 @@
 
 ## 本场景相关 `PATTERNS.md` / `code/` 链接
 
-- `PATTERNS.md`：固定区 + 填充区的 Flex 协议和 TSX recipe。
-- 暂无 `code/`。
+- `PATTERNS.md`：固定区 + 填充区的 Flex 协议，以及 Vue / React recipe。
+- `code/toolbar-fill.react.tsx`：React 工具栏 + fill 列表骨架。

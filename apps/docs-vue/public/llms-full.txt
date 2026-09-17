@@ -1,11 +1,11 @@
 ---
-Title: Ylib Design Component Semantic Descriptions
+Title: Sue Design Component Semantic Descriptions
 URL: https://www.ylib.design/llms-semantic.md
 ---
 
-# Ylib Design Component Semantic Descriptions
+# Sue Design Component Semantic Descriptions
 
-This document contains semantic DOM descriptions for Ylib Design components.
+This document contains semantic DOM descriptions for Sue Design components.
 
 > Total 63 components with semantic descriptions
 

@@ -1,6 +1,6 @@
-# Ylib Design - React UI library
+# Sue Design - React UI library
 
-- Ylib Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.
+- Sue Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.
 
 ## Navigation
 
@@ -295,8 +295,8 @@
 
 ## Semantic (EN)
 
-- [Ylib Design Component Semantic Descriptions](https://www.ylib.design/llms-semantic.md)
+- [Sue Design Component Semantic Descriptions](https://www.ylib.design/llms-semantic.md)
 
 ## Semantic (CN)
 
-- [Ylib Design 组件语义化描述](https://www.ylib.design/llms-semantic-cn.md)
+- [Sue Design 组件语义化描述](https://www.ylib.design/llms-semantic-cn.md)
