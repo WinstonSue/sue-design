@@ -1,96 +1,167 @@
-import { Link, Outlet, useLocation } from 'react-router-dom'
+import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom'
+import { Button, FloatButton, Menu } from '@sue/design-web-react'
+import type { MenuProps } from '@sue/design-web-react'
+import { ChevronLeft, ChevronRight, Moon, Sun } from 'lucide-react'
+import { useEffect, useMemo } from 'react'
 import { guideMenuGroups } from '@/config/guide-menu'
 import { menuEntries, menuGroups } from '@/config/menu.generated'
+import { localePath, useDocsTheme } from '@/context/DocsTheme'
+import { useCopyCode } from '@/hooks/useCopyCode'
+
+type MenuItem = NonNullable<MenuProps['items']>[number]
+
+function flattenKeys(items: MenuItem[]): string[] {
+  const keys: string[] = []
+  for (const item of items) {
+    if (!item || typeof item !== 'object')
+      continue
+    if ('type' in item && item.type === 'group' && 'children' in item)
+      keys.push(...flattenKeys((item.children ?? []) as MenuItem[]))
+    else if ('key' in item && item.key)
+      keys.push(String(item.key))
+  }
+  return keys
+}
 
 export default function DocsLayout() {
+  useCopyCode()
   const location = useLocation()
+  const navigate = useNavigate()
+  const { locale, dark, toggleDark } = useDocsTheme()
   const isGuide = location.pathname.startsWith('/guide/')
+  const suffix = locale === 'zh-CN' ? '-cn' : ''
+  const basePath = location.pathname.endsWith('-cn')
+    ? location.pathname.slice(0, -3)
+    : location.pathname
 
-  const componentGrouped = menuGroups.map(group => ({
-    group,
-    items: menuEntries.filter(e => e.group === group),
-  }))
+  const siderItems = useMemo<MenuItem[]>(() => {
+    if (isGuide) {
+      return guideMenuGroups.map(group => ({
+        type: 'group',
+        key: group.title,
+        label: group.title,
+        children: group.items.map(item => ({
+          key: item.key,
+          label: locale === 'zh-CN' ? item.label : item.labelEn,
+        })),
+      }))
+    }
+    return menuGroups.map(group => ({
+      type: 'group',
+      key: group,
+      label: group,
+      children: menuEntries
+        .filter(entry => entry.group === group)
+        .map(entry => ({
+          key: entry.key,
+          label: entry.label,
+        })),
+    }))
+  }, [isGuide, locale])
+
+  const pageKeys = useMemo(() => flattenKeys(siderItems), [siderItems])
+  const currentIndex = pageKeys.indexOf(basePath)
+  const prevKey = currentIndex > 0 ? pageKeys[currentIndex - 1] : undefined
+  const nextKey = currentIndex >= 0 && currentIndex < pageKeys.length - 1 ? pageKeys[currentIndex + 1] : undefined
+  const labelOf = (key?: string) => {
+    if (!key)
+      return ''
+    const guide = guideMenuGroups.flatMap(g => g.items).find(item => item.key === key)
+    if (guide)
+      return locale === 'zh-CN' ? guide.label : guide.labelEn
+    return menuEntries.find(item => item.key === key)?.label ?? key
+  }
+
+  const headerSelected = isGuide ? '/guide/react/introduce' : '/components/overview'
+
+  useEffect(() => {
+    if (!location.hash)
+      return
+    const id = decodeURIComponent(location.hash.slice(1))
+    const timer = window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ block: 'start' })
+    }, 0)
+    return () => window.clearTimeout(timer)
+  }, [location.hash, location.pathname])
 
   return (
     <div className="docs-react-layout">
       <header className="docs-react-header">
-        <Link to="/" className="docs-react-brand">Yuce Design React</Link>
-        <nav className="docs-react-header-nav">
-          <Link
-            to="/guide/react/introduce-cn"
-            className={isGuide ? 'active' : undefined}
+        <Link to="/" className="docs-react-brand">
+          <span className="docs-react-brand-mark" />
+          Sue Design React
+        </Link>
+        <Menu
+          mode="horizontal"
+          selectedKeys={[headerSelected]}
+          className="docs-react-header-menu"
+          disabledOverflow
+          items={[
+            { key: '/guide/react/introduce', label: locale === 'zh-CN' ? '指南' : 'Guide' },
+            { key: '/components/overview', label: locale === 'zh-CN' ? '组件' : 'Components' },
+          ]}
+          onClick={(info) => navigate(`${info.key}${suffix}`)}
+        />
+        <div className="docs-react-header-actions">
+          <Button
+            type="text"
+            onClick={() => {
+              const nextLocale = locale === 'zh-CN' ? 'en-US' : 'zh-CN'
+              navigate(localePath(location.pathname, nextLocale))
+            }}
           >
-            指南
-          </Link>
-          <Link
-            to="/components/overview-cn"
-            className={!isGuide ? 'active' : undefined}
-          >
-            组件
-          </Link>
-        </nav>
+            {locale === 'zh-CN' ? 'En' : '中'}
+          </Button>
+          <Button type="text" icon={dark ? <Sun size="1em" /> : <Moon size="1em" />} onClick={toggleDark} />
+        </div>
       </header>
       <div className="docs-react-body">
         <aside className="docs-react-aside">
-          <nav>
-            {isGuide
-              ? guideMenuGroups.map(group => (
-                  <div key={group.title} className="docs-react-menu-group">
-                    <div className="docs-react-menu-group-title">{group.title}</div>
-                    <ul>
-                      {group.items.map(item => (
-                        <li key={item.key}>
-                          <Link
-                            to={`${item.key}-cn`}
-                            className={location.pathname === `${item.key}-cn` ? 'active' : ''}
-                          >
-                            {item.label}
-                          </Link>
-                          <Link
-                            to={item.key}
-                            className={`docs-react-menu-en ${location.pathname === item.key ? 'active' : ''}`}
-                          >
-                            EN
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))
-              : componentGrouped.map(({ group, items }) => (
-                  <div key={group} className="docs-react-menu-group">
-                    <div className="docs-react-menu-group-title">{group}</div>
-                    <ul>
-                      {items.map(item => (
-                        <li key={item.key}>
-                          <Link
-                            to={`${item.key}-cn`}
-                            className={location.pathname === `${item.key}-cn` ? 'active' : ''}
-                          >
-                            {item.label}
-                            {item.tag && item.tag !== 'version'
-                              ? (
-                                  <span className="docs-react-menu-tag">{item.tag}</span>
-                                )
-                              : null}
-                          </Link>
-                          <Link
-                            to={item.key}
-                            className={`docs-react-menu-en ${location.pathname === item.key ? 'active' : ''}`}
-                          >
-                            EN
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-          </nav>
+          <Menu
+            mode="inline"
+            selectedKeys={[basePath]}
+            defaultOpenKeys={siderItems.map(item => String(item?.key ?? ''))}
+            items={siderItems}
+            className="docs-react-sider-menu"
+            onClick={(info) => navigate(`${info.key}${suffix}`)}
+          />
         </aside>
         <main className="docs-react-content">
           <Outlet />
+          {location.pathname !== '/'
+            ? (
+                <div className="docs-react-pager">
+                  {prevKey
+                    ? (
+                        <Link to={`${prevKey}${suffix}`} className="docs-react-pager-prev">
+                          <ChevronLeft size="1em" />
+                          <span>
+                            <small>{locale === 'zh-CN' ? '上一篇' : 'Previous'}</small>
+                            <strong>{labelOf(prevKey)}</strong>
+                          </span>
+                        </Link>
+                      )
+                    : <span />}
+                  {nextKey
+                    ? (
+                        <Link to={`${nextKey}${suffix}`} className="docs-react-pager-next">
+                          <span>
+                            <small>{locale === 'zh-CN' ? '下一篇' : 'Next'}</small>
+                            <strong>{labelOf(nextKey)}</strong>
+                          </span>
+                          <ChevronRight size="1em" />
+                        </Link>
+                      )
+                    : null}
+                </div>
+              )
+            : null}
+          <footer className="docs-react-footer">
+            Sue Design React · aligned with docs-vue
+          </footer>
         </main>
       </div>
+      <FloatButton.BackTop />
     </div>
   )
 }

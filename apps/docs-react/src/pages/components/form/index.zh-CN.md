@@ -84,7 +84,7 @@ description: 高性能表单控件，自带数据域管理。包含数据录入�
 | size | 设置字段组件的尺寸（仅限 antd 组件） | `small` \| `medium` \| `large` | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | 配置提示属性 | [TooltipProps](/components/tooltip-cn#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | 验证提示模板，说明[见下](#validatemessages) | [ValidateMessages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | 验证提示模板，说明[见下](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
 | validateTrigger | 统一设置字段触发验证的时机 | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | 表单内控件变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | 需要为输入控件设置布局样式时，使用该属性，用法同 labelCol | [object](/components/grid-cn#col) | - |  | × |
@@ -98,7 +98,7 @@ description: 高性能表单控件，自带数据域管理。包含数据录入�
 
 ### validateMessages
 
-Form 为验证提供了[默认的错误提示信息](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134)，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
+Form 为验证提供了[默认的错误提示信息](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134)，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
 
 ```jsx
 const validateMessages = {
@@ -181,7 +181,7 @@ Form 通过增量更新方式，只更新被修改的字段相关组件以达到
 
 当 `shouldUpdate` 为 `true` 时，Form 的任意变化都会使该 Form.Item 重新渲染。这对于自定义渲染一些区域十分有帮助，要注意 Form.Item 里包裹的子组件必须由函数返回，否则 `shouldUpdate` 不会起作用：
 
-相关issue：[#34500](https://github.com/yuce-design/yuce-design/issues/34500)
+相关issue：[#34500](https://github.com/sue-design/sue-design/issues/34500)
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -577,7 +577,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Segmented 为什么不能被 Form `disabled` 禁用? {#faq-segmented-cannot-disabled}
 
-Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 [#54749](https://github.com/yuce-design/yuce-design/pull/54749#issuecomment-3797737096)。
+Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096)。
 
 ### Switch、Checkbox 为什么不能绑定数据？ {#faq-switch-checkbox-binding}
 
@@ -679,7 +679,7 @@ React 中异步更新会导致受控组件交互行为异常。当用户交互�
 
 1. 使用了自定义表单控件
 
-类似问题：[#28370](https://github.com/yuce-design/yuce-design/issues/28370) [#27994](https://github.com/yuce-design/yuce-design/issues/27994)
+类似问题：[#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
 
 从 `5.17.0` 版本开始，滑动操作将优先使用表单控件元素所转发的 ref 元素。因此，在考虑自定义组件支持校验滚动时，请优先考虑将其转发给表单控件元素。
 
@@ -731,7 +731,7 @@ const MyInput = (props) => (
 
 ### 为什么表单点击 label 会更改组件状态？ {#faq-label-click-change}
 
-> 相关 issue：[#47031](https://github.com/yuce-design/yuce-design/issues/47031),[#43175](https://github.com/yuce-design/yuce-design/issues/43175), [#52152](https://github.com/yuce-design/yuce-design/issues/52152)
+> 相关 issue：[#47031](https://github.com/sue-design/sue-design/issues/47031),[#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
 
 表单 label 使用 [HTML label](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/label) 元素来包裹表单控件，从而实现点击 label 时聚焦到对应控件。这是 label 元素的原生行为，用于提升可访问性和用户体验，这种标准交互模式能让用户更容易操作表单控件。如果你不希望这种行为，可通过 `htmlFor={null}` 属性解除关联，通常不建议这样做。
 

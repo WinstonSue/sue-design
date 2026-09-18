@@ -3,7 +3,7 @@ import type { GenerateStyle } from '../../theme/internal'
 
 import type { ButtonToken, ComponentToken } from './token'
 import { unit } from '@sue/cssinjs'
-import { genFocusStyle, resetIcon } from '../../style'
+import { genFocusStyle, resetIcon, resetLucideSvg } from '../../style'
 import { genNoMotionStyle } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 import { prepareComponentToken, prepareToken } from './token'
@@ -45,7 +45,10 @@ const genSharedButtonStyle: GenerateStyle<ButtonToken, CSSObject> = (token) => {
         pointerEvents: 'none',
       },
 
-      [`${componentCls}-icon > svg`]: resetIcon(),
+      [`${componentCls}-icon > svg`]: {
+        ...resetIcon(),
+        ...resetLucideSvg(),
+      },
 
       [`${componentCls}-icon`]: {
         display: 'inline-flex',
@@ -160,7 +163,7 @@ function genButtonStyle(token: ButtonToken, prefixCls = ''): CSSInterpolation {
         [`&${componentCls}-icon-only`]: {
           width: controlHeight,
 
-          [iconCls]: {
+          [`${iconCls}, ${componentCls}-icon, ${componentCls}-icon svg`]: {
             fontSize: buttonIconOnlyFontSize,
           },
         },

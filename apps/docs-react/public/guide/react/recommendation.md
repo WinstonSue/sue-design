@@ -1,10 +1,10 @@
 # Other
 
-`antd` is built to implement [a set of high-quality React UI components](/components/overview) which follow Yuce Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
+`antd` is built to implement [a set of high-quality React UI components](/components/overview) which follow Sue Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
 
 | Category | Recommended Components |
 | --- | --- |
-| Visualization and charts | [Yuce Design Charts](https://yuce-design-charts.antgroup.com) [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
+| Visualization and charts | [Sue Design Charts](https://sue-design-charts.antgroup.com) [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
 | React Hooks Library | [ahooks](https://github.com/alibaba/hooks) |
 | React Form Library | [ProForm](https://procomponents.ant.design/components/form) [Formily](https://github.com/alibaba/formily) [react-hook-form](https://github.com/react-hook-form/react-hook-form) [formik](https://github.com/formium/formik) |
 | Router | [react-router](https://github.com/ReactTraining/react-router) |
@@ -36,10 +36,10 @@
 | Page Footer | [rc-footer](https://github.com/react-component/footer) |
 | Number/Currency | [react-countup](https://www.npmjs.com/package/react-countup) [react-number-format](https://github.com/s-yadav/react-number-format) [react-currency-input-field](https://github.com/cchanxzy/react-currency-input-field) |
 | Application Frameworks | [umi](https://github.com/umijs/umi/) [remix](https://github.com/remix-run/remix) [refine](https://github.com/pankod/refine) |
-| Flow-based UI | [pro-flow](https://github.com/yuce-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
+| Flow-based UI | [pro-flow](https://github.com/sue-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
 | Phone Input | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) [antd-phone-input](https://github.com/ArtyomVancyan/antd-phone-input/) |
-| AI Chat | [Yuce Design X](https://github.com/yuce-design/x) |
-| CLI Tool | [Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli) |
+| AI Chat | [Sue Design X](https://github.com/sue-design/x) |
+| CLI Tool | [Sue Design CLI](https://github.com/sue-design/sue-design-cli) |
 | PDF | [react-pdf](https://github.com/diegomura/react-pdf) [@react-pdf/renderer](https://github.com/diegomura/react-pdf) |
 | React Gesture | [use-gesture](https://use-gesture.netlify.app) |
 
@@ -50,7 +50,7 @@ There are some products to recommend for developer/designer/product manager.
 | Category          | Recommended Products                                                  |
 | ----------------- | --------------------------------------------------------------------- |
 | Documentation     | [🐦 Yuque](https://www.yuque.com/?chInfo=ch_antd)                     |
-| Icon              | [Iconfont](https://www.iconfont.cn/)                                  |
+| Icon              | [Lucide](https://lucide.dev) (`lucide-react`)                         |
 | Sketch plugin     | [Kitchen](https://kitchen.alipay.com)                                 |
 | Online Playground | [codesandbox](https://codesandbox.io/) [codepen](https://codepen.io/) |
 | Image Compressor  | [tinypng](https://tinypng.com/)                                       |

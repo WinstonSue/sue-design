@@ -79,7 +79,7 @@ See `token.md` for component token definitions.</ComponentTokenTable>
 
 Please ensure that the child elements of `Tooltip` can accept `onMouseEnter`, `onMouseLeave`, `onPointerEnter`, `onPointerLeave`, `onFocus`, `onClick` events.
 
-Please refer to https://github.com/yuce-design/yuce-design/issues/15909
+Please refer to https://github.com/sue-design/sue-design/issues/15909
 
 ### Why Tooltip not update content when close? {#faq-content-not-update}
 
@@ -94,7 +94,7 @@ Tooltip will cache content when it is closed to avoid flicker when content is up
 <img alt="no blink" height="50" src="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*KVx7QLOYwVsAAAAAAAAAAAAADrJ8AQ/original" />
 </div>
 
-If need update content when close, you can set `fresh` property ([#44830](https://github.com/yuce-design/yuce-design/issues/44830)):
+If need update content when close, you can set `fresh` property ([#44830](https://github.com/sue-design/sue-design/issues/44830)):
 
 ```jsx
 <Tooltip open={user} title={user?.name} fresh />

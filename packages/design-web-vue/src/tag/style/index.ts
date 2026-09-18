@@ -6,7 +6,7 @@ import { FastColor } from '@ant-design/fast-color'
 import { unit } from '@sue/cssinjs'
 import { AggregationColor } from '../../color-picker/color'
 import { isBright } from '../../color-picker/components/ColorPresets'
-import { resetComponent } from '../../style'
+import { resetComponent, resetLucideSvg } from '../../style'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 
 export interface ComponentToken {
@@ -144,7 +144,13 @@ const genBaseStyle: GenerateStyle<TagToken, CSSInterpolation> = (token) => {
       },
 
       // To ensure that a space will be placed between character and `Icon`.
-      [`> ${token.iconCls} + span, > span + ${token.iconCls}`]: {
+      '> svg': {
+        ...resetLucideSvg(),
+        verticalAlign: 'middle',
+        marginBlockEnd: '0.2em',
+      },
+
+      [`> ${token.iconCls} + span, > span + ${token.iconCls}, > svg + span, > span + svg`]: {
         marginInlineStart: paddingInline,
       },
     },

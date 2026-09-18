@@ -4,7 +4,7 @@ import type { ArrowOffsetToken } from '../../style/placementArrow'
 import type { ArrowToken } from '../../style/roundedArrow'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 import { unit } from '@sue/cssinjs'
-import { genFocusStyle, resetComponent } from '../../style'
+import { genFocusStyle, resetComponent, resetLucideSvg } from '../../style'
 import {
   initMoveMotion,
   initSlideMotion,
@@ -103,9 +103,11 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
         },
 
         [`&-trigger${antCls}-btn`]: {
-          [`& > ${iconCls}, & > ${antCls}-btn-icon > ${iconCls}`]: {
-            fontSize: fontSizeIcon,
-          },
+          [`& > ${iconCls}, & > ${antCls}-btn-icon > ${iconCls}, & > svg, & > ${antCls}-btn-icon > svg`]:
+            {
+              fontSize: fontSizeIcon,
+              ...resetLucideSvg(),
+            },
         },
 
         [`${componentCls}-wrap`]: {
@@ -239,6 +241,8 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
             minWidth: fontSize,
             marginInlineEnd: token.marginXS,
             fontSize: token.fontSizeSM,
+            ...resetLucideSvg(),
+            svg: resetLucideSvg(),
           },
 
           [`${menuCls}-title-content`]: {

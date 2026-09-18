@@ -10,10 +10,10 @@
   "license": "MIT",
   "sideEffects": [
     "./dist/sue.css",
-    "./dist/antd-with-locales.js",
-    "./dist/antd-with-locales.esm.js",
-    "./dist/antd.esm.js",
-    "./dist/antd.js"
+    "./dist/design-web-vue-with-locales.js",
+    "./dist/design-web-vue-with-locales.esm.js",
+    "./dist/design-web-vue.esm.js",
+    "./dist/design-web-vue.js"
   ],
   "exports": {
     ".": {
@@ -140,16 +140,16 @@
       "default": "./dist/theme/interface/components.js"
     },
     "./dist/sue.css": "./dist/sue.css",
-    "./dist/antd-with-locales.js": "./dist/antd-with-locales.js",
-    "./dist/antd-with-locales.esm.js": "./dist/antd-with-locales.esm.js",
-    "./dist/antd.esm.js": "./dist/antd.esm.js",
-    "./dist/antd.js": "./dist/antd.js",
+    "./dist/design-web-vue-with-locales.js": "./dist/design-web-vue-with-locales.js",
+    "./dist/design-web-vue-with-locales.esm.js": "./dist/design-web-vue-with-locales.esm.js",
+    "./dist/design-web-vue.esm.js": "./dist/design-web-vue.esm.js",
+    "./dist/design-web-vue.js": "./dist/design-web-vue.js",
     "./package.json": "./package.json"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
-  "unpkg": "dist/antd.js",
-  "jsdelivr": "dist/antd.js",
+  "unpkg": "dist/design-web-vue.js",
+  "jsdelivr": "dist/design-web-vue.js",
   "types": "./dist/index.d.ts",
   "files": [
     "README.md",

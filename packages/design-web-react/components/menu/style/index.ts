@@ -4,7 +4,7 @@ import { unit } from '@ant-design/cssinjs';
 import { FastColor } from '@ant-design/fast-color';
 import type { CssUtil } from 'antd-style';
 
-import { clearFix, resetComponent, resetIcon, textEllipsis } from '../../style';
+import { clearFix, resetComponent, resetIcon, resetLucideSvg, textEllipsis } from '../../style';
 import { genCollapseMotion, initSlideMotion, initZoomMotion } from '../../style/motion';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
@@ -408,6 +408,7 @@ const genMenuItemStyle: GenerateStyle<MenuToken, CSSObject> = (token) => {
 
       [`${componentCls}-item-icon`]: {
         ...resetIcon(),
+        ...resetLucideSvg(),
       },
 
       [`&${componentCls}-item-only-child`]: {

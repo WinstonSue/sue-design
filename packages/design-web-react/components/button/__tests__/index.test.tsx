@@ -271,7 +271,7 @@ describe('Button', () => {
 
     render(<Button type="primary" icon="search" />);
     expect(warnSpy).toHaveBeenCalledWith(
-      `Warning: [antd: Button] \`icon\` is using ReactNode instead of string naming in v4. Please check \`search\` at https://ant.design/components/icon`,
+      `Warning: [antd: Button] \`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`search\`.`,
     );
 
     warnSpy.mockRestore();

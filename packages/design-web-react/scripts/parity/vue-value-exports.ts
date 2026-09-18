@@ -153,7 +153,7 @@ export const VUE_INDEX_VALUE_EXPORTS = [
 
 /**
  * React-only value exports that are intentional (compat / internal).
- * Must not grow without updating PARITY.md.
+ * Must not grow without an explicit React-only reason.
  */
 export const REACT_INTENTIONAL_EXTRA_EXPORTS = [
   'unstableSetRender',

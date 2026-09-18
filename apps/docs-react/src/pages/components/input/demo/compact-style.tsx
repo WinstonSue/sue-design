@@ -27,7 +27,7 @@ const App: React.FC = () => (
     </Space.Compact>
     <Space.Compact>
       <Space.Addon>https://</Space.Addon>
-      <SearchIcon placeholder="input search text" allowClear />
+      <Search placeholder="input search text" allowClear />
     </Space.Compact>
     <Space.Compact style={{ width: '100%' }}>
       <Input defaultValue="Combine input and button" />

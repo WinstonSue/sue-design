@@ -7,27 +7,27 @@ title: For Agents
 tag: New
 ---
 
-本页面提供一段开箱即用的提示词，让任何 AI 编程 Agent 高效使用 Yuce Design。
+本页面提供一段开箱即用的提示词，让任何 AI 编程 Agent 高效使用 Sue Design。
 
 ## 复制这段 prompt {#copy-prompt}
 
 复制到你的 Agent 对话或自动化流程中。
 
 ```text
-这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/yuce-design/yuce-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Yuce Design。
+这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Sue Design。
 
 如果你可以安装 skills，请运行：
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 ## Agent 获得什么 {#what-the-agent-gets}
 
 ### CLI — 离线知识和项目工具 {#cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
 ```bash
@@ -52,7 +52,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 ### design.md — 设计语言上下文 {#design-md}
 
-[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Yuce Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
+[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
 
 完整参考：[design.md](/docs/react/design-md-cn)
 
@@ -65,7 +65,7 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }

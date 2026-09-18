@@ -122,7 +122,7 @@ Use when you need to jump to the page to view the complete list.
 ### Batch operations
 
 <ImagePreview>
-<img class="preview-img no-padding" src="https://github.com/yuce-design/yuce-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
+<img class="preview-img no-padding" src="https://github.com/sue-design/sue-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
 </ImagePreview>
 
 When the user checks the item, the batch operation mode is triggered, and the list toolbar calls out the batch operation toolbar.

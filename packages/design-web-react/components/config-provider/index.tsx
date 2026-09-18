@@ -47,7 +47,6 @@ import type {
   InputNumberConfig,
   InputPasswordConfig,
   InputSearchConfig,
-  ListConfig,
   MasonryConfig,
   MentionsConfig,
   MenuConfig,
@@ -63,7 +62,6 @@ import type {
   QRcodeConfig,
   RadioConfig,
   RangePickerConfig,
-  ResultConfig,
   RibbonConfig,
   SegmentedConfig,
   SelectConfig,
@@ -73,7 +71,6 @@ import type {
   SpinConfig,
   SplitterConfig,
   StatisticConfig,
-  StepsConfig,
   SwitchStyleConfig,
   TableConfig,
   TabsConfig,
@@ -87,7 +84,6 @@ import type {
   TransferConfig,
   TreeConfig,
   TreeSelectConfig,
-  TypographyConfig,
   UploadConfig,
   Variant,
   WaveConfig,
@@ -234,20 +230,16 @@ export interface ConfigProviderProps {
   collapse?: CollapseConfig;
   divider?: DividerConfig;
   drawer?: DrawerConfig;
-  typography?: TypographyConfig;
   editableText?: ComponentStyleConfig;
   skeleton?: SkeletonConfig;
   spin?: SpinConfig;
   segmented?: SegmentedConfig;
   statistic?: StatisticConfig;
-  steps?: StepsConfig;
   image?: ImageConfig;
   layout?: ComponentStyleConfig;
-  list?: ListConfig;
   mentions?: MentionsConfig;
   modal?: ModalConfig;
   progress?: ProgressConfig;
-  result?: ResultConfig;
   slider?: SliderConfig;
   masonry?: MasonryConfig;
   breadcrumb?: BreadcrumbConfig;
@@ -387,21 +379,17 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     carousel,
     cascader,
     collapse,
-    typography,
     editableText,
     checkbox,
     descriptions,
     divider,
     drawer,
     skeleton,
-    steps,
     image,
     layout,
-    list,
     mentions,
     modal,
     progress,
-    result,
     slider,
     breadcrumb,
     masonry,
@@ -512,14 +500,12 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     carousel,
     cascader,
     collapse,
-    typography,
     editableText,
     checkbox,
     descriptions,
     divider,
     drawer,
     skeleton,
-    steps,
     image,
     input,
     inputPassword,
@@ -527,11 +513,9 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     textArea,
     otp,
     layout,
-    list,
     mentions,
     modal,
     progress,
-    result,
     slider,
     breadcrumb,
     masonry,

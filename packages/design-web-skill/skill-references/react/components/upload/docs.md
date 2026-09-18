@@ -53,10 +53,10 @@ Common props ref：[Common props](../../docs/react/common-props.md)
 | defaultFileList | Default list of files that have been uploaded | object\[] | - |  | × |
 | directory | Support upload whole directory ([caniuse](https://caniuse.com/#feat=input-file-directory)) | boolean | false |  | × |
 | disabled | Disable upload button. When customizing Upload children, please pass the `disabled` attribute to the child node at the same time to ensure the disabled rendering effect is consistent. | boolean | false |  | × |
-| fileList | List of files that have been uploaded (controlled). Here is a common issue [#2423](https://github.com/yuce-design/yuce-design/issues/2423) when using it | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | List of files that have been uploaded (controlled). Here is a common issue [#2423](https://github.com/sue-design/sue-design/issues/2423) when using it | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | Set request headers, valid above IE10 | object | - |  | × |
 | iconRender | Custom show icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | [(inside implementation)](https://github.com/yuce-design/yuce-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | [(inside implementation)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
 | itemRender | Custom item of uploadList | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | Built-in stylesheets, support for four types: `text`, `picture`, `picture-card` or `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | Limit the number of uploaded files. Will replace current one when `maxCount` is `1` | number | - | 4.10.0 | × |
@@ -198,14 +198,14 @@ For compatible case, we return File object when `beforeUpload` return `false`. I
 
 Chrome update will also break native upload. Please restart Chrome to finish the upload job.
 
-<img alt="click restart button on Chrome" src="https://github.com/yuce-design/yuce-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="click restart button on Chrome" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
 
 Ref:
 
-- [#48007](https://github.com/yuce-design/yuce-design/issues/48007)
-- [#32672](https://github.com/yuce-design/yuce-design/issues/32672)
-- [#32913](https://github.com/yuce-design/yuce-design/issues/32913)
-- [#33988](https://github.com/yuce-design/yuce-design/issues/33988)
+- [#48007](https://github.com/sue-design/sue-design/issues/48007)
+- [#32672](https://github.com/sue-design/sue-design/issues/32672)
+- [#32913](https://github.com/sue-design/sue-design/issues/32913)
+- [#33988](https://github.com/sue-design/sue-design/issues/33988)
 
 ### Can still select files when uploading a folder in Safari? {#faq-safari-folder-upload}
 

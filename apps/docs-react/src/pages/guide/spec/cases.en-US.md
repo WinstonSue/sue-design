@@ -1,12 +1,12 @@
 ---
-group: Yuce Design
+group: Sue Design
 order: 2
 title: Cases
 ---
 
-Starting in April 2015, more and more products of Ant Financial follow Yuce Design specification, covering multiple business lines and more than 80 applications. Designed for enterprise-class complex UIs, used by both professional and non-professional designers, Yuce Design has a low learning curve that helps you get started fast and achieve rapid results.
+Starting in April 2015, more and more products of Ant Financial follow Sue Design specification, covering multiple business lines and more than 80 applications. Designed for enterprise-class complex UIs, used by both professional and non-professional designers, Sue Design has a low learning curve that helps you get started fast and achieve rapid results.
 
-Currently, there are many products and sites using Yuce Design. If your solutions are using Yuce Design, please [leave us a message](https://github.com/yuce-design/yuce-design/issues/477).
+Currently, there are many products and sites using Sue Design. If your solutions are using Sue Design, please [leave us a message](https://github.com/sue-design/sue-design/issues/477).
 
 ## Best Practices
 
@@ -28,13 +28,13 @@ OceanBase Cloud is a distributed relational database in a real sense, and OceanB
 
 ![OceanBase Cloud Platform](https://gw.alipayobjects.com/zos/rmsportal/OYGCAlMwSWkdaKfxIDtz.png)
 
-### Yuce Design Pro
+### Sue Design Pro
 
-Based on Yuce Design's design values, Yuce Design Pro is an enterprise-class frontend/design solution that continues to build up and refine typical template/business components/ancillary design resources based on design specifications and foundation components, Further enhance the experience of "users" and "designers" in the design and development of enterprise-class product design.
+Based on Sue Design's design values, Sue Design Pro is an enterprise-class frontend/design solution that continues to build up and refine typical template/business components/ancillary design resources based on design specifications and foundation components, Further enhance the experience of "users" and "designers" in the design and development of enterprise-class product design.
 
 [Visit](https://pro.ant.design)
 
-![Yuce Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
+![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
 ### Alibaba Cloud StreamCompute
 

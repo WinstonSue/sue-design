@@ -1,6 +1,6 @@
 import type { CSSObject } from '@ant-design/cssinjs';
 
-import { resetComponent } from '../../style';
+import { resetComponent, resetLucideSvg } from '../../style';
 import { genCompactItemStyle } from '../../style/compact-item';
 import { genStyleHooks } from '../../theme/internal';
 import type { FullToken, GenerateStyle } from '../../theme/internal';
@@ -49,6 +49,8 @@ const genSpaceAddonStyle: GenerateStyle<AddonToken, CSSObject> = (token) => {
         borderWidth: lineWidth,
         borderStyle: lineType,
         borderRadius,
+
+        svg: resetLucideSvg(),
 
         '&:hover': {
           zIndex: 0,

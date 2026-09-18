@@ -12,7 +12,7 @@ group:
 
 标记了一个（或封装一组）操作命令，响应用户点击行为，触发相应的业务逻辑。
 
-在 Yuce Design 中我们提供了五种按钮。
+在 Sue Design 中我们提供了五种按钮。
 
 - 🔵 主按钮：用于主行动点，一个操作区域只能有一个主按钮。
 - ⚪️ 默认按钮：用于没有主次之分的一组行动点。
@@ -128,4 +128,4 @@ group:
 
 ## 设计指引 {#design-guide}
 
-- [我的按钮究竟该放哪儿！？| Yuce Design 4.0 系列分享](https://zhuanlan.zhihu.com/p/109644406)
+- [我的按钮究竟该放哪儿！？| Sue Design 4.0 系列分享](https://zhuanlan.zhihu.com/p/109644406)

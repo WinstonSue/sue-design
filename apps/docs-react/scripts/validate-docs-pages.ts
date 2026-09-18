@@ -11,7 +11,7 @@ const ROOT = path.resolve(__dirname, '..')
 const COMPONENTS = path.join(ROOT, 'src/pages/components')
 const BARREL = path.resolve(ROOT, '../../packages/design-web-react/components/index.ts')
 
-/** PARITY.md: not barrel-exported from design-web-react */
+/** Not barrel-exported from design-web-react (align with Vue public API). */
 const FORBIDDEN = new Set(['Typography', 'Grid', 'List', 'Result', 'Steps'])
 
 const strict = process.argv.includes('--strict')

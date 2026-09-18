@@ -1,81 +1,24 @@
 import type { ReactNode } from 'react'
-import { lazy, Suspense, useMemo } from 'react'
+import { useMemo } from 'react'
+import { Anchor } from '@sue/design-web-react'
+import { CodeDemo } from './CodeDemo'
 import { ComponentTokenTable } from './ComponentTokenTable'
-import { DemoErrorBoundary } from './DemoErrorBoundary'
+import { ComponentOverview } from './ComponentOverview'
+import { InstallDependencies } from './InstallDependencies'
 
-const demoLoaders = import.meta.glob<{ default: React.ComponentType }>(
-  '/src/pages/**/demo/*.{tsx,ts}',
-)
-
-function lazyDemo(loader: () => Promise<{ default: React.ComponentType } | React.ComponentType>) {
-  return lazy(async () => {
-    const mod = await loader()
-    if (mod && typeof mod === 'object' && 'default' in mod && mod.default)
-      return mod as { default: React.ComponentType }
-    if (typeof mod === 'function')
-      return { default: mod as React.ComponentType }
-    return {
-      default: function DemoLoadFailed() {
-        return <p className="docs-react-demo--missing">Demo has no default export</p>
-      },
-    }
-  })
-}
-
-function normalizeSrc(src: string) {
-  const trimmed = src.trim()
-  if (trimmed.startsWith('/src/pages/'))
-    return trimmed
-  if (trimmed.startsWith('/components/'))
-    return `/src/pages${trimmed}`
-  if (trimmed.startsWith('components/'))
-    return `/src/pages/${trimmed}`
-  return `/src/pages/${trimmed.replace(/^\.\//, '')}`
-}
-
-export function CodeDemo(props: { src: string; title?: string; debug?: boolean }) {
-  const { src, title, debug } = props
-  if (debug && import.meta.env.PROD)
-    return null
-
-  const normalized = normalizeSrc(src)
-  let loader = demoLoaders[normalized] ?? demoLoaders[`${normalized.replace(/\.tsx$/, '.ts')}`]
-  if (!loader && !/\.(tsx|ts)$/.test(normalized)) {
-    loader = demoLoaders[`${normalized}.tsx`] ?? demoLoaders[`${normalized}.ts`]
-  }
-
-  const LazyDemo = useMemo(() => {
-    if (!loader)
-      return null
-    return lazyDemo(loader as () => Promise<{ default: React.ComponentType } | React.ComponentType>)
-  }, [loader])
-
-  if (!LazyDemo) {
-    if (/\/demo\/_/.test(normalized))
-      return null
-    return (
-      <div className="docs-react-demo docs-react-demo--missing">
-        <p>Demo not found: {normalized}</p>
-      </div>
-    )
-  }
-
-  return (
-    <div className="docs-react-demo">
-      {title ? <div className="docs-react-demo-title">{title}</div> : null}
-      <DemoErrorBoundary name={normalized}>
-        <Suspense fallback={<div>Loading demo…</div>}>
-          <LazyDemo />
-        </Suspense>
-      </DemoErrorBoundary>
-    </div>
-  )
+export interface DocHeaderItem {
+  title: string
+  level: number
+  slug: string
+  children?: DocHeaderItem[]
 }
 
 const DEMO_OPEN = /<demo\b([^>]*)>([\s\S]*?)<\/demo>/gi
 const DEMO_SELF = /<demo\b([^>]*)\/\s*>/gi
 const TOKEN_OPEN = /<ComponentTokenTable\b([^>]*)>([\s\S]*?)<\/ComponentTokenTable>/gi
 const TOKEN_SELF = /<ComponentTokenTable\b([^>]*)\/\s*>/gi
+const OVERVIEW_RE = /<ComponentOverview\b([^>]*)>([\s\S]*?)<\/ComponentOverview>|<ComponentOverview\b([^>]*)\/\s*>/gi
+const INSTALL_RE = /<InstallDependencies\b([^>]*)>([\s\S]*?)<\/InstallDependencies>|<InstallDependencies\b([^>]*)\/\s*>/gi
 
 function parseAttrs(attrStr: string): Record<string, string> {
   const attrs: Record<string, string> = {}
@@ -89,13 +32,14 @@ function parseAttrs(attrStr: string): Record<string, string> {
 type Marker =
   | { kind: 'demo'; index: number; length: number; attrs: Record<string, string>; inner: string }
   | { kind: 'token'; index: number; length: number; attrs: Record<string, string> }
+  | { kind: 'overview'; index: number; length: number }
+  | { kind: 'install'; index: number; length: number; attrs: Record<string, string> }
 
 function collectMarkers(html: string): Marker[] {
   const markers: Marker[] = []
   const pushDemo = (re: RegExp, self: boolean) => {
     re.lastIndex = 0
     let m: RegExpExecArray | null
-    // eslint-disable-next-line no-cond-assign
     while ((m = re.exec(html)) !== null) {
       markers.push({
         kind: 'demo',
@@ -109,7 +53,6 @@ function collectMarkers(html: string): Marker[] {
   const pushToken = (re: RegExp) => {
     re.lastIndex = 0
     let m: RegExpExecArray | null
-    // eslint-disable-next-line no-cond-assign
     while ((m = re.exec(html)) !== null) {
       markers.push({
         kind: 'token',
@@ -123,8 +66,29 @@ function collectMarkers(html: string): Marker[] {
   pushDemo(DEMO_SELF, true)
   pushToken(TOKEN_OPEN)
   pushToken(TOKEN_SELF)
+  OVERVIEW_RE.lastIndex = 0
+  let om: RegExpExecArray | null
+  while ((om = OVERVIEW_RE.exec(html)) !== null) {
+    markers.push({ kind: 'overview', index: om.index, length: om[0].length })
+  }
+  INSTALL_RE.lastIndex = 0
+  let im: RegExpExecArray | null
+  while ((im = INSTALL_RE.exec(html)) !== null) {
+    markers.push({
+      kind: 'install',
+      index: im.index,
+      length: im[0].length,
+      attrs: parseAttrs(im[1] || im[3] || ''),
+    })
+  }
   markers.sort((a, b) => a.index - b.index)
   return markers
+}
+
+function truthy(value?: string) {
+  if (value == null)
+    return false
+  return value === '' || value === 'true' || value === '1'
 }
 
 function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
@@ -150,6 +114,10 @@ function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
           src={marker.attrs.src}
           title={marker.inner.trim() || undefined}
           debug={marker.attrs.debug !== undefined}
+          iframe={marker.attrs.iframe}
+          simplify={truthy(marker.attrs.simplify) || marker.attrs.simplify === ''}
+          compact={truthy(marker.attrs.compact) || marker.attrs.compact === ''}
+          background={marker.attrs.background}
         />,
       )
     }
@@ -158,6 +126,20 @@ function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
         <ComponentTokenTable
           key={`${keyPrefix}-token-${i}`}
           component={marker.attrs.component}
+        />,
+      )
+    }
+    else if (marker.kind === 'overview') {
+      nodes.push(<ComponentOverview key={`${keyPrefix}-overview-${i}`} />)
+    }
+    else if (marker.kind === 'install') {
+      nodes.push(
+        <InstallDependencies
+          key={`${keyPrefix}-install-${i}`}
+          npm={marker.attrs.npm}
+          yarn={marker.attrs.yarn}
+          pnpm={marker.attrs.pnpm}
+          bun={marker.attrs.bun}
         />,
       )
     }
@@ -176,14 +158,25 @@ function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
   return nodes
 }
 
+function toAnchorItems(headers: DocHeaderItem[]): { key: string; href: string; title: string; children?: ReturnType<typeof toAnchorItems> }[] {
+  return headers.map(header => ({
+    key: header.slug,
+    href: `#${header.slug}`,
+    title: header.title,
+    children: header.children?.length ? toAnchorItems(header.children) : undefined,
+  }))
+}
+
 export function MdDocPage(props: {
   html: string
   frontmatter: Record<string, unknown>
   title: string
+  headers?: DocHeaderItem[]
 }) {
-  const { html, title, frontmatter } = props
+  const { html, title, frontmatter, headers = [] } = props
   const subtitle = typeof frontmatter.subtitle === 'string' ? frontmatter.subtitle : ''
   const nodes = useMemo(() => renderHtmlChunk(html, title || 'doc'), [html, title])
+  const anchorItems = useMemo(() => toAnchorItems(headers), [headers])
 
   return (
     <article className="docs-react-doc">
@@ -192,6 +185,23 @@ export function MdDocPage(props: {
         {subtitle ? <p className="docs-react-doc-subtitle">{subtitle}</p> : null}
       </header>
       {nodes}
+      {anchorItems.length
+        ? (
+            <DocToc items={anchorItems} />
+          )
+        : null}
     </article>
+  )
+}
+
+function DocToc(props: { items: ReturnType<typeof toAnchorItems> }) {
+  return (
+    <aside className="docs-react-toc">
+      <Anchor
+        affix={false}
+        offsetTop={80}
+        items={props.items}
+      />
+    </aside>
   )
 }

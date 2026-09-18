@@ -49,7 +49,7 @@
 
 ### 浏览器引入
 
-在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `antd`。
+在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebVue`。
 
 推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `sue.css`）：
 
@@ -58,11 +58,9 @@ import '@sue/design-spec/reset.css'
 import '@sue/design-web-vue/dist/sue.css'
 ```
 
-浏览器 CDN 场景可仍使用历史 `antdv-next` 构建产物（仅作参考，不保证与当前 `@sue/design-web-vue` 同步）：
-
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
-> 注意：`antd.js`  依赖 `vue`、`dayjs`，请确保提前引入这些文件。
+> 注意：`design-web-vue.js` 依赖 `vue`、`dayjs`，请确保提前引入这些文件。
 
 ```html
 <!doctype html>
@@ -71,9 +69,8 @@ import '@sue/design-web-vue/dist/sue.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>浏览器引入 Demo</title>
-    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/sue.css -->
-    <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -92,7 +89,7 @@ import '@sue/design-web-vue/dist/sue.css'
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
@@ -102,7 +99,7 @@ import '@sue/design-web-vue/dist/sue.css'
           };
         },
       });
-      app.use(antd.default);
+      app.use(SueDesignWebVue.default);
       app.mount("#app");
     </script>
   </body>

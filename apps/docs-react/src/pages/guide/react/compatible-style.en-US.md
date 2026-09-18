@@ -7,14 +7,14 @@ title: CSS Compatible
 
 ## Default Style Compatibility
 
-Yuce Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). If you need to be compatible with legacy browsers, please perform downgrade processing according to actual needs:
+Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). If you need to be compatible with legacy browsers, please perform downgrade processing according to actual needs:
 
 | Feature | antd version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- | --- | --- | --- | --- |
 | [:where Selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=5.0.0` | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=5.0.0` | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-If you need to support older browsers, please use `@yuce-design/cssinjs` [StyleProvider](https://github.com/yuce-design/cssinjs#styleprovider) for degradation handling according to your actual requirements.
+If you need to support older browsers, please use `@sue-design/cssinjs` [StyleProvider](https://github.com/sue-design/cssinjs#styleprovider) for degradation handling according to your actual requirements.
 
 ## `:where` in selector
 
@@ -24,10 +24,10 @@ If you need to support older browsers, please use `@yuce-design/cssinjs` [StyleP
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Yuce Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@yuce-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 // Config `hashPriority` to `high` instead of default `low`
 // Which will remove `:where` wrapper
@@ -70,10 +70,10 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Yuce Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers, you can configure `transformers` through the `StyleProvider` of `@yuce-design/cssinjs`:
+To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers, you can configure `transformers` through the `StyleProvider` of `@sue-design/cssinjs`:
 
 ```tsx
-import { legacyLogicalPropertiesTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { legacyLogicalPropertiesTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 // `transformers` provides a way to transform CSS properties
 export default () => (
@@ -103,10 +103,10 @@ When toggled, styles will downgrade CSS logical properties:
 - Minimum Chrome Version Supported: 99
 - Default Enabled: No
 
-Yuce Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
+Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
@@ -130,7 +130,7 @@ antd styles will be encapsulated in `@layer` to lower the priority:
 
 ⚠️ zeroRuntime Scenario Notes (Added in 6.0.0)
 
-When `zeroRuntime` is enabled, Yuce Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+When `zeroRuntime` is enabled, Sue Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
 
 ```css
 /* global.css / app.css */
@@ -157,7 +157,7 @@ If you cannot use the `@import ... layer()` syntax, you may wrap the content dur
 Some styles rely on browser prefixes for compatibility. The `autoPrefixer` transformer can automatically add browser prefixes to styles, ensuring they work properly across different browsers.
 
 ```tsx | pure
-import { autoPrefixTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { autoPrefixTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider transformers={[autoPrefixTransformer]}>
@@ -183,7 +183,7 @@ The final transformed styles:
 In responsive web development, there is a need for a convenient and flexible way to achieve page adaptation and responsive design. The `px2remTransformer` transformer can quickly and accurately convert pixel units in style sheets to rem units relative to the root element (HTML tag), enabling the implementation of adaptive and responsive layouts.
 
 ```tsx
-import { px2remTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { px2remTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -226,14 +226,14 @@ The resulting transformed styles:
 | precision | Decimal places for the converted value | `number` | 5 |
 | mediaQuery | Whether to convert px in media queries | `boolean` | false |
 
-For more details, please refer to: [px2rem.ts#Options](https://github.com/yuce-design/cssinjs/blob/master/src/transformers/px2rem.ts)
+For more details, please refer to: [px2rem.ts#Options](https://github.com/sue-design/cssinjs/blob/master/src/transformers/px2rem.ts)
 
 ## Shadow DOM Usage
 
-Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@yuce-design/cssinjs` to configure the `container` property to set the insertion position:
+Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@sue-design/cssinjs` to configure the `container` property to set the insertion position:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { createRoot } from 'react-dom/client';
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' });
@@ -257,7 +257,7 @@ In some cases, you may need antd to coexist with other style libraries, such as 
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider layer>
@@ -298,7 +298,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `an
 
 ### reset.css and sue.css
 
-If you are using Yuce Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
+If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
 
 ```css
 /* Both reset.css and sue.css must specify a layer */
@@ -313,7 +313,7 @@ If you are using Yuce Design’s `reset.css`, you need to assign it to a specifi
 
 This ensures that:
 
-- reset.css will not override Yuce Design styles that have been lowered via @layer
+- reset.css will not override Sue Design styles that have been lowered via @layer
 - sue.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
 - Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
 

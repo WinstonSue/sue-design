@@ -5,7 +5,7 @@ order: 4
 title: 使用自定义日期库
 ---
 
-Yuce Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题。Day.js 相比于 moment 使用了不可变数据结构，性能更快，体积仅 2KB，API 设计完全一致。你可以很方便的改用其他自定义日期库如（[moment](http://momentjs.com/)、[date-fns](https://date-fns.org)、[luxon](https://moment.github.io/luxon/)）。在这里我们提供了两种方式来实现替换:
+Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题。Day.js 相比于 moment 使用了不可变数据结构，性能更快，体积仅 2KB，API 设计完全一致。你可以很方便的改用其他自定义日期库如（[moment](http://momentjs.com/)、[date-fns](https://date-fns.org)、[luxon](https://moment.github.io/luxon/)）。在这里我们提供了两种方式来实现替换:
 
 ## 自定义组件
 
@@ -95,11 +95,11 @@ export { default as TimePicker } from './TimePicker';
 
 ## antd-moment-webpack-plugin
 
-我们还提供另一种实现方式。使用 `@yuce-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@yuce-design/moment-webpack-plugin](https://github.com/yuce-design/antd-moment-webpack-plugin)。
+我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin)。
 
 ```js
 // webpack-config.js
-const AntdMomentWebpackPlugin = require('@yuce-design/moment-webpack-plugin');
+const AntdMomentWebpackPlugin = require('@sue-design/moment-webpack-plugin');
 
 module.exports = {
   // ...

@@ -184,7 +184,7 @@ Determine whether to group according to the number of settings items:
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design standard login template
+Sue Design standard login template
 
 #### [Template - Register](https://preview.pro.ant.design/user/register)
 
@@ -192,14 +192,14 @@ Yuce Design standard login template
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design standard registration template
+Sue Design standard registration template
 
 ## Design Suggestions
 
 ### Preparation
 
 - The core of a form page consists of form items. It is recommended to familiarize yourself with the [basic rules of forms](/components/form/) before designing;
-- Organize the information types involved in the user's current information entry tasks, and determine the components to be used according to the [Yuce Design data entry rules](/docs/spec/data-entry/).
+- Organize the information types involved in the user's current information entry tasks, and determine the components to be used according to the [Sue Design data entry rules](/docs/spec/data-entry/).
 
 ### Layout Methods
 
@@ -256,7 +256,6 @@ The determination of which layout method to use is similar to the [Detail Page](
 ### Which Modules or Components to Use
 
 - [Form](/components/form-cn#header)
-- [Steps](/components/steps-cn#header)
 
 ### External Reference
 

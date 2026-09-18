@@ -2,7 +2,7 @@
 
 公司内部 React 组件源码包，作为 `@sue/design-web-react` 的统一组件库入口维护。
 
-与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`sue` 前缀与 Sue 扩展 API。对照矩阵见 [`docs/PARITY.md`](./docs/PARITY.md)。
+与 Vue 包 [`@sue/design-web-vue`](../design-web-vue) 对齐：同一套公共导出、ConfigProvider、`sue` 前缀与 Sue 扩展 API。对照矩阵见 [`scripts/parity/vue-value-exports.ts`](./scripts/parity/vue-value-exports.ts)。
 
 ## 项目定位
 
@@ -19,7 +19,7 @@ core（高频）：`Button`, `Tooltip`, `Select`, `Radio`, `Input`, `Form`, `Tab
 
 extended 另含 Sue 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.Confirm`, `ButtonLoading`, `BorderBeam`, `Masonry` 等（完整清单以 Vue README / `scripts/parity/vue-value-exports.ts` 为准）。
 
-**不对外导出**（相对上游 antd）：`List`, `Result`, `Steps`, `Typography`, `Grid`（源码可保留；请用 `EditableText` / `Row`+`Col` 等）。
+**不对外导出**（相对上游 antd）：`Grid`（公开 API 是 `Row` / `Col` / `useBreakpoint`）。`List` / `Result` 已移除；`Steps` 仅作为 Timeline 内部实现；`Typography` 仅作为 EditableText 内部实现。
 
 ## 样式接入
 

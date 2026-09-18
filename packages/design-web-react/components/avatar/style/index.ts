@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { unit } from '@ant-design/cssinjs';
 import type { CSSObject } from '@ant-design/cssinjs';
 
-import { resetComponent } from '../../style';
+import { resetComponent, resetLucideSvg } from '../../style';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
 
@@ -123,6 +123,7 @@ const genBaseStyle: GenerateStyle<AvatarToken, CSSObject> = (token) => {
       [`> ${iconCls}`]: {
         margin: 0,
       },
+      '> svg': resetLucideSvg(),
     },
   });
 

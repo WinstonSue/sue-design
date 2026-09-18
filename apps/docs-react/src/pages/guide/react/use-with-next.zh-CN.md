@@ -54,15 +54,15 @@ export default Home;
 
 如果你在 Next.js 当中使用了 App Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
-1. 安装 `@yuce-design/nextjs-registry`
+1. 安装 `@sue-design/nextjs-registry`
 
-<InstallDependencies npm='$ npm install @yuce-design/nextjs-registry --save' yarn='$ yarn add @yuce-design/nextjs-registry' pnpm='$ pnpm install @yuce-design/nextjs-registry --save' bun='$ bun add @yuce-design/nextjs-registry'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/nextjs-registry --save' yarn='$ yarn add @sue-design/nextjs-registry' pnpm='$ pnpm install @sue-design/nextjs-registry --save' bun='$ bun add @sue-design/nextjs-registry'></InstallDependencies>
 
 2. 在 `app/layout.tsx` 中使用
 
 ```tsx
 import React from 'react';
-import { AntdRegistry } from '@yuce-design/nextjs-registry';
+import { AntdRegistry } from '@sue-design/nextjs-registry';
 
 const RootLayout = ({ children }: React.PropsWithChildren) => (
   <html lang="en">
@@ -80,27 +80,27 @@ export default RootLayout;
 注意: Next.js App Router 当前不支持直接使用 `.` 引入的子组件，如 `<Select.Option />`、`<Typography.Text />` 等，需要从路径引入这些子组件来避免错误。
 :::
 
-更多详细的细节可以参考 [with-nextjs-app-router-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-app-router-inline-style)。
+更多详细的细节可以参考 [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style)。
 
 ## 使用 Pages Router
 
 如果你在 Next.js 当中使用了 Pages Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
-1. 安装 `@yuce-design/cssinjs@2.x`
+1. 安装 `@sue-design/cssinjs@2.x`
 
 > 开发者注意事项：
 >
-> 请注意，安装 `@yuce-design/cssinjs` 时必须确保版本号跟 `antd` 本地的 `node_modules` 中的 `@yuce-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @yuce-design/cssinjs` 命令查看本地版本）
+> 请注意，安装 `@sue-design/cssinjs` 时必须确保版本号跟 `antd` 本地的 `node_modules` 中的 `@sue-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @sue-design/cssinjs` 命令查看本地版本）
 >
-> <img width="514" alt="image" src="https://github.com/yuce-design/yuce-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
 
-<InstallDependencies npm='$ npm install @yuce-design/cssinjs --save' yarn='$ yarn add @yuce-design/cssinjs' pnpm='$ pnpm install @yuce-design/cssinjs --save' bun='$ bun add @yuce-design/cssinjs'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
 2. 改写 `pages/_document.tsx`
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 import type { DocumentContext } from 'next/document';
 
@@ -191,4 +191,4 @@ const Home = () => (
 export default Home;
 ```
 
-更多详细的细节可以参考 [with-nextjs-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)。
+更多详细的细节可以参考 [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)。

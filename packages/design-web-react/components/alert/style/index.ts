@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import type { CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
 
-import { genFocusStyle, resetComponent } from '../../style';
+import { genFocusStyle, resetComponent, resetLucideSvg } from '../../style';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks } from '../../theme/internal';
 
@@ -83,6 +83,7 @@ export const genBaseStyle: GenerateStyle<AlertToken, CSSObject> = (token) => {
       [`${componentCls}-icon`]: {
         marginInlineEnd: marginXS,
         lineHeight: 0,
+        svg: resetLucideSvg(),
       },
 
       '&-description': {

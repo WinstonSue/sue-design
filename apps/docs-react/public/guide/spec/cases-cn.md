@@ -1,8 +1,8 @@
 # 实践案例
 
-从 2015 年 4 月起，Yuce Design 在蚂蚁集团中后台产品线迅速推广，对接多条业务线，覆盖系统 800 个以上。定位于中台业务的 Yuce Design 兼顾专业和非专业的设计人员，具有学习成本低、上手速度快、实现效果好等特点，并且提供从界面设计到前端开发的全链路生态，可以大大提升设计和开发的效率。
+从 2015 年 4 月起，Sue Design 在蚂蚁集团中后台产品线迅速推广，对接多条业务线，覆盖系统 800 个以上。定位于中台业务的 Sue Design 兼顾专业和非专业的设计人员，具有学习成本低、上手速度快、实现效果好等特点，并且提供从界面设计到前端开发的全链路生态，可以大大提升设计和开发的效率。
 
-Yuce Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，[欢迎留言](https://github.com/yuce-design/yuce-design/issues/477)。
+Sue Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，[欢迎留言](https://github.com/sue-design/sue-design/issues/477)。
 
 ## 最佳实践
 
@@ -30,13 +30,13 @@ OceanBase 是一款真正意义上的云端分布式关系型数据库，而 Oce
 
 ![语雀](https://gw.alipayobjects.com/zos/rmsportal/doPiJWqbRNWCrHPBOcuo.png)
 
-### Yuce Design Pro
+### Sue Design Pro
 
-Yuce Design Pro 是一个企业级中后台前端/设计解决方案，秉承 Yuce Design 的设计价值观，致力于在设计规范和基础组件的基础上，继续向上构建，提炼出典型模板/业务组件/配套设计资源，进一步提升企业级中后台产品设计研发过程中的「用户」和「设计者」的体验。
+Sue Design Pro 是一个企业级中后台前端/设计解决方案，秉承 Sue Design 的设计价值观，致力于在设计规范和基础组件的基础上，继续向上构建，提炼出典型模板/业务组件/配套设计资源，进一步提升企业级中后台产品设计研发过程中的「用户」和「设计者」的体验。
 
 [立即访问](https://pro.ant.design)
 
-![Yuce Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
+![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
 ### 阿里云流计算
 

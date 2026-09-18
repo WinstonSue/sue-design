@@ -575,14 +575,14 @@ URL: https://www.ylib.design/guide/react/compatible-style.md
 
 ## Default Style Compatibility
 
-Yuce Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). If you need to be compatible with legacy browsers, please perform downgrade processing according to actual needs:
+Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). If you need to be compatible with legacy browsers, please perform downgrade processing according to actual needs:
 
 | Feature | antd version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- | --- | --- | --- | --- |
 | [:where Selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=5.0.0` | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=5.0.0` | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-If you need to support older browsers, please use `@yuce-design/cssinjs` [StyleProvider](https://github.com/yuce-design/cssinjs#styleprovider) for degradation handling according to your actual requirements.
+If you need to support older browsers, please use `@sue-design/cssinjs` [StyleProvider](https://github.com/sue-design/cssinjs#styleprovider) for degradation handling according to your actual requirements.
 
 ## `:where` in selector
 
@@ -592,10 +592,10 @@ If you need to support older browsers, please use `@yuce-design/cssinjs` [StyleP
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Yuce Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@yuce-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 // Config `hashPriority` to `high` instead of default `low`
 // Which will remove `:where` wrapper
@@ -638,10 +638,10 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Yuce Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers, you can configure `transformers` through the `StyleProvider` of `@yuce-design/cssinjs`:
+To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers, you can configure `transformers` through the `StyleProvider` of `@sue-design/cssinjs`:
 
 ```tsx
-import { legacyLogicalPropertiesTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { legacyLogicalPropertiesTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 // `transformers` provides a way to transform CSS properties
 export default () => (
@@ -671,10 +671,10 @@ When toggled, styles will downgrade CSS logical properties:
 - Minimum Chrome Version Supported: 99
 - Default Enabled: No
 
-Yuce Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
+Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
@@ -698,7 +698,7 @@ antd styles will be encapsulated in `@layer` to lower the priority:
 
 ⚠️ zeroRuntime Scenario Notes (Added in 6.0.0)
 
-When `zeroRuntime` is enabled, Yuce Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+When `zeroRuntime` is enabled, Sue Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
 
 ```css
 /* global.css / app.css */
@@ -725,7 +725,7 @@ If you cannot use the `@import ... layer()` syntax, you may wrap the content dur
 Some styles rely on browser prefixes for compatibility. The `autoPrefixer` transformer can automatically add browser prefixes to styles, ensuring they work properly across different browsers.
 
 ```tsx | pure
-import { autoPrefixTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { autoPrefixTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider transformers={[autoPrefixTransformer]}>
@@ -751,7 +751,7 @@ The final transformed styles:
 In responsive web development, there is a need for a convenient and flexible way to achieve page adaptation and responsive design. The `px2remTransformer` transformer can quickly and accurately convert pixel units in style sheets to rem units relative to the root element (HTML tag), enabling the implementation of adaptive and responsive layouts.
 
 ```tsx
-import { px2remTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { px2remTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -794,14 +794,14 @@ The resulting transformed styles:
 | precision | Decimal places for the converted value | `number` | 5 |
 | mediaQuery | Whether to convert px in media queries | `boolean` | false |
 
-For more details, please refer to: [px2rem.ts#Options](https://github.com/yuce-design/cssinjs/blob/master/src/transformers/px2rem.ts)
+For more details, please refer to: [px2rem.ts#Options](https://github.com/sue-design/cssinjs/blob/master/src/transformers/px2rem.ts)
 
 ## Shadow DOM Usage
 
-Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@yuce-design/cssinjs` to configure the `container` property to set the insertion position:
+Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@sue-design/cssinjs` to configure the `container` property to set the insertion position:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { createRoot } from 'react-dom/client';
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' });
@@ -825,7 +825,7 @@ In some cases, you may need antd to coexist with other style libraries, such as 
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider layer>
@@ -866,7 +866,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `an
 
 ### reset.css and sue.css
 
-If you are using Yuce Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
+If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
 
 ```css
 /* Both reset.css and sue.css must specify a layer */
@@ -881,7 +881,7 @@ If you are using Yuce Design’s `reset.css`, you need to assign it to a specifi
 
 This ensures that:
 
-- reset.css will not override Yuce Design styles that have been lowered via @layer
+- reset.css will not override Sue Design styles that have been lowered via @layer
 - sue.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
 - Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
 
@@ -938,7 +938,7 @@ Title: Advanced
 URL: https://www.ylib.design/guide/react/customize-theme.md
 ---
 
-Yuce Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
+Sue Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
 
 Since 5.0, we provide a new way to customize themes. Different from the less and CSS variables of the 4.x version, with CSS-in-JS, the ability of theming has also been enhanced, including but not limited to:
 
@@ -1005,7 +1005,7 @@ antd has built-in interaction animations to make enterprise-level pages more det
 
 ### Zero Runtime {#zero-runtime}
 
-Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Yuce Design will no longer generate component styles at runtime, so you need to manually import the style files.
+Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 ```tsx
 import '@sue/design-web-react/dist/sue.css';
@@ -1017,11 +1017,11 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) to generate static styles.
+`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) to generate static styles.
 
 ```tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
 const cssText = extractStyle({
   includes: ['Button'], // Only include Button component styles
@@ -1330,31 +1330,31 @@ See more usage at [ConfigProvider](/components/config-provider).
 
 ## Adding new language
 
-If your language is not in above list, feel free to create a locale package based on the [en_US](https://github.com/yuce-design/yuce-design/blob/master/components/locale/en_US.ts) language pack and send us a pull request. For reference, you can refer to the pull request of adding the [Azerbaijani](https://github.com/yuce-design/yuce-design/pull/21387) language as a sample.
+If your language is not in above list, feel free to create a locale package based on the [en_US](https://github.com/sue-design/sue-design/blob/master/components/locale/en_US.ts) language pack and send us a pull request. For reference, you can refer to the pull request of adding the [Azerbaijani](https://github.com/sue-design/sue-design/pull/21387) language as a sample.
 
 Do it step by step:
 
 1. Fork `antd` and git clone to local, switch to `feature` branch, pull it to make sure it's up-to-date, create a new branch based on `feature` branch, all work will be done in it.
 
    ```bash
-   git clone git@github.com:<your organization>/yuce-design.git
-   cd yuce-design/
-   git remote add upstream git@github.com:yuce-design/yuce-design.git
+   git clone git@github.com:<your organization>/sue-design.git
+   cd sue-design/
+   git remote add upstream git@github.com:sue-design/sue-design.git
    git checkout -b <your new branch name> upstream/feature
    ```
 
 2. Add the language support for [@rc-component/picker](https://github.com/react-component/picker), for example [this](https://github.com/react-component/picker/blob/master/src/locale/en_US.ts).
 3. Add the language support for [@rc-component/pagination](https://github.com/react-component/pagination), for example [this](https://github.com/react-component/pagination/blob/master/src/locale/en_US.ts).
 4. Wait for `@rc-component/picker` and `@rc-component/pagination` to release the new version containing the above.
-5. Update the `@rc-component/picker` and `@rc-component/pagination` versions in `antd` and add the remaining other necessary content for the language. for example [Azerbaijani PR](https://github.com/yuce-design/yuce-design/pull/21387).
-6. Add a test case for the language in [index.test.tsx](https://github.com/yuce-design/yuce-design/blob/master/components/locale/__tests__/index.test.tsx).
+5. Update the `@rc-component/picker` and `@rc-component/pagination` versions in `antd` and add the remaining other necessary content for the language. for example [Azerbaijani PR](https://github.com/sue-design/sue-design/pull/21387).
+6. Add a test case for the language in [index.test.tsx](https://github.com/sue-design/sue-design/blob/master/components/locale/__tests__/index.test.tsx).
 7. update snapshots, you may also need to delete `node_modules`, lock files (`yarn.lock` or `package-lock.json`) and reinstall at first.
 
    ```bash
    npm run test -- components/locale -u
    ```
 
-8. Add the language to i18n list [docs/react/i18n.en-US.md](https://github.com/yuce-design/yuce-design/blob/master/docs/react/i18n.en-US.md) and [docs/react/i18n.zh-CN.md](https://github.com/yuce-design/yuce-design/blob/master/docs/react/i18n.zh-CN.md).
+8. Add the language to i18n list [docs/react/i18n.en-US.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.en-US.md) and [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md).
 9. Watch out the CI status, and if it failed, look at the logs and make some changes until it all passes.
 10. Ok, now everything is ready for review.
 
@@ -1365,17 +1365,17 @@ URL: https://www.ylib.design/guide/react/server-side-rendering.md
 
 There are two options for server-side rendering styles, each with advantages and disadvantages:
 
-- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/yuce-design/yuce-design/issues/39891)
+- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/sue-design/sue-design/issues/39891)
 - **Whole export**: The antd component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
 
 ## Inline Style
 
-Use `@yuce-design/cssinjs@2.x` to extract style:
+Use `@sue-design/cssinjs@2.x` to extract style:
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/es/Cache';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/es/Cache';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -1436,9 +1436,9 @@ npm install ts-node tslib cross-env --save-dev
 ```tsx
 // scripts/genAntdCss.tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const css = extractStyle();
 
@@ -1450,10 +1450,10 @@ If you want to use mixed themes or custom themes, you can use the following scri
 ```tsx
 import fs from 'fs';
 import React from 'react';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const testGreenColor = '#008000';
 const testRedColor = '#ff0000';
@@ -1492,9 +1492,9 @@ const css = extractStyle((node) => (
 fs.writeFileSync(outputPath, css);
 ```
 
-You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full antd.min.css file directly in the specified directory of the current project (e.g. public).
+You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full sue.css file directly in the specified directory of the current project (e.g. public).
 
-Take Next.js for example（[example](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+Take Next.js for example（[example](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
 
 ```json
 // package.json
@@ -1513,10 +1513,10 @@ Take Next.js for example（[example](https://github.com/yuce-design/yuce-design-
 Then, you just need to import this file into the `pages/_app.tsx` file:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import type { AppProps } from 'next/app';
 
-import '../public/antd.min.css'; // add this line
+import '../public/sue.css'; // add this line
 import '../styles/globals.css';
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -1533,7 +1533,7 @@ export default function App({ Component, pageProps }: AppProps) {
 If you're using a custom theme for your project, try baking in the following ways:
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -1554,7 +1554,7 @@ const cssText = extractStyle((node) => (
 If you're using a mixed theme for your project, try baking in the following ways:
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -1589,7 +1589,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-More about static-style-extract, see [static-style-extract](https://github.com/yuce-design/static-style-extract).
+More about static-style-extract, see [static-style-extract](https://github.com/sue-design/static-style-extract).
 
 ## Extract on demand
 
@@ -1598,8 +1598,8 @@ More about static-style-extract, see [static-style-extract](https://github.com/y
 import { createHash } from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { extractStyle } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/lib/Cache';
+import { extractStyle } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/lib/Cache';
 
 export interface DoExtraStyleOptions {
   cache: Entity;
@@ -1608,7 +1608,7 @@ export interface DoExtraStyleOptions {
 }
 
 export const doExtraStyle = (opts: DoExtraStyleOptions) => {
-  const { cache, dir = 'antd-output', baseFileName = 'antd.min' } = opts;
+  const { cache, dir = 'sue-output', baseFileName = 'sue' } = opts;
 
   const baseDir = path.resolve(__dirname, '../../static/css');
 
@@ -1645,7 +1645,7 @@ Export on demand using the above tools in `_document.tsx`
 
 ```tsx
 // _document.tsx
-import { createCache, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, StyleProvider } from '@sue-design/cssinjs';
 import type { DocumentContext } from 'next/document';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 
@@ -1696,14 +1696,14 @@ export default class MyDocument extends Document {
 }
 ```
 
-See the demo：[Export the css files on demand demo](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+See the demo：[Export the css files on demand demo](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
 
 ---
 Title: Advanced
 URL: https://www.ylib.design/guide/react/use-custom-date-library.md
 ---
 
-By default, Yuce Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
+By default, Sue Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
 
 You might want to use another date library (**Ant design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
 
@@ -1795,11 +1795,11 @@ Modify `src/App.tsx`,import `moment` and custom component.
 
 ## antd-moment-webpack-plugin
 
-We also provide another implementation, which we provide with `@yuce-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@yuce-design/moment-webpack-plugin](https://github.com/yuce-design/antd-moment-webpack-plugin).
+We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin).
 
 ```js
 // webpack-config.js
-const AntdMomentWebpackPlugin = require('@yuce-design/moment-webpack-plugin');
+const AntdMomentWebpackPlugin = require('@sue-design/moment-webpack-plugin');
 
 module.exports = {
   // ...
@@ -1883,11 +1883,11 @@ Title: AI
 URL: https://www.ylib.design/guide/react/cli.md
 ---
 
-This guide explains how to use `@yuce-design/cli` to query Yuce Design component knowledge and analyze project usage from the command line.
+This guide explains how to use `@sue-design/cli` to query Sue Design component knowledge and analyze project usage from the command line.
 
-## What is Yuce Design CLI?
+## What is Sue Design CLI?
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) is an official command-line tool that brings Yuce Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
 
 ## Highlights
 
@@ -1901,10 +1901,10 @@ This guide explains how to use `@yuce-design/cli` to query Yuce Design component
 ## Install
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
-Requires Node.js `>=20.0.0`. You can also install globally with `pnpm add -g @yuce-design/cli` or `bun add -g @yuce-design/cli`.
+Requires Node.js `>=20.0.0`. You can also install globally with `pnpm add -g @sue-design/cli` or `bun add -g @sue-design/cli`.
 
 ## Quick Start
 
@@ -1943,7 +1943,7 @@ antd upgrade                        # Upgrade CLI to latest version
 
 #### antd design.md {#design-md}
 
-`antd design.md` outputs the design language description file for Yuce Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Yuce Design's visual language.
+`antd design.md` outputs the design language description file for Sue Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
 
 ```bash
 antd design.md                # Output the full design.md content
@@ -1954,7 +1954,7 @@ antd design.md --lang zh      # Chinese descriptions
 The file includes:
 
 - **YAML front-matter** — Structured token definitions for colors, typography, rounded corners, spacing, and core components, with `{path.to.token}` reference syntax
-- **Overview** — Yuce Design's four design values (Natural, Certain, Meaningful, Growing)
+- **Overview** — Sue Design's four design values (Natural, Certain, Meaningful, Growing)
 - **Colors** — Functional colors, preset palette, and why neutrals use `rgba()`
 - **Typography** — 14px base font size, font stack, two-weight constraint
 - **Layout** — 4px grid, spacing scale, three-layer surface model
@@ -1978,20 +1978,20 @@ The file is also published at [ant.design/design.md](https://ant.design/design.m
 
 | Command        | Description                                   |
 | -------------- | --------------------------------------------- |
-| `antd bug`     | Submit a bug to the yuce-design repository     |
-| `antd bug-cli` | Submit a bug to the yuce-design-cli repository |
+| `antd bug`     | Submit a bug to the sue-design repository     |
+| `antd bug-cli` | Submit a bug to the sue-design-cli repository |
 
 ### CLI Management
 
 | Command | Description |
 | --- | --- |
 | `antd mcp` | Start an MCP server with 8 tools and 2 prompts for IDE integration (Claude Code, Cursor, VS Code, etc.) |
-| `antd setup` | Set up Yuce Design MCP/Skill for Claude Code, Cursor, VS Code, or Codex |
+| `antd setup` | Set up Sue Design MCP/Skill for Claude Code, Cursor, VS Code, or Codex |
 | `antd upgrade` | Upgrade the CLI to the latest version |
 
-The `antd mcp` command launches a [Model Context Protocol](https://modelcontextprotocol.io/) server, allowing AI assistants to access Yuce Design knowledge directly. See the [MCP Server](/docs/react/mcp) guide for full details and configuration.
+The `antd mcp` command launches a [Model Context Protocol](https://modelcontextprotocol.io/) server, allowing AI assistants to access Sue Design knowledge directly. See the [MCP Server](/docs/react/mcp) guide for full details and configuration.
 
-The `antd setup` command can write MCP configuration, install the bundled Yuce Design skill, or both:
+The `antd setup` command can write MCP configuration, install the bundled Sue Design skill, or both:
 
 ```bash
 antd setup --client claude
@@ -2024,10 +2024,10 @@ Version auto-detection order: `--version` flag, `node_modules/antd`, `package.js
 
 ## Usage with AI Tools
 
-The CLI ships with a built-in [skill file](https://github.com/yuce-design/yuce-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
+The CLI ships with a built-in [skill file](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
 
 ```bash
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 | Tool | Description |
@@ -2041,23 +2041,23 @@ Works with any agent supporting the [skills](https://github.com/nicepkg/agent-sk
 
 ## Learn More
 
-- [@yuce-design/cli on GitHub](https://github.com/yuce-design/yuce-design-cli)
-- [@yuce-design/cli on npm](https://www.npmjs.com/package/@yuce-design/cli)
-- [Yuce Design LLMs.txt Guide](/docs/react/llms)
-- [Yuce Design MCP Server](/docs/react/mcp)
+- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- [@sue-design/cli on npm](https://www.npmjs.com/package/@sue-design/cli)
+- [Sue Design LLMs.txt Guide](/docs/react/llms)
+- [Sue Design MCP Server](/docs/react/mcp)
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/design-md.md
 ---
 
-This guide explains how to use Yuce Design's `design.md` to help AI design tools understand Yuce Design's visual language.
+This guide explains how to use Sue Design's `design.md` to help AI design tools understand Sue Design's visual language.
 
 ## What is design.md?
 
 [`design.md`](https://ant.design/design.md) is a design-language description file for AI design tools, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) format.
 
-It describes the visual language, component archetypes, and theme tokens of Yuce Design's default light theme, helping AI design tools such as Figma Make and Stitch generate interfaces that better match the Yuce Design system.
+It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme, helping AI design tools such as Figma Make and Stitch generate interfaces that better match the Sue Design system.
 
 ## Read Online
 
@@ -2070,12 +2070,12 @@ https://ant.design/design.md
 You can use this prompt in AI design tools:
 
 ```text
-Read https://ant.design/design.md and generate UI following Yuce Design's visual language.
+Read https://ant.design/design.md and generate UI following Sue Design's visual language.
 ```
 
 ## Use the CLI
 
-If a tool cannot read URLs directly, you can get the same content through [`@yuce-design/cli`](/docs/react/cli):
+If a tool cannot read URLs directly, you can get the same content through [`@sue-design/cli`](/docs/react/cli):
 
 ```bash
 antd design.md
@@ -2095,46 +2095,46 @@ antd design.md --lang zh      # Chinese descriptions
 - Visual rules for colors, typography, border radius, spacing, shadows, and other default light theme decisions.
 - Visual archetypes and usage guidance for common components.
 - Notes about theme capabilities such as `ConfigProvider.theme`, algorithm composition, component tokens, `cssVar`, and `zeroRuntime`.
-- Misuse patterns AI design tools should avoid when generating Yuce Design interfaces.
+- Misuse patterns AI design tools should avoid when generating Sue Design interfaces.
 
 ## Use Cases
 
-- Generate UI drafts in AI design tools that better follow the Yuce Design visual system.
-- Help design agents understand Yuce Design's default theme and component usage.
-- Use Yuce Design's design language as a constraint for project UI generation.
+- Generate UI drafts in AI design tools that better follow the Sue Design visual system.
+- Help design agents understand Sue Design's default theme and component usage.
+- Use Sue Design's design language as a constraint for project UI generation.
 
 ## Related
 
 - [For Agents](/docs/react/for-agents)
 - [LLMs.txt](/docs/react/llms)
-- [Yuce Design CLI](/docs/react/cli)
+- [Sue Design CLI](/docs/react/cli)
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/for-agents.md
 ---
 
-This page provides a ready-to-use prompt that lets any AI coding agent work with Yuce Design effectively.
+This page provides a ready-to-use prompt that lets any AI coding agent work with Sue Design effectively.
 
 ## Copy this prompt
 
 Copy into your agent conversation or automation runner.
 
 ```text
-This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/yuce-design/yuce-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Yuce Design.
+This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Sue Design.
 
 If you can install skills, run:
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 ## What the agent gets
 
 ### CLI — offline knowledge and project tools
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
 ```bash
@@ -2159,7 +2159,7 @@ Full reference: [CLI](/docs/react/cli)
 
 ### design.md — design-language context
 
-[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Yuce Design's default light theme.
+[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
 
 Full reference: [design.md](/docs/react/design-md)
 
@@ -2172,7 +2172,7 @@ The CLI also runs as an MCP server with 8 tools and 2 prompts for IDE integratio
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }
@@ -2200,11 +2200,11 @@ Title: AI
 URL: https://www.ylib.design/guide/react/llms.md
 ---
 
-This guide explains how to enable AI tools to better understand Yuce Design.
+This guide explains how to enable AI tools to better understand Sue Design.
 
 ## What is LLMs.txt?
 
-We support [LLMs.txt](https://llmstxt.org/) files for making the Yuce Design documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
+We support [LLMs.txt](https://llmstxt.org/) files for making the Sue Design documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
 
 ## Available Resources
 
@@ -2245,22 +2245,22 @@ Semantic documentation includes:
 
 | Tool | Description | Prompt |
 | --- | --- | --- |
-| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Codex** | Add to `.codex/settings.json` or AGENTS.md. [Documentation](https://github.com/openai/codex) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Neovate Code** | Run `neovate` and describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. [Documentation](https://github.com/QwenLM/qwen-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
+| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Codex** | Add to `.codex/settings.json` or AGENTS.md. [Documentation](https://github.com/openai/codex) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Neovate Code** | Run `neovate` and describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. [Documentation](https://github.com/QwenLM/qwen-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/mcp.md
 ---
 
-This guide explains how to use Yuce Design with AI tools through Model Context Protocol (MCP).
+This guide explains how to use Sue Design with AI tools through Model Context Protocol (MCP).
 
 ## What is MCP?
 
@@ -2268,7 +2268,7 @@ This guide explains how to use Yuce Design with AI tools through Model Context P
 
 ## Official MCP Server
 
-Starting from [`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
+Starting from [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
 
 ### Tools
 
@@ -2287,7 +2287,7 @@ Starting from [`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cl
 
 | Prompt                | Description                                     |
 | --------------------- | ----------------------------------------------- |
-| `antd-expert`         | Positions the agent as an Yuce Design specialist |
+| `antd-expert`         | Positions the agent as an Sue Design specialist |
 | `antd-page-generator` | Assists with component-based page creation      |
 
 ### Configuration
@@ -2299,13 +2299,13 @@ Add the MCP server to your IDE configuration:
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }
 ```
 
-Or if you have the CLI installed globally (`npm i -g @yuce-design/cli`):
+Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 
 ```json
 {
@@ -2325,7 +2325,7 @@ You can pin a specific antd version with additional args:
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp", "--version", "5.20.0"]
+      "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
   }
 }
@@ -2348,15 +2348,15 @@ Supported clients are `claude`, `cursor`, `vscode`, and `codex`. Setup modes are
 
 | Tool | Description | Configuration |
 | --- | --- | --- |
-| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
+| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## Community MCP Server
 
@@ -2364,7 +2364,7 @@ You can also use the community-maintained MCP server: [`@jzone-mcp/antd-componen
 
 This MCP server provides the following capabilities:
 
-- **list-components** - List all available Yuce Design components
+- **list-components** - List all available Sue Design components
 - **get-component-docs** - Get detailed documentation for a specific component
 - **list-component-examples** - Get code examples for a component
 - **get-component-changelog** - Get the changelog for a component
@@ -2392,9 +2392,9 @@ If your AI tool doesn't support MCP, you can use our [LLMs.txt](/docs/react/llms
 ## Learn More
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io/)
-- [Yuce Design CLI](/docs/react/cli)
-- [@yuce-design/cli on GitHub](https://github.com/yuce-design/yuce-design-cli)
-- [Yuce Design LLMs.txt Guide](/docs/react/llms)
+- [Sue Design CLI](/docs/react/cli)
+- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [@jzone-mcp/antd-components-mcp on npm](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)
 
 ---
@@ -2402,7 +2402,7 @@ Title: AI
 URL: https://www.ylib.design/guide/react/skills.md
 ---
 
-Agent Skills are modular capabilities that extend AI agents. Yuce Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
+Agent Skills are modular capabilities that extend AI agents. Sue Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
 
 ## What are Agent Skills?
 
@@ -2410,7 +2410,7 @@ Agent Skills are reusable, file-system based resources that provide domain workf
 
 ### Why use React Skills?
 
-- **Specialize the agent**: Teach Yuce Design React components, props, and theming conventions
+- **Specialize the agent**: Teach Sue Design React components, props, and theming conventions
 - **Reduce repetition**: Install once; related requests pick up the guidance automatically
 - **Reduce hallucinations**: Ground answers in real docs and examples
 - **Cursor-friendly**: Works with Cursor Skills / Agent flows when discovered on disk
@@ -2512,7 +2512,7 @@ Title: Basic Usage
 URL: https://www.ylib.design/guide/react/getting-started.md
 ---
 
-Yuce Design React is dedicated to providing a **good development experience** for programmers. Before starting, it is recommended to learn [React](https://react.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v16 or above.
+Sue Design React is dedicated to providing a **good development experience** for programmers. Before starting, it is recommended to learn [React](https://react.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v16 or above.
 
 The official guide also assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and React. If you are just starting to learn front-end or React, it may not be the best idea to use the UI framework as your first step.
 
@@ -2522,12 +2522,12 @@ Finally, if you are working in a local development environment, please refer to 
 
 ## Your First Example
 
-Here is a simple online codesandbox demo of an Yuce Design component to show the usage of Yuce Design React.
+Here is a simple online codesandbox demo of an Sue Design component to show the usage of Sue Design React.
 
 
 <demo src="./demo/first-example.tsx">First Example</demo>
 
-Follow the steps below to play around with Yuce Design yourself:
+Follow the steps below to play around with Sue Design yourself:
 
 ### 1. Create a codesandbox
 
@@ -2598,15 +2598,15 @@ OK! Now that you know the basics of using antd components, you are welcome to ex
 
 During actual real-world project development, you will most likely need a development workflow consisting of `compile/build/deploy/lint/debug/` deployment. You can read the following documents on the subject or use the following scaffolds and examples provided below:
 
-- [Yuce Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)
+- [Sue Design Pro](https://pro.ant.design/)
+- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
 - More scaffolds at [Scaffold Market](https://scaffold.ant.design/)
 
 ## Test with Jest
 
 If you use `create-react-app` follow the instructions [here](/docs/react/use-with-create-react-app) instead.
 
-Jest does not support `esm` modules, and Yuce Design uses them. In order to test your Yuce Design application with Jest you have to add the following to your Jest config :
+Jest does not support `esm` modules, and Sue Design uses them. In order to test your Sue Design application with Jest you have to add the following to your Jest config :
 
 ```json
 "transform": { "^.+\\.(ts|tsx|js|jsx)?$": "ts-jest" }
@@ -2744,15 +2744,15 @@ You could find that components of antd do not have styles in the first screen. N
 
 If you are using the App Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
 
-1. Install `@yuce-design/nextjs-registry`
+1. Install `@sue-design/nextjs-registry`
 
-<InstallDependencies npm='$ npm install @yuce-design/nextjs-registry --save' yarn='$ yarn add @yuce-design/nextjs-registry' pnpm='$ pnpm install @yuce-design/nextjs-registry --save' bun='$ bun add @yuce-design/nextjs-registry'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/nextjs-registry --save' yarn='$ yarn add @sue-design/nextjs-registry' pnpm='$ pnpm install @sue-design/nextjs-registry --save' bun='$ bun add @sue-design/nextjs-registry'></InstallDependencies>
 
 2. Use it in `app/layout.tsx`
 
 ```tsx
 import React from 'react';
-import { AntdRegistry } from '@yuce-design/nextjs-registry';
+import { AntdRegistry } from '@sue-design/nextjs-registry';
 
 const RootLayout = ({ children }: React.PropsWithChildren) => (
   <html lang="en">
@@ -2770,27 +2770,27 @@ export default RootLayout;
 Next.js App Router currently not support using sub-components via `.` like `<Select.Option />` and `<Typography.Text />`. Importing them from path would solve this problem.
 :::
 
-For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
+For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
 
 ## Using Pages Router
 
 If you are using the Pages Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
 
-1. Install `@yuce-design/cssinjs@2.x`
+1. Install `@sue-design/cssinjs@2.x`
 
 > Notes for developers
 >
-> Please note that when you install `@yuce-design/cssinjs`, you must ensure that the version is consistent with the version of `@yuce-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @yuce-design/cssinjs` command to view the local version)
+> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
 >
-> <img width="514" alt="image" src="https://github.com/yuce-design/yuce-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
 
-<InstallDependencies npm='$ npm install @yuce-design/cssinjs --save' yarn='$ yarn add @yuce-design/cssinjs' pnpm='$ pnpm install @yuce-design/cssinjs --save' bun='$ bun add @yuce-design/cssinjs'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
 2. Rewrite `pages/_document.tsx`
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 import type { DocumentContext } from 'next/document';
 
@@ -2881,7 +2881,7 @@ const Home = () => (
 export default Home;
 ```
 
-For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style).
+For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style).
 
 ---
 Title: Basic Usage
@@ -2890,21 +2890,21 @@ URL: https://www.ylib.design/guide/react/use-with-refine.md
 
 [Refine](https://github.com/refinedev/refine) is a React meta-framework designed for CRUD-heavy web applications. Its core hooks and components streamline development by offering solutions for authentication, access control, routing, networking, state management, and i18n.
 
-It supports Yuce Design with an integration package that includes ready-to-use components and hooks to connect Refine to Yuce Design.
+It supports Sue Design with an integration package that includes ready-to-use components and hooks to connect Refine to Sue Design.
 
-This article will guide you through bootstrapping a fully-functional CRUD application example using Refine and Yuce Design.
+This article will guide you through bootstrapping a fully-functional CRUD application example using Refine and Sue Design.
 
 ## Install and Initialization
 
 Refine integrates easily with platforms like Vite, Next.js, Remix, React Native, and Electron through a simple routing interface without additional setup.
 
-In this guide, we'll use Vite and the `refine-antd` preset from the `create refine-app` CLI for a quick start to create a new Refine project with Yuce Design using predefined options.
+In this guide, we'll use Vite and the `refine-antd` preset from the `create refine-app` CLI for a quick start to create a new Refine project with Sue Design using predefined options.
 
 Before all start, you may need install [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/).
 
 <InstallDependencies npm='$ npm create refine-app@latest -- --preset refine-antd' yarn='$ yarn create refine-app@latest -- --preset refine-antd' pnpm='$ pnpm create refine-app@latest -- --preset refine-antd'></InstallDependencies>
 
-Using the `refine-antd` preset eliminates the need for extra dependencies and add example pages built with Yuce Design for a quick start.
+Using the `refine-antd` preset eliminates the need for extra dependencies and add example pages built with Sue Design for a quick start.
 
 After the initialization is complete, we enter the project and start.
 
@@ -2913,15 +2913,15 @@ $ cd antd-demo
 $ npm run dev
 ```
 
-Once initialization is complete, all Yuce Design configurations are done automatically, allowing you to start using Yuce Design components in your Refine app.
+Once initialization is complete, all Sue Design configurations are done automatically, allowing you to start using Sue Design components in your Refine app.
 
-Open the browser at http://localhost:5173/ and you will see example CRUD app with Yuce Design components.
+Open the browser at http://localhost:5173/ and you will see example CRUD app with Sue Design components.
 
-![Refine Yuce Design example](https://refine.ams3.cdn.digitaloceanspaces.com/example-readmes/antd-list-example.png)
+![Refine Sue Design example](https://refine.ams3.cdn.digitaloceanspaces.com/example-readmes/antd-list-example.png)
 
 ## Inspection the code
 
-Let take a look at Yuce Design usage in the one of the example component generated by the CLI command.
+Let take a look at Sue Design usage in the one of the example component generated by the CLI command.
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
@@ -2942,17 +2942,17 @@ export const CategoryCreate = () => {
 };
 ```
 
-While Refine's integration offers a set of components and hooks, it is not a replacement for the Yuce Design package, you will be able to use all the features of Yuce Design in the same way you would use it in a regular React application.
+While Refine's integration offers a set of components and hooks, it is not a replacement for the Sue Design package, you will be able to use all the features of Sue Design in the same way you would use it in a regular React application.
 
-Refine's integration only provides components and hooks for an easier usage of Yuce Design components in combination with Refine's features and functionalities.
+Refine's integration only provides components and hooks for an easier usage of Sue Design components in combination with Refine's features and functionalities.
 
-## How to Add Yuce Design to an Existing Refine Project
+## How to Add Sue Design to an Existing Refine Project
 
-You can follow the [Refine Yuce Design official guide](https://refine.dev/docs/ui-integrations/yuce-design/introduction/) to add Yuce Design to an existing Refine project.
+You can follow the [Refine Sue Design official guide](https://refine.dev/docs/ui-integrations/sue-design/introduction/) to add Sue Design to an existing Refine project.
 
-To bootstrap a Refine app with various integration options like Next.js and Remix, use `npm create refine-app@latest` and select Yuce Design as the UI framework from the CLI.
+To bootstrap a Refine app with various integration options like Next.js and Remix, use `npm create refine-app@latest` and select Sue Design as the UI framework from the CLI.
 
-For more detailed tutorials and guides with Yuce Design, visit the [Refine documentation](https://refine.dev/tutorial/ui-libraries/intro/yuce-design/react-router/).
+For more detailed tutorials and guides with Sue Design, visit the [Refine documentation](https://refine.dev/tutorial/ui-libraries/intro/sue-design/react-router/).
 
 ---
 Title: Basic Usage
@@ -3027,11 +3027,11 @@ Title: Basic Usage
 URL: https://www.ylib.design/guide/react/use-with-umi.md
 ---
 
-In real project development, besides UI libraries like Yuce Design, you may also need build tools, routing solutions, CSS solutions, data flow solutions, request libraries and request solutions, i18n solutions, permission solutions, Icons solutions, etc. We have launched [Umi](https://umijs.org/), an enterprise application framework based on React, based on the scenarios of business scenarios, which we recommend you to use in your projects.
+In real project development, besides UI libraries like Sue Design, you may also need build tools, routing solutions, CSS solutions, data flow solutions, request libraries and request solutions, i18n solutions, permission solutions, Icons solutions, etc. We have launched [Umi](https://umijs.org/), an enterprise application framework based on React, based on the scenarios of business scenarios, which we recommend you to use in your projects.
 
 Umi is a scalable enterprise front-end application framework and the underlying front-end framework of Ant Group, which has served 10,000+ applications directly or indirectly.
 
-This article will guide you through creating a simple application from scratch using Umi, Yuce Design and [Yuce Design Pro](https://pro.ant.design/).
+This article will guide you through creating a simple application from scratch using Umi, Sue Design and [Sue Design Pro](https://pro.ant.design/).
 
 ## Initialization Project
 
@@ -3049,7 +3049,7 @@ Select "Simple App" here, because we want to start from "scratch".
 ```bash
 ? Pick Umi App Template › - Use arrow-keys. Return to submit.
 ❯   Simple App
-    Yuce Design Pro
+    Sue Design Pro
     Vue Simple App
 ```
 
@@ -3078,10 +3078,10 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @yuce-design/pro-components -S
+$ pnpm i antd axios @sue-design/pro-components -S
 ```
 
-`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@yuce-design/pro-components` is the component used to generate the layouts.
+`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
 
 When finished, execute the following command to start the project.
 
@@ -3204,8 +3204,8 @@ type Product = {
 
 let products: Product[] = [
   { id: '1', name: 'Umi' },
-  { id: '2', name: 'Yuce Design' },
-  { id: '3', name: 'Yuce Design Pro' },
+  { id: '2', name: 'Sue Design' },
+  { id: '3', name: 'Sue Design Pro' },
   { id: '4', name: 'Dva' },
 ];
 
@@ -3321,7 +3321,7 @@ export default defineConfig({
 Edit `src/layouts/index.tsx` with the following code.
 
 ```tsx
-import { ProLayout } from '@yuce-design/pro-components';
+import { ProLayout } from '@sue-design/pro-components';
 import { Link, Outlet, useAppData, useLocation } from 'umi';
 
 export default function Layout() {
@@ -3331,7 +3331,7 @@ export default function Layout() {
     <ProLayout
       route={clientRoutes[0]}
       location={location}
-      title="Umi x Yuce Design"
+      title="Umi x Sue Design"
       menuItemRender={(menuItemProps, defaultDom) => {
         if (menuItemProps.isUrl || menuItemProps.children) {
           return defaultDom;
@@ -3396,7 +3396,7 @@ You can.
 - Visit [Umi official website](https://umijs.org/)
 - Learn about [Umi's Routing](https://umijs.org/docs/guides/routes)
 - Learn about [Umi Max](https://umijs.org/docs/max/introduce), which is more integrated than Umi
-- Learn about the out-of-the-box middle and backend scaffolding [Yuce Design Pro](https://pro.ant.design/)
+- Learn about the out-of-the-box middle and backend scaffolding [Sue Design Pro](https://pro.ant.design/)
 - Learn about advanced layouts [ProLayout](https://procomponents.ant.design/components/layout)
 - Learn about advanced tables [ProTable](https://procomponents.ant.design/components/table)
 
@@ -3662,7 +3662,7 @@ Labels should clearly indicate to users what would happen when buttons got click
 - Should use verb (except dropdown buttons)
 - Should be relevant to the context and be concise.
 
-Yuce Design use "OK / Cancel" as default label, but you could still use below methods to customize the label text:
+Sue Design use "OK / Cancel" as default label, but you could still use below methods to customize the label text:
 
 - Describe the action result.
 
@@ -3677,9 +3677,9 @@ Title: Cases
 URL: https://www.ylib.design/guide/spec/cases.md
 ---
 
-Starting in April 2015, more and more products of Ant Financial follow Yuce Design specification, covering multiple business lines and more than 80 applications. Designed for enterprise-class complex UIs, used by both professional and non-professional designers, Yuce Design has a low learning curve that helps you get started fast and achieve rapid results.
+Starting in April 2015, more and more products of Ant Financial follow Sue Design specification, covering multiple business lines and more than 80 applications. Designed for enterprise-class complex UIs, used by both professional and non-professional designers, Sue Design has a low learning curve that helps you get started fast and achieve rapid results.
 
-Currently, there are many products and sites using Yuce Design. If your solutions are using Yuce Design, please [leave us a message](https://github.com/yuce-design/yuce-design/issues/477).
+Currently, there are many products and sites using Sue Design. If your solutions are using Sue Design, please [leave us a message](https://github.com/sue-design/sue-design/issues/477).
 
 ## Best Practices
 
@@ -3701,13 +3701,13 @@ OceanBase Cloud is a distributed relational database in a real sense, and OceanB
 
 ![OceanBase Cloud Platform](https://gw.alipayobjects.com/zos/rmsportal/OYGCAlMwSWkdaKfxIDtz.png)
 
-### Yuce Design Pro
+### Sue Design Pro
 
-Based on Yuce Design's design values, Yuce Design Pro is an enterprise-class frontend/design solution that continues to build up and refine typical template/business components/ancillary design resources based on design specifications and foundation components, Further enhance the experience of "users" and "designers" in the design and development of enterprise-class product design.
+Based on Sue Design's design values, Sue Design Pro is an enterprise-class frontend/design solution that continues to build up and refine typical template/business components/ancillary design resources based on design specifications and foundation components, Further enhance the experience of "users" and "designers" in the design and development of enterprise-class product design.
 
 [Visit](https://pro.ant.design)
 
-![Yuce Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
+![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
 ### Alibaba Cloud StreamCompute
 
@@ -4078,7 +4078,7 @@ A card is a container for carrying information. There is not too much limit to t
 > Note:
 >
 > 1. Cards are usually arranged according to the grid, and a maximum of four lines is recommended.
-> 2. In the limited card space, you need to pay attention to the spacing between the information. If the information is too long, you can cut off the information. For example, "Yuce Design is suitable for the middle station..."
+> 2. In the limited card space, you need to pay attention to the spacing between the information. If the information is too long, you can cut off the information. For example, "Sue Design is suitable for the middle station..."
 
 ---
 
@@ -4560,7 +4560,7 @@ Use when you need to jump to the page to view the complete list.
 ### Batch operations
 
 <ImagePreview>
-<img class="preview-img no-padding" src="https://github.com/yuce-design/yuce-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
+<img class="preview-img no-padding" src="https://github.com/sue-design/sue-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
 </ImagePreview>
 
 When the user checks the item, the batch operation mode is triggered, and the list toolbar calls out the batch operation toolbar.
@@ -4640,9 +4640,9 @@ URL: https://www.ylib.design/guide/spec/overview.md
 
 The use of design patterns in enterprise-level businesses can significantly increase the certainty of the R&D team, save unnecessary design and maintain system consistency, allowing designers to focus on creativity where it is most needed.
 
-Design patterns adhere to Yuce Design design values and provide a general solution to recurring design issues in enterprise products. The designer can directly use the design pattern to complete the interface design, or the design pattern can be used as a starting point to derive a more business-specific solution to meet the individual design needs.
+Design patterns adhere to Sue Design design values and provide a general solution to recurring design issues in enterprise products. The designer can directly use the design pattern to complete the interface design, or the design pattern can be used as a starting point to derive a more business-specific solution to meet the individual design needs.
 
-At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, [GitHub Feedback Address](https://github.com/yuce-design/yuce-design/issues).
+At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, [GitHub Feedback Address](https://github.com/sue-design/sue-design/issues).
 
 ## Framework Information
 
@@ -4661,8 +4661,8 @@ The complete design pattern will include examples of templates, components (ETC)
 
 We work with engineers to transform design patterns into reusable code that maximizes your productivity and communication efficiency.
 
-- [Yuce Design Pro](https://pro.ant.design): Out-of-the-box solution with 20+ templates and 10+ business components.
-- [Official UI](/components/overview): Yuce Design's React UI library is a global component library with 60+ base components.
+- [Sue Design Pro](https://pro.ant.design): Out-of-the-box solution with 20+ templates and 10+ business components.
+- [Official UI](/components/overview): Sue Design's React UI library is a global component library with 60+ base components.
 - [Axure Library](http://library.ant.design/): Axure resource packs are included with the code to make your prototype look like a visual draft, including templates, components, and more.
 
 ---
@@ -4670,7 +4670,7 @@ Title: Design Patterns (Research)
 URL: https://www.ylib.design/guide/spec/research-overview.md
 ---
 
-In the Exploration channel, we will publicly share the design patterns we are researching and improving, as well as unfinished content. Most of the content can be built using existing antd components. Of course, there may be a small number of new components that have not yet been developed. The original intention of opening the Exploration channel is to improve Yuce Design together with users. If you are using this content, your feedback can help us optimize and iterate faster, and promote components to enter the development state as soon as possible.
+In the Exploration channel, we will publicly share the design patterns we are researching and improving, as well as unfinished content. Most of the content can be built using existing antd components. Of course, there may be a small number of new components that have not yet been developed. The original intention of opening the Exploration channel is to improve Sue Design together with users. If you are using this content, your feedback can help us optimize and iterate faster, and promote components to enter the development state as soon as possible.
 
 [Feedback](https://www.yuque.com/antdesign/topics) | [Alibaba Internal Feedback](https://yuque.antfin-inc.com/ui-assets/topics)
 
@@ -4679,13 +4679,13 @@ Title: Design Values
 URL: https://www.ylib.design/guide/spec/values.md
 ---
 
-The design values of Yuce Design provide designers with internal standards for evaluation, enlighten and inspire the design principles and design patterns, and then offer guidance and general solutions for specific design problems.
+The design values of Sue Design provide designers with internal standards for evaluation, enlighten and inspire the design principles and design patterns, and then offer guidance and general solutions for specific design problems.
 
 <div>
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*sGufTKB_F5QAAAAAAAAAAABkARQnAQ" alt="General" />
 </div>
 
-Here are four design values of Yuce Design:
+Here are four design values of Sue Design:
 
 ## Natural
 
@@ -4693,7 +4693,7 @@ Here are four design values of Yuce Design:
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ" alt="Natural" />
 </div>
 
-The light-speed iteration of the digital world makes products more complex. However, human consciousness and attention resources are limited. Facing this design contradiction, the pursuit of natural interaction will be the consistent direction of Yuce Design.
+The light-speed iteration of the digital world makes products more complex. However, human consciousness and attention resources are limited. Facing this design contradiction, the pursuit of natural interaction will be the consistent direction of Sue Design.
 
 - **Natural user cognition**: According to cognitive psychology, about 80% of external information is obtained through visual channels. The most important visual elements in the interface design, including layout, colors, illustrations, icons, etc., should fully absorb the laws of nature, thereby reducing the user's cognitive cost and bringing authentic and smooth feelings. In some scenarios, opportunely adding other sensory channels such as hearing, touch can create a richer and more natural product experience.
 - **Natural user behavior**: In the interaction with the system, the designer should fully understand the relationship between users, system roles, and task objectives, and also contextually organize system functions and services. At the same time, a series of methods such as behavior analysis, artificial intelligence and sensors could be applied to assist users to make effective decisions and reduce extra operations of users, to save users' mental and physical resources and make human-computer interaction more natural.
@@ -4706,7 +4706,7 @@ The light-speed iteration of the digital world makes products more complex. Howe
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*OCU3RKZrw8QAAAAAAAAAAABkARQnAQ" alt="Certain" />
 </div>
 
-Interfaces are the medium of interaction between users and the system. They are the means rather than the purpose. Based on the pursuit of "natural" interaction, the product interfaces created by Yuce Design should be high certainty and low cooperative entropy.
+Interfaces are the medium of interaction between users and the system. They are the means rather than the purpose. Based on the pursuit of "natural" interaction, the product interfaces created by Sue Design should be high certainty and low cooperative entropy.
 
 - **Designer certainty**: Enterprise products are made by collaboration. The more participants, the higher the entropy of cooperation. This is why low-efficiency design and difficult maintenance of the product system exists. By exploring the design rules and modular design ideas, designers should be provided with simplified design rules, components and patterns so they can reduce the cooperative entropy and a more efficient design process.
   - **Keep restraint**: Don't make a decision before you figure it out. Designers should focus on the most valuable product features using minimal design elements to express. As Antoine de St. Exupery said: "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away."
@@ -5268,7 +5268,7 @@ URL: https://www.ylib.design/guide/spec/font.md
 
 The font system is one of the most foundational parts of any interface design.
 
-Text is a major channel for users to understand application content and complete their work, and a well designed font system will greatly enhance the user's reading experience and work efficiency. The Yuce Design typography system is based on the design principle of "dynamic order" combined with the law of natural logarithm and temperament. We strongly recommend it since it has been verified by a large number of Ant products. While defining the font system for a visual system, we propose to start from the following five aspects:
+Text is a major channel for users to understand application content and complete their work, and a well designed font system will greatly enhance the user's reading experience and work efficiency. The Sue Design typography system is based on the design principle of "dynamic order" combined with the law of natural logarithm and temperament. We strongly recommend it since it has been verified by a large number of Ant products. While defining the font system for a visual system, we propose to start from the following five aspects:
 
 1. Font Family
 2. Base Font Size
@@ -5280,7 +5280,7 @@ Text is a major channel for users to understand application content and complete
 
 ## Font Family
 
-In order to implement a good font system, the first thing is to choose an appropriate font family. Yuce Design prefers the system default font family and then also provides a set of alternative font libraries to maintain readability for screens on different platforms and browsers and to make sure it's always user friendly, stable and professional to end user.
+In order to implement a good font system, the first thing is to choose an appropriate font family. Sue Design prefers the system default font family and then also provides a set of alternative font libraries to maintain readability for screens on different platforms and browsers and to make sure it's always user friendly, stable and professional to end user.
 
 ```css
 @font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
@@ -5296,7 +5296,7 @@ In addition, in many applications, numbers often need to be displayed vertically
 
 ## Base Font Size
 
-We have updated Yuce Design's base font size from the original 12 to 14 to ensure the best user reading efficiency on most common monitors based on display screen reading distance (50 cm) and optimal reading angle (0.3).
+We have updated Sue Design's base font size from the original 12 to 14 to ensure the best user reading efficiency on most common monitors based on display screen reading distance (50 cm) and optimal reading angle (0.3).
 
 <div style="text-align:center;margin:40px 0;">
   <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/yriUFbqOPtVniYYiikfb.png">
@@ -5310,13 +5310,13 @@ The font scale and line height determine the beauty of the dynamics and order of
   <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/xpykKKFJQorFJltdXkie.png">
 </div>
 
-Yuce Design was inspired by the pentatonic scale and natural law to define 10 different font sizes and corresponding line heights.
+Sue Design was inspired by the pentatonic scale and natural law to define 10 different font sizes and corresponding line heights.
 
 <ImagePreview>
 <img src="https://gw.alipayobjects.com/zos/rmsportal/iFjgfIBExksqCqGMwUlw.png" />
 </ImagePreview>
 
-In Yuce Design's visual system, our recommended base font size is 14, and its corresponding line height is 22. The choice of the rest of the font scale can be freely defined according to the specific circumstances. It is recommended that in a design system (except for display pages), the choice of font scale should be controlled within 3 to 5 types, and the principle of restraint should be maintained.
+In Sue Design's visual system, our recommended base font size is 14, and its corresponding line height is 22. The choice of the rest of the font scale can be freely defined according to the specific circumstances. It is recommended that in a design system (except for display pages), the choice of font scale should be controlled within 3 to 5 types, and the principle of restraint should be maintained.
 
 ## Font Weight
 
@@ -5545,7 +5545,7 @@ Determine whether to group according to the number of settings items:
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design standard login template
+Sue Design standard login template
 
 #### [Template - Register](https://preview.pro.ant.design/user/register)
 
@@ -5553,14 +5553,14 @@ Yuce Design standard login template
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design standard registration template
+Sue Design standard registration template
 
 ## Design Suggestions
 
 ### Preparation
 
 - The core of a form page consists of form items. It is recommended to familiarize yourself with the [basic rules of forms](/components/form/) before designing;
-- Organize the information types involved in the user's current information entry tasks, and determine the components to be used according to the [Yuce Design data entry rules](/docs/spec/data-entry/).
+- Organize the information types involved in the user's current information entry tasks, and determine the components to be used according to the [Sue Design data entry rules](/docs/spec/data-entry/).
 
 ### Layout Methods
 
@@ -5617,7 +5617,6 @@ The determination of which layout method to use is similar to the [Detail Page](
 ### Which Modules or Components to Use
 
 - [Form](/components/form-cn#header)
-- [Steps](/components/steps-cn#header)
 
 ### External Reference
 
@@ -5628,7 +5627,7 @@ Title: Global Styles
 URL: https://www.ylib.design/guide/spec/colors.md
 ---
 
-Yuce Design interprets the color system into two levels: a system-level color system and a product-level color system.
+Sue Design interprets the color system into two levels: a system-level color system and a product-level color system.
 
 The system-level color system mainly defines the basic color palette, neutral color palette and data visualization color palette in the design of Ant Financial. The product-level color system is in the specific design process, based on the color of the system to further define the tone of the product in accordance with the requirements and function of the color.
 
@@ -5636,19 +5635,19 @@ The system-level color system mainly defines the basic color palette, neutral co
 
 ## Color Model
 
-Yuce Design's design team preferred to design with the HSB color model, which makes it easier for designers to have a clear psychological expectation of color when adjusting colors, as well as facilitate communication in teams.
+Sue Design's design team preferred to design with the HSB color model, which makes it easier for designers to have a clear psychological expectation of color when adjusting colors, as well as facilitate communication in teams.
 
 ## System-level Color System
 
-Yuce Design system-level color system also comes from the "natural" design language. Designers abstract the natural scenes through the capture, combined with the technical gene of Ant Financial, forming a unique 12 colors. Further through a large number of observations, to capture the different colors of natural light under the law of change, with the art of drawing ideas, the 12 colors were derived. The definition of neutral color palette is balanced with readability, aesthetics and usability.
+Sue Design system-level color system also comes from the "natural" design language. Designers abstract the natural scenes through the capture, combined with the technical gene of Ant Financial, forming a unique 12 colors. Further through a large number of observations, to capture the different colors of natural light under the law of change, with the art of drawing ideas, the 12 colors were derived. The definition of neutral color palette is balanced with readability, aesthetics and usability.
 
 ### Base Color Palettes
 
-Yuce Design's base color palette totals 120 colors, including 12 primary colors and their derivative colors. These colors can basically include the need for color in background applications design.
+Sue Design's base color palette totals 120 colors, including 12 primary colors and their derivative colors. These colors can basically include the need for color in background applications design.
 
 <ColorPalettes></ColorPalettes>
 
-Yuce Design's color palette also has the ability to further extend. After careful elaboration by designers and programmers, we have come up with a set of color generation tools that combine the natural variation of colors. When there is a need for further color design, designers simply define the primary colors according to certain rules and will get a complete range of derived colors automatically.
+Sue Design's color palette also has the ability to further extend. After careful elaboration by designers and programmers, we have come up with a set of color generation tools that combine the natural variation of colors. When there is a need for further color design, designers simply define the primary colors according to certain rules and will get a complete range of derived colors automatically.
 
 ### Neutral Color Palette
 
@@ -5660,7 +5659,7 @@ Data visualization color palette is based on the basic color palette and neutral
 
 ### Palette Generation Tool
 
-If the above palettes do not meet your needs, you can choose a main color below, and Yuce Design's color generation algorithm will generate a palette for you.
+If the above palettes do not meet your needs, you can choose a main color below, and Sue Design's color generation algorithm will generate a palette for you.
 
 <ColorPaletteTool></ColorPaletteTool>
 
@@ -5669,17 +5668,17 @@ If the above palettes do not meet your needs, you can choose a main color below,
 We provide JavaScript usage for developers.
 
 ```bash
-npm install @yuce-design/colors
+npm install @sue-design/colors
 ```
 
 ```js
-import { blue } from '@yuce-design/colors';
+import { blue } from '@sue-design/colors';
 
 console.log(blue); // ['#E6F4FF', '#BAE0FF', '#91CAFF', '#69B1FF', '#4096FF', '#1677FF', '#0958D9', '#003EB3', '#002C8C', '#001D66']
 console.log(blue.primary); // '#1677FF'
 ```
 
-More APIs: [@yuce-design/colors](https://www.npmjs.com/package/@yuce-design/colors)
+More APIs: [@sue-design/colors](https://www.npmjs.com/package/@sue-design/colors)
 
 ---
 
@@ -5691,7 +5690,7 @@ More APIs: [@yuce-design/colors](https://www.npmjs.com/package/@yuce-design/colo
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1c74TKxuEW4AAAAAAAAAAABkARQnAQ">
 </ImagePreview>
 
-The brand color is one of the most intuitive visual elements used that is used to embody product characteristics and communicate ideas. When selecting colors, it is important to understand how the brand color is used in the user interface. In the basic color palette to choose the main color, we recommend choosing the color plate from the shallow depth of the sixth color as the main color. Yuce Design's brand color comes from blue of the base color palette, it's Hex value is `#1677ff`, application scenarios include: key action point, the operation status, important information highlighting, graphics and other scenes.
+The brand color is one of the most intuitive visual elements used that is used to embody product characteristics and communicate ideas. When selecting colors, it is important to understand how the brand color is used in the user interface. In the basic color palette to choose the main color, we recommend choosing the color plate from the shallow depth of the sixth color as the main color. Sue Design's brand color comes from blue of the base color palette, it's Hex value is `#1677ff`, application scenarios include: key action point, the operation status, important information highlighting, graphics and other scenes.
 
 ### Functional Color
 
@@ -5699,7 +5698,7 @@ The brand color is one of the most intuitive visual elements used that is used t
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*QY4JRa92gHQAAAAAAAAAAABkARQnAQ">
 </ImagePreview>
 
-Functional color represents a clear message as well as status, such as success, error, failure, reminder, link and so on. Functional color selection need to comply with the user's basic understanding of color. We suggest that the functional colors should be kept as consistent as possible under a set of product systems. Do not have too much customization to interfere with the user's cognitive experience. Yuce Design's functional color palette is shown on the right:
+Functional color represents a clear message as well as status, such as success, error, failure, reminder, link and so on. Functional color selection need to comply with the user's basic understanding of color. We suggest that the functional colors should be kept as consistent as possible under a set of product systems. Do not have too much customization to interfere with the user's cognitive experience. Sue Design's functional color palette is shown on the right:
 
 ### Neutral Color
 
@@ -5707,7 +5706,7 @@ Functional color represents a clear message as well as status, such as success, 
   <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
 </ImagePreview>
 
-Neutral color is mainly used in a large part of the text interface, in addition to the background, borders, dividing lines, and other scenes are also very common. Neutral color definition needs to consider the difference between dark background and light background, while incorporating the WCAG 2.0 standard. The neutral color of Yuce Design is based on transparency, as shown on the right:
+Neutral color is mainly used in a large part of the text interface, in addition to the background, borders, dividing lines, and other scenes are also very common. Neutral color definition needs to consider the difference between dark background and light background, while incorporating the WCAG 2.0 standard. The neutral color of Sue Design is based on transparency, as shown on the right:
 
 ---
 
@@ -5756,7 +5755,7 @@ We concretized the 4 abstract cornerstones that make up our design strategy; Tec
 <img class="preview-img no-padding" description="Sea Hare's color palette" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*5ZE6RrjW-jQAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Sea Hare's color matching system is inspired by Yuce Design's application of color palette in scenes. Differing from the UI's color scheme. The color matching system used in illustrations will be relatively more vibrant and flexible. Taking inspiration from Yuce Design's basic color palette, we tweaked brightness and tolerance. The result is more efficient and easy to use. Since it originates from Any Design's color palette, it integrates seamlessly with other UI assets.
+Sea Hare's color matching system is inspired by Sue Design's application of color palette in scenes. Differing from the UI's color scheme. The color matching system used in illustrations will be relatively more vibrant and flexible. Taking inspiration from Sue Design's basic color palette, we tweaked brightness and tolerance. The result is more efficient and easy to use. Since it originates from Any Design's color palette, it integrates seamlessly with other UI assets.
 
 ### Default Asset Colors of Sea Hare
 
@@ -5906,7 +5905,7 @@ Title: Layout
 URL: https://www.ylib.design/guide/spec/layout.md
 ---
 
-Spatial layout is the starting point of systematic visual design. The difference from traditional graphic design is that the layout space of UI interface should be based on the dynamic and systematic perspective. We were inspired by the architectural ethic of the architect Le Corbusier and explored the dynamic spatial order in UI design and formed the interface layout of Yuce Design based on the principle of 'beauty of order', making it possible for designers to create spatial layout that comes with rational beauty.
+Spatial layout is the starting point of systematic visual design. The difference from traditional graphic design is that the layout space of UI interface should be based on the dynamic and systematic perspective. We were inspired by the architectural ethic of the architect Le Corbusier and explored the dynamic spatial order in UI design and formed the interface layout of Sue Design based on the principle of 'beauty of order', making it possible for designers to create spatial layout that comes with rational beauty.
 
 While defining the layout system in a visual system, we propose to start from the following 5 aspects:：
 
@@ -5924,7 +5923,7 @@ In order to minimize communication cost, it is necessary to unify the size of th
 
 In the design process, the designer also needs to establish the concept of adaptation. Decision needs to made for things like whether a system needs to be adapted depends on the specific situation, and/or what are the blocks that needs dynamic layout. According to statistics, mainstream screen resolution includes 1920, 1440, and 1366. Some devices still have resolution of 1280.
 
-Yuce Design's two typical adaptation type:
+Sue Design's two typical adaptation type:
 
 ### 1. Left-Right Layout
 
@@ -5942,17 +5941,17 @@ The above are just two simple adaptation ideas, the actual design of a perfect a
 
 ## Grid Unit
 
-Yuce Design uses the grid system to achieve the order of the visual system. The base unit of the grid is 8, which not only matches the even number of ideas but also matches most mainstream display devices. Grid system thinking can help designers quickly achieve design decisions in the layout space while simplifying communication between designers developers.
+Sue Design uses the grid system to achieve the order of the visual system. The base unit of the grid is 8, which not only matches the even number of ideas but also matches most mainstream display devices. Grid system thinking can help designers quickly achieve design decisions in the layout space while simplifying communication between designers developers.
 
 ## Raster
 
-Yuce Design uses a 24-grid architecture. Taking the structure of the 1440 top-bottom layout as an example, the content area with a width of 1168 is divided into 24 grids, as shown in the following picture. We set the value of the Gutter of the grid in the page, such that when the browser expands or shrinks in a certain range, the column width of the grid will expand or shrink accordingly, but the width of Gutter is always fixed.
+Sue Design uses a 24-grid architecture. Taking the structure of the 1440 top-bottom layout as an example, the content area with a width of 1168 is divided into 24 grids, as shown in the following picture. We set the value of the Gutter of the grid in the page, such that when the browser expands or shrinks in a certain range, the column width of the grid will expand or shrink accordingly, but the width of Gutter is always fixed.
 
 ![Raster layout](https://gw.alipayobjects.com/zos/rmsportal/YPUZpPCzFgQHVxXCIAzq.png)
 
 For developers, the grid is a way to achieve dynamic layout, however the designer's understanding of the grid is derived from the grid in the graphic design. Differences of the perspectives are likely to cause deviations that ultimately affect the degree of visual restoration, which in turn increases communication costs.
 
-Yuce Design's designers keep the following 4 things in mind in the communication with engineers:
+Sue Design's designers keep the following 4 things in mind in the communication with engineers:
 
 1. Clear definition of dynamic layout area
 2. Try to always use even numbers
@@ -5961,7 +5960,7 @@ Yuce Design's designers keep the following 4 things in mind in the communication
 
 ## Common Scales
 
-AntFin's projects cover a large number of products of different types and even different orders of magnitude. In order to help designers of various levels to have consistency and similar rhythm in designing page layout, to unify designing language and reduce the restoration losses, Yuce Design proposed the concept of UI common scales. From a large amount of practices, we have extracted a set of arrays that can be used as dimensions for UI layout decision. All the numbers are multiples of 8 and have a dynamic sense of rhythm. After verification, it can help us to achieve a faster and better design decision making of layout design.
+AntFin's projects cover a large number of products of different types and even different orders of magnitude. In order to help designers of various levels to have consistency and similar rhythm in designing page layout, to unify designing language and reduce the restoration losses, Sue Design proposed the concept of UI common scales. From a large amount of practices, we have extracted a set of arrays that can be used as dimensions for UI layout decision. All the numbers are multiples of 8 and have a dynamic sense of rhythm. After verification, it can help us to achieve a faster and better design decision making of layout design.
 
 ![The two arrays](https://gw.alipayobjects.com/zos/rmsportal/ZBeDQMLMHLRfmUlUaaII.png)
 
@@ -5969,7 +5968,7 @@ AntFin's projects cover a large number of products of different types and even d
 
 ## Inspiration, But Not Limitation
 
-The result of Yuce Design in layout space is not to limit design output, but to guide designers to do it better. The two 8-fold array can be made into a myriad of possibilities by permutations and combinations, but there is a difference between "simply applying a permutation" and "really well designed". We need to consider availability in the pursuit of beauty, and we're still on our way to achieve a design system that is both reasonable and elegant. There are still plenty of things to explore for enterprise-level application interface layout. translate-layout
+The result of Sue Design in layout space is not to limit design output, but to guide designers to do it better. The two 8-fold array can be made into a myriad of possibilities by permutations and combinations, but there is a difference between "simply applying a permutation" and "really well designed". We need to consider availability in the pursuit of beauty, and we're still on our way to achieve a design system that is both reasonable and elegant. There are still plenty of things to explore for enterprise-level application interface layout. translate-layout
 
 ---
 Title: List Page
@@ -6315,7 +6314,7 @@ Title: Motion
 URL: https://www.ylib.design/guide/spec/motion.md
 ---
 
-> [Ant Motion](https://motion.ant.design/) is an animation library based on Yuce Design's principles. It is more than just a single library, but also an entire React based solution for modern applications. The goal is to help developers to apply animations in their projects with minimal efforts. Ant Motion provides animations with all levels of granularity - from single action to combination of moves.
+> [Ant Motion](https://motion.ant.design/) is an animation library based on Sue Design's principles. It is more than just a single library, but also an entire React based solution for modern applications. The goal is to help developers to apply animations in their projects with minimal efforts. Ant Motion provides animations with all levels of granularity - from single action to combination of moves.
 
 Animations bring vividness to interfaces and reinforce user experiences.
 
@@ -6335,7 +6334,7 @@ We can determine if an animation is effective or not from the following two aspe
 
 ## Principles
 
-Different from animations usage in typical front-office applications, animations in enterprise level applications spend a great amount of efforts on reinforcing user interactions and the effectiveness of those interactions. Therefore, we derived three animation design principles from Yuce Design's core design language:
+Different from animations usage in typical front-office applications, animations in enterprise level applications spend a great amount of efforts on reinforcing user interactions and the effectiveness of those interactions. Therefore, we derived three animation design principles from Sue Design's core design language:
 
 ```jsx | demo
 /**
@@ -6881,15 +6880,15 @@ Title: Other
 URL: https://www.ylib.design/guide/react/contributing.md
 ---
 
-The following is a set of guidelines for contributing to Yuce Design. Please spend several minutes reading these guidelines before you create an issue or pull request.
+The following is a set of guidelines for contributing to Sue Design. Please spend several minutes reading these guidelines before you create an issue or pull request.
 
 ## Code of Conduct
 
-We have adopted a [Code of Conduct](https://github.com/yuce-design/yuce-design/blob/master/CODE_OF_CONDUCT.md) that we expect project participants to adhere to. Please read the full text so that you can understand what actions will and will not be tolerated.
+We have adopted a [Code of Conduct](https://github.com/sue-design/sue-design/blob/master/CODE_OF_CONDUCT.md) that we expect project participants to adhere to. Please read the full text so that you can understand what actions will and will not be tolerated.
 
 ## Open Development
 
-All work on Yuce Design happens directly on [GitHub](https://github.com/yuce-design). Both core team members and external contributors send pull requests which go through the same review process.
+All work on Sue Design happens directly on [GitHub](https://github.com/sue-design). Both core team members and external contributors send pull requests which go through the same review process.
 
 ## Branch Organization
 
@@ -6897,7 +6896,7 @@ According to our [release schedule](/changelog#release-schedule), we maintain tw
 
 ## Bugs
 
-We are using [GitHub Issues](https://github.com/yuce-design/yuce-design/issues) for bug tracking. The best way to get your bug fixed is by using our [issue helper](http://new-issue.ant.design) and provide reproduction steps with this [template](https://u.ant.design/reproduce).
+We are using [GitHub Issues](https://github.com/sue-design/sue-design/issues) for bug tracking. The best way to get your bug fixed is by using our [issue helper](http://new-issue.ant.design) and provide reproduction steps with this [template](https://u.ant.design/reproduce).
 
 Before you report a bug, please make sure you've searched existing issues, and read our [FAQ](/docs/react/faq).
 
@@ -6905,7 +6904,7 @@ Before you report a bug, please make sure you've searched existing issues, and r
 
 If you intend to change the public API or introduce new feature, we also recommend you use our [issue helper](http://new-issue.ant.design) to create a feature request issue.
 
-If you want to help on new API, please reference [API Naming Rules](https://github.com/yuce-design/yuce-design/wiki/API-Naming-rules) to name it.
+If you want to help on new API, please reference [API Naming Rules](https://github.com/sue-design/sue-design/wiki/API-Naming-rules) to name it.
 
 ## Your First Pull Request
 
@@ -6913,7 +6912,7 @@ Working on your first Pull Request? You can learn how from this free video serie
 
 [How to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github)
 
-To help you get your feet wet and get you familiar with our contribution process, we have a list of [good first issues](https://github.com/yuce-design/yuce-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) that contain bugs or small features that have a relatively limited scope. This is a great place to get started.
+To help you get your feet wet and get you familiar with our contribution process, we have a list of [good first issues](https://github.com/sue-design/sue-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) that contain bugs or small features that have a relatively limited scope. This is a great place to get started.
 
 If you decide to fix an issue, please be sure to check the comment thread in case somebody is already working on a fix. If nobody is working on it at the moment, please leave a comment stating that you intend to work on it so other people don't accidentally duplicate your effort.
 
@@ -6936,7 +6935,7 @@ The core team is monitoring for pull requests. We will review your pull request 
 
 Sending a Pull Request to [react-component](https://github.com/react-component/):
 
-Since antd's components are based on react-component, sometimes you may need to send pull request to the corresponding react-component repository. If it's a bugfix pull request, after it's merged, the core team will release a patch release for that component as soon as possible, then you only need to reinstall antd in your project to get the latest patch release. If it's a feature pull request, after it's merged, the core team will release a minor release, then you need raise another pull request to [Yuce Design](https://github.com/yuce-design/yuce-design/) to update dependencies, document and TypeScript interfaces (if needed).
+Since antd's components are based on react-component, sometimes you may need to send pull request to the corresponding react-component repository. If it's a bugfix pull request, after it's merged, the core team will release a patch release for that component as soon as possible, then you only need to reinstall antd in your project to get the latest patch release. If it's a feature pull request, after it's merged, the core team will release a minor release, then you need raise another pull request to [Sue Design](https://github.com/sue-design/sue-design/) to update dependencies, document and TypeScript interfaces (if needed).
 
 ## Development Workflow
 
@@ -6950,7 +6949,7 @@ You can also run the following common commands:
 
 ### Run locally
 
-Runs Yuce Design website locally.
+Runs Sue Design website locally.
 
 <InstallDependencies npm='$ npm start' yarn='$ yarn start'></InstallDependencies>
 
@@ -6979,11 +6978,11 @@ creates UMD build of antd.
 ## Development Tools
 
 - VSCode plugin for CSS in JS: https://marketplace.visualstudio.com/items?itemName=shezhangzhang.antd-design-token
-- Yuce Design cheatsheet in VS Code: https://github.com/fi3ework/vscode-antd-rush
+- Sue Design cheatsheet in VS Code: https://github.com/fi3ework/vscode-antd-rush
 
 ## Being a collaborator
 
-If you are an active contributor and are willing to work with Yuce Design Team in our opensource workflow, you can [apply to be a outside collaborator](https://github.com/yuce-design/yuce-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator).
+If you are an active contributor and are willing to work with Sue Design Team in our opensource workflow, you can [apply to be a outside collaborator](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator).
 
 You can also refer to the following contribution guide to become an antd contributor:
 
@@ -6994,7 +6993,7 @@ Title: Other
 URL: https://www.ylib.design/guide/react/faq.md
 ---
 
-Here are the frequently asked questions about Yuce Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
+Here are the frequently asked questions about Sue Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
 
 ---
 
@@ -7022,7 +7021,7 @@ This is an old bug that has been fixed since `v3.11.x`. If you're using an older
 
 https://ant.design/components/select/#Select-props
 
-Related issue: [#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
 ## How do I prevent `Select Dropdown DatePicker TimePicker Popover Popconfirm` scrolling with the page?
 
@@ -7030,9 +7029,9 @@ Use `<Select getPopupContainer={trigger => trigger.parentElement}>` ([API refere
 
 And make sure that parentElement is `position: relative` or `position: absolute`.
 
-Related issue: [#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
-## How do I modify the default theme of Yuce Design?
+## How do I modify the default theme of Sue Design?
 
 See: [customize-theme](/docs/react/customize-theme).
 
@@ -7062,7 +7061,7 @@ Try [Space](https://ant.design/components/space/) component to make them aligned
 
 ## antd overrides my global styles
 
-Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/yuce-design/yuce-design/issues/4331 .
+Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/sue-design/sue-design/issues/4331 .
 
 Alternatively, follow the instructions in [How to avoid modifying global styles?](/docs/react/customize-theme#how-to-avoid-modifying-global-styles)
 
@@ -7080,7 +7079,7 @@ No, `message` is just a function, not a React Component, thus it is not a typo t
 
 ## `antd` doesn't work well in mobile.
 
-Please check [Yuce Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
+Please check [Sue Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
 
 ## Does `antd` supply standalone files like 'React'?
 
@@ -7127,7 +7126,7 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/yuce-design/yuce-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
 
 ## How do I fix dynamic styles while using a Content Security Policy (CSP)?
 
@@ -7138,15 +7137,15 @@ You can configure `nonce` by [ConfigProvider](/components/config-provider/#conte
 In a real world development, you may need a `YearPicker`, `MonthRangePicker` or `WeekRangePicker`. You are trying to add `mode` to `DatePicker`/`RangePicker` expected to implement those pickers. However, the `DatePicker`/`RangePicker` cannot be selected and the panels won't close now.
 
 - Reproduction link: https://codesandbox.io/s/dank-brook-v1csy
-- Same issues：[#15572](https://github.com/yuce-design/yuce-design/issues/15572), [#16436](https://github.com/yuce-design/yuce-design/issues/16436), [#11938](https://github.com/yuce-design/yuce-design/issues/11938), [#11735](https://github.com/yuce-design/yuce-design/issues/11735), [#11586](https://github.com/yuce-design/yuce-design/issues/11586), [#10425](https://github.com/yuce-design/yuce-design/issues/10425), [#11053](https://github.com/yuce-design/yuce-design/issues/11053)
+- Same issues：[#15572](https://github.com/sue-design/sue-design/issues/15572), [#16436](https://github.com/sue-design/sue-design/issues/16436), [#11938](https://github.com/sue-design/sue-design/issues/11938), [#11735](https://github.com/sue-design/sue-design/issues/11735), [#11586](https://github.com/sue-design/sue-design/issues/11586), [#10425](https://github.com/sue-design/sue-design/issues/10425), [#11053](https://github.com/sue-design/sue-design/issues/11053)
 
-Like [the explanation](https://github.com/yuce-design/yuce-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/yuce-design/yuce-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
+Like [the explanation](https://github.com/sue-design/sue-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/sue-design/sue-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
 
-Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/yuce-design/yuce-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
+Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
 
 :::success{title=Workaround} You can refer to [this article](https://juejin.im/post/5cf65c366fb9a07eca6968f9) or [this article](https://www.cnblogs.com/zyl-Tara/p/10197177.html), using `mode` and `onPanelChange` to encapsulate a `YearPicker` or `MonthRangePicker` for your needs.
 
-Or you can simply upgrade to [antd@4.0](https://github.com/yuce-design/yuce-design/issues/16911), in which we [added more XxxPickers](https://github.com/yuce-design/yuce-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
+Or you can simply upgrade to [antd@4.0](https://github.com/sue-design/sue-design/issues/16911), in which we [added more XxxPickers](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
 
 ## message/notification/Modal.confirm lost styles when set `prefixCls` on ConfigProvider?
 
@@ -7172,7 +7171,7 @@ Please ref dynamic theme document [Legacy Browser Compatible](/docs/react/compat
 
 ## CSS-in-JS css priority conflict with tailwindcss?
 
-Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/yuce-design/yuce-design/issues/38794)
+Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
 
 ## How to let CSS-in-JS work with shadow DOM?
 
@@ -7196,13 +7195,13 @@ Please ref dynamic theme document [SSR](/docs/react/server-side-rendering) part.
 
 ## What is the relationship between colorPrimary and colorInfo and colorLink in V5?
 
-In the Yuce Design Token system, `colorPrimary` and `colorInfo` are both [Seed Token](../react/customize-theme.en-US.md#seed-token), so they are independent of each other. `colorLink` is an [Alias Token](../react/customize-theme.en-US.md#alias-token), inherits `colorInfo` by default, and is independent of `colorPrimary`.
+In the Sue Design Token system, `colorPrimary` and `colorInfo` are both [Seed Token](../react/customize-theme.en-US.md#seed-token), so they are independent of each other. `colorLink` is an [Alias Token](../react/customize-theme.en-US.md#alias-token), inherits `colorInfo` by default, and is independent of `colorPrimary`.
 
-## How to spell Yuce Design correctly?
+## How to spell Sue Design correctly?
 
 | Spelt | Usage | Pronunciation |
 | --- | --- | --- |
-| ✅ **Yuce Design** | Capitalized with space, for the design language | - |
+| ✅ **Sue Design** | Capitalized with space, for the design language | - |
 | ✅ **antd** | All lowercase, for the React UI library | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
 | ✅ **ant.design** | For ant.design website url | - |
 
@@ -7218,7 +7217,7 @@ Here are some typical wrong examples:
 
 ## Do you guys have any channel or website for submitting monetary donations, like through PayPal or Alipay?
 
-[https://opencollective.com/yuce-design](https://opencollective.com/yuce-design)
+[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
 
 ## Use Form's `setFieldsValue` method to report an error if the object type contains `null`
 
@@ -7320,11 +7319,11 @@ Title: Other
 URL: https://www.ylib.design/guide/react/recommendation.md
 ---
 
-`antd` is built to implement [a set of high-quality React UI components](/components/overview) which follow Yuce Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
+`antd` is built to implement [a set of high-quality React UI components](/components/overview) which follow Sue Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
 
 | Category | Recommended Components |
 | --- | --- |
-| Visualization and charts | [Yuce Design Charts](https://yuce-design-charts.antgroup.com) [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
+| Visualization and charts | [Sue Design Charts](https://sue-design-charts.antgroup.com) [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
 | React Hooks Library | [ahooks](https://github.com/alibaba/hooks) |
 | React Form Library | [ProForm](https://procomponents.ant.design/components/form) [Formily](https://github.com/alibaba/formily) [react-hook-form](https://github.com/react-hook-form/react-hook-form) [formik](https://github.com/formium/formik) |
 | Router | [react-router](https://github.com/ReactTraining/react-router) |
@@ -7356,10 +7355,10 @@ URL: https://www.ylib.design/guide/react/recommendation.md
 | Page Footer | [rc-footer](https://github.com/react-component/footer) |
 | Number/Currency | [react-countup](https://www.npmjs.com/package/react-countup) [react-number-format](https://github.com/s-yadav/react-number-format) [react-currency-input-field](https://github.com/cchanxzy/react-currency-input-field) |
 | Application Frameworks | [umi](https://github.com/umijs/umi/) [remix](https://github.com/remix-run/remix) [refine](https://github.com/pankod/refine) |
-| Flow-based UI | [pro-flow](https://github.com/yuce-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
+| Flow-based UI | [pro-flow](https://github.com/sue-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
 | Phone Input | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) [antd-phone-input](https://github.com/ArtyomVancyan/antd-phone-input/) |
-| AI Chat | [Yuce Design X](https://github.com/yuce-design/x) |
-| CLI Tool | [Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli) |
+| AI Chat | [Sue Design X](https://github.com/sue-design/x) |
+| CLI Tool | [Sue Design CLI](https://github.com/sue-design/sue-design-cli) |
 | PDF | [react-pdf](https://github.com/diegomura/react-pdf) [@react-pdf/renderer](https://github.com/diegomura/react-pdf) |
 | React Gesture | [use-gesture](https://use-gesture.netlify.app) |
 
@@ -7370,7 +7369,7 @@ There are some products to recommend for developer/designer/product manager.
 | Category          | Recommended Products                                                  |
 | ----------------- | --------------------------------------------------------------------- |
 | Documentation     | [🐦 Yuque](https://www.yuque.com/?chInfo=ch_antd)                     |
-| Icon              | [Iconfont](https://www.iconfont.cn/)                                  |
+| Icon              | [Lucide](https://lucide.dev) (`lucide-react`)                         |
 | Sketch plugin     | [Kitchen](https://kitchen.alipay.com)                                 |
 | Online Playground | [codesandbox](https://codesandbox.io/) [codepen](https://codepen.io/) |
 | Image Compressor  | [tinypng](https://tinypng.com/)                                       |
@@ -7397,24 +7396,24 @@ Title: Others
 URL: https://www.ylib.design/guide/react/sponsor.md
 ---
 
-Yuce Design is MIT licensed and free to use. The effort required to maintain and evolve a large UI library is only sustainable with the support from our community and sponsors.
+Sue Design is MIT licensed and free to use. The effort required to maintain and evolve a large UI library is only sustainable with the support from our community and sponsors.
 
-- If you are using Yuce Design to build a revenue-generating product, sponsoring helps ensure the project remains healthy and actively maintained. It is also a great way to demonstrate your company's support for Open Source.
-- If you enjoy Yuce Design, consider sponsoring as a way to show appreciation and help keep the project moving forward.
+- If you are using Sue Design to build a revenue-generating product, sponsoring helps ensure the project remains healthy and actively maintained. It is also a great way to demonstrate your company's support for Open Source.
+- If you enjoy Sue Design, consider sponsoring as a way to show appreciation and help keep the project moving forward.
 
 We'd like to thank the following companies and individuals for their generous sponsorship and support!
 
-## Sponsors [![](https://opencollective.com/yuce-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/yuce-design/contribute/sponsors-218)
+## Sponsors [![](https://opencollective.com/sue-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/sue-design/contribute/sponsors-218)
 
-<a href="https://youmind.com?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=yuce-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
+<a href="https://youmind.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=sue-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
 
-[View all Sponsors ❤️](https://opencollective.com/yuce-design/contribute/sponsors-218)
+[View all Sponsors ❤️](https://opencollective.com/sue-design/contribute/sponsors-218)
 
-## Backers [![](https://opencollective.com/yuce-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/yuce-design/contribute/backers-217)
+## Backers [![](https://opencollective.com/sue-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/sue-design/contribute/backers-217)
 
-[![](https://opencollective.com/yuce-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/yuce-design/contribute/backers-217)
+[![](https://opencollective.com/sue-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/sue-design/contribute/backers-217)
 
-[View all Backers ❤️](https://opencollective.com/yuce-design/contribute/backers-217)
+[View all Backers ❤️](https://opencollective.com/sue-design/contribute/backers-217)
 
 ## How to sponsor
 
@@ -7422,16 +7421,16 @@ We accept sponsorship via the following platforms:
 
 | Platform | Homepage | Sponsor Page |
 | --- | --- | --- |
-| **OpenCollective** | [Homepage](https://opencollective.com/yuce-design) | [All ways to contribute](https://opencollective.com/yuce-design/contribute) |
-| **GitHub Sponsors** | [Homepage](https://github.com/sponsors/yuce-design) | [Sponsor now](https://github.com/sponsors/yuce-design) |
+| **OpenCollective** | [Homepage](https://opencollective.com/sue-design) | [All ways to contribute](https://opencollective.com/sue-design/contribute) |
+| **GitHub Sponsors** | [Homepage](https://github.com/sponsors/sue-design) | [Sponsor now](https://github.com/sponsors/sue-design) |
 
 ### OpenCollective options
 
 | Option | Homepage | Checkout |
 | --- | --- | --- |
-| **Sponsors** | [Plan home](https://opencollective.com/yuce-design/contribute/sponsors-218) | [Sponsor now](https://opencollective.com/yuce-design/contribute/sponsors-218/checkout) |
-| **Backers** | [Plan home](https://opencollective.com/yuce-design/contribute/backers-217) | [Sponsor now](https://opencollective.com/yuce-design/contribute/backers-217/checkout) |
-| **Donation** | - | [One-time or recurring](https://opencollective.com/yuce-design/donate) |
+| **Sponsors** | [Plan home](https://opencollective.com/sue-design/contribute/sponsors-218) | [Sponsor now](https://opencollective.com/sue-design/contribute/sponsors-218/checkout) |
+| **Backers** | [Plan home](https://opencollective.com/sue-design/contribute/backers-217) | [Sponsor now](https://opencollective.com/sue-design/contribute/backers-217/checkout) |
+| **Donation** | - | [One-time or recurring](https://opencollective.com/sue-design/donate) |
 
 > If you need invoices or reimbursement details, please follow the respective platform's flow and billing instructions.
 
@@ -7532,7 +7531,7 @@ When several items are in close proximity to each other, they become one visual 
 ## The relation of vertical spacing
 
 <ImagePreview>
-  <img class="preview-img" alt="Example of the different vertical distance" description="In Yuce Design, the three different formats are 8px (small spacing), 16px (middle spacing) and 24px (large spacing)." src="https://gw.alipayobjects.com/zos/rmsportal/goazWUHPXsGEDFIGsNlm.png">
+  <img class="preview-img" alt="Example of the different vertical distance" description="In Sue Design, the three different formats are 8px (small spacing), 16px (middle spacing) and 24px (large spacing)." src="https://gw.alipayobjects.com/zos/rmsportal/goazWUHPXsGEDFIGsNlm.png">
 </ImagePreview>
 
 Divide the hierarchy of information through three formats:「small spacing」, 「middle spacing」and「large spacing」
@@ -7545,7 +7544,7 @@ Divide the hierarchy of information through three formats:「small spacing」, �
 
 In the case that the three formats are applicable, the hierarchy of information can be separated clearly through adding or cutting down the multiple of 「basic spacing」, or adding elements.
 
-> Note: in Yuce Design, y = 8 + 8 \* n, among which, n >= 0, y stands for the vertical spacing and 8 represents 「basic spacing」.
+> Note: in Sue Design, y = 8 + 8 \* n, among which, n >= 0, y stands for the vertical spacing and 8 represents 「basic spacing」.
 
 ---
 
@@ -7873,14 +7872,14 @@ As mentioned above, shadows are generated by illumination. The main factors affe
 
 2. The direction of the projection is primarily determined by the relative position of the light source and the object.
 
-In Yuce Design, different shadow directions are used in various contexts:
+In Sue Design, different shadow directions are used in various contexts:
 
 - Downwards Shadow: mainly used inside components or the components themselves, which is the most common use case.
 - Upwards Shadow: mainly applied to bottom navigation or toolbars, etc.
 - Leftwards Shadow: mainly used in right-side navigation bars, drawer components, or fixed table headers.
 - Rightwards Shadow: mainly used in left-side navigation bars, drawer components, or fixed table headers.
 
-Shadow simulates real-world feedback. To make shadows more realistic, Yuce Design adopted a three-layer shadow expression method in version 4.0, making shadows softer and more realistic.
+Shadow simulates real-world feedback. To make shadows more realistic, Sue Design adopted a three-layer shadow expression method in version 4.0, making shadows softer and more realistic.
 
 <div>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1oijTJh2HEIAAAAAAAAAAABkARQnAQ" alt="shadow value">
@@ -8325,7 +8324,7 @@ Title: Visualization
 URL: https://www.ylib.design/guide/spec/visual.md
 ---
 
-The visual language is based on a set of design guidelines with data visualization features derived from the intermediate design language Yuce Design, which makes the data expression more in line with the user's psychology, helping the “designer” to incubate visual solutions with more business characteristics to meet the individualization. Design requirements, shielding unnecessary design differences and implementation costs, thus liberating the "designer" and front-end R&D resources, and achieving comprehensive improvement of data chart development efficiency.
+The visual language is based on a set of design guidelines with data visualization features derived from the intermediate design language Sue Design, which makes the data expression more in line with the user's psychology, helping the “designer” to incubate visual solutions with more business characteristics to meet the individualization. Design requirements, shielding unnecessary design differences and implementation costs, thus liberating the "designer" and front-end R&D resources, and achieving comprehensive improvement of data chart development efficiency.
 
 At the same time, this is a dynamically updated design document, your reading and feedback is the driving force for us to continue to advance, here is our [GitHub feedback url](https://github.com/antvis/site/issues).
 
@@ -8485,7 +8484,7 @@ Data visualisation is always facing the conflict between massive data volume and
 <img class="preview-img no-padding" description="Design Ideas" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*WsO3T5klNMIAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-In Yuce Design's visualisation system, we have developed a set of layout adaptation rules for full-volume charts, sorting out a layout adaptation system that applies to all charts, from the overall chart, to the atomic components within the chart. Take the moving image on the right as an example, where the axis labels of the horizontal axis are rotated to follow the specific dimensions. More content will be released soon, stay tuned.
+In Sue Design's visualisation system, we have developed a set of layout adaptation rules for full-volume charts, sorting out a layout adaptation system that applies to all charts, from the overall chart, to the atomic components within the chart. Take the moving image on the right as an example, where the axis labels of the horizontal axis are rotated to follow the specific dimensions. More content will be released soon, stay tuned.
 
 ### Interaction
 
@@ -8809,7 +8808,7 @@ See Error Page
 > Additionally, whether to recommend personalized customization for users is still under exploration.
 
 ---
-Title: Yuce Design
+Title: Sue Design
 URL: https://www.ylib.design/guide/spec/introduce.md
 ---
 
@@ -8839,17 +8838,17 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 
 [React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
 
-- [Yuce Design of React](/docs/react/introduce) (official implementation)
-- [NG-ZORRO - Yuce Design of Angular](http://ng.ant.design) (community implementation)
-- [NG-ZORRO-MOBILE - Yuce Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
-- [Yuce Design of Vue](http://antdv.com) (community implementation)
-- [Yuce Design Vue Next](https://www.antdv-next.com) (community implementation)
-- [Yuce Design Blazor](https://antblazor.com/) (community implementation)
-- [San UI Toolkit for Yuce Design](https://ecomfe.github.io/santd) (community implementation)
+- [Sue Design of React](/docs/react/introduce) (official implementation)
+- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design) (community implementation)
+- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
+- [Sue Design of Vue](http://antdv.com) (community implementation)
+- [Sue Design Vue Next](https://www.antdv-next.com) (community implementation)
+- [Sue Design Blazor](https://antblazor.com/) (community implementation)
+- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
 - [antizer (ClojureScript)](https://github.com/priornix/antizer) (community implementation)
-- [AtomUI - Yuce Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
+- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
 
-## Who's using Yuce Design
+## Who's using Sue Design
 
 - [Ant Financial](http://www.antgroup.com/index.htm?locale=en_US)
 - [Alibaba](http://www.alibaba.com/)
@@ -8859,23 +8858,23 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 - [Meituan](http://www.meituan.com)
 - [Didi](http://www.xiaojukeji.com/)
 - [Eleme](https://www.ele.me/)
-- [Other Users](https://github.com/yuce-design/yuce-design/issues/477)
+- [Other Users](https://github.com/sue-design/sue-design/issues/477)
 
-> If your company or products use Yuce Design, and you'd like to be added to this growing list, click [here](https://github.com/yuce-design/yuce-design/issues/477) to leave us a message.
+> If your company or products use Sue Design, and you'd like to be added to this growing list, click [here](https://github.com/sue-design/sue-design/issues/477) to leave us a message.
 
 ## Words From Community
 
 - Hacker News: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Yuce Design](https://alligator.io/react/beautiful-uis-yuce-design/)
-- [Introduction to Yuce Design](https://blog.logrocket.com/introduction-to-yuce-design/)
-- [Build a React App with Yuce Design Principles](https://developer.okta.com/blog/2020/09/16/yuce-design-react-app)
+- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
+- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
+- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
 
 ## How to Contribute
 
-Contributions to Yuce Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Yuce Design - please don't hesitate to reach out to us [here](https://github.com/yuce-design/yuce-design/issues).
+Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us [here](https://github.com/sue-design/sue-design/issues).
 
 ---
-Title: Yuce Design of React
+Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce.md
 ---
 
@@ -8883,7 +8882,7 @@ URL: https://www.ylib.design/guide/react/introduce.md
   <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
 </audio>
 
-Following the Yuce Design specification, we developed a React UI library `antd` (<Audio id="antd-audio">Pronunciation</Audio>) that contains a set of high quality components and demos for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a React UI library `antd` (<Audio id="antd-audio">Pronunciation</Audio>) that contains a set of high quality components and demos for building rich, interactive user interfaces.
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
@@ -8918,7 +8917,7 @@ Following the Yuce Design specification, we developed a React UI library `antd` 
 
 - Stable: [![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
 
-You can subscribe to this feed for new version notifications: https://github.com/yuce-design/yuce-design/releases.atom
+You can subscribe to this feed for new version notifications: https://github.com/sue-design/sue-design/releases.atom
 
 ## Installation
 
@@ -8926,19 +8925,19 @@ You can subscribe to this feed for new version notifications: https://github.com
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
 
 ### Import in Browser
 
-Add `script` and `link` tags in your browser and use the global variable `antd`.
+Add `script` and `link` tags in your browser and use the global variable `SueDesignWebReact`.
 
-We provide `antd.js` and `antd.min.js` `reset.css` under [dist](https://unpkg.com/browse/antd@5.0.0/dist/) folder in antd's npm package. You can also download these files directly from [![CDNJS](https://img.shields.io/cdnjs/v/antd.svg?style=flat-square)](https://cdnjs.com/libraries/antd), [![](https://data.jsdelivr.com/v1/package/npm/antd/badge)](https://www.jsdelivr.com/package/npm/antd) or [unpkg](https://unpkg.com/antd/dist).
+We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/design-web-react/dist/) folder. Styles come from `@sue/design-spec/reset.css` and `@sue/design-web-react/dist/sue.css`.
 
-> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates. Antd is intended to be used in conjunction with a build tool, such as [webpack](https://webpack.github.io/), which will make it easy to import only the parts of antd that you are using.
+> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
-> Note: You should import `react`, `react-dom`, `dayjs` before using `antd.js`.
+> Note: You should import `react`, `react-dom`, `dayjs` before using `design-web-react.js`.
 
 ## Usage
 
@@ -8953,41 +8952,41 @@ const App = () => {
 export default App;
 ```
 
-### Use modularized antd
+### Use modularized @sue/design-web-react
 
-`antd` supports ES modules tree shaking by default.
+`@sue/design-web-react` supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`antd` provides a built-in ts definition, don't install `@types/antd`.
+`@sue/design-web-react` provides a built-in ts definition.
 
 ## Links
 
 - [Home page](/)
-- [China Mirrors](https://github.com/yuce-design/yuce-design/issues/25661)
+- [China Mirrors](https://github.com/sue-design/sue-design/issues/25661)
 - [Components](/components/overview)
 - [Change Log](/changelog)
 - [rc-components](https://react-component.github.io/)
-- [Yuce Design Icons](https://github.com/yuce-design/yuce-design-icons)
-- [Yuce Design Colors](https://github.com/yuce-design/yuce-design-colors)
-- [🆕 Yuce Design X](https://x.ant.design/index-cn)
-- [Yuce Design Pro](https://pro.ant.design/)
+- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
+- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
+- [🆕 Sue Design X](https://x.ant.design/index-cn)
+- [Sue Design Pro](https://pro.ant.design/)
 - [Pro Components](https://procomponents.ant.design)
-- [Yuce Design Mobile](https://mobile.ant.design)
-- [Yuce Design Mini](https://mini.ant.design)
-- [Yuce Design Charts](https://charts.ant.design)
-- [Yuce Design Web3](https://web3.ant.design)
-- [🤖 Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli)
+- [Sue Design Mobile](https://mobile.ant.design)
+- [Sue Design Mini](https://mini.ant.design)
+- [Sue Design Charts](https://charts.ant.design)
+- [Sue Design Web3](https://web3.ant.design)
+- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
 - [Landing Pages](https://landing.ant.design)
 - [Ant Motion](https://motion.ant.design)
 - [Scaffold Market](https://scaffold.ant.design)
-- [Developer Instruction](https://github.com/yuce-design/yuce-design/wiki/Development)
-- [Versioning Release Note](https://github.com/yuce-design/yuce-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
+- [Developer Instruction](https://github.com/sue-design/sue-design/wiki/Development)
+- [Versioning Release Note](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
 - [FAQ](/docs/react/faq)
 - [CodeSandbox Template](https://u.ant.design/reproduce) for bug reports
-- [Awesome Yuce Design](https://github.com/websemantics/awesome-yuce-design)
+- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
 - [Customize Theme](/docs/react/customize-theme)
-- [How to Apply for Being A Collaborator](https://github.com/yuce-design/yuce-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
+- [How to Apply for Being A Collaborator](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
 
 ## Non-React Implementations
 
@@ -8995,19 +8994,19 @@ React is used to encapsulate a library of components which embody our design lan
 
 ## Companies using antd
 
-Yuce Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Yuce Design, let us know [here](https://github.com/yuce-design/yuce-design/issues/477)!
+Sue Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Sue Design, let us know [here](https://github.com/sue-design/sue-design/issues/477)!
 
 ## Contributing
 
-Please read our [CONTRIBUTING.md](https://github.com/yuce-design/yuce-design/blob/master/.github/CONTRIBUTING.md) first.
+Please read our [CONTRIBUTING.md](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md) first.
 
-If you'd like to help us improve antd, just create a [Pull Request](https://github.com/yuce-design/yuce-design/pulls). Feel free to report bugs and issues [here](https://new-issue.ant.design/).
+If you'd like to help us improve antd, just create a [Pull Request](https://github.com/sue-design/sue-design/pulls). Feel free to report bugs and issues [here](https://new-issue.ant.design/).
 
 > If you're new to posting issues, we ask that you read [_How To Ask Questions The Smart Way_](https://www.catb.org/~esr/faqs/smart-questions.html) and [How to Ask a Question in Open Source Community](https://github.com/seajs/seajs/issues/545) and [How to Report Bugs Effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html) prior to posting. Well written bug reports help us help you!
 
 ## Need Help?
 
-For questions on how to use antd, please post questions to [GitHub Discussions](https://github.com/yuce-design/yuce-design/discussions) using the `Q&A` tag or [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) using the `antd` tag.
+For questions on how to use antd, please post questions to [GitHub Discussions](https://github.com/sue-design/sue-design/discussions) using the `Q&A` tag or [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) using the `antd` tag.
 
 As always, we encourage experienced users to help those who are not familiar with `antd`!
 
@@ -9055,13 +9054,13 @@ Common props ref：[Common props](/docs/react/common-props)
 
 We only listen to container scroll events for performance consideration. You can add custom listeners if you still want to: <https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-Related issues：[#3938](https://github.com/yuce-design/yuce-design/issues/3938) [#5642](https://github.com/yuce-design/yuce-design/issues/5642) [#16120](https://github.com/yuce-design/yuce-design/issues/16120)
+Related issues：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
 
 ### When Affix is ​​used in a horizontal scroll container, the position of the element `left` is incorrect. {#faq-horizontal-scroll}
 
 Affix is ​​generally only applicable to areas with one-way scrolling, and only supports usage in vertical scrolling containers. If you want to use it in a horizontal container, you can consider implementing with the native `position: sticky` property.
 
-Related issues：[#29108](https://github.com/yuce-design/yuce-design/issues/29108)
+Related issues：[#29108](https://github.com/sue-design/sue-design/issues/29108)
 
 ---
 Title: Alert
@@ -9219,7 +9218,7 @@ We recommend using the items form instead.
 
 For the purpose of page performance optimization, the implementation of anchor navigation has been changed from `window.location.href` to `window.history.pushState/replaceState`. Since `pushState/replaceState` does not trigger a page reload, the browser will not automatically update the matching state of the `:target` pseudo-class. To resolve this issue, you can manually construct the full URL: `href = window.location.origin + window.location.pathname + '#xxx'`.
 
-Related issues: [#53143](https://github.com/yuce-design/yuce-design/issues/53143) [#54255](https://github.com/yuce-design/yuce-design/issues/54255)
+Related issues: [#53143](https://github.com/sue-design/sue-design/issues/53143) [#54255](https://github.com/sue-design/sue-design/issues/54255)
 
 ---
 Title: App
@@ -9456,7 +9455,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 Please use `onChange` to manage control state. `onSearch` is used for searching input which is not the same as `onChange`. Besides, clicking on the option will not trigger the `onSearch` event.
 
-Related issue: [#18230](https://github.com/yuce-design/yuce-design/issues/18230) [#17916](https://github.com/yuce-design/yuce-design/issues/17916)
+Related issue: [#18230](https://github.com/sue-design/sue-design/issues/18230) [#17916](https://github.com/sue-design/sue-design/issues/17916)
 
 ### Why won't a controlled open AutoComplete display a drop-down menu when options are empty? {#faq-empty-options-controlled-open}
 
@@ -9785,7 +9784,7 @@ URL: https://www.ylib.design/components/button.md
 
 A button means an operation (or a series of operations). Clicking a button will trigger its corresponding business logic.
 
-In Yuce Design we provide 5 types of button.
+In Sue Design we provide 5 types of button.
 
 - 🔵 Primary button: used for the main action, there can be at most one primary button in a section.
 - ⚪️ Default button: used for a series of actions without priority.
@@ -9897,7 +9896,7 @@ If you don't need this feature, you can set `disabled` of `wave` in [ConfigProvi
 
 ## Design Guide {#design-guide}
 
-- [Where should I put my buttons!? | Yuce Design 4.0 Series](https://zhuanlan.zhihu.com/p/109644406)
+- [Where should I put my buttons!? | Sue Design 4.0 Series](https://zhuanlan.zhihu.com/p/109644406)
 
 ---
 Title: Calendar
@@ -9940,12 +9939,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | fullCellRender | Customize cell content | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | The date selected by default | [dayjs](https://day.js.org/) | - |  | × |
-| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/yuce-design/yuce-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
+| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/sue-design/sue-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
 | fullscreen | Whether to display in full-screen | boolean | true |  | × |
 | showWeek | Whether to display week number | boolean | false | 5.23.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | headerRender | Render custom header in panel | function(object:{value: Dayjs, type: 'year' \| 'month', onChange: f(), onTypeChange: f()}) | - |  | × |
-| locale | The calendar's locale | object | [(default)](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | The calendar's locale | object | [(default)](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | mode | The display mode of the calendar | `month` \| `year` | `month` |  | × |
 | validRange | To set valid range | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | value | The current selected date | [dayjs](https://day.js.org/) | - |  | × |
@@ -10138,7 +10137,7 @@ Find more APIs in react-slick [documentation](https://react-slick.neostack.com/d
 
 ### How to add custom arrows? {#faq-add-custom-arrows}
 
-See [#12479](https://github.com/yuce-design/yuce-design/issues/12479).
+See [#12479](https://github.com/sue-design/sue-design/issues/12479).
 
 ---
 Title: Cascader
@@ -10232,7 +10231,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | autoClearSearchValue | Whether the current search will be cleared on selecting an item. Only applies when `multiple` is `true` | boolean | true | 5.9.0 |
 | filter | The function will receive two arguments, inputValue and option, if the function returns true, the option will be included in the filtered set; Otherwise, it will be excluded | function(inputValue, path): boolean | - |  |
 | limit | Set the count of filtered items | number \| false | 50 |  |
-| matchInputWidth | Whether the width of list matches input, ([how it looks](https://github.com/yuce-design/yuce-design/issues/25779)) | boolean | true |  |
+| matchInputWidth | Whether the width of list matches input, ([how it looks](https://github.com/sue-design/sue-design/issues/25779)) | boolean | true |  |
 | render | Used to render filtered options | function(inputValue, path): ReactNode | - |  |
 | sort | Used to sort filtered options | function(a, b, inputValue) | - |  |
 | searchValue | Set search value, Need work with `showSearch` | string | - | 4.17.0 |
@@ -10732,7 +10731,6 @@ The following config keys set common props for corresponding components or globa
 - `inputSearch`: [Input.Search](/components/input#inputsearch) (supported since 6.4.0)
 - `textArea`: [Input.TextArea](/components/input#inputtextarea) (supported since 5.15.0)
 - `layout`: [Layout](/components/layout#api) (supported since 5.7.0)
-- `list`: [List](/components/list#api) (supported since 5.7.0)
 - `masonry`: [Masonry](/components/masonry#api) (supported since 6.0.0)
 - `menu`: [Menu](/components/menu#api) (supported since 5.15.0)
 - `mentions`: [Mentions](/components/mentions#api) (supported since 5.13.0)
@@ -10743,7 +10741,6 @@ The following config keys set common props for corresponding components or globa
 - `progress`: [Progress](/components/progress#api) (supported since 5.7.0)
 - `radio`: [Radio](/components/radio#api) (supported since 6.0.0)
 - `rate`: [Rate](/components/rate#api) (supported since 5.7.0)
-- `result`: [Result](/components/result#api) (supported since 6.0.0)
 - `ribbon`: [Badge.Ribbon](/components/badge#badgeribbon) (supported since 6.0.0)
 - `skeleton`: [Skeleton](/components/skeleton#api) (supported since 6.0.0)
 - `segmented`: [Segmented](/components/segmented#api) (supported since 6.0.0)
@@ -10754,7 +10751,6 @@ The following config keys set common props for corresponding components or globa
 - `splitter`: [Splitter](/components/splitter#api) (supported since 5.21.0)
 - `spin`: [Spin](/components/spin#api) (supported since 5.20.0)
 - `statistic`: [Statistic](/components/statistic#api) (supported since 6.0.0)
-- `steps`: [Steps](/components/steps#api) (supported since 5.10.0)
 - `table`: [Table](/components/table#api) (supported since 6.2.0)
 - `tabs`: [Tabs](/components/tabs#api) (supported since 5.14.0)
 - `tag`: [Tag](/components/tag#api) (supported since 5.14.0)
@@ -10768,7 +10764,6 @@ The following config keys set common props for corresponding components or globa
 - `transfer`: [Transfer](/components/transfer#api) (supported since 5.7.0)
 - `tree`: [Tree](/components/tree#api) (supported since 6.0.0)
 - `treeSelect`: [TreeSelect](/components/tree-select#api) (supported since 5.19.0)
-- `typography`: [Typography](/components/typography#api) (supported since 6.4.0)
 - `upload`: [Upload](/components/upload#api) (supported since 5.27.0)
 - `watermark`: [Watermark](/components/watermark#api) (supported since 6.0.0)
 - `wave`: [WaveConfig](#waveconfig) (supported since 5.8.0)
@@ -10793,7 +10788,7 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### Modal throw error when setting `getPopupContainer`? {#faq-get-popup-container}
 
-Related issue: <https://github.com/yuce-design/yuce-design/issues/19974>
+Related issue: <https://github.com/sue-design/sue-design/issues/19974>
 
 When you config `getPopupContainer` to parentNode globally, Modal will throw error of `triggerNode is undefined` because it did not have a triggerNode. You can try the [fix](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a) below.
 
@@ -10817,7 +10812,7 @@ antd will dynamic create React instance by `ReactDOM.render` when call message m
 
 ### Locale is not working with Vite in production mode? {#faq-vite-locale-not-work}
 
-Related issue: [#39045](https://github.com/yuce-design/yuce-design/issues/39045)
+Related issue: [#39045](https://github.com/sue-design/sue-design/issues/39045)
 
 In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
 
@@ -10942,7 +10937,7 @@ There are five kinds of picker:
 
 The default locale is en-US, if you need to use other languages, recommend to use internationalized components provided by us at the entrance. Look at: [ConfigProvider](https://ant.design/components/config-provider/).
 
-If there are special needs (only modifying single component language), Please use the property: locale. Example: [default](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json).
+If there are special needs (only modifying single component language), Please use the property: locale. Example: [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json).
 
 ```jsx
 // The default locale is en-US, if you want to use other locale, just set locale in entry file globally.
@@ -10960,7 +10955,7 @@ dayjs.locale('zh-cn');
 ```
 
 :::warning
-When using the Next.js App Router, make sure to add `'use client'` before importing Day.js locale files. This is because all Yuce Design components only work on the client side, so importing locale files in RSC will not work.
+When using the Next.js App Router, make sure to add `'use client'` before importing Day.js locale files. This is because all Sue Design components only work on the client side, so importing locale files in RSC will not work.
 :::
 
 ### Common API
@@ -10983,7 +10978,7 @@ The following APIs are shared by DatePicker, RangePicker.
 | preserveInvalidOnBlur | Don't clear the input on blur even when the typed value is invalid | boolean | false | 5.14.0 | × |
 | getPopupContainer | To set the container of the floating layer, while the default is to create a `div` element in `body` | function(trigger) | - |  | × |
 | inputReadOnly | Set the `readonly` attribute of the input tag (avoids virtual keyboard on touch devices) | boolean | false |  | × |
-| locale | Localization configuration | object | [default](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | Localization configuration | object | [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | minDate | The minimum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | maxDate | The maximum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | mode | The picker panel mode（ [Cannot select year or month anymore?](/docs/react/faq#when-set-mode-to-datepickerrangepicker-cannot-select-year-or-month-anymore) ) | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -11166,7 +11161,7 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### How to modify start day of week? {#faq-week-start-day}
 
-Please use correct [language](/docs/react/i18n) ([#5605](https://github.com/yuce-design/yuce-design/issues/5605)), or update dayjs `locale` config:
+Please use correct [language](/docs/react/i18n) ([#5605](https://github.com/sue-design/sue-design/issues/5605)), or update dayjs `locale` config:
 
 - Example: <https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
@@ -11185,7 +11180,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### Why origin panel don't switch when using `panelRender`? {#faq-panel-render-switch}
 
-When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref [#27263](https://github.com/yuce-design/yuce-design/issues/27263) for more info.
+When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref [#27263](https://github.com/sue-design/sue-design/issues/27263) for more info.
 
 ### How to understand disabled time and date? {#faq-disabled-date-time}
 
@@ -11268,7 +11263,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | bordered | Whether to display the border | boolean | false |  | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | Change default props `colon` value of Descriptions.Item. Indicates whether the colon after the label is displayed | boolean | true |  | × |
-| column | The number of `DescriptionItems` in a row, could be an object (like `{ xs: 8, sm: 16, md: 24}`, but must have `bordered={true}`) or a number | number \| [Record<Breakpoint, number>](https://github.com/yuce-design/yuce-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
+| column | The number of `DescriptionItems` in a row, could be an object (like `{ xs: 8, sm: 16, md: 24}`, but must have `bordered={true}`) or a number | number \| [Record<Breakpoint, number>](https://github.com/sue-design/sue-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
 | extra | The action area of the description list, placed at the top-right | ReactNode | - | 4.5.0 | × |
 | items | Describe the contents of the list item | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
 | layout | Define description layout | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -11490,7 +11485,7 @@ Please ensure that the child node of `Dropdown` accepts `onMouseEnter`, `onMouse
 
 ### How to prevent Dropdown from being squeezed when it exceeds the screen horizontally? {#faq-dropdown-squeezed}
 
-You can use `width: max-content` style to handle this. ref [#43025](https://github.com/yuce-design/yuce-design/issues/43025#issuecomment-1594394135).
+You can use `width: max-content` style to handle this. ref [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135).
 
 ---
 Title: EditableText
@@ -11906,7 +11901,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | size | Set field component size (antd components only) | `small` \| `medium` \| `large` | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | Config tooltip props | [TooltipProps](/components/tooltip#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
 | validateTrigger | Config field validate trigger | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | Variant of components inside form | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | The layout for input controls, same as `labelCol` | [object](/components/grid/#col) | - |  | × |
@@ -11920,7 +11915,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### validateMessages
 
-Form provides [default verification error messages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
+Form provides [default verification error messages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
 
 ```jsx
 const validateMessages = {
@@ -12003,7 +11998,7 @@ Form updates only the modified field-related components for performance optimiza
 
 When `shouldUpdate` is `true`, any Form update will cause the Form.Item to be re-rendered. This is very helpful for custom rendering some areas. It should be noted that the child component should be returned in a function, otherwise `shouldUpdate` won't behave correctly:
 
-related issue: [#34500](https://github.com/yuce-design/yuce-design/issues/34500)
+related issue: [#34500](https://github.com/sue-design/sue-design/issues/34500)
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -12401,7 +12396,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Why can't Segmented be disabled by Form `disabled`? {#faq-segmented-cannot-disabled}
 
-Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/yuce-design/yuce-design/pull/54749#issuecomment-3797737096).
+Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096).
 
 ### Why can't Switch, Checkbox bind data? {#faq-switch-checkbox-binding}
 
@@ -12503,7 +12498,7 @@ React cannot get correct interaction of controlled components with async value u
 
 1. use custom form control
 
-See similar issues: [#28370](https://github.com/yuce-design/yuce-design/issues/28370) [#27994](https://github.com/yuce-design/yuce-design/issues/27994)
+See similar issues: [#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
 
 Starting from version `5.17.0`, the sliding operation will prioritize using the ref element forwarded by the form control elements. Therefore, when considering custom components to support verification scrolling, please consider forwarding it to the form control elements first.
 
@@ -12555,7 +12550,7 @@ const MyInput = (props) => (
 
 ### Why does clicking the label in the form change the component state? {#faq-label-click-change}
 
-> Related issue: [#47031](https://github.com/yuce-design/yuce-design/issues/47031), [#43175](https://github.com/yuce-design/yuce-design/issues/43175), [#52152](https://github.com/yuce-design/yuce-design/issues/52152)
+> Related issue: [#47031](https://github.com/sue-design/sue-design/issues/47031), [#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
 
 Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label) elements to wrap form controls, which focuses the corresponding control when clicked. This is the native behavior of label elements, designed to improve accessibility and user experience. This standard interaction pattern makes it easier for users to interact with form controls. If you need to disable this behavior, you can use `htmlFor={null}`, though it's generally not recommended.
 
@@ -12583,7 +12578,7 @@ URL: https://www.ylib.design/components/grid.md
   <img draggable="false" src="https://gw.alipayobjects.com/zos/bmw-prod/9189c9ef-c601-40dc-9960-c11dbb681888.svg" alt="grid design" />
 </div>
 
-In most business situations, Yuce Design needs to solve a lot of information storage problems within the design area, so based on 12 Grids System, we divided the design area into 24 sections.
+In most business situations, Sue Design needs to solve a lot of information storage problems within the design area, so based on 12 Grids System, we divided the design area into 24 sections.
 
 We name the divided area 'box'. We suggest four boxes for horizontal arrangement at most, one at least. Boxes are proportional to the entire screen as shown in the picture above. To ensure a high level of visual comfort, we customize the typography inside of the box based on the box unit.
 
@@ -12623,7 +12618,7 @@ Layout uses a 24 grid layout to define the width of each "box", but does not rig
 
 Common props ref：[Common props](/docs/react/common-props)
 
-If the Yuce Design grid layout component does not meet your needs, you can use the excellent layout components of the community:
+If the Sue Design grid layout component does not meet your needs, you can use the excellent layout components of the community:
 
 - [react-flexbox-grid](https://roylee0704.github.io/react-flexbox-grid/)
 - [react-blocks](https://github.com/whoisandy/react-blocks/)
@@ -13134,7 +13129,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ## Notes
 
-Per issues [#21158](https://github.com/yuce-design/yuce-design/issues/21158), [#17344](https://github.com/yuce-design/yuce-design/issues/17344), [#9421](https://github.com/yuce-design/yuce-design/issues/9421), and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
+Per issues [#21158](https://github.com/sue-design/sue-design/issues/21158), [#17344](https://github.com/sue-design/sue-design/issues/17344), [#9421](https://github.com/sue-design/sue-design/issues/9421), and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
 
 ## FAQ
 
@@ -13444,7 +13439,7 @@ URL: https://www.ylib.design/components/menu.md
 
 ## When To Use
 
-Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Yuce Design offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
+Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Sue Design offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
 
 More layouts with navigation: [Layout](/components/layout).
 
@@ -15604,7 +15599,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | footer | Table footer renderer | function(currentPageData) | - |  | × |
 | getPopupContainer | The render container of dropdowns in table | (triggerNode) => HTMLElement | () => TableHtmlElement |  | × |
 | loading | Loading status of table | boolean \| [Spin Props](/components/spin/#api) | false |  | × |
-| locale | The i18n text including filter, sort, empty text, etc | object | [Default Value](https://github.com/yuce-design/yuce-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/en_US.tsx#L19-L37) |  | × |
+| locale | The i18n text including filter, sort, empty text, etc | object | [Default Value](https://github.com/sue-design/sue-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/en_US.tsx#L19-L37) |  | × |
 | pagination | Config of pagination. You can ref table pagination [config](#pagination) or full [`pagination`](/components/pagination/) document, hide it by setting it to `false` | object \| `false` | - |  | × |
 | rowClassName | Row's className | function(record, index): string | - |  | × |
 | rowKey | Row's unique key, could be a string or function that returns a string | string \| function(record): string | `key` |  | `string`: 6.0.0, `function`: 6.1.0 |
@@ -15670,7 +15665,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | filterResetToDefaultFilteredValue | click the reset button, whether to restore the default filter | boolean | false |  |
 | defaultSortOrder | Default order of sorted values | `ascend` \| `descend` | - |  |
 | ellipsis | The ellipsis cell content, not working with sorter and filters for now.<br />tableLayout would be `fixed` when `ellipsis` is `true` or `{ showTitle?: boolean }` | boolean \| {showTitle?: boolean } | false | showTitle: 4.3.0 |
-| filterDropdown | Customized filter overlay | ReactNode \| (props: [FilterDropdownProps](https://github.com/yuce-design/yuce-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
+| filterDropdown | Customized filter overlay | ReactNode \| (props: [FilterDropdownProps](https://github.com/sue-design/sue-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
 | filtered | Whether the `dataSource` is filtered | boolean | false |  |
 | filteredValue | Controlled filtered value, filter icon will highlight | string\[] | - |  |
 | filterIcon | Customized filter icon | ReactNode \| (filtered: boolean) => ReactNode | - |  |
@@ -15683,7 +15678,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | fixed | (IE not support) Set column to be fixed: `true`(same as `'start'`) `'start'` `'end'` | boolean \| string | false |  |
 | key | Unique key of this column, you can ignore this prop if you've set a unique `dataIndex` | string | - |  |
 | render | Renderer of the table cell. `value` is the value of current cell; `record` is the value object of current row; `index` is the row number. The return value should be a ReactNode | (value: V, record: T, index: number): ReactNode | - |  |
-| responsive | The list of breakpoints at which to display this column. Always visible if not set | [Breakpoint](https://github.com/yuce-design/yuce-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
+| responsive | The list of breakpoints at which to display this column. Always visible if not set | [Breakpoint](https://github.com/sue-design/sue-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
 | rowScope | Set scope attribute for all cells in this column | `row` \| `rowgroup` | - | 5.1.0 |
 | shouldCellUpdate | Control cell render logic | (record, prevRecord) => boolean | - | 4.3.0 |
 | showSorterTooltip | If header show next sorter direction tooltip, override `showSorterTooltip` in table | boolean \| [Tooltip props](/components/tooltip/) & `{target?: 'full-header' \| 'sorter-icon' }` | { target: 'full-header' } | 5.16.0 |
@@ -15692,7 +15687,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | sortOrder | Order of sorted values: `ascend` `descend` `null` | `ascend` \| `descend` \| null | - |  |
 | sortIcon | Customized sort icon | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | Title of this column | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
-| width | Width of this column ([width not working?](https://github.com/yuce-design/yuce-design/issues/13825#issuecomment-449889241)) | string \| number | - |  |
+| width | Width of this column ([width not working?](https://github.com/sue-design/sue-design/issues/13825#issuecomment-449889241)) | string \| number | - |  |
 | minWidth | Min width of this column, only works when `tableLayout="auto"` | number | - | 5.21.0 |
 | hidden | Hidden this column | boolean | false | 5.13.0 |
 | onCell | Set props on per cell | function(record, rowIndex) | - |  |
@@ -15853,7 +15848,7 @@ You can set `hideOnSinglePage` with `pagination` prop.
 
 Table total page count usually reduce after filter data, we by default return to first page in case of current page is out of filtered results.
 
-You may need to keep current page after filtering when fetch data from remote service, please check [this demo](https://codesandbox.io/s/yuanchengjiazaishuju-yuce-design-demo-7y2uf) as workaround.
+You may need to keep current page after filtering when fetch data from remote service, please check [this demo](https://codesandbox.io/s/yuanchengjiazaishuju-sue-design-demo-7y2uf) as workaround.
 
 Also you can use the action from extra param to determine when return to first page.
 
@@ -15912,7 +15907,7 @@ URL: https://www.ylib.design/components/tabs.md
 
 ### When To Use
 
-Yuce Design has 3 types of Tabs for different situations.
+Sue Design has 3 types of Tabs for different situations.
 
 - Card Tabs: for managing too many closeable views.
 - Normal Tabs: for functional aspects of a page.
@@ -16367,7 +16362,7 @@ export default () => (
 
 Please ensure that the child elements of `Tooltip` can accept `onMouseEnter`, `onMouseLeave`, `onPointerEnter`, `onPointerLeave`, `onFocus`, `onClick` events.
 
-Please refer to https://github.com/yuce-design/yuce-design/issues/15909
+Please refer to https://github.com/sue-design/sue-design/issues/15909
 
 ### Why Tooltip not update content when close? {#faq-content-not-update}
 
@@ -16382,7 +16377,7 @@ Tooltip will cache content when it is closed to avoid flicker when content is up
 <img alt="no blink" height="50" src="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*KVx7QLOYwVsAAAAAAAAAAAAADrJ8AQ/original" />
 </div>
 
-If need update content when close, you can set `fresh` property ([#44830](https://github.com/yuce-design/yuce-design/issues/44830)):
+If need update content when close, you can set `fresh` property ([#44830](https://github.com/sue-design/sue-design/issues/44830)):
 
 ```jsx
 <Tooltip open={user} title={user?.name} fresh />
@@ -16514,7 +16509,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | actions | A set of operations that are sorted from top to bottom. When an array of strings is provided, default buttons will be used; when an array of ReactNode is provided, custom elements will be used | ReactNode\[] | \[`>`, `<`] | 6.0.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dataSource | Used for setting the source data. The elements that are part of this array will be present the left column. Except the elements whose keys are included in `targetKeys` prop | [RecordType extends TransferItem = TransferItem](https://github.com/yuce-design/yuce-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
+| dataSource | Used for setting the source data. The elements that are part of this array will be present the left column. Except the elements whose keys are included in `targetKeys` prop | [RecordType extends TransferItem = TransferItem](https://github.com/sue-design/sue-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
 | disabled | Whether disabled transfer | boolean | false |  | × |
 | selectionsIcon | custom dropdown icon | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | A function to determine whether an item should show in search result list, only works when searching, (add `direction` support since 5.9.0+) | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
@@ -16940,10 +16935,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | defaultFileList | Default list of files that have been uploaded | object\[] | - |  | × |
 | directory | Support upload whole directory ([caniuse](https://caniuse.com/#feat=input-file-directory)) | boolean | false |  | × |
 | disabled | Disable upload button. When customizing Upload children, please pass the `disabled` attribute to the child node at the same time to ensure the disabled rendering effect is consistent. | boolean | false |  | × |
-| fileList | List of files that have been uploaded (controlled). Here is a common issue [#2423](https://github.com/yuce-design/yuce-design/issues/2423) when using it | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | List of files that have been uploaded (controlled). Here is a common issue [#2423](https://github.com/sue-design/sue-design/issues/2423) when using it | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | Set request headers, valid above IE10 | object | - |  | × |
 | iconRender | Custom show icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | [(inside implementation)](https://github.com/yuce-design/yuce-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | [(inside implementation)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
 | itemRender | Custom item of uploadList | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | Built-in stylesheets, support for four types: `text`, `picture`, `picture-card` or `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | Limit the number of uploaded files. Will replace current one when `maxCount` is `1` | number | - | 4.10.0 | × |
@@ -17085,14 +17080,14 @@ For compatible case, we return File object when `beforeUpload` return `false`. I
 
 Chrome update will also break native upload. Please restart Chrome to finish the upload job.
 
-<img alt="click restart button on Chrome" src="https://github.com/yuce-design/yuce-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="click restart button on Chrome" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
 
 Ref:
 
-- [#48007](https://github.com/yuce-design/yuce-design/issues/48007)
-- [#32672](https://github.com/yuce-design/yuce-design/issues/32672)
-- [#32913](https://github.com/yuce-design/yuce-design/issues/32913)
-- [#33988](https://github.com/yuce-design/yuce-design/issues/33988)
+- [#48007](https://github.com/sue-design/sue-design/issues/48007)
+- [#32672](https://github.com/sue-design/sue-design/issues/32672)
+- [#32913](https://github.com/sue-design/sue-design/issues/32913)
+- [#33988](https://github.com/sue-design/sue-design/issues/33988)
 
 ### Can still select files when uploading a folder in Safari? {#faq-safari-folder-upload}
 
@@ -17179,7 +17174,7 @@ When using an image watermark and the image loads abnormally, you can add `conte
 <Watermark
   height={30}
   width={130}
-  content="Yuce Design"
+  content="Sue Design"
   image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
 >
   <div style={{ height: 500 }} />

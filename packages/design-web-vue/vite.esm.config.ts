@@ -23,8 +23,8 @@ export default defineConfig({
     emptyOutDir: false,
     lib: {
       entry: 'src/index.ts',
-      name: 'antd',
-      fileName: () => 'antd.esm.js',
+      name: 'SueDesignWebVue',
+      fileName: () => 'design-web-vue.esm.js',
       formats: ['es'],
     },
   },

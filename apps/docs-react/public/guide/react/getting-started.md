@@ -1,6 +1,6 @@
 # Basic Usage
 
-Yuce Design React is dedicated to providing a **good development experience** for programmers. Before starting, it is recommended to learn [React](https://react.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v16 or above.
+Sue Design React is dedicated to providing a **good development experience** for programmers. Before starting, it is recommended to learn [React](https://react.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v16 or above.
 
 The official guide also assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and React. If you are just starting to learn front-end or React, it may not be the best idea to use the UI framework as your first step.
 
@@ -10,12 +10,12 @@ Finally, if you are working in a local development environment, please refer to 
 
 ## Your First Example
 
-Here is a simple online codesandbox demo of an Yuce Design component to show the usage of Yuce Design React.
+Here is a simple online codesandbox demo of an Sue Design component to show the usage of Sue Design React.
 
 
 <demo src="./demo/first-example.tsx">First Example</demo>
 
-Follow the steps below to play around with Yuce Design yourself:
+Follow the steps below to play around with Sue Design yourself:
 
 ### 1. Create a codesandbox
 
@@ -86,15 +86,15 @@ OK! Now that you know the basics of using antd components, you are welcome to ex
 
 During actual real-world project development, you will most likely need a development workflow consisting of `compile/build/deploy/lint/debug/` deployment. You can read the following documents on the subject or use the following scaffolds and examples provided below:
 
-- [Yuce Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)
+- [Sue Design Pro](https://pro.ant.design/)
+- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
 - More scaffolds at [Scaffold Market](https://scaffold.ant.design/)
 
 ## Test with Jest
 
 If you use `create-react-app` follow the instructions [here](/docs/react/use-with-create-react-app) instead.
 
-Jest does not support `esm` modules, and Yuce Design uses them. In order to test your Yuce Design application with Jest you have to add the following to your Jest config :
+Jest does not support `esm` modules, and Sue Design uses them. In order to test your Sue Design application with Jest you have to add the following to your Jest config :
 
 ```json
 "transform": { "^.+\\.(ts|tsx|js|jsx)?$": "ts-jest" }

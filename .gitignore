@@ -13,7 +13,5 @@ coverage
 .claude/
 
 # Generated static component CSS must live in packages/*/dist (build:style), not apps.
-apps/docs-vue/src/assets/antd.css
 apps/docs-vue/src/assets/sue.css
 apps/docs-react/src/assets/sue.css
-apps/docs-react/src/assets/antd.css

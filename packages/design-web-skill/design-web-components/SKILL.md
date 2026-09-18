@@ -42,7 +42,6 @@ React 任务不得生成 `@sue/design-web-vue` 导入、`v-model`、`#slot` 或 
 | faq                        | references/docs/vue/faq.md                        |
 | getting-started            | references/docs/vue/getting-started.md            |
 | i18n                       | references/docs/vue/i18n.md                       |
-| migration-@sue/design-web-vue | references/docs/vue/migration-@sue/design-web-vue.md |
 | nuxt                       | references/docs/vue/nuxt.md                       |
 | tailwindcss                | references/docs/vue/tailwindcss.md                |
 | unocss                     | references/docs/vue/unocss.md                     |

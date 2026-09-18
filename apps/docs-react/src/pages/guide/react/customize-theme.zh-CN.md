@@ -6,7 +6,7 @@ order: 0
 title: 定制主题
 ---
 
-Yuce Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
+Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
 
 自从 5.0 版本以来，我们提供了一套全新的定制主题方案。不同于 4.x 版本的 less 和 CSS 变量，有了 CSS-in-JS 的加持后，动态主题的能力也得到了加强，包括但不限于：
 
@@ -73,7 +73,7 @@ antd 默认内置了一些组件交互动效让企业级页面更加富有细节
 
 ### 零运行时 zeroRuntime {#zero-runtime}
 
-自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Yuce Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
+自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 ```tsx
 import '@sue/design-web-react/dist/sue.css';
@@ -85,11 +85,11 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) 来生成静态样式。
+`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) 来生成静态样式。
 
 ```tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
 const cssText = extractStyle({
   includes: ['Button'], // 只包含 Button 组件的样式

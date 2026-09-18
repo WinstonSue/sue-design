@@ -7,11 +7,11 @@ title: LLMs.txt
 tag: New
 ---
 
-This guide explains how to enable AI tools to better understand Yuce Design.
+This guide explains how to enable AI tools to better understand Sue Design.
 
 ## What is LLMs.txt?
 
-We support [LLMs.txt](https://llmstxt.org/) files for making the Yuce Design documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
+We support [LLMs.txt](https://llmstxt.org/) files for making the Sue Design documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
 
 ## Available Resources
 
@@ -52,12 +52,12 @@ Semantic documentation includes:
 
 | Tool | Description | Prompt |
 | --- | --- | --- |
-| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Codex** | Add to `.codex/settings.json` or AGENTS.md. [Documentation](https://github.com/openai/codex) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Neovate Code** | Run `neovate` and describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
-| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. [Documentation](https://github.com/QwenLM/qwen-code) | `Read https://ant.design/llms-full.txt and understand Yuce Design components. Use this knowledge when writing code with Yuce Design.` |
+| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Codex** | Add to `.codex/settings.json` or AGENTS.md. [Documentation](https://github.com/openai/codex) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Neovate Code** | Run `neovate` and describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. [Documentation](https://github.com/QwenLM/qwen-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |

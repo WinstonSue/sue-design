@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import type { CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
 
-import { genFocusStyle, resetComponent, resetIcon } from '../../style';
+import { genFocusStyle, resetComponent, resetIcon, resetLucideSvg } from '../../style';
 import { genCollapseMotion } from '../../style/motion';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
@@ -162,6 +162,7 @@ export const genBaseStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => 
 
           [`${componentCls}-arrow`]: {
             ...resetIcon(),
+            ...resetLucideSvg(),
             fontSize: fontSizeIcon,
             // when `transform: rotate()` is applied to icon's root element
             transition: `transform ${motionDurationSlow}`,

@@ -1,19 +1,13 @@
 import type { Plugin } from 'vite'
 import path from 'node:path'
 import fs from 'node:fs/promises'
-import { createMarkdown, loadBaseMd } from '../../docs-vue/plugins/markdown/markdown'
-import { demoPlugin } from '../../docs-vue/plugins/markdown/plugins/demo'
+import { createMarkdown } from '../../docs-vue/plugins/markdown/markdown'
 
 const appRoot = path.resolve(import.meta.dirname, '..')
 const pagesRoot = path.join(appRoot, 'src/pages')
 
 const md = createMarkdown()({
   root: pagesRoot,
-  config(m) {
-    loadBaseMd(m)
-    m.use(demoPlugin, { root: pagesRoot })
-    // Shiki async fences break sync render paths in this app; code blocks stay plain pre/code.
-  },
 })
 
 export function md2reactPlugin(): Plugin {
@@ -33,6 +27,7 @@ export function md2reactPlugin(): Plugin {
       const envTitle = (env as { title?: string }).title
       const fmTitle = typeof frontmatter.title === 'string' ? frontmatter.title : ''
       const title = (envTitle && String(envTitle).trim()) || fmTitle || ''
+      const headers = (env as { headers?: unknown[] }).headers ?? []
       return {
         code: `
 import { createElement } from 'react'
@@ -42,6 +37,7 @@ export default function Page() {
     html: ${JSON.stringify(html)},
     frontmatter: ${JSON.stringify(frontmatter)},
     title: ${JSON.stringify(String(title))},
+    headers: ${JSON.stringify(headers)},
   })
 }
 `,

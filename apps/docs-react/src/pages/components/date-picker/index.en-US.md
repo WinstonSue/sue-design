@@ -55,7 +55,7 @@ There are five kinds of picker:
 
 The default locale is en-US, if you need to use other languages, recommend to use internationalized components provided by us at the entrance. Look at: [ConfigProvider](https://ant.design/components/config-provider/).
 
-If there are special needs (only modifying single component language), Please use the property: locale. Example: [default](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json).
+If there are special needs (only modifying single component language), Please use the property: locale. Example: [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json).
 
 ```jsx
 // The default locale is en-US, if you want to use other locale, just set locale in entry file globally.
@@ -73,7 +73,7 @@ dayjs.locale('zh-cn');
 ```
 
 :::warning
-When using the Next.js App Router, make sure to add `'use client'` before importing Day.js locale files. This is because all Yuce Design components only work on the client side, so importing locale files in RSC will not work.
+When using the Next.js App Router, make sure to add `'use client'` before importing Day.js locale files. This is because all Sue Design components only work on the client side, so importing locale files in RSC will not work.
 :::
 
 ### Common API
@@ -96,7 +96,7 @@ The following APIs are shared by DatePicker, RangePicker.
 | preserveInvalidOnBlur | Don't clear the input on blur even when the typed value is invalid | boolean | false | 5.14.0 | × |
 | getPopupContainer | To set the container of the floating layer, while the default is to create a `div` element in `body` | function(trigger) | - |  | × |
 | inputReadOnly | Set the `readonly` attribute of the input tag (avoids virtual keyboard on touch devices) | boolean | false |  | × |
-| locale | Localization configuration | object | [default](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | Localization configuration | object | [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | minDate | The minimum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | maxDate | The maximum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | mode | The picker panel mode（ [Cannot select year or month anymore?](/docs/react/faq#when-set-mode-to-datepickerrangepicker-cannot-select-year-or-month-anymore) ) | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -279,7 +279,7 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### How to modify start day of week? {#faq-week-start-day}
 
-Please use correct [language](/docs/react/i18n) ([#5605](https://github.com/yuce-design/yuce-design/issues/5605)), or update dayjs `locale` config:
+Please use correct [language](/docs/react/i18n) ([#5605](https://github.com/sue-design/sue-design/issues/5605)), or update dayjs `locale` config:
 
 - Example: <https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
@@ -298,7 +298,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### Why origin panel don't switch when using `panelRender`? {#faq-panel-render-switch}
 
-When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref [#27263](https://github.com/yuce-design/yuce-design/issues/27263) for more info.
+When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref [#27263](https://github.com/sue-design/sue-design/issues/27263) for more info.
 
 ### How to understand disabled time and date? {#faq-disabled-date-time}
 

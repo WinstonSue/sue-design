@@ -2,7 +2,7 @@ import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
-import { resetComponent } from '../../style'
+import { resetComponent, resetLucideSvg } from '../../style'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 
 export interface ComponentToken {
@@ -122,6 +122,7 @@ const genBaseStyle: GenerateStyle<AvatarToken, CSSObject> = (token) => {
       [`> ${iconCls}`]: {
         margin: 0,
       },
+      '> svg': resetLucideSvg(),
     },
   })
 

@@ -3,7 +3,7 @@ import type { CSSProperties } from 'vue'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
-import { genFocusStyle, resetComponent, resetIcon } from '../../style'
+import { genFocusStyle, resetComponent, resetIcon, resetLucideSvg } from '../../style'
 import { genCollapseMotion } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 
@@ -150,6 +150,7 @@ export const genBaseStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => 
 
           [`${componentCls}-arrow`]: {
             ...resetIcon(),
+            ...resetLucideSvg(),
             fontSize: fontSizeIcon,
             // when `transform: rotate()` is applied to icon's root element
             transition: `transform ${motionDurationSlow}`,

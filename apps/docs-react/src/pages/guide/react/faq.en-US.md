@@ -5,7 +5,7 @@ order: 2
 title: FAQ
 ---
 
-Here are the frequently asked questions about Yuce Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
+Here are the frequently asked questions about Sue Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
 
 ---
 
@@ -33,7 +33,7 @@ This is an old bug that has been fixed since `v3.11.x`. If you're using an older
 
 https://ant.design/components/select/#Select-props
 
-Related issue: [#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
 ## How do I prevent `Select Dropdown DatePicker TimePicker Popover Popconfirm` scrolling with the page?
 
@@ -41,9 +41,9 @@ Use `<Select getPopupContainer={trigger => trigger.parentElement}>` ([API refere
 
 And make sure that parentElement is `position: relative` or `position: absolute`.
 
-Related issue: [#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
-## How do I modify the default theme of Yuce Design?
+## How do I modify the default theme of Sue Design?
 
 See: [customize-theme](/docs/react/customize-theme).
 
@@ -73,7 +73,7 @@ Try [Space](https://ant.design/components/space/) component to make them aligned
 
 ## antd overrides my global styles
 
-Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/yuce-design/yuce-design/issues/4331 .
+Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/sue-design/sue-design/issues/4331 .
 
 Alternatively, follow the instructions in [How to avoid modifying global styles?](/docs/react/customize-theme#how-to-avoid-modifying-global-styles)
 
@@ -91,7 +91,7 @@ No, `message` is just a function, not a React Component, thus it is not a typo t
 
 ## `antd` doesn't work well in mobile.
 
-Please check [Yuce Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
+Please check [Sue Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
 
 ## Does `antd` supply standalone files like 'React'?
 
@@ -138,7 +138,7 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/yuce-design/yuce-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
 
 ## How do I fix dynamic styles while using a Content Security Policy (CSP)?
 
@@ -149,15 +149,15 @@ You can configure `nonce` by [ConfigProvider](/components/config-provider/#conte
 In a real world development, you may need a `YearPicker`, `MonthRangePicker` or `WeekRangePicker`. You are trying to add `mode` to `DatePicker`/`RangePicker` expected to implement those pickers. However, the `DatePicker`/`RangePicker` cannot be selected and the panels won't close now.
 
 - Reproduction link: https://codesandbox.io/s/dank-brook-v1csy
-- Same issues：[#15572](https://github.com/yuce-design/yuce-design/issues/15572), [#16436](https://github.com/yuce-design/yuce-design/issues/16436), [#11938](https://github.com/yuce-design/yuce-design/issues/11938), [#11735](https://github.com/yuce-design/yuce-design/issues/11735), [#11586](https://github.com/yuce-design/yuce-design/issues/11586), [#10425](https://github.com/yuce-design/yuce-design/issues/10425), [#11053](https://github.com/yuce-design/yuce-design/issues/11053)
+- Same issues：[#15572](https://github.com/sue-design/sue-design/issues/15572), [#16436](https://github.com/sue-design/sue-design/issues/16436), [#11938](https://github.com/sue-design/sue-design/issues/11938), [#11735](https://github.com/sue-design/sue-design/issues/11735), [#11586](https://github.com/sue-design/sue-design/issues/11586), [#10425](https://github.com/sue-design/sue-design/issues/10425), [#11053](https://github.com/sue-design/sue-design/issues/11053)
 
-Like [the explanation](https://github.com/yuce-design/yuce-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/yuce-design/yuce-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
+Like [the explanation](https://github.com/sue-design/sue-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/sue-design/sue-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
 
-Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/yuce-design/yuce-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
+Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
 
 :::success{title=Workaround} You can refer to [this article](https://juejin.im/post/5cf65c366fb9a07eca6968f9) or [this article](https://www.cnblogs.com/zyl-Tara/p/10197177.html), using `mode` and `onPanelChange` to encapsulate a `YearPicker` or `MonthRangePicker` for your needs.
 
-Or you can simply upgrade to [antd@4.0](https://github.com/yuce-design/yuce-design/issues/16911), in which we [added more XxxPickers](https://github.com/yuce-design/yuce-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
+Or you can simply upgrade to [antd@4.0](https://github.com/sue-design/sue-design/issues/16911), in which we [added more XxxPickers](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
 
 ## message/notification/Modal.confirm lost styles when set `prefixCls` on ConfigProvider?
 
@@ -183,7 +183,7 @@ Please ref dynamic theme document [Legacy Browser Compatible](/docs/react/compat
 
 ## CSS-in-JS css priority conflict with tailwindcss?
 
-Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/yuce-design/yuce-design/issues/38794)
+Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
 
 ## How to let CSS-in-JS work with shadow DOM?
 
@@ -207,13 +207,13 @@ Please ref dynamic theme document [SSR](/docs/react/server-side-rendering) part.
 
 ## What is the relationship between colorPrimary and colorInfo and colorLink in V5?
 
-In the Yuce Design Token system, `colorPrimary` and `colorInfo` are both [Seed Token](../react/customize-theme.en-US.md#seed-token), so they are independent of each other. `colorLink` is an [Alias Token](../react/customize-theme.en-US.md#alias-token), inherits `colorInfo` by default, and is independent of `colorPrimary`.
+In the Sue Design Token system, `colorPrimary` and `colorInfo` are both [Seed Token](../react/customize-theme.en-US.md#seed-token), so they are independent of each other. `colorLink` is an [Alias Token](../react/customize-theme.en-US.md#alias-token), inherits `colorInfo` by default, and is independent of `colorPrimary`.
 
-## How to spell Yuce Design correctly?
+## How to spell Sue Design correctly?
 
 | Spelt | Usage | Pronunciation |
 | --- | --- | --- |
-| ✅ **Yuce Design** | Capitalized with space, for the design language | - |
+| ✅ **Sue Design** | Capitalized with space, for the design language | - |
 | ✅ **antd** | All lowercase, for the React UI library | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
 | ✅ **ant.design** | For ant.design website url | - |
 
@@ -229,7 +229,7 @@ Here are some typical wrong examples:
 
 ## Do you guys have any channel or website for submitting monetary donations, like through PayPal or Alipay?
 
-[https://opencollective.com/yuce-design](https://opencollective.com/yuce-design)
+[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
 
 ## Use Form's `setFieldsValue` method to report an error if the object type contains `null`
 

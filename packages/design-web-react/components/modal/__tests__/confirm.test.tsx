@@ -530,7 +530,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     await waitFakeTimer();
 
     expect(errorSpy).toHaveBeenCalledWith(
-      `Warning: [antd: Modal] \`icon\` is using ReactNode instead of string naming in v4. Please check \`question\` at https://ant.design/components/icon`,
+      `Warning: [antd: Modal] \`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`question\`.`,
     );
   });
 

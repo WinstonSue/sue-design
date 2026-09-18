@@ -55,4 +55,4 @@
 
 ### 如何自定义箭头？ {#faq-add-custom-arrows}
 
-可参考 [#12479](https://github.com/yuce-design/yuce-design/issues/12479)。
+可参考 [#12479](https://github.com/sue-design/sue-design/issues/12479)。

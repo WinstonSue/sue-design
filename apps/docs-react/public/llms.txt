@@ -74,8 +74,8 @@
 - [Visualization](https://www.ylib.design/guide/spec/visual.md)
 - [Visualization Page](https://www.ylib.design/guide/spec/visualization-page.md)
 - [Workbench](https://www.ylib.design/guide/spec/research-workbench.md)
-- [Yuce Design](https://www.ylib.design/guide/spec/introduce.md)
-- [Yuce Design of React](https://www.ylib.design/guide/react/introduce.md)
+- [Sue Design](https://www.ylib.design/guide/spec/introduce.md)
+- [Sue Design of React](https://www.ylib.design/guide/react/introduce.md)
 
 ## Docs (CN)
 
@@ -85,8 +85,8 @@
 - [AI](https://www.ylib.design/guide/react/llms-cn.md)
 - [AI](https://www.ylib.design/guide/react/mcp-cn.md)
 - [AI](https://www.ylib.design/guide/react/skills-cn.md)
-- [Yuce Design](https://www.ylib.design/guide/spec/introduce-cn.md)
-- [Yuce Design of React](https://www.ylib.design/guide/react/introduce-cn.md)
+- [Sue Design](https://www.ylib.design/guide/spec/introduce-cn.md)
+- [Sue Design of React](https://www.ylib.design/guide/react/introduce-cn.md)
 - [亲密性](https://www.ylib.design/guide/spec/proximity-cn.md)
 - [全局样式](https://www.ylib.design/guide/spec/colors-cn.md)
 - [其他](https://www.ylib.design/guide/react/contributing-cn.md)

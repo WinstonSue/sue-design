@@ -47,10 +47,10 @@ group:
 
 从性能角度考虑，我们只监听容器滚动事件。如果希望任意滚动，你可以在窗体添加滚动监听：<https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-相关 issue：[#3938](https://github.com/yuce-design/yuce-design/issues/3938) [#5642](https://github.com/yuce-design/yuce-design/issues/5642) [#16120](https://github.com/yuce-design/yuce-design/issues/16120)
+相关 issue：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
 
 ### Affix 在水平滚动容器中使用时， 元素 `left` 位置不正确。 {#faq-horizontal-scroll}
 
 Affix 一般只适用于单向滚动的区域，只支持在垂直滚动容器中使用。如果希望在水平容器中使用，你可以考虑使用 原生 `position: sticky` 实现。
 
-相关 issue: [#29108](https://github.com/yuce-design/yuce-design/issues/29108)
+相关 issue: [#29108](https://github.com/sue-design/sue-design/issues/29108)

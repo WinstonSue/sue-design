@@ -3,7 +3,7 @@ import type { CSSProperties } from 'vue'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
-import { genFocusStyle, resetComponent } from '../../style'
+import { genFocusStyle, resetComponent, resetLucideSvg } from '../../style'
 import { genStyleHooks } from '../../theme/internal'
 
 export interface ComponentToken {
@@ -79,6 +79,7 @@ export const genBaseStyle: GenerateStyle<AlertToken, CSSObject> = (token) => {
       [`${componentCls}-icon`]: {
         marginInlineEnd: marginXS,
         lineHeight: 0,
+        svg: resetLucideSvg(),
       },
 
       '&-description': {

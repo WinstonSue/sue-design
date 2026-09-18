@@ -7,11 +7,11 @@ title: CLI
 tag: New
 ---
 
-This guide explains how to use `@yuce-design/cli` to query Yuce Design component knowledge and analyze project usage from the command line.
+This guide explains how to use `@sue-design/cli` to query Sue Design component knowledge and analyze project usage from the command line.
 
-## What is Yuce Design CLI?
+## What is Sue Design CLI?
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) is an official command-line tool that brings Yuce Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
 
 ## Highlights
 
@@ -25,10 +25,10 @@ This guide explains how to use `@yuce-design/cli` to query Yuce Design component
 ## Install
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
-Requires Node.js `>=20.0.0`. You can also install globally with `pnpm add -g @yuce-design/cli` or `bun add -g @yuce-design/cli`.
+Requires Node.js `>=20.0.0`. You can also install globally with `pnpm add -g @sue-design/cli` or `bun add -g @sue-design/cli`.
 
 ## Quick Start
 
@@ -67,7 +67,7 @@ antd upgrade                        # Upgrade CLI to latest version
 
 #### antd design.md {#design-md}
 
-`antd design.md` outputs the design language description file for Yuce Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Yuce Design's visual language.
+`antd design.md` outputs the design language description file for Sue Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
 
 ```bash
 antd design.md                # Output the full design.md content
@@ -78,7 +78,7 @@ antd design.md --lang zh      # Chinese descriptions
 The file includes:
 
 - **YAML front-matter** — Structured token definitions for colors, typography, rounded corners, spacing, and core components, with `{path.to.token}` reference syntax
-- **Overview** — Yuce Design's four design values (Natural, Certain, Meaningful, Growing)
+- **Overview** — Sue Design's four design values (Natural, Certain, Meaningful, Growing)
 - **Colors** — Functional colors, preset palette, and why neutrals use `rgba()`
 - **Typography** — 14px base font size, font stack, two-weight constraint
 - **Layout** — 4px grid, spacing scale, three-layer surface model
@@ -102,20 +102,20 @@ The file is also published at [ant.design/design.md](https://ant.design/design.m
 
 | Command        | Description                                   |
 | -------------- | --------------------------------------------- |
-| `antd bug`     | Submit a bug to the yuce-design repository     |
-| `antd bug-cli` | Submit a bug to the yuce-design-cli repository |
+| `antd bug`     | Submit a bug to the sue-design repository     |
+| `antd bug-cli` | Submit a bug to the sue-design-cli repository |
 
 ### CLI Management
 
 | Command | Description |
 | --- | --- |
 | `antd mcp` | Start an MCP server with 8 tools and 2 prompts for IDE integration (Claude Code, Cursor, VS Code, etc.) |
-| `antd setup` | Set up Yuce Design MCP/Skill for Claude Code, Cursor, VS Code, or Codex |
+| `antd setup` | Set up Sue Design MCP/Skill for Claude Code, Cursor, VS Code, or Codex |
 | `antd upgrade` | Upgrade the CLI to the latest version |
 
-The `antd mcp` command launches a [Model Context Protocol](https://modelcontextprotocol.io/) server, allowing AI assistants to access Yuce Design knowledge directly. See the [MCP Server](/docs/react/mcp) guide for full details and configuration.
+The `antd mcp` command launches a [Model Context Protocol](https://modelcontextprotocol.io/) server, allowing AI assistants to access Sue Design knowledge directly. See the [MCP Server](/docs/react/mcp) guide for full details and configuration.
 
-The `antd setup` command can write MCP configuration, install the bundled Yuce Design skill, or both:
+The `antd setup` command can write MCP configuration, install the bundled Sue Design skill, or both:
 
 ```bash
 antd setup --client claude
@@ -148,10 +148,10 @@ Version auto-detection order: `--version` flag, `node_modules/antd`, `package.js
 
 ## Usage with AI Tools
 
-The CLI ships with a built-in [skill file](https://github.com/yuce-design/yuce-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
+The CLI ships with a built-in [skill file](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
 
 ```bash
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 | Tool | Description |
@@ -165,7 +165,7 @@ Works with any agent supporting the [skills](https://github.com/nicepkg/agent-sk
 
 ## Learn More
 
-- [@yuce-design/cli on GitHub](https://github.com/yuce-design/yuce-design-cli)
-- [@yuce-design/cli on npm](https://www.npmjs.com/package/@yuce-design/cli)
-- [Yuce Design LLMs.txt Guide](/docs/react/llms)
-- [Yuce Design MCP Server](/docs/react/mcp)
+- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- [@sue-design/cli on npm](https://www.npmjs.com/package/@sue-design/cli)
+- [Sue Design LLMs.txt Guide](/docs/react/llms)
+- [Sue Design MCP Server](/docs/react/mcp)

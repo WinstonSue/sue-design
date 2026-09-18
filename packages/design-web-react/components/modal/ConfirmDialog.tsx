@@ -88,7 +88,7 @@ export const ConfirmContent: React.FC<
     warning(
       !(typeof icon === 'string' && icon.length > 2),
       'breaking',
-      `\`icon\` is using ReactNode instead of string naming in v4. Please check \`${icon}\` at https://ant.design/components/icon`,
+      `\`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`${icon}\`.`
     );
   }
 

@@ -2,7 +2,7 @@ import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
-import { genFocusStyle, resetComponent } from '../../style'
+import { genFocusStyle, resetComponent, resetLucideSvg } from '../../style'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 
 export interface ComponentToken {
@@ -56,7 +56,10 @@ const genBreadcrumbStyle: GenerateStyle<BreadcrumbToken, CSSObject> = (token) =>
 
       [iconCls]: {
         fontSize: token.iconFontSize,
+        ...resetLucideSvg(),
       },
+
+      [`${componentCls}-item svg`]: resetLucideSvg(),
 
       ol: {
         display: 'flex',

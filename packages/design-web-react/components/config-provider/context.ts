@@ -29,7 +29,6 @@ import type { ImageProps } from '../image';
 import type { InputProps, PasswordProps, SearchProps, TextAreaProps } from '../input';
 import type { InputNumberProps } from '../input-number';
 import type { OTPProps } from '../input/OTP';
-import type { ListItemProps } from '../list';
 import type { Locale } from '../locale';
 import type { MasonryProps } from '../masonry';
 import type { MentionsProps } from '../mentions';
@@ -41,9 +40,8 @@ import type { PaginationProps } from '../pagination';
 import type { PopconfirmProps } from '../popconfirm';
 import type { PopoverProps } from '../popover';
 import type { ProgressProps } from '../progress';
-import type { QRCodeProps } from '../qr-code';
+import type { QRCodeProps } from '../qrcode';
 import type { RadioProps } from '../radio';
-import type { ResultProps } from '../result';
 import type { SegmentedProps } from '../segmented';
 import type { SelectProps } from '../select';
 import type { SkeletonProps } from '../skeleton';
@@ -52,7 +50,7 @@ import type { SpaceProps } from '../space';
 import type { SpinProps } from '../spin';
 import type { SplitterProps } from '../splitter';
 import type { StatisticProps } from '../statistic';
-import type { StepsProps } from '../steps';
+import type { StepsProps } from '../timeline/steps';
 import type { SwitchProps } from '../switch';
 import type { TableProps } from '../table';
 import type { TabsProps } from '../tabs';
@@ -65,7 +63,7 @@ import type { TourProps } from '../tour/interface';
 import type { TransferProps } from '../transfer';
 import type { TreeProps } from '../tree';
 import type { TreeSelectProps } from '../tree-select';
-import type { TypographyProps } from '../typography';
+import type { TypographyProps } from '../editable-text/typography';
 import type { UploadProps } from '../upload';
 import type { RenderEmptyHandler } from './defaultRenderEmpty';
 
@@ -396,8 +394,6 @@ export type StatisticConfig = ComponentStyleConfig & Pick<StatisticProps, 'class
 
 export type SwitchStyleConfig = ComponentStyleConfig & Pick<SwitchProps, 'classNames' | 'styles'>;
 
-export type ResultConfig = ComponentStyleConfig & Pick<ResultProps, 'classNames' | 'styles'>;
-
 export type RadioConfig = ComponentStyleConfig & Pick<RadioProps, 'classNames' | 'styles'>;
 
 export type InputNumberConfig = ComponentStyleConfig &
@@ -440,10 +436,6 @@ export type UploadConfig = ComponentStyleConfig &
 export type RibbonConfig = ComponentStyleConfig & Pick<RibbonProps, 'classNames' | 'styles'>;
 
 export type PopupOverflow = 'viewport' | 'scroll';
-
-export interface ListConfig extends ComponentStyleConfig {
-  item?: Pick<ListItemProps, 'classNames' | 'styles'>;
-}
 
 export const Variants = ['outlined', 'borderless', 'filled', 'underlined'] as const;
 
@@ -507,11 +499,9 @@ export interface ConfigComponentProps {
   statistic?: StatisticConfig;
   image?: ImageConfig;
   layout?: ComponentStyleConfig;
-  list?: ListConfig;
   mentions?: MentionsConfig;
   modal?: ModalConfig;
   progress?: ProgressConfig;
-  result?: ResultConfig;
   slider?: SliderConfig;
   breadcrumb?: BreadcrumbConfig;
   masonry?: MasonryConfig;

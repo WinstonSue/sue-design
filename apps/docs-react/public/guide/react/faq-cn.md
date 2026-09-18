@@ -1,6 +1,6 @@
 # 其他
 
-以下整理了一些 Yuce Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
+以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
 
 ---
 
@@ -28,7 +28,7 @@
 
 可以参考 [Select 属性](/components/select-cn#select-props)
 
-相关 issue：[#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
 ## `Select Dropdown DatePicker TimePicker Popover Popconfirm` 会跟随滚动条上下移动？
 
@@ -36,13 +36,13 @@
 
 并且保证 parentElement 是 `position: relative` 或 `position: absolute`。
 
-相关 issue：[#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
-## 如何修改 Yuce Design 的默认主题？
+## 如何修改 Sue Design 的默认主题？
 
 可以参考[定制主题](/docs/react/customize-theme-cn)。
 
-## 如何修改 Yuce Design 组件的默认样式？
+## 如何修改 Sue Design 组件的默认样式？
 
 你可以覆盖它们的样式，但是我们不推荐这么做。antd 是一系列 React 组件，但同样是一套设计规范。
 
@@ -68,7 +68,7 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## antd 覆盖了我的全局样式！
 
-是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/yuce-design/yuce-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
+是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/sue-design/sue-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
 
 ## 我没法安装 `antd` 和 `antd` 的依赖，顺便提一句，我在中国大陆。
 
@@ -84,19 +84,19 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## `antd` 在移动端体验不佳。
 
-请浏览 [Yuce Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
+请浏览 [Sue Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
 
 ## `antd` 是否有国内镜像？
 
-有的，你可以访问 https://yuce-design.antgroup.com/index-cn 。
+有的，你可以访问 https://sue-design.antgroup.com/index-cn 。
 
 | 产品/版本         | 地址                                      |
 | ----------------- | ----------------------------------------- |
-| Yuce Design 5.x    | https://yuce-design.antgroup.com           |
-| Yuce Design 4.x    | https://4x-yuce-design.antgroup.com        |
-| Yuce Design Mobile | https://yuce-design-mobile.antgroup.com/zh |
-| Yuce Design Mini   | https://yuce-design-mini.antgroup.com      |
-| Yuce Design Charts | https://yuce-design-charts.antgroup.com    |
+| Sue Design 5.x    | https://sue-design.antgroup.com           |
+| Sue Design 4.x    | https://4x-sue-design.antgroup.com        |
+| Sue Design Mobile | https://sue-design-mobile.antgroup.com/zh |
+| Sue Design Mini   | https://sue-design-mini.antgroup.com      |
+| Sue Design Charts | https://sue-design-charts.antgroup.com    |
 | AntV              | https://antv.antgroup.com                 |
 
 ## `antd` 可以像 `React` 那样使用单文件引入吗？
@@ -154,7 +154,7 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/yuce-design/yuce-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
 
 ## 开启了 Content Security Policy (CSP) 如何处理动态样式？
 
@@ -165,15 +165,15 @@ npm ls dayjs
 在业务开发中，你可能有年份选择，月份范围选择，周范围选择等需求，此时你给现有组件增加了 `mode` 属性，却发现无法进行点击选择行为，面板也不会关闭。如果给面板添加 `disabledDate` 也不会相应禁用对应的年/月/周。
 
 - 重现链接：https://codesandbox.io/s/dank-brook-v1csy
-- 相同 issue：[#15572](https://github.com/yuce-design/yuce-design/issues/15572)、[#16436](https://github.com/yuce-design/yuce-design/issues/16436)、[#11938](https://github.com/yuce-design/yuce-design/issues/11938)、[#11735](https://github.com/yuce-design/yuce-design/issues/11735)、[#11586](https://github.com/yuce-design/yuce-design/issues/11586)、[#10425](https://github.com/yuce-design/yuce-design/issues/10425)、[#11053](https://github.com/yuce-design/yuce-design/issues/11053)
+- 相同 issue：[#15572](https://github.com/sue-design/sue-design/issues/15572)、[#16436](https://github.com/sue-design/sue-design/issues/16436)、[#11938](https://github.com/sue-design/sue-design/issues/11938)、[#11735](https://github.com/sue-design/sue-design/issues/11735)、[#11586](https://github.com/sue-design/sue-design/issues/11586)、[#10425](https://github.com/sue-design/sue-design/issues/10425)、[#11053](https://github.com/sue-design/sue-design/issues/11053)
 
-就像 [这个回复](https://github.com/yuce-design/yuce-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/yuce-design/yuce-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
+就像 [这个回复](https://github.com/sue-design/sue-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/sue-design/sue-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
 
-同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/yuce-design/yuce-design/issues/9008#issuecomment-358554118)。
+同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118)。
 
 :::success{title=解决办法} 你可以参照 [这篇文章](https://juejin.im/post/5cf65c366fb9a07eca6968f9) 或者 [这篇文章](https://www.cnblogs.com/zyl-Tara/p/10197177.html) 里的做法，利用 `mode` 和 `onPanelChange` 等方法去封装一个 `YearPicker` 等组件。
 
-另外我们已经在 [antd@4.0](https://github.com/yuce-design/yuce-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/yuce-design/yuce-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
+另外我们已经在 [antd@4.0](https://github.com/sue-design/sue-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
 
 ## ConfigProvider 设置 `prefixCls` 后，message/notification/Modal.confirm 生成的节点样式丢失了？
 
@@ -199,7 +199,7 @@ message/notification/Modal.confirm 等静态方法不同于 `<Button />` 的渲�
 
 ## CSS-in-JS 与 tailwindcss 优先级冲突？
 
-同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/yuce-design/yuce-design/issues/38794)
+同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
 
 ## CSS-in-JS 如何与 Shadow DOM 一同使用？
 
@@ -223,13 +223,13 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## V5 中 colorPrimary 和 colorInfo 及 colorLink 之间是什么关系？
 
-在 Yuce Design Token 系统中 `colorPrimary` 和 `colorInfo` 同属于 [基础变量（Seed Token）](../react/customize-theme.zh-CN.md#基础变量seed-token)，所以两者是互相独立的。`colorLink` 则属于 [别名变量（Alias Token）](../react/customize-theme.zh-CN.md#别名变量alias-token), 默认继承 `colorInfo` 且和 `colorPrimary` 无关。
+在 Sue Design Token 系统中 `colorPrimary` 和 `colorInfo` 同属于 [基础变量（Seed Token）](../react/customize-theme.zh-CN.md#基础变量seed-token)，所以两者是互相独立的。`colorLink` 则属于 [别名变量（Alias Token）](../react/customize-theme.zh-CN.md#别名变量alias-token), 默认继承 `colorInfo` 且和 `colorPrimary` 无关。
 
-## 如何正确的拼写 Yuce Design？
+## 如何正确的拼写 Sue Design？
 
 | 拼写 | 用法 | 发音 |
 | --- | --- | --- |
-| ✅ **Yuce Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
+| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
 | ✅ **antd** | 全小写，指代 React UI 组件库 | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
 | ✅ **ant.design** | 指 ant.design 网站 | - |
 
@@ -246,7 +246,7 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## 你们有接受捐助的渠道吗，比如支付宝或者微信支付？
 
-[https://opencollective.com/yuce-design](https://opencollective.com/yuce-design)
+[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
 
 ## 使用表单组件的 `setFieldsValue` 方法如果对象类型中含有 `null` 时 TS 类型报错
 

@@ -1,6 +1,6 @@
 # AI
 
-Agent Skills 是扩展 AI 功能的模块化能力。Yuce Design React Skills 为 AI Agent（含 Cursor）提供组件库专业知识，让 AI 能准确理解并使用 `@sue/design-web-react`。
+Agent Skills 是扩展 AI 功能的模块化能力。Sue Design React Skills 为 AI Agent（含 Cursor）提供组件库专业知识，让 AI 能准确理解并使用 `@sue/design-web-react`。
 
 ## 什么是 Agent Skills？
 
@@ -8,7 +8,7 @@ Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供
 
 ### 为什么使用 React Skills？
 
-- **专业化 AI**：让 Agent 熟悉 Yuce Design React 的组件、Props 与主题约定
+- **专业化 AI**：让 Agent 熟悉 Sue Design React 的组件、Props 与主题约定
 - **减少重复**：安装一次，相关请求自动带上规范
 - **减少幻觉**：以真实文档与示例约束生成结果
 - **适配 Cursor**：可在 Cursor Skills / Agent 流程中按需触发

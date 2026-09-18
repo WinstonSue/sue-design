@@ -4,7 +4,6 @@ import type { ComponentToken as AlertComponentToken } from '../../alert/style';
 import type { ComponentToken as AnchorComponentToken } from '../../anchor/style';
 import type { ComponentToken as AppComponentToken } from '../../app/style';
 import type { ComponentToken as AvatarComponentToken } from '../../avatar/style';
-import type { ComponentToken as BackTopComponentToken } from '../../back-top/style';
 import type { ComponentToken as BadgeComponentToken } from '../../badge/style';
 import type { ComponentToken as BorderBeamComponentToken } from '../../border-beam/style';
 import type { ComponentToken as BreadcrumbComponentToken } from '../../breadcrumb/style';
@@ -30,7 +29,6 @@ import type { ComponentToken as ImageComponentToken } from '../../image/style';
 import type { ComponentToken as InputNumberComponentToken } from '../../input-number/style';
 import type { ComponentToken as InputComponentToken } from '../../input/style';
 import type { ComponentToken as LayoutComponentToken } from '../../layout/style';
-import type { ComponentToken as ListComponentToken } from '../../list/style';
 import type { ComponentToken as MasonryComponentToken } from '../../masonry/style';
 import type { ComponentToken as MentionsComponentToken } from '../../mentions/style';
 import type { ComponentToken as MenuComponentToken } from '../../menu/style';
@@ -41,10 +39,9 @@ import type { ComponentToken as PaginationComponentToken } from '../../paginatio
 import type { ComponentToken as PopconfirmComponentToken } from '../../popconfirm/style';
 import type { ComponentToken as PopoverComponentToken } from '../../popover/style';
 import type { ComponentToken as ProgressComponentToken } from '../../progress/style';
-import type { ComponentToken as QRCodeComponentToken } from '../../qr-code/style';
+import type { ComponentToken as QRCodeComponentToken } from '../../qrcode/style';
 import type { ComponentToken as RadioComponentToken } from '../../radio/style';
 import type { ComponentToken as RateComponentToken } from '../../rate/style';
-import type { ComponentToken as ResultComponentToken } from '../../result/style';
 import type { ComponentToken as SegmentedComponentToken } from '../../segmented/style';
 import type { ComponentToken as SelectComponentToken } from '../../select/style';
 import type { ComponentToken as SkeletonComponentToken } from '../../skeleton/style';
@@ -54,7 +51,7 @@ import type { ComponentToken as AddonComponentToken } from '../../space/style/ad
 import type { ComponentToken as SpinComponentToken } from '../../spin/style';
 import type { ComponentToken as SplitterComponentToken } from '../../splitter/style';
 import type { ComponentToken as StatisticComponentToken } from '../../statistic/style';
-import type { ComponentToken as StepsComponentToken } from '../../steps/style';
+import type { ComponentToken as StepsComponentToken } from '../../timeline/steps/style';
 import type { ComponentToken as SwitchComponentToken } from '../../switch/style';
 import type { ComponentToken as TableComponentToken } from '../../table/style';
 import type { ComponentToken as TabsComponentToken } from '../../tabs/style';
@@ -65,7 +62,7 @@ import type { ComponentToken as TourComponentToken } from '../../tour/style';
 import type { ComponentToken as TransferComponentToken } from '../../transfer/style';
 import type { ComponentToken as TreeSelectComponentToken } from '../../tree-select/style';
 import type { ComponentToken as TreeComponentToken } from '../../tree/style';
-import type { ComponentToken as TypographyComponentToken } from '../../typography/style';
+import type { ComponentToken as TypographyComponentToken } from '../../editable-text/typography/style';
 import type { ComponentToken as UploadComponentToken } from '../../upload/style';
 
 export interface ComponentTokenMap {
@@ -74,7 +71,6 @@ export interface ComponentTokenMap {
   Alert?: AlertComponentToken;
   Anchor?: AnchorComponentToken;
   Avatar?: AvatarComponentToken;
-  BackTop?: BackTopComponentToken;
   Badge?: BadgeComponentToken;
   BorderBeam?: BorderBeamComponentToken;
   Button?: ButtonComponentToken;
@@ -100,7 +96,6 @@ export interface ComponentTokenMap {
   Input?: InputComponentToken;
   InputNumber?: InputNumberComponentToken;
   Layout?: LayoutComponentToken;
-  List?: ListComponentToken;
   Mentions?: MentionsComponentToken;
   Notification?: NotificationComponentToken;
   Pagination?: PaginationComponentToken;
@@ -108,7 +103,6 @@ export interface ComponentTokenMap {
   Popconfirm?: PopconfirmComponentToken;
   Rate?: RateComponentToken;
   Radio?: RadioComponentToken;
-  Result?: ResultComponentToken;
   Segmented?: SegmentedComponentToken;
   Select?: SelectComponentToken;
   Skeleton?: SkeletonComponentToken;

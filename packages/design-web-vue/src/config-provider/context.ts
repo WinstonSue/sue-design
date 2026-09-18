@@ -484,7 +484,6 @@ export interface ConfigComponentProps {
   statistic?: StatisticConfig
   image?: ImageConfig
   layout?: ComponentStyleConfig
-  // list?: ListConfig;
   modal?: ModalConfig
   progress?: ProgressConfig
   slider?: SliderConfig

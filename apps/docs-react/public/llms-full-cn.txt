@@ -559,11 +559,11 @@ Title: AI
 URL: https://www.ylib.design/guide/react/cli-cn.md
 ---
 
-本指南介绍如何使用 `@yuce-design/cli` 从命令行查询 Yuce Design 组件知识并分析项目用量。
+本指南介绍如何使用 `@sue-design/cli` 从命令行查询 Sue Design 组件知识并分析项目用量。
 
-## 什么是 Yuce Design CLI？ {#what-is-yuce-design-cli}
+## 什么是 Sue Design CLI？ {#what-is-sue-design-cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 是官方命令行工具，将 Yuce Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
 
 ## 亮点 {#highlights}
 
@@ -577,10 +577,10 @@ URL: https://www.ylib.design/guide/react/cli-cn.md
 ## 安装 {#install}
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
-需要 Node.js `>=20.0.0`。也可以使用 `pnpm add -g @yuce-design/cli` 或 `bun add -g @yuce-design/cli` 全局安装。
+需要 Node.js `>=20.0.0`。也可以使用 `pnpm add -g @sue-design/cli` 或 `bun add -g @sue-design/cli` 全局安装。
 
 ## 快速开始 {#quick-start}
 
@@ -619,7 +619,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 #### antd design.md {#design-md}
 
-`antd design.md` 输出 Yuce Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Yuce Design 的视觉语言。
+`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
 
 ```bash
 antd design.md                # 输出完整的 design.md 内容
@@ -630,7 +630,7 @@ antd design.md --lang zh      # 中文描述
 文件内容包括：
 
 - **YAML Front Matter** — 颜色、字体、圆角、间距和核心组件的结构化 Token 定义，支持 `{path.to.token}` 引用语法
-- **设计概览** — Yuce Design 四大设计价值观（自然、确定、有意义、生长）
+- **设计概览** — Sue Design 四大设计价值观（自然、确定、有意义、生长）
 - **颜色系统** — 功能色、预设色板、中性色使用 `rgba()` 的原因
 - **字体排版** — 14px 基础字号、字体栈、两种字重限制
 - **布局** — 4px 网格、间距比例尺、三层表面模型
@@ -654,20 +654,20 @@ antd design.md --lang zh      # 中文描述
 
 | 命令           | 说明                            |
 | -------------- | ------------------------------- |
-| `antd bug`     | 提交 Bug 到 yuce-design 仓库     |
-| `antd bug-cli` | 提交 Bug 到 yuce-design-cli 仓库 |
+| `antd bug`     | 提交 Bug 到 sue-design 仓库     |
+| `antd bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
 
 ### CLI 管理 {#cli-management}
 
 | 命令 | 说明 |
 | --- | --- |
 | `antd mcp` | 启动 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成（Claude Code、Cursor、VS Code 等） |
-| `antd setup` | 为 Claude Code、Cursor、VS Code 或 Codex 接入 Yuce Design MCP/Skill |
+| `antd setup` | 为 Claude Code、Cursor、VS Code 或 Codex 接入 Sue Design MCP/Skill |
 | `antd upgrade` | 将 CLI 升级到最新版本 |
 
-`antd mcp` 命令启动 [Model Context Protocol](https://modelcontextprotocol.io/) 服务器，让 AI 助手可以直接访问 Yuce Design 知识。详细配置参见 [MCP Server](/docs/react/mcp-cn) 指南。
+`antd mcp` 命令启动 [Model Context Protocol](https://modelcontextprotocol.io/) 服务器，让 AI 助手可以直接访问 Sue Design 知识。详细配置参见 [MCP Server](/docs/react/mcp-cn) 指南。
 
-`antd setup` 命令可以写入 MCP 配置、安装内置 Yuce Design Skill，或同时完成两者：
+`antd setup` 命令可以写入 MCP 配置、安装内置 Sue Design Skill，或同时完成两者：
 
 ```bash
 antd setup --client claude
@@ -700,10 +700,10 @@ antd setup --client claude --check
 
 ## 在 AI 工具中的使用 {#usage-with-ai-tools}
 
-CLI 内置 [Skill 文件](https://github.com/yuce-design/yuce-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
+CLI 内置 [Skill 文件](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
 
 ```bash
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 | 工具 | 说明 |
@@ -717,23 +717,23 @@ npx skills add yuce-design/yuce-design-cli
 
 ## 了解更多 {#learn-more}
 
-- [@yuce-design/cli GitHub 仓库](https://github.com/yuce-design/yuce-design-cli)
-- [@yuce-design/cli npm 地址](https://www.npmjs.com/package/@yuce-design/cli)
-- [Yuce Design LLMs.txt 指南](/docs/react/llms-cn)
-- [Yuce Design MCP Server](/docs/react/mcp-cn)
+- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- [@sue-design/cli npm 地址](https://www.npmjs.com/package/@sue-design/cli)
+- [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
+- [Sue Design MCP Server](/docs/react/mcp-cn)
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/design-md-cn.md
 ---
 
-本指南介绍如何使用 Yuce Design 的 `design.md`，让 AI 设计工具理解 Yuce Design 的视觉语言。
+本指南介绍如何使用 Sue Design 的 `design.md`，让 AI 设计工具理解 Sue Design 的视觉语言。
 
 ## 什么是 design.md？ {#what-is-design-md}
 
 [`design.md`](https://ant.design/design.md) 是面向 AI 设计工具的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。
 
-它描述 Yuce Design 默认 Light 主题的视觉语言、组件范式和主题 Token，帮助 Figma Make、Stitch 等 AI 设计工具生成更符合 Yuce Design 设计体系的界面。
+它描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token，帮助 Figma Make、Stitch 等 AI 设计工具生成更符合 Sue Design 设计体系的界面。
 
 ## 在线读取 {#read-online}
 
@@ -746,12 +746,12 @@ https://ant.design/design.md
 你可以在 AI 设计工具中使用这段提示词：
 
 ```text
-阅读 https://ant.design/design.md，并按 Yuce Design 的视觉语言生成界面。
+阅读 https://ant.design/design.md，并按 Sue Design 的视觉语言生成界面。
 ```
 
 ## 通过 CLI 获取 {#cli}
 
-如果工具无法直接读取 URL，也可以通过 [`@yuce-design/cli`](/docs/react/cli-cn) 获取同一份内容：
+如果工具无法直接读取 URL，也可以通过 [`@sue-design/cli`](/docs/react/cli-cn) 获取同一份内容：
 
 ```bash
 antd design.md
@@ -768,49 +768,49 @@ antd design.md --lang zh      # 中文描述
 
 `design.md` 包含：
 
-- Yuce Design 默认 Light 主题的颜色、字号、圆角、间距、阴影等视觉规则。
+- Sue Design 默认 Light 主题的颜色、字号、圆角、间距、阴影等视觉规则。
 - 常见组件的视觉范式和使用建议。
 - 与 `ConfigProvider.theme`、算法组合、组件级 Token、`cssVar`、`zeroRuntime` 等主题能力相关的说明。
-- AI 设计工具在生成 Yuce Design 界面时需要避免的误用方式。
+- AI 设计工具在生成 Sue Design 界面时需要避免的误用方式。
 
 ## 适用场景 {#use-cases}
 
-- 在 AI 设计工具中生成更符合 Yuce Design 视觉体系的界面草图。
-- 让设计 Agent 理解 Yuce Design 的默认主题和组件使用方式。
-- 将 Yuce Design 的设计语言作为项目 UI 生成的约束条件。
+- 在 AI 设计工具中生成更符合 Sue Design 视觉体系的界面草图。
+- 让设计 Agent 理解 Sue Design 的默认主题和组件使用方式。
+- 将 Sue Design 的设计语言作为项目 UI 生成的约束条件。
 
 ## 相关文档 {#related}
 
 - [For Agents](/docs/react/for-agents-cn)
 - [LLMs.txt](/docs/react/llms-cn)
-- [Yuce Design CLI](/docs/react/cli-cn)
+- [Sue Design CLI](/docs/react/cli-cn)
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/for-agents-cn.md
 ---
 
-本页面提供一段开箱即用的提示词，让任何 AI 编程 Agent 高效使用 Yuce Design。
+本页面提供一段开箱即用的提示词，让任何 AI 编程 Agent 高效使用 Sue Design。
 
 ## 复制这段 prompt {#copy-prompt}
 
 复制到你的 Agent 对话或自动化流程中。
 
 ```text
-这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/yuce-design/yuce-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Yuce Design。
+这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Sue Design。
 
 如果你可以安装 skills，请运行：
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 ## Agent 获得什么 {#what-the-agent-gets}
 
 ### CLI — 离线知识和项目工具 {#cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
 ```bash
@@ -835,7 +835,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 ### design.md — 设计语言上下文 {#design-md}
 
-[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Yuce Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
+[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
 
 完整参考：[design.md](/docs/react/design-md-cn)
 
@@ -848,7 +848,7 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }
@@ -876,11 +876,11 @@ Title: AI
 URL: https://www.ylib.design/guide/react/llms-cn.md
 ---
 
-本指南介绍如何让 AI 工具更好地理解 Yuce Design。
+本指南介绍如何让 AI 工具更好地理解 Sue Design。
 
 ## 什么是 LLMs.txt？
 
-我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Yuce Design 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
+我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Sue Design 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
 
 ## 可用资源
 
@@ -921,22 +921,22 @@ URL: https://www.ylib.design/guide/react/llms-cn.md
 
 | 工具 | 说明 | 提示词 |
 | --- | --- | --- |
-| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。[文档](https://github.com/openai/codex) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。[文档](https://github.com/QwenLM/qwen-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
+| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。[文档](https://github.com/openai/codex) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。[文档](https://github.com/QwenLM/qwen-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
 
 ---
 Title: AI
 URL: https://www.ylib.design/guide/react/mcp-cn.md
 ---
 
-本指南介绍如何通过 Model Context Protocol (MCP) 在 AI 工具中使用 Yuce Design。
+本指南介绍如何通过 Model Context Protocol (MCP) 在 AI 工具中使用 Sue Design。
 
 ## 什么是 MCP？ {#what-is-mcp}
 
@@ -944,7 +944,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 
 ## 官方 MCP Server {#official-mcp-server}
 
-从 [`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
+从 [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
 
 ### 工具 {#tools}
 
@@ -963,7 +963,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 
 | 提示词                | 说明                            |
 | --------------------- | ------------------------------- |
-| `antd-expert`         | 将 Agent 定位为 Yuce Design 专家 |
+| `antd-expert`         | 将 Agent 定位为 Sue Design 专家 |
 | `antd-page-generator` | 辅助基于组件的页面创建          |
 
 ### 配置 {#configuration}
@@ -975,13 +975,13 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }
 ```
 
-如果你已全局安装 CLI（`npm i -g @yuce-design/cli`），也可以使用：
+如果你已全局安装 CLI（`npm i -g @sue-design/cli`），也可以使用：
 
 ```json
 {
@@ -1001,7 +1001,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp", "--version", "5.20.0"]
+      "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
   }
 }
@@ -1024,15 +1024,15 @@ antd setup --client claude --check
 
 | 工具 | 说明 | 配置 |
 | --- | --- | --- |
-| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Codex** | 添加到 `.codex/mcp.json`。[文档](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
+| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | 添加到 `.codex/mcp.json`。[文档](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## 社区 MCP Server {#community-mcp-server}
 
@@ -1040,7 +1040,7 @@ antd setup --client claude --check
 
 该 MCP server 提供以下功能：
 
-- **list-components** - 列出所有可用的 Yuce Design 组件
+- **list-components** - 列出所有可用的 Sue Design 组件
 - **get-component-docs** - 获取指定组件的详细文档
 - **list-component-examples** - 获取组件的代码示例
 - **get-component-changelog** - 获取组件的更新日志
@@ -1068,9 +1068,9 @@ antd setup --client claude --check
 ## 了解更多 {#learn-more}
 
 - [Model Context Protocol 文档](https://modelcontextprotocol.io/)
-- [Yuce Design CLI](/docs/react/cli-cn)
-- [@yuce-design/cli GitHub 仓库](https://github.com/yuce-design/yuce-design-cli)
-- [Yuce Design LLMs.txt 指南](/docs/react/llms-cn)
+- [Sue Design CLI](/docs/react/cli-cn)
+- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
 - [@jzone-mcp/antd-components-mcp npm 地址](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)
 
 ---
@@ -1078,7 +1078,7 @@ Title: AI
 URL: https://www.ylib.design/guide/react/skills-cn.md
 ---
 
-Agent Skills 是扩展 AI 功能的模块化能力。Yuce Design React Skills 为 AI Agent（含 Cursor）提供组件库专业知识，让 AI 能准确理解并使用 `@sue/design-web-react`。
+Agent Skills 是扩展 AI 功能的模块化能力。Sue Design React Skills 为 AI Agent（含 Cursor）提供组件库专业知识，让 AI 能准确理解并使用 `@sue/design-web-react`。
 
 ## 什么是 Agent Skills？
 
@@ -1086,7 +1086,7 @@ Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供
 
 ### 为什么使用 React Skills？
 
-- **专业化 AI**：让 Agent 熟悉 Yuce Design React 的组件、Props 与主题约定
+- **专业化 AI**：让 Agent 熟悉 Sue Design React 的组件、Props 与主题约定
 - **减少重复**：安装一次，相关请求自动带上规范
 - **减少幻觉**：以真实文档与示例约束生成结果
 - **适配 Cursor**：可在 Cursor Skills / Agent 流程中按需触发
@@ -1143,7 +1143,7 @@ Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。请安装同一套 `@s
 5. 其他支持 Agent Skills 的工具
 
 ---
-Title: Yuce Design
+Title: Sue Design
 URL: https://www.ylib.design/guide/spec/introduce-cn.md
 ---
 
@@ -1153,7 +1153,7 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 
 蚂蚁集团的企业级产品是一个庞大且复杂的系统，数量多且功能复杂，而且变动和并发频繁，常常需要设计者与开发者能快速做出响应。同时这类产品中存在很多类似的页面以及组件，我们可以通过抽象得到一些稳定且高复用性的内容。
 
-随着商业化的趋势，越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标，我们（蚂蚁集团体验技术部）经过大量项目实践和总结，逐步打磨出一个服务于企业级产品的设计体系 —— Yuce Design。基于「自然」、「确定性」、「意义感」、「生长性」四大[设计价值观](/docs/spec/values)，通过模块化解决方案，降低冗余的生产成本，让设计者专注于更好的用户体验。
+随着商业化的趋势，越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标，我们（蚂蚁集团体验技术部）经过大量项目实践和总结，逐步打磨出一个服务于企业级产品的设计体系 —— Sue Design。基于「自然」、「确定性」、「意义感」、「生长性」四大[设计价值观](/docs/spec/values)，通过模块化解决方案，降低冗余的生产成本，让设计者专注于更好的用户体验。
 
 ---
 
@@ -1171,17 +1171,17 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 
 ## 前端实现
 
-我们采用 [React](https://zh-hans.react.dev/) 封装了一套 Yuce Design 的组件库，也欢迎社区其他框架的实现版本。
+我们采用 [React](https://zh-hans.react.dev/) 封装了一套 Sue Design 的组件库，也欢迎社区其他框架的实现版本。
 
-- [Yuce Design of React](/docs/react/introduce)（官方实现）
-- [NG-ZORRO - Yuce Design of Angular](http://ng.ant.design)（社区实现）
-- [NG-ZORRO-MOBILE - Yuce Design Mobile of Angular](http://ng.mobile.ant.design)（社区实现）
-- [Yuce Design of Vue](http://antdv.com)（社区实现）
-- [Yuce Design Vue Next](https://www.antdv-next.com)（社区实现）
-- [Yuce Design Blazor](https://antblazor.com/)（社区实现）
-- [San UI Toolkit for Yuce Design](https://ecomfe.github.io/santd)（社区实现）
+- [Sue Design of React](/docs/react/introduce)（官方实现）
+- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design)（社区实现）
+- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design)（社区实现）
+- [Sue Design of Vue](http://antdv.com)（社区实现）
+- [Sue Design Vue Next](https://www.antdv-next.com)（社区实现）
+- [Sue Design Blazor](https://antblazor.com/)（社区实现）
+- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd)（社区实现）
 - [antizer (ClojureScript)](https://github.com/priornix/antizer)（社区实现）
-- [AtomUI - Yuce Design of Avalonia/.NET](https://github.com/atomui/atomui)（社区实现）
+- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui)（社区实现）
 
 ## 谁在使用
 
@@ -1193,25 +1193,25 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 - [美团](https://www.meituan.com)
 - [滴滴](https://www.xiaojukeji.com/)
 - [饿了么](https://www.ele.me/)
-- [其他用户](https://github.com/yuce-design/yuce-design/issues/477)
+- [其他用户](https://github.com/sue-design/sue-design/issues/477)
 
-> 如果你的公司和产品使用了 Yuce Design，欢迎到 [这里](https://github.com/yuce-design/yuce-design/issues/477) 留言。
+> 如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
 
 ## 社区评价
 
-- 知乎：[如何评价 Yuce Design 这个项目？](https://www.zhihu.com/question/33629737)
+- 知乎：[如何评价 Sue Design 这个项目？](https://www.zhihu.com/question/33629737)
 - Hacknews: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Yuce Design](https://alligator.io/react/beautiful-uis-yuce-design/)
-- [漫谈 Material Design & Yuce Design](http://dwbbb.com/blog/MaterialDesignAntDesign/)
-- [Introduction to Yuce Design](https://blog.logrocket.com/introduction-to-yuce-design/)
-- [Build a React App with Yuce Design Principles](https://developer.okta.com/blog/2020/09/16/yuce-design-react-app)
+- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
+- [漫谈 Material Design & Sue Design](http://dwbbb.com/blog/MaterialDesignAntDesign/)
+- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
+- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
 
 ## 如何贡献
 
-我们欢迎任何形式的贡献，有任何建议或意见，请给我们 [提问](https://github.com/yuce-design/yuce-design/discussions)。
+我们欢迎任何形式的贡献，有任何建议或意见，请给我们 [提问](https://github.com/sue-design/sue-design/discussions)。
 
 ---
-Title: Yuce Design of React
+Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce-cn.md
 ---
 
@@ -1219,7 +1219,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
   <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
 </audio>
 
-`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Yuce Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
+`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
@@ -1254,7 +1254,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 - 稳定版：[![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
 
-你可以订阅：https://github.com/yuce-design/yuce-design/releases.atom 来获得版本发布的通知。
+你可以订阅：https://github.com/sue-design/sue-design/releases.atom 来获得版本发布的通知。
 
 ## 安装
 
@@ -1262,19 +1262,19 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
 ### 浏览器引入
 
-在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `antd`。
+在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebReact`。
 
-我们在 npm 发布包内的 dist 目录下提供了 `antd.js`、`antd.min.js` 和 `reset.css`。你也可以通过 [![CDNJS](https://img.shields.io/cdnjs/v/antd.svg?style=flat-square)](https://cdnjs.com/libraries/antd)，[![](https://data.jsdelivr.com/v1/package/npm/antd/badge)](https://www.jsdelivr.com/package/npm/antd) 或 [UNPKG](https://unpkg.com/antd/dist/) 进行下载。
+我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@sue/design-spec/reset.css` 与 `@sue/design-web-react/dist/sue.css`。
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
-> 注意：`antd.js` 和 `antd.min.js` 依赖 `react`、`react-dom`、`dayjs`，请确保提前引入这些文件。
+> 注意：`design-web-react.js` 依赖 `react`、`react-dom`、`dayjs`，请确保提前引入这些文件。
 
 ## 示例
 
@@ -1291,52 +1291,52 @@ export default App;
 
 ### 按需加载
 
-`antd` 默认支持基于 ES modules 的 tree shaking。
+`@sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
 
 ### TypeScript
 
-`antd` 使用 TypeScript 进行书写并提供了完整的定义文件（不要引用 `@types/antd`）。
+`@sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 
 - [首页](/index-cn)
 - [所有组件](/components/overview-cn)
-- [国内镜像](https://github.com/yuce-design/yuce-design/issues/25661)
+- [国内镜像](https://github.com/sue-design/sue-design/issues/25661)
 - [更新日志](/changelog)
 - [React 底层基础组件](https://react-component.github.io/)
-- [Yuce Design Icons](https://github.com/yuce-design/yuce-design-icons)
-- [Yuce Design Colors](https://github.com/yuce-design/yuce-design-colors)
-- [🆕 Yuce Design X](https://x.ant.design/index-cn)
-- [Yuce Design Pro](https://pro.ant.design/)
+- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
+- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
+- [🆕 Sue Design X](https://x.ant.design/index-cn)
+- [Sue Design Pro](https://pro.ant.design/)
 - [Pro Components](https://procomponents.ant.design)
-- [Yuce Design Mobile](https://mobile.ant.design)
-- [Yuce Design Mini](https://mini.ant.design)
-- [Yuce Design Charts](https://charts.ant.design)
-- [Yuce Design Web3](https://web3.ant.design)
-- [🤖 Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli)
+- [Sue Design Mobile](https://mobile.ant.design)
+- [Sue Design Mini](https://mini.ant.design)
+- [Sue Design Charts](https://charts.ant.design)
+- [Sue Design Web3](https://web3.ant.design)
+- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
 - [动效](https://motion.ant.design)
 - [首页模板集](https://landing.ant.design)
 - [脚手架市场](https://scaffold.ant.design)
-- [设计规范速查手册](https://github.com/yuce-design/yuce-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
-- [开发者说明](https://github.com/yuce-design/yuce-design/wiki/Development)
-- [版本发布规则](https://github.com/yuce-design/yuce-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
+- [设计规范速查手册](https://github.com/sue-design/sue-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
+- [开发者说明](https://github.com/sue-design/sue-design/wiki/Development)
+- [版本发布规则](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
 - [常见问题](/docs/react/faq)
 - [CodeSandbox 模板](https://u.ant.design/reproduce) for bug reports
-- [Awesome Yuce Design](https://github.com/websemantics/awesome-yuce-design)
+- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
 - [定制主题](/docs/react/customize-theme)
-- [成为社区协作成员](https://github.com/yuce-design/yuce-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
+- [成为社区协作成员](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
 
 ## 非 React 的实现
 
-我们采用 React 封装了一套 Yuce Design 的组件库，其他语言的 UI 实现可以参考[此处](/docs/spec/introduce-cn#%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0)。
+我们采用 React 封装了一套 Sue Design 的组件库，其他语言的 UI 实现可以参考[此处](/docs/spec/introduce-cn#%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0)。
 
 ## 谁在使用
 
-Yuce Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/yuce-design) 作为参考数据。如果你的公司和产品使用了 Yuce Design，欢迎到 [这里](https://github.com/yuce-design/yuce-design/issues/477) 留言。
+Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
 
 ## 如何贡献
 
-在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/yuce-design/yuce-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/yuce-design/yuce-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
+在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/sue-design/sue-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
 
 > 强烈推荐阅读 [《提问的智慧》](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)、[《如何向开源社区提问题》](https://github.com/seajs/seajs/issues/545) 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
 
@@ -1348,7 +1348,7 @@ Yuce Design 广泛用于国内外的企业级网站搭建，可以查看 [wappal
 
 通过 Stack Overflow 或者 Segment Fault 提问时，建议加上 `antd` 标签。
 
-1. [GitHub Discussions](https://github.com/yuce-design/yuce-design/discussions)
+1. [GitHub Discussions](https://github.com/sue-design/sue-design/discussions)
 2. [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) (English)
 3. [<img alt="Segment Fault" src="https://gw.alipayobjects.com/zos/rmsportal/hfYFfCvHTQTUKntlJbMF.svg" width="100" />](https://segmentfault.com/t/antd)（中文）
 
@@ -1364,7 +1364,7 @@ URL: https://www.ylib.design/guide/spec/proximity-cn.md
 ## 纵向间距关系
 
 <ImagePreview>
-  <img class="preview-img" alt="纵向间距示例" description="在 Yuce Design 中，这三种规格分别为：8px（小号间距）、16px（中号间距）、24px（大号间距）。" src="https://gw.alipayobjects.com/zos/rmsportal/goazWUHPXsGEDFIGsNlm.png">
+  <img class="preview-img" alt="纵向间距示例" description="在 Sue Design 中，这三种规格分别为：8px（小号间距）、16px（中号间距）、24px（大号间距）。" src="https://gw.alipayobjects.com/zos/rmsportal/goazWUHPXsGEDFIGsNlm.png">
 </ImagePreview>
 
 通过「小号间距」、「中号间距」、「大号间距」这三种规格来划分信息层次结构。
@@ -1377,7 +1377,7 @@ URL: https://www.ylib.design/guide/spec/proximity-cn.md
 
 在这三种规格不适用的情况下，可以通过加减「基础间距」的倍数，或者增加元素来拉开信息层次。
 
-> 注：在 Yuce Design 中，`y = 8 + 8 * n`。其中，`n >= 0`，y 是纵向间距，8 是「基础间距」。
+> 注：在 Sue Design 中，`y = 8 + 8 * n`。其中，`n >= 0`，y 是纵向间距，8 是「基础间距」。
 
 ---
 
@@ -1402,7 +1402,7 @@ Title: 全局样式
 URL: https://www.ylib.design/guide/spec/colors-cn.md
 ---
 
-Yuce Design 将色彩体系解读成两个层面：系统级色彩体系和产品级色彩体系。
+Sue Design 将色彩体系解读成两个层面：系统级色彩体系和产品级色彩体系。
 
 系统级色彩体系主要定义了蚂蚁中台设计中的基础色板、中性色板和数据可视化色板。产品级色彩体系则是在具体设计过程中，基于系统色彩进一步定义符合产品调性以及功能诉求的颜色。
 
@@ -1410,29 +1410,29 @@ Yuce Design 将色彩体系解读成两个层面：系统级色彩体系和产�
 
 ## 设计师专属
 
-安装 [💎 Kitchen Sketch 插件 💎](https://kitchen.alipay.com)，不但可以使用 Yuce Design 官方色板库，还可以管理自己的专属色板。
+安装 [💎 Kitchen Sketch 插件 💎](https://kitchen.alipay.com)，不但可以使用 Sue Design 官方色板库，还可以管理自己的专属色板。
 
 ## 色彩模型
 
-Yuce Design 的设计团队倾向于采用 HSB 色彩模型进行设计，该模型更便于设计师在调整色彩时对于颜色有明确的心理预期，同时也方便团队间的沟通。
+Sue Design 的设计团队倾向于采用 HSB 色彩模型进行设计，该模型更便于设计师在调整色彩时对于颜色有明确的心理预期，同时也方便团队间的沟通。
 
 ## 系统级色彩体系
 
-Yuce Design 系统级色彩体系同样源于「自然」的设计价值观。设计师通过对自然场景的抽象捕捉，结合蚂蚁的技术基因，形成了特有的 12 色。进一步又通过大量的观察，捕捉不同色彩在自然光下的变化规律，借助美术中素描的思路，对 12 个颜色进行了衍生。在中性色板的定义上，则是平衡了可读性、美感以及可用性得出的。
+Sue Design 系统级色彩体系同样源于「自然」的设计价值观。设计师通过对自然场景的抽象捕捉，结合蚂蚁的技术基因，形成了特有的 12 色。进一步又通过大量的观察，捕捉不同色彩在自然光下的变化规律，借助美术中素描的思路，对 12 个颜色进行了衍生。在中性色板的定义上，则是平衡了可读性、美感以及可用性得出的。
 
 ### 基础色板
 
-Yuce Design 的基础色板共计 120 个颜色，包含 12 个主色以及衍生色。这些颜色基本可以满足中后台设计中对于颜色的需求。
+Sue Design 的基础色板共计 120 个颜色，包含 12 个主色以及衍生色。这些颜色基本可以满足中后台设计中对于颜色的需求。
 
 <ColorPalettes></ColorPalettes>
 
-Yuce Design 的色板还具备进一步拓展的能力。经过设计师和程序员的精心调制，结合了色彩自然变化的规律，我们得出了一套色彩生成工具，当有进一步色彩设计需求时，设计者只需按照一定规则定义完毕主色，便可以自动获得一系列完整的衍生色。
+Sue Design 的色板还具备进一步拓展的能力。经过设计师和程序员的精心调制，结合了色彩自然变化的规律，我们得出了一套色彩生成工具，当有进一步色彩设计需求时，设计者只需按照一定规则定义完毕主色，便可以自动获得一系列完整的衍生色。
 
-> Yuce Design 三代色板的历史可以参看社区文章：[Yuce Design 色板生成算法演进之路](https://zhuanlan.zhihu.com/p/32422584)。
+> Sue Design 三代色板的历史可以参看社区文章：[Sue Design 色板生成算法演进之路](https://zhuanlan.zhihu.com/p/32422584)。
 
 ### 中性色板
 
-中性色包含了黑、白、灰。在蚂蚁中后台的网页设计中被大量使用到，合理地选择中性色能够令页面信息具备良好的主次关系，助力阅读体验。Yuce Design 的中性色板一共包含了从白到黑的 13 个颜色。
+中性色包含了黑、白、灰。在蚂蚁中后台的网页设计中被大量使用到，合理地选择中性色能够令页面信息具备良好的主次关系，助力阅读体验。Sue Design 的中性色板一共包含了从白到黑的 13 个颜色。
 
 <Palette direction="horizontal"></Palette>
 
@@ -1442,7 +1442,7 @@ Yuce Design 的色板还具备进一步拓展的能力。经过设计师和程�
 
 ### 色板生成工具
 
-如果上面的色板不能满足你的需求，你可以选择一个主色，Yuce Design 的色彩生成算法会为你生成完整的色板。
+如果上面的色板不能满足你的需求，你可以选择一个主色，Sue Design 的色彩生成算法会为你生成完整的色板。
 
 <ColorPaletteTool></ColorPaletteTool>
 
@@ -1451,17 +1451,17 @@ Yuce Design 的色板还具备进一步拓展的能力。经过设计师和程�
 我们为程序员提供了色板的 JavaScript 的使用方式。
 
 ```
-npm install @yuce-design/colors
+npm install @sue-design/colors
 ```
 
 ```js
-import { blue } from '@yuce-design/colors';
+import { blue } from '@sue-design/colors';
 
 console.log(blue); // ['#E6F4FF', '#BAE0FF', '#91CAFF', '#69B1FF', '#4096FF', '#1677FF', '#0958D9', '#003EB3', '#002C8C', '#001D66']
 console.log(blue.primary); // '#1677FF'
 ```
 
-更多使用方式：[@yuce-design/colors](https://www.npmjs.com/package/@yuce-design/colors)
+更多使用方式：[@sue-design/colors](https://www.npmjs.com/package/@sue-design/colors)
 
 ---
 
@@ -1473,7 +1473,7 @@ console.log(blue.primary); // '#1677FF'
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1c74TKxuEW4AAAAAAAAAAABkARQnAQ">
 </ImagePreview>
 
-品牌色是体现产品特性和传播理念最直观的视觉元素之一。在色彩选取时，需要先明确品牌色在界面中的使用场景及范围。在基础色板中选择主色，我们建议选择色板从浅至深的第六个颜色作为主色。 Yuce Design 的品牌色取自基础色板的蓝色，Hex 值为 `#1677ff`，应用场景包括：关键行动点，操作状态、重要信息高亮，图形化等场景。
+品牌色是体现产品特性和传播理念最直观的视觉元素之一。在色彩选取时，需要先明确品牌色在界面中的使用场景及范围。在基础色板中选择主色，我们建议选择色板从浅至深的第六个颜色作为主色。 Sue Design 的品牌色取自基础色板的蓝色，Hex 值为 `#1677ff`，应用场景包括：关键行动点，操作状态、重要信息高亮，图形化等场景。
 
 ### 功能色
 
@@ -1481,7 +1481,7 @@ console.log(blue.primary); // '#1677FF'
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*QY4JRa92gHQAAAAAAAAAAABkARQnAQ">
 </ImagePreview>
 
-功能色代表了明确的信息以及状态，比如成功、出错、失败、提醒、链接等。功能色的选取需要遵守用户对色彩的基本认知。我们建议在一套产品体系下，功能色尽量保持一致，不要有过多的自定义干扰用户的认知体验。Yuce Design 的功能色板如右图：
+功能色代表了明确的信息以及状态，比如成功、出错、失败、提醒、链接等。功能色的选取需要遵守用户对色彩的基本认知。我们建议在一套产品体系下，功能色尽量保持一致，不要有过多的自定义干扰用户的认知体验。Sue Design 的功能色板如右图：
 
 ### 中性色
 
@@ -1489,7 +1489,7 @@ console.log(blue.primary); // '#1677FF'
   <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
 </ImagePreview>
 
-Yuce Design 的中性色主要被大量的应用在界面的文字部分，此外背景、边框、分割线等场景中也非常常见。产品中性色的定义需要考虑深色背景以及浅色背景的差异，同时结合 WCAG 2.0 标准。Yuce Design 的中性色在落地的时候是按照透明度的方式实现的，具体色板如右图：
+Sue Design 的中性色主要被大量的应用在界面的文字部分，此外背景、边框、分割线等场景中也非常常见。产品中性色的定义需要考虑深色背景以及浅色背景的差异，同时结合 WCAG 2.0 标准。Sue Design 的中性色在落地的时候是按照透明度的方式实现的，具体色板如右图：
 
 ---
 
@@ -1502,15 +1502,15 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/contributing-cn.md
 ---
 
-这篇指南会指导你如何为 Yuce Design 贡献自己的一份力量，请你在提 issue 或者 pull request 之前花几分钟来阅读一遍这篇指南。
+这篇指南会指导你如何为 Sue Design 贡献自己的一份力量，请你在提 issue 或者 pull request 之前花几分钟来阅读一遍这篇指南。
 
 ## 行为准则
 
-我们有一份 [行为准则](https://github.com/yuce-design/yuce-design/blob/master/CODE_OF_CONDUCT.md)，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
+我们有一份 [行为准则](https://github.com/sue-design/sue-design/blob/master/CODE_OF_CONDUCT.md)，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
 
 ## 透明的开发
 
-我们所有的工作都会放在 [GitHub](https://github.com/yuce-design) 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
+我们所有的工作都会放在 [GitHub](https://github.com/sue-design) 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
 
 ## 分支管理
 
@@ -1518,7 +1518,7 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 ## Bugs
 
-我们使用 [GitHub Issues](https://github.com/yuce-design/yuce-design/issues) 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 [issue 小助手](http://new-issue.ant.design) 来提 issue，并且能使用这个 [模板](https://u.ant.design/reproduce) 来提供重现。
+我们使用 [GitHub Issues](https://github.com/sue-design/sue-design/issues) 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 [issue 小助手](http://new-issue.ant.design) 来提 issue，并且能使用这个 [模板](https://u.ant.design/reproduce) 来提供重现。
 
 在你报告一个 bug 之前，请先确保已经搜索过已有的 issue 和阅读了我们的 [常见问题](/docs/react/faq)。
 
@@ -1526,7 +1526,7 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 如果你有改进我们的 API 或者新增功能的想法，我们同样推荐你使用我们提供的 [issue 小助手](http://new-issue.ant.design) 来新建一个添加新功能的 issue。
 
-如果你希望协助开发新的 API，请参考 [API 规范](https://github.com/yuce-design/yuce-design/wiki/API-Naming-rules) 进行命名。
+如果你希望协助开发新的 API，请参考 [API 规范](https://github.com/sue-design/sue-design/wiki/API-Naming-rules) 进行命名。
 
 ## 第一次贡献
 
@@ -1534,7 +1534,7 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 [如何优雅地在 GitHub 上贡献代码](https://segmentfault.com/a/1190000000736629)
 
-为了能帮助你开始你的第一次尝试，我们用 [good first issues](https://github.com/yuce-design/yuce-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
+为了能帮助你开始你的第一次尝试，我们用 [good first issues](https://github.com/sue-design/sue-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
 
 如果你打算开始处理一个 issue，请先检查一下 issue 下面的留言以确保没有别人正在处理这个 issue。如果当前没有人在处理的话你可以留言告知其他人你将会处理这个 issue，以免别人重复劳动。
 
@@ -1542,7 +1542,7 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 ## Pull Request
 
-Yuce Design 团队会关注所有的 pull request，我们会 review 以及合并你的代码，也有可能要求你做一些修改或者告诉你我们为什么不能接受这样的修改。
+Sue Design 团队会关注所有的 pull request，我们会 review 以及合并你的代码，也有可能要求你做一些修改或者告诉你我们为什么不能接受这样的修改。
 
 **在你发送 Pull Request 之前**，请确认你是按照下面的步骤来做的：
 
@@ -1557,7 +1557,7 @@ Yuce Design 团队会关注所有的 pull request，我们会 review 以及合�
 
 给 [react-component](https://github.com/react-component/) 发送 pull request：
 
-由于 antd 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 [Yuce Design](https://github.com/yuce-design/yuce-design/) 来升级相应的依赖、文档以及 TypeScript 的类型定义。
+由于 antd 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 [Sue Design](https://github.com/sue-design/sue-design/) 来升级相应的依赖、文档以及 TypeScript 的类型定义。
 
 ## 开发流程
 
@@ -1571,7 +1571,7 @@ Yuce Design 团队会关注所有的 pull request，我们会 review 以及合�
 
 ### 本地运行
 
-在本地运行 Yuce Design 的网站。
+在本地运行 Sue Design 的网站。
 
 <InstallDependencies npm='$ npm start' yarn='$ yarn start'></InstallDependencies>
 
@@ -1604,11 +1604,11 @@ Yuce Design 团队会关注所有的 pull request，我们会 review 以及合�
 
 ## 加入社区
 
-如果你的贡献度足够高，并且希望和 Yuce Design 团队一起参与维护工作，你可以[申请成为社区协作者](https://github.com/yuce-design/yuce-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)。
+如果你的贡献度足够高，并且希望和 Sue Design 团队一起参与维护工作，你可以[申请成为社区协作者](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)。
 
 你还可以参考下面三篇社区成员写的贡献指南，一步一步成为 antd 的贡献者吧：
 
-- [记录向：如何快速的成为 Yuce Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) [@Rustin-Liu](https://github.com/Rustin-Liu)
+- [记录向：如何快速的成为 Sue Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) [@Rustin-Liu](https://github.com/Rustin-Liu)
 - [从 0 开始，成为 Ant-Design Contributor](https://zhuanlan.zhihu.com/p/143895612) [@fireairforce](https://github.com/fireairforce)
 - [如何成长为 Collaborator](/docs/blog/to-be-collaborator-cn)
 
@@ -1617,7 +1617,7 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/faq-cn.md
 ---
 
-以下整理了一些 Yuce Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
+以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
 
 ---
 
@@ -1645,7 +1645,7 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 可以参考 [Select 属性](/components/select-cn#select-props)
 
-相关 issue：[#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
 ## `Select Dropdown DatePicker TimePicker Popover Popconfirm` 会跟随滚动条上下移动？
 
@@ -1653,13 +1653,13 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 并且保证 parentElement 是 `position: relative` 或 `position: absolute`。
 
-相关 issue：[#3487](https://github.com/yuce-design/yuce-design/issues/3487) [#3438](https://github.com/yuce-design/yuce-design/issues/3438)
+相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
 
-## 如何修改 Yuce Design 的默认主题？
+## 如何修改 Sue Design 的默认主题？
 
 可以参考[定制主题](/docs/react/customize-theme-cn)。
 
-## 如何修改 Yuce Design 组件的默认样式？
+## 如何修改 Sue Design 组件的默认样式？
 
 你可以覆盖它们的样式，但是我们不推荐这么做。antd 是一系列 React 组件，但同样是一套设计规范。
 
@@ -1685,7 +1685,7 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## antd 覆盖了我的全局样式！
 
-是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/yuce-design/yuce-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
+是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/sue-design/sue-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
 
 ## 我没法安装 `antd` 和 `antd` 的依赖，顺便提一句，我在中国大陆。
 
@@ -1701,19 +1701,19 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## `antd` 在移动端体验不佳。
 
-请浏览 [Yuce Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
+请浏览 [Sue Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
 
 ## `antd` 是否有国内镜像？
 
-有的，你可以访问 https://yuce-design.antgroup.com/index-cn 。
+有的，你可以访问 https://sue-design.antgroup.com/index-cn 。
 
 | 产品/版本         | 地址                                      |
 | ----------------- | ----------------------------------------- |
-| Yuce Design 5.x    | https://yuce-design.antgroup.com           |
-| Yuce Design 4.x    | https://4x-yuce-design.antgroup.com        |
-| Yuce Design Mobile | https://yuce-design-mobile.antgroup.com/zh |
-| Yuce Design Mini   | https://yuce-design-mini.antgroup.com      |
-| Yuce Design Charts | https://yuce-design-charts.antgroup.com    |
+| Sue Design 5.x    | https://sue-design.antgroup.com           |
+| Sue Design 4.x    | https://4x-sue-design.antgroup.com        |
+| Sue Design Mobile | https://sue-design-mobile.antgroup.com/zh |
+| Sue Design Mini   | https://sue-design-mini.antgroup.com      |
+| Sue Design Charts | https://sue-design-charts.antgroup.com    |
 | AntV              | https://antv.antgroup.com                 |
 
 ## `antd` 可以像 `React` 那样使用单文件引入吗？
@@ -1771,7 +1771,7 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/yuce-design/yuce-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
 
 ## 开启了 Content Security Policy (CSP) 如何处理动态样式？
 
@@ -1782,15 +1782,15 @@ npm ls dayjs
 在业务开发中，你可能有年份选择，月份范围选择，周范围选择等需求，此时你给现有组件增加了 `mode` 属性，却发现无法进行点击选择行为，面板也不会关闭。如果给面板添加 `disabledDate` 也不会相应禁用对应的年/月/周。
 
 - 重现链接：https://codesandbox.io/s/dank-brook-v1csy
-- 相同 issue：[#15572](https://github.com/yuce-design/yuce-design/issues/15572)、[#16436](https://github.com/yuce-design/yuce-design/issues/16436)、[#11938](https://github.com/yuce-design/yuce-design/issues/11938)、[#11735](https://github.com/yuce-design/yuce-design/issues/11735)、[#11586](https://github.com/yuce-design/yuce-design/issues/11586)、[#10425](https://github.com/yuce-design/yuce-design/issues/10425)、[#11053](https://github.com/yuce-design/yuce-design/issues/11053)
+- 相同 issue：[#15572](https://github.com/sue-design/sue-design/issues/15572)、[#16436](https://github.com/sue-design/sue-design/issues/16436)、[#11938](https://github.com/sue-design/sue-design/issues/11938)、[#11735](https://github.com/sue-design/sue-design/issues/11735)、[#11586](https://github.com/sue-design/sue-design/issues/11586)、[#10425](https://github.com/sue-design/sue-design/issues/10425)、[#11053](https://github.com/sue-design/sue-design/issues/11053)
 
-就像 [这个回复](https://github.com/yuce-design/yuce-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/yuce-design/yuce-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
+就像 [这个回复](https://github.com/sue-design/sue-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/sue-design/sue-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
 
-同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/yuce-design/yuce-design/issues/9008#issuecomment-358554118)。
+同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118)。
 
 :::success{title=解决办法} 你可以参照 [这篇文章](https://juejin.im/post/5cf65c366fb9a07eca6968f9) 或者 [这篇文章](https://www.cnblogs.com/zyl-Tara/p/10197177.html) 里的做法，利用 `mode` 和 `onPanelChange` 等方法去封装一个 `YearPicker` 等组件。
 
-另外我们已经在 [antd@4.0](https://github.com/yuce-design/yuce-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/yuce-design/yuce-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
+另外我们已经在 [antd@4.0](https://github.com/sue-design/sue-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
 
 ## ConfigProvider 设置 `prefixCls` 后，message/notification/Modal.confirm 生成的节点样式丢失了？
 
@@ -1816,7 +1816,7 @@ message/notification/Modal.confirm 等静态方法不同于 `<Button />` 的渲�
 
 ## CSS-in-JS 与 tailwindcss 优先级冲突？
 
-同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/yuce-design/yuce-design/issues/38794)
+同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
 
 ## CSS-in-JS 如何与 Shadow DOM 一同使用？
 
@@ -1840,13 +1840,13 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## V5 中 colorPrimary 和 colorInfo 及 colorLink 之间是什么关系？
 
-在 Yuce Design Token 系统中 `colorPrimary` 和 `colorInfo` 同属于 [基础变量（Seed Token）](../react/customize-theme.zh-CN.md#基础变量seed-token)，所以两者是互相独立的。`colorLink` 则属于 [别名变量（Alias Token）](../react/customize-theme.zh-CN.md#别名变量alias-token), 默认继承 `colorInfo` 且和 `colorPrimary` 无关。
+在 Sue Design Token 系统中 `colorPrimary` 和 `colorInfo` 同属于 [基础变量（Seed Token）](../react/customize-theme.zh-CN.md#基础变量seed-token)，所以两者是互相独立的。`colorLink` 则属于 [别名变量（Alias Token）](../react/customize-theme.zh-CN.md#别名变量alias-token), 默认继承 `colorInfo` 且和 `colorPrimary` 无关。
 
-## 如何正确的拼写 Yuce Design？
+## 如何正确的拼写 Sue Design？
 
 | 拼写 | 用法 | 发音 |
 | --- | --- | --- |
-| ✅ **Yuce Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
+| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
 | ✅ **antd** | 全小写，指代 React UI 组件库 | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
 | ✅ **ant.design** | 指 ant.design 网站 | - |
 
@@ -1863,7 +1863,7 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## 你们有接受捐助的渠道吗，比如支付宝或者微信支付？
 
-[https://opencollective.com/yuce-design](https://opencollective.com/yuce-design)
+[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
 
 ## 使用表单组件的 `setFieldsValue` 方法如果对象类型中含有 `null` 时 TS 类型报错
 
@@ -1963,11 +1963,11 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/recommendation-cn.md
 ---
 
-`antd` 是基于 Yuce Design 设计规范实现的 [高质量 React 组件库](/components/overview)，我们倾向于只提供符合该规范且带有视觉展现的 UI 组件，也尽量不重复造轮子。我们推荐使用以下社区已有的优秀实现，与 antd 形成互补。
+`antd` 是基于 Sue Design 设计规范实现的 [高质量 React 组件库](/components/overview)，我们倾向于只提供符合该规范且带有视觉展现的 UI 组件，也尽量不重复造轮子。我们推荐使用以下社区已有的优秀实现，与 antd 形成互补。
 
 | 类型 | 推荐组件 |
 | --- | --- |
-| 可视化图表 | [Yuce Design Charts](https://yuce-design-charts.antgroup.com) [AntV 数据可视化解决方案](https://antv.vision/zh) [reactflow](https://reactflow.dev/) |
+| 可视化图表 | [Sue Design Charts](https://sue-design-charts.antgroup.com) [AntV 数据可视化解决方案](https://antv.vision/zh) [reactflow](https://reactflow.dev/) |
 | React Hooks 库 | [ahooks](https://github.com/alibaba/hooks) |
 | 表单 | [ProForm](https://procomponents.ant.design/components/form) [Formily](https://github.com/alibaba/formily) [react-hook-form](https://github.com/react-hook-form/react-hook-form) [formik](https://github.com/formium/formik) |
 | 路由 | [react-router](https://github.com/ReactTraining/react-router) |
@@ -2001,10 +2001,10 @@ URL: https://www.ylib.design/guide/react/recommendation-cn.md
 | 数字/金额 | [react-number-format](https://github.com/s-yadav/react-number-format) [react-currency-input-field](https://github.com/cchanxzy/react-currency-input-field) |
 | 移动端探测 | [react-device-detect](https://github.com/duskload/react-device-detect) |
 | 应用程序框架 | [umi](https://github.com/umijs/umi) [remix](https://github.com/remix-run/remix) [refine](https://github.com/pankod/refine) |
-| Flow 流 | [pro-flow](https://github.com/yuce-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
+| Flow 流 | [pro-flow](https://github.com/sue-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
 | 电话输入 | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) [antd-phone-input](https://github.com/ArtyomVancyan/antd-phone-input/) |
-| AI 对话应用 | [Yuce Design X](https://github.com/yuce-design/x) |
-| 命令行工具 | [Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli) |
+| AI 对话应用 | [Sue Design X](https://github.com/sue-design/x) |
+| 命令行工具 | [Sue Design CLI](https://github.com/sue-design/sue-design-cli) |
 | PDF | [react-pdf](https://github.com/diegomura/react-pdf) [@react-pdf/renderer](https://github.com/diegomura/react-pdf) |
 | React 手势库 | [use-gesture](https://use-gesture.netlify.app) |
 
@@ -2015,7 +2015,7 @@ URL: https://www.ylib.design/guide/react/recommendation-cn.md
 | 类型 | 推荐产品 |
 | --- | --- |
 | 知识管理 | [🐦 语雀](https://www.yuque.com/?chInfo=ch_antd) |
-| 图标 | [阿里巴巴矢量图标库](https://www.iconfont.cn) |
+| 图标 | [Lucide](https://lucide.dev)（`lucide-react`） |
 | Sketch 插件 | [Kitchen](https://kitchen.alipay.com) |
 | 在线代码编辑 | [stackblitz](https://stackblitz.com) [codesandbox](https://codesandbox.io/) [codepen](https://codepen.io/) |
 
@@ -2041,24 +2041,24 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/sponsor-cn.md
 ---
 
-Yuce Design 使用 MIT 协议开源并永久免费使用。维护与演进一个大型 UI 组件库需要持续投入，离不开社区与赞助者的支持。
+Sue Design 使用 MIT 协议开源并永久免费使用。维护与演进一个大型 UI 组件库需要持续投入，离不开社区与赞助者的支持。
 
-- 如果你的团队正在使用 Yuce Design 构建面向业务的产品，赞助可以帮助项目保持健康、持续维护与迭代；同时也能展示你们对开源生态的支持。
-- 如果你在工作或学习中受益于 Yuce Design，欢迎以赞助的方式表达支持，帮助项目长期稳定发展。
+- 如果你的团队正在使用 Sue Design 构建面向业务的产品，赞助可以帮助项目保持健康、持续维护与迭代；同时也能展示你们对开源生态的支持。
+- 如果你在工作或学习中受益于 Sue Design，欢迎以赞助的方式表达支持，帮助项目长期稳定发展。
 
-感谢以下企业与个人对 Yuce Design 项目的赞助与支持！
+感谢以下企业与个人对 Sue Design 项目的赞助与支持！
 
-## Sponsors [![](https://opencollective.com/yuce-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/yuce-design/contribute/sponsors-218) {#sponsors}
+## Sponsors [![](https://opencollective.com/sue-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/sue-design/contribute/sponsors-218) {#sponsors}
 
-<a href="https://youmind.com/zh-CN?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=yuce-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=yuce-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
+<a href="https://youmind.com/zh-CN?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=sue-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
 
-[查看所有 Sponsors ❤️](https://opencollective.com/yuce-design/contribute/sponsors-218)
+[查看所有 Sponsors ❤️](https://opencollective.com/sue-design/contribute/sponsors-218)
 
-## Backers [![](https://opencollective.com/yuce-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/yuce-design/contribute/backers-217) {#backers}
+## Backers [![](https://opencollective.com/sue-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/sue-design/contribute/backers-217) {#backers}
 
-[![](https://opencollective.com/yuce-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/yuce-design/contribute/backers-217)
+[![](https://opencollective.com/sue-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/sue-design/contribute/backers-217)
 
-[查看所有 Backers ❤️](https://opencollective.com/yuce-design/contribute/backers-217)
+[查看所有 Backers ❤️](https://opencollective.com/sue-design/contribute/backers-217)
 
 ## 如何赞助 {#how-to-sponsor}
 
@@ -2066,16 +2066,16 @@ Yuce Design 使用 MIT 协议开源并永久免费使用。维护与演进一个
 
 | 平台 | 主页 | 赞助入口 |
 | --- | --- | --- |
-| **OpenCollective** | [主页](https://opencollective.com/yuce-design) | [所有赞助方式](https://opencollective.com/yuce-design/contribute) |
-| **GitHub Sponsors** | [主页](https://github.com/sponsors/yuce-design) | [立即赞助](https://github.com/sponsors/yuce-design) |
+| **OpenCollective** | [主页](https://opencollective.com/sue-design) | [所有赞助方式](https://opencollective.com/sue-design/contribute) |
+| **GitHub Sponsors** | [主页](https://github.com/sponsors/sue-design) | [立即赞助](https://github.com/sponsors/sue-design) |
 
 ### OpenCollective 赞助方式
 
 | 方式 | 主页 | 付款入口 |
 | --- | --- | --- |
-| **Sponsors** | [赞助产品主页](https://opencollective.com/yuce-design/contribute/sponsors-218) | [立即赞助](https://opencollective.com/yuce-design/contribute/sponsors-218/checkout) |
-| **Backers** | [赞助产品主页](https://opencollective.com/yuce-design/contribute/backers-217) | [立即赞助](https://opencollective.com/yuce-design/contribute/backers-217/checkout) |
-| **Donation** | - | [单次/持续捐赠](https://opencollective.com/yuce-design/donate) |
+| **Sponsors** | [赞助产品主页](https://opencollective.com/sue-design/contribute/sponsors-218) | [立即赞助](https://opencollective.com/sue-design/contribute/sponsors-218/checkout) |
+| **Backers** | [赞助产品主页](https://opencollective.com/sue-design/contribute/backers-217) | [立即赞助](https://opencollective.com/sue-design/contribute/backers-217/checkout) |
+| **Donation** | - | [单次/持续捐赠](https://opencollective.com/sue-design/donate) |
 
 > 如需发票或报销相关信息，请按相应平台的流程与账单指引操作。
 
@@ -2218,7 +2218,7 @@ Title: 动效
 URL: https://www.ylib.design/guide/spec/motion-cn.md
 ---
 
-> [Ant Motion](https://motion.ant.design/) 是 Yuce Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
+> [Ant Motion](https://motion.ant.design/) 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
 
 界面动效能加强用户认知且增加活力。
 
@@ -2238,7 +2238,7 @@ URL: https://www.ylib.design/guide/spec/motion-cn.md
 
 ## 原则
 
-在企业级应用的产品设计中，使用动效和前台类产品有很大的不同，助力交互行为和信息认知的有效性会显得尤为重要，在 Yuce Design 设计价值观的基础之上，我们衍生出动效设计的三原则：
+在企业级应用的产品设计中，使用动效和前台类产品有很大的不同，助力交互行为和信息认知的有效性会显得尤为重要，在 Sue Design 设计价值观的基础之上，我们衍生出动效设计的三原则：
 
 ```jsx | demo
 /**
@@ -2552,7 +2552,7 @@ Title: 可视化
 URL: https://www.ylib.design/guide/spec/visual-cn.md
 ---
 
-可视化语言是基于 Yuce Design 衍生的一套具有数据可视化特性的设计指导原则，让数据表达更符合用户心理，以帮助『设计者』孵化出更具业务特性的数据可视化解决方案，屏蔽不必要的设计差异和实现成本，从而解放『设计者』和前端的生产力，实现数据图表的研发效能全面提高。
+可视化语言是基于 Sue Design 衍生的一套具有数据可视化特性的设计指导原则，让数据表达更符合用户心理，以帮助『设计者』孵化出更具业务特性的数据可视化解决方案，屏蔽不必要的设计差异和实现成本，从而解放『设计者』和前端的生产力，实现数据图表的研发效能全面提高。
 
 同时，这是一份动态更新的设计文档，你的阅读和互动正是我们不断前进的动力，[GitHub 反馈地址](https://github.com/antvis/site/issues)。
 
@@ -2706,7 +2706,7 @@ AntV 提供了一套默认的图表颜色，包括颜色的用法，
 <img class="preview-img no-padding" description="设计思路" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*WsO3T5klNMIAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-在 Yuce Design 的可视化体系中，我们发展出一套适用于全量图表的布局适应规则，从整体图表、图表内原子组件梳理了适用于所有图表的布局适应体系。以右侧动图为例，图中横轴的轴标签跟随具体尺寸发生了旋转。更多内容即将发布，敬请期待。
+在 Sue Design 的可视化体系中，我们发展出一套适用于全量图表的布局适应规则，从整体图表、图表内原子组件梳理了适用于所有图表的布局适应体系。以右侧动图为例，图中横轴的轴标签跟随具体尺寸发生了旋转。更多内容即将发布，敬请期待。
 
 ### 交互
 
@@ -2744,7 +2744,7 @@ URL: https://www.ylib.design/guide/spec/illustration-cn.md
 
 ## 设计原则
 
-从最底层的设计价值观到最顶层的设计方法，HiTu 沿袭了 Yuce Design 的 ETCG 的设计思路，将图形化资产组件化，分可形成模板，合则可拼搭成案例。为设计值提供强大的灵活性和定制性。
+从最底层的设计价值观到最顶层的设计方法，HiTu 沿袭了 Sue Design 的 ETCG 的设计思路，将图形化资产组件化，分可形成模板，合则可拼搭成案例。为设计值提供强大的灵活性和定制性。
 
 <div style="text-align:center;">
   <img alt="Design principle" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*WKEzS5-_zYAAAAAAAAAAAABkARQnAQ" />
@@ -2766,7 +2766,7 @@ URL: https://www.ylib.design/guide/spec/illustration-cn.md
 <img class="preview-img no-padding" description="海兔色板" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*5ZE6RrjW-jQAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-海兔的色彩配色体系是基于 Yuce Design 色板的场景应用，与 UI 色彩体系的应用会有所不同。图形化的配色体系会相对更加的灵活可变。基于 Yuce Design 的基础色板我们进行了明度的调整，扩大图形化设计的宽容度，使用选择时候更加高效易用，由于是出自 Yuce Design 的色彩体系，和其他 UI 资产完美兼容。
+海兔的色彩配色体系是基于 Sue Design 色板的场景应用，与 UI 色彩体系的应用会有所不同。图形化的配色体系会相对更加的灵活可变。基于 Sue Design 的基础色板我们进行了明度的调整，扩大图形化设计的宽容度，使用选择时候更加高效易用，由于是出自 Sue Design 的色彩体系，和其他 UI 资产完美兼容。
 
 ### 海兔默认资产颜色
 
@@ -2863,7 +2863,7 @@ Title: 如何使用
 URL: https://www.ylib.design/guide/react/getting-started-cn.md
 ---
 
-Yuce Design React 致力于提供给程序员**愉悦**的开发体验。
+Sue Design React 致力于提供给程序员**愉悦**的开发体验。
 
 > 在开始之前，推荐先学习 [React](https://react.dev)，并正确安装和配置了 [Node.js](https://nodejs.org/) v16 或以上。官方指南假设你已了解关于 HTML、CSS 和 JavaScript 的中级知识，并且已经完全掌握了 React 全家桶的正确开发方式。如果你刚开始学习前端或者 React，将 UI 框架作为你的第一步可能不是最好的主意。
 
@@ -2871,7 +2871,7 @@ Yuce Design React 致力于提供给程序员**愉悦**的开发体验。
 
 ## 第一个例子
 
-这是一个最简单的 Yuce Design 组件的在线 codesandbox 演示。
+这是一个最简单的 Sue Design 组件的在线 codesandbox 演示。
 
 
 <demo src="./demo/first-example.tsx">第一个例子</demo>
@@ -2953,8 +2953,8 @@ createRoot(document.getElementById('root')).render(<App />);
 
 在实际项目开发中，你会遇到构建、调试、代理、打包部署等一系列工程化的需求。你可以阅读后面的文档或者使用以下脚手架和范例：
 
-- [Yuce Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)
+- [Sue Design Pro](https://pro.ant.design/)
+- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
 - 更多脚手架可以查看 [脚手架市场](https://scaffold.ant.design/)
 
 ## 按需加载
@@ -3089,15 +3089,15 @@ export default Home;
 
 如果你在 Next.js 当中使用了 App Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
-1. 安装 `@yuce-design/nextjs-registry`
+1. 安装 `@sue-design/nextjs-registry`
 
-<InstallDependencies npm='$ npm install @yuce-design/nextjs-registry --save' yarn='$ yarn add @yuce-design/nextjs-registry' pnpm='$ pnpm install @yuce-design/nextjs-registry --save' bun='$ bun add @yuce-design/nextjs-registry'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/nextjs-registry --save' yarn='$ yarn add @sue-design/nextjs-registry' pnpm='$ pnpm install @sue-design/nextjs-registry --save' bun='$ bun add @sue-design/nextjs-registry'></InstallDependencies>
 
 2. 在 `app/layout.tsx` 中使用
 
 ```tsx
 import React from 'react';
-import { AntdRegistry } from '@yuce-design/nextjs-registry';
+import { AntdRegistry } from '@sue-design/nextjs-registry';
 
 const RootLayout = ({ children }: React.PropsWithChildren) => (
   <html lang="en">
@@ -3115,27 +3115,27 @@ export default RootLayout;
 注意: Next.js App Router 当前不支持直接使用 `.` 引入的子组件，如 `<Select.Option />`、`<Typography.Text />` 等，需要从路径引入这些子组件来避免错误。
 :::
 
-更多详细的细节可以参考 [with-nextjs-app-router-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-app-router-inline-style)。
+更多详细的细节可以参考 [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style)。
 
 ## 使用 Pages Router
 
 如果你在 Next.js 当中使用了 Pages Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
-1. 安装 `@yuce-design/cssinjs@2.x`
+1. 安装 `@sue-design/cssinjs@2.x`
 
 > 开发者注意事项：
 >
-> 请注意，安装 `@yuce-design/cssinjs` 时必须确保版本号跟 `antd` 本地的 `node_modules` 中的 `@yuce-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @yuce-design/cssinjs` 命令查看本地版本）
+> 请注意，安装 `@sue-design/cssinjs` 时必须确保版本号跟 `antd` 本地的 `node_modules` 中的 `@sue-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @sue-design/cssinjs` 命令查看本地版本）
 >
-> <img width="514" alt="image" src="https://github.com/yuce-design/yuce-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
 
-<InstallDependencies npm='$ npm install @yuce-design/cssinjs --save' yarn='$ yarn add @yuce-design/cssinjs' pnpm='$ pnpm install @yuce-design/cssinjs --save' bun='$ bun add @yuce-design/cssinjs'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
 2. 改写 `pages/_document.tsx`
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 import type { DocumentContext } from 'next/document';
 
@@ -3226,7 +3226,7 @@ const Home = () => (
 export default Home;
 ```
 
-更多详细的细节可以参考 [with-nextjs-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)。
+更多详细的细节可以参考 [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)。
 
 ---
 Title: 如何使用
@@ -3235,21 +3235,21 @@ URL: https://www.ylib.design/guide/react/use-with-refine-cn.md
 
 [Refine](https://github.com/refinedev/refine) 是一个为 CRUD 密集型 web 应用设计的 React 元框架。它的核心钩子和组件通过提供认证、访问控制、路由、网络、状态管理和国际化解决方案来简化开发。
 
-它通过一个集成包支持 Yuce Design，其中包含即用型组件和钩子，将 Refine 与 Yuce Design 连接起来。
+它通过一个集成包支持 Sue Design，其中包含即用型组件和钩子，将 Refine 与 Sue Design 连接起来。
 
-本文将指导您使用 Refine 和 Yuce Design 引导一个功能齐全的 CRUD 应用示例。
+本文将指导您使用 Refine 和 Sue Design 引导一个功能齐全的 CRUD 应用示例。
 
 ## 安装和初始化
 
 Refine 通过一个简单的路由接口与 Vite、Next.js、Remix、React Native 和 Electron 等平台轻松集成，无需额外设置。
 
-在本指南中，我们将使用 Vite 和 `create refine-app` CLI 的 `refine-antd` 预设，通过预定义选项快速创建一个带有 Yuce Design 的新 Refine 项目。
+在本指南中，我们将使用 Vite 和 `create refine-app` CLI 的 `refine-antd` 预设，通过预定义选项快速创建一个带有 Sue Design 的新 Refine 项目。
 
 在开始之前，您可能需要安装 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/)。
 
 <InstallDependencies npm='$ npm create refine-app@latest -- --preset refine-antd' yarn='$ yarn create refine-app@latest -- --preset refine-antd' pnpm='$ pnpm create refine-app@latest -- --preset refine-antd'></InstallDependencies>
 
-使用 `refine-antd` 预设消除了对额外依赖的需求，并添加了使用 Yuce Design 构建的示例页面以快速开始。
+使用 `refine-antd` 预设消除了对额外依赖的需求，并添加了使用 Sue Design 构建的示例页面以快速开始。
 
 初始化完成后，我们进入项目并启动。
 
@@ -3258,15 +3258,15 @@ $ cd antd-demo
 $ npm run dev
 ```
 
-初始化完成后，所有 Yuce Design 配置都会自动完成，允许您在 Refine 应用中开始使用 Yuce Design 组件。
+初始化完成后，所有 Sue Design 配置都会自动完成，允许您在 Refine 应用中开始使用 Sue Design 组件。
 
-在浏览器中打开 http://localhost:5173/ ，您将看到带有 Yuce Design 组件的示例 CRUD 应用。
+在浏览器中打开 http://localhost:5173/ ，您将看到带有 Sue Design 组件的示例 CRUD 应用。
 
-![Refine Yuce Design 示例](https://refine.ams3.cdn.digitaloceanspaces.com/example-readmes/antd-list-example.png)
+![Refine Sue Design 示例](https://refine.ams3.cdn.digitaloceanspaces.com/example-readmes/antd-list-example.png)
 
 ## 查看代码
 
-让我们看看 CLI 命令生成的示例组件中 Yuce Design 的使用。
+让我们看看 CLI 命令生成的示例组件中 Sue Design 的使用。
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
@@ -3287,17 +3287,17 @@ export const CategoryCreate = () => {
 };
 ```
 
-虽然 Refine 的集成提供了一组组件和钩子，但它不是 Yuce Design 包的替代品，您可以像在常规 React 应用中一样使用 Yuce Design 的所有功能。
+虽然 Refine 的集成提供了一组组件和钩子，但它不是 Sue Design 包的替代品，您可以像在常规 React 应用中一样使用 Sue Design 的所有功能。
 
-Refine 的集成仅提供组件和钩子，以便更轻松地在结合 Refine 的功能和特性时使用 Yuce Design 组件。
+Refine 的集成仅提供组件和钩子，以便更轻松地在结合 Refine 的功能和特性时使用 Sue Design 组件。
 
-## 如何向现有 Refine 项目添加 Yuce Design
+## 如何向现有 Refine 项目添加 Sue Design
 
-您可以按照 [Refine Yuce Design 官方指南](https://refine.dev/docs/ui-integrations/yuce-design/introduction/) 将 Yuce Design 添加到现有的 Refine 项目中。
+您可以按照 [Refine Sue Design 官方指南](https://refine.dev/docs/ui-integrations/sue-design/introduction/) 将 Sue Design 添加到现有的 Refine 项目中。
 
-要使用 Next.js 和 Remix 等各种集成选项引导 Refine 应用，请使用 `npm create refine-app@latest` 并从 CLI 中选择 Yuce Design 作为 UI 框架。
+要使用 Next.js 和 Remix 等各种集成选项引导 Refine 应用，请使用 `npm create refine-app@latest` 并从 CLI 中选择 Sue Design 作为 UI 框架。
 
-有关使用 Yuce Design 的更详细教程和指南，请访问 [Refine 文档](https://refine.dev/tutorial/ui-libraries/intro/yuce-design/react-router/)。
+有关使用 Sue Design 的更详细教程和指南，请访问 [Refine 文档](https://refine.dev/tutorial/ui-libraries/intro/sue-design/react-router/)。
 
 ---
 Title: 如何使用
@@ -3372,11 +3372,11 @@ Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-umi-cn.md
 ---
 
-在真实项目开发中，除了 Yuce Design 这样的 UI 库，你可能会还会需要构建工具、路由方案、CSS 方案、数据流方案、请求库和请求方案、国际化方案、权限方案、Icons 方案等等，才能完成一个完整的项目。我们基于业务场景，推出了基于 React 的企业级应用框架 [Umi](https://umijs.org/)，推荐你在项目中使用。
+在真实项目开发中，除了 Sue Design 这样的 UI 库，你可能会还会需要构建工具、路由方案、CSS 方案、数据流方案、请求库和请求方案、国际化方案、权限方案、Icons 方案等等，才能完成一个完整的项目。我们基于业务场景，推出了基于 React 的企业级应用框架 [Umi](https://umijs.org/)，推荐你在项目中使用。
 
 Umi，中文发音为「乌米」，是可扩展的企业级前端应用框架，也是蚂蚁集团的底层前端框架，已直接或间接地服务了 10000+ 应用。Umi 以路由为基础，同时支持配置式路由和约定式路由，保证路由的功能完备，并以此进行功能扩展。然后配以生命周期完善的插件体系，覆盖从源码到构建产物的每个生命周期，支持各种功能扩展和业务需求。
 
-本文会引导你使用 Umi、Yuce Design 和 [Yuce Design Pro](https://pro.ant.design/) 从 0 开始创建一个简单应用。
+本文会引导你使用 Umi、Sue Design 和 [Sue Design Pro](https://pro.ant.design/) 从 0 开始创建一个简单应用。
 
 ## 初始化项目
 
@@ -3394,7 +3394,7 @@ $ pnpm create umi
 ```bash
 ? Pick Umi App Template › - Use arrow-keys. Return to submit.
 ❯   Simple App
-    Yuce Design Pro
+    Sue Design Pro
     Vue Simple App
 ```
 
@@ -3423,10 +3423,10 @@ $ pnpm create umi
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @yuce-design/pro-components -S
+$ pnpm i antd axios @sue-design/pro-components -S
 ```
 
-其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`antd` 就不用介绍了；`axios` 是请求库；`@yuce-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
+其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`antd` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
 
 完成后，执行以下命令启动项目。
 
@@ -3549,8 +3549,8 @@ type Product = {
 
 let products: Product[] = [
   { id: '1', name: 'Umi' },
-  { id: '2', name: 'Yuce Design' },
-  { id: '3', name: 'Yuce Design Pro' },
+  { id: '2', name: 'Sue Design' },
+  { id: '3', name: 'Sue Design Pro' },
   { id: '4', name: 'Dva' },
 ];
 
@@ -3666,7 +3666,7 @@ export default defineConfig({
 编辑 `src/layouts/index.tsx`，内容如下。
 
 ```tsx
-import { ProLayout } from '@yuce-design/pro-components';
+import { ProLayout } from '@sue-design/pro-components';
 import { Link, Outlet, useAppData, useLocation } from 'umi';
 
 export default function Layout() {
@@ -3676,7 +3676,7 @@ export default function Layout() {
     <ProLayout
       route={clientRoutes[0]}
       location={location}
-      title="Umi x Yuce Design"
+      title="Umi x Sue Design"
       menuItemRender={(menuItemProps, defaultDom) => {
         if (menuItemProps.isUrl || menuItemProps.children) {
           return defaultDom;
@@ -3741,7 +3741,7 @@ event - Build index.html
 - 访问  [Umi 官网](https://umijs.org/)
 - 了解  [Umi 的路由](https://umijs.org/docs/guides/routes)
 - 了解比 Umi 集成度更高的  [Umi Max](https://umijs.org/docs/max/introduce)
-- 了解开箱即用的中后台脚手架  [Yuce Design Pro](https://pro.ant.design/)
+- 了解开箱即用的中后台脚手架  [Sue Design Pro](https://pro.ant.design/)
 - 了解高级布局  [ProLayout](https://procomponents.ant.design/components/layout)
 - 了解高级表格  [ProTable](https://procomponents.ant.design/components/table)
 
@@ -3820,7 +3820,7 @@ URL: https://www.ylib.design/guide/spec/font-cn.md
 
 字体是体系化界面设计中最基本的构成之一。
 
-我们的用户通过文本来理解内容和完成工作，科学的字体系统将大大提升用户的阅读体验及工作效率。Yuce Design 字体方案，是基于「动态秩序」的设计原则，结合了自然对数以及音律的规则得出的，再经过了大量的蚂蚁中后台产品验证之后，推荐给大家。在中后台视觉体系中定义字体系统，我们建议从下面五个方面出发：
+我们的用户通过文本来理解内容和完成工作，科学的字体系统将大大提升用户的阅读体验及工作效率。Sue Design 字体方案，是基于「动态秩序」的设计原则，结合了自然对数以及音律的规则得出的，再经过了大量的蚂蚁中后台产品验证之后，推荐给大家。在中后台视觉体系中定义字体系统，我们建议从下面五个方面出发：
 
 1. 字体家族
 2. 主字体
@@ -3832,7 +3832,7 @@ URL: https://www.ylib.design/guide/spec/font-cn.md
 
 ## 字体家族
 
-优秀的字体系统首先是要选择合适的字体家族。Yuce Design 的字体家族中优先使用系统默认的界面字体，同时提供了一套利于屏显的备用字体库，来维护在不同平台以及浏览器的显示下，字体始终保持良好的易读性和可读性，体现了友好、稳定和专业的特性。
+优秀的字体系统首先是要选择合适的字体家族。Sue Design 的字体家族中优先使用系统默认的界面字体，同时提供了一套利于屏显的备用字体库，来维护在不同平台以及浏览器的显示下，字体始终保持良好的易读性和可读性，体现了友好、稳定和专业的特性。
 
 ```css
 @font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
@@ -3848,7 +3848,7 @@ URL: https://www.ylib.design/guide/spec/font-cn.md
 
 ## 主字体
 
-我们基于电脑显示器阅读距离（50 cm）以及最佳阅读角度（0.3）对 Yuce Design 的主字体进行了一次升级，从原先的 12 上升至 14，以保证在多数常用显示器上的用户阅读效率最佳。
+我们基于电脑显示器阅读距离（50 cm）以及最佳阅读角度（0.3）对 Sue Design 的主字体进行了一次升级，从原先的 12 上升至 14，以保证在多数常用显示器上的用户阅读效率最佳。
 
 <div style="text-align:center;margin:40px 0;">
   <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/yriUFbqOPtVniYYiikfb.png">
@@ -3862,11 +3862,11 @@ URL: https://www.ylib.design/guide/spec/font-cn.md
   <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/xpykKKFJQorFJltdXkie.png">
 </div>
 
-Yuce Design 受到 5 音阶以及自然律的启发定义了 10 个不同尺寸的字体以及与之相对应的行高。
+Sue Design 受到 5 音阶以及自然律的启发定义了 10 个不同尺寸的字体以及与之相对应的行高。
 
 <img src="https://gw.alipayobjects.com/zos/rmsportal/iFjgfIBExksqCqGMwUlw.png">
 
-在 Yuce Design 的视觉体系中，我们建议的主要字体为 14，与之对应的行高为 22。其余的字阶的选择可根据具体情况进行自由的定义。建议在一个系统设计中（展示型页面除外），字阶的选择尽量控制在 3-5 种之间，保持克制的原则。
+在 Sue Design 的视觉体系中，我们建议的主要字体为 14，与之对应的行高为 22。其余的字阶的选择可根据具体情况进行自由的定义。建议在一个系统设计中（展示型页面除外），字阶的选择尽量控制在 3-5 种之间，保持克制的原则。
 
 ## 字重
 
@@ -3911,9 +3911,9 @@ Title: 实践案例
 URL: https://www.ylib.design/guide/spec/cases-cn.md
 ---
 
-从 2015 年 4 月起，Yuce Design 在蚂蚁集团中后台产品线迅速推广，对接多条业务线，覆盖系统 800 个以上。定位于中台业务的 Yuce Design 兼顾专业和非专业的设计人员，具有学习成本低、上手速度快、实现效果好等特点，并且提供从界面设计到前端开发的全链路生态，可以大大提升设计和开发的效率。
+从 2015 年 4 月起，Sue Design 在蚂蚁集团中后台产品线迅速推广，对接多条业务线，覆盖系统 800 个以上。定位于中台业务的 Sue Design 兼顾专业和非专业的设计人员，具有学习成本低、上手速度快、实现效果好等特点，并且提供从界面设计到前端开发的全链路生态，可以大大提升设计和开发的效率。
 
-Yuce Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，[欢迎留言](https://github.com/yuce-design/yuce-design/issues/477)。
+Sue Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，[欢迎留言](https://github.com/sue-design/sue-design/issues/477)。
 
 ## 最佳实践
 
@@ -3941,13 +3941,13 @@ OceanBase 是一款真正意义上的云端分布式关系型数据库，而 Oce
 
 ![语雀](https://gw.alipayobjects.com/zos/rmsportal/doPiJWqbRNWCrHPBOcuo.png)
 
-### Yuce Design Pro
+### Sue Design Pro
 
-Yuce Design Pro 是一个企业级中后台前端/设计解决方案，秉承 Yuce Design 的设计价值观，致力于在设计规范和基础组件的基础上，继续向上构建，提炼出典型模板/业务组件/配套设计资源，进一步提升企业级中后台产品设计研发过程中的「用户」和「设计者」的体验。
+Sue Design Pro 是一个企业级中后台前端/设计解决方案，秉承 Sue Design 的设计价值观，致力于在设计规范和基础组件的基础上，继续向上构建，提炼出典型模板/业务组件/配套设计资源，进一步提升企业级中后台产品设计研发过程中的「用户」和「设计者」的体验。
 
 [立即访问](https://pro.ant.design)
 
-![Yuce Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
+![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
 ### 阿里云流计算
 
@@ -4702,7 +4702,7 @@ Title: 布局
 URL: https://www.ylib.design/guide/spec/layout-cn.md
 ---
 
-空间布局是体系化视觉设计的起点，和传统的平面设计的不同之处在于，UI 界面的布局空间要基于「动态、体系化」的角度出发展开。我们受到建筑界大师柯布西耶的模度思想的启发，基于「秩序之美」的原则，探索 UI 设计中的动态空间秩序，形成了 Yuce Design 的界面布局方式，为设计者构筑具备理性之美的布局空间创造了条件。
+空间布局是体系化视觉设计的起点，和传统的平面设计的不同之处在于，UI 界面的布局空间要基于「动态、体系化」的角度出发展开。我们受到建筑界大师柯布西耶的模度思想的启发，基于「秩序之美」的原则，探索 UI 设计中的动态空间秩序，形成了 Sue Design 的界面布局方式，为设计者构筑具备理性之美的布局空间创造了条件。
 
 在中后台视觉体系中定义布局系统，我们建议从 5 个方面出发：
 
@@ -4720,7 +4720,7 @@ URL: https://www.ylib.design/guide/spec/layout-cn.md
 
 在设计过程中，设计师还需要建立适配的概念，根据具体情况判断系统是否需要进行适配，以及哪些区块需要考虑动态布局。据统计，使用中台系统的用户的主流分辨率主要为 1920、1440 和 1366，个别系统还存在 1280 的显示设备。
 
-Yuce Design 两种较为典型的适配方案：
+Sue Design 两种较为典型的适配方案：
 
 ### 一、左右布局的适配方案
 
@@ -4738,17 +4738,17 @@ Yuce Design 两种较为典型的适配方案：
 
 ## 网格单位
 
-Yuce Design 通过网格体系来实现视觉体系的秩序。网格的基数为 8，不仅符合偶数的思路同时能够匹配多数主流的显示设备。通过建立网格的思考方式，还能帮助设计者快速实现布局空间的设计决策同时也能简化设计到开发的沟通损耗。
+Sue Design 通过网格体系来实现视觉体系的秩序。网格的基数为 8，不仅符合偶数的思路同时能够匹配多数主流的显示设备。通过建立网格的思考方式，还能帮助设计者快速实现布局空间的设计决策同时也能简化设计到开发的沟通损耗。
 
 ## 关于栅格
 
-Yuce Design 采用 24 栅格体系。以上下布局的结构为例，对内容区域进行 24 栅格的划分设置，如下图所示。我们为页面中栅格的 Gutter 设定了定值，即浏览器在一定范围扩大或缩小，栅格的 Column 宽度会随之扩大或缩小，但 Gutter 的宽度值固定不变。
+Sue Design 采用 24 栅格体系。以上下布局的结构为例，对内容区域进行 24 栅格的划分设置，如下图所示。我们为页面中栅格的 Gutter 设定了定值，即浏览器在一定范围扩大或缩小，栅格的 Column 宽度会随之扩大或缩小，但 Gutter 的宽度值固定不变。
 
 ![栅格 layout](https://gw.alipayobjects.com/zos/rmsportal/YPUZpPCzFgQHVxXCIAzq.png)
 
 对开发者而言栅格是实现动态布局的手段，而设计师对于栅格的理解源自平面设计中的栅格。在具体落地中视角的不同就容易造成偏差，最终影响还原度，继而增加沟通成本。
 
-Yuce Design 的设计师通过 4 点来实现设计过程中和工程师的沟通：
+Sue Design 的设计师通过 4 点来实现设计过程中和工程师的沟通：
 
 1. 清晰的定义动态布局范围
 2. 尽量保持偶数思维
@@ -4757,7 +4757,7 @@ Yuce Design 的设计师通过 4 点来实现设计过程中和工程师的沟�
 
 ## 常用模度
 
-蚂蚁中后台涵盖了大量的不同类型和量级的产品，为了帮助不同设计能力的设计者们在界面布局上的一致性和韵律感，统一设计到开发的布局语言，减少还原损耗，Yuce Design 提出了 UI 模度的概念。在大量的实践中，我们提取了一组可以用于 UI 布局空间决策的数组，他们都保持了 8 倍数的原则、具备动态的韵律感。经过验证，可以在一定程度上帮助我们更快更好的实现布局空间上的设计决策。
+蚂蚁中后台涵盖了大量的不同类型和量级的产品，为了帮助不同设计能力的设计者们在界面布局上的一致性和韵律感，统一设计到开发的布局语言，减少还原损耗，Sue Design 提出了 UI 模度的概念。在大量的实践中，我们提取了一组可以用于 UI 布局空间决策的数组，他们都保持了 8 倍数的原则、具备动态的韵律感。经过验证，可以在一定程度上帮助我们更快更好的实现布局空间上的设计决策。
 
 ![双数组](https://gw.alipayobjects.com/zos/rmsportal/ZBeDQMLMHLRfmUlUaaII.png)
 
@@ -4765,7 +4765,7 @@ Yuce Design 的设计师通过 4 点来实现设计过程中和工程师的沟�
 
 ## 是启发，而非限制
 
-Yuce Design 在布局空间上的成果并非要限制设计产出，更多的在于引导设计者如何做到「更好」。8 倍数的双数组通过排列组合的方式可以形成千变万化种可能性，但在无限的可能性之中依然存在着「只是简单的套用数据组合」同「看起来很精妙」的差别。实现合理优雅的界面布局，在对美感的追求之上，还应当结合可用性来看待，对于企业级应用界面布局的探索，我们依然在路上。
+Sue Design 在布局空间上的成果并非要限制设计产出，更多的在于引导设计者如何做到「更好」。8 倍数的双数组通过排列组合的方式可以形成千变万化种可能性，但在无限的可能性之中依然存在着「只是简单的套用数据组合」同「看起来很精妙」的差别。实现合理优雅的界面布局，在对美感的追求之上，还应当结合可用性来看待，对于企业级应用界面布局的探索，我们依然在路上。
 
 ---
 Title: 异常页
@@ -5134,7 +5134,7 @@ URL: https://www.ylib.design/guide/spec/buttons-cn.md
 - 必须使用动词。（下拉按钮除外）
 - 与语境紧密关联，用语简练。
 
-Yuce Design 组件中默认使用 “确定 / 取消”文案 ，但你仍然可以通过以下方式优化按钮文案：
+Sue Design 组件中默认使用 “确定 / 取消”文案 ，但你仍然可以通过以下方式优化按钮文案：
 
 - 描述任务结果。
 
@@ -5353,7 +5353,7 @@ URL: https://www.ylib.design/guide/spec/data-list-cn.md
 ### 批量操作
 
 <ImagePreview>
-<img class="preview-img no-padding" src="https://github.com/yuce-design/yuce-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
+<img class="preview-img no-padding" src="https://github.com/sue-design/sue-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
 </ImagePreview>
 
 当用户勾选条目后，触发批量操作模式，列表工具栏呼出批量操作工具条。
@@ -5681,7 +5681,7 @@ URL: https://www.ylib.design/guide/spec/data-display-cn.md
 > 注：
 >
 > 1. 卡片通常根据栅格进行排列，建议一行最多不超过四个
-> 2. 在有限的卡片空间内需注意信息之间的间距，若信息过长可做截断处理。例如『Yuce Design 适用于中台…』
+> 2. 在有限的卡片空间内需注意信息之间的间距，若信息过长可做截断处理。例如『Sue Design 适用于中台…』
 
 ---
 
@@ -7101,7 +7101,7 @@ URL: https://www.ylib.design/guide/spec/research-form-cn.md
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design 标准登录模板
+Sue Design 标准登录模板
 
 #### [模板 - 注册](https://preview.pro.ant.design/user/register)
 
@@ -7109,14 +7109,14 @@ Yuce Design 标准登录模板
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />
 </ImagePreview>
 
-Yuce Design 标准注册模板
+Sue Design 标准注册模板
 
 ## 设计建议
 
 ### 前期准备
 
 - 表单页的核心由表单项组成，设计前建议先熟悉[表单基础规则](/components/form/)；
-- 梳理用户当前信息录入任务中所涉及的信息类型，[并根据 Yuce Design 数据录入规则](/docs/spec/data-entry/) 确定所使用的组件。
+- 梳理用户当前信息录入任务中所涉及的信息类型，[并根据 Sue Design 数据录入规则](/docs/spec/data-entry/) 确定所使用的组件。
 
 ### 布局方式
 
@@ -7173,7 +7173,6 @@ Yuce Design 标准注册模板
 ### 会用到哪些模块或组件
 
 - [表单](/components/form-cn#header)
-- [步骤条](/components/steps-cn#header)
 
 ### 外部参考文章
 
@@ -7184,13 +7183,13 @@ Title: 设计价值观
 URL: https://www.ylib.design/guide/spec/values-cn.md
 ---
 
-Yuce Design 设计价值观为设计者提供评价设计好坏的内在标准，启示并激发了 Yuce Design 设计原则和设计模式，进而为具体设计问题提供向导和一般解决方案。
+Sue Design 设计价值观为设计者提供评价设计好坏的内在标准，启示并激发了 Sue Design 设计原则和设计模式，进而为具体设计问题提供向导和一般解决方案。
 
 <div>
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*8mRLT7esgZYAAAAAAAAAAABkARQnAQ" alt="总概" />
 </div>
 
-在「设计价值观」的坚持上，Yuce Design 有四点与众不同：
+在「设计价值观」的坚持上，Sue Design 有四点与众不同：
 
 ## 自然
 
@@ -7198,7 +7197,7 @@ Yuce Design 设计价值观为设计者提供评价设计好坏的内在标准�
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ" alt="自然" />
 </div>
 
-数字世界的光速迭代使得产品日益复杂，而人类意识和注意力资源有限。面对这种设计矛盾，追求「自然」交互将是 Yuce Design 持之以恒的方向。
+数字世界的光速迭代使得产品日益复杂，而人类意识和注意力资源有限。面对这种设计矛盾，追求「自然」交互将是 Sue Design 持之以恒的方向。
 
 - **感知自然**：认知心理学所述，约 80% 外界信息通过视觉通道获取。界面设计中最重要的视觉要素，包括布局、色彩、插画、图标等，应充分汲取自然界规律，从而降低用户认知成本，带来真实流畅的感受。在一些场景下，适时加入听觉、触觉等其它感知通道，能创造更丰富自然的产品体验。
 - **行为自然**：在与系统的互动中，设计者应充分理解用户、系统角色、任务目标间的关系，场景化组织系统功能和服务。同时辅以行为分析、人工智能、传感器、元数据等策略，提供主动式服务，帮助用户决策、减少操作，从而节约用户脑力和体力，让人机交互行为更自然。
@@ -7211,7 +7210,7 @@ Yuce Design 设计价值观为设计者提供评价设计好坏的内在标准�
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*yHjSQKAhF5kAAAAAAAAAAABkARQnAQ" alt="确定性"/>
 </div>
 
-界面是用户与系统交互的媒介，是手段而非目的。在追求「自然」交互基础上，通过 Yuce Design 创造的产品界面应是高确定性、低合作熵的状态。
+界面是用户与系统交互的媒介，是手段而非目的。在追求「自然」交互基础上，通过 Sue Design 创造的产品界面应是高确定性、低合作熵的状态。
 
 - **设计者确定**：企业级产品都是分工合作的产物，参与者越多合作熵越高，这是一切设计工作低效、产品系统不易维护的来源。通过探索设计规律、模块化设计思路，来为设计者提供足够精简的设计规则、组件、模式等，赋能设计者、降低合作熵。
   - 保持克制： 能做，但想清楚了不做。设计者应当聚焦在最有价值产品功能打磨，并用尽可能少的设计元素将其表达。正如 Antoine de Saint-Exupéry 所说：完美不在于无以复加，而在于无可删减，万事莫不如此。
@@ -7250,9 +7249,9 @@ URL: https://www.ylib.design/guide/spec/overview-cn.md
 
 在企业级业务中使用设计模式，可以显着增加研发团队的确定性，节省不必要的设计，保持系统一致性，让设计师专注于创意最需要的地方。
 
-设计模式遵循 Yuce Design 设计价值观，并为企业产品中反复出现的设计问题提供通用解决方案。设计者可以直接使用设计模式来完成界面设计，也可以以设计模式为出发点，衍生出更加针对业务的解决方案，以满足个性化的设计需求。
+设计模式遵循 Sue Design 设计价值观，并为企业产品中反复出现的设计问题提供通用解决方案。设计者可以直接使用设计模式来完成界面设计，也可以以设计模式为出发点，衍生出更加针对业务的解决方案，以满足个性化的设计需求。
 
-同时，这是一份动态更新的设计文档，您的阅读和反馈是我们前进的动力，[GitHub 反馈地址](https://github.com/yuce-design/yuce-design/issues)。
+同时，这是一份动态更新的设计文档，您的阅读和反馈是我们前进的动力，[GitHub 反馈地址](https://github.com/sue-design/sue-design/issues)。
 
 ## 框架信息
 
@@ -7271,8 +7270,8 @@ URL: https://www.ylib.design/guide/spec/overview-cn.md
 
 我们与工程师合作，将设计模式转化为可重用的代码，最大限度地提高您的生产力和沟通效率。
 
-- [Yuce Design Pro](https://pro.ant.design/)：具有 20 多个模板和 10 多个业务组件的开箱即用解决方案。
-- [React 官方实现](/components/overview-cn)：Yuce Design 的 React UI 库拥有 60 多个基础组件。
+- [Sue Design Pro](https://pro.ant.design/)：具有 20 多个模板和 10 多个业务组件的开箱即用解决方案。
+- [React 官方实现](/components/overview-cn)：Sue Design 的 React UI 库拥有 60 多个基础组件。
 - [Axure 设计库](http://library.ant.design/)：代码中包含 Axure 资源包，使您的原型看起来像一个视觉草稿，包括模板、组件等。
 
 ---
@@ -7280,7 +7279,7 @@ Title: 设计模式 - 探索
 URL: https://www.ylib.design/guide/spec/research-overview-cn.md
 ---
 
-在探索频道中，将公开我们正在研究完善的设计模式和尚未定稿的内容，其中大部分内容可以使用现有的 antd 组件搭建。当然，也可能存在小部分新的组件还未被开发。开辟探索频道，初心是与用户一起完善 Yuce Design，如果你正在使用这些内容，你的反馈可以帮助我们更快优化和迭代，并推动组件尽快进入开发状态。
+在探索频道中，将公开我们正在研究完善的设计模式和尚未定稿的内容，其中大部分内容可以使用现有的 antd 组件搭建。当然，也可能存在小部分新的组件还未被开发。开辟探索频道，初心是与用户一起完善 Sue Design，如果你正在使用这些内容，你的反馈可以帮助我们更快优化和迭代，并推动组件尽快进入开发状态。
 
 [反馈地址](https://www.yuque.com/antdesign/topics) | [阿里内网反馈地址](https://yuque.antfin-inc.com/ui-assets/topics)
 
@@ -7551,14 +7550,14 @@ URL: https://www.ylib.design/guide/react/compatible-style-cn.md
 
 ## 默认样式兼容性说明
 
-Yuce Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
+Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
 | 特性 | antd 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- | --- | --- | --- | --- |
 | [:where 选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=5.0.0` | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS 逻辑属性](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=5.0.0` | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-如果你需要兼容旧版浏览器，请根据实际需求使用 `@yuce-design/cssinjs` 的 [StyleProvider](https://github.com/yuce-design/cssinjs#styleprovider) 降级处理。
+如果你需要兼容旧版浏览器，请根据实际需求使用 `@sue-design/cssinjs` 的 [StyleProvider](https://github.com/sue-design/cssinjs#styleprovider) 降级处理。
 
 ## `:where` 选择器
 
@@ -7568,10 +7567,10 @@ Yuce Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Yuce Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@yuce-design/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
+Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue-design/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 // `hashPriority` 默认为 `low`，配置为 `high` 后，
 // 会移除 `:where` 选择器封装
@@ -7614,10 +7613,10 @@ export default () => (
 - Chrome 最低支持版本：89
 - 默认启用：是
 
-为了统一 LTR 和 RTL 样式，Yuce Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@yuce-design/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
+为了统一 LTR 和 RTL 样式，Sue Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue-design/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
 
 ```tsx | pure
-import { legacyLogicalPropertiesTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { legacyLogicalPropertiesTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 // `transformers` 提供预处理功能将样式进行转换
 export default () => (
@@ -7648,7 +7647,7 @@ export default () => (
 部分样式依赖于浏览器前缀来实现兼容性。`autoPrefixer` 转换器可以自动为样式添加浏览器前缀，确保在不同浏览器中都能正常工作。
 
 ```tsx | pure
-import { autoPrefixTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { autoPrefixTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider transformers={[autoPrefixTransformer]}>
@@ -7677,10 +7676,10 @@ export default () => (
 - Chrome 最低支持版本：99
 - 默认启用：否
 
-Yuce Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，antd 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
+Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，antd 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx | pure
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
@@ -7727,7 +7726,7 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 在响应式网页开发中，需要一种方便且灵活的方式来实现页面的适配和响应式设计。`px2remTransformer` 转换器可以快速而准确地将样式表中的像素单位转换为相对于根元素（HTML 标签）的 rem 单位，实现页面的自适应和响应式布局。
 
 ```tsx | pure
-import { px2remTransformer, StyleProvider } from '@yuce-design/cssinjs';
+import { px2remTransformer, StyleProvider } from '@sue-design/cssinjs';
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -7770,14 +7769,14 @@ export default () => (
 | precision | 转换后的小数点位数 | `number` | 5 |
 | mediaQuery | 是否转换媒体查询中的 px | `boolean` | false |
 
-详细请参考: [px2rem.ts#Options](https://github.com/yuce-design/cssinjs/blob/master/src/transformers/px2rem.ts)
+详细请参考: [px2rem.ts#Options](https://github.com/sue-design/cssinjs/blob/master/src/transformers/px2rem.ts)
 
 ## Shadow DOM 场景
 
-在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@yuce-design/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
+在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@sue-design/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import { createRoot } from 'react-dom/client';
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' });
@@ -7801,7 +7800,7 @@ root.render(
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 
 export default () => (
   <StyleProvider layer>
@@ -7914,7 +7913,7 @@ Title: 进阶使用
 URL: https://www.ylib.design/guide/react/customize-theme-cn.md
 ---
 
-Yuce Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
+Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
 
 自从 5.0 版本以来，我们提供了一套全新的定制主题方案。不同于 4.x 版本的 less 和 CSS 变量，有了 CSS-in-JS 的加持后，动态主题的能力也得到了加强，包括但不限于：
 
@@ -7981,7 +7980,7 @@ antd 默认内置了一些组件交互动效让企业级页面更加富有细节
 
 ### 零运行时 zeroRuntime {#zero-runtime}
 
-自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Yuce Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
+自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 ```tsx
 import '@sue/design-web-react/dist/sue.css';
@@ -7993,11 +7992,11 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) 来生成静态样式。
+`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) 来生成静态样式。
 
 ```tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
 const cssText = extractStyle({
   includes: ['Button'], // 只包含 Button 组件的样式
@@ -8306,37 +8305,37 @@ return (
 
 ## 增加语言包
 
-如果你找不到你需要的语言包，欢迎你在 [英文语言包](https://github.com/yuce-design/yuce-design/blob/master/components/locale/en_US.ts) 的基础上创建一个新的语言包，并给我们发一个 Pull Request，可以参考 [阿塞拜疆语的 PR](https://github.com/yuce-design/yuce-design/pull/21387)。
+如果你找不到你需要的语言包，欢迎你在 [英文语言包](https://github.com/sue-design/sue-design/blob/master/components/locale/en_US.ts) 的基础上创建一个新的语言包，并给我们发一个 Pull Request，可以参考 [阿塞拜疆语的 PR](https://github.com/sue-design/sue-design/pull/21387)。
 
 基本步骤如下：
 
 1. Fork `antd` 并 git clone 到本地，切换到 `feature` 分支，执行一次拉取确保最新，基于 `feature` 分支切换一个新分支，以下工作将在新分支完成。
 
    ```bash
-   git clone git@github.com:<your organization>/yuce-design.git
-   cd yuce-design/
-   git remote add upstream git@github.com:yuce-design/yuce-design.git
+   git clone git@github.com:<your organization>/sue-design.git
+   cd sue-design/
+   git remote add upstream git@github.com:sue-design/sue-design.git
    git checkout -b <your new branch name> upstream/feature
    ```
 
 2. 为 [@rc-component/picker](https://github.com/react-component/picker) 添加对应语言，参考 [这个](https://github.com/react-component/picker/blob/master/src/locale/en_US.ts)。
 3. 为 [@rc-component/pagination](https://github.com/react-component/pagination) 添加对应语言，参考 [这个](https://github.com/react-component/pagination/blob/master/src/locale/en_US.ts)。
 4. 等待 `@rc-component/picker` 和 `@rc-component/pagination` 发布含上述内容的最低版本。
-5. 参考 [阿塞拜疆语的 PR](https://github.com/yuce-design/yuce-design/pull/21387) 向 `antd` 发起 PR，完善对应语言的其他内容和更新 `@rc-component/picker` 和 `@rc-component/pagination` 版本。
-6. 在 [index.test.tsx](https://github.com/yuce-design/yuce-design/blob/master/components/locale/__tests__/index.test.tsx) 添加该语言的测试用例。
+5. 参考 [阿塞拜疆语的 PR](https://github.com/sue-design/sue-design/pull/21387) 向 `antd` 发起 PR，完善对应语言的其他内容和更新 `@rc-component/picker` 和 `@rc-component/pagination` 版本。
+6. 在 [index.test.tsx](https://github.com/sue-design/sue-design/blob/master/components/locale/__tests__/index.test.tsx) 添加该语言的测试用例。
 7. 更新 snapshot，在这之前或许你还需要先删除 `node_modules` 和 lock 文件 （`yarn.lock` or `package-lock.json`） 并全新安装。
 
    ```bash
    npm run test -- components/locale -u
    ```
 
-8. 更新 [docs/react/i18n.zh-CN.md](https://github.com/yuce-design/yuce-design/blob/master/docs/react/i18n.zh-CN.md) 和 [docs/react/i18n.zh-CN.md](https://github.com/yuce-design/yuce-design/blob/master/docs/react/i18n.zh-CN.md)，将对应语言添加到文档列表。
+8. 更新 [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md) 和 [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md)，将对应语言添加到文档列表。
 9. 观察 CI 是否通过，若未通过，根据日志进行修改直至通过。
 10. 万事俱备等待 review 。
 
 ## i18n 项目示例
 
-你可以参考 [Yuce Design Pro 国际化文档](https://pro.ant.design/zh-CN/docs/i18n) 查看完整的国际化项目示例。
+你可以参考 [Sue Design Pro 国际化文档](https://pro.ant.design/zh-CN/docs/i18n) 查看完整的国际化项目示例。
 
 ---
 Title: 进阶使用
@@ -8345,17 +8344,17 @@ URL: https://www.ylib.design/guide/react/server-side-rendering-cn.md
 
 服务端渲染样式有两种方案，它们各有优缺点：
 
-- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：[#39891](https://github.com/yuce-design/yuce-design/issues/39891)
+- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：[#39891](https://github.com/sue-design/sue-design/issues/39891)
 - **整体导出**：提前烘焙 antd 组件样式为 css 文件，在页面中时引入。好处是打开任意页面时如传统 css 方案一样都会复用同一套 css 文件以命中缓存，缺点是如果页面中存在多主题，则需要额外进行烘焙
 
 ## 内联样式
 
-使用 `@yuce-design/cssinjs@2.x` 将所需样式抽离：
+使用 `@sue-design/cssinjs@2.x` 将所需样式抽离：
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/es/Cache';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/es/Cache';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -8416,9 +8415,9 @@ npm install ts-node tslib cross-env --save-dev
 ```tsx
 // scripts/genAntdCss.tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const css = extractStyle();
 
@@ -8430,10 +8429,10 @@ fs.writeFileSync(outputPath, css);
 ```tsx
 import fs from 'fs';
 import React from 'react';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const testGreenColor = '#008000';
 const testRedColor = '#ff0000';
@@ -8472,9 +8471,9 @@ const css = extractStyle((node) => (
 fs.writeFileSync(outputPath, css);
 ```
 
-你可以选择在启动开发命令或编译前执行这个脚本，运行上述脚本将会在当前项目的指定（如： public 目录）目录下直接生成一个全量的 antd.min.css 文件。
+你可以选择在启动开发命令或编译前执行这个脚本，运行上述脚本将会在当前项目的指定（如： public 目录）目录下直接生成一个全量的 sue.css 文件。
 
-以 Next.js 为例（[参考示例](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+以 Next.js 为例（[参考示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
 
 ```json
 // package.json
@@ -8493,10 +8492,10 @@ fs.writeFileSync(outputPath, css);
 然后，你只需要在`pages/_app.tsx`文件中引入这个文件即可：
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import type { AppProps } from 'next/app';
 
-import '../public/antd.min.css'; // 添加这行
+import '../public/sue.css'; // 添加这行
 import '../styles/globals.css';
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -8513,7 +8512,7 @@ export default function App({ Component, pageProps }: AppProps) {
 如果你的项目中使用了自定义主题，可以尝试通过以下方式进行烘焙：
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -8534,7 +8533,7 @@ const cssText = extractStyle((node) => (
 如果你的项目中使用了混合主题，可以尝试通过以下方式进行烘焙：
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -8569,7 +8568,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-更多`static-style-extract`的实现细节请看：[static-style-extract](https://github.com/yuce-design/static-style-extract)。
+更多`static-style-extract`的实现细节请看：[static-style-extract](https://github.com/sue-design/static-style-extract)。
 
 ## 按需抽取
 
@@ -8578,8 +8577,8 @@ const cssText = extractStyle((node) => (
 import { createHash } from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { extractStyle } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/lib/Cache';
+import { extractStyle } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/lib/Cache';
 
 export interface DoExtraStyleOptions {
   cache: Entity;
@@ -8588,7 +8587,7 @@ export interface DoExtraStyleOptions {
 }
 
 export const doExtraStyle = (opts: DoExtraStyleOptions) => {
-  const { cache, dir = 'antd-output', baseFileName = 'antd.min' } = opts;
+  const { cache, dir = 'sue-output', baseFileName = 'sue' } = opts;
 
   const baseDir = path.resolve(__dirname, '../../static/css');
 
@@ -8625,7 +8624,7 @@ export const doExtraStyle = (opts: DoExtraStyleOptions) => {
 
 ```tsx
 // _document.tsx
-import { createCache, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, StyleProvider } from '@sue-design/cssinjs';
 import type { DocumentContext } from 'next/document';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 
@@ -8676,14 +8675,14 @@ export default class MyDocument extends Document {
 }
 ```
 
-演示示例请看：[按需抽取样式示例](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+演示示例请看：[按需抽取样式示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
 
 ---
 Title: 进阶使用
 URL: https://www.ylib.design/guide/react/use-custom-date-library-cn.md
 ---
 
-Yuce Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题。Day.js 相比于 moment 使用了不可变数据结构，性能更快，体积仅 2KB，API 设计完全一致。你可以很方便的改用其他自定义日期库如（[moment](http://momentjs.com/)、[date-fns](https://date-fns.org)、[luxon](https://moment.github.io/luxon/)）。在这里我们提供了两种方式来实现替换:
+Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题。Day.js 相比于 moment 使用了不可变数据结构，性能更快，体积仅 2KB，API 设计完全一致。你可以很方便的改用其他自定义日期库如（[moment](http://momentjs.com/)、[date-fns](https://date-fns.org)、[luxon](https://moment.github.io/luxon/)）。在这里我们提供了两种方式来实现替换:
 
 ## 自定义组件
 
@@ -8773,11 +8772,11 @@ export { default as TimePicker } from './TimePicker';
 
 ## antd-moment-webpack-plugin
 
-我们还提供另一种实现方式。使用 `@yuce-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@yuce-design/moment-webpack-plugin](https://github.com/yuce-design/antd-moment-webpack-plugin)。
+我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin)。
 
 ```js
 // webpack-config.js
-const AntdMomentWebpackPlugin = require('@yuce-design/moment-webpack-plugin');
+const AntdMomentWebpackPlugin = require('@sue-design/moment-webpack-plugin');
 
 module.exports = {
   // ...
@@ -8936,14 +8935,14 @@ URL: https://www.ylib.design/guide/spec/shadow-cn.md
 
 2. 而投影的方向主要由光源与物体的相对位置决定。
 
-在 Yuce Design 中不同的阴影方向使用在不同的地方：
+在 Sue Design 中不同的阴影方向使用在不同的地方：
 
 - 阴影向下：主要应用于组件内部或组件本身，是比较常规场景的用法
 - 阴影向上：主要应用于底部导航或工具栏等
 - 阴影向左：主要应用于右边导航栏、抽屉组件或固定表格栏
 - 阴影向右：主要应用于左边导航栏、抽屉组件或固定表格栏
 
-阴影是模拟的真实世界的反馈，Yuce Design 为了更符合真实阴影，在 4.0 中采用了三层阴影的表达方式，让阴影更柔和，更符合真实状态。
+阴影是模拟的真实世界的反馈，Sue Design 为了更符合真实阴影，在 4.0 中采用了三层阴影的表达方式，让阴影更柔和，更符合真实状态。
 
 <div>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1oijTJh2HEIAAAAAAAAAAABkARQnAQ" alt="阴影值">
@@ -9271,13 +9270,13 @@ URL: https://www.ylib.design/components/affix-cn.md
 
 从性能角度考虑，我们只监听容器滚动事件。如果希望任意滚动，你可以在窗体添加滚动监听：<https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-相关 issue：[#3938](https://github.com/yuce-design/yuce-design/issues/3938) [#5642](https://github.com/yuce-design/yuce-design/issues/5642) [#16120](https://github.com/yuce-design/yuce-design/issues/16120)
+相关 issue：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
 
 ### Affix 在水平滚动容器中使用时， 元素 `left` 位置不正确。 {#faq-horizontal-scroll}
 
 Affix 一般只适用于单向滚动的区域，只支持在垂直滚动容器中使用。如果希望在水平容器中使用，你可以考虑使用 原生 `position: sticky` 实现。
 
-相关 issue: [#29108](https://github.com/yuce-design/yuce-design/issues/29108)
+相关 issue: [#29108](https://github.com/sue-design/sue-design/issues/29108)
 
 ---
 Title: Alert
@@ -9435,7 +9434,7 @@ URL: https://www.ylib.design/components/anchor-cn.md
 
 出于页面性能优化考虑，锚点跳转的实现方式从 `window.location.href` 调整为 `window.history.pushState/replaceState`。由于 `pushState/replaceState` 不会触发页面重载，因此浏览器不会自动更新 `:target` 伪类的匹配状态。可以手动构造完整URL：`href = window.location.origin + window.location.pathname + '#xxx'` 来解决这问题。
 
-相关issues：[#53143](https://github.com/yuce-design/yuce-design/issues/53143) [#54255](https://github.com/yuce-design/yuce-design/issues/54255)
+相关issues：[#53143](https://github.com/sue-design/sue-design/issues/53143) [#54255](https://github.com/sue-design/sue-design/issues/54255)
 
 ---
 Title: App
@@ -9672,7 +9671,7 @@ URL: https://www.ylib.design/components/auto-complete-cn.md
 
 请使用 `onChange` 进行受控管理。`onSearch` 触发于搜索输入，与 `onChange` 时机不同。此外，点击选项时也不会触发 `onSearch` 事件。
 
-相关 issue：[#18230](https://github.com/yuce-design/yuce-design/issues/18230) [#17916](https://github.com/yuce-design/yuce-design/issues/17916)
+相关 issue：[#18230](https://github.com/sue-design/sue-design/issues/18230) [#17916](https://github.com/sue-design/sue-design/issues/17916)
 
 ### 为何 options 为空时，受控 open 展开不会显示下拉菜单？ {#faq-empty-options-controlled-open}
 
@@ -10005,7 +10004,7 @@ URL: https://www.ylib.design/components/button-cn.md
 
 标记了一个（或封装一组）操作命令，响应用户点击行为，触发相应的业务逻辑。
 
-在 Yuce Design 中我们提供了五种按钮。
+在 Sue Design 中我们提供了五种按钮。
 
 - 🔵 主按钮：用于主行动点，一个操作区域只能有一个主按钮。
 - ⚪️ 默认按钮：用于没有主次之分的一组行动点。
@@ -10121,7 +10120,7 @@ URL: https://www.ylib.design/components/button-cn.md
 
 ## 设计指引 {#design-guide}
 
-- [我的按钮究竟该放哪儿！？| Yuce Design 4.0 系列分享](https://zhuanlan.zhihu.com/p/109644406)
+- [我的按钮究竟该放哪儿！？| Sue Design 4.0 系列分享](https://zhuanlan.zhihu.com/p/109644406)
 
 ---
 Title: Calendar
@@ -10164,12 +10163,12 @@ URL: https://www.ylib.design/components/calendar-cn.md
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | fullCellRender | 自定义单元格的内容 | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | 默认展示的日期 | [dayjs](https://day.js.org/) | - |  | × |
-| disabledDate | 不可选择的日期，参数为当前 `value`，注意使用时[不要直接修改](https://github.com/yuce-design/yuce-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
+| disabledDate | 不可选择的日期，参数为当前 `value`，注意使用时[不要直接修改](https://github.com/sue-design/sue-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
 | fullscreen | 是否全屏显示 | boolean | true |  | × |
 | showWeek | 是否显示周数列 | boolean | false | 5.23.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | headerRender | 自定义头部内容 | function(object:{value: Dayjs, type: 'year' \| 'month', onChange: f(), onTypeChange: f()}) | - |  | × |
-| locale | 国际化配置 | object | [(默认配置)](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | 国际化配置 | object | [(默认配置)](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | mode | 初始模式 | `month` \| `year` | `month` |  | × |
 | validRange | 设置可以显示的日期 | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | value | 展示日期 | [dayjs](https://day.js.org/) | - |  | × |
@@ -10362,7 +10361,7 @@ URL: https://www.ylib.design/components/carousel-cn.md
 
 ### 如何自定义箭头？ {#faq-add-custom-arrows}
 
-可参考 [#12479](https://github.com/yuce-design/yuce-design/issues/12479)。
+可参考 [#12479](https://github.com/sue-design/sue-design/issues/12479)。
 
 ---
 Title: Cascader
@@ -10458,7 +10457,7 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | autoClearSearchValue | 是否在选中项后清空搜索框，只在 `multiple` 为 `true` 时有效 | boolean | true | 5.9.0 |
 | filter | 接收 `inputValue` `path` 两个参数，当 `path` 符合筛选条件时，应返回 true，反之则返回 false | function(inputValue, path): boolean | - |  |
 | limit | 搜索结果展示数量 | number \| false | 50 |  |
-| matchInputWidth | 搜索结果列表是否与输入框同宽（[效果](https://github.com/yuce-design/yuce-design/issues/25779)） | boolean | true |  |
+| matchInputWidth | 搜索结果列表是否与输入框同宽（[效果](https://github.com/sue-design/sue-design/issues/25779)） | boolean | true |  |
 | render | 用于渲染 filter 后的选项 | function(inputValue, path): ReactNode | - |  |
 | sort | 用于排序 filter 后的选项 | function(a, b, inputValue) | - |  |
 | searchValue | 设置搜索的值，需要与 `showSearch` 配合使用 | string | - | 4.17.0 |
@@ -10915,7 +10914,6 @@ const {
 - `inputSearch`：[Input.Search](/components/input-cn#inputsearch)（自 6.4.0 起支持）
 - `textArea`：[Input.TextArea](/components/input-cn#inputtextarea)（自 5.15.0 起支持）
 - `layout`：[Layout](/components/layout-cn#api)（自 5.7.0 起支持）
-- `list`：[List](/components/list-cn#api)（自 5.7.0 起支持）
 - `masonry`：[Masonry](/components/masonry-cn#api)（自 6.0.0 起支持）
 - `menu`：[Menu](/components/menu-cn#api)（自 5.15.0 起支持）
 - `mentions`：[Mentions](/components/mentions-cn#api)（自 5.13.0 起支持）
@@ -10926,7 +10924,6 @@ const {
 - `progress`：[Progress](/components/progress-cn#api)（自 5.7.0 起支持）
 - `radio`：[Radio](/components/radio-cn#api)（自 6.0.0 起支持）
 - `rate`：[Rate](/components/rate-cn#api)（自 5.7.0 起支持）
-- `result`：[Result](/components/result-cn#api)（自 6.0.0 起支持）
 - `ribbon`：[Badge.Ribbon](/components/badge-cn#badgeribbon)（自 6.0.0 起支持）
 - `skeleton`：[Skeleton](/components/skeleton-cn#api)（自 6.0.0 起支持）
 - `segmented`：[Segmented](/components/segmented-cn#api)（自 6.0.0 起支持）
@@ -10937,7 +10934,6 @@ const {
 - `splitter`：[Splitter](/components/splitter-cn#api)（自 5.21.0 起支持）
 - `spin`：[Spin](/components/spin-cn#api)（自 5.20.0 起支持）
 - `statistic`：[Statistic](/components/statistic-cn#api)（自 6.0.0 起支持）
-- `steps`：[Steps](/components/steps-cn#api)（自 5.10.0 起支持）
 - `table`：[Table](/components/table-cn#api)（自 6.2.0 起支持）
 - `tabs`：[Tabs](/components/tabs-cn#api)（自 5.14.0 起支持）
 - `tag`：[Tag](/components/tag-cn#api)（自 5.14.0 起支持）
@@ -10951,7 +10947,6 @@ const {
 - `transfer`：[Transfer](/components/transfer-cn#api)（自 5.7.0 起支持）
 - `tree`：[Tree](/components/tree-cn#api)（自 6.0.0 起支持）
 - `treeSelect`：[TreeSelect](/components/tree-select-cn#api)（自 5.19.0 起支持）
-- `typography`：[Typography](/components/typography-cn#api)（自 6.4.0 起支持）
 - `upload`：[Upload](/components/upload-cn#api)（自 5.27.0 起支持）
 - `watermark`：[Watermark](/components/watermark-cn#api)（自 6.0.0 起支持）
 - `wave`：[WaveConfig](#waveconfig)（自 5.8.0 起支持）
@@ -10976,7 +10971,7 @@ const {
 
 ### 配置 `getPopupContainer` 导致 Modal 报错？ {#faq-get-popup-container}
 
-相关 issue：<https://github.com/yuce-design/yuce-design/issues/19974>
+相关 issue：<https://github.com/sue-design/sue-design/issues/19974>
 
 当如下全局设置 `getPopupContainer` 为触发节点的 parentNode 时，由于 Modal 的用法不存在 `triggerNode`，这样会导致 `triggerNode is undefined` 的报错，需要增加一个[判断条件](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a)。
 
@@ -11000,7 +10995,7 @@ const {
 
 ### Vite 生产模式打包后国际化 locale 设置不生效？ {#faq-vite-locale-not-work}
 
-相关 issue：[#39045](https://github.com/yuce-design/yuce-design/issues/39045)
+相关 issue：[#39045](https://github.com/sue-design/sue-design/issues/39045)
 
 由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `antd/es/locale` 目录下引入 esm 格式的 locale 文件。
 
@@ -11125,7 +11120,7 @@ URL: https://www.ylib.design/components/date-picker-cn.md
 
 默认配置为 en-US，如果你需要设置其他语言，推荐在入口处使用我们提供的国际化组件，详见：[ConfigProvider 国际化](https://ant.design/components/config-provider-cn/)。
 
-如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：[默认配置](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json)。
+如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：[默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json)。
 
 ```jsx
 // 默认语言为 en-US，如果你需要设置其他语言，推荐在入口文件全局设置 locale
@@ -11143,7 +11138,7 @@ dayjs.locale('zh-cn');
 ```
 
 :::warning
-在搭配 Next.js 的 App Router 使用时，注意在引入 dayjs 的 locale 文件时加上 `'use client'`。这是由于 Yuce Design 的组件都是客户端组件，在 RSC 中引入 dayjs 的 locale 文件将不会在客户端生效。
+在搭配 Next.js 的 App Router 使用时，注意在引入 dayjs 的 locale 文件时加上 `'use client'`。这是由于 Sue Design 的组件都是客户端组件，在 RSC 中引入 dayjs 的 locale 文件将不会在客户端生效。
 :::
 
 ### 共同的 API
@@ -11166,7 +11161,7 @@ dayjs.locale('zh-cn');
 | preserveInvalidOnBlur | 失去焦点是否要清空输入框内无效内容 | boolean | false | 5.14.0 | × |
 | getPopupContainer | 定义浮层的容器，默认为 body 上新建 div | function(trigger) | - |  | × |
 | inputReadOnly | 设置输入框为只读（避免在移动设备上打开虚拟键盘） | boolean | false |  | × |
-| locale | 国际化配置 | object | [默认配置](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | 国际化配置 | object | [默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | minDate | 最小日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | maxDate | 最大日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | mode | 日期面板的状态（[设置后无法选择年份/月份？](/docs/react/faq#当我指定了-datepickerrangepicker-的-mode-属性后点击后无法选择年份月份)） | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -11345,7 +11340,7 @@ export type FormatType =
 
 ### 如何修改周的起始日？ {#faq-week-start-day}
 
-请使用正确的[语言包](/docs/react/i18n-cn)（[#5605](https://github.com/yuce-design/yuce-design/issues/5605)），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
+请使用正确的[语言包](/docs/react/i18n-cn)（[#5605](https://github.com/sue-design/sue-design/issues/5605)），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
 ```js
 import dayjs from 'dayjs';
@@ -11362,7 +11357,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### 为何使用 `panelRender` 时，原来面板无法切换？ {#faq-panel-render-switch}
 
-当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 [#27263](https://github.com/yuce-design/yuce-design/issues/27263)。
+当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 [#27263](https://github.com/sue-design/sue-design/issues/27263)。
 
 ### 如何理解禁用时间日期？ {#faq-disabled-date-time}
 
@@ -11445,7 +11440,7 @@ const items: DescriptionsProps['items'] = [
 | bordered | 是否展示边框 | boolean | false |  | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | 配置 `Descriptions.Item` 的 `colon` 的默认值。表示是否显示 label 后面的冒号 | boolean | true |  | × |
-| column | 一行的 `DescriptionItems` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | number \| [Record<Breakpoint, number>](https://github.com/yuce-design/yuce-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
+| column | 一行的 `DescriptionItems` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | number \| [Record<Breakpoint, number>](https://github.com/sue-design/sue-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
 | extra | 描述列表的操作区域，显示在右上方 | ReactNode | - | 4.5.0 | × |
 | items | 描述列表项内容 | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
 | layout | 描述布局 | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -11670,7 +11665,7 @@ URL: https://www.ylib.design/components/dropdown-cn.md
 
 ### Dropdown 在水平方向超出屏幕时会被挤压该怎么办？ {#faq-dropdown-squeezed}
 
-你可以通过 `width: max-content` 来解决这个问题，参考 [#43025](https://github.com/yuce-design/yuce-design/issues/43025#issuecomment-1594394135)。
+你可以通过 `width: max-content` 来解决这个问题，参考 [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135)。
 
 ---
 Title: EditableText
@@ -12086,7 +12081,7 @@ URL: https://www.ylib.design/components/form-cn.md
 | size | 设置字段组件的尺寸（仅限 antd 组件） | `small` \| `medium` \| `large` | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | 配置提示属性 | [TooltipProps](/components/tooltip-cn#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | 验证提示模板，说明[见下](#validatemessages) | [ValidateMessages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | 验证提示模板，说明[见下](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
 | validateTrigger | 统一设置字段触发验证的时机 | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | 表单内控件变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | 需要为输入控件设置布局样式时，使用该属性，用法同 labelCol | [object](/components/grid-cn#col) | - |  | × |
@@ -12100,7 +12095,7 @@ URL: https://www.ylib.design/components/form-cn.md
 
 ### validateMessages
 
-Form 为验证提供了[默认的错误提示信息](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134)，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
+Form 为验证提供了[默认的错误提示信息](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134)，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
 
 ```jsx
 const validateMessages = {
@@ -12183,7 +12178,7 @@ Form 通过增量更新方式，只更新被修改的字段相关组件以达到
 
 当 `shouldUpdate` 为 `true` 时，Form 的任意变化都会使该 Form.Item 重新渲染。这对于自定义渲染一些区域十分有帮助，要注意 Form.Item 里包裹的子组件必须由函数返回，否则 `shouldUpdate` 不会起作用：
 
-相关issue：[#34500](https://github.com/yuce-design/yuce-design/issues/34500)
+相关issue：[#34500](https://github.com/sue-design/sue-design/issues/34500)
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -12579,7 +12574,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Segmented 为什么不能被 Form `disabled` 禁用? {#faq-segmented-cannot-disabled}
 
-Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 [#54749](https://github.com/yuce-design/yuce-design/pull/54749#issuecomment-3797737096)。
+Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096)。
 
 ### Switch、Checkbox 为什么不能绑定数据？ {#faq-switch-checkbox-binding}
 
@@ -12681,7 +12676,7 @@ React 中异步更新会导致受控组件交互行为异常。当用户交互�
 
 1. 使用了自定义表单控件
 
-类似问题：[#28370](https://github.com/yuce-design/yuce-design/issues/28370) [#27994](https://github.com/yuce-design/yuce-design/issues/27994)
+类似问题：[#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
 
 从 `5.17.0` 版本开始，滑动操作将优先使用表单控件元素所转发的 ref 元素。因此，在考虑自定义组件支持校验滚动时，请优先考虑将其转发给表单控件元素。
 
@@ -12733,7 +12728,7 @@ const MyInput = (props) => (
 
 ### 为什么表单点击 label 会更改组件状态？ {#faq-label-click-change}
 
-> 相关 issue：[#47031](https://github.com/yuce-design/yuce-design/issues/47031),[#43175](https://github.com/yuce-design/yuce-design/issues/43175), [#52152](https://github.com/yuce-design/yuce-design/issues/52152)
+> 相关 issue：[#47031](https://github.com/sue-design/sue-design/issues/47031),[#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
 
 表单 label 使用 [HTML label](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/label) 元素来包裹表单控件，从而实现点击 label 时聚焦到对应控件。这是 label 元素的原生行为，用于提升可访问性和用户体验，这种标准交互模式能让用户更容易操作表单控件。如果你不希望这种行为，可通过 `htmlFor={null}` 属性解除关联，通常不建议这样做。
 
@@ -12761,7 +12756,7 @@ URL: https://www.ylib.design/components/grid-cn.md
   <img draggable="false" src="https://gw.alipayobjects.com/zos/bmw-prod/9189c9ef-c601-40dc-9960-c11dbb681888.svg" alt="grid design" />
 </div>
 
-在多数业务情况下，Yuce Design 需要在设计区域内解决大量信息收纳的问题，因此在 12 栅格系统的基础上，我们将整个设计建议区域按照 24 等分的原则进行划分。
+在多数业务情况下，Sue Design 需要在设计区域内解决大量信息收纳的问题，因此在 12 栅格系统的基础上，我们将整个设计建议区域按照 24 等分的原则进行划分。
 
 划分之后的信息区块我们称之为『盒子』。建议横向排列的盒子数量最多四个，最少一个。『盒子』在整个屏幕上占比见上图。设计部分基于盒子的单位定制盒子内部的排版规则，以保证视觉层面的舒适感。
 
@@ -12799,7 +12794,7 @@ URL: https://www.ylib.design/components/grid-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-Yuce Design 的布局组件若不能满足你的需求，你也可以直接使用社区的优秀布局组件：
+Sue Design 的布局组件若不能满足你的需求，你也可以直接使用社区的优秀布局组件：
 
 - [react-flexbox-grid](https://roylee0704.github.io/react-flexbox-grid/)
 - [react-blocks](https://github.com/whoisandy/react-blocks/)
@@ -13310,7 +13305,7 @@ URL: https://www.ylib.design/components/input-number-cn.md
 
 ## 注意事项 {#notes}
 
-根据相关问题 [#21158](https://github.com/yuce-design/yuce-design/issues/21158)、[#17344](https://github.com/yuce-design/yuce-design/issues/17344)、[#9421](https://github.com/yuce-design/yuce-design/issues/9421) 以及 [关于 number 输入框的文档](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/input/number)，社区似乎不支持在 `<Input />` 属性中原生包含 `type="number"`，因此请根据需要自行添加，并注意强烈建议使用服务端验证，因为客户端验证可能被高级用户修改。
+根据相关问题 [#21158](https://github.com/sue-design/sue-design/issues/21158)、[#17344](https://github.com/sue-design/sue-design/issues/17344)、[#9421](https://github.com/sue-design/sue-design/issues/9421) 以及 [关于 number 输入框的文档](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/input/number)，社区似乎不支持在 `<Input />` 属性中原生包含 `type="number"`，因此请根据需要自行添加，并注意强烈建议使用服务端验证，因为客户端验证可能被高级用户修改。
 
 ## FAQ
 
@@ -15712,7 +15707,7 @@ const columns = [
 
 ## 相关推荐 {#promotion}
 
-- [Kitchen Sketch 插件 💎](https://kitchen.alipay.com/)：设计师神器，两步自动生成 Yuce Design 表格组件。
+- [Kitchen Sketch 插件 💎](https://kitchen.alipay.com/)：设计师神器，两步自动生成 Sue Design 表格组件。
 - [ProTable](https://procomponents.ant.design/components/table) 高级表格：在 `antd` Table 之上扩展了更多便捷易用的功能，内置搜索、筛选、刷新等常用表格行为，并为多种类型数据展示提供了内置格式化。
 - [S2](https://s2.antv.vision/zh) 多维交叉分析表格：[AntV S2 和 Antd Table 有什么区别？](https://zhuanlan.zhihu.com/p/494995642)
 
@@ -15780,7 +15775,7 @@ const columns = [
 | footer | 表格尾部 | function(currentPageData) | - |  | × |
 | getPopupContainer | 设置表格内各类浮层的渲染节点，如筛选菜单 | (triggerNode) => HTMLElement | () => TableHtmlElement |  | × |
 | loading | 页面是否加载中 | boolean \| [Spin Props](/components/spin-cn#api) | false |  | × |
-| locale | 默认文案设置，目前包括排序、过滤、空数据文案 | object | [默认值](https://github.com/yuce-design/yuce-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/zh_CN.tsx#L20-L37) |  | × |
+| locale | 默认文案设置，目前包括排序、过滤、空数据文案 | object | [默认值](https://github.com/sue-design/sue-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/zh_CN.tsx#L20-L37) |  | × |
 | pagination | 分页器，参考[配置项](#pagination)或 [pagination](/components/pagination-cn) 文档，设为 false 时不展示和进行分页 | object \| `false` | - |  | × |
 | rowClassName | 表格行的类名 | function(record, index): string | - |  | × |
 | rowKey | 表格行 key 的取值，可以是字符串或一个函数 | string \| function(record): string | `key` |  | `string`: 6.0.0，`function`: 6.1.0 |
@@ -15846,7 +15841,7 @@ const columns = [
 | filterResetToDefaultFilteredValue | 点击重置按钮的时候，是否恢复默认筛选值 | boolean | false |  |
 | defaultSortOrder | 默认排序顺序 | `ascend` \| `descend` | - |  |
 | ellipsis | 超过宽度将自动省略，暂不支持和排序筛选一起使用。<br />设置为 `true` 或 `{ showTitle?: boolean }` 时，表格布局将变成 `tableLayout="fixed"`。 | boolean \| { showTitle?: boolean } | false | showTitle: 4.3.0 |
-| filterDropdown | 可以自定义筛选菜单，此函数只负责渲染图层，需要自行编写各种交互 | ReactNode \| (props: [FilterDropdownProps](https://github.com/yuce-design/yuce-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
+| filterDropdown | 可以自定义筛选菜单，此函数只负责渲染图层，需要自行编写各种交互 | ReactNode \| (props: [FilterDropdownProps](https://github.com/sue-design/sue-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
 | filtered | 标识数据是否经过过滤，筛选图标会高亮 | boolean | false |  |
 | filteredValue | 筛选的受控属性，外界可用此控制列的筛选状态，值为已筛选的 value 数组 | string\[] | - |  |
 | filterIcon | 自定义 filter 图标。 | ReactNode \| (filtered: boolean) => ReactNode | false |  |
@@ -15859,7 +15854,7 @@ const columns = [
 | fixed | （IE 下无效）列是否固定，可选 `true` (等效于 `'start'`) `'start'` `'end'` | boolean \| string | false |  |
 | key | React 需要的 key，如果已经设置了唯一的 `dataIndex`，可以忽略这个属性 | string | - |  |
 | render | 生成复杂数据的渲染函数，参数分别为当前单元格的值，当前行数据，行索引 | (value: V, record: T, index: number): ReactNode | - |  |
-| responsive | 响应式 breakpoint 配置列表。未设置则始终可见。 | [Breakpoint](https://github.com/yuce-design/yuce-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
+| responsive | 响应式 breakpoint 配置列表。未设置则始终可见。 | [Breakpoint](https://github.com/sue-design/sue-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
 | rowScope | 设置列范围 | `row` \| `rowgroup` | - | 5.1.0 |
 | shouldCellUpdate | 自定义单元格渲染时机 | (record, prevRecord) => boolean | - | 4.3.0 |
 | showSorterTooltip | 表头显示下一次排序的 tooltip 提示, 覆盖 table 中 `showSorterTooltip` | boolean \| [Tooltip props](/components/tooltip-cn/#api) & `{target?: 'full-header' \| 'sorter-icon' }` | { target: 'full-header' } | 5.16.0 |
@@ -15868,7 +15863,7 @@ const columns = [
 | sortOrder | 排序的受控属性，外界可用此控制列的排序，可设置为 `ascend` `descend` `null` | `ascend` \| `descend` \| null | - |  |
 | sortIcon | 自定义 sort 图标 | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | 列头显示文字（函数用法 `3.10.0` 后支持） | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
-| width | 列宽度（[指定了也不生效？](https://github.com/yuce-design/yuce-design/issues/13825#issuecomment-449889241)） | string \| number | - |  |
+| width | 列宽度（[指定了也不生效？](https://github.com/sue-design/sue-design/issues/13825#issuecomment-449889241)） | string \| number | - |  |
 | minWidth | 最小列宽度，只在 `tableLayout="auto"` 时有效 | number | - | 5.21.0 |
 | hidden | 隐藏列 | boolean | false | 5.13.0 |
 | onCell | 设置单元格属性 | function(record, rowIndex) | - |  |
@@ -16029,7 +16024,7 @@ return <Table rowKey={(record) => record.uid} />;
 
 前端过滤时通常条目总数会减少，从而导致总页数小于筛选前的当前页数，为了防止当前页面没有数据，我们默认会返回第一页。
 
-如果你在使用远程分页，很可能需要保持当前页面，你可以参照这个 [受控例子](https://codesandbox.io/s/yuanchengjiazaishuju-yuce-design-demo-7y2uf) 控制当前页面不变。
+如果你在使用远程分页，很可能需要保持当前页面，你可以参照这个 [受控例子](https://codesandbox.io/s/yuanchengjiazaishuju-sue-design-demo-7y2uf) 控制当前页面不变。
 
 ### 表格分页为何会出现 size 切换器？ {#faq-size-changer}
 
@@ -16088,7 +16083,7 @@ URL: https://www.ylib.design/components/tabs-cn.md
 
 提供平级的区域将大块内容进行收纳和展现，保持界面整洁。
 
-Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
+Sue Design 依次提供了三级选项卡，分别用于不同的场景。
 
 - 卡片式的页签，提供可关闭的样式，常用于容器顶部。
 - 既可用于容器顶部，也可用于容器内部，是最通用的 Tabs。
@@ -16542,7 +16537,7 @@ export default () => (
 
 请确保 `Tooltip` 的子元素能接受 `onMouseEnter`、`onMouseLeave`、`onPointerEnter`、`onPointerLeave`、`onFocus`、`onClick` 事件。
 
-请查看 https://github.com/yuce-design/yuce-design/issues/15909
+请查看 https://github.com/sue-design/sue-design/issues/15909
 
 ### 为何 Tooltip 的内容在关闭时不会更新？ {#faq-content-not-update}
 
@@ -16557,7 +16552,7 @@ Tooltip 默认在关闭时会缓存内容，以防止内容更新时出现闪烁
 <img alt="no blink" height="50" src="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*KVx7QLOYwVsAAAAAAAAAAAAADrJ8AQ/original" />
 </div>
 
-如果需要在关闭时也更新内容，可以设置 `fresh` 属性（例如 [#44830](https://github.com/yuce-design/yuce-design/issues/44830) 中的场景）：
+如果需要在关闭时也更新内容，可以设置 `fresh` 属性（例如 [#44830](https://github.com/sue-design/sue-design/issues/44830) 中的场景）：
 
 ```jsx
 <Tooltip open={user} title={user?.name} fresh />
@@ -16689,7 +16684,7 @@ URL: https://www.ylib.design/components/transfer-cn.md
 | --- | --- | --- | --- | --- | --- |
 | actions | 操作文案集合，顺序从上至下。当为字符串数组时使用默认的按钮，当为 ReactNode 数组时直接使用自定义元素 | ReactNode\[] | \[`>`, `<`] | 6.0.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dataSource | 数据源，其中的数据将会被渲染到左边一栏中，`targetKeys` 中指定的除外 | [RecordType extends TransferItem = TransferItem](https://github.com/yuce-design/yuce-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
+| dataSource | 数据源，其中的数据将会被渲染到左边一栏中，`targetKeys` 中指定的除外 | [RecordType extends TransferItem = TransferItem](https://github.com/sue-design/sue-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
 | disabled | 是否禁用 | boolean | false |  | × |
 | selectionsIcon | 自定义下拉菜单图标 | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | 根据搜索内容进行筛选，接收 `inputValue` `option` `direction` 三个参数，(`direction` 自5.9.0+支持)，当 `option` 符合筛选条件时，应返回 true，反之则返回 false | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
@@ -17115,10 +17110,10 @@ URL: https://www.ylib.design/components/upload-cn.md
 | defaultFileList | 默认已经上传的文件列表 | object\[] | - |  | × |
 | directory | 支持上传文件夹（[caniuse](https://caniuse.com/#feat=input-file-directory)） | boolean | false |  | × |
 | disabled | 是否禁用。对于自定义 Upload children 时，请同时将 `disabled` 属性传给 child node，以确保禁用状态的渲染效果保持一致 | boolean | false |  | × |
-| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 [#2423](https://github.com/yuce-design/yuce-design/issues/2423) | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 [#2423](https://github.com/sue-design/sue-design/issues/2423) | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | 设置上传的请求头部，IE10 以上有效 | object | - |  | × |
 | iconRender | 自定义显示 icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | [(内部实现)](https://github.com/yuce-design/yuce-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | [(内部实现)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
 | itemRender | 自定义上传列表项 | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | 上传列表的内建样式，支持四种基本样式 `text`, `picture`, `picture-card` 和 `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | 限制上传数量。当为 1 时，始终用最新上传的文件代替当前文件 | number | - | 4.10.0 | × |
@@ -17259,14 +17254,14 @@ URL: https://www.ylib.design/components/upload-cn.md
 
 与 `antd` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
 
-<img alt="点击 Chrome 重启启动按钮" src="https://github.com/yuce-design/yuce-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="点击 Chrome 重启启动按钮" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
 
 相关 `issue`：
 
-- [#48007](https://github.com/yuce-design/yuce-design/issues/48007)
-- [#32672](https://github.com/yuce-design/yuce-design/issues/32672)
-- [#32913](https://github.com/yuce-design/yuce-design/issues/32913)
-- [#33988](https://github.com/yuce-design/yuce-design/issues/33988)
+- [#48007](https://github.com/sue-design/sue-design/issues/48007)
+- [#32672](https://github.com/sue-design/sue-design/issues/32672)
+- [#32913](https://github.com/sue-design/sue-design/issues/32913)
+- [#33988](https://github.com/sue-design/sue-design/issues/33988)
 
 ### 文件夹上传在 Safari 仍然可以选中文件? {#faq-safari-folder-upload}
 
@@ -17353,7 +17348,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 <Watermark
   height={30}
   width={130}
-  content="Yuce Design"
+  content="Sue Design"
   image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
 >
   <div style={{ height: 500 }} />

@@ -11,7 +11,7 @@ group:
 
 A button means an operation (or a series of operations). Clicking a button will trigger its corresponding business logic.
 
-In Yuce Design we provide 5 types of button.
+In Sue Design we provide 5 types of button.
 
 - 🔵 Primary button: used for the main action, there can be at most one primary button in a section.
 - ⚪️ Default button: used for a series of actions without priority.
@@ -123,4 +123,4 @@ If you don't need this feature, you can set `disabled` of `wave` in [ConfigProvi
 
 ## Design Guide {#design-guide}
 
-- [Where should I put my buttons!? | Yuce Design 4.0 Series](https://zhuanlan.zhihu.com/p/109644406)
+- [Where should I put my buttons!? | Sue Design 4.0 Series](https://zhuanlan.zhihu.com/p/109644406)

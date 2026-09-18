@@ -1,7 +1,7 @@
 import type { CSSInterpolation, CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
 
-import { genFocusStyle, resetIcon } from '../../style';
+import { genFocusStyle, resetIcon, resetLucideSvg } from '../../style';
 import { genNoMotionStyle } from '../../style/motion';
 import type { GenerateStyle } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
@@ -47,7 +47,10 @@ const genSharedButtonStyle: GenerateStyle<ButtonToken, CSSObject> = (token) => {
       },
 
       // https://github.com/ant-design/ant-design/issues/51380
-      [`${componentCls}-icon > svg`]: resetIcon(),
+      [`${componentCls}-icon > svg`]: {
+        ...resetIcon(),
+        ...resetLucideSvg(),
+      },
 
       // https://github.com/ant-design/ant-design/issues/57727
       [`${componentCls}-icon`]: {
@@ -177,7 +180,7 @@ const genButtonStyle = (token: ButtonToken, prefixCls = ''): CSSInterpolation =>
         [`&${componentCls}-icon-only`]: {
           width: controlHeight,
 
-          [iconCls]: {
+          [`${iconCls}, ${componentCls}-icon, ${componentCls}-icon svg`]: {
             fontSize: buttonIconOnlyFontSize,
           },
         },

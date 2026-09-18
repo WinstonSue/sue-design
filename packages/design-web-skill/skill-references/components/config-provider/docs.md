@@ -104,7 +104,6 @@ const { componentDisabled, componentSize } = config.value
 | inputSearch | Set Search common props | &#123; class?: string, style?: CSSProperties, classes?: [InputSearchConfig["classes"]](../input/docs.md#semantic-search), styles?: [InputSearchConfig["styles"]](../input/docs.md#semantic-search) &#125; | - | - |
 | textArea | Set TextArea common props | &#123; autoComplete?: string, class?: string, style?: CSSProperties, classes?: [TextAreaConfig["classes"]](../input/docs.md#semantic-textarea), styles?: [TextAreaConfig["styles"]](../input/docs.md#semantic-textarea), allowClear?: boolean \| &#123; clearIcon?: VueNode &#125; &#125; | - | - |
 | layout | Set Layout common props | &#123; class?: string, style?: CSSProperties &#125; | - | - |
-| list | Set List common props | &#123; class?: string, style?: CSSProperties, item?: &#123; classes: [ListItemProps["classes"]](../list/docs.md#listitem), styles: [ListItemProps["styles"]](../list/docs.md#listitem) &#125; &#125; | - | - |
 | menu | Set Menu common props | &#123; class?: string, style?: CSSProperties, expandIcon?: VueNode \| (props) => VueNode &#125; | - | - |
 | rate | Set Rate common props | &#123; class?: string, style?: CSSProperties &#125; | - | - |
 | editableText | Set EditableText and EditableParagraph common props | &#123; class?: string, style?: CSSProperties &#125; | - | - |

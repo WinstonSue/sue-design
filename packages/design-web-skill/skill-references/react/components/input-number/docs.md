@@ -80,7 +80,7 @@ See `token.md` for component token definitions.</ComponentTokenTable>
 
 ## Notes
 
-Per issues [#21158](https://github.com/yuce-design/yuce-design/issues/21158), [#17344](https://github.com/yuce-design/yuce-design/issues/17344), [#9421](https://github.com/yuce-design/yuce-design/issues/9421), and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
+Per issues [#21158](https://github.com/sue-design/sue-design/issues/21158), [#17344](https://github.com/sue-design/sue-design/issues/17344), [#9421](https://github.com/sue-design/sue-design/issues/9421), and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
 
 ## FAQ
 

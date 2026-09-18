@@ -1,26 +1,26 @@
 # AI
 
-This page provides a ready-to-use prompt that lets any AI coding agent work with Yuce Design effectively.
+This page provides a ready-to-use prompt that lets any AI coding agent work with Sue Design effectively.
 
 ## Copy this prompt
 
 Copy into your agent conversation or automation runner.
 
 ```text
-This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/yuce-design/yuce-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Yuce Design.
+This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Sue Design.
 
 If you can install skills, run:
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 ## What the agent gets
 
 ### CLI — offline knowledge and project tools
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
 ```bash
@@ -45,7 +45,7 @@ Full reference: [CLI](/docs/react/cli)
 
 ### design.md — design-language context
 
-[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Yuce Design's default light theme.
+[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
 
 Full reference: [design.md](/docs/react/design-md)
 
@@ -58,7 +58,7 @@ The CLI also runs as an MCP server with 8 tools and 2 prompts for IDE integratio
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }

@@ -1,7 +1,9 @@
 import type { ComponentType } from 'react'
 import type { RouteObject } from 'react-router-dom'
 import DocsRouteError from '@/components/DocsRouteError'
+import { DocsRoot } from '@/context/DocsTheme'
 import DocsLayout from '@/layouts/DocsLayout'
+import DemoLayout from '@/layouts/DemoLayout'
 import Home from '@/pages/Home'
 
 const enComponents = import.meta.glob<{ default: ComponentType }>(
@@ -70,12 +72,22 @@ function buildGuideRoutes(): RouteObject[] {
 }
 
 export const routes: RouteObject[] = [
-  { path: '/', element: <Home /> },
   {
-    element: <DocsLayout />,
+    element: <DocsRoot />,
     children: [
-      ...buildComponentRoutes(),
-      ...buildGuideRoutes(),
+      {
+        path: '/~demos/:demoId',
+        errorElement: <DocsRouteError />,
+        element: <DemoLayout />,
+      },
+      {
+        element: <DocsLayout />,
+        children: [
+          { path: '/', element: <Home /> },
+          ...buildComponentRoutes(),
+          ...buildGuideRoutes(),
+        ],
+      },
     ],
   },
 ]

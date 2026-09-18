@@ -84,7 +84,7 @@ const algorithm = computed(() => {
   return algorithms
 })
 
-const zeroRuntime = import.meta.env.PROD || import.meta.env.ANTDV_VIRTUAL_CSS_ENABLED
+const zeroRuntime = import.meta.env.PROD
 
 const themeConfig = computed(() => {
   return {

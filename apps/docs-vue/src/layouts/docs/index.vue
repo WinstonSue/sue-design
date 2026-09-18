@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Wechat } from '@/components/brand-icons'
 import type { Frontmatter } from '@/composables/doc-page.ts'
-import { Wechat } from '@sue/design-web-vue'
 import { QRCode } from '@sue/design-web-vue'
 import throttleByAnimationFrameFn from '@sue/design-web-vue/_util/throttleByAnimationFrame'
 import { h, shallowRef, watch } from 'vue'

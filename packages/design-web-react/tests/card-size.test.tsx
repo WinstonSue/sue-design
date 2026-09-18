@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest'
 
 import Card from '../components/card'
 import ConfigProvider from '../components/config-provider'
-import Typography from '../components/typography'
+import { EditableText } from '../components/editable-text'
 
 function extractCardStyle(theme: Record<string, unknown> = {}) {
   const cache = createCache()
@@ -17,7 +17,7 @@ function extractCardStyle(theme: Record<string, unknown> = {}) {
         <Card size="medium" title="Medium">content</Card>
         <Card size="small" title="Small">content</Card>
         <Card size="large" title="Large">content</Card>
-        <Typography.Title level={1}>Typography heading</Typography.Title>
+        <EditableText level={1}>Typography heading</EditableText>
       </ConfigProvider>
     </StyleProvider>,
   )

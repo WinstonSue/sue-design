@@ -7,17 +7,17 @@ title: Server Side Rendering
 
 There are two options for server-side rendering styles, each with advantages and disadvantages:
 
-- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/yuce-design/yuce-design/issues/39891)
+- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/sue-design/sue-design/issues/39891)
 - **Whole export**: The antd component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
 
 ## Inline Style
 
-Use `@yuce-design/cssinjs@2.x` to extract style:
+Use `@sue-design/cssinjs@2.x` to extract style:
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/es/Cache';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/es/Cache';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -78,9 +78,9 @@ npm install ts-node tslib cross-env --save-dev
 ```tsx
 // scripts/genAntdCss.tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const css = extractStyle();
 
@@ -92,10 +92,10 @@ If you want to use mixed themes or custom themes, you can use the following scri
 ```tsx
 import fs from 'fs';
 import React from 'react';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const testGreenColor = '#008000';
 const testRedColor = '#ff0000';
@@ -134,9 +134,9 @@ const css = extractStyle((node) => (
 fs.writeFileSync(outputPath, css);
 ```
 
-You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full antd.min.css file directly in the specified directory of the current project (e.g. public).
+You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full sue.css file directly in the specified directory of the current project (e.g. public).
 
-Take Next.js for example（[example](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+Take Next.js for example（[example](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
 
 ```json
 // package.json
@@ -155,10 +155,10 @@ Take Next.js for example（[example](https://github.com/yuce-design/yuce-design-
 Then, you just need to import this file into the `pages/_app.tsx` file:
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import type { AppProps } from 'next/app';
 
-import '../public/antd.min.css'; // add this line
+import '../public/sue.css'; // add this line
 import '../styles/globals.css';
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -175,7 +175,7 @@ export default function App({ Component, pageProps }: AppProps) {
 If you're using a custom theme for your project, try baking in the following ways:
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -196,7 +196,7 @@ const cssText = extractStyle((node) => (
 If you're using a mixed theme for your project, try baking in the following ways:
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -231,7 +231,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-More about static-style-extract, see [static-style-extract](https://github.com/yuce-design/static-style-extract).
+More about static-style-extract, see [static-style-extract](https://github.com/sue-design/static-style-extract).
 
 ## Extract on demand
 
@@ -240,8 +240,8 @@ More about static-style-extract, see [static-style-extract](https://github.com/y
 import { createHash } from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { extractStyle } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/lib/Cache';
+import { extractStyle } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/lib/Cache';
 
 export interface DoExtraStyleOptions {
   cache: Entity;
@@ -250,7 +250,7 @@ export interface DoExtraStyleOptions {
 }
 
 export const doExtraStyle = (opts: DoExtraStyleOptions) => {
-  const { cache, dir = 'antd-output', baseFileName = 'antd.min' } = opts;
+  const { cache, dir = 'sue-output', baseFileName = 'sue' } = opts;
 
   const baseDir = path.resolve(__dirname, '../../static/css');
 
@@ -287,7 +287,7 @@ Export on demand using the above tools in `_document.tsx`
 
 ```tsx
 // _document.tsx
-import { createCache, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, StyleProvider } from '@sue-design/cssinjs';
 import type { DocumentContext } from 'next/document';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 
@@ -338,4 +338,4 @@ export default class MyDocument extends Document {
 }
 ```
 
-See the demo：[Export the css files on demand demo](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+See the demo：[Export the css files on demand demo](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)

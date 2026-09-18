@@ -55,4 +55,4 @@ Find more APIs in react-slick [documentation](https://react-slick.neostack.com/d
 
 ### How to add custom arrows? {#faq-add-custom-arrows}
 
-See [#12479](https://github.com/yuce-design/yuce-design/issues/12479).
+See [#12479](https://github.com/sue-design/sue-design/issues/12479).

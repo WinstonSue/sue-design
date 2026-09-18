@@ -25,7 +25,7 @@ description: "24 Grids System."
 
 Common props ref：[Common props](../../docs/react/common-props.md)
 
-If the Yuce Design grid layout component does not meet your needs, you can use the excellent layout components of the community:
+If the Sue Design grid layout component does not meet your needs, you can use the excellent layout components of the community:
 
 - [react-flexbox-grid](https://roylee0704.github.io/react-flexbox-grid/)
 - [react-blocks](https://github.com/whoisandy/react-blocks/)

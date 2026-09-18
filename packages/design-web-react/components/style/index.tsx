@@ -22,6 +22,14 @@ export const resetComponent = (token: AliasToken, needInheritFontFamily = false)
   fontFamily: needInheritFontFamily ? 'inherit' : token.fontFamily,
 });
 
+/** Size Lucide / third-party SVGs that default to 24px width/height attributes. */
+export const resetLucideSvg = (): CSSObject => ({
+  width: '1em',
+  height: '1em',
+  overflow: 'hidden',
+  flexShrink: 0,
+});
+
 export const resetIcon = (): CSSObject => ({
   display: 'inline-flex',
   alignItems: 'center',
@@ -42,6 +50,7 @@ export const resetIcon = (): CSSObject => ({
 
   svg: {
     display: 'inline-block',
+    ...resetLucideSvg(),
   },
 });
 
@@ -153,6 +162,7 @@ export const genCommonStyle = (
 export const genIconStyle = (iconPrefixCls: string): CSSObject => ({
   [`.${iconPrefixCls}`]: {
     ...resetIcon(),
+    ...resetLucideSvg(),
     [`.${iconPrefixCls} .${iconPrefixCls}-icon`]: {
       display: 'block',
     },

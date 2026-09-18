@@ -1,6 +1,6 @@
 # AI
 
-Agent Skills are modular capabilities that extend AI agents. Yuce Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
+Agent Skills are modular capabilities that extend AI agents. Sue Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
 
 ## What are Agent Skills?
 
@@ -8,7 +8,7 @@ Agent Skills are reusable, file-system based resources that provide domain workf
 
 ### Why use React Skills?
 
-- **Specialize the agent**: Teach Yuce Design React components, props, and theming conventions
+- **Specialize the agent**: Teach Sue Design React components, props, and theming conventions
 - **Reduce repetition**: Install once; related requests pick up the guidance automatically
 - **Reduce hallucinations**: Ground answers in real docs and examples
 - **Cursor-friendly**: Works with Cursor Skills / Agent flows when discovered on disk

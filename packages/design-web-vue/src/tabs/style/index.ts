@@ -2,7 +2,7 @@ import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
 import { unit } from '@sue/cssinjs'
-import { genFocusOutline, genFocusStyle, resetComponent, textEllipsis } from '../../style'
+import { genFocusOutline, genFocusStyle, resetComponent, resetLucideSvg, textEllipsis } from '../../style'
 import { slideDownIn, slideDownOut, slideUpIn, slideUpOut } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 import genMotionStyle from './motion'
@@ -828,6 +828,8 @@ const genTabStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
           value: token.marginSM,
         },
       },
+
+      [`${tabCls}-icon svg, ${iconCls}`]: resetLucideSvg(),
     },
 
     [`${tabCls} + ${tabCls}`]: {

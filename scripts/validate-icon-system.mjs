@@ -69,11 +69,16 @@ for (const file of [reactIndex, vueIndex]) {
 
 const LUCIDE_FILE_IMPORT = /import\s*\{[^}]*\bFile\s*(?:,|\})[^}]*\}\s*from\s*['"](?:lucide-react|@lucide\/vue)['"]/
 const NATIVE_FILE_USE = /\binstanceof\s+File\b|\bnew\s+File\s*\(/
+const LUCIDE_AS_INPUT = /<(?:SearchIcon|[A-Z][A-Za-z0-9]*Icon)\s+[^>]*(?:placeholder|allowClear|enterButton|onSearch)=/
 for (const rel of SCAN_DIRS) {
   for (const file of walk(path.join(ROOT, rel))) {
     const source = fs.readFileSync(file, 'utf8')
+    const relative = path.relative(ROOT, file)
     if (LUCIDE_FILE_IMPORT.test(source) && NATIVE_FILE_USE.test(source)) {
-      errors.push(`${path.relative(ROOT, file)}: Lucide File import shadows native File constructor`)
+      errors.push(`${relative}: Lucide File import shadows native File constructor`)
+    }
+    if (LUCIDE_AS_INPUT.test(source)) {
+      errors.push(`${relative}: Lucide icon used as Input.Search (placeholder/allowClear/enterButton/onSearch)`)
     }
   }
 }

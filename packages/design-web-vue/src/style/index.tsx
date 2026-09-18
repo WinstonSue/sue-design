@@ -24,6 +24,16 @@ export function resetComponent(token: AliasToken, needInheritFontFamily = false)
   }
 }
 
+/** Size Lucide / third-party SVGs that default to 24px width/height attributes. */
+export function resetLucideSvg(): CSSObject {
+  return {
+    width: '1em',
+    height: '1em',
+    overflow: 'hidden',
+    flexShrink: 0,
+  }
+}
+
 export function resetIcon(): CSSObject {
   return {
     display: 'inline-flex',
@@ -45,6 +55,7 @@ export function resetIcon(): CSSObject {
 
     svg: {
       display: 'inline-block',
+      ...resetLucideSvg(),
     },
   }
 }
@@ -156,6 +167,7 @@ export function genIconStyle(iconPrefixCls: string): CSSObject {
   return {
     [`.${iconPrefixCls}`]: {
       ...resetIcon(),
+      ...resetLucideSvg(),
       [`.${iconPrefixCls} .${iconPrefixCls}-icon`]: {
         display: 'block',
       },

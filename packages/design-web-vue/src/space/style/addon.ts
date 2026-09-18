@@ -1,6 +1,7 @@
 import type { CSSObject } from '@sue/cssinjs'
 
 import type { FullToken, GenerateStyle } from '../../theme/internal'
+import { resetLucideSvg } from '../../style'
 import { genCompactItemStyle } from '../../style/compact-item'
 import { genStyleHooks } from '../../theme/internal'
 import { genCssVar } from '../../theme/util/genStyleUtils'
@@ -46,6 +47,8 @@ const genSpaceAddonStyle: GenerateStyle<SpaceToken, CSSObject> = (token) => {
         borderWidth: lineWidth,
         borderStyle: 'solid',
         borderRadius,
+
+        svg: resetLucideSvg(),
 
         '&:hover': {
           zIndex: 0,

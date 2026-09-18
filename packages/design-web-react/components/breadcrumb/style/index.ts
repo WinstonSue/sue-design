@@ -1,7 +1,7 @@
 import { unit } from '@ant-design/cssinjs';
 import type { CSSObject } from '@ant-design/cssinjs';
 
-import { genFocusStyle, resetComponent } from '../../style';
+import { genFocusStyle, resetComponent, resetLucideSvg } from '../../style';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
 
@@ -56,7 +56,10 @@ const genBreadcrumbStyle: GenerateStyle<BreadcrumbToken, CSSObject> = (token) =>
 
       [iconCls]: {
         fontSize: token.iconFontSize,
+        ...resetLucideSvg(),
       },
+
+      [`${componentCls}-item svg`]: resetLucideSvg(),
 
       ol: {
         display: 'flex',

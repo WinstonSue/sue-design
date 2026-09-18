@@ -1,6 +1,6 @@
 # Advanced
 
-Yuce Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
+Sue Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
 
 Since 5.0, we provide a new way to customize themes. Different from the less and CSS variables of the 4.x version, with CSS-in-JS, the ability of theming has also been enhanced, including but not limited to:
 
@@ -67,7 +67,7 @@ antd has built-in interaction animations to make enterprise-level pages more det
 
 ### Zero Runtime {#zero-runtime}
 
-Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Yuce Design will no longer generate component styles at runtime, so you need to manually import the style files.
+Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 ```tsx
 import '@sue/design-web-react/dist/sue.css';
@@ -79,11 +79,11 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@yuce-design/static-style-extract](https://github.com/yuce-design/static-style-extract) to generate static styles.
+`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) to generate static styles.
 
 ```tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
 const cssText = extractStyle({
   includes: ['Button'], // Only include Button component styles

@@ -1,7 +1,7 @@
 import { unit } from '@ant-design/cssinjs';
 import type { CSSObject } from '@ant-design/cssinjs';
 
-import { genFocusOutline, genFocusStyle, resetComponent, textEllipsis } from '../../style';
+import { genFocusOutline, genFocusStyle, resetComponent, resetLucideSvg, textEllipsis } from '../../style';
 import { slideDownIn, slideDownOut, slideUpIn, slideUpOut } from '../../style/motion';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
@@ -828,6 +828,8 @@ const genTabStyle: GenerateStyle<TabsToken, CSSObject> = (token) => {
           value: token.marginSM,
         },
       },
+
+      [`${tabCls}-icon svg, ${iconCls}`]: resetLucideSvg(),
     },
 
     [`${tabCls} + ${tabCls}`]: {

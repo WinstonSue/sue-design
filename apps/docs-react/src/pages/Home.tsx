@@ -1,18 +1,26 @@
 import { Link } from 'react-router-dom'
+import { Button, Space } from '@sue/design-web-react'
+import { useDocsTheme } from '@/context/DocsTheme'
 
 export default function Home() {
+  const { locale } = useDocsTheme()
+  const isZh = locale === 'zh-CN'
   return (
     <div className="docs-react-home">
-      <h1>@sue/design-web-react</h1>
-      <p>公司内部 React 组件库文档（从 ant-design v6.5.2 同步，与 Vue 侧 apps/docs-vue 并列）。</p>
+      <h1>Sue Design React</h1>
       <p>
-        <Link to="/components/button-cn">Button 按钮（中文）</Link>
-        {' · '}
-        <Link to="/components/button">Button (EN)</Link>
+        {isZh
+          ? '公司内部 React 组件库文档，与 Vue 文档站并列，组件行为对齐 ant-design。'
+          : 'Internal React component library docs, paired with the Vue docs site.'}
       </p>
-      <p>
-        <Link to="/guide/react/introduce-cn">React 接入指南</Link>
-      </p>
+      <Space size="middle">
+        <Link to={isZh ? '/components/overview-cn' : '/components/overview'}>
+          <Button type="primary">{isZh ? '组件总览' : 'Components'}</Button>
+        </Link>
+        <Link to={isZh ? '/guide/react/introduce-cn' : '/guide/react/introduce'}>
+          <Button>{isZh ? '接入指南' : 'Get started'}</Button>
+        </Link>
+      </Space>
     </div>
   )
 }

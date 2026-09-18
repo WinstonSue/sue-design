@@ -91,7 +91,7 @@ Common props ref：[Common props](../../docs/react/common-props.md)
 | autoClearSearchValue | Whether the current search will be cleared on selecting an item. Only applies when `multiple` is `true` | boolean | true | 5.9.0 |
 | filter | The function will receive two arguments, inputValue and option, if the function returns true, the option will be included in the filtered set; Otherwise, it will be excluded | function(inputValue, path): boolean | - |  |
 | limit | Set the count of filtered items | number \| false | 50 |  |
-| matchInputWidth | Whether the width of list matches input, ([how it looks](https://github.com/yuce-design/yuce-design/issues/25779)) | boolean | true |  |
+| matchInputWidth | Whether the width of list matches input, ([how it looks](https://github.com/sue-design/sue-design/issues/25779)) | boolean | true |  |
 | render | Used to render filtered options | function(inputValue, path): ReactNode | - |  |
 | sort | Used to sort filtered options | function(a, b, inputValue) | - |  |
 | searchValue | Set search value, Need work with `showSearch` | string | - | 4.17.0 |

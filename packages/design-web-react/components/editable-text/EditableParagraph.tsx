@@ -2,8 +2,8 @@ import * as React from 'react';
 import { clsx } from 'clsx';
 
 import { useComponentConfig } from '../config-provider/context';
-import type { ParagraphProps } from '../typography/Paragraph';
-import Paragraph from '../typography/Paragraph';
+import type { ParagraphProps } from './typography/Paragraph';
+import Paragraph from './typography/Paragraph';
 
 export type EditableParagraphProps = ParagraphProps;
 

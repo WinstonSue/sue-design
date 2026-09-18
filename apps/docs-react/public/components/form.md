@@ -78,7 +78,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | size | Set field component size (antd components only) | `small` \| `medium` \| `large` | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | Config tooltip props | [TooltipProps](/components/tooltip#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
 | validateTrigger | Config field validate trigger | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | Variant of components inside form | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | The layout for input controls, same as `labelCol` | [object](/components/grid/#col) | - |  | × |
@@ -92,7 +92,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### validateMessages
 
-Form provides [default verification error messages](https://github.com/yuce-design/yuce-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
+Form provides [default verification error messages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
 
 ```jsx
 const validateMessages = {
@@ -175,7 +175,7 @@ Form updates only the modified field-related components for performance optimiza
 
 When `shouldUpdate` is `true`, any Form update will cause the Form.Item to be re-rendered. This is very helpful for custom rendering some areas. It should be noted that the child component should be returned in a function, otherwise `shouldUpdate` won't behave correctly:
 
-related issue: [#34500](https://github.com/yuce-design/yuce-design/issues/34500)
+related issue: [#34500](https://github.com/sue-design/sue-design/issues/34500)
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -573,7 +573,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Why can't Segmented be disabled by Form `disabled`? {#faq-segmented-cannot-disabled}
 
-Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/yuce-design/yuce-design/pull/54749#issuecomment-3797737096).
+Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096).
 
 ### Why can't Switch, Checkbox bind data? {#faq-switch-checkbox-binding}
 
@@ -675,7 +675,7 @@ React cannot get correct interaction of controlled components with async value u
 
 1. use custom form control
 
-See similar issues: [#28370](https://github.com/yuce-design/yuce-design/issues/28370) [#27994](https://github.com/yuce-design/yuce-design/issues/27994)
+See similar issues: [#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
 
 Starting from version `5.17.0`, the sliding operation will prioritize using the ref element forwarded by the form control elements. Therefore, when considering custom components to support verification scrolling, please consider forwarding it to the form control elements first.
 
@@ -727,7 +727,7 @@ const MyInput = (props) => (
 
 ### Why does clicking the label in the form change the component state? {#faq-label-click-change}
 
-> Related issue: [#47031](https://github.com/yuce-design/yuce-design/issues/47031), [#43175](https://github.com/yuce-design/yuce-design/issues/43175), [#52152](https://github.com/yuce-design/yuce-design/issues/52152)
+> Related issue: [#47031](https://github.com/sue-design/sue-design/issues/47031), [#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
 
 Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label) elements to wrap form controls, which focuses the corresponding control when clicked. This is the native behavior of label elements, designed to improve accessibility and user experience. This standard interaction pattern makes it easier for users to interact with form controls. If you need to disable this behavior, you can use `htmlFor={null}`, though it's generally not recommended.
 

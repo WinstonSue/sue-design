@@ -28,7 +28,6 @@ import Image from '../../image';
 import Input from '../../input';
 import InputNumber from '../../input-number';
 import Layout from '../../layout';
-import List from '../../list';
 import Masonry from '../../masonry';
 import Mentions from '../../mentions';
 import Menu from '../../menu';
@@ -40,7 +39,6 @@ import Pagination from '../../pagination';
 import Progress from '../../progress';
 import Radio from '../../radio';
 import Rate from '../../rate';
-import Result from '../../result';
 import Segmented from '../../segmented';
 import Select from '../../select';
 import Skeleton from '../../skeleton';
@@ -50,7 +48,6 @@ import Space from '../../space';
 import Spin from '../../spin';
 import Splitter from '../../splitter';
 import Statistic from '../../statistic';
-import Steps from '../../steps';
 import Switch from '../../switch';
 import Table from '../../table';
 import Tabs from '../../tabs';
@@ -61,7 +58,6 @@ import Tour from '../../tour';
 import Transfer from '../../transfer';
 import Tree from '../../tree';
 import TreeSelect from '../../tree-select';
-import Typography from '../../typography';
 import Upload from '../../upload';
 import Watermark from '../../watermark';
 
@@ -371,19 +367,6 @@ describe('ConfigProvider support style and className props', () => {
     );
   });
 
-  it('Should Typography className & style works', () => {
-    const { container } = render(
-      <ConfigProvider
-        typography={{ className: 'cp-typography', style: { backgroundColor: 'rgb(255, 0, 0)' } }}
-      >
-        <Typography>test</Typography>
-      </ConfigProvider>,
-    );
-    const element = container.querySelector<HTMLElement>('.ant-typography');
-    expect(element).toHaveClass('cp-typography');
-    expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
-  });
-
   it('Should Skeleton className works', () => {
     const { container } = render(
       <ConfigProvider
@@ -545,19 +528,6 @@ describe('ConfigProvider support style and className props', () => {
     );
     const element = container.querySelector<HTMLDivElement>('.ant-select');
     expect(element).toHaveClass('cp-select');
-    expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
-  });
-
-  it('Should Steps className & style works', () => {
-    const { container } = render(
-      <ConfigProvider
-        steps={{ className: 'config-provider-steps', style: { backgroundColor: 'rgb(255, 0, 0)' } }}
-      >
-        <Steps items={[{ title: 'title', description: 'description' }]} />
-      </ConfigProvider>,
-    );
-    const element = container.querySelector<HTMLDivElement>('.ant-steps');
-    expect(element).toHaveClass('config-provider-steps');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
 
@@ -726,46 +696,6 @@ describe('ConfigProvider support style and className props', () => {
     expect(element).toHaveStyle({ background: 'rgb(255, 0, 0)' });
   });
 
-  it('Should List className works', () => {
-    const listData = [
-      {
-        title: 'Test Title',
-      },
-    ];
-    const { container } = render(
-      <ConfigProvider
-        list={{
-          className: 'test-class',
-        }}
-      >
-        <List dataSource={listData} />
-      </ConfigProvider>,
-    );
-
-    expect(container.querySelector('.ant-list')).toHaveClass('test-class');
-  });
-
-  it('Should List style works', () => {
-    const listData = [
-      {
-        title: 'Test Title',
-      },
-    ];
-    const { container } = render(
-      <ConfigProvider
-        list={{
-          style: { color: 'rgb(255, 0, 0)' },
-        }}
-      >
-        <List style={{ fontSize: '16px' }} dataSource={listData} />
-      </ConfigProvider>,
-    );
-
-    expect(container.querySelector('.ant-list')).toHaveStyle(
-      'color: rgb(255, 0, 0); font-size: 16px;',
-    );
-  });
-
   it('Should Masonry props works', () => {
     const { container } = render(
       <ConfigProvider>
@@ -903,19 +833,6 @@ describe('ConfigProvider support style and className props', () => {
     expect(element).toHaveClass('cp-modal');
     expect(element).toHaveStyle({ background: 'rgb(255, 0, 0)' });
     expect(element?.querySelector<HTMLSpanElement>(selectors)).toBeTruthy();
-  });
-
-  it('Should Result className & style works', () => {
-    const { container } = render(
-      <ConfigProvider
-        result={{ className: 'cp-result', style: { backgroundColor: 'rgb(255, 0, 0)' } }}
-      >
-        <Result />
-      </ConfigProvider>,
-    );
-    const element = container.querySelector<HTMLDivElement>('.ant-result');
-    expect(element).toHaveClass('cp-result');
-    expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
 
   it('Should Radio className & style works', () => {

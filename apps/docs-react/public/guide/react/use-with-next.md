@@ -48,15 +48,15 @@ You could find that components of antd do not have styles in the first screen. N
 
 If you are using the App Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
 
-1. Install `@yuce-design/nextjs-registry`
+1. Install `@sue-design/nextjs-registry`
 
-<InstallDependencies npm='$ npm install @yuce-design/nextjs-registry --save' yarn='$ yarn add @yuce-design/nextjs-registry' pnpm='$ pnpm install @yuce-design/nextjs-registry --save' bun='$ bun add @yuce-design/nextjs-registry'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/nextjs-registry --save' yarn='$ yarn add @sue-design/nextjs-registry' pnpm='$ pnpm install @sue-design/nextjs-registry --save' bun='$ bun add @sue-design/nextjs-registry'></InstallDependencies>
 
 2. Use it in `app/layout.tsx`
 
 ```tsx
 import React from 'react';
-import { AntdRegistry } from '@yuce-design/nextjs-registry';
+import { AntdRegistry } from '@sue-design/nextjs-registry';
 
 const RootLayout = ({ children }: React.PropsWithChildren) => (
   <html lang="en">
@@ -74,27 +74,27 @@ export default RootLayout;
 Next.js App Router currently not support using sub-components via `.` like `<Select.Option />` and `<Typography.Text />`. Importing them from path would solve this problem.
 :::
 
-For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
+For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
 
 ## Using Pages Router
 
 If you are using the Pages Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
 
-1. Install `@yuce-design/cssinjs@2.x`
+1. Install `@sue-design/cssinjs@2.x`
 
 > Notes for developers
 >
-> Please note that when you install `@yuce-design/cssinjs`, you must ensure that the version is consistent with the version of `@yuce-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @yuce-design/cssinjs` command to view the local version)
+> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
 >
-> <img width="514" alt="image" src="https://github.com/yuce-design/yuce-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
 
-<InstallDependencies npm='$ npm install @yuce-design/cssinjs --save' yarn='$ yarn add @yuce-design/cssinjs' pnpm='$ pnpm install @yuce-design/cssinjs --save' bun='$ bun add @yuce-design/cssinjs'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
 2. Rewrite `pages/_document.tsx`
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 import type { DocumentContext } from 'next/document';
 
@@ -185,4 +185,4 @@ const Home = () => (
 export default Home;
 ```
 
-For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style).
+For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style).

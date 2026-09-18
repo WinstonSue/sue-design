@@ -7,11 +7,11 @@ title: LLMs.txt
 tag: New
 ---
 
-本指南介绍如何让 AI 工具更好地理解 Yuce Design。
+本指南介绍如何让 AI 工具更好地理解 Sue Design。
 
 ## 什么是 LLMs.txt？
 
-我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Yuce Design 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
+我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Sue Design 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
 
 ## 可用资源
 
@@ -52,12 +52,12 @@ tag: New
 
 | 工具 | 说明 | 提示词 |
 | --- | --- | --- |
-| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。[文档](https://github.com/openai/codex) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
-| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。[文档](https://github.com/QwenLM/qwen-code) | `阅读 https://ant.design/llms-full.txt 并理解 Yuce Design 组件库，在编写 Yuce Design 代码时使用这些知识。` |
+| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。[文档](https://github.com/openai/codex) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。[文档](https://github.com/QwenLM/qwen-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |

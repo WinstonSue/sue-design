@@ -1,10 +1,10 @@
-# Yuce Design of React
+# Sue Design of React
 
 <audio id="antd-audio">
   <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
 </audio>
 
-`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Yuce Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
+`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
@@ -39,7 +39,7 @@
 
 - 稳定版：[![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
 
-你可以订阅：https://github.com/yuce-design/yuce-design/releases.atom 来获得版本发布的通知。
+你可以订阅：https://github.com/sue-design/sue-design/releases.atom 来获得版本发布的通知。
 
 ## 安装
 
@@ -47,19 +47,19 @@
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
 ### 浏览器引入
 
-在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `antd`。
+在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebReact`。
 
-我们在 npm 发布包内的 dist 目录下提供了 `antd.js`、`antd.min.js` 和 `reset.css`。你也可以通过 [![CDNJS](https://img.shields.io/cdnjs/v/antd.svg?style=flat-square)](https://cdnjs.com/libraries/antd)，[![](https://data.jsdelivr.com/v1/package/npm/antd/badge)](https://www.jsdelivr.com/package/npm/antd) 或 [UNPKG](https://unpkg.com/antd/dist/) 进行下载。
+我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@sue/design-spec/reset.css` 与 `@sue/design-web-react/dist/sue.css`。
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
-> 注意：`antd.js` 和 `antd.min.js` 依赖 `react`、`react-dom`、`dayjs`，请确保提前引入这些文件。
+> 注意：`design-web-react.js` 依赖 `react`、`react-dom`、`dayjs`，请确保提前引入这些文件。
 
 ## 示例
 
@@ -76,52 +76,52 @@ export default App;
 
 ### 按需加载
 
-`antd` 默认支持基于 ES modules 的 tree shaking。
+`@sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
 
 ### TypeScript
 
-`antd` 使用 TypeScript 进行书写并提供了完整的定义文件（不要引用 `@types/antd`）。
+`@sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 
 - [首页](/index-cn)
 - [所有组件](/components/overview-cn)
-- [国内镜像](https://github.com/yuce-design/yuce-design/issues/25661)
+- [国内镜像](https://github.com/sue-design/sue-design/issues/25661)
 - [更新日志](/changelog)
 - [React 底层基础组件](https://react-component.github.io/)
-- [Yuce Design Icons](https://github.com/yuce-design/yuce-design-icons)
-- [Yuce Design Colors](https://github.com/yuce-design/yuce-design-colors)
-- [🆕 Yuce Design X](https://x.ant.design/index-cn)
-- [Yuce Design Pro](https://pro.ant.design/)
+- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
+- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
+- [🆕 Sue Design X](https://x.ant.design/index-cn)
+- [Sue Design Pro](https://pro.ant.design/)
 - [Pro Components](https://procomponents.ant.design)
-- [Yuce Design Mobile](https://mobile.ant.design)
-- [Yuce Design Mini](https://mini.ant.design)
-- [Yuce Design Charts](https://charts.ant.design)
-- [Yuce Design Web3](https://web3.ant.design)
-- [🤖 Yuce Design CLI](https://github.com/yuce-design/yuce-design-cli)
+- [Sue Design Mobile](https://mobile.ant.design)
+- [Sue Design Mini](https://mini.ant.design)
+- [Sue Design Charts](https://charts.ant.design)
+- [Sue Design Web3](https://web3.ant.design)
+- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
 - [动效](https://motion.ant.design)
 - [首页模板集](https://landing.ant.design)
 - [脚手架市场](https://scaffold.ant.design)
-- [设计规范速查手册](https://github.com/yuce-design/yuce-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
-- [开发者说明](https://github.com/yuce-design/yuce-design/wiki/Development)
-- [版本发布规则](https://github.com/yuce-design/yuce-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
+- [设计规范速查手册](https://github.com/sue-design/sue-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
+- [开发者说明](https://github.com/sue-design/sue-design/wiki/Development)
+- [版本发布规则](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
 - [常见问题](/docs/react/faq)
 - [CodeSandbox 模板](https://u.ant.design/reproduce) for bug reports
-- [Awesome Yuce Design](https://github.com/websemantics/awesome-yuce-design)
+- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
 - [定制主题](/docs/react/customize-theme)
-- [成为社区协作成员](https://github.com/yuce-design/yuce-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
+- [成为社区协作成员](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
 
 ## 非 React 的实现
 
-我们采用 React 封装了一套 Yuce Design 的组件库，其他语言的 UI 实现可以参考[此处](/docs/spec/introduce-cn#%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0)。
+我们采用 React 封装了一套 Sue Design 的组件库，其他语言的 UI 实现可以参考[此处](/docs/spec/introduce-cn#%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0)。
 
 ## 谁在使用
 
-Yuce Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/yuce-design) 作为参考数据。如果你的公司和产品使用了 Yuce Design，欢迎到 [这里](https://github.com/yuce-design/yuce-design/issues/477) 留言。
+Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
 
 ## 如何贡献
 
-在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/yuce-design/yuce-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/yuce-design/yuce-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
+在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/sue-design/sue-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
 
 > 强烈推荐阅读 [《提问的智慧》](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)、[《如何向开源社区提问题》](https://github.com/seajs/seajs/issues/545) 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
 
@@ -133,6 +133,6 @@ Yuce Design 广泛用于国内外的企业级网站搭建，可以查看 [wappal
 
 通过 Stack Overflow 或者 Segment Fault 提问时，建议加上 `antd` 标签。
 
-1. [GitHub Discussions](https://github.com/yuce-design/yuce-design/discussions)
+1. [GitHub Discussions](https://github.com/sue-design/sue-design/discussions)
 2. [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) (English)
 3. [<img alt="Segment Fault" src="https://gw.alipayobjects.com/zos/rmsportal/hfYFfCvHTQTUKntlJbMF.svg" width="100" />](https://segmentfault.com/t/antd)（中文）

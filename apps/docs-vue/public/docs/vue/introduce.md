@@ -49,7 +49,7 @@ If you are in a bad network environment, you can try other registries and tools 
 
 ### Import in Browser
 
-Add `script` and `link` tags in your browser and use the global variable `antd`.
+Add `script` and `link` tags in your browser and use the global variable `SueDesignWebVue`.
 
 Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
 
@@ -58,11 +58,9 @@ import '@sue/design-spec/reset.css'
 import '@sue/design-web-vue/dist/sue.css'
 ```
 
-Browser CDN examples below use legacy `antdv-next` artifacts for reference only and may not match the current `@sue/design-web-vue` build.
-
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
-> Note: You should import `vue`, `dayjs` before using `antd.js`.
+> Note: You should import `vue`, `dayjs` before using `design-web-vue.js`.
 
 ```html
 <!doctype html>
@@ -71,9 +69,8 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Import in browser demo</title>
-    <!-- legacy CDN example; prefer @sue/design-spec/reset.css + @sue/design-web-vue/dist/sue.css -->
-    <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -92,7 +89,7 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/antdv-next@1.0.5/dist/antd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
@@ -102,7 +99,7 @@ Browser CDN examples below use legacy `antdv-next` artifacts for reference only 
           };
         },
       });
-      app.use(antd.default);
+      app.use(SueDesignWebVue.default);
       app.mount("#app");
     </script>
   </body>

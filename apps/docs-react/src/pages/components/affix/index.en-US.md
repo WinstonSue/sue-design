@@ -46,10 +46,10 @@ Common props ref：[Common props](/docs/react/common-props)
 
 We only listen to container scroll events for performance consideration. You can add custom listeners if you still want to: <https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-Related issues：[#3938](https://github.com/yuce-design/yuce-design/issues/3938) [#5642](https://github.com/yuce-design/yuce-design/issues/5642) [#16120](https://github.com/yuce-design/yuce-design/issues/16120)
+Related issues：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
 
 ### When Affix is ​​used in a horizontal scroll container, the position of the element `left` is incorrect. {#faq-horizontal-scroll}
 
 Affix is ​​generally only applicable to areas with one-way scrolling, and only supports usage in vertical scrolling containers. If you want to use it in a horizontal container, you can consider implementing with the native `position: sticky` property.
 
-Related issues：[#29108](https://github.com/yuce-design/yuce-design/issues/29108)
+Related issues：[#29108](https://github.com/sue-design/sue-design/issues/29108)

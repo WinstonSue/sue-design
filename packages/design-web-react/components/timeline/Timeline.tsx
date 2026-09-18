@@ -7,9 +7,9 @@ import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticT
 import { isNonNullable, isNumber } from '../_util/is';
 import type { GetProp, GetProps, LiteralUnion } from '../_util/type';
 import { useComponentConfig } from '../config-provider/context';
-import Steps from '../steps';
-import type { StepsProps, StepsSemanticType } from '../steps';
-import { InternalContext } from '../steps/context';
+import Steps from './steps';
+import type { StepsProps, StepsSemanticType } from './steps';
+import { InternalContext } from './steps/context';
 import { genCssVar } from '../theme/util/genStyleUtils';
 import useStyle from './style';
 import useItems from './useItems';

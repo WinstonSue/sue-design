@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-17T14:34:47.850Z",
+  "generatedAt": "2026-09-18T06:48:44.979Z",
   "source": "apps/docs-vue/src/pages/components + config/menu/components.ts",
   "menuKeys": [
     "overview",
@@ -1064,8 +1064,6 @@
       "separator-component",
       "sfc",
       "style-class",
-      "with-icon",
-      "with-params",
       "withIcon",
       "withParams"
     ],

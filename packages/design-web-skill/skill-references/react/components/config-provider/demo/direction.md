@@ -317,7 +317,7 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
                 <Input style={{ width: '50%' }} defaultValue="input content" />
                 <InputNumber />
               </Space.Compact>
-              <SearchIcon placeholder="input search text" enterButton="Search" size="large" />
+              <Search placeholder="input search text" enterButton="Search" size="large" />
               <Space.Compact>
                 {selectBefore}
                 <Input defaultValue="mysite" />

@@ -128,7 +128,7 @@ describe('Avatar Render', () => {
 
     render(<Avatar size={64} icon="user" />);
     expect(warnSpy).toHaveBeenCalledWith(
-      `Warning: [antd: Avatar] \`icon\` is using ReactNode instead of string naming in v4. Please check \`user\` at https://ant.design/components/icon`,
+      `Warning: [antd: Avatar] \`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`user\`.`,
     );
     warnSpy.mockRestore();
   });

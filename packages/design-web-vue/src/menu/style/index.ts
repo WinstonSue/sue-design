@@ -5,7 +5,7 @@ import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/inte
 import { FastColor } from '@ant-design/fast-color'
 
 import { unit } from '@sue/cssinjs'
-import { clearFix, resetComponent, resetIcon, textEllipsis } from '../../style'
+import { clearFix, resetComponent, resetIcon, resetLucideSvg, textEllipsis } from '../../style'
 import { genCollapseMotion, initSlideMotion, initZoomMotion } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 import getHorizontalStyle from './horizontal'
@@ -384,6 +384,7 @@ const genMenuItemStyle: GenerateStyle<MenuToken, CSSObject> = (token) => {
 
       [`${componentCls}-item-icon`]: {
         ...resetIcon(),
+        ...resetLucideSvg(),
       },
 
       [`&${componentCls}-item-only-child`]: {

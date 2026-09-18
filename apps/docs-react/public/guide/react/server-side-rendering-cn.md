@@ -2,17 +2,17 @@
 
 服务端渲染样式有两种方案，它们各有优缺点：
 
-- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：[#39891](https://github.com/yuce-design/yuce-design/issues/39891)
+- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：[#39891](https://github.com/sue-design/sue-design/issues/39891)
 - **整体导出**：提前烘焙 antd 组件样式为 css 文件，在页面中时引入。好处是打开任意页面时如传统 css 方案一样都会复用同一套 css 文件以命中缓存，缺点是如果页面中存在多主题，则需要额外进行烘焙
 
 ## 内联样式
 
-使用 `@yuce-design/cssinjs@2.x` 将所需样式抽离：
+使用 `@sue-design/cssinjs@2.x` 将所需样式抽离：
 
 ```tsx
 import React from 'react';
-import { createCache, extractStyle, StyleProvider } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/es/Cache';
+import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/es/Cache';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -73,9 +73,9 @@ npm install ts-node tslib cross-env --save-dev
 ```tsx
 // scripts/genAntdCss.tsx
 import fs from 'fs';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const css = extractStyle();
 
@@ -87,10 +87,10 @@ fs.writeFileSync(outputPath, css);
 ```tsx
 import fs from 'fs';
 import React from 'react';
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
-const outputPath = './public/antd.min.css';
+const outputPath = './public/sue.css';
 
 const testGreenColor = '#008000';
 const testRedColor = '#ff0000';
@@ -129,9 +129,9 @@ const css = extractStyle((node) => (
 fs.writeFileSync(outputPath, css);
 ```
 
-你可以选择在启动开发命令或编译前执行这个脚本，运行上述脚本将会在当前项目的指定（如： public 目录）目录下直接生成一个全量的 antd.min.css 文件。
+你可以选择在启动开发命令或编译前执行这个脚本，运行上述脚本将会在当前项目的指定（如： public 目录）目录下直接生成一个全量的 sue.css 文件。
 
-以 Next.js 为例（[参考示例](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+以 Next.js 为例（[参考示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
 
 ```json
 // package.json
@@ -150,10 +150,10 @@ fs.writeFileSync(outputPath, css);
 然后，你只需要在`pages/_app.tsx`文件中引入这个文件即可：
 
 ```tsx
-import { StyleProvider } from '@yuce-design/cssinjs';
+import { StyleProvider } from '@sue-design/cssinjs';
 import type { AppProps } from 'next/app';
 
-import '../public/antd.min.css'; // 添加这行
+import '../public/sue.css'; // 添加这行
 import '../styles/globals.css';
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -170,7 +170,7 @@ export default function App({ Component, pageProps }: AppProps) {
 如果你的项目中使用了自定义主题，可以尝试通过以下方式进行烘焙：
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -191,7 +191,7 @@ const cssText = extractStyle((node) => (
 如果你的项目中使用了混合主题，可以尝试通过以下方式进行烘焙：
 
 ```tsx
-import { extractStyle } from '@yuce-design/static-style-extract';
+import { extractStyle } from '@sue-design/static-style-extract';
 import { ConfigProvider } from '@sue/design-web-react';
 
 const cssText = extractStyle((node) => (
@@ -226,7 +226,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-更多`static-style-extract`的实现细节请看：[static-style-extract](https://github.com/yuce-design/static-style-extract)。
+更多`static-style-extract`的实现细节请看：[static-style-extract](https://github.com/sue-design/static-style-extract)。
 
 ## 按需抽取
 
@@ -235,8 +235,8 @@ const cssText = extractStyle((node) => (
 import { createHash } from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { extractStyle } from '@yuce-design/cssinjs';
-import type Entity from '@yuce-design/cssinjs/lib/Cache';
+import { extractStyle } from '@sue-design/cssinjs';
+import type Entity from '@sue-design/cssinjs/lib/Cache';
 
 export interface DoExtraStyleOptions {
   cache: Entity;
@@ -245,7 +245,7 @@ export interface DoExtraStyleOptions {
 }
 
 export const doExtraStyle = (opts: DoExtraStyleOptions) => {
-  const { cache, dir = 'antd-output', baseFileName = 'antd.min' } = opts;
+  const { cache, dir = 'sue-output', baseFileName = 'sue' } = opts;
 
   const baseDir = path.resolve(__dirname, '../../static/css');
 
@@ -282,7 +282,7 @@ export const doExtraStyle = (opts: DoExtraStyleOptions) => {
 
 ```tsx
 // _document.tsx
-import { createCache, StyleProvider } from '@yuce-design/cssinjs';
+import { createCache, StyleProvider } from '@sue-design/cssinjs';
 import type { DocumentContext } from 'next/document';
 import Document, { Head, Html, Main, NextScript } from 'next/document';
 
@@ -333,4 +333,4 @@ export default class MyDocument extends Document {
 }
 ```
 
-演示示例请看：[按需抽取样式示例](https://github.com/yuce-design/yuce-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+演示示例请看：[按需抽取样式示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)

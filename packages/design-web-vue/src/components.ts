@@ -1,5 +1,7 @@
 export { default as Affix } from './affix'
 export type { AffixEmits, AffixProps, AffixRef } from './affix'
+export { SueIcon } from './_util/icon'
+export type { SueIconProps } from './_util/icon'
 export { default as Alert } from './alert'
 export type { AlertEmits, AlertProps, AlertSemanticType, AlertSlots } from './alert'
 export { default as Anchor } from './anchor'

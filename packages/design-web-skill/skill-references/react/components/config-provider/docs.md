@@ -109,7 +109,6 @@ The following config keys set common props for corresponding components or globa
 - `inputSearch`: [Input.Search](../input/docs.md#inputsearch) (supported since 6.4.0)
 - `textArea`: [Input.TextArea](../input/docs.md#inputtextarea) (supported since 5.15.0)
 - `layout`: [Layout](../layout/docs.md#api) (supported since 5.7.0)
-- `list`: [List](../list/docs.md#api) (supported since 5.7.0)
 - `masonry`: [Masonry](../masonry/docs.md#api) (supported since 6.0.0)
 - `menu`: [Menu](../menu/docs.md#api) (supported since 5.15.0)
 - `mentions`: [Mentions](../mentions/docs.md#api) (supported since 5.13.0)
@@ -120,7 +119,6 @@ The following config keys set common props for corresponding components or globa
 - `progress`: [Progress](../progress/docs.md#api) (supported since 5.7.0)
 - `radio`: [Radio](../radio/docs.md#api) (supported since 6.0.0)
 - `rate`: [Rate](../rate/docs.md#api) (supported since 5.7.0)
-- `result`: [Result](../result/docs.md#api) (supported since 6.0.0)
 - `ribbon`: [Badge.Ribbon](../badge/docs.md#badgeribbon) (supported since 6.0.0)
 - `skeleton`: [Skeleton](../skeleton/docs.md#api) (supported since 6.0.0)
 - `segmented`: [Segmented](../segmented/docs.md#api) (supported since 6.0.0)
@@ -131,7 +129,6 @@ The following config keys set common props for corresponding components or globa
 - `splitter`: [Splitter](../splitter/docs.md#api) (supported since 5.21.0)
 - `spin`: [Spin](../spin/docs.md#api) (supported since 5.20.0)
 - `statistic`: [Statistic](../statistic/docs.md#api) (supported since 6.0.0)
-- `steps`: [Steps](../steps/docs.md#api) (supported since 5.10.0)
 - `table`: [Table](../table/docs.md#api) (supported since 6.2.0)
 - `tabs`: [Tabs](../tabs/docs.md#api) (supported since 5.14.0)
 - `tag`: [Tag](../tag/docs.md#api) (supported since 5.14.0)
@@ -145,7 +142,6 @@ The following config keys set common props for corresponding components or globa
 - `transfer`: [Transfer](../transfer/docs.md#api) (supported since 5.7.0)
 - `tree`: [Tree](../tree/docs.md#api) (supported since 6.0.0)
 - `treeSelect`: [TreeSelect](../tree-select/docs.md#api) (supported since 5.19.0)
-- `typography`: [Typography](../typography/docs.md#api) (supported since 6.4.0)
 - `upload`: [Upload](../upload/docs.md#api) (supported since 5.27.0)
 - `watermark`: [Watermark](../watermark/docs.md#api) (supported since 6.0.0)
 - `wave`: [WaveConfig](#waveconfig) (supported since 5.8.0)
@@ -170,7 +166,7 @@ See FAQ [Date-related-components-locale-is-not-working?](../../docs/react/faq.md
 
 ### Modal throw error when setting `getPopupContainer`? {#faq-get-popup-container}
 
-Related issue: <https://github.com/yuce-design/yuce-design/issues/19974>
+Related issue: <https://github.com/sue-design/sue-design/issues/19974>
 
 When you config `getPopupContainer` to parentNode globally, Modal will throw error of `triggerNode is undefined` because it did not have a triggerNode. You can try the [fix](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a) below.
 
@@ -194,7 +190,7 @@ antd will dynamic create React instance by `ReactDOM.render` when call message m
 
 ### Locale is not working with Vite in production mode? {#faq-vite-locale-not-work}
 
-Related issue: [#39045](https://github.com/yuce-design/yuce-design/issues/39045)
+Related issue: [#39045](https://github.com/sue-design/sue-design/issues/39045)
 
 In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
 

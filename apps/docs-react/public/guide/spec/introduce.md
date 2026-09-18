@@ -1,4 +1,4 @@
-# Yuce Design
+# Sue Design
 
 <div style="text-align:center;margin:40px 0;">
   <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*P0S-QIRUbsUAAAAAAAAAAABkARQnAQ">
@@ -26,17 +26,17 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 
 [React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
 
-- [Yuce Design of React](/docs/react/introduce) (official implementation)
-- [NG-ZORRO - Yuce Design of Angular](http://ng.ant.design) (community implementation)
-- [NG-ZORRO-MOBILE - Yuce Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
-- [Yuce Design of Vue](http://antdv.com) (community implementation)
-- [Yuce Design Vue Next](https://www.antdv-next.com) (community implementation)
-- [Yuce Design Blazor](https://antblazor.com/) (community implementation)
-- [San UI Toolkit for Yuce Design](https://ecomfe.github.io/santd) (community implementation)
+- [Sue Design of React](/docs/react/introduce) (official implementation)
+- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design) (community implementation)
+- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
+- [Sue Design of Vue](http://antdv.com) (community implementation)
+- [Sue Design Vue Next](https://www.antdv-next.com) (community implementation)
+- [Sue Design Blazor](https://antblazor.com/) (community implementation)
+- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
 - [antizer (ClojureScript)](https://github.com/priornix/antizer) (community implementation)
-- [AtomUI - Yuce Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
+- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
 
-## Who's using Yuce Design
+## Who's using Sue Design
 
 - [Ant Financial](http://www.antgroup.com/index.htm?locale=en_US)
 - [Alibaba](http://www.alibaba.com/)
@@ -46,17 +46,17 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 - [Meituan](http://www.meituan.com)
 - [Didi](http://www.xiaojukeji.com/)
 - [Eleme](https://www.ele.me/)
-- [Other Users](https://github.com/yuce-design/yuce-design/issues/477)
+- [Other Users](https://github.com/sue-design/sue-design/issues/477)
 
-> If your company or products use Yuce Design, and you'd like to be added to this growing list, click [here](https://github.com/yuce-design/yuce-design/issues/477) to leave us a message.
+> If your company or products use Sue Design, and you'd like to be added to this growing list, click [here](https://github.com/sue-design/sue-design/issues/477) to leave us a message.
 
 ## Words From Community
 
 - Hacker News: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Yuce Design](https://alligator.io/react/beautiful-uis-yuce-design/)
-- [Introduction to Yuce Design](https://blog.logrocket.com/introduction-to-yuce-design/)
-- [Build a React App with Yuce Design Principles](https://developer.okta.com/blog/2020/09/16/yuce-design-react-app)
+- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
+- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
+- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
 
 ## How to Contribute
 
-Contributions to Yuce Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Yuce Design - please don't hesitate to reach out to us [here](https://github.com/yuce-design/yuce-design/issues).
+Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us [here](https://github.com/sue-design/sue-design/issues).

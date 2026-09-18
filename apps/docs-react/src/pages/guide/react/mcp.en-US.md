@@ -7,7 +7,7 @@ title: MCP Server
 tag: New
 ---
 
-This guide explains how to use Yuce Design with AI tools through Model Context Protocol (MCP).
+This guide explains how to use Sue Design with AI tools through Model Context Protocol (MCP).
 
 ## What is MCP?
 
@@ -15,7 +15,7 @@ This guide explains how to use Yuce Design with AI tools through Model Context P
 
 ## Official MCP Server
 
-Starting from [`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
+Starting from [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
 
 ### Tools
 
@@ -34,7 +34,7 @@ Starting from [`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cl
 
 | Prompt                | Description                                     |
 | --------------------- | ----------------------------------------------- |
-| `antd-expert`         | Positions the agent as an Yuce Design specialist |
+| `antd-expert`         | Positions the agent as an Sue Design specialist |
 | `antd-page-generator` | Assists with component-based page creation      |
 
 ### Configuration
@@ -46,13 +46,13 @@ Add the MCP server to your IDE configuration:
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp"]
+      "args": ["-y", "@sue-design/cli", "mcp"]
     }
   }
 }
 ```
 
-Or if you have the CLI installed globally (`npm i -g @yuce-design/cli`):
+Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 
 ```json
 {
@@ -72,7 +72,7 @@ You can pin a specific antd version with additional args:
   "mcpServers": {
     "antd": {
       "command": "npx",
-      "args": ["-y", "@yuce-design/cli", "mcp", "--version", "5.20.0"]
+      "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
   }
 }
@@ -95,15 +95,15 @@ Supported clients are `claude`, `cursor`, `vscode`, and `codex`. Setup modes are
 
 | Tool | Description | Configuration |
 | --- | --- | --- |
-| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
-| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@yuce-design/cli", "mcp"] } } }` |
+| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## Community MCP Server
 
@@ -111,7 +111,7 @@ You can also use the community-maintained MCP server: [`@jzone-mcp/antd-componen
 
 This MCP server provides the following capabilities:
 
-- **list-components** - List all available Yuce Design components
+- **list-components** - List all available Sue Design components
 - **get-component-docs** - Get detailed documentation for a specific component
 - **list-component-examples** - Get code examples for a component
 - **get-component-changelog** - Get the changelog for a component
@@ -139,7 +139,7 @@ If your AI tool doesn't support MCP, you can use our [LLMs.txt](/docs/react/llms
 ## Learn More
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io/)
-- [Yuce Design CLI](/docs/react/cli)
-- [@yuce-design/cli on GitHub](https://github.com/yuce-design/yuce-design-cli)
-- [Yuce Design LLMs.txt Guide](/docs/react/llms)
+- [Sue Design CLI](/docs/react/cli)
+- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [@jzone-mcp/antd-components-mcp on npm](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)

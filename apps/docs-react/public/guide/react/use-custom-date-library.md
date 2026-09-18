@@ -1,6 +1,6 @@
 # Advanced
 
-By default, Yuce Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
+By default, Sue Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
 
 You might want to use another date library (**Ant design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
 
@@ -92,11 +92,11 @@ Modify `src/App.tsx`,import `moment` and custom component.
 
 ## antd-moment-webpack-plugin
 
-We also provide another implementation, which we provide with `@yuce-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@yuce-design/moment-webpack-plugin](https://github.com/yuce-design/antd-moment-webpack-plugin).
+We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin).
 
 ```js
 // webpack-config.js
-const AntdMomentWebpackPlugin = require('@yuce-design/moment-webpack-plugin');
+const AntdMomentWebpackPlugin = require('@sue-design/moment-webpack-plugin');
 
 module.exports = {
   // ...

@@ -19,7 +19,7 @@ export default defineConfig(
         rolldownOptions: {
           external: isUmd ? ['vue', /^dayjs/] : ['vue'],
           output: {
-            entryFileNames: isUmd ? 'antd-with-locales.js' : 'antd-with-locales.esm.js',
+            entryFileNames: isUmd ? 'design-web-vue-with-locales.js' : 'design-web-vue-with-locales.esm.js',
             exports: 'named',
             ...(isUmd
               ? {
@@ -41,8 +41,8 @@ export default defineConfig(
         lib: {
           entry: 'src/index.with-locales.ts',
           formats: [format],
-          ...(isUmd ? { name: 'antd' } : {}),
-          fileName: () => (isUmd ? 'antd-with-locales.js' : 'antd-with-locales.esm.js'),
+          ...(isUmd ? { name: 'SueDesignWebVue' } : {}),
+          fileName: () => (isUmd ? 'design-web-vue-with-locales.js' : 'design-web-vue-with-locales.esm.js'),
         },
       },
     } as UserConfig

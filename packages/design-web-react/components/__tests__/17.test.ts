@@ -1,4 +1,4 @@
-jest.mock('../_util/getReactMajorVersionCanDelMe', () => {
+jest.mock('../_util/getReactMajorVersion', () => {
   return () => 17;
 });
 
@@ -11,7 +11,7 @@ describe('antd legacy', () => {
     });
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: version] antd v6 no longer supports React versions below 18. Please upgrade to React 18 or higher.',
+      'Warning: [antd: version] @sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.',
     );
   });
 });

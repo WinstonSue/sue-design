@@ -138,7 +138,6 @@ const {
 - `inputSearch`：[Input.Search](/components/input-cn#inputsearch)（自 6.4.0 起支持）
 - `textArea`：[Input.TextArea](/components/input-cn#inputtextarea)（自 5.15.0 起支持）
 - `layout`：[Layout](/components/layout-cn#api)（自 5.7.0 起支持）
-- `list`：[List](/components/list-cn#api)（自 5.7.0 起支持）
 - `masonry`：[Masonry](/components/masonry-cn#api)（自 6.0.0 起支持）
 - `menu`：[Menu](/components/menu-cn#api)（自 5.15.0 起支持）
 - `mentions`：[Mentions](/components/mentions-cn#api)（自 5.13.0 起支持）
@@ -149,7 +148,6 @@ const {
 - `progress`：[Progress](/components/progress-cn#api)（自 5.7.0 起支持）
 - `radio`：[Radio](/components/radio-cn#api)（自 6.0.0 起支持）
 - `rate`：[Rate](/components/rate-cn#api)（自 5.7.0 起支持）
-- `result`：[Result](/components/result-cn#api)（自 6.0.0 起支持）
 - `ribbon`：[Badge.Ribbon](/components/badge-cn#badgeribbon)（自 6.0.0 起支持）
 - `skeleton`：[Skeleton](/components/skeleton-cn#api)（自 6.0.0 起支持）
 - `segmented`：[Segmented](/components/segmented-cn#api)（自 6.0.0 起支持）
@@ -160,7 +158,6 @@ const {
 - `splitter`：[Splitter](/components/splitter-cn#api)（自 5.21.0 起支持）
 - `spin`：[Spin](/components/spin-cn#api)（自 5.20.0 起支持）
 - `statistic`：[Statistic](/components/statistic-cn#api)（自 6.0.0 起支持）
-- `steps`：[Steps](/components/steps-cn#api)（自 5.10.0 起支持）
 - `table`：[Table](/components/table-cn#api)（自 6.2.0 起支持）
 - `tabs`：[Tabs](/components/tabs-cn#api)（自 5.14.0 起支持）
 - `tag`：[Tag](/components/tag-cn#api)（自 5.14.0 起支持）
@@ -174,7 +171,6 @@ const {
 - `transfer`：[Transfer](/components/transfer-cn#api)（自 5.7.0 起支持）
 - `tree`：[Tree](/components/tree-cn#api)（自 6.0.0 起支持）
 - `treeSelect`：[TreeSelect](/components/tree-select-cn#api)（自 5.19.0 起支持）
-- `typography`：[Typography](/components/typography-cn#api)（自 6.4.0 起支持）
 - `upload`：[Upload](/components/upload-cn#api)（自 5.27.0 起支持）
 - `watermark`：[Watermark](/components/watermark-cn#api)（自 6.0.0 起支持）
 - `wave`：[WaveConfig](#waveconfig)（自 5.8.0 起支持）
@@ -199,7 +195,7 @@ const {
 
 ### 配置 `getPopupContainer` 导致 Modal 报错？ {#faq-get-popup-container}
 
-相关 issue：<https://github.com/yuce-design/yuce-design/issues/19974>
+相关 issue：<https://github.com/sue-design/sue-design/issues/19974>
 
 当如下全局设置 `getPopupContainer` 为触发节点的 parentNode 时，由于 Modal 的用法不存在 `triggerNode`，这样会导致 `triggerNode is undefined` 的报错，需要增加一个[判断条件](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a)。
 
@@ -223,7 +219,7 @@ const {
 
 ### Vite 生产模式打包后国际化 locale 设置不生效？ {#faq-vite-locale-not-work}
 
-相关 issue：[#39045](https://github.com/yuce-design/yuce-design/issues/39045)
+相关 issue：[#39045](https://github.com/sue-design/sue-design/issues/39045)
 
 由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `antd/es/locale` 目录下引入 esm 格式的 locale 文件。
 

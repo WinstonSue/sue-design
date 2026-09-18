@@ -1,4 +1,4 @@
-import getReactMajorVersion from './_util/getReactMajorVersionCanDelMe';
+import getReactMajorVersion from './_util/getReactMajorVersion';
 import warning from './_util/warning';
 
 export type { Breakpoint } from './_util/responsiveObserver';
@@ -6,6 +6,8 @@ export type { GetProp, GetProps, GetRef } from './_util/type';
 
 export { default as Affix } from './affix';
 export type { AffixProps, AffixRef } from './affix';
+export { SueIcon } from './_util/icon';
+export type { SueIconProps } from './_util/icon';
 export { default as Alert } from './alert';
 export type { AlertProps, ErrorBoundaryProps } from './alert';
 export { default as Anchor } from './anchor';

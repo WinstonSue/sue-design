@@ -5,7 +5,7 @@ import { FastColor } from '@ant-design/fast-color';
 
 import { AggregationColor } from '../../color-picker/color';
 import { isBright } from '../../color-picker/components/ColorPresets';
-import { resetComponent } from '../../style';
+import { resetComponent, resetLucideSvg } from '../../style';
 import type { FullToken, GenerateStyle, GenStyleFn, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
 
@@ -153,6 +153,7 @@ const genBaseStyle: GenerateStyle<TagToken, CSSInterpolation> = (token) => {
       // 0.2em across typical fonts), keeping it centred at any icon size.
       // Only matches a bare `<svg>`: an `.sue-icon` keeps its `<svg>` one level deeper.
       '> svg': {
+        ...resetLucideSvg(),
         verticalAlign: 'middle',
         marginBlockEnd: '0.2em',
       },

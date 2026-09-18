@@ -137,7 +137,6 @@ The following config keys set common props for corresponding components or globa
 - `inputSearch`: [Input.Search](/components/input#inputsearch) (supported since 6.4.0)
 - `textArea`: [Input.TextArea](/components/input#inputtextarea) (supported since 5.15.0)
 - `layout`: [Layout](/components/layout#api) (supported since 5.7.0)
-- `list`: [List](/components/list#api) (supported since 5.7.0)
 - `masonry`: [Masonry](/components/masonry#api) (supported since 6.0.0)
 - `menu`: [Menu](/components/menu#api) (supported since 5.15.0)
 - `mentions`: [Mentions](/components/mentions#api) (supported since 5.13.0)
@@ -148,7 +147,6 @@ The following config keys set common props for corresponding components or globa
 - `progress`: [Progress](/components/progress#api) (supported since 5.7.0)
 - `radio`: [Radio](/components/radio#api) (supported since 6.0.0)
 - `rate`: [Rate](/components/rate#api) (supported since 5.7.0)
-- `result`: [Result](/components/result#api) (supported since 6.0.0)
 - `ribbon`: [Badge.Ribbon](/components/badge#badgeribbon) (supported since 6.0.0)
 - `skeleton`: [Skeleton](/components/skeleton#api) (supported since 6.0.0)
 - `segmented`: [Segmented](/components/segmented#api) (supported since 6.0.0)
@@ -159,7 +157,6 @@ The following config keys set common props for corresponding components or globa
 - `splitter`: [Splitter](/components/splitter#api) (supported since 5.21.0)
 - `spin`: [Spin](/components/spin#api) (supported since 5.20.0)
 - `statistic`: [Statistic](/components/statistic#api) (supported since 6.0.0)
-- `steps`: [Steps](/components/steps#api) (supported since 5.10.0)
 - `table`: [Table](/components/table#api) (supported since 6.2.0)
 - `tabs`: [Tabs](/components/tabs#api) (supported since 5.14.0)
 - `tag`: [Tag](/components/tag#api) (supported since 5.14.0)
@@ -173,7 +170,6 @@ The following config keys set common props for corresponding components or globa
 - `transfer`: [Transfer](/components/transfer#api) (supported since 5.7.0)
 - `tree`: [Tree](/components/tree#api) (supported since 6.0.0)
 - `treeSelect`: [TreeSelect](/components/tree-select#api) (supported since 5.19.0)
-- `typography`: [Typography](/components/typography#api) (supported since 6.4.0)
 - `upload`: [Upload](/components/upload#api) (supported since 5.27.0)
 - `watermark`: [Watermark](/components/watermark#api) (supported since 6.0.0)
 - `wave`: [WaveConfig](#waveconfig) (supported since 5.8.0)
@@ -198,7 +194,7 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### Modal throw error when setting `getPopupContainer`? {#faq-get-popup-container}
 
-Related issue: <https://github.com/yuce-design/yuce-design/issues/19974>
+Related issue: <https://github.com/sue-design/sue-design/issues/19974>
 
 When you config `getPopupContainer` to parentNode globally, Modal will throw error of `triggerNode is undefined` because it did not have a triggerNode. You can try the [fix](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a) below.
 
@@ -222,7 +218,7 @@ antd will dynamic create React instance by `ReactDOM.render` when call message m
 
 ### Locale is not working with Vite in production mode? {#faq-vite-locale-not-work}
 
-Related issue: [#39045](https://github.com/yuce-design/yuce-design/issues/39045)
+Related issue: [#39045](https://github.com/sue-design/sue-design/issues/39045)
 
 In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
 

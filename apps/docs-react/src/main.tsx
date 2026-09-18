@@ -1,8 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { StyleProvider } from '@ant-design/cssinjs'
-import ConfigProvider from '@sue/design-web-react/config-provider'
-import zhCN from '@sue/design-web-react/locale/zh_CN'
 import { RouterProvider, createBrowserRouter } from 'react-router-dom'
 import { routes } from './routes'
 import './styles.css'
@@ -15,9 +13,7 @@ const router = createBrowserRouter(routes)
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <StyleProvider hashPriority="high">
-      <ConfigProvider locale={zhCN} theme={{ hashed: false }}>
-        <RouterProvider router={router} />
-      </ConfigProvider>
+      <RouterProvider router={router} />
     </StyleProvider>
   </React.StrictMode>,
 )

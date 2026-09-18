@@ -7,11 +7,11 @@ title: CLI
 tag: New
 ---
 
-本指南介绍如何使用 `@yuce-design/cli` 从命令行查询 Yuce Design 组件知识并分析项目用量。
+本指南介绍如何使用 `@sue-design/cli` 从命令行查询 Sue Design 组件知识并分析项目用量。
 
-## 什么是 Yuce Design CLI？ {#what-is-yuce-design-cli}
+## 什么是 Sue Design CLI？ {#what-is-sue-design-cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 是官方命令行工具，将 Yuce Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
+[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
 
 ## 亮点 {#highlights}
 
@@ -25,10 +25,10 @@ tag: New
 ## 安装 {#install}
 
 ```bash
-npm install -g @yuce-design/cli
+npm install -g @sue-design/cli
 ```
 
-需要 Node.js `>=20.0.0`。也可以使用 `pnpm add -g @yuce-design/cli` 或 `bun add -g @yuce-design/cli` 全局安装。
+需要 Node.js `>=20.0.0`。也可以使用 `pnpm add -g @sue-design/cli` 或 `bun add -g @sue-design/cli` 全局安装。
 
 ## 快速开始 {#quick-start}
 
@@ -67,7 +67,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 #### antd design.md {#design-md}
 
-`antd design.md` 输出 Yuce Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Yuce Design 的视觉语言。
+`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
 
 ```bash
 antd design.md                # 输出完整的 design.md 内容
@@ -78,7 +78,7 @@ antd design.md --lang zh      # 中文描述
 文件内容包括：
 
 - **YAML Front Matter** — 颜色、字体、圆角、间距和核心组件的结构化 Token 定义，支持 `{path.to.token}` 引用语法
-- **设计概览** — Yuce Design 四大设计价值观（自然、确定、有意义、生长）
+- **设计概览** — Sue Design 四大设计价值观（自然、确定、有意义、生长）
 - **颜色系统** — 功能色、预设色板、中性色使用 `rgba()` 的原因
 - **字体排版** — 14px 基础字号、字体栈、两种字重限制
 - **布局** — 4px 网格、间距比例尺、三层表面模型
@@ -102,20 +102,20 @@ antd design.md --lang zh      # 中文描述
 
 | 命令           | 说明                            |
 | -------------- | ------------------------------- |
-| `antd bug`     | 提交 Bug 到 yuce-design 仓库     |
-| `antd bug-cli` | 提交 Bug 到 yuce-design-cli 仓库 |
+| `antd bug`     | 提交 Bug 到 sue-design 仓库     |
+| `antd bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
 
 ### CLI 管理 {#cli-management}
 
 | 命令 | 说明 |
 | --- | --- |
 | `antd mcp` | 启动 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成（Claude Code、Cursor、VS Code 等） |
-| `antd setup` | 为 Claude Code、Cursor、VS Code 或 Codex 接入 Yuce Design MCP/Skill |
+| `antd setup` | 为 Claude Code、Cursor、VS Code 或 Codex 接入 Sue Design MCP/Skill |
 | `antd upgrade` | 将 CLI 升级到最新版本 |
 
-`antd mcp` 命令启动 [Model Context Protocol](https://modelcontextprotocol.io/) 服务器，让 AI 助手可以直接访问 Yuce Design 知识。详细配置参见 [MCP Server](/docs/react/mcp-cn) 指南。
+`antd mcp` 命令启动 [Model Context Protocol](https://modelcontextprotocol.io/) 服务器，让 AI 助手可以直接访问 Sue Design 知识。详细配置参见 [MCP Server](/docs/react/mcp-cn) 指南。
 
-`antd setup` 命令可以写入 MCP 配置、安装内置 Yuce Design Skill，或同时完成两者：
+`antd setup` 命令可以写入 MCP 配置、安装内置 Sue Design Skill，或同时完成两者：
 
 ```bash
 antd setup --client claude
@@ -148,10 +148,10 @@ antd setup --client claude --check
 
 ## 在 AI 工具中的使用 {#usage-with-ai-tools}
 
-CLI 内置 [Skill 文件](https://github.com/yuce-design/yuce-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
+CLI 内置 [Skill 文件](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
 
 ```bash
-npx skills add yuce-design/yuce-design-cli
+npx skills add sue-design/sue-design-cli
 ```
 
 | 工具 | 说明 |
@@ -165,7 +165,7 @@ npx skills add yuce-design/yuce-design-cli
 
 ## 了解更多 {#learn-more}
 
-- [@yuce-design/cli GitHub 仓库](https://github.com/yuce-design/yuce-design-cli)
-- [@yuce-design/cli npm 地址](https://www.npmjs.com/package/@yuce-design/cli)
-- [Yuce Design LLMs.txt 指南](/docs/react/llms-cn)
-- [Yuce Design MCP Server](/docs/react/mcp-cn)
+- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- [@sue-design/cli npm 地址](https://www.npmjs.com/package/@sue-design/cli)
+- [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
+- [Sue Design MCP Server](/docs/react/mcp-cn)

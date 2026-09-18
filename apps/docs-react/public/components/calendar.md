@@ -36,12 +36,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | fullCellRender | Customize cell content | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | The date selected by default | [dayjs](https://day.js.org/) | - |  | × |
-| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/yuce-design/yuce-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
+| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/sue-design/sue-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
 | fullscreen | Whether to display in full-screen | boolean | true |  | × |
 | showWeek | Whether to display week number | boolean | false | 5.23.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | headerRender | Render custom header in panel | function(object:{value: Dayjs, type: 'year' \| 'month', onChange: f(), onTypeChange: f()}) | - |  | × |
-| locale | The calendar's locale | object | [(default)](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | The calendar's locale | object | [(default)](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
 | mode | The display mode of the calendar | `month` \| `year` | `month` |  | × |
 | validRange | To set valid range | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | value | The current selected date | [dayjs](https://day.js.org/) | - |  | × |

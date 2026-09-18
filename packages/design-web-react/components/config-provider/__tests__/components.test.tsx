@@ -31,7 +31,6 @@ import { Col, Row } from '../../grid';
 import Input from '../../input';
 import InputNumber from '../../input-number';
 import Layout from '../../layout';
-import List from '../../list';
 import Menu from '../../menu';
 import Modal from '../../modal';
 import Pagination from '../../pagination';
@@ -46,7 +45,6 @@ import type { SliderTooltipProps } from '../../slider';
 import Slider from '../../slider';
 import Spin from '../../spin';
 import Statistic from '../../statistic';
-import Steps from '../../steps';
 import Switch from '../../switch';
 import type { ColumnsType } from '../../table';
 import Table from '../../table';
@@ -349,25 +347,6 @@ describe('ConfigProvider', () => {
       );
     });
 
-    // List
-    testPair('List', (props) => (
-      <List
-        {...props}
-        itemLayout="horizontal"
-        dataSource={['']}
-        renderItem={() => (
-          <List.Item {...props}>
-            <List.Item.Meta
-              {...props}
-              avatar={<Avatar src="https://api.dicebear.com/10.x/lorelei/svg?seed=9" />}
-              title="Ant Design"
-              description="Ant Design, a design language for background applications, is refined by Ant UED Team"
-            />
-          </List.Item>
-        )}
-      />
-    ));
-
     // Menu
     testPair('Menu', (props) => (
       <Menu {...props} defaultOpenKeys={['bamboo']} mode="inline">
@@ -465,25 +444,6 @@ describe('ConfigProvider', () => {
 
     // Statistic
     testPair('Statistic', (props) => <Statistic {...props} value={0} />);
-
-    // Steps
-    testPair('Steps', (props) => {
-      const myProps = { ...props };
-      if (props.prefixCls) {
-        myProps.iconPrefix = 'prefixIcon';
-      }
-      return (
-        <Steps
-          {...props}
-          items={[
-            {
-              title: 'Bamboo',
-              description: 'Little Light',
-            },
-          ]}
-        />
-      );
-    });
 
     // Switch
     testPair('Switch', (props) => <Switch {...props} />);

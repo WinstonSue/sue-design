@@ -1,10 +1,10 @@
 # Basic Usage
 
-In real project development, besides UI libraries like Yuce Design, you may also need build tools, routing solutions, CSS solutions, data flow solutions, request libraries and request solutions, i18n solutions, permission solutions, Icons solutions, etc. We have launched [Umi](https://umijs.org/), an enterprise application framework based on React, based on the scenarios of business scenarios, which we recommend you to use in your projects.
+In real project development, besides UI libraries like Sue Design, you may also need build tools, routing solutions, CSS solutions, data flow solutions, request libraries and request solutions, i18n solutions, permission solutions, Icons solutions, etc. We have launched [Umi](https://umijs.org/), an enterprise application framework based on React, based on the scenarios of business scenarios, which we recommend you to use in your projects.
 
 Umi is a scalable enterprise front-end application framework and the underlying front-end framework of Ant Group, which has served 10,000+ applications directly or indirectly.
 
-This article will guide you through creating a simple application from scratch using Umi, Yuce Design and [Yuce Design Pro](https://pro.ant.design/).
+This article will guide you through creating a simple application from scratch using Umi, Sue Design and [Sue Design Pro](https://pro.ant.design/).
 
 ## Initialization Project
 
@@ -22,7 +22,7 @@ Select "Simple App" here, because we want to start from "scratch".
 ```bash
 ? Pick Umi App Template › - Use arrow-keys. Return to submit.
 ❯   Simple App
-    Yuce Design Pro
+    Sue Design Pro
     Vue Simple App
 ```
 
@@ -51,10 +51,10 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @yuce-design/pro-components -S
+$ pnpm i antd axios @sue-design/pro-components -S
 ```
 
-`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@yuce-design/pro-components` is the component used to generate the layouts.
+`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
 
 When finished, execute the following command to start the project.
 
@@ -177,8 +177,8 @@ type Product = {
 
 let products: Product[] = [
   { id: '1', name: 'Umi' },
-  { id: '2', name: 'Yuce Design' },
-  { id: '3', name: 'Yuce Design Pro' },
+  { id: '2', name: 'Sue Design' },
+  { id: '3', name: 'Sue Design Pro' },
   { id: '4', name: 'Dva' },
 ];
 
@@ -294,7 +294,7 @@ export default defineConfig({
 Edit `src/layouts/index.tsx` with the following code.
 
 ```tsx
-import { ProLayout } from '@yuce-design/pro-components';
+import { ProLayout } from '@sue-design/pro-components';
 import { Link, Outlet, useAppData, useLocation } from 'umi';
 
 export default function Layout() {
@@ -304,7 +304,7 @@ export default function Layout() {
     <ProLayout
       route={clientRoutes[0]}
       location={location}
-      title="Umi x Yuce Design"
+      title="Umi x Sue Design"
       menuItemRender={(menuItemProps, defaultDom) => {
         if (menuItemProps.isUrl || menuItemProps.children) {
           return defaultDom;
@@ -369,6 +369,6 @@ You can.
 - Visit [Umi official website](https://umijs.org/)
 - Learn about [Umi's Routing](https://umijs.org/docs/guides/routes)
 - Learn about [Umi Max](https://umijs.org/docs/max/introduce), which is more integrated than Umi
-- Learn about the out-of-the-box middle and backend scaffolding [Yuce Design Pro](https://pro.ant.design/)
+- Learn about the out-of-the-box middle and backend scaffolding [Sue Design Pro](https://pro.ant.design/)
 - Learn about advanced layouts [ProLayout](https://procomponents.ant.design/components/layout)
 - Learn about advanced tables [ProTable](https://procomponents.ant.design/components/table)

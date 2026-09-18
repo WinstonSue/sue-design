@@ -2,9 +2,9 @@ import * as React from 'react';
 import { clsx } from 'clsx';
 
 import { useComponentConfig } from '../config-provider/context';
-import type { TextProps } from '../typography/Text';
-import Text from '../typography/Text';
-import Title from '../typography/Title';
+import type { TextProps } from './typography/Text';
+import Text from './typography/Text';
+import Title from './typography/Title';
 import { devUseWarning } from '../_util/warning';
 
 const TITLE_ELE_LIST = [1, 2, 3, 4, 5, 6] as const;
