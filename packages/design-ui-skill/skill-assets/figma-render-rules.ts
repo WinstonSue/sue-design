@@ -31,7 +31,6 @@ export const figmaRenderRules = {
     ...renderRuleGroup({ renderMode: "INSTANCE", childLayout: "NONE", fallbackToNameMatch: true }, [
       ["Button", "default"],
       ["FloatButton", "default"],
-      ["Icon", "outlined"],
       ["EditableText", "text"],
       ["Divider", "horizontal"],
       ["Dropdown", "hover"],

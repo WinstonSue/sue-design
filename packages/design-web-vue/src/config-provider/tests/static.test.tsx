@@ -1,5 +1,5 @@
+import { Smile } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { SmileOutlined } from '../../_util/icons'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import ConfigProvider from '..'
 import { ATTR_MARK } from '../../../../cssinjs/src/StyleContext'
@@ -84,13 +84,13 @@ describe('config-provider static methods', () => {
     Modal.confirm({
       title: 'modal title',
       content: 'modal content',
-      icon: <SmileOutlined />,
+      icon: <Smile  />,
     })
 
     await waitFakeTimer(1, 5)
 
     const iconStyles = Array.from(document.querySelectorAll('style'))
-      .filter(style => style.innerHTML.includes('.sueicon') && style.innerHTML.includes('@layer antd'))
+      .filter(style => style.innerHTML.includes('.sue-icon') && style.innerHTML.includes('@layer antd'))
 
     expect(iconStyles.length).toBeGreaterThan(0)
   })

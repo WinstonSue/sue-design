@@ -1,4 +1,4 @@
-import { ClockCircleOutlined, NotificationOutlined } from '../../_util/icons'
+import { Bell, Clock } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { h } from 'vue'
 import Badge from '..'
@@ -75,7 +75,7 @@ describe('badge', () => {
     const wrapper = mount(Badge, {
       props: { dot: true },
       slots: {
-        default: () => h(NotificationOutlined),
+        default: () => h(Bell),
       },
     })
     expect(wrapper.find('.sue-badge-dot').exists()).toBe(true)
@@ -154,10 +154,10 @@ describe('badge', () => {
     const wrapper = mount(Badge, {
       slots: {
         default: () => h(Avatar, { shape: 'square', size: 'large' }),
-        count: () => h(ClockCircleOutlined, { style: { color: '#f5222d' } }),
+        count: () => h(Clock, { style: { color: '#f5222d' } }),
       },
     })
-    expect(wrapper.find('.anticon-clock-circle').exists()).toBe(true)
+    expect(wrapper.find('.lucide-clock').exists()).toBe(true)
   })
 
   it('should render as standalone without wrapper', () => {

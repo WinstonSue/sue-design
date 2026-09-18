@@ -1,9 +1,10 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis } from '@lucide/vue'
 import type { MenuInfo, MenuItemProps, RenderIconInfo, SelectInfo, MenuProps as VcMenuProps } from './core'
 import type { CSSProperties, SlotsType } from 'vue'
 import type { VueNode } from '../_util/type.ts'
 import type { ItemType } from './interface.ts'
 import type { MenuContextProps, MenuTheme } from './MenuContext'
-import { EllipsisOutlined } from '../_util/icons'
 import VcMenu from './core'
 import { clsx } from '../_util/core'
 import { filterEmpty } from '../_util/core/props-util'
@@ -358,7 +359,7 @@ const InternalMenu = defineComponent<
           <MenuContextProvider value={contextValue.value as any}>
             <VcMenu
               getPopupContainer={_getPopupContainer}
-              overflowedIndicator={<EllipsisOutlined />}
+              overflowedIndicator={<SueIcon icon={Ellipsis} />}
               overflowedIndicatorPopupClassName={
                 clsx(
                   prefixCls.value,

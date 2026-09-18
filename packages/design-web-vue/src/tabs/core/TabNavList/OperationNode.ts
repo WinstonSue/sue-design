@@ -14,7 +14,6 @@ import { computed, h, ref, toRefs, useTemplateRef, watch } from 'vue'
 import { getRemovable } from '../utils'
 import AddButton from './AddButton'
 
-
 export default /*@__PURE__*/_defineComponent({
   __name: 'OperationNode',
   props: {

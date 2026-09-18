@@ -9,7 +9,8 @@ You can customize the [semantic dom](#semantic-dom) style of the ContextMenu by 
 ```vue
 <script setup lang="ts">
 import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { LogoutOutlined, SettingOutlined, theme } from '@sue/design-web-vue'
+import { LogOut, Settings } from '@lucide/vue'
+import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()
@@ -22,7 +23,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
   },
   {
     type: 'divider',
@@ -30,7 +31,7 @@ const items: MenuItemType[] = [
   {
     key: '3',
     label: 'Logout',
-    icon: LogoutOutlined,
+    icon: LogOut,
     danger: true,
   },
 ]

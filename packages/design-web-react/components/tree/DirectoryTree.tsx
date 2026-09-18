@@ -1,7 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { File, Folder, FolderOpen } from 'lucide-react'
 import * as React from 'react';
-import FileOutlined from '@ant-design/icons/FileOutlined';
-import FolderOpenOutlined from '@ant-design/icons/FolderOpenOutlined';
-import FolderOutlined from '@ant-design/icons/FolderOutlined';
+
 import { conductExpandParent, convertDataToEntities, convertTreeToData } from '@rc-component/tree';
 import type RcTree from '@rc-component/tree';
 import type { BasicDataNode, DataNode, EventDataNode } from '@rc-component/tree';
@@ -31,9 +31,9 @@ export interface DirectoryTreeState {
 function getIcon(props: AntdTreeNodeAttribute): React.ReactNode {
   const { isLeaf, expanded } = props;
   if (isLeaf) {
-    return <FileOutlined />;
+    return <SueIcon icon={File} />;
   }
-  return expanded ? <FolderOpenOutlined /> : <FolderOutlined />;
+  return expanded ? <SueIcon icon={FolderOpen} /> : <SueIcon icon={Folder} />;
 }
 
 function getTreeData({ treeData, children }: DirectoryTreeProps) {

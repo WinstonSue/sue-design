@@ -10,8 +10,9 @@ Use when you want to guide users through a product.
 The most basic usage.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -52,7 +53,7 @@ const steps: TourStepItem[] = [
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>
@@ -73,8 +74,9 @@ const steps: TourStepItem[] = [
 Use `mask={false}` to make Tour non-modal. At the meantime it is recommended to use with `type="primary"` to emphasize the guide itself.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -114,7 +116,7 @@ const steps: TourStepItem[] = [
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>
@@ -175,8 +177,9 @@ const steps: TourStepItem[] = [
 Custom mask style.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -231,7 +234,7 @@ const steps: TourStepItem[] = [
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>
@@ -252,8 +255,9 @@ const steps: TourStepItem[] = [
 Custom indicator.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -298,7 +302,7 @@ function indicatorsRender(current: number, total: number) {
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>
@@ -313,8 +317,9 @@ function indicatorsRender(current: number, total: number) {
 Custom action.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { Button } from '@sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
@@ -383,7 +388,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>

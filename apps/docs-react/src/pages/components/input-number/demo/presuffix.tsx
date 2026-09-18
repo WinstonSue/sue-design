@@ -1,5 +1,6 @@
+import { User } from 'lucide-react'
 import React from 'react';
-import { UserOutlined } from '@ant-design/icons';
+;
 import { Flex, InputNumber, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -8,7 +9,7 @@ const App: React.FC = () => (
 
     <Space.Compact block>
       <Space.Addon>
-        <UserOutlined />
+        <User  />
       </Space.Addon>
       <InputNumber prefix="￥" style={{ width: '100%' }} />
     </Space.Compact>

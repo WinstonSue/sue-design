@@ -8,13 +8,13 @@ This will simply display a red badge, without a specific count. If count equals 
 
 ```vue
 <script setup lang="ts">
-import { NotificationOutlined } from '@sue/design-web-vue'
+import { Bell } from '@lucide/vue'
 </script>
 
 <template>
   <sue-space>
     <sue-badge dot>
-      <NotificationOutlined style="font-size: 16px" />
+      <Bell style="font-size: 16px" />
     </sue-badge>
     <sue-badge dot>
       <a href="#">Link something</a>

@@ -8,7 +8,7 @@ Custom Size.
 
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@sue/design-web-vue'
+import { Minus, Plus } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const size = shallowRef(160)
@@ -41,13 +41,13 @@ function decline() {
   <sue-space-compact class="mb-16px">
     <sue-button :disabled="size <= MIN_SIZE" @click="decline">
       <template #icon>
-        <MinusOutlined />
+        <Minus />
       </template>
       Smaller
     </sue-button>
     <sue-button :disabled="size >= MAX_SIZE" @click="increase">
       <template #icon>
-        <PlusOutlined />
+        <Plus />
       </template>
       Larger
     </sue-button>

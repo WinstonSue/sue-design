@@ -224,10 +224,11 @@ function handleAfterClose() {
 A relevant icon makes information clearer and more friendly.
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const icon = () => h(SmileOutlined)
+const icon = () => h(Smile)
 </script>
 
 <template>
@@ -341,10 +342,11 @@ Custom action.
 Custom component token.
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const icon = () => h(SmileOutlined)
+const icon = () => h(Smile)
 </script>
 
 <template>

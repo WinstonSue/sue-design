@@ -19,7 +19,7 @@ Note:
 ```vue
 <script setup lang="ts">
 import type { TransferEmits } from '@sue/design-web-vue'
-import { DoubleLeftOutlined, DoubleRightOutlined } from '@sue/design-web-vue'
+import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
 import { Button, message } from '@sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
@@ -86,7 +86,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleRightOutlined),
+      icon: h(ChevronsRight),
       loading: loadingRight.value,
       disabled: rightButtonDisabled.value,
       onClick: handleRightButtonClick,
@@ -97,7 +97,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleLeftOutlined),
+      icon: h(ChevronsLeft),
       loading: loadingLeft.value,
       disabled: leftButtonDisabled.value,
       onClick: handleLeftButtonClick,

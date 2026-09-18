@@ -1,11 +1,12 @@
+import { CircleHelp } from 'lucide-react'
 import React from 'react';
-import { QuestionCircleOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>
-    <FloatButton icon={<QuestionCircleOutlined />} type="primary" style={{ insetInlineEnd: 24 }} />
-    <FloatButton icon={<QuestionCircleOutlined />} type="default" style={{ insetInlineEnd: 94 }} />
+    <FloatButton icon={<CircleHelp  />} type="primary" style={{ insetInlineEnd: 24 }} />
+    <FloatButton icon={<CircleHelp  />} type="default" style={{ insetInlineEnd: 94 }} />
   </>
 );
 

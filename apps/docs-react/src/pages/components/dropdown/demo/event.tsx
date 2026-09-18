@@ -1,5 +1,6 @@
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Dropdown, message, Space } from '@sue/design-web-react';
 
@@ -32,7 +33,7 @@ const App: React.FC = () => {
         <a onClick={(e) => e.preventDefault()}>
           <Space>
             Hover me, Click menu item
-            <DownOutlined />
+            <ChevronDown  />
           </Space>
         </a>
       </Dropdown>

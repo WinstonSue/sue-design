@@ -7,14 +7,9 @@ Show the dynamic switching mode (between `inline` and `vertical`).
 </docs>
 
 <script setup lang="ts">
+import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')
@@ -23,18 +18,18 @@ const theme = ref<'dark' | 'light'>('light')
 const items: MenuItemType[] = [
   {
     key: '1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
   },
   {
     key: '2',
-    icon: CalendarOutlined,
+    icon: Calendar,
     label: 'Navigation Two',
   },
   {
     key: 'sub1',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '3', label: 'Option 3' },
       { key: '4', label: 'Option 4' },
@@ -51,7 +46,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '7', label: 'Option 7' },
       { key: '8', label: 'Option 8' },
@@ -61,7 +56,7 @@ const items: MenuItemType[] = [
   },
   {
     key: 'link',
-    icon: LinkOutlined,
+    icon: Link,
     label: h(
       'a',
       {

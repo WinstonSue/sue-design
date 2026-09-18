@@ -1,5 +1,6 @@
+import { Upload as UploadIcon } from 'lucide-react'
 import React, { useEffect, useState } from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import type { UploadFile, UploadProps } from '@sue/design-web-react';
 import { App, Button, Form, Upload } from '@sue/design-web-react';
 
@@ -99,7 +100,7 @@ const AliyunOSSUpload: React.FC<Readonly<AliyunOSSUploadProps>> = ({ value, onCh
 
   return (
     <Upload {...uploadProps}>
-      <Button icon={<UploadOutlined />}>Click to Upload</Button>
+      <Button icon={<UploadIcon  />}>Click to Upload</Button>
     </Upload>
   );
 };

@@ -7,7 +7,8 @@ You can add an icon beside the slider to make it meaningful.
 </docs>
 
 <script setup lang="ts">
-import { FrownOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Frown, Smile } from '@lucide/vue'
 import { computed, ref } from 'vue'
 
 const props = defineProps<{
@@ -26,9 +27,9 @@ const nextColorCls = computed(() => (value.value >= mid.value ? 'icon-wrapper-ac
 
 <template>
   <div class="icon-wrapper">
-    <FrownOutlined :class="preColorCls" />
+    <Frown :class="preColorCls" />
     <sue-slider v-model:value="value" :min="min" :max="max" />
-    <SmileOutlined :class="nextColorCls" />
+    <Smile :class="nextColorCls" />
   </div>
 </template>
 

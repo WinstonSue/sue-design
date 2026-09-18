@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { FileText, X } from 'lucide-react'
 import React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import FileTextOutlined from '@ant-design/icons/FileTextOutlined';
+
 import CSSMotion from '@rc-component/motion';
 import { useControlledState, useEvent } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -76,7 +77,7 @@ const FloatButtonGroup: React.FC<Readonly<FloatButtonGroupProps>> = (props) => {
     shape = 'circle',
     type = 'default',
     placement,
-    icon = <FileTextOutlined />,
+    icon = <SueIcon icon={FileText} />,
     closeIcon,
     trigger,
     children,
@@ -97,7 +98,7 @@ const FloatButtonGroup: React.FC<Readonly<FloatButtonGroupProps>> = (props) => {
     style: contextStyle,
   } = useComponentConfig('floatButtonGroup');
 
-  const mergedCloseIcon = closeIcon ?? contextCloseIcon ?? <CloseOutlined />;
+  const mergedCloseIcon = closeIcon ?? contextCloseIcon ?? <SueIcon icon={X} />;
 
   const prefixCls = getPrefixCls(floatButtonPrefixCls, customizePrefixCls);
   const rootCls = useCSSVarCls(prefixCls);

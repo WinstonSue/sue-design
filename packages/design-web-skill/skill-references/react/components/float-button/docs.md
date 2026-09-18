@@ -56,7 +56,7 @@ Common props ref：[Common props](../../docs/react/common-props.md)
 | Property | Description | Type | Default | Version | [Global Config](../config-provider/docs.md#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | open | Whether the menu is visible or not, use it with trigger | boolean | - |  | × |
-| closeIcon | Customize close button icon | React.ReactNode | `<CloseOutlined />` |  | 5.16.0 |
+| closeIcon | Customize close button icon | React.ReactNode | `<X />` |  | 5.16.0 |
 | placement | Customize menu animation placement | `top` \| `left` \| `right` \| `bottom` | `top` | 5.21.0 | × |
 | shape | Setting button shape of children | `circle` \| `square` | `circle` |  | × |
 | trigger | Which action can trigger menu open/close | `click` \| `hover` | - |  | × |

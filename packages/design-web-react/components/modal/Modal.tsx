@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { X } from 'lucide-react'
 import * as React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
+
 import Dialog from '@rc-component/dialog';
 import type { DialogProps } from '@rc-component/dialog';
 import { composeRef, omit } from '@rc-component/util';
@@ -170,7 +172,7 @@ const Modal: React.FC<ModalProps> = (props) => {
     pickClosable(modalContext),
     {
       closable: true,
-      closeIcon: <CloseOutlined className={`${prefixCls}-close-icon`} />,
+      closeIcon: <SueIcon icon={X} className={`${prefixCls}-close-icon`} />,
       closeIconRender: (icon) => renderCloseIcon(prefixCls, icon),
     },
   );

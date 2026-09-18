@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React, { useEffect } from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 
 import App from '..';
 import mountTest from '../../../tests/shared/mountTest';
@@ -200,14 +201,14 @@ describe('App', () => {
     it('should work by default', () => {
       const { container } = render(
         <App>
-          <SmileOutlined />
+          <Smile  />
         </App>,
       );
 
-      expect(container.querySelector('.anticon')).toBeTruthy();
+      expect(container.querySelector('.lucide')).toBeTruthy();
       const dynamicStyles = Array.from(document.querySelectorAll('style[data-css-hash]'));
-      // Self-contained .anticon style
-      const regex = /(?:^|\})\s*\.anticon\s*{[^}]*}/;
+      // Self-contained .sue-icon style
+      const regex = /(?:^|\})\s*\.sue-icon\s*{[^}]*}/;
       expect(
         dynamicStyles.some((style) => {
           const { innerHTML } = style;

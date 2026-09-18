@@ -1,5 +1,6 @@
+import { Search as SearchIcon } from 'lucide-react'
 import React from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 
 import ConfigProvider from '..';
 import { render } from '../../../tests/utils';
@@ -33,7 +34,7 @@ describe('ConfigProvider.button', () => {
   it('ConfigProvider button styles', () => {
     const { container } = render(
       <ConfigProvider button={{ styles: { icon: { fontSize: 14 } } }}>
-        <Button icon={<SearchOutlined />} />
+        <Button icon={<SearchIcon  />} />
       </ConfigProvider>,
     );
     const item = container.querySelector<HTMLElement>('.ant-btn-icon');
@@ -43,7 +44,7 @@ describe('ConfigProvider.button', () => {
   it('ConfigProvider button classNames', () => {
     const { container } = render(
       <ConfigProvider button={{ classNames: { icon: 'icon-custom-class' } }}>
-        <Button icon={<SearchOutlined />} />
+        <Button icon={<SearchIcon  />} />
       </ConfigProvider>,
     );
 

@@ -103,30 +103,31 @@ const loading = ref(false)
 ### Custom spinning indicator
 Use custom loading indicator.
 ```vue
+import { Loader2 } from '@lucide/vue'
 <script setup lang="ts">
-import { LoadingOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-flex align="center" gap="middle">
     <sue-spin size="small">
       <template #indicator>
-        <LoadingOutlined spin />
+        <Loader2 spin />
       </template>
     </sue-spin>
     <sue-spin>
       <template #indicator>
-        <LoadingOutlined spin />
+        <Loader2 spin />
       </template>
     </sue-spin>
     <sue-spin size="large">
       <template #indicator>
-        <LoadingOutlined spin />
+        <Loader2 spin />
       </template>
     </sue-spin>
     <sue-spin>
       <template #indicator>
-        <LoadingOutlined spin style="font-size: 48px" />
+        <Loader2 spin style="font-size: 48px" />
       </template>
     </sue-spin>
   </sue-flex>

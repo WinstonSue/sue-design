@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { Eye, EyeOff } from 'lucide-react'
 import * as React from 'react';
 import { useRef, useState } from 'react';
-import EyeInvisibleOutlined from '@ant-design/icons/EyeInvisibleOutlined';
-import EyeOutlined from '@ant-design/icons/EyeOutlined';
+
 import { composeRef } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -15,7 +16,7 @@ import type { InputProps, InputRef } from './Input';
 import Input from './Input';
 
 const defaultIconRender = (visible: boolean): React.ReactNode =>
-  visible ? <EyeOutlined /> : <EyeInvisibleOutlined />;
+  visible ? <SueIcon icon={Eye} /> : <SueIcon icon={EyeOff} />;
 
 interface VisibilityToggle {
   tabIndex?: number;

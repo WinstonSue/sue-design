@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 
 import message, { actWrapper } from '..';
 import { act, fireEvent, waitFakeTimer } from '../../../tests/utils';
@@ -169,24 +170,24 @@ describe('message', () => {
   });
 
   it('should allow custom icon', async () => {
-    message.open({ content: 'Message', icon: <SmileOutlined /> });
+    message.open({ content: 'Message', icon: <Smile  /> });
 
     await awaitPromise();
-    expect(document.querySelector('.anticon-smile')).toBeTruthy();
+    expect(document.querySelector('.lucide-smile')).toBeTruthy();
   });
 
   it('should have no icon', async () => {
     message.open({ content: 'Message', icon: <span /> });
 
     await awaitPromise();
-    expect(document.querySelector('.ant-message-notice .anticon')).toBeFalsy();
+    expect(document.querySelector('.ant-message-notice .sue-icon')).toBeFalsy();
   });
 
   it('should have no icon when not pass icon props', async () => {
     message.open({ content: 'Message' });
 
     await awaitPromise();
-    expect(document.querySelector('.ant-message-notice .anticon')).toBeFalsy();
+    expect(document.querySelector('.ant-message-notice .sue-icon')).toBeFalsy();
   });
 
   // https://github.com/ant-design/ant-design/issues/8201

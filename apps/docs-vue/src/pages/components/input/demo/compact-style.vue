@@ -1,3 +1,4 @@
+import { Search as SearchIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 使用 Space.Compact 创建紧凑模式，更多请查看 [Space.Compact](/components/space-cn#spacecompact) 文档。
 </docs>
@@ -7,7 +8,6 @@ Use Space.Compact create compact style, See the [Space.Compact](/components/spac
 </docs>
 
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
 
 // const options = [
 //   {
@@ -46,7 +46,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     </sue-space-compact> -->
     <sue-space-compact size="large">
       <sue-space-addon>
-        <SearchOutlined />
+        <SearchIcon  />
       </sue-space-addon>
       <sue-input placeholder="large size" />
       <sue-input placeholder="another input" />

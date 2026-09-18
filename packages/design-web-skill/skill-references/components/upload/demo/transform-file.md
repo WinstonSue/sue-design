@@ -9,7 +9,7 @@ Use `beforeUpload` for transform file before request such as add a watermark.
 ```vue
 <script setup lang="ts">
 import type { UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -54,7 +54,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Upload
     </sue-button>

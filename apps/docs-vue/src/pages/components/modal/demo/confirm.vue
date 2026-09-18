@@ -7,7 +7,8 @@ Use `confirm()` to show a confirmation modal dialog. Let onCancel/onOk function 
 </docs>
 
 <script setup lang="ts">
-import { ExclamationCircleFilled } from '@sue/design-web-vue'
+
+import { CircleAlert } from '@lucide/vue'
 import { Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -15,7 +16,7 @@ const confirm = Modal.confirm
 function showConfirm() {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     onOk() {
       console.log('OK')
@@ -29,7 +30,7 @@ function showConfirm() {
 function showPromiseConfirm() {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'When clicked the OK button, this dialog will be closed after 1 second',
     onOk() {
       return new Promise((resolve, reject) => {
@@ -43,7 +44,7 @@ function showPromiseConfirm() {
 function showDeleteConfirm() {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',
@@ -60,7 +61,7 @@ function showDeleteConfirm() {
 function showPropsConfirm() {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',

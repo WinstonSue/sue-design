@@ -88,8 +88,8 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*LT2jR41Uj2EAAA
 | --- | --- | --- | --- |
 | autoSize | `autoSize` 属性的 textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - |
 | editing | 控制是否是编辑中状态 | boolean | false |
-| enterIcon | 在编辑段中自定义 enter 图标（传递 `null` 将删除图标） | ReactNode | &lt;EnterOutlined /&gt; |
-| icon | 自定义编辑图标 | ReactNode | &lt;EditOutlined /&gt; |
+| enterIcon | 在编辑段中自定义 enter 图标（传递 `null` 将删除图标） | ReactNode | &lt;CornerDownLeft /&gt; |
+| icon | 自定义编辑图标 | ReactNode | &lt;Pencil /&gt; |
 | maxLength | 编辑中文本域最大长度 | number | - |
 | tooltip | 自定义提示文本，为 false 时关闭 | ReactNode | `编辑` |
 | text | 显式地指定编辑文案，为空时将隐式地使用 children | string | - |

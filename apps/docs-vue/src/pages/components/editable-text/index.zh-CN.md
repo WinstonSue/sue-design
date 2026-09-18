@@ -106,7 +106,7 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*LT2jR41Uj2EAAA
 | autoSize | `autoSize` 属性的 textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - |
 | bordered | 编辑态 textarea 是否显示边框 | boolean | false |
 | editing | 控制是否是编辑中状态 | boolean | false |
-| icon | 自定义编辑图标 | VueNode | &lt;EditOutlined /&gt; |
+| icon | 自定义编辑图标 | VueNode | &lt;Pencil /&gt; |
 | maxLength | 编辑中文本域最大长度 | number | - |
 | tooltip | 自定义提示文本，为 false 时关闭 | VueNode | `编辑` |
 | text | 显式地指定编辑文案，为空时将隐式地使用 children | string | - |

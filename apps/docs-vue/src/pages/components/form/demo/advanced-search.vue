@@ -7,8 +7,9 @@ Advanced search form with expand/collapse.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { FormInstance } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { computed, reactive, ref, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -79,7 +80,7 @@ function handleReset() {
           Clear
         </sue-button>
         <sue-button type="link" size="small" @click="expand = !expand">
-          <DownOutlined :style="{ transform: expand ? 'rotate(180deg)' : undefined }" />
+          <ChevronDown :style="{ transform: expand ? 'rotate(180deg)' : undefined }" />
           {{ expand ? 'Collapse' : 'Expand' }}
         </sue-button>
       </sue-space>

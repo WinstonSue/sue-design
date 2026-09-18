@@ -7,8 +7,9 @@ Coordinate data between multiple forms.
 </docs>
 
 <script setup lang="ts">
+import { Smile, User } from '@lucide/vue'
 import type { FormInstance } from '@sue/design-web-vue'
-import { SmileOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { reactive, ref, shallowRef } from 'vue'
 
 interface UserType { name: string, age: number }
@@ -63,13 +64,13 @@ function handleFinish(values: any) {
       <sue-flex v-if="users.length" vertical gap="8">
         <sue-space v-for="user in users" :key="`${user.name}-${user.age}`">
           <sue-avatar>
-            <UserOutlined />
+            <User  />
           </sue-avatar>
           {{ `${user.name} - ${user.age}` }}
         </sue-space>
       </sue-flex>
       <sue-editable-text v-else type="secondary" class="ant-form-text">
-        (<SmileOutlined /> No user yet.)
+        (<Smile  /> No user yet.)
       </sue-editable-text>
     </sue-form-item>
 

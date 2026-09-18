@@ -58,7 +58,7 @@ title: 社区精选组件
 | 类型 | 推荐产品 |
 | --- | --- |
 | 知识管理 | [🐦 语雀](https://www.yuque.com/?chInfo=ch_antd) |
-| 图标 | [阿里巴巴矢量图标库](https://www.iconfont.cn) |
+| 图标 | [Lucide](https://lucide.dev)（`lucide-react`） |
 | Sketch 插件 | [Kitchen](https://kitchen.alipay.com) |
 | 在线代码编辑 | [stackblitz](https://stackblitz.com) [codesandbox](https://codesandbox.io/) [codepen](https://codepen.io/) |
 

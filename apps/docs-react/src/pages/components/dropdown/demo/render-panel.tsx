@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Dropdown } from '@sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalDropdown } = Dropdown;
@@ -20,7 +21,7 @@ const menu = [
         2nd menu item (disabled)
       </a>
     ),
-    icon: <SmileOutlined />,
+    icon: <Smile  />,
     disabled: true,
   },
   {

@@ -7,8 +7,8 @@ The default trigger mode is `hover`, you can change it to `click`.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -39,7 +39,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Click me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">

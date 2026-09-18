@@ -21,7 +21,6 @@ interface TabPanelListProps {
   contentClassName?: string
 }
 
-
 export default /*@__PURE__*/_defineComponent({
   __name: 'index',
   props: {

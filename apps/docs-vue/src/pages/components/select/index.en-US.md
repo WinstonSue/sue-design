@@ -89,7 +89,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | size | Size of Select input | `large` \| `medium` \| `small` | - | - |
 | status | Set validation status | 'error' \| 'warning' | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
-| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<DownOutlined />` | - |
+| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<ChevronDown />` | - |
 | tagRender | Customize tag render, only applies when `mode` is set to `multiple` or `tags` | (props) =&gt; VueNode | - | - |
 | labelRender | Customize selected label render | (props: LabelInValueType) =&gt; VueNode | - | - |
 | tokenSeparators | Separator used to tokenize, only applies when `mode="tags"` | string[] | - | - |

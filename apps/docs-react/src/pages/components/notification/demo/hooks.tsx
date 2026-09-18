@@ -1,10 +1,6 @@
+import { Radius } from 'lucide-react'
 import React, { useMemo } from 'react';
-import {
-  RadiusBottomleftOutlined,
-  RadiusBottomrightOutlined,
-  RadiusUpleftOutlined,
-  RadiusUprightOutlined,
-} from '@ant-design/icons';
+;
 import { Button, Divider, notification, Space } from '@sue/design-web-react';
 import type { NotificationArgsProps } from '@sue/design-web-react';
 
@@ -32,14 +28,14 @@ const App: React.FC = () => {
         <Button
           type="primary"
           onClick={() => openNotification('topLeft')}
-          icon={<RadiusUpleftOutlined />}
+          icon={<Radius  />}
         >
           topLeft
         </Button>
         <Button
           type="primary"
           onClick={() => openNotification('topRight')}
-          icon={<RadiusUprightOutlined />}
+          icon={<Radius  />}
         >
           topRight
         </Button>
@@ -49,14 +45,14 @@ const App: React.FC = () => {
         <Button
           type="primary"
           onClick={() => openNotification('bottomLeft')}
-          icon={<RadiusBottomleftOutlined />}
+          icon={<Radius  />}
         >
           bottomLeft
         </Button>
         <Button
           type="primary"
           onClick={() => openNotification('bottomRight')}
-          icon={<RadiusBottomrightOutlined />}
+          icon={<Radius  />}
         >
           bottomRight
         </Button>

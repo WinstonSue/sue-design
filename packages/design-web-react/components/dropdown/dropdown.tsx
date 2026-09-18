@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
 import * as React from 'react';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
-import RightOutlined from '@ant-design/icons/RightOutlined';
+
 import RcDropdown from '@rc-component/dropdown';
 import type { MenuProps as RcMenuProps } from '@rc-component/menu';
 import type { AlignType } from '@rc-component/trigger';
@@ -278,9 +279,9 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
         expandIcon={
           <span className={`${prefixCls}-menu-submenu-arrow`}>
             {direction === 'rtl' ? (
-              <LeftOutlined className={`${prefixCls}-menu-submenu-arrow-icon`} />
+              <SueIcon icon={ChevronLeft} className={`${prefixCls}-menu-submenu-arrow-icon`} />
             ) : (
-              <RightOutlined className={`${prefixCls}-menu-submenu-arrow-icon`} />
+              <SueIcon icon={ChevronRight} className={`${prefixCls}-menu-submenu-arrow-icon`} />
             )}
           </span>
         }

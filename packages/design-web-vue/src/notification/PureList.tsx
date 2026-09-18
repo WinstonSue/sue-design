@@ -2,10 +2,10 @@ import type { CSSProperties, SlotsType, VueNode } from 'vue'
 import type { IconType, NotificationClassNamesType, NotificationPlacement } from './interface'
 import { NotificationList } from './core'
 import { clsx } from '../_util/core'
-import { computed, createVNode, defineComponent } from 'vue'
+import { computed, defineComponent } from 'vue'
 import { useComponentBaseConfig } from '../config-provider/context'
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls'
-import { getCloseIcon, TypeIcon } from './PurePanel'
+import { getCloseIcon, resolveIconNode } from './PurePanel'
 import useStyle from './style'
 
 export interface PureListItem {
@@ -58,7 +58,7 @@ const PureList = defineComponent<
           },
           description,
           duration: duration as any,
-          icon: TypeIcon[type] ? createVNode(TypeIcon[type]) : null,
+          icon: resolveIconNode(undefined, type),
           showProgress,
           title,
           class: `${noticePrefixCls}-${type}`,

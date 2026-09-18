@@ -207,7 +207,7 @@ dayjs.locale('zh-cn')
 | pickerValue | 面板日期，可以用于受控切换面板所在日期。配合 `onPanelChange` 使用。 | [dayjs](https://day.js.org/)[] | - | - |
 | presets | 预设时间范围快捷选择，自 `5.8.0` 起 value 支持函数返回值 | { label: VueNode, value: (Dayjs \| ( => Dayjs))[] }[] | - | - |
 | renderExtraFooter | 在面板中添加额外的页脚 |  => VueNode | - | - |
-| separator | 设置分隔符 | VueNode | `<SwapRightOutlined />` | - |
+| separator | 设置分隔符 | VueNode | `<ArrowRight />` | - |
 | showTime | 增加时间选择功能 | Object\|boolean | [TimePicker Options](/components/time-picker-cn#api) | - |
 | ~~showTime.defaultValue~~ | 请使用 `showTime.defaultOpenValue` | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | showTime.defaultOpenValue | 设置用户选择日期时默认的时分秒，[例子](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |

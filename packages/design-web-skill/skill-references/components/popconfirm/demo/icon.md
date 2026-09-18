@@ -8,7 +8,7 @@ Set `icon` props to customize the icon.
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+import { CircleHelp } from '@lucide/vue'
 </script>
 
 <template>
@@ -17,7 +17,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
     description="Are you sure to delete this task?"
   >
     <template #icon>
-      <QuestionCircleOutlined style="color: red" />
+      <CircleHelp style="color: red" />
     </template>
     <sue-button danger>
       Delete

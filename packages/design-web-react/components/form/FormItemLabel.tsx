@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleHelp } from 'lucide-react'
 import * as React from 'react';
-import QuestionCircleOutlined from '@ant-design/icons/QuestionCircleOutlined';
+
 import { clsx } from 'clsx';
 
 import convertToTooltipProps from '../_util/convertToTooltipProps';
@@ -99,7 +101,7 @@ const FormItemLabel: React.FC<FormItemLabelProps & { required?: boolean; prefixC
           }}
           tabIndex={-1}
         >
-          {tooltipProps.icon || tooltipProps.children || <QuestionCircleOutlined />}
+          {tooltipProps.icon || tooltipProps.children || <SueIcon icon={CircleHelp} />}
         </span>
       </Tooltip>
     );

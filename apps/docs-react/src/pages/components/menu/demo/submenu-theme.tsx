@@ -1,5 +1,6 @@
+import { Mail } from 'lucide-react'
 import React, { useState } from 'react';
-import { MailOutlined } from '@ant-design/icons';
+;
 import type { MenuProps, MenuTheme } from '@sue/design-web-react';
 import { Menu, Switch } from '@sue/design-web-react';
 
@@ -20,7 +21,7 @@ const App: React.FC = () => {
   const items: MenuItem[] = [
     {
       key: 'sub1',
-      icon: <MailOutlined />,
+      icon: <Mail  />,
       label: 'Navigation One',
       theme: menuTheme,
       children: [

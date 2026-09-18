@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { AlipayCircleOutlined, HeartOutlined, TeamOutlined, UserOutlined, WechatOutlined } from '@sue/design-web-vue'
+
+import { Heart, User, Users } from '@lucide/vue'
+import { Alipay, Wechat } from '@/components/brand-icons'
 import { message } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, reactive, ref, shallowRef, watch } from 'vue'
@@ -622,7 +624,7 @@ watch(scanPayVisible, (visible) => {
             :class="{ active: activeTab === 'org' }"
             @click="activeTab = 'org'"
           >
-            <TeamOutlined />
+            <Users  />
             赞助团队
           </button>
           <button
@@ -630,7 +632,7 @@ watch(scanPayVisible, (visible) => {
             :class="{ active: activeTab === 'personal' }"
             @click="activeTab = 'personal'"
           >
-            <UserOutlined />
+            <User  />
             赞助个人
           </button>
           <button
@@ -638,7 +640,7 @@ watch(scanPayVisible, (visible) => {
             :class="{ active: activeTab === 'enterprise' }"
             @click="activeTab = 'enterprise'"
           >
-            <HeartOutlined />
+            <Heart  />
             成为赞助商
           </button>
         </div>
@@ -711,7 +713,7 @@ watch(scanPayVisible, (visible) => {
                     :class="{ active: orgSponsorForm.payType === 'alipay' }"
                     @click="orgSponsorForm.payType = 'alipay'"
                   >
-                    <AlipayCircleOutlined style="color: #1677ff; font-size: 18px" />
+                    <Alipay style="color: #1677ff; font-size: 18px" />
                     支付宝
                   </button>
                   <button
@@ -719,7 +721,7 @@ watch(scanPayVisible, (visible) => {
                     :class="{ active: orgSponsorForm.payType === 'wechat' }"
                     @click="orgSponsorForm.payType = 'wechat'"
                   >
-                    <WechatOutlined style="color: #07c160; font-size: 18px" />
+                    <Wechat style="color: #07c160; font-size: 18px" />
                     微信支付
                   </button>
                 </div>
@@ -835,7 +837,7 @@ watch(scanPayVisible, (visible) => {
           <div class="lg:col-span-2">
             <div class="glass-card rounded-2xl p-6 sticky top-6">
               <div class="info-banner mb-6">
-                <HeartOutlined class="enterprise-info-icon" />
+                <Heart class="enterprise-info-icon" />
                 <p class="text-xs leading-relaxed" style="color: var(--sue-color-text-secondary)">
                   感谢贵司的赞助，我们会将贵公司的信息展示在 Header 和首页。
                 </p>
@@ -904,7 +906,7 @@ watch(scanPayVisible, (visible) => {
                     :class="{ active: enterpriseSponsorForm.payType === 'alipay' }"
                     @click="enterpriseSponsorForm.payType = 'alipay'"
                   >
-                    <AlipayCircleOutlined style="color: #1677ff; font-size: 18px" />
+                    <Alipay style="color: #1677ff; font-size: 18px" />
                     支付宝
                   </button>
                   <button
@@ -912,7 +914,7 @@ watch(scanPayVisible, (visible) => {
                     :class="{ active: enterpriseSponsorForm.payType === 'wechat' }"
                     @click="enterpriseSponsorForm.payType = 'wechat'"
                   >
-                    <WechatOutlined style="color: #07c160; font-size: 18px" />
+                    <Wechat style="color: #07c160; font-size: 18px" />
                     微信支付
                   </button>
                 </div>
@@ -1017,7 +1019,7 @@ watch(scanPayVisible, (visible) => {
                       </p>
                     </template>
                     <button class="qr-btn qr-btn-alipay" :disabled="!member.alipayCode">
-                      <AlipayCircleOutlined />
+                      <Alipay  />
                       支付宝
                     </button>
                   </sue-popover>
@@ -1034,7 +1036,7 @@ watch(scanPayVisible, (visible) => {
                       </p>
                     </template>
                     <button class="qr-btn qr-btn-wechat" :disabled="!member.wxCode">
-                      <WechatOutlined />
+                      <Wechat  />
                       微信
                     </button>
                   </sue-popover>
@@ -1062,8 +1064,8 @@ watch(scanPayVisible, (visible) => {
     >
       <div class="scan-pay-sheet">
         <div class="scan-pay-badge" :class="scanPayIconClass">
-          <AlipayCircleOutlined v-if="scanPayType === 'alipay'" />
-          <WechatOutlined v-else />
+          <Alipay v-if="scanPayType === 'alipay'" />
+          <Wechat v-else />
         </div>
         <h3 class="text-xl font-700 m-0" style="color: var(--sue-color-text)">
           {{ scanPayDescription }}

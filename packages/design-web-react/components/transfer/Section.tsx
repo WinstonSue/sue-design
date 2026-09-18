@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown } from 'lucide-react'
 import React, { useMemo, useRef, useState } from 'react';
-import DownOutlined from '@ant-design/icons/DownOutlined';
+
 import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -410,7 +412,7 @@ const TransferSection = <RecordType extends KeyWiseTransferItem>(
   }
   const dropdown: React.ReactNode = (
     <Dropdown className={`${listPrefixCls}-header-dropdown`} menu={{ items }} disabled={disabled}>
-      {isValidIcon(selectionsIcon) ? selectionsIcon : <DownOutlined />}
+      {isValidIcon(selectionsIcon) ? selectionsIcon : <SueIcon icon={ChevronDown} />}
     </Dropdown>
   );
 

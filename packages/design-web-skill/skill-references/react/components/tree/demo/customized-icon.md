@@ -3,14 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown, Frown, Meh, Smile } from 'lucide-react'
 import React from 'react';
-import {
-  DownOutlined,
-  FrownFilled,
-  FrownOutlined,
-  MehOutlined,
-  SmileOutlined,
-} from '@ant-design/icons';
+;
 import { Tree } from '@sue/design-web-react';
 import type { TreeDataNode } from '@sue/design-web-react';
 
@@ -18,17 +13,17 @@ const treeData: TreeDataNode[] = [
   {
     title: 'parent 1',
     key: '0-0',
-    icon: <SmileOutlined />,
+    icon: <Smile  />,
     children: [
       {
         title: 'leaf',
         key: '0-0-0',
-        icon: <MehOutlined />,
+        icon: <Meh  />,
       },
       {
         title: 'leaf',
         key: '0-0-1',
-        icon: ({ selected }) => (selected ? <FrownFilled /> : <FrownOutlined />),
+        icon: ({ selected }) => (selected ? <Frown  /> : <Frown  />),
       },
     ],
   },
@@ -39,7 +34,7 @@ const App: React.FC = () => (
     showIcon
     defaultExpandAll
     defaultSelectedKeys={['0-0-0']}
-    switcherIcon={<DownOutlined />}
+    switcherIcon={<ChevronDown  />}
     treeData={treeData}
   />
 );

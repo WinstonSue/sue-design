@@ -8,7 +8,7 @@ Add unit through `prefix` and `suffix`.
 
 ```vue
 <script lang="ts" setup>
-import { LikeOutlined } from '@sue/design-web-vue'
+import { ThumbsUp } from '@lucide/vue'
 </script>
 
 <template>
@@ -16,7 +16,7 @@ import { LikeOutlined } from '@sue/design-web-vue'
     <sue-col :span="12">
       <sue-statistic title="Feedback" :value="1128">
         <template #prefix>
-          <LikeOutlined />
+          <ThumbsUp />
         </template>
       </sue-statistic>
     </sue-col>

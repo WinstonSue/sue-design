@@ -44,10 +44,7 @@ export default defineConfig({
   skipNodeModulesBundle: true,
   external: [
     'vue',
-    '@ant-design/icons-vue',
-    /^@ant-design\/icons-vue\//,
-    '@ant-design/icons-svg',
-    /^@ant-design\/icons-svg\//,
+    '@lucide/vue',
     '@sue/cssinjs/cssinjs-utils',
     '@sue/cssinjs',
     'csstype',

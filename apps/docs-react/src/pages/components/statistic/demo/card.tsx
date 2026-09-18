@@ -1,5 +1,6 @@
+import { ArrowDown, ArrowUp } from 'lucide-react'
 import React from 'react';
-import { ArrowDownOutlined, ArrowUpOutlined } from '@ant-design/icons';
+;
 import { Card, Col, Row, Statistic } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -11,7 +12,7 @@ const App: React.FC = () => (
           value={11.28}
           precision={2}
           styles={{ content: { color: '#3f8600' } }}
-          prefix={<ArrowUpOutlined />}
+          prefix={<ArrowUp  />}
           suffix="%"
         />
       </Card>
@@ -23,7 +24,7 @@ const App: React.FC = () => (
           value={9.3}
           precision={2}
           styles={{ content: { color: '#cf1322' } }}
-          prefix={<ArrowDownOutlined />}
+          prefix={<ArrowDown  />}
           suffix="%"
         />
       </Card>

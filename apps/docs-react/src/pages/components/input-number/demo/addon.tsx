@@ -1,5 +1,6 @@
+import { Settings } from 'lucide-react'
 import React from 'react';
-import { SettingOutlined } from '@ant-design/icons';
+;
 import { Cascader, InputNumber, Select, Space } from '@sue/design-web-react';
 
 const selectBefore = (
@@ -30,14 +31,14 @@ const App: React.FC = () => (
   <Space vertical>
     <InputNumber addonBefore="+" addonAfter="$" defaultValue={100} />
     <InputNumber addonBefore={selectBefore} addonAfter={selectAfter} defaultValue={100} />
-    <InputNumber addonAfter={<SettingOutlined />} defaultValue={100} />
+    <InputNumber addonAfter={<Settings  />} defaultValue={100} />
     <InputNumber
       addonBefore={<Cascader placeholder="cascader" style={{ width: 150 }} />}
       defaultValue={100}
     />
     <InputNumber
       addonBefore="+"
-      addonAfter={<SettingOutlined />}
+      addonAfter={<Settings  />}
       defaultValue={100}
       disabled
       controls
@@ -45,7 +46,7 @@ const App: React.FC = () => (
     <InputNumber
       prefix="¥"
       addonBefore="+"
-      addonAfter={<SettingOutlined />}
+      addonAfter={<Settings  />}
       defaultValue={100}
       disabled
       controls

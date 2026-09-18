@@ -9,7 +9,7 @@ Custom mask style.
 ```vue
 <script setup lang="ts">
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+import { Ellipsis } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -64,7 +64,7 @@ const steps: TourStepItem[] = [
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis />
       </template>
     </sue-button>
   </sue-space>

@@ -1,4 +1,4 @@
-import { UserOutlined } from '../../_util/icons'
+import { User } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 import Avatar from '..'
@@ -161,20 +161,20 @@ describe('avatar', () => {
   it('should render icon', () => {
     const wrapper = mount(Avatar, {
       props: {
-        icon: h(UserOutlined),
+        icon: h(User),
       },
     })
     expect(wrapper.find('.sue-avatar-icon').exists()).toBe(true)
-    expect(wrapper.find('.anticon-user').exists()).toBe(true)
+    expect(wrapper.find('.lucide-user').exists()).toBe(true)
   })
 
   it('should render icon slot', () => {
     const wrapper = mount(Avatar, {
       slots: {
-        icon: () => h(UserOutlined),
+        icon: () => h(User),
       },
     })
-    expect(wrapper.find('.anticon-user').exists()).toBe(true)
+    expect(wrapper.find('.lucide-user').exists()).toBe(true)
   })
 
   it('should render text children with auto-scaling', () => {
@@ -205,7 +205,7 @@ describe('avatar', () => {
 
   it('should match icon snapshot', () => {
     const wrapper = mount(() => (
-      <Avatar icon={h(UserOutlined)} size="large" />
+      <Avatar icon={h(User)} size="large" />
     ))
     expect(wrapper.html()).toMatchSnapshot()
   })

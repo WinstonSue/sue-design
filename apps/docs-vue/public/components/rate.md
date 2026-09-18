@@ -103,7 +103,8 @@ const val1 = ref(3)
 Replace the default star to other character like alphabet, digit, iconfont or even Chinese word.
 ```vue
 <script lang="ts" setup>
-import { HeartOutlined } from '@sue/design-web-vue'
+
+import { Heart } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const value1 = ref(0)
@@ -113,7 +114,7 @@ const value3 = ref(0)
 
 <template>
   <sue-flex vertical gap="middle">
-    <sue-rate v-model:value="value1" :character="h(HeartOutlined)" allow-half />
+    <sue-rate v-model:value="value1" :character="h(Heart)" allow-half />
     <sue-rate v-model:value="value2" character="A" allow-half style="font-size: 36px" />
     <sue-rate v-model:value="value3" character="好" allow-half />
   </sue-flex>
@@ -123,15 +124,16 @@ const value3 = ref(0)
 Can customize each character using `(RateProps) => ReactNode`.
 ```vue
 <script lang="ts" setup>
-import { FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Frown, Meh, Smile } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const customIcons: Record<number, any> = {
-  1: h(FrownOutlined),
-  2: h(FrownOutlined),
-  3: h(MehOutlined),
-  4: h(SmileOutlined),
-  5: h(SmileOutlined),
+  1: h(Frown),
+  2: h(Frown),
+  3: h(Meh),
+  4: h(Smile),
+  5: h(Smile),
 }
 const value = ref(2)
 const value2 = ref(3)
@@ -200,7 +202,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | --- | --- | --- | --- | --- |
 | allowClear | Whether to allow clear when click again | boolean | true |  |
 | allowHalf | Whether to allow semi selection | boolean | false |  |
-| character | The custom character of rate | VueNode \| (RateProps) => VueNode | &lt;StarFilled /> | function(): 4.4.0 |
+| character | The custom character of rate | VueNode \| (RateProps) => VueNode | &lt;Star /> | function(): 4.4.0 |
 | count | Star count | number | 5 |  |
 | disabled | If read only, unable to interact | boolean | false |  |
 | keyboard | Support keyboard operation | boolean | true | 5.18.0 |

@@ -1,4 +1,4 @@
-import { HomeOutlined } from '../../_util/icons'
+import { House } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import Breadcrumb from '..'
@@ -122,19 +122,19 @@ describe('breadcrumb', () => {
     })
 
     expect(wrapper.find('.sue-breadcrumb-overlay-link').exists()).toBe(true)
-    expect(wrapper.find('.anticon-down').exists()).toBe(true)
+    expect(wrapper.find('.lucide-chevron-down').exists()).toBe(true)
   })
 
   it('should render with icon in title', () => {
     const wrapper = mount(Breadcrumb, {
       props: {
         items: [
-          { title: h(HomeOutlined) },
+          { title: h(House) },
           { title: 'Current' },
         ],
       },
     })
-    expect(wrapper.find('.anticon-home').exists()).toBe(true)
+    expect(wrapper.find('.lucide-house').exists()).toBe(true)
   })
 
   it('should support itemRender', () => {

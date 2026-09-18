@@ -8,14 +8,14 @@ When multiple buttons are used together, `<sue-float-button-group />` is recomme
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
+import { CircleHelp, RefreshCw } from '@lucide/vue'
 </script>
 
 <template>
   <sue-float-button-group shape="circle" style="inset-inline-end: 24px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp />
       </template>
     </sue-float-button>
     <sue-float-button />
@@ -24,13 +24,13 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="square" style="inset-inline-end: 94px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp />
       </template>
     </sue-float-button>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <SyncOutlined />
+        <RefreshCw />
       </template>
     </sue-float-button>
     <sue-float-back-top :visibility-height="0" />

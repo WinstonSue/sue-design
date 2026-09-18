@@ -7,16 +7,9 @@ Displays the corresponding by default by type icon
 </docs>
 
 <script setup lang="ts">
+import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import {
-  FileExcelTwoTone,
-  FilePdfTwoTone,
-  FileWordTwoTone,
-  LoadingOutlined,
-  PaperClipOutlined,
-  PictureTwoTone,
-  PlusOutlined,
-} from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -85,20 +78,20 @@ function handleAfterOpenChange(visible: boolean) {
 }
 
 const fileSufIconList = [
-  { icon: FilePdfTwoTone, suf: ['.pdf'] },
-  { icon: FileExcelTwoTone, suf: ['.xlsx', '.xls', '.csv'] },
-  { icon: FileWordTwoTone, suf: ['.doc', '.docx'] },
+  { icon: FileText, suf: ['.pdf'] },
+  { icon: FileSpreadsheet, suf: ['.xlsx', '.xls', '.csv'] },
+  { icon: FileText, suf: ['.doc', '.docx'] },
   {
-    icon: PictureTwoTone,
+    icon: Image,
     suf: ['.webp', '.svg', '.png', '.gif', '.jpg', '.jpeg', '.jfif', '.bmp', '.dpg'],
   },
 ]
 
 const iconRender: UploadProps['iconRender'] = (file, listType) => {
-  let icon = file.status === 'uploading' ? h(LoadingOutlined) : h(PaperClipOutlined)
+  let icon = file.status === 'uploading' ? h(Loader2) : h(Paperclip)
   if (listType === 'picture' || listType === 'picture-card' || listType === 'picture-circle') {
     if (listType === 'picture-card' && file.status === 'uploading') {
-      icon = h(LoadingOutlined)
+      icon = h(Loader2)
     }
     else {
       const suffix = file.name.slice(file.name.lastIndexOf('.'))
@@ -124,7 +117,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>

@@ -30,8 +30,9 @@
 ### 单位
 通过前缀和后缀添加单位。
 ```vue
+import { ThumbsUp } from '@lucide/vue'
 <script lang="ts" setup>
-import { LikeOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -39,7 +40,7 @@ import { LikeOutlined } from '@sue/design-web-vue'
     <sue-col :span="12">
       <sue-statistic title="Feedback" :value="1128">
         <template #prefix>
-          <LikeOutlined />
+          <ThumbsUp  />
         </template>
       </sue-statistic>
     </sue-col>
@@ -52,8 +53,9 @@ import { LikeOutlined } from '@sue/design-web-vue'
 ### 在卡片中使用
 在卡片中展示统计数值。
 ```vue
+import { ArrowDown, ArrowUp } from '@lucide/vue'
 <script setup lang="ts">
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -62,7 +64,7 @@ import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
       <sue-card variant="borderless">
         <sue-statistic title="Active" :value="11.28" :precision="2" :styles="{ content: { color: '#3f8600' } }" suffix="%">
           <template #prefix>
-            <ArrowUpOutlined />
+            <ArrowUp  />
           </template>
         </sue-statistic>
       </sue-card>
@@ -71,7 +73,7 @@ import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
       <sue-card variant="borderless">
         <sue-statistic title="Idle" :value="9.3" :precision="2" :styles="{ content: { color: '#cf1322' } }" suffix="%">
           <template #prefix>
-            <ArrowDownOutlined />
+            <ArrowDown  />
           </template>
         </sue-statistic>
       </sue-card>
@@ -137,8 +139,8 @@ function onChange(val?: number) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Statistic 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
+import { ArrowDown, ArrowUp } from '@lucide/vue'
 import type { StatisticProps } from '@sue/design-web-vue'
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',
@@ -170,7 +172,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="users"
     >
       <template #prefix>
-        <ArrowUpOutlined />
+        <ArrowUp  />
       </template>
     </sue-statistic>
 
@@ -183,7 +185,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="%"
     >
       <template #prefix>
-        <ArrowDownOutlined />
+        <ArrowDown  />
       </template>
     </sue-statistic>
   </sue-flex>

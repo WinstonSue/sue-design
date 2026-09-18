@@ -246,7 +246,7 @@ describe('popconfirm', () => {
     await wrapper.find('button').trigger('click')
     await nextTick()
     await nextTick()
-    const icon = document.querySelector('.sue-popconfirm-message-icon .anticon')
+    const icon = document.querySelector('.sue-popconfirm-message-icon .sue-icon')
     expect(icon).toBeTruthy()
     wrapper.unmount()
   })

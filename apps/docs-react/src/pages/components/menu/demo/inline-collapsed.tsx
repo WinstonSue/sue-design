@@ -1,26 +1,19 @@
+import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  AppstoreOutlined,
-  ContainerOutlined,
-  DesktopOutlined,
-  MailOutlined,
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  PieChartOutlined,
-} from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Button, Menu } from '@sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 
 const items: MenuItem[] = [
-  { key: '1', icon: <PieChartOutlined />, label: 'Option 1' },
-  { key: '2', icon: <DesktopOutlined />, label: 'Option 2' },
-  { key: '3', icon: <ContainerOutlined />, label: 'Option 3' },
+  { key: '1', icon: <ChartPie  />, label: 'Option 1' },
+  { key: '2', icon: <Monitor  />, label: 'Option 2' },
+  { key: '3', icon: <Box  />, label: 'Option 3' },
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: <MailOutlined />,
+    icon: <Mail  />,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -31,7 +24,7 @@ const items: MenuItem[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: <AppstoreOutlined />,
+    icon: <LayoutGrid  />,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -57,7 +50,7 @@ const App: React.FC = () => {
   return (
     <div style={{ width: 256 }}>
       <Button type="primary" onClick={toggleCollapsed} style={{ marginBottom: 16 }}>
-        {collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}
+        {collapsed ? <PanelLeftOpen  /> : <PanelLeftClose  />}
       </Button>
       <Menu
         defaultSelectedKeys={['1']}

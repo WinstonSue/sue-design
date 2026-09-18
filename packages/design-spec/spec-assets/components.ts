@@ -641,28 +641,6 @@ export const components = {
             "align"
         ],
     }),
-    Icon: defineComponent({
-        componentType: "Icon",
-        variantSchema: variantSchemas.theme,
-        variants: [
-            "outlined",
-            "filled",
-            "twoTone"
-        ],
-        states: statePresets.disabledOnly,
-        tokenUsage: {
-            "color": "colorText",
-            "colorActive": "colorPrimary",
-            "fontSize": "fontSize"
-        },
-        props: [
-            "name",
-            "theme",
-            "rotate",
-            "spin",
-            "twoToneColor"
-        ],
-    }),
     Image: defineComponent({
         componentType: "Image",
         variants: [

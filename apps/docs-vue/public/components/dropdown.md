@@ -2,7 +2,7 @@
 
 ## When To Use
 
-When there are more than a few options to choose from, you can wrap them in a `Dropdown`. By hovering or clicking on the trigger, a dropdown menu will appear, which allows you to choose an option and execute the relevant action.
+When there are more than a few options to choose from, you can wrap them in a `Dropdown`. By hovering or clicking on the trigger, a dropdown menu will appear, which allows you to choose an option and execute the relevant action. For a dedicated right-click menu, see [ContextMenu](/components/context-menu).
 
 ## Examples
 
@@ -10,8 +10,8 @@ When there are more than a few options to choose from, you can wrap them in a `D
 The most basic dropdown menu.
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Smile } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SmileOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -21,7 +21,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: '2nd menu item (disabled)',
-    icon: SmileOutlined,
+    icon: Smile,
     disabled: true,
   },
   {
@@ -47,7 +47,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -64,8 +64,8 @@ const href: Record<string, string> = {
 The dropdown menu with shortcut.
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SettingOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -89,7 +89,7 @@ const items: MenuItemType[] = [
   {
     key: '4',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
     extra: '⌘S',
   },
 ]
@@ -100,7 +100,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -340,8 +340,8 @@ const href: Record<string, string> = {
 Divider and disabled menu item.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -373,7 +373,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -508,8 +508,8 @@ const href: Record<string, string> = {
 The default trigger mode is `hover`, you can change it to `click`.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -540,7 +540,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Click me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -560,8 +560,9 @@ const href: Record<string, string> = {
 An event will be triggered when you click menu items, in which you can make different operations according to item's key.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -592,7 +593,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me, Click menu item
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -602,8 +603,9 @@ const items: MenuItemType[] = [
 A button is on the left, and a related functional menu is on the right. You can set the icon property to modify the icon of right.
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Ellipsis, User } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -622,23 +624,23 @@ const items: MenuItemType[] = [
   {
     label: '1st menu item',
     key: '1',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '2nd menu item',
     key: '2',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '3rd menu item',
     key: '3',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
   },
   {
     label: '4rd menu item',
     key: '4',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
     disabled: true,
   },
@@ -660,7 +662,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -673,7 +675,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -686,7 +688,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight" disabled>
         <sue-button disabled>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -706,7 +708,7 @@ const menuProps = {
     <sue-dropdown :menu="menuProps">
       <sue-button icon-placement="end" @click="handleButtonClick">
         <template #icon>
-          <DownOutlined />
+          <ChevronDown  />
         </template>
         Button
       </sue-button>
@@ -719,7 +721,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button danger>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -731,8 +733,9 @@ const menuProps = {
 Customize the dropdown menu via `popupRender`. If you don't need the Menu content, use the Popover component directly.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
@@ -788,7 +791,7 @@ const menuStyle = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -805,8 +808,8 @@ const menuStyle = {
 The menu has multiple levels.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -861,7 +864,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Cascading menu
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -871,8 +874,9 @@ const items: MenuItemType[] = [
 The default is to close the menu when you click on menu items, this feature can be turned off.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const open = ref(false)
@@ -914,7 +918,7 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -965,8 +969,9 @@ const { token } = theme.useToken()
 A loading indicator can be added to a button by setting the `loading` property.
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Ellipsis } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [
@@ -999,7 +1004,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1011,7 +1016,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1023,7 +1028,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1035,7 +1040,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button>
           <template #icon>
-            <DownOutlined />
+            <ChevronDown  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1047,8 +1052,8 @@ function enterLoading(index: number) {
 Configure the `selectable` property in `menu` to enable selectable ability.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -1077,7 +1082,7 @@ const items: MenuItemType[] = [
     <a>
       <sue-space>
         Selectable
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -1087,8 +1092,9 @@ const items: MenuItemType[] = [
 You can customize the [semantic dom](#semantic-dom) style of the Dropdown by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
+import { ChevronDown, LogOut, Settings } from '@lucide/vue'
 import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, LogoutOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -1101,7 +1107,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
   },
   {
     type: 'divider',
@@ -1109,7 +1115,7 @@ const items: MenuItemType[] = [
   {
     key: '3',
     label: 'Logout',
-    icon: LogoutOutlined,
+    icon: LogOut,
     danger: true,
   },
 ]
@@ -1167,7 +1173,7 @@ const sharedProps: DropdownProps = {
         <sue-button>
           <sue-space>
             Object Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>
@@ -1176,7 +1182,7 @@ const sharedProps: DropdownProps = {
         <sue-button type="primary">
           <sue-space>
             Function Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>

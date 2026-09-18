@@ -9,8 +9,9 @@
 ### 基本
 简单的徽章展示，当 `count` 为 `0` 时，默认不显示，但是可以使用 `showZero` 修改为显示。
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -23,7 +24,7 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     </sue-badge>
     <sue-badge>
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
       <sue-avatar shape="square" size="large" />
     </sue-badge>
@@ -35,7 +36,8 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
 > 在右上角的 badge 则限定为红色。
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { ref } from 'vue'
 
 const show = ref(true)
@@ -48,7 +50,7 @@ const show = ref(true)
     <sue-badge :count="show ? 25 : 0" />
     <sue-badge :count="show ? 1 : 0">
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
     </sue-badge>
     <sue-badge
@@ -85,14 +87,15 @@ const show = ref(true)
 ### 讨嫌的小红点
 没有具体的数字。
 ```vue
+import { Bell } from '@lucide/vue'
 <script setup lang="ts">
-import { NotificationOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-space>
     <sue-badge dot>
-      <NotificationOutlined style="font-size: 16px" />
+      <Bell style="font-size: 16px" />
     </sue-badge>
     <sue-badge dot>
       <a href="#">Link something</a>
@@ -104,7 +107,8 @@ import { NotificationOutlined } from '@sue/design-web-vue'
 展示动态变化的效果。
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@sue/design-web-vue'
+
+import { CircleHelp, Minus, Plus } from '@lucide/vue'
 import { ref } from 'vue'
 
 const count = ref(5)
@@ -137,17 +141,17 @@ function random() {
       <sue-space-compact>
         <sue-button @click="decline">
           <template #icon>
-            <MinusOutlined />
+            <Minus  />
           </template>
         </sue-button>
         <sue-button @click="increase">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
         </sue-button>
         <sue-button @click="random">
           <template #icon>
-            <QuestionOutlined />
+            <CircleHelp  />
           </template>
         </sue-button>
       </sue-space-compact>

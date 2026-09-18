@@ -10,16 +10,7 @@ When dealing with long content, a sticky sider can provide a better user experie
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import {
-  AppstoreOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  ShopOutlined,
-  TeamOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+import { LayoutGrid, ChartColumn, Cloud, Store, Users, Upload, User, Video } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -36,14 +27,14 @@ const siderStyle: CSSProperties = {
 }
 
 const items: MenuItemType[] = [
-  UserOutlined,
-  VideoCameraOutlined,
-  UploadOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  AppstoreOutlined,
-  TeamOutlined,
-  ShopOutlined,
+  User,
+  Video,
+  Upload,
+  ChartColumn,
+  Cloud,
+  LayoutGrid,
+  Users,
+  Store,
 ].map((icon, index) => ({
   key: String(index + 1),
   icon,

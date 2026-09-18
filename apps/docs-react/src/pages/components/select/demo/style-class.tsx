@@ -1,5 +1,6 @@
+import { Meh } from 'lucide-react'
 import React from 'react';
-import { MehOutlined } from '@ant-design/icons';
+;
 import { Flex, Select } from '@sue/design-web-react';
 import type { GetProp, SelectProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
@@ -48,7 +49,7 @@ const App: React.FC = () => {
   const sharedProps: SelectProps = {
     options,
     classNames,
-    prefix: <MehOutlined />,
+    prefix: <Meh  />,
   };
   return (
     <Flex vertical gap="medium">

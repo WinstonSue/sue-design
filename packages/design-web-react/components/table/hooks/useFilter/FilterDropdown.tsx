@@ -1,5 +1,7 @@
+import { SueIcon } from '../../../_util/icon'
+import { Funnel } from 'lucide-react'
 import * as React from 'react';
-import FilterFilled from '@ant-design/icons/FilterFilled';
+
 import type { FieldDataNode } from '@rc-component/tree';
 import { isEqual, mergeProps } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -518,7 +520,7 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
     } else if (column.filterIcon) {
       filterIcon = column.filterIcon;
     } else {
-      filterIcon = <FilterFilled />;
+      filterIcon = <SueIcon icon={Funnel} />;
     }
 
     return (

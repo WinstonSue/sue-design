@@ -31,7 +31,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Whether to allow clear when click again | boolean | true |  | × |
 | allowHalf | Whether to allow semi selection | boolean | false |  | × |
-| character | The custom character of rate | ReactNode \| (RateProps) => ReactNode | &lt;StarFilled /> | function(): 4.4.0 | × |
+| character | The custom character of rate | ReactNode \| (RateProps) => ReactNode | &lt;Star /> | function(): 4.4.0 | × |
 | count | Star count | number | 5 |  | × |
 | defaultValue | The default value | number | 0 |  | × |
 | disabled | If read only, unable to interact | boolean | false |  | × |

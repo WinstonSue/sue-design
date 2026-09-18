@@ -1,5 +1,6 @@
+import { CircleCheck, CircleX, RotateCw } from 'lucide-react'
 import React from 'react';
-import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@ant-design/icons';
+;
 import type { QRCodeProps } from '@sue/design-web-react';
 import { Button, Flex, QRCode, Space, Spin } from '@sue/design-web-react';
 
@@ -10,10 +11,10 @@ const customStatusRender: QRCodeProps['statusRender'] = (info) => {
     case 'expired':
       return (
         <div>
-          <CloseCircleFilled style={{ color: 'red' }} /> {info.locale?.expired}
+          <CircleX style={{ color: 'red' }} /> {info.locale?.expired}
           <p>
             <Button type="link" onClick={info.onRefresh}>
-              <ReloadOutlined /> {info.locale?.refresh}
+              <RotateCw  /> {info.locale?.refresh}
             </Button>
           </p>
         </div>
@@ -28,7 +29,7 @@ const customStatusRender: QRCodeProps['statusRender'] = (info) => {
     case 'scanned':
       return (
         <div>
-          <CheckCircleFilled style={{ color: 'green' }} /> {info.locale?.scanned}
+          <CircleCheck style={{ color: 'green' }} /> {info.locale?.scanned}
         </div>
       );
     default:

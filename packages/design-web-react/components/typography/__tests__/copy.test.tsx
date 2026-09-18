@@ -1,5 +1,6 @@
+import { Smile, ThumbsUp } from 'lucide-react'
 import React from 'react';
-import { LikeOutlined, SmileOutlined } from '@ant-design/icons';
+;
 
 import * as copyObj from '../../_util/copy';
 import { fireEvent, render, renderHook, sleep, waitFakeTimer, waitFor } from '../../../tests/utils';
@@ -112,8 +113,8 @@ describe('Typography copy', () => {
           <span>3</span>4
         </>
       );
-      const copy = '.anticon-copy';
-      const check = '.anticon-check';
+      const copy = '.lucide-copy';
+      const check = '.lucide-check';
 
       copyTest({
         name: 'icon basic copy',
@@ -127,44 +128,44 @@ describe('Typography copy', () => {
       copyTest({ name: 'icon custom element', icon: [dom, dom2], iconTexts: ['12', '34'] });
       copyTest({
         name: 'icon custom icon',
-        icon: <SmileOutlined />,
-        iconClassNames: ['.anticon-smile', check],
+        icon: <Smile  />,
+        iconClassNames: ['.lucide-smile', check],
       });
       copyTest({
         name: 'icon custom icon2',
-        icon: [<SmileOutlined key="a" />, <LikeOutlined key="b" />],
-        iconClassNames: ['.anticon-smile', '.anticon-like'],
+        icon: [<Smile key="a" />, <ThumbsUp key="b" />],
+        iconClassNames: ['.lucide-smile', '.lucide-thumbs-up'],
       });
       copyTest({
         name: 'icon custom icon3',
         icon: [
           <React.Fragment key="a">
-            <SmileOutlined />
-            <SmileOutlined />
+            <Smile  />
+            <Smile  />
           </React.Fragment>,
-          <LikeOutlined key="b" />,
+          <ThumbsUp key="b" />,
         ],
-        iconClassNames: ['.anticon-smile', '.anticon-like'],
+        iconClassNames: ['.lucide-smile', '.lucide-thumbs-up'],
       });
       copyTest({
         name: 'icon custom icon4',
         icon: (
           <>
-            <SmileOutlined />
-            <LikeOutlined />
+            <Smile  />
+            <ThumbsUp  />
           </>
         ),
-        iconClassNames: ['.anticon-smile', check],
+        iconClassNames: ['.lucide-smile', check],
       });
       copyTest({
         name: 'icon custom icon5',
         icon: (
           <>
-            <SmileOutlined />
-            <LikeOutlined />
+            <Smile  />
+            <ThumbsUp  />
           </>
         ),
-        iconClassNames: ['.anticon-like', check],
+        iconClassNames: ['.lucide-thumbs-up', check],
       });
       copyTest({
         name: 'tooltips true',
@@ -286,11 +287,11 @@ describe('Typography copy', () => {
         </Base>,
       );
       fireEvent.click(wrapper.querySelectorAll('.ant-typography-copy')[0]);
-      expect(wrapper.querySelectorAll('.anticon-loading')[0]).toBeTruthy();
+      expect(wrapper.querySelectorAll('.lucide-loader-2')[0]).toBeTruthy();
       await waitFakeTimer();
       expect(spy.mock.calls[0][0]).toBe('Request text');
       spy.mockReset();
-      expect(wrapper.querySelectorAll('.anticon-loading')[0]).toBeFalsy();
+      expect(wrapper.querySelectorAll('.lucide-loader-2')[0]).toBeFalsy();
     });
 
     it('useCopyClick error', async () => {

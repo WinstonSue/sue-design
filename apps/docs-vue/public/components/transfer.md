@@ -381,8 +381,9 @@ Note:
 3. You can add an `onClick` event handler to your custom button, which will be merged with the Transfer component's internal handler.
 ```vue
 <script setup lang="ts">
+import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
 import type { TransferEmits } from '@sue/design-web-vue'
-import { DoubleLeftOutlined, DoubleRightOutlined } from '@sue/design-web-vue'
+
 import { Button, message } from '@sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
@@ -449,7 +450,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleRightOutlined),
+      icon: h(ChevronsRight),
       loading: loadingRight.value,
       disabled: rightButtonDisabled.value,
       onClick: handleRightButtonClick,
@@ -460,7 +461,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleLeftOutlined),
+      icon: h(ChevronsLeft),
       loading: loadingLeft.value,
       disabled: leftButtonDisabled.value,
       onClick: handleLeftButtonClick,

@@ -1,5 +1,6 @@
+import { Search as SearchIcon } from 'lucide-react'
 import React, { Suspense, useRef, useState } from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 import { warning } from '@rc-component/util';
 
 import Button, { _ButtonVariantTypes } from '..';
@@ -36,25 +37,25 @@ describe('Button', () => {
     expect(render(<Button>按钮</Button>).container.firstChild).toMatchSnapshot();
     // should not insert space when there is icon
     expect(
-      render(<Button icon={<SearchOutlined />}>按钮</Button>).container.firstChild,
+      render(<Button icon={<SearchIcon  />}>按钮</Button>).container.firstChild,
     ).toMatchSnapshot();
     // should not insert space when there is icon
     expect(
       render(
         <Button>
-          <SearchOutlined />
+          <SearchIcon  />
           按钮
         </Button>,
       ).container.firstChild,
     ).toMatchSnapshot();
     // should not insert space when there is icon
     expect(
-      render(<Button icon={<SearchOutlined />}>按钮</Button>).container.firstChild,
+      render(<Button icon={<SearchIcon  />}>按钮</Button>).container.firstChild,
     ).toMatchSnapshot();
     // should not insert space when there is icon while loading
     expect(
       render(
-        <Button icon={<SearchOutlined />} loading>
+        <Button icon={<SearchIcon  />} loading>
           按钮
         </Button>,
       ).container.firstChild,
@@ -166,7 +167,7 @@ describe('Button', () => {
 
   it('should support custom icon className', () => {
     const { container } = render(
-      <Button type="primary" icon={<SearchOutlined />} classNames={{ icon: 'custom-icon' }} />,
+      <Button type="primary" icon={<SearchIcon  />} classNames={{ icon: 'custom-icon' }} />,
     );
     expect(container.querySelectorAll('.custom-icon').length).toBe(1);
     expect(container).toMatchSnapshot();
@@ -176,7 +177,7 @@ describe('Button', () => {
     const { container } = render(
       <Button
         type="primary"
-        icon={<SearchOutlined />}
+        icon={<SearchIcon  />}
         styles={{ icon: { color: 'rgb(255, 0, 0)' } }}
       />,
     );
@@ -530,7 +531,7 @@ describe('Button', () => {
       content: 'custom-content',
     };
     const { container, rerender, getByText } = render(
-      <Button classNames={customClassNames} styles={customStyles} icon={<SearchOutlined />}>
+      <Button classNames={customClassNames} styles={customStyles} icon={<SearchIcon  />}>
         antd
       </Button>,
     );

@@ -1,5 +1,6 @@
+import { Bell, SquareX } from 'lucide-react'
 import React from 'react';
-import { AlertFilled, CloseSquareFilled } from '@ant-design/icons';
+;
 import { Button, Form, Input, Mentions, Tooltip } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import uniqueId from 'lodash/uniqueId';
@@ -32,7 +33,7 @@ const App: React.FC = () => {
               <div key={uniqueId('red')}>{error}</div>
             ))}
           >
-            <CloseSquareFilled />
+            <SquareX  />
           </Tooltip>
         ),
       })}
@@ -63,7 +64,7 @@ const App: React.FC = () => {
                   <div key={uniqueId('pink')}>{error}</div>
                 ))}
               >
-                <AlertFilled />
+                <Bell  />
               </Tooltip>
             ),
             success: false,

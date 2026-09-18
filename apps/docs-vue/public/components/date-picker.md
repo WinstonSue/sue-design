@@ -771,9 +771,10 @@ function handleChange(date: any, dateString: string | string[]) {
 Custom menu, external selection panel.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -952,7 +953,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
         <a @click.prevent>
           <sue-space>
             <span>{{ dateValue?.format('YYYY-MM-DD') }}</span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>
@@ -979,7 +980,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
                   : 'Select range'
               }}
             </span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>
@@ -1173,11 +1174,12 @@ const placement = shallowRef<PlacementType>('topLeft')
 Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
-const smileIcon = h(SmileOutlined)
+const smileIcon = h(Smile)
 
 function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string | string[] | null) {
   console.log(date, dateString)
@@ -1364,7 +1366,7 @@ Added in `4.1.0`.
 | pickerValue | Panel date. Used for controlled switching of panel date. Work with `onPanelChange` | [dayjs](https://day.js.org/)[] | - | - |
 | presets | The preset ranges for quick selection, Since `5.8.0`, preset value supports callback function. | { label: VueNode, value: (Dayjs \| ( => Dayjs))[] }[] | - | - |
 | renderExtraFooter | Render extra footer in panel |  => VueNode | - | - |
-| separator | Set separator between inputs | VueNode | `<SwapRightOutlined />` | - |
+| separator | Set separator between inputs | VueNode | `<ArrowRight />` | - |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](/components/time-picker/#api) | - |
 | ~~showTime.defaultValue~~ | Use `showTime.defaultOpenValue` instead | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |

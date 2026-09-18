@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { DownOutlined, FrownFilled, FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -19,10 +20,10 @@ const treeData = [
   {
     title: 'parent 1',
     key: '0-0',
-    icon: h(SmileOutlined),
+    icon: h(Smile),
     children: [
-      { title: 'leaf', key: '0-0-0', icon: h(MehOutlined) },
-      { title: 'leaf', key: '0-0-1', icon: ({ selected }: { selected: boolean }) => selected ? h(FrownFilled) : h(FrownOutlined) },
+      { title: 'leaf', key: '0-0-0', icon: h(Meh) },
+      { title: 'leaf', key: '0-0-1', icon: ({ selected }: { selected: boolean }) => selected ? h(Frown) : h(Frown) },
     ],
   },
 ]
@@ -42,7 +43,7 @@ const treeData = [
         :classes="classes"
       >
         <template #switcherIcon>
-          <DownOutlined />
+          <ChevronDown  />
         </template>
       </sue-tree>
     </template>

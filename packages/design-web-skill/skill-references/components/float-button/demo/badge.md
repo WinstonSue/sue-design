@@ -8,7 +8,7 @@ FloatButton with Badge.
 
 ```vue
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+import { CircleHelp } from '@lucide/vue'
 </script>
 
 <template>
@@ -24,7 +24,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="circle">
     <sue-float-button :badge="{ count: 12 }">
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp />
       </template>
     </sue-float-button>
     <sue-float-button :badge="{ count: 123, overflowCount: 999 }" />

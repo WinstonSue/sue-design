@@ -1,5 +1,6 @@
+import { House, User } from 'lucide-react'
 import React from 'react';
-import { HomeOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Breadcrumb } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -7,13 +8,13 @@ const App: React.FC = () => (
     items={[
       {
         href: '',
-        title: <HomeOutlined />,
+        title: <House  />,
       },
       {
         href: '',
         title: (
           <>
-            <UserOutlined />
+            <User  />
             <span>Application List</span>
           </>
         ),

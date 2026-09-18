@@ -11,7 +11,7 @@ Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`.
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'
-import { SearchOutlined } from '@sue/design-web-vue'
+import { Search } from '@lucide/vue'
 import { h, nextTick, ref } from 'vue'
 
 interface DataType {
@@ -122,7 +122,7 @@ function getDataIndex(column: any): DataIndex | null {
 <template>
   <sue-table :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ filtered }">
-      <SearchOutlined :style="{ color: filtered ? '#1677ff' : undefined }" />
+      <Search :style="{ color: filtered ? '#1677ff' : undefined }" />
     </template>
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if="getDataIndex(column)">

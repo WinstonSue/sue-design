@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { CircleMinus, Plus } from 'lucide-react'
 import React from 'react';
-import { MinusCircleOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Form, Input } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
@@ -98,7 +99,7 @@ const App: React.FC = () => {
                   <Input placeholder="passenger name" style={{ width: '60%' }} />
                 </Form.Item>
                 {fields.length > 1 ? (
-                  <MinusCircleOutlined
+                  <CircleMinus
                     className={styles.dynamicDeleteButton}
                     onClick={() => remove(field.name)}
                   />
@@ -110,7 +111,7 @@ const App: React.FC = () => {
                 type="dashed"
                 onClick={() => add()}
                 style={{ width: '60%' }}
-                icon={<PlusOutlined />}
+                icon={<Plus  />}
               >
                 Add field
               </Button>
@@ -120,7 +121,7 @@ const App: React.FC = () => {
                   add('The head item', 0);
                 }}
                 style={{ width: '60%', marginTop: '20px' }}
-                icon={<PlusOutlined />}
+                icon={<Plus  />}
               >
                 Add field at head
               </Button>

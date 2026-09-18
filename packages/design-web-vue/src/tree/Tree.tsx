@@ -1,9 +1,10 @@
+import { SueIcon } from '../_util/icon'
+import { GripVertical } from '@lucide/vue'
 import type { BasicDataNode, DataNode, TreeRef, TreeProps as VcTreeProps } from './core'
 import type { Key } from '../_util/core/type'
 import type { CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type.ts'
-import { HolderOutlined } from '../_util/icons'
 import VcTree from './core'
 import { clsx } from '../_util/core'
 import { getAttrStyleAndClass } from '../_util/core/props-util'
@@ -381,7 +382,7 @@ const Tree = defineComponent<
         }
 
         if (mergedDraggable.icon !== false) {
-          mergedDraggable.icon = draggableIcon || mergedDraggable.icon || <HolderOutlined />
+          mergedDraggable.icon = draggableIcon || mergedDraggable.icon || <SueIcon icon={GripVertical} />
         }
 
         return mergedDraggable

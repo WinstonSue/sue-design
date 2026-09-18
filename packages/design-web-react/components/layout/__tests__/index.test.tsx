@@ -1,5 +1,6 @@
+import { User } from 'lucide-react'
 import React, { useState } from 'react';
-import { UserOutlined } from '@ant-design/icons';
+;
 import { renderToString } from 'react-dom/server';
 
 import Layout from '..';
@@ -274,7 +275,7 @@ describe('Layout', () => {
       <Sider collapsible collapsed={false}>
         <Menu mode="inline">
           <Menu.Item key="1">
-            <UserOutlined />
+            <User  />
             <span>Light</span>
           </Menu.Item>
         </Menu>
@@ -290,7 +291,7 @@ describe('Layout', () => {
       <Sider collapsible collapsed>
         <Menu mode="inline">
           <Menu.Item key="1">
-            <UserOutlined />
+            <User  />
             <span>Light</span>
           </Menu.Item>
         </Menu>
@@ -360,7 +361,7 @@ describe('Sider', () => {
               defaultSelectedKeys={['1']}
               mode="inline"
             >
-              <Menu.SubMenu key="sub1" icon={<UserOutlined />} title="User">
+              <Menu.SubMenu key="sub1" icon={<User  />} title="User">
                 <Menu.Item key="3">Tom</Menu.Item>
                 <Menu.Item key="4">Bill</Menu.Item>
                 <Menu.Item key="5">Alex</Menu.Item>
@@ -395,7 +396,7 @@ describe('Sider', () => {
       <Sider collapsedWidth={0} collapsible zeroWidthTriggerStyle={{ background: '#F96' }}>
         <Menu theme="dark" mode="inline" defaultSelectedKeys={['1']}>
           <Menu.Item key="1">
-            <UserOutlined />
+            <User  />
             <span>nav 1</span>
           </Menu.Item>
         </Menu>
@@ -412,7 +413,7 @@ describe('Sider', () => {
       <Sider collapsedWidth={0} collapsible trigger={<span className="my-trigger" />}>
         <Menu theme="dark" mode="inline" defaultSelectedKeys={['1']}>
           <Menu.Item key="1">
-            <UserOutlined />
+            <User  />
             <span>nav 1</span>
           </Menu.Item>
         </Menu>

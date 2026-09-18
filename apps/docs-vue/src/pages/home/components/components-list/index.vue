@@ -1,9 +1,6 @@
 <script setup lang="ts">
-import {
-  CustomerServiceOutlined,
-  QuestionCircleOutlined,
-  SyncOutlined,
-} from '@sue/design-web-vue'
+
+import { CircleHelp, Headset, RefreshCw } from '@lucide/vue'
 import { Card, DatePicker, FloatButton, Masonry, Splitter, SplitterPanel, Tour } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { storeToRefs } from 'pinia'
@@ -29,9 +26,9 @@ const datePickerPresets = computed(() => [
 ])
 
 const floatButtonItems = computed(() => [
-  { icon: () => h(QuestionCircleOutlined) },
-  { icon: () => h(CustomerServiceOutlined) },
-  { icon: () => h(SyncOutlined) },
+  { icon: () => h(CircleHelp) },
+  { icon: () => h(Headset) },
+  { icon: () => h(RefreshCw) },
 ])
 
 const masonryItems = [

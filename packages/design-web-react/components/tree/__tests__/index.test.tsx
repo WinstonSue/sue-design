@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 
 import Tree from '..';
 import { render, screen } from '../../../tests/utils';
@@ -190,7 +191,7 @@ describe('Tree', () => {
 
     it('hide icon', () => {
       const { container } = render(<Tree treeData={dragTreeData} draggable={{ icon: false }} />);
-      expect(container.querySelector('.anticon-holder')).toBeFalsy();
+      expect(container.querySelector('.lucide-grip-vertical')).toBeFalsy();
     });
 
     it('customize icon', () => {
@@ -246,17 +247,17 @@ describe('Tree', () => {
       {
         title: 'parent 1',
         key: '0-0',
-        icon: <SmileOutlined />,
+        icon: <Smile  />,
         children: [
           {
             title: 'leaf',
             key: '0-0-0',
-            icon: <SmileOutlined />,
+            icon: <Smile  />,
           },
           {
             title: 'leaf',
             key: '0-0-1',
-            icon: <SmileOutlined />,
+            icon: <Smile  />,
           },
         ],
       },

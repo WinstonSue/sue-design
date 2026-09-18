@@ -8,7 +8,7 @@ Customize the dropdown menu via `popupRender`. If you want to close the dropdown
 
 ```vue
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web-vue'
+import { Plus } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 let index = 0
@@ -40,7 +40,7 @@ function addItem(e: MouseEvent) {
         />
         <sue-button type="text" @click="addItem">
           <template #icon>
-            <PlusOutlined />
+            <Plus />
           </template>
           Add item
         </sue-button>

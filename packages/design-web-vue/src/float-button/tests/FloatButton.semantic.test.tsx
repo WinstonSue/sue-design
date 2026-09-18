@@ -1,5 +1,5 @@
+import { CircleHelp } from '@lucide/vue'
 import type { FloatButtonProps } from '../FloatButton'
-import { QuestionCircleOutlined } from '../../_util/icons'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import FloatButton from '..'
@@ -11,7 +11,7 @@ describe('floatButton.Semantic', () => {
   it('should support classNames and styles', () => {
     const wrapper = mount(FloatButton, {
       props: {
-        icon: h(QuestionCircleOutlined),
+        icon: h(CircleHelp),
         content: 'Help',
         classes: { root: 'custom-root', icon: 'custom-icon', content: 'custom-content' },
         styles: { root: { margin: '10px' }, icon: { fontSize: '20px' }, content: { padding: '5px' } },
@@ -64,7 +64,7 @@ describe('floatButton.Semantic', () => {
       slots: {
         default: () => (
           <FloatButton
-            icon={h(QuestionCircleOutlined)}
+            icon={h(CircleHelp)}
             content="Help"
             classes={{ root: 'component-root' }}
             styles={{ root: { padding: '5px' } }}

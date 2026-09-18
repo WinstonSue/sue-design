@@ -90,7 +90,7 @@ describe('date-picker', () => {
     })
 
     expect(wrapper.find('.sue-picker-clear').exists()).toBe(true)
-    expect(wrapper.find('.sue-picker-clear .anticon').exists()).toBe(true)
+    expect(wrapper.find('.sue-picker-clear .sue-icon').exists()).toBe(true)
     expect(wrapper.find('.sue-picker-clear svg').exists()).toBe(true)
   })
 

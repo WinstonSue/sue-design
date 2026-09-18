@@ -1,5 +1,6 @@
+import { ChevronDown, Ellipsis } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownOutlined, EllipsisOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Button, Dropdown, Space } from '@sue/design-web-react';
 
@@ -36,7 +37,7 @@ const App: React.FC = () => {
           Submit
         </Button>
         <Dropdown menu={{ items }}>
-          <Button type="primary" icon={<EllipsisOutlined />} />
+          <Button type="primary" icon={<Ellipsis  />} />
         </Dropdown>
       </Space.Compact>
       <Space.Compact size="small">
@@ -44,7 +45,7 @@ const App: React.FC = () => {
           Submit
         </Button>
         <Dropdown menu={{ items }}>
-          <Button type="primary" icon={<EllipsisOutlined />} />
+          <Button type="primary" icon={<Ellipsis  />} />
         </Dropdown>
       </Space.Compact>
       <Space.Compact>
@@ -52,7 +53,7 @@ const App: React.FC = () => {
           Submit
         </Button>
         <Dropdown menu={{ items }}>
-          <Button type="primary" icon={<EllipsisOutlined />} />
+          <Button type="primary" icon={<Ellipsis  />} />
         </Dropdown>
       </Space.Compact>
       <Space.Compact>
@@ -60,7 +61,7 @@ const App: React.FC = () => {
           Submit
         </Button>
         <Dropdown menu={{ items }}>
-          <Button icon={<DownOutlined />} />
+          <Button icon={<ChevronDown  />} />
         </Dropdown>
       </Space.Compact>
     </Space>

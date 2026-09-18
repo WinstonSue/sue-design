@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { CircleAlert } from 'lucide-react'
 import React, { useState } from 'react';
-import { ExclamationCircleOutlined } from '@ant-design/icons';
+;
 import { Button, Modal, Space } from '@sue/design-web-react';
 
 const LocalizedModal = () => {
@@ -45,7 +46,7 @@ const App: React.FC = () => {
   const confirm = () => {
     modal.confirm({
       title: 'Confirm',
-      icon: <ExclamationCircleOutlined />,
+      icon: <CircleAlert  />,
       content: 'Bla bla ...',
       okText: '确认',
       cancelText: '取消',

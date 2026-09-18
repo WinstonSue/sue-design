@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Check, X } from 'lucide-react'
 import * as React from 'react';
-import CheckOutlined from '@ant-design/icons/CheckOutlined';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
+
 import type { StepsProps as RcStepsProps } from '@rc-component/steps';
 import RcSteps from '@rc-component/steps';
 import { clsx } from 'clsx';
@@ -286,10 +287,10 @@ const Steps = (props: StepsProps) => {
     } else {
       switch (status) {
         case 'finish':
-          iconContent = <CheckOutlined className={`${itemIconCls}-finish`} />;
+          iconContent = <SueIcon icon={Check} className={`${itemIconCls}-finish`} />;
           break;
         case 'error':
-          iconContent = <CloseOutlined className={`${itemIconCls}-error`} />;
+          iconContent = <SueIcon icon={X} className={`${itemIconCls}-error`} />;
           break;
         default: {
           let numNode = <span className={`${itemIconCls}-number`}>{mappedIndex + 1}</span>;

@@ -103,7 +103,7 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
         },
 
         [`&-trigger${antCls}-btn`]: {
-          [`& > ${iconCls}-down, & > ${antCls}-btn-icon > ${iconCls}-down`]: {
+          [`& > ${iconCls}, & > ${antCls}-btn-icon > ${iconCls}`]: {
             fontSize: fontSizeIcon,
           },
         },
@@ -111,17 +111,17 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
         [`${componentCls}-wrap`]: {
           position: 'relative',
 
-          [`${antCls}-btn > ${iconCls}-down`]: {
+          [`${antCls}-btn > ${iconCls}`]: {
             fontSize: fontSizeIcon,
           },
 
-          [`${iconCls}-down::before`]: {
+          [iconCls]: {
             transition: `transform ${motionDurationMid}`,
           },
         },
 
         [`${componentCls}-wrap-open`]: {
-          [`${iconCls}-down::before`]: {
+          [iconCls]: {
             transform: `rotate(180deg)`,
           },
         },

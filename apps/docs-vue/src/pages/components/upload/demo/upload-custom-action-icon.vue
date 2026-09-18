@@ -7,8 +7,9 @@ Use `showUploadList` for custom action icons and extra information of files.
 </docs>
 
 <script setup lang="ts">
+import { Star, Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { StarOutlined, UploadOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 const defaultFileList: UploadFile[] = [
@@ -50,7 +51,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   showDownloadIcon: true,
   downloadIcon: 'Download',
   showRemoveIcon: true,
-  removeIcon: h(StarOutlined, {
+  removeIcon: h(Star, {
     onClick: (event: MouseEvent) => console.log(event, 'custom removeIcon event'),
   }),
 }
@@ -65,7 +66,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { PlusOutlined } from '@ant-design/icons';
+;
 import {
   Button,
   Cascader,
@@ -113,7 +114,7 @@ const FormDisabledDemo: React.FC = () => {
               style={{ color: 'inherit', cursor: 'inherit', border: 0, background: 'none' }}
               type="button"
             >
-              <PlusOutlined />
+              <Plus  />
               <div style={{ marginTop: 8 }}>Upload</div>
             </button>
           </Upload>

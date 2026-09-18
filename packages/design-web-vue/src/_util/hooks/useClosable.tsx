@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { X } from '@lucide/vue'
 import type { AriaAttributes, Ref, VNodeChild } from 'vue'
 import type { RenderNodeFn, VueNode } from '../type'
-import { CloseOutlined } from '../icons'
 import pickAttrs from '../core/pickAttrs'
 import { filterEmpty } from '../core/props-util'
 import { computed, createVNode, isVNode, ref, unref } from 'vue'
@@ -101,7 +102,7 @@ export default function useClosable(
   })
   const mergedFallbackCloseCollection = computed(() => {
     return {
-      closeIcon: <CloseOutlined />,
+      closeIcon: <SueIcon icon={X} />,
       ...fallbackCloseCollection.value,
     }
   })
@@ -260,7 +261,7 @@ export function computeClosable(
   )
 
   const mergedFallback = {
-    closeIcon: <CloseOutlined />,
+    closeIcon: <SueIcon icon={X} />,
     ...fallbackCloseCollection.value,
   }
 

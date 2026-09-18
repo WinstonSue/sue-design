@@ -1,4 +1,4 @@
-import { LikeOutlined, SmileOutlined } from '../../_util/icons'
+import { Smile, ThumbsUp } from '@lucide/vue'
 import KeyCode from '../../_util/core/KeyCode'
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { defineComponent, nextTick, ref } from 'vue'
@@ -114,10 +114,10 @@ describe('editable-text', () => {
           })
 
           if (icon) {
-            expect(wrapper.find('.anticon-smile').exists()).toBe(true)
+            expect(wrapper.find('.lucide-smile').exists()).toBe(true)
           }
           else {
-            expect(wrapper.find('.anticon-copy').exists()).toBe(true)
+            expect(wrapper.find('.lucide-copy').exists()).toBe(true)
           }
 
           // Mouse enter to show tooltip
@@ -156,12 +156,12 @@ describe('editable-text', () => {
 
           expect(onCopy).toHaveBeenCalled()
 
-          let copiedIcon = '.anticon-check'
+          let copiedIcon = '.lucide-check'
           if (icon && (icon as any).length > 1) {
-            copiedIcon = '.anticon-like'
+            copiedIcon = '.lucide-thumbs-up'
           }
           else {
-            copiedIcon = '.anticon-check'
+            copiedIcon = '.lucide-check'
           }
 
           expect(wrapper.find(copiedIcon).exists()).toBe(true)
@@ -218,13 +218,13 @@ describe('editable-text', () => {
         undefined,
         'text/html',
       )
-      copyTest('customize copy icon with one', 'bamboo', 'bamboo', <SmileOutlined />)
+      copyTest('customize copy icon with one', 'bamboo', 'bamboo', <Smile  />)
       copyTest('customize copy icon by pass array', 'bamboo', 'bamboo', [
-        <SmileOutlined key="copy-icon" />,
+        <Smile key="copy-icon" />,
       ])
       copyTest('customize copy icon and copied icon ', 'bamboo', 'bamboo', [
-        <SmileOutlined key="copy-icon" />,
-        <LikeOutlined key="copied-icon" />,
+        <Smile key="copy-icon" />,
+        <ThumbsUp key="copied-icon" />,
       ])
       copyTest('customize copy show tooltips', 'bamboo', 'bamboo', undefined, true)
       copyTest('customize copy hide tooltips', 'bamboo', 'bamboo', undefined, false)
@@ -397,7 +397,7 @@ describe('editable-text', () => {
         await wrapper.find('textarea').trigger('blur')
       })
 
-      testStep({ name: 'customize edit icon', icon: <SmileOutlined /> })
+      testStep({ name: 'customize edit icon', icon: <Smile  /> })
       testStep({ name: 'customize edit show tooltip', tooltip: true })
       testStep({ name: 'customize edit hide tooltip', tooltip: false })
       testStep({ name: 'customize edit tooltip text', tooltip: 'click to edit text' })

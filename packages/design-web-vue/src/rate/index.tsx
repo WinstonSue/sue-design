@@ -1,8 +1,9 @@
+import { SueIcon } from '../_util/icon'
+import { Star } from '@lucide/vue'
 import type { RateProps as VcRateProps } from './core'
 import type { App } from 'vue'
 import type { SizeType } from '../config-provider/SizeContext.tsx'
 import type { TooltipProps } from '../tooltip'
-import { StarFilled } from '../_util/icons'
 import VcRate from './core'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -20,7 +21,7 @@ function isTooltipProps(item: TooltipProps | string): item is TooltipProps {
 }
 
 const defaults = {
-  character: <StarFilled />,
+  character: <SueIcon icon={Star} filled />,
 } as any
 export interface RateProps extends Omit<
   VcRateProps,

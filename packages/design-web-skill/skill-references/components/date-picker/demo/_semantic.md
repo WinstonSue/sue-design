@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { computed, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -51,7 +51,7 @@ const divRef = ref<HTMLDivElement | null>(null)
           :classes="classes"
         >
           <template #prefix>
-            <SmileOutlined />
+            <Smile />
           </template>
         </sue-date-picker>
         <sue-range-picker
@@ -63,7 +63,7 @@ const divRef = ref<HTMLDivElement | null>(null)
           :classes="classes"
         >
           <template #prefix>
-            <SmileOutlined />
+            <Smile />
           </template>
         </sue-range-picker>
       </sue-flex>

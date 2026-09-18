@@ -1,5 +1,6 @@
+import { Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { PlusOutlined } from '@ant-design/icons';
+;
 import { Image, Upload } from '@sue/design-web-react';
 import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
 
@@ -51,7 +52,7 @@ const App: React.FC = () => {
 
   const uploadButton = (
     <button style={{ border: 0, background: 'none' }} type="button">
-      <PlusOutlined />
+      <Plus  />
       <div style={{ marginTop: 8 }}>Upload</div>
     </button>
   );

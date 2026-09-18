@@ -7,17 +7,8 @@ You can customize the toolbar and add a button for downloading the original imag
 </docs>
 
 <script setup lang="ts">
-import {
-  DownloadOutlined,
-  LeftOutlined,
-  RightOutlined,
-  RotateLeftOutlined,
-  RotateRightOutlined,
-  SwapOutlined,
-  UndoOutlined,
-  ZoomInOutlined,
-  ZoomOutOutlined,
-} from '@sue/design-web-vue'
+
+import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateCw, Undo2, ZoomIn, ZoomOut } from '@lucide/vue'
 import { ref } from 'vue'
 
 const imageList = [
@@ -60,16 +51,16 @@ function onDownload() {
     </template>
     <template #actionsRender="_, { transform, actions }">
       <sue-space :size="12" class="toolbar-wrapper">
-        <LeftOutlined :disabled="current === 0" @click="actions.onActive(-1)" />
-        <RightOutlined :disabled="current === imageList.length - 1" @click="actions.onActive(1)" />
-        <DownloadOutlined @click="onDownload" />
-        <SwapOutlined :rotate="90" @click="actions.onFlipX" />
-        <SwapOutlined @click="actions.onFlipY" />
-        <RotateLeftOutlined @click="actions.onRotateLeft" />
-        <RotateRightOutlined @click="actions.onRotateRight" />
-        <ZoomOutOutlined :disabled="transform.scale === 1" @click="actions.onZoomOut" />
-        <ZoomInOutlined :disabled="transform.scale === 50" @click="actions.onZoomIn" />
-        <UndoOutlined @click="actions.onReset" />
+        <ChevronLeft :disabled="current === 0" @click="actions.onActive(-1)" />
+        <ChevronRight :disabled="current === imageList.length - 1" @click="actions.onActive(1)" />
+        <Download @click="onDownload" />
+        <ArrowLeftRight :rotate="90" @click="actions.onFlipX" />
+        <ArrowLeftRight @click="actions.onFlipY" />
+        <RotateCcw @click="actions.onRotateLeft" />
+        <RotateCw @click="actions.onRotateRight" />
+        <ZoomOut :disabled="transform.scale === 1" @click="actions.onZoomOut" />
+        <ZoomIn :disabled="transform.scale === 50" @click="actions.onZoomIn" />
+        <Undo2 @click="actions.onReset" />
       </sue-space>
     </template>
   </sue-image-preview-group>

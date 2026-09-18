@@ -93,7 +93,7 @@ Common props ref: [Common props](/docs/vue/common-props)
 | autoSize | `autoSize` attribute of textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - | - |
 | bordered | Whether the textarea in edit mode has a visible border | boolean | false | - |
 | editing | Whether it is editing | boolean | false | - |
-| icon | Custom editable icon | VueNode | &lt;EditOutlined /&gt; | - |
+| icon | Custom editable icon | VueNode | &lt;Pencil /&gt; | - |
 | maxLength | `maxLength` attribute of textarea | number | - | - |
 | tooltip | Custom tooltip text, hide when it is false | VueNode | `Edit` | - |
 | text | Edit text, specify the editing content instead of using the children implicitly | string | - | - |

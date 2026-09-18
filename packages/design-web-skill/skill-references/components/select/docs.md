@@ -83,7 +83,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | showSearch | Whether select is searchable | boolean \| Object | single: false, multiple: true | - |
 | size | Size of Select input | `large` \| `medium` \| `small` | - | - |
 | status | Set validation status | 'error' \| 'warning' | - | - |
-| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<DownOutlined />` | - |
+| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<ChevronDown />` | - |
 | tagRender | Customize tag render, only applies when `mode` is set to `multiple` or `tags` | (props) =&gt; VueNode | - | - |
 | labelRender | Customize selected label render | (props: LabelInValueType) =&gt; VueNode | - | - |
 | tokenSeparators | Separator used to tokenize, only applies when `mode="tags"` | string[] | - | - |

@@ -9,7 +9,7 @@ The most basic dropdown menu.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SmileOutlined } from '@sue/design-web-vue'
+import { ChevronDown, Smile } from '@lucide/vue'
 
 const items: MenuItemType[] = [
   {
@@ -19,7 +19,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: '2nd menu item (disabled)',
-    icon: SmileOutlined,
+    icon: Smile,
     disabled: true,
   },
   {
@@ -45,7 +45,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown />
       </sue-space>
     </a>
     <template #labelRender="item">

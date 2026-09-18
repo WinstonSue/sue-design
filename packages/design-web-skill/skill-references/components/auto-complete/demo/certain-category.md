@@ -8,7 +8,7 @@ Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spe
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+import { User } from '@lucide/vue'
 import { h } from 'vue'
 
 function renderTitle(title: string) {
@@ -59,7 +59,7 @@ function renderItem(title: string, count: number) {
               gap: '4px',
             },
           },
-          [h(UserOutlined), String(count)],
+          [h(User), String(count)],
         ),
       ],
     ),

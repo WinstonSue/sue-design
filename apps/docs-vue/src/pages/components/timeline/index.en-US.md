@@ -43,7 +43,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | items | Each node of timeline | TimelineItemProps[] | - | - |
 | mode | By sending `alternate` the timeline will distribute the nodes to the left and right | `left` \| `alternate` \| `right` | - | - |
 | pending | Set the last ghost node's existence or its content. Use `item.loading` instead | VueNode | false | - |
-| pendingDot | Set the dot of the last ghost node when pending is true. Use `item.icon` instead | VueNode | &lt;LoadingOutlined /&gt; | - |
+| pendingDot | Set the dot of the last ghost node when pending is true. Use `item.icon` instead | VueNode | &lt;Loader2 /&gt; | - |
 | reverse | Whether reverse nodes or not | boolean | false | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;SemanticDOM, CSSProperties&gt; | - | - |
 | dotRender | Custom rendering function for timeline dot | (params: &#123; item: TimelineItemProps, index: number &#125;) =&gt; VueNode | - | - |

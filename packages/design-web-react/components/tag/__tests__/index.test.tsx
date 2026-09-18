@@ -1,7 +1,6 @@
+import { CircleCheck, CircleX, Share2 } from 'lucide-react'
 import React from 'react';
-import { darkAlgorithm } from '@ant-design/compatible';
-import { createCache, StyleProvider } from '@ant-design/cssinjs';
-import { CheckCircleOutlined, CloseCircleOutlined, LinkedinOutlined } from '@ant-design/icons';
+;
 
 import Tag from '..';
 import mountTest from '../../../tests/shared/mountTest';
@@ -42,9 +41,9 @@ describe('Tag', () => {
   it('should be closable', () => {
     const onClose = jest.fn();
     const { container } = render(<Tag closable onClose={onClose} />);
-    expect(container.querySelectorAll('.anticon-close').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-x').length).toBe(1);
     expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
-    fireEvent.click(container.querySelectorAll('.anticon-close')[0]);
+    fireEvent.click(container.querySelectorAll('.lucide-x')[0]);
     expect(onClose).toHaveBeenCalled();
     act(() => {
       jest.runAllTimers();
@@ -57,9 +56,9 @@ describe('Tag', () => {
       e.preventDefault();
     };
     const { container } = render(<Tag closable onClose={onClose} />);
-    expect(container.querySelectorAll('.anticon-close').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-x').length).toBe(1);
     expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
-    fireEvent.click(container.querySelectorAll('.anticon-close')[0]);
+    fireEvent.click(container.querySelectorAll('.lucide-x')[0]);
     act(() => {
       jest.runAllTimers();
     });
@@ -131,13 +130,13 @@ describe('Tag', () => {
     const onClose = jest.fn();
     const onClick = jest.fn();
     const { container } = render(<Tag closable onClose={onClose} onClick={onClick} />);
-    fireEvent.click(container.querySelectorAll('.anticon-close')[0]);
+    fireEvent.click(container.querySelectorAll('.lucide-x')[0]);
     expect(onClose).toHaveBeenCalled();
     expect(onClick).not.toHaveBeenCalled();
   });
 
   it('should only render icon when no children', () => {
-    const { container } = render(<Tag icon={<CheckCircleOutlined />} />);
+    const { container } = render(<Tag icon={<CircleCheck  />} />);
     expect(container.querySelector('.ant-tag ')?.childElementCount).toBe(1);
   });
 
@@ -181,7 +180,7 @@ describe('Tag', () => {
         <Tag
           disabled
           closable
-          closeIcon={<CloseCircleOutlined />}
+          closeIcon={<CircleX  />}
           onClose={onClose}
           onClick={onClick}
         />,
@@ -248,8 +247,8 @@ describe('Tag', () => {
     });
 
     it('should render icon', () => {
-      const { container } = render(<Tag.CheckableTag icon={<LinkedinOutlined />} checked />);
-      expect(container.querySelector('.anticon')).toBeInTheDocument();
+      const { container } = render(<Tag.CheckableTag icon={<Share2  />} checked />);
+      expect(container.querySelector('.sue-icon')).toBeInTheDocument();
     });
 
     it('should render custom icon', () => {
@@ -261,7 +260,7 @@ describe('Tag', () => {
 
     it('not render icon', () => {
       const { container } = render(<Tag.CheckableTag checked />);
-      expect(container.querySelector('.anticon')).not.toBeInTheDocument();
+      expect(container.querySelector('.sue-icon')).not.toBeInTheDocument();
     });
 
     it('should not trigger onChange when disabled', () => {
@@ -362,7 +361,7 @@ describe('Tag', () => {
       content: { backgroundColor: 'rgb(0, 0, 255)' },
     };
     const { container } = render(
-      <Tag icon={<CheckCircleOutlined />} classNames={customClassNames} styles={customStyles}>
+      <Tag icon={<CircleCheck  />} classNames={customClassNames} styles={customStyles}>
         ant
       </Tag>,
     );
@@ -639,7 +638,7 @@ describe('Tag', () => {
   it('support classNames and styles as objects', () => {
     const { container } = render(
       <Tag
-        icon={<CheckCircleOutlined />}
+        icon={<CircleCheck  />}
         classNames={{
           root: 'custom-tag-root',
           icon: 'custom-tag-icon',

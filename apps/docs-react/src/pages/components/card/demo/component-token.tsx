@@ -1,5 +1,6 @@
+import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import { Card, ConfigProvider } from '@sue/design-web-react';
 
 export default () => (
@@ -30,9 +31,9 @@ export default () => (
     <Card
       title="Card title"
       actions={[
-        <SettingOutlined key="setting" />,
-        <EditOutlined key="edit" />,
-        <EllipsisOutlined key="ellipsis" />,
+        <Settings key="setting" />,
+        <Pencil key="edit" />,
+        <Ellipsis key="ellipsis" />,
       ]}
       extra="More"
       tabList={[

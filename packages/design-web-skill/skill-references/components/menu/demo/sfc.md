@@ -8,13 +8,7 @@ Build an SFC menu with declarative `sue-menu-item` and `sue-sub-menu`, equivalen
 
 ```vue
 <script setup lang="ts">
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@sue/design-web-vue'
+import { LayoutGrid, Calendar, Link, Mail, Settings } from '@lucide/vue'
 import { computed, ref, shallowRef, watch } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')
@@ -83,21 +77,21 @@ const selectedKeys = shallowRef(['1'])
     >
       <sue-menu-item key="1">
         <template #icon>
-          <MailOutlined />
+          <Mail />
         </template>
         Navigation One
       </sue-menu-item>
 
       <sue-menu-item key="2">
         <template #icon>
-          <CalendarOutlined />
+          <Calendar />
         </template>
         Navigation Two
       </sue-menu-item>
 
       <sue-sub-menu key="sub1">
         <template #icon>
-          <AppstoreOutlined />
+          <LayoutGrid />
         </template>
         <template #title>
           Navigation Two
@@ -126,7 +120,7 @@ const selectedKeys = shallowRef(['1'])
 
       <sue-sub-menu key="sub2">
         <template #icon>
-          <SettingOutlined />
+          <Settings />
         </template>
         <template #title>
           Navigation Three
@@ -148,7 +142,7 @@ const selectedKeys = shallowRef(['1'])
 
       <sue-menu-item key="link">
         <template #icon>
-          <LinkOutlined />
+          <Link />
         </template>
         <a
           href="https://@sue/design-web-vue.com"

@@ -1,8 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown, ChevronUp, Minus, Plus } from 'lucide-react'
 import * as React from 'react';
-import DownOutlined from '@ant-design/icons/DownOutlined';
-import MinusOutlined from '@ant-design/icons/MinusOutlined';
-import PlusOutlined from '@ant-design/icons/PlusOutlined';
-import UpOutlined from '@ant-design/icons/UpOutlined';
+
 import RcInputNumber from '@rc-component/input-number';
 import type {
   InputNumberProps as RcInputNumberProps,
@@ -125,8 +124,8 @@ const InternalInputNumber = React.forwardRef<RcInputNumberRef, InternalInputNumb
     }, [controls, mergedDisabled, readOnly]);
 
     const { compactSize, compactItemClassnames } = useCompactItemContext(prefixCls, direction);
-    let upIcon: React.ReactNode = mode === 'spinner' ? <PlusOutlined /> : <UpOutlined />;
-    let downIcon: React.ReactNode = mode === 'spinner' ? <MinusOutlined /> : <DownOutlined />;
+    let upIcon: React.ReactNode = mode === 'spinner' ? <SueIcon icon={Plus} /> : <SueIcon icon={ChevronUp} />;
+    let downIcon: React.ReactNode = mode === 'spinner' ? <SueIcon icon={Minus} /> : <SueIcon icon={ChevronDown} />;
     const controlsTemp = typeof mergedControls === 'boolean' ? mergedControls : undefined;
 
     if (isPlainObject(mergedControls)) {

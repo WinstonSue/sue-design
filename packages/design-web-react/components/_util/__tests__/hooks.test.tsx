@@ -1,5 +1,6 @@
+import { X } from 'lucide-react'
 import React, { useEffect } from 'react';
-import { CloseOutlined } from '@ant-design/icons';
+;
 import { render, renderHook } from '@testing-library/react';
 
 import { computeClosable, useClosable, useOrientation } from '../hooks';
@@ -17,7 +18,7 @@ describe('hooks test', () => {
     },
     {
       params: [undefined, undefined, true],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [undefined, undefined, false],
@@ -31,11 +32,11 @@ describe('hooks test', () => {
     },
     {
       params: [true, undefined, true],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [true, undefined, false],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
 
     // test case like: <Component closable={false | true} closeIcon={null | false | element} />
@@ -49,19 +50,19 @@ describe('hooks test', () => {
     },
     {
       params: [true, null, true],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [true, false, true],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [true, null, false],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [true, false, false],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [
@@ -89,7 +90,7 @@ describe('hooks test', () => {
     },
     {
       params: [undefined, true, undefined],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [
@@ -156,7 +157,7 @@ describe('hooks test', () => {
       };
       const { container } = render(<App />);
       if (res[1] === '') {
-        expect(container.querySelector('.anticon-close')).toBeFalsy();
+        expect(container.querySelector('.lucide-x')).toBeFalsy();
       } else {
         expect(container.querySelector(`${res[1]}`)).toBeTruthy();
       }
@@ -171,7 +172,7 @@ describe('hooks test', () => {
         },
         null,
         {
-          closeIcon: <CloseOutlined className="custom-close-icon" />,
+          closeIcon: <X className="custom-close-icon" />,
         },
       );
       useEffect(() => {
@@ -197,7 +198,7 @@ describe('hooks test', () => {
       return <div>hooks test {closeIcon}</div>;
     };
     const { container } = render(<App />);
-    expect(container.querySelector('.anticon-close')).toBeTruthy();
+    expect(container.querySelector('.lucide-x')).toBeTruthy();
   });
 
   it('useClosable with customCloseIconRender', () => {
@@ -232,7 +233,7 @@ describe('hooks test', () => {
         },
         undefined,
       ],
-      res: [true, '.anticon-close'],
+      res: [true, '.lucide-x'],
     },
     {
       params: [
@@ -268,7 +269,7 @@ describe('hooks test', () => {
       };
       const { container } = render(<App />);
       if (res[1] === '') {
-        expect(container.querySelector('.anticon-close')).toBeFalsy();
+        expect(container.querySelector('.lucide-x')).toBeFalsy();
       } else {
         expect(container.querySelector(res[1])).toBeTruthy();
       }

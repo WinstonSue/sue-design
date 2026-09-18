@@ -1,8 +1,9 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { EmptyEmit } from '../_util/type.ts'
 import type { ThemeConfig } from '../config-provider/context'
 import type { ModalFuncProps, ModalLocale } from './interface'
-import { CheckCircleFilled, CloseCircleFilled, ExclamationCircleFilled, InfoCircleFilled } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { getTransitionName } from '../_util/core/utils/transition'
 import { computed, defineComponent } from 'vue'
@@ -108,16 +109,16 @@ export const ConfirmContent = defineComponent<
       if (!icon && icon !== null) {
         switch (mergedType.value) {
           case 'info':
-            mergedIcon = <InfoCircleFilled />
+            mergedIcon = <SueIcon icon={Info} />
             break
           case 'success':
-            mergedIcon = <CheckCircleFilled />
+            mergedIcon = <SueIcon icon={CircleCheck} />
             break
           case 'error':
-            mergedIcon = <CloseCircleFilled />
+            mergedIcon = <SueIcon icon={CircleX} />
             break
           default:
-            mergedIcon = <ExclamationCircleFilled />
+            mergedIcon = <SueIcon icon={CircleAlert} />
         }
       }
 

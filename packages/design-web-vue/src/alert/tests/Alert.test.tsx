@@ -1,4 +1,4 @@
-import { SmileOutlined } from '../../_util/icons'
+import { Smile } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 import Alert from '..'
@@ -61,11 +61,11 @@ describe('alert', () => {
     const wrapper = mount(Alert, {
       props: {
         message: 'Success Text',
-        icon: h(SmileOutlined),
+        icon: h(Smile),
         showIcon: true,
       },
     })
-    expect(wrapper.find('.anticon-smile').exists()).toBe(true)
+    expect(wrapper.find('.lucide-smile').exists()).toBe(true)
   })
 
   it('should be closable', async () => {
@@ -88,10 +88,10 @@ describe('alert', () => {
     const wrapper = mount(Alert, {
       props: {
         message: 'Success Text',
-        closable: { closeIcon: h(SmileOutlined) },
+        closable: { closeIcon: h(Smile) },
       },
     })
-    expect(wrapper.find('.anticon-smile').exists()).toBe(true)
+    expect(wrapper.find('.lucide-smile').exists()).toBe(true)
   })
 
   it('should support banner mode', () => {

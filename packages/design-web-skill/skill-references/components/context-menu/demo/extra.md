@@ -9,7 +9,8 @@ The context menu with shortcut.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { SettingOutlined, theme } from '@sue/design-web-vue'
+import { Settings } from '@lucide/vue'
+import { theme } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -33,7 +34,7 @@ const items: MenuItemType[] = [
   {
     key: '4',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
     extra: '⌘S',
   },
 ]

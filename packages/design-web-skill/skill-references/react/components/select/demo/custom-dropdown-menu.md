@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Plus } from 'lucide-react'
 import React, { useRef, useState } from 'react';
-import { PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Divider, Input, Select, Space } from '@sue/design-web-react';
 import type { InputRef } from '@sue/design-web-react';
 
@@ -44,7 +45,7 @@ const App: React.FC = () => {
               onChange={onNameChange}
               onKeyDown={(e) => e.stopPropagation()}
             />
-            <Button type="text" icon={<PlusOutlined />} onClick={addItem}>
+            <Button type="text" icon={<Plus  />} onClick={addItem}>
               Add item
             </Button>
           </Space>

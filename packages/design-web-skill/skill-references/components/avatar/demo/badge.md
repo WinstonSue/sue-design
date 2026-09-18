@@ -8,7 +8,7 @@ Usually used for reminders and notifications.
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+import { User } from '@lucide/vue'
 </script>
 
 <template>
@@ -16,14 +16,14 @@ import { UserOutlined } from '@sue/design-web-vue'
     <sue-badge :count="1">
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
     </sue-badge>
     <sue-badge dot>
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
     </sue-badge>

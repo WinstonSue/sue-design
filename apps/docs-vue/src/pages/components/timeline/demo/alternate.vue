@@ -7,7 +7,8 @@ Alternate timeline.
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
@@ -19,7 +20,7 @@ const items = [
     color: 'green',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.`,
   },
   {
@@ -30,7 +31,7 @@ const items = [
     content: 'Create a services site 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: 'Technical testing 2015-09-01',
   },
 ]

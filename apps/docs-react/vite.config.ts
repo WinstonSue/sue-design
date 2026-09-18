@@ -35,6 +35,10 @@ export default defineConfig({
         replacement: path.resolve(baseUrl, '../../packages/design-web-react/dist/$1'),
       },
       {
+        find: /^antd$/,
+        replacement: path.resolve(baseUrl, 'src/shims/antd.ts'),
+      },
+      {
         find: /^@sue\/design-web-react$/,
         replacement: path.join(componentsRoot, 'index.ts'),
       },
@@ -45,7 +49,15 @@ export default defineConfig({
     ],
   },
   optimizeDeps: {
-    include: ['@ant-design/cssinjs', '@ant-design/cssinjs-utils', 'react', 'react-dom'],
+    include: [
+      '@ant-design/cssinjs',
+      '@ant-design/cssinjs-utils',
+      'react',
+      'react-dom',
+      'lucide-react',
+      'antd-style',
+      'hoist-non-react-statics',
+    ],
     exclude: ['@sue/design-web-react'],
   },
 })

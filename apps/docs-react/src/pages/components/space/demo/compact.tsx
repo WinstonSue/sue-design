@@ -1,5 +1,6 @@
+import { Copy as CopyIcon } from 'lucide-react'
 import React from 'react';
-import { CopyOutlined } from '@ant-design/icons';
+;
 import {
   AutoComplete,
   Button,
@@ -37,7 +38,7 @@ const App: React.FC = () => (
         defaultValue="git@github.com:ant-design/ant-design.git"
       />
       <Tooltip title="copy git url">
-        <Button icon={<CopyOutlined />} />
+        <Button icon={<CopyIcon  />} />
       </Tooltip>
     </Space.Compact>
     <Space.Compact block>

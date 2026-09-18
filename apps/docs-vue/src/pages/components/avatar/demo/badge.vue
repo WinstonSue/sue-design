@@ -1,3 +1,4 @@
+import { User } from '@lucide/vue'
 <docs lang="zh-CN">
 通常用于消息提示。
 </docs>
@@ -7,7 +8,7 @@ Usually used for reminders and notifications.
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -15,14 +16,14 @@ import { UserOutlined } from '@sue/design-web-vue'
     <sue-badge :count="1">
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-badge>
     <sue-badge dot>
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-badge>

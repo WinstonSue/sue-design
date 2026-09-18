@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+
+import { Hexagon } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -22,7 +23,7 @@ const semantics = computed(() => [
     <template #default="{ classes }">
       <sue-button type="primary" :classes="classes">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
         Antdv Next
       </sue-button>

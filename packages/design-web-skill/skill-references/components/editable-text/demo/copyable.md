@@ -8,11 +8,11 @@ Makes EditableText copyable with the click of a button.
 
 ```vue
 <script setup lang="ts">
-import { SmileFilled, SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
 const customCopyConfig = {
-  icon: [h(SmileOutlined), h(SmileFilled)],
+  icon: [h(Smile), h(Smile)],
   tooltips: ['click here', 'you clicked!!'],
 }
 

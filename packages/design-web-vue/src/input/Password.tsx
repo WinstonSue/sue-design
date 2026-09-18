@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { Eye, EyeOff } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { VueNode } from '../_util/type'
 import type { InputEmits as BaseInputEmits, InputProps as BaseInputProps, InputRef } from './Input'
-import { EyeInvisibleOutlined, EyeOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
 import { cloneVNode, computed, defineComponent, isVNode, shallowRef, watch } from 'vue'
@@ -49,7 +50,7 @@ export interface PasswordSlots {
   iconRender?: (params: { visible: boolean }) => any
 }
 
-const defaultIconRender = (visible: boolean) => (visible ? <EyeOutlined /> : <EyeInvisibleOutlined />)
+const defaultIconRender = (visible: boolean) => (visible ? <SueIcon icon={Eye} /> : <SueIcon icon={EyeOff} />)
 
 const InternalPassword = defineComponent<
   PasswordProps,

@@ -372,7 +372,8 @@ const containerStyle = computed<CSSProperties>(() => ({
 在抽屉中使用表单，底部操作区固定、表单内容可滚动。
 ```vue
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web-vue'
+
+import { Plus } from '@lucide/vue'
 import { reactive, ref } from 'vue'
 
 const open = ref(false)
@@ -404,7 +405,7 @@ const approverOptions = [
 <template>
   <sue-button type="primary" @click="open = true">
     <template #icon>
-      <PlusOutlined />
+      <Plus  />
     </template>
     New account
   </sue-button>
@@ -1104,7 +1105,6 @@ const stylesFn: DrawerProps['styles'] = (info) => {
 | keyboard | 是否支持键盘 esc 关闭 | boolean | true | - |
 | loading | 显示 Skeleton | boolean | false | - |
 | mask | 遮罩效果 | MaskType | true | - |
-| maskClosable | 点击遮罩是否允许关闭 | boolean | true | - |
 | placement | 抽屉的方向 | `top` \| `right` \| `bottom` \| `left` | `right` | - |
 | push | 多层抽屉的推开行为 | boolean \| \{ distance: string \| number \} | \{ distance: 180 \} | - |
 | resizable | 是否允许拖拽调整尺寸 | boolean \| [ResizableConfig](#resizableconfig) | - | - |

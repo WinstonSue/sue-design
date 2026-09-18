@@ -1,9 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Ellipsis } from 'lucide-react'
 import * as React from 'react';
-import DoubleLeftOutlined from '@ant-design/icons/DoubleLeftOutlined';
-import DoubleRightOutlined from '@ant-design/icons/DoubleRightOutlined';
-import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
-import RightOutlined from '@ant-design/icons/RightOutlined';
+
 import type {
   PaginationLocale,
   PaginationProps as RcPaginationProps,
@@ -193,17 +191,17 @@ const Pagination: React.FC<PaginationProps> = (props) => {
   const iconsProps = React.useMemo<Record<PropertyKey, React.ReactNode>>(() => {
     const ellipsis = (
       <span className={`${prefixCls}-item-ellipsis`}>
-        <EllipsisOutlined />
+        <SueIcon icon={Ellipsis} />
       </span>
     );
     const prevIcon = (
       <button className={`${prefixCls}-item-link`} type="button" tabIndex={-1}>
-        {direction === 'rtl' ? <RightOutlined /> : <LeftOutlined />}
+        {direction === 'rtl' ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />}
       </button>
     );
     const nextIcon = (
       <button className={`${prefixCls}-item-link`} type="button" tabIndex={-1}>
-        {direction === 'rtl' ? <LeftOutlined /> : <RightOutlined />}
+        {direction === 'rtl' ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />}
       </button>
     );
     const jumpPrevIcon = (
@@ -211,9 +209,9 @@ const Pagination: React.FC<PaginationProps> = (props) => {
       <a className={`${prefixCls}-item-link`}>
         <div className={`${prefixCls}-item-container`}>
           {direction === 'rtl' ? (
-            <DoubleRightOutlined className={`${prefixCls}-item-link-icon`} />
+            <SueIcon icon={ChevronsRight} className={`${prefixCls}-item-link-icon`} />
           ) : (
-            <DoubleLeftOutlined className={`${prefixCls}-item-link-icon`} />
+            <SueIcon icon={ChevronsLeft} className={`${prefixCls}-item-link-icon`} />
           )}
           {ellipsis}
         </div>
@@ -224,9 +222,9 @@ const Pagination: React.FC<PaginationProps> = (props) => {
       <a className={`${prefixCls}-item-link`}>
         <div className={`${prefixCls}-item-container`}>
           {direction === 'rtl' ? (
-            <DoubleLeftOutlined className={`${prefixCls}-item-link-icon`} />
+            <SueIcon icon={ChevronsLeft} className={`${prefixCls}-item-link-icon`} />
           ) : (
-            <DoubleRightOutlined className={`${prefixCls}-item-link-icon`} />
+            <SueIcon icon={ChevronsRight} className={`${prefixCls}-item-link-icon`} />
           )}
           {ellipsis}
         </div>

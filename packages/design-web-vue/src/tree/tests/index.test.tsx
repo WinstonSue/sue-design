@@ -1,5 +1,5 @@
+import { Smile } from '@lucide/vue'
 import type { AntTreeNodeProps } from '..'
-import { SmileOutlined } from '../../_util/icons'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { nextTick, ref } from 'vue'
 import Tree from '..'
@@ -314,7 +314,7 @@ describe('tree', () => {
           draggable: { icon: false },
         },
       })
-      expect(wrapper.find('.anticon-holder').exists()).toBeFalsy()
+      expect(wrapper.find('.lucide-grip-vertical').exists()).toBeFalsy()
     })
 
     it('customize icon', () => {
@@ -392,17 +392,17 @@ describe('tree', () => {
       {
         title: 'parent 1',
         key: '0-0',
-        icon: <SmileOutlined />,
+        icon: <Smile  />,
         children: [
           {
             title: 'leaf',
             key: '0-0-0',
-            icon: <SmileOutlined />,
+            icon: <Smile  />,
           },
           {
             title: 'leaf',
             key: '0-0-1',
-            icon: <SmileOutlined />,
+            icon: <Smile  />,
           },
         ],
       },

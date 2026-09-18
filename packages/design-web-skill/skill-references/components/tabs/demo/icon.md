@@ -9,10 +9,10 @@ The Tab with Icon.
 ```vue
 <script setup lang="ts">
 import type { TabsProps } from '@sue/design-web-vue'
-import { AndroidOutlined, AppleOutlined } from '@sue/design-web-vue'
+import { Smartphone, MonitorSmartphone } from '@lucide/vue'
 import { h } from 'vue'
 
-const icons = [AppleOutlined, AndroidOutlined]
+const icons = [MonitorSmartphone, Smartphone]
 
 const items: TabsProps['items'] = icons.map((Icon, i) => {
   const id = String(i + 1)

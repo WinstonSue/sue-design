@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Plus } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react';
-import { PlusOutlined } from '@ant-design/icons';
+;
 import type { InputRef } from '@sue/design-web-react';
 import { Flex, Input, Tag, theme, Tooltip } from '@sue/design-web-react';
 
@@ -133,7 +134,7 @@ const App: React.FC = () => {
           onPressEnter={handleInputConfirm}
         />
       ) : (
-        <Tag style={tagPlusStyle} icon={<PlusOutlined />} onClick={showInput}>
+        <Tag style={tagPlusStyle} icon={<Plus  />} onClick={showInput}>
           New Tag
         </Tag>
       )}

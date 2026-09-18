@@ -7,8 +7,9 @@ Render extra element in the top-right corner of each panel.
 </docs>
 
 <script setup lang="ts">
+import { Settings } from '@lucide/vue'
 import type { CollapseProps } from '@sue/design-web-vue'
-import { SettingOutlined } from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const text = `
@@ -29,7 +30,7 @@ function onChange(key: string[]) {
 }
 
 function genExtra() {
-  return h(SettingOutlined, {
+  return h(Settings, {
     onClick: (event: Event) => {
       event.stopPropagation()
     },

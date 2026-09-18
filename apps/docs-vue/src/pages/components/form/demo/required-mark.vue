@@ -7,8 +7,9 @@ Display required mark styles.
 </docs>
 
 <script setup lang="ts">
+import { Info } from '@lucide/vue'
 import type { FormProps } from '@sue/design-web-vue'
-import { InfoCircleOutlined } from '@sue/design-web-vue'
+
 import { h, reactive } from 'vue'
 
 const model = reactive({
@@ -72,7 +73,7 @@ function formRequiredMark(value: string | boolean) {
     </sue-form-item>
     <sue-form-item
       label="Field B"
-      :tooltip="{ title: 'Tooltip with customize icon', icon: InfoCircleOutlined }"
+      :tooltip="{ title: 'Tooltip with customize icon', icon: Info }"
     >
       <sue-input v-model:value="model.fieldB" placeholder="input placeholder" />
     </sue-form-item>

@@ -19,7 +19,6 @@ import ExtraContent from './ExtraContent'
 import OperationNode from './OperationNode'
 import TabNode from './TabNode'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'TabNavList',
@@ -51,8 +50,6 @@ export default /*@__PURE__*/_defineComponent({
     styles: { type: Object, required: false }
   },
   setup(__props: any) {
-
-
 
 const props = __props
 

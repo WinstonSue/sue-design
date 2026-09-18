@@ -379,8 +379,9 @@ const panelStyles: TransferProps['styles'] = {
 3. 你可以在自定义按钮上添加 `onClick` 事件处理函数，它会与 Transfer 组件的内部处理函数合并执行。
 ```vue
 <script setup lang="ts">
+import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
 import type { TransferEmits } from '@sue/design-web-vue'
-import { DoubleLeftOutlined, DoubleRightOutlined } from '@sue/design-web-vue'
+
 import { Button, message } from '@sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
@@ -447,7 +448,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleRightOutlined),
+      icon: h(ChevronsRight),
       loading: loadingRight.value,
       disabled: rightButtonDisabled.value,
       onClick: handleRightButtonClick,
@@ -458,7 +459,7 @@ const actions = computed(() => [
     Button,
     {
       type: 'primary',
-      icon: h(DoubleLeftOutlined),
+      icon: h(ChevronsLeft),
       loading: loadingLeft.value,
       disabled: leftButtonDisabled.value,
       onClick: handleLeftButtonClick,

@@ -1,5 +1,6 @@
+import { CircleHelp, Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@ant-design/icons';
+;
 import { Avatar, Badge, Button, Space, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -34,9 +35,9 @@ const App: React.FC = () => {
           <Avatar shape="square" size="large" />
         </Badge>
         <Space.Compact>
-          <Button onClick={decline} icon={<MinusOutlined />} />
-          <Button onClick={increase} icon={<PlusOutlined />} />
-          <Button onClick={random} icon={<QuestionOutlined />} />
+          <Button onClick={decline} icon={<Minus  />} />
+          <Button onClick={increase} icon={<Plus  />} />
+          <Button onClick={random} icon={<CircleHelp  />} />
         </Space.Compact>
       </Space>
       <Space size="large">

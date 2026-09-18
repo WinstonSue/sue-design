@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Button, notification } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -10,7 +11,7 @@ const App: React.FC = () => {
       title: 'Notification Title',
       description:
         'This is the content of the notification. This is the content of the notification. This is the content of the notification.',
-      icon: <SmileOutlined style={{ color: '#108ee9' }} />,
+      icon: <Smile style={{ color: '#108ee9' }} />,
     });
   };
 

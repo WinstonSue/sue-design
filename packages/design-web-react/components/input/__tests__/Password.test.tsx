@@ -1,5 +1,6 @@
+import { Lock } from 'lucide-react'
 import React from 'react';
-import { LockOutlined } from '@ant-design/icons';
+;
 
 import type { InputRef } from '..';
 import Input from '..';
@@ -45,9 +46,9 @@ describe('Input.Password', () => {
 
   it('visibilityToggle should work', () => {
     const { container, rerender } = render(<Input.Password visibilityToggle={false} />);
-    expect(container.querySelectorAll('.anticon-eye').length).toBe(0);
+    expect(container.querySelectorAll('.lucide-eye').length).toBe(0);
     rerender(<Input.Password visibilityToggle />);
-    expect(container.querySelectorAll('.anticon-eye-invisible').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-eye-off').length).toBe(1);
   });
 
   it('should support tabIndex in visibilityToggle', () => {
@@ -63,20 +64,20 @@ describe('Input.Password', () => {
 
   it('should not toggle visibility when disabled prop is true', () => {
     const { container } = render(<Input.Password disabled />);
-    expect(container.querySelectorAll('.anticon-eye-invisible').length).toBe(1);
-    fireEvent.click(container.querySelector('.anticon-eye-invisible')!);
-    expect(container.querySelectorAll('.anticon-eye').length).toBe(0);
+    expect(container.querySelectorAll('.lucide-eye-off').length).toBe(1);
+    fireEvent.click(container.querySelector('.lucide-eye-off')!);
+    expect(container.querySelectorAll('.lucide-eye').length).toBe(0);
   });
 
   it('should toggle visibility on keyboard actions', () => {
     const { container, getByDisplayValue } = render(<Input.Password />);
-    expect(container.querySelectorAll('.anticon-eye-invisible').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-eye-off').length).toBe(1);
     fireEvent.change(container.querySelector('input')!, { target: { value: '111' } });
     fireEvent.keyDown(container.querySelector('.ant-input-password-icon')!, {
       key: 'Enter',
       keyCode: 13,
     });
-    expect(container.querySelectorAll('.anticon-eye').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-eye').length).toBe(1);
     expect(getByDisplayValue('111')).toBeInTheDocument();
   });
 
@@ -160,9 +161,9 @@ describe('Input.Password', () => {
 
   it('should control password visible', () => {
     const { container, rerender } = render(<Input.Password visibilityToggle={{ visible: true }} />);
-    expect(container.querySelectorAll('.anticon-eye').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-eye').length).toBe(1);
     rerender(<Input.Password visibilityToggle={{ visible: false }} />);
-    expect(container.querySelectorAll('.anticon-eye-invisible').length).toBe(1);
+    expect(container.querySelectorAll('.lucide-eye-off').length).toBe(1);
   });
 
   it('should call onPasswordVisibleChange when visible is changed', () => {
@@ -181,8 +182,8 @@ describe('Input.Password', () => {
   });
 
   it('should support suffix', () => {
-    const { container } = render(<Input.Password suffix={<LockOutlined />} />);
-    expect(container.querySelector('.anticon')).toBeTruthy();
+    const { container } = render(<Input.Password suffix={<Lock  />} />);
+    expect(container.querySelector('.sue-icon')).toBeTruthy();
   });
 
   it('should support custom icon by suffix', () => {

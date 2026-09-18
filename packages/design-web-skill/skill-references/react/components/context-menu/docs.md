@@ -8,7 +8,7 @@ description: "A command menu triggered by right-click."
 Use ContextMenu to show a command menu when the user right-clicks a region or element. The popup follows the cursor position.
 
 - Collect a group of commands related to the current area.
-- Compared with [Dropdown](../dropdown/docs.md), the trigger is always right-click, so you do not need to set `trigger`.
+- Compared with [Dropdown](/components/dropdown), the trigger is always right-click, so you do not need to set `trigger`.
 - Prefer Select for choosing form values and ContextMenu for command groups.
 
 ## Demos
@@ -59,4 +59,4 @@ See `demo/_semantic.md`.
 
 Styles are reused from Dropdown. Token names are the same as [Dropdown](../dropdown/docs.md#design-token).
 
-See `token.md` for component token definitions.
+See `token.md` for component token definitions.</ComponentTokenTable>

@@ -7,11 +7,12 @@ Custom `prefix` and `suffixIcon`.
 </docs>
 
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
-const smileIcon = h(SmileOutlined)
+const smileIcon = h(Smile)
 
 function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string | string[] | null) {
   console.log(date, dateString)

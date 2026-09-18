@@ -8,7 +8,7 @@ Add and remove form items dynamically.
 
 ```vue
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
+import { CircleMinus, Plus } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -56,7 +56,7 @@ function handleFinish(values: any) {
         :rules="[{ required: true, message: 'Please input passenger\'s name or delete this field.' }]"
       >
         <sue-input v-model:value="model.names[index]" placeholder="passenger name" style="width: 60%" />
-        <MinusCircleOutlined
+        <CircleMinus
           v-if="model.names.length > 1"
           class="dynamic-delete-button"
           style="margin-left: 8px"
@@ -69,13 +69,13 @@ function handleFinish(values: any) {
       <sue-space direction="vertical" style="width: 60%">
         <sue-button type="dashed" block @click="addField()">
           <template #icon>
-            <PlusOutlined />
+            <Plus />
           </template>
           Add field
         </sue-button>
         <sue-button type="dashed" block @click="addFieldAtHead">
           <template #icon>
-            <PlusOutlined />
+            <Plus />
           </template>
           Add field at head
         </sue-button>

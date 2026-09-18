@@ -8,7 +8,7 @@ Horizontal spacing between adjacent components.
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 </script>
 
 <template>
@@ -20,7 +20,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     <sue-upload>
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <Upload />
         </template>
         Click to Upload
       </sue-button>

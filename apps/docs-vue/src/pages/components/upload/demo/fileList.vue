@@ -15,8 +15,9 @@ You can gain full control over filelist by configuring `fileList`. You can accom
 </docs>
 
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -53,7 +54,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>

@@ -8,7 +8,7 @@ Renders the default text of the trigger, effective when `showText` is `true`. Wh
 
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const value = shallowRef('#1677ff')
@@ -30,7 +30,7 @@ const open = shallowRef(false)
       v-model:open="open"
     >
       <template #showText>
-        <DownOutlined :rotate="open ? 180 : 0" style="color: rgba(0, 0, 0, 0.25)" />
+        <ChevronDown :rotate="open ? 180 : 0" style="color: rgba(0, 0, 0, 0.25)" />
       </template>
     </sue-color-picker>
   </sue-space>

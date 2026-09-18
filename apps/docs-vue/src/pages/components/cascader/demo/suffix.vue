@@ -7,8 +7,9 @@ Use `prefix` to customize the prefix content, use `suffixIcon` to customize the 
 </docs>
 
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { CascaderEmits } from '@sue/design-web-vue'
-import { SmileOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 interface Option {
@@ -56,7 +57,7 @@ const onChange: CascaderEmits['change'] = (value) => {
   console.log(value)
 }
 
-const prefixIcon = h(SmileOutlined)
+const prefixIcon = h(Smile)
 </script>
 
 <template>
@@ -66,7 +67,7 @@ const prefixIcon = h(SmileOutlined)
     @change="onChange"
   >
     <template #suffixIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-cascader>
   <br>
@@ -85,7 +86,7 @@ const prefixIcon = h(SmileOutlined)
     @change="onChange"
   >
     <template #expandIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-cascader>
   <br>

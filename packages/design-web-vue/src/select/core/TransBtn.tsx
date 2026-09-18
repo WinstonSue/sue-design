@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'vue'
 import type { RenderNode } from './interface.ts'
 import { clsx } from '../../_util/core'
+import { isVueComponentType } from '../../_util/tools'
 import { defineComponent } from 'vue'
 
 export interface TransBtnProps {
@@ -28,7 +29,9 @@ const TransBtn = defineComponent<TransBtnProps>(
     return () => {
       const { className, style, customizeIcon, customizeIconProps, onMouseDown, onClick } = props
 
-      const icon = typeof customizeIcon === 'function' ? (customizeIcon as any)(customizeIconProps) : customizeIcon
+      const icon = typeof customizeIcon === 'function' && !isVueComponentType(customizeIcon)
+        ? (customizeIcon as any)(customizeIconProps)
+        : customizeIcon
       return (
         <span
           class={className}

@@ -1,3 +1,4 @@
+import { RefreshCw, Upload as UploadIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 `ButtonLoading` 会监听点击回调返回值，返回 Promise 时自动进入加载状态，完成后解除加载。它支持 Button 的常用属性和插槽，但 `loading` 由组件内部接管。
 </docs>
@@ -7,7 +8,6 @@
 </docs>
 
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@sue/design-web-vue'
 
 function delay() {
   return new Promise<void>((resolve) => {
@@ -27,14 +27,14 @@ function delay() {
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         Custom Loading
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button-loading>
     </sue-flex>

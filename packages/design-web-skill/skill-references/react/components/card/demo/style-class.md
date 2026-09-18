@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Heart, Pencil, Share2 } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@ant-design/icons';
+;
 import { Avatar, Button, Card, Flex } from '@sue/design-web-react';
 import type { CardMetaProps, CardProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -69,9 +70,9 @@ const stylesCardMeta: CardMetaProps['styles'] = {
 };
 
 const actions = [
-  <HeartOutlined key="heart" style={{ color: '#ff6b6b' }} />,
-  <ShareAltOutlined key="share" style={{ color: '#4ecdc4' }} />,
-  <EditOutlined key="edit" style={{ color: '#45b7d1' }} />,
+  <Heart key="heart" style={{ color: '#ff6b6b' }} />,
+  <Share2 key="share" style={{ color: '#4ecdc4' }} />,
+  <Pencil key="edit" style={{ color: '#45b7d1' }} />,
 ];
 
 const App: React.FC = () => {

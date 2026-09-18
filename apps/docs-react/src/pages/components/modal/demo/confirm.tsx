@@ -1,5 +1,6 @@
+import { CircleAlert } from 'lucide-react'
 import React from 'react';
-import { ExclamationCircleFilled } from '@ant-design/icons';
+;
 import { Button, Modal, Space } from '@sue/design-web-react';
 
 const { confirm } = Modal;
@@ -7,7 +8,7 @@ const { confirm } = Modal;
 const showConfirm = () => {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: <ExclamationCircleFilled />,
+    icon: <CircleAlert  />,
     content: 'Some descriptions',
     onOk() {
       console.log('OK');
@@ -21,7 +22,7 @@ const showConfirm = () => {
 const showPromiseConfirm = () => {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: <ExclamationCircleFilled />,
+    icon: <CircleAlert  />,
     content: 'When clicked the OK button, this dialog will be closed after 1 second',
     onOk() {
       return new Promise((resolve, reject) => {
@@ -35,7 +36,7 @@ const showPromiseConfirm = () => {
 const showDeleteConfirm = () => {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: <ExclamationCircleFilled />,
+    icon: <CircleAlert  />,
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',
@@ -52,7 +53,7 @@ const showDeleteConfirm = () => {
 const showPropsConfirm = () => {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: <ExclamationCircleFilled />,
+    icon: <CircleAlert  />,
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',

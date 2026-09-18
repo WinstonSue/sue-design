@@ -1,8 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { File as FileIcon, Image as ImageIcon, Loader2, Paperclip } from 'lucide-react'
 import * as React from 'react';
-import FileOutlined from '@ant-design/icons/FileOutlined';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
-import PaperClipOutlined from '@ant-design/icons/PaperClipOutlined';
-import PictureOutlined from '@ant-design/icons/PictureOutlined';
+
 import type { CSSMotionListProps } from '@rc-component/motion';
 import CSSMotion, { CSSMotionList } from '@rc-component/motion';
 import { omit } from '@rc-component/util';
@@ -111,11 +110,11 @@ const InternalUploadList: React.ForwardRefRenderFunction<UploadListRef, UploadLi
     }
     const isLoading = file.status === 'uploading';
     if (listType.startsWith('picture')) {
-      const loadingIcon = listType === 'picture' ? <LoadingOutlined /> : locale.uploading;
-      const fileIcon = isImgUrl?.(file) ? <PictureOutlined /> : <FileOutlined />;
+      const loadingIcon = listType === 'picture' ? <SueIcon icon={Loader2} spin /> : locale.uploading;
+      const fileIcon = isImgUrl?.(file) ? <SueIcon icon={ImageIcon} /> : <SueIcon icon={FileIcon} />;
       return isLoading ? loadingIcon : fileIcon;
     }
-    return isLoading ? <LoadingOutlined /> : <PaperClipOutlined />;
+    return isLoading ? <SueIcon icon={Loader2} spin /> : <SueIcon icon={Paperclip} />;
   };
 
   const actionIconRender = (

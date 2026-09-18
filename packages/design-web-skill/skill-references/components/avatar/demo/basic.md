@@ -8,7 +8,7 @@ Three sizes and two shapes are available.
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+import { User } from '@lucide/vue'
 </script>
 
 <template>
@@ -16,54 +16,54 @@ import { UserOutlined } from '@sue/design-web-vue'
     <sue-space wrap :size="16">
       <sue-avatar :size="64">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar size="large">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar>
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar size="small">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar :size="14">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
     </sue-space>
     <sue-space wrap :size="16">
       <sue-avatar shape="square" :size="64">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" size="large">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" size="small">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" :size="14">
         <template #icon>
-          <UserOutlined />
+          <User />
         </template>
       </sue-avatar>
     </sue-space>

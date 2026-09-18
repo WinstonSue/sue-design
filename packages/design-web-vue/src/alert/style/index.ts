@@ -215,7 +215,7 @@ export const genActionStyle: GenerateStyle<AlertToken, CSSObject> = (token) => {
         cursor: 'pointer',
         ...genFocusStyle(token),
 
-        [`${iconCls}-close`]: {
+        [`${iconCls}`]: {
           color: colorIcon,
           transition: `color ${motionDurationMid}`,
           '&:hover': {

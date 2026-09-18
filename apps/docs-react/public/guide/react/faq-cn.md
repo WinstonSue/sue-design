@@ -105,9 +105,7 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## 在我的网络环境下没法获取到 `icon` 文件。
 
-你应该自行部署 iconfont 文件到你的网络上，参考这个[例子](https://github.com/yuce-design/antd-init/tree/7c1a33cadb98f2fd8688fe527dd7f98215b9bced/examples/local-iconfont)。 [#1070](https://github.com/yuce-design/yuce-design/issues/1070)
-
-在 `3.9.x` 版本后，[我们会使用 svg 图标](/components/icon-cn#svg-icons)，你就不用担心本地部署 iconfont 的问题了！
+功能图标请直接从 `lucide-react` 按名称导入 SVG 组件，不再使用 iconfont，也不需要从组件库引入图标。
 
 ## 如何拓展 antd 的组件？
 

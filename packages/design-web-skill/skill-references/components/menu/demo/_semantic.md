@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { MailOutlined } from '@sue/design-web-vue'
+import { Mail } from '@lucide/vue'
 import { computed, h, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -42,18 +42,18 @@ const semantics = computed(() => {
 })
 
 const items = [
-  { label: 'Navigation One', key: 'mail', icon: h(MailOutlined) },
+  { label: 'Navigation One', key: 'mail', icon: h(Mail) },
   {
     key: 'SubMenu',
     label: 'Navigation One',
-    icon: h(MailOutlined),
+    icon: h(Mail),
     children: [
       {
         key: 'g1',
         label: 'Item 1',
         type: 'group',
         children: [
-          { key: '1', label: 'Option 1', icon: h(MailOutlined) },
+          { key: '1', label: 'Option 1', icon: h(Mail) },
           { key: '2', label: 'Option 2' },
         ],
       },

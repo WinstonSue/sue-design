@@ -2,7 +2,7 @@
 
 This document contains semantic DOM descriptions for Sue Design components.
 
-> Total 62 components with semantic descriptions
+> Total 63 components with semantic descriptions
 
 ## Component List
 
@@ -90,6 +90,14 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `popup`:
   - `root`: Popup panel root container with background color, shadow effects, color selection panel, slider controls and preset colors
 
+### contextMenu
+
+- `root`: Root element of the context menu, sets positioning, z-index and container styles
+- `itemTitle`: Title content area of a menu option, sets layout and text styles
+- `item`: Individual menu option element, sets interaction states and background styles
+- `itemContent`: Main content area of a menu option, sets content layout and link styles
+- `itemIcon`: Icon area of a menu option, sets icon size and spacing styles
+
 ### datePicker
 
 - `root`: Root element with relative positioning, inline-flex layout, padding, border-radius, transition animations and other basic styles for date picker container
@@ -125,8 +133,7 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `mask`: Mask element with absolute positioning, z-index, background color, pointer events and other mask layer styles and interaction controls
 - `section`: Drawer container element with flex layout, width/height, overflow control, background color, pointer events and other drawer body styles
 - `header`: Header element with flex layout, alignment, padding, font size, line height, bottom border and other header area styles
-- `body`: Body element with flex ratio, minimum size, padding, overflow scroll and other content area display and layout styles
-- `footer`: Footer element with flex shrink, padding, top border and other bottom operation area styles
+- `body`: Body element with flex ratio, minimum size, overflow scroll and other content area display and layout styles; no default padding — apply padding on inner content containers
 - `title`: Title element with flex ratio, margin, font weight, font size, line height and other title text styles
 - `extra`: Extra element with flex fixed layout and other additional operation content style controls
 - `dragger`: Dragger element used to resize the drawer, with absolute positioning, transparent background, pointer events control, hover state styles, and dragging state styles

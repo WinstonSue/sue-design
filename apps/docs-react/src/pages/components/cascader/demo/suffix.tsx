@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import type { CascaderProps } from '@sue/design-web-react';
 import { Cascader } from '@sue/design-web-react';
 
@@ -51,7 +52,7 @@ const onChange: CascaderProps<Option>['onChange'] = (value) => {
 const App: React.FC = () => (
   <>
     <Cascader
-      suffixIcon={<SmileOutlined />}
+      suffixIcon={<Smile  />}
       options={options}
       onChange={onChange}
       placeholder="Please select"
@@ -62,7 +63,7 @@ const App: React.FC = () => (
     <br />
     <br />
     <Cascader
-      expandIcon={<SmileOutlined />}
+      expandIcon={<Smile  />}
       options={options}
       onChange={onChange}
       placeholder="Please select"
@@ -73,7 +74,7 @@ const App: React.FC = () => (
     <br />
     <br />
     <Cascader
-      prefix={<SmileOutlined />}
+      prefix={<Smile  />}
       options={options}
       onChange={onChange}
       placeholder="Please select"

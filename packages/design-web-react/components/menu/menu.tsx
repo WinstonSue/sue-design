@@ -1,6 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis } from 'lucide-react'
 import * as React from 'react';
 import { forwardRef } from 'react';
-import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
+
 import type { MenuProps as RcMenuProps, MenuRef as RcMenuRef } from '@rc-component/menu';
 import RcMenu from '@rc-component/menu';
 import { omit, useEvent } from '@rc-component/util';
@@ -287,7 +289,7 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
       <MenuContext.Provider value={contextValue}>
         <RcMenu
           getPopupContainer={getPopupContainer}
-          overflowedIndicator={<EllipsisOutlined />}
+          overflowedIndicator={<SueIcon icon={Ellipsis} />}
           overflowedIndicatorPopupClassName={clsx(
             prefixCls,
             `${prefixCls}-${theme}`,

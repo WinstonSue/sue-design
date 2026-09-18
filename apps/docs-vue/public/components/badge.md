@@ -9,8 +9,9 @@ Badge normally appears in proximity to notifications or user avatars with eye-ca
 ### Basic
 Simplest Usage. Badge will be hidden when `count` is `0`, but we can use `showZero` to show it.
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -23,7 +24,7 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     </sue-badge>
     <sue-badge>
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
       <sue-avatar shape="square" size="large" />
     </sue-badge>
@@ -34,7 +35,8 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
 Used in standalone when children is empty.
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { ref } from 'vue'
 
 const show = ref(true)
@@ -47,7 +49,7 @@ const show = ref(true)
     <sue-badge :count="show ? 25 : 0" />
     <sue-badge :count="show ? 1 : 0">
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
     </sue-badge>
     <sue-badge
@@ -84,14 +86,15 @@ const show = ref(true)
 ### Red badge
 This will simply display a red badge, without a specific count. If count equals 0, it won't display the dot.
 ```vue
+import { Bell } from '@lucide/vue'
 <script setup lang="ts">
-import { NotificationOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-space>
     <sue-badge dot>
-      <NotificationOutlined style="font-size: 16px" />
+      <Bell style="font-size: 16px" />
     </sue-badge>
     <sue-badge dot>
       <a href="#">Link something</a>
@@ -103,7 +106,8 @@ import { NotificationOutlined } from '@sue/design-web-vue'
 The count will be animated as it changes.
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined, QuestionOutlined } from '@sue/design-web-vue'
+
+import { CircleHelp, Minus, Plus } from '@lucide/vue'
 import { ref } from 'vue'
 
 const count = ref(5)
@@ -136,17 +140,17 @@ function random() {
       <sue-space-compact>
         <sue-button @click="decline">
           <template #icon>
-            <MinusOutlined />
+            <Minus  />
           </template>
         </sue-button>
         <sue-button @click="increase">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
         </sue-button>
         <sue-button @click="random">
           <template #icon>
-            <QuestionOutlined />
+            <CircleHelp  />
           </template>
         </sue-button>
       </sue-space-compact>

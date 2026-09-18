@@ -176,7 +176,8 @@ Provides multiple text styles.
 Makes EditableText editable.
 ```vue
 <script setup lang="ts">
-import { HighlightOutlined } from '@sue/design-web-vue'
+
+import { Highlighter } from '@lucide/vue'
 import { computed, h, ref } from 'vue'
 
 const editableStr = ref('This is an editable text.')
@@ -235,7 +236,7 @@ function onRadioChange(e: any) {
   </sue-editable-paragraph>
   <sue-editable-paragraph
     :editable="{
-      icon: h(HighlightOutlined),
+      icon: h(Highlighter),
       tooltip: 'click to edit text',
       onChange: (val: string) => customIconStr = val,
     }"
@@ -304,11 +305,12 @@ function onRadioChange(e: any) {
 Makes EditableText copyable with the click of a button.
 ```vue
 <script setup lang="ts">
-import { SmileFilled, SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
 const customCopyConfig = {
-  icon: [h(SmileOutlined), h(SmileFilled)],
+  icon: [h(Smile), h(Smile)],
   tooltips: ['click here', 'you clicked!!'],
 }
 
@@ -555,7 +557,7 @@ Common props ref: [Common props](/docs/vue/common-props)
 | autoSize | `autoSize` attribute of textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - | - |
 | bordered | Whether the textarea in edit mode has a visible border | boolean | false | - |
 | editing | Whether it is editing | boolean | false | - |
-| icon | Custom editable icon | VueNode | &lt;EditOutlined /&gt; | - |
+| icon | Custom editable icon | VueNode | &lt;Pencil /&gt; | - |
 | maxLength | `maxLength` attribute of textarea | number | - | - |
 | tooltip | Custom tooltip text, hide when it is false | VueNode | `Edit` | - |
 | text | Edit text, specify the editing content instead of using the children implicitly | string | - | - |

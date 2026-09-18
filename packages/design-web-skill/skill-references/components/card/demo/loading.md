@@ -8,7 +8,7 @@ Shows a loading indicator while the contents of the card is being fetched.
 
 ```vue
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { Pencil, Ellipsis, Settings } from '@lucide/vue'
 import { ref } from 'vue'
 
 const loading = ref(true)
@@ -19,9 +19,9 @@ const loading = ref(true)
     <sue-switch :checked="!loading" @change="(checked: boolean) => loading = !checked" />
     <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
-        <EditOutlined key="edit" />
-        <SettingOutlined key="setting" />
-        <EllipsisOutlined key="ellipsis" />
+        <Pencil key="edit" />
+        <Settings key="setting" />
+        <Ellipsis key="ellipsis" />
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
@@ -35,9 +35,9 @@ const loading = ref(true)
     </sue-card>
     <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
-        <EditOutlined key="edit" />
-        <SettingOutlined key="setting" />
-        <EllipsisOutlined key="ellipsis" />
+        <Pencil key="edit" />
+        <Settings key="setting" />
+        <Ellipsis key="ellipsis" />
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>

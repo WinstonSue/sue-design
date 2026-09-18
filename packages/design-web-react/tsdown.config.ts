@@ -30,7 +30,7 @@ export default defineConfig({
     /^react-dom\//,
     '@ant-design/cssinjs',
     '@ant-design/cssinjs-utils',
-    '@ant-design/icons',
+    'lucide-react',
     /^@rc-component\//,
     /^@ant-design\//,
     'dayjs',

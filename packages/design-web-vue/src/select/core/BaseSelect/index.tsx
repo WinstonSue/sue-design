@@ -778,6 +778,7 @@ export const BaseSelect = defineComponent<
           prefix={prefix}
           suffix={mergedSuffixIcon}
           clearIcon={clearNode}
+          removeIcon={props.removeIcon}
           // Type or mode
           multiple={multiple.value}
           mode={mode.value}

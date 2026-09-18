@@ -424,7 +424,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.sue-upload-list-item .anticon-delete').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .lucide-trash-2').trigger('click')
 
     await waitFakeTimer()
 
@@ -456,7 +456,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.sue-upload-list-item .anticon-delete').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .lucide-trash-2').trigger('click')
 
     // Delay return true for remove
     await waitFakeTimer()
@@ -492,7 +492,7 @@ describe('upload', () => {
       ),
     })
 
-    await wrapper.find('div.sue-upload-list-item .anticon-download').trigger('click')
+    await wrapper.find('div.sue-upload-list-item .lucide-download').trigger('click')
 
     await waitFakeTimer()
     expect(props.fileList).toHaveLength(1)

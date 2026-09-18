@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { File, Folder, FolderOpen } from '@lucide/vue'
 import type { BasicDataNode, DataNode, EventDataNode, Key } from './core'
 import type { SlotsType } from 'vue'
 import type { AntdTreeNodeAttribute, TreeEmits, TreeProps, TreeSlots } from './Tree.tsx'
-import { FileOutlined, FolderOpenOutlined, FolderOutlined } from '../_util/icons'
 import { conductExpandParent, convertDataToEntities, convertTreeToData } from './core'
 import { clsx } from '../_util/core'
 import { filterEmpty, getAttrStyleAndClass } from '../_util/core/props-util'
@@ -32,9 +33,9 @@ export interface DirectoryTreeSlots extends TreeSlots {}
 function getIcon(props: AntdTreeNodeAttribute) {
   const { isLeaf, expanded } = props
   if (isLeaf) {
-    return <FileOutlined />
+    return <SueIcon icon={File} />
   }
-  return expanded ? <FolderOpenOutlined /> : <FolderOutlined />
+  return expanded ? <SueIcon icon={FolderOpen} /> : <SueIcon icon={Folder} />
 }
 
 function getTreeData({ treeData, children }: DirectoryTreeProps & { children: any[] }) {

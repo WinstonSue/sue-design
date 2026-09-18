@@ -1,3 +1,4 @@
+import { Loader2 } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 import Timeline from '..'
@@ -45,7 +46,7 @@ describe('timeline', () => {
     ))
 
     expect(wrapper.find('li.sue-timeline-item').classes()).toContain('sue-timeline-item-process')
-    expect(wrapper.find('.anticon-loading').exists()).toBe(true)
+    expect(wrapper.find('.lucide-loader-2').exists()).toBe(true)
   })
 
   // ============================ Title & Content ============================
@@ -237,21 +238,21 @@ describe('timeline', () => {
     expect(wrapper.find('.custom-icon').exists()).toBe(true)
   })
 
-  it('should render LoadingOutlined when loading without icon', () => {
+  it('should render Loader2 when loading without icon', () => {
     const wrapper = mount(() => (
       <Timeline items={[{ content: 'item', loading: true }]} />
     ))
-    expect(wrapper.find('.anticon-loading').exists()).toBe(true)
+    expect(wrapper.find('.lucide-loader-2').exists()).toBe(true)
   })
 
-  it('should not render LoadingOutlined when loading with custom icon', () => {
+  it('should not render Loader2 when loading with custom icon', () => {
     const wrapper = mount(() => (
       <Timeline
         items={[{ content: 'item', loading: true, icon: <span class="my-icon" /> }]}
       />
     ))
     expect(wrapper.find('.my-icon').exists()).toBe(true)
-    expect(wrapper.find('.anticon-loading').exists()).toBe(false)
+    expect(wrapper.find('.lucide-loader-2').exists()).toBe(false)
   })
 
   // ============================ Orientation ============================

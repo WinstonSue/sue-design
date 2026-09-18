@@ -1,5 +1,6 @@
+import { Download } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownloadOutlined } from '@ant-design/icons';
+;
 import { Button, Divider, Flex, Radio } from '@sue/design-web-react';
 import type { ConfigProviderProps } from '@sue/design-web-react';
 
@@ -31,13 +32,13 @@ const App: React.FC = () => {
           Link
         </Button>
         <Flex gap="small" wrap>
-          <Button type="primary" icon={<DownloadOutlined />} size={size} />
-          <Button type="primary" shape="circle" icon={<DownloadOutlined />} size={size} />
-          <Button type="primary" shape="round" icon={<DownloadOutlined />} size={size} />
-          <Button type="primary" shape="round" icon={<DownloadOutlined />} size={size}>
+          <Button type="primary" icon={<Download  />} size={size} />
+          <Button type="primary" shape="circle" icon={<Download  />} size={size} />
+          <Button type="primary" shape="round" icon={<Download  />} size={size} />
+          <Button type="primary" shape="round" icon={<Download  />} size={size}>
             Download
           </Button>
-          <Button type="primary" icon={<DownloadOutlined />} size={size}>
+          <Button type="primary" icon={<Download  />} size={size}>
             Download
           </Button>
         </Flex>

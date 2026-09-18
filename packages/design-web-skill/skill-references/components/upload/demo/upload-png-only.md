@@ -9,7 +9,7 @@
 ```vue
 <script setup lang="ts">
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { message, Upload } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
@@ -29,7 +29,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload :before-upload="beforeUpload" @change="handleChange">
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Upload png only
     </sue-button>

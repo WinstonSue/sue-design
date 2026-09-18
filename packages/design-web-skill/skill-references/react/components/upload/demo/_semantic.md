@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import type { UploadProps } from '@sue/design-web-react';
 import { Button, Upload } from '@sue/design-web-react';
 
@@ -60,7 +61,7 @@ const uploadProps: UploadProps = {
 
 const Block: React.FC<Readonly<UploadProps<any>>> = (props) => (
   <Upload {...uploadProps} {...props}>
-    <Button icon={<UploadOutlined />}>Upload</Button>
+    <Button icon={<UploadIcon  />}>Upload</Button>
   </Upload>
 );
 

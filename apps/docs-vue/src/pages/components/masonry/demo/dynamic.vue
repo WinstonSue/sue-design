@@ -7,7 +7,8 @@ Dynamically add and remove items. The `layoutChange` event provides column infor
 </docs>
 
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web-vue'
+
+import { X } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -78,7 +79,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
             @click="() => removeItem(key as any)"
           >
             <template #icon>
-              <CloseOutlined />
+              <X  />
             </template>
           </sue-button>
         </sue-card>

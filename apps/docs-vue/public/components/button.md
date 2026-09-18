@@ -185,8 +185,9 @@ const { xl } = useResponsive()
 ### Icon
 You can add an icon using the `icon`/`slot` property.
 ```vue
+import { Search as SearchIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -194,7 +195,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button type="primary" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle">
@@ -202,18 +203,18 @@ import { SearchOutlined } from '@sue/design-web-vue'
       </sue-button>
       <sue-button type="primary">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -221,29 +222,29 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button type="dashed" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="dashed">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button href="https://www.google.com" target="_blank">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
     </sue-flex>
@@ -254,7 +255,8 @@ import { SearchOutlined } from '@sue/design-web-vue'
 You can set the position of a button's icon by setting the `iconPlacement` to `start` or `end` respectively.
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+
+import { Search as SearchIcon } from '@lucide/vue'
 import { ref } from 'vue'
 
 const position = ref<'start' | 'end'>('end')
@@ -279,7 +281,7 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button type="primary" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
@@ -288,20 +290,20 @@ const position = ref<'start' | 'end'>('end')
       </sue-button>
       <sue-button type="primary" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -310,26 +312,26 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="text" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button type="dashed" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="dashed" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -339,7 +341,7 @@ const position = ref<'start' | 'end'>('end')
         :icon-placement="position"
       >
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="primary" loading :icon-placement="position">
@@ -439,7 +441,8 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
 A loading indicator can be added to a button by setting the `loading` property on the `Button`. The `loading.icon` can be used to customize the loading icon.
 ```vue
 <script setup lang="ts">
-import { PoweroffOutlined, SyncOutlined } from '@sue/design-web-vue'
+
+import { Power, RefreshCw } from '@lucide/vue'
 import { ref } from 'vue'
 
 const loadings = ref<boolean[]>([])
@@ -462,13 +465,13 @@ function enterLoading(index: number) {
       </sue-button>
       <sue-button type="primary" loading>
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" loading>
         Loading Icon
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button>
     </sue-flex>
@@ -482,20 +485,20 @@ function enterLoading(index: number) {
       <sue-button type="primary" :loading="loadings[1]" @click="enterLoading(1)">
         Icon Replace
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
         Loading Icon
       </sue-button>
@@ -506,8 +509,8 @@ function enterLoading(index: number) {
 ### Auto Loading Button
 `ButtonLoading` listens to the click callback return value. When it returns a Promise, the button enters loading state until the Promise settles. It supports common Button props and slots, while `loading` is controlled internally.
 ```vue
+import { RefreshCw, Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@sue/design-web-vue'
 
 function delay() {
   return new Promise<void>((resolve) => {
@@ -527,14 +530,14 @@ function delay() {
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         Custom Loading
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button-loading>
     </sue-flex>
@@ -598,8 +601,9 @@ Antdv Next supports three sizes of buttons: small, medium and large.
 If a large or small button is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a button with the medium size.
 ```vue
 <script setup lang="ts">
+import { Download } from '@lucide/vue'
 import type { SizeType } from '@sue/design-web-vue'
-import { DownloadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const size = ref<SizeType>('large')
@@ -638,28 +642,28 @@ const size = ref<SizeType>('large')
     <sue-flex gap="small" wrap>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>
@@ -740,8 +744,8 @@ The `block` property will make a button fit to its parent width.
 If you need several buttons, we recommend that you use 1 primary button + n secondary buttons. If there are more than three operations, you can group some of them into a [Dropdown](/components/dropdown/#dropdown-demo-dropdown-button).
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { MenuEmits } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -774,7 +778,7 @@ const items = [
       <sue-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -785,8 +789,9 @@ const items = [
 ### Gradient Button
 You can add custom styles by setting `button.classes` in ConfigProvider. This example shows how to add a gradient effect to buttons.
 ```vue
+import { Hexagon } from '@lucide/vue'
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -800,7 +805,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
     <sue-space>
       <sue-button type="primary" size="large">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
         Gradient Button
       </sue-button>

@@ -3,9 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronRight } from 'lucide-react'
 import type { CSSProperties } from 'react';
 import React from 'react';
-import { CaretRightOutlined } from '@ant-design/icons';
 import type { CollapseProps } from '@sue/design-web-react';
 import { Collapse, theme } from '@sue/design-web-react';
 
@@ -50,7 +50,7 @@ const App: React.FC = () => {
     <Collapse
       bordered={false}
       defaultActiveKey={['1']}
-      expandIcon={({ isActive }) => <CaretRightOutlined rotate={isActive ? 90 : 0} />}
+      expandIcon={({ isActive }) => <ChevronRight rotate={isActive ? 90 : 0} />}
       style={{ background: token.colorBgContainer }}
       items={getItems(panelStyle)}
     />

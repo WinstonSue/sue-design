@@ -8,7 +8,7 @@ Makes EditableText editable.
 
 ```vue
 <script setup lang="ts">
-import { HighlightOutlined } from '@sue/design-web-vue'
+import { Highlighter } from '@lucide/vue'
 import { computed, h, ref } from 'vue'
 
 const editableStr = ref('This is an editable text.')
@@ -67,7 +67,7 @@ function onRadioChange(e: any) {
   </sue-editable-paragraph>
   <sue-editable-paragraph
     :editable="{
-      icon: h(HighlightOutlined),
+      icon: h(Highlighter),
       tooltip: 'click to edit text',
       onChange: (val: string) => customIconStr = val,
     }"

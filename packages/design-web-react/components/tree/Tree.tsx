@@ -1,6 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { GripVertical } from 'lucide-react'
 import type { Component } from 'react';
 import React from 'react';
-import HolderOutlined from '@ant-design/icons/HolderOutlined';
+
 import type { CSSMotionProps } from '@rc-component/motion';
 import type { BasicDataNode, DataNode, TreeProps as RcTreeProps } from '@rc-component/tree';
 import RcTree from '@rc-component/tree';
@@ -280,7 +282,7 @@ const Tree = React.forwardRef<RcTree, TreeProps>((props, ref) => {
     }
 
     if (mergedDraggable.icon !== false) {
-      mergedDraggable.icon = mergedDraggable.icon || <HolderOutlined />;
+      mergedDraggable.icon = mergedDraggable.icon || <SueIcon icon={GripVertical} />;
     }
 
     return mergedDraggable;

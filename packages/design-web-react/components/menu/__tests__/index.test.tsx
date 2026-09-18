@@ -1,11 +1,6 @@
+import { ChartPie, Inbox, LayoutGrid, Mail, User } from 'lucide-react'
 import React, { useMemo, useState } from 'react';
-import {
-  AppstoreOutlined,
-  InboxOutlined,
-  MailOutlined,
-  PieChartOutlined,
-  UserOutlined,
-} from '@ant-design/icons';
+;
 
 import type { MenuProps, MenuRef } from '..';
 import Menu from '..';
@@ -404,7 +399,7 @@ describe('Menu', () => {
   it('should always follow openKeys when inlineCollapsed is switched', () => {
     const Demo: React.FC<MenuProps> = (props) => (
       <Menu defaultOpenKeys={['1']} mode="inline" {...props}>
-        <Menu.Item key="menu1" icon={<InboxOutlined />}>
+        <Menu.Item key="menu1" icon={<Inbox  />}>
           Option
         </Menu.Item>
         <SubMenu key="1" title="submenu1">
@@ -444,7 +439,7 @@ describe('Menu', () => {
   it('inlineCollapsed should works well when specify a not existed default openKeys', () => {
     const Demo: React.FC<MenuProps> = (props) => (
       <Menu defaultOpenKeys={['not-existed']} mode="inline" {...props}>
-        <Menu.Item key="menu1" icon={<InboxOutlined />}>
+        <Menu.Item key="menu1" icon={<Inbox  />}>
           Option
         </Menu.Item>
         <SubMenu key="1" title="submenu1">
@@ -756,7 +751,7 @@ describe('Menu', () => {
   it('inline title', () => {
     const { container } = render(
       <Menu mode="inline" inlineCollapsed>
-        <Menu.Item key="1" title="bamboo lucky" icon={<PieChartOutlined />}>
+        <Menu.Item key="1" title="bamboo lucky" icon={<ChartPie  />}>
           Option 1
           <img
             style={{ width: 20 }}
@@ -783,7 +778,7 @@ describe('Menu', () => {
           >
             <div className="demo-logo" />
             <Menu theme="dark" defaultSelectedKeys={['1']} mode="inline">
-              <SubMenu key="sub1" icon={<UserOutlined />} title="User">
+              <SubMenu key="sub1" icon={<User  />} title="User">
                 <Menu.Item key="3">Tom</Menu.Item>
                 <Menu.Item key="4">Bill</Menu.Item>
                 <Menu.Item key="5">Alex</Menu.Item>
@@ -823,10 +818,10 @@ describe('Menu', () => {
   it('MenuItem should not render Tooltip when inlineCollapsed is false', () => {
     const { container } = render(
       <Menu defaultSelectedKeys={['mail']} defaultOpenKeys={['mail']} mode="horizontal">
-        <Menu.Item key="mail" icon={<MailOutlined />}>
+        <Menu.Item key="mail" icon={<Mail  />}>
           Navigation One
         </Menu.Item>
-        <Menu.Item key="app" icon={<AppstoreOutlined />}>
+        <Menu.Item key="app" icon={<LayoutGrid  />}>
           Navigation Two
         </Menu.Item>
         <Menu.Item key="alipay">
@@ -848,18 +843,18 @@ describe('Menu', () => {
   it('MenuItem should render icon and icon should be the first child when icon exists', () => {
     const { container } = render(
       <Menu>
-        <Menu.Item key="mail" icon={<MailOutlined />}>
+        <Menu.Item key="mail" icon={<Mail  />}>
           Navigation One
         </Menu.Item>
       </Menu>,
     );
-    expect(container.querySelector('.ant-menu-item .anticon')).toHaveClass('anticon-mail');
+    expect(container.querySelector('.ant-menu-item .lucide')).toHaveClass('lucide-mail');
   });
 
   it('should controlled collapse work', () => {
     const { asFragment, rerender } = render(
       <Menu mode="inline" inlineCollapsed={false}>
-        <Menu.Item key="1" icon={<PieChartOutlined />}>
+        <Menu.Item key="1" icon={<ChartPie  />}>
           Option 1
         </Menu.Item>
       </Menu>,
@@ -869,7 +864,7 @@ describe('Menu', () => {
 
     rerender(
       <Menu mode="inline" inlineCollapsed>
-        <Menu.Item key="1" icon={<PieChartOutlined />}>
+        <Menu.Item key="1" icon={<ChartPie  />}>
           Option 1
         </Menu.Item>
       </Menu>,
@@ -882,7 +877,7 @@ describe('Menu', () => {
     jest.useFakeTimers();
     const { container } = render(
       <Menu mode="inline" inlineCollapsed={false}>
-        <Menu.Item key="1" icon={<PieChartOutlined />}>
+        <Menu.Item key="1" icon={<ChartPie  />}>
           Option 1
         </Menu.Item>
       </Menu>,
@@ -976,14 +971,14 @@ describe('Menu', () => {
   it('Menu.Item with icon children auto wrap span', () => {
     const { asFragment } = render(
       <Menu>
-        <Menu.Item key="1" icon={<MailOutlined />}>
+        <Menu.Item key="1" icon={<Mail  />}>
           Navigation One
         </Menu.Item>
-        <Menu.Item key="2" icon={<MailOutlined />}>
+        <Menu.Item key="2" icon={<Mail  />}>
           <span>Navigation One</span>
         </Menu.Item>
-        <Menu.SubMenu key="3" icon={<MailOutlined />} title="Navigation One" />
-        <Menu.SubMenu key="4" icon={<MailOutlined />} title={<span>Navigation One</span>} />
+        <Menu.SubMenu key="3" icon={<Mail  />} title="Navigation One" />
+        <Menu.SubMenu key="4" icon={<Mail  />} title={<span>Navigation One</span>} />
       </Menu>,
     );
     expect(asFragment()).toMatchSnapshot();
@@ -1278,14 +1273,14 @@ describe('Menu', () => {
       {
         key: 'SubMenu',
         label: 'Navigation One',
-        icon: <MailOutlined />,
+        icon: <Mail  />,
         children: [
           {
             key: 'g1',
             label: 'Item 1',
             type: 'group',
             children: [
-              { key: '1', label: 'Option 1', icon: <MailOutlined /> },
+              { key: '1', label: 'Option 1', icon: <Mail  /> },
               { key: '2', label: 'Option 2' },
             ],
           },

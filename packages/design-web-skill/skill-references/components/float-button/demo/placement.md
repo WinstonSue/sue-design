@@ -9,7 +9,7 @@ Customize animation placement, providing four preset placement: `top`, `right`, 
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@sue/design-web-vue'
+import { MessageSquare, ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from '@lucide/vue'
 
 const BOX_SIZE = 100
 const BUTTON_SIZE = 40
@@ -42,7 +42,7 @@ const bottom = [
 ]
 
 const placements = ['top', 'right', 'bottom', 'left'] as const
-const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
+const icons = [ChevronUp, ChevronRight, ChevronDown, ChevronLeft]
 </script>
 
 <template>
@@ -65,7 +65,7 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
         <sue-float-button />
         <sue-float-button>
           <template #icon>
-            <CommentOutlined />
+            <MessageSquare />
           </template>
         </sue-float-button>
       </sue-float-button-group>

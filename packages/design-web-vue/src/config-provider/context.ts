@@ -69,7 +69,7 @@ import type { ConfigProviderProps } from './index.tsx'
 import { computed, inject, provide, ref } from 'vue'
 
 export const defaultPrefixCls = 'sue'
-export const defaultIconPrefixCls = 'sueicon'
+export const defaultIconPrefixCls = 'sue-icon'
 const EMPTY_OBJECT = {}
 
 type GetClassNamesOrEmptyObject<Config extends { classes?: any }> = Config extends {

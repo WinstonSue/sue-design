@@ -1,17 +1,18 @@
+import { SueIcon } from '../../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Loader2 } from '@lucide/vue'
 import type { FeedbackIcons, ValidateStatus } from '.'
 import type { FormItemStatusContextProps } from '../context'
 import type { Meta, NamePath } from '../types'
-import { CheckCircleFilled, CloseCircleFilled, ExclamationCircleFilled, LoadingOutlined } from '../../_util/icons'
 import { clsx } from '../../_util/core'
 import { computed, defineComponent } from 'vue'
 import { useFormContext, useFormItemInputContext, useFormItemInputContextProvider } from '../context'
 import { getStatus } from '../util'
 
 const iconMap = {
-  success: CheckCircleFilled,
-  warning: ExclamationCircleFilled,
-  error: CloseCircleFilled,
-  validating: LoadingOutlined,
+  success: CircleCheck,
+  warning: CircleAlert,
+  error: CircleX,
+  validating: Loader2,
 }
 
 export interface StatusProviderProps {

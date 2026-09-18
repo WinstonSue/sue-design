@@ -1,15 +1,6 @@
+import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateCw, Undo2, ZoomIn, ZoomOut } from 'lucide-react'
 import React from 'react';
-import {
-  DownloadOutlined,
-  LeftOutlined,
-  RightOutlined,
-  RotateLeftOutlined,
-  RotateRightOutlined,
-  SwapOutlined,
-  UndoOutlined,
-  ZoomInOutlined,
-  ZoomOutOutlined,
-} from '@ant-design/icons';
+;
 import { Image, Space } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
@@ -90,19 +81,19 @@ const App: React.FC = () => {
           },
         ) => (
           <Space size={12} className={styles.wrapper}>
-            <LeftOutlined disabled={current === 0} onClick={() => onActive?.(-1)} />
-            <RightOutlined
+            <ChevronLeft disabled={current === 0} onClick={() => onActive?.(-1)} />
+            <ChevronRight
               disabled={current === imageList.length - 1}
               onClick={() => onActive?.(1)}
             />
-            <DownloadOutlined onClick={onDownload} />
-            <SwapOutlined rotate={90} onClick={onFlipY} />
-            <SwapOutlined onClick={onFlipX} />
-            <RotateLeftOutlined onClick={onRotateLeft} />
-            <RotateRightOutlined onClick={onRotateRight} />
-            <ZoomOutOutlined disabled={scale === 1} onClick={onZoomOut} />
-            <ZoomInOutlined disabled={scale === 50} onClick={onZoomIn} />
-            <UndoOutlined onClick={onReset} />
+            <Download onClick={onDownload} />
+            <ArrowLeftRight rotate={90} onClick={onFlipY} />
+            <ArrowLeftRight onClick={onFlipX} />
+            <RotateCcw onClick={onRotateLeft} />
+            <RotateCw onClick={onRotateRight} />
+            <ZoomOut disabled={scale === 1} onClick={onZoomOut} />
+            <ZoomIn disabled={scale === 50} onClick={onZoomIn} />
+            <Undo2 onClick={onReset} />
           </Space>
         ),
         onChange: (index) => {

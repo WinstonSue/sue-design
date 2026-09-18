@@ -9,7 +9,7 @@ Divider and disabled menu item.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@lucide/vue'
 
 const items: MenuItemType[] = [
   {
@@ -41,7 +41,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown />
       </sue-space>
     </a>
     <template #labelRender="item">

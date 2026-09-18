@@ -1,12 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown, File, Loader2, SquareMinus, SquarePlus } from '@lucide/vue'
 import type { VueNode } from '../../_util/type'
 import type { AntTreeNodeProps, SwitcherIcon, TreeLeafIcon } from '../Tree'
-import {
-  CaretDownFilled,
-  FileOutlined,
-  LoadingOutlined,
-  MinusSquareOutlined,
-  PlusSquareOutlined,
-} from '../../_util/icons'
 import { createVNode, defineComponent, isVNode } from 'vue'
 import { getSlotPropsFnRun } from '../../_util/tools.ts'
 
@@ -28,7 +23,7 @@ const SwitcherIconCom = defineComponent<SwitcherIconProps>(
         if (isVNode(switcherLoadingIcon)) {
           return switcherLoadingIcon
         }
-        return <LoadingOutlined class={`${prefixCls}-switcher-loading-icon`} />
+        return <SueIcon icon={Loader2} spin class={`${prefixCls}-switcher-loading-icon`} />
       }
       let showLeafIcon: boolean | TreeLeafIcon
       if (showLine && typeof showLine === 'object') {
@@ -51,7 +46,7 @@ const SwitcherIconCom = defineComponent<SwitcherIconProps>(
 
         return showLeafIcon
           ? (
-              <FileOutlined class={`${prefixCls}-switcher-line-icon`} />
+              <SueIcon icon={File} class={`${prefixCls}-switcher-line-icon`} />
             )
           : (
               <span class={`${prefixCls}-switcher-leaf-line`} />
@@ -75,13 +70,13 @@ const SwitcherIconCom = defineComponent<SwitcherIconProps>(
       if (showLine) {
         return expanded
           ? (
-              <MinusSquareOutlined class={`${prefixCls}-switcher-line-icon`} />
+              <SueIcon icon={SquareMinus} class={`${prefixCls}-switcher-line-icon`} />
             )
           : (
-              <PlusSquareOutlined class={`${prefixCls}-switcher-line-icon`} />
+              <SueIcon icon={SquarePlus} class={`${prefixCls}-switcher-line-icon`} />
             )
       }
-      return <CaretDownFilled class={switcherCls} />
+      return <SueIcon icon={ChevronDown} class={switcherCls} />
     }
   },
   {

@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Star } from 'lucide-react'
 import * as React from 'react';
-import StarFilled from '@ant-design/icons/StarFilled';
+
 import RcRate from '@rc-component/rate';
 import { clsx } from 'clsx';
 
@@ -29,7 +31,7 @@ const Rate = React.forwardRef<RateRef, RateProps>((props, ref) => {
     rootClassName,
     style,
     tooltips,
-    character = <StarFilled />,
+    character = <SueIcon icon={Star} filled />,
     disabled: customDisabled,
     size,
     ...rest

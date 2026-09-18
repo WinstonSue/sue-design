@@ -14,8 +14,9 @@ Uploading is the process of publishing information (web pages, text, pictures, v
 Classic mode. File selection dialog pops up when upload button is clicked.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -45,7 +46,7 @@ const onChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -58,8 +59,9 @@ Click to upload user's avatar, and validate size and format of picture with `bef
 > The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)
 ```vue
 <script setup lang="ts">
+import { Loader2, Plus } from '@lucide/vue'
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { LoadingOutlined, PlusOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -129,8 +131,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -154,8 +156,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -168,8 +170,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
 Use `defaultFileList` for uploaded files when page init.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -209,7 +211,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -220,8 +222,9 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 After users upload picture, the thumbnail will be shown in list. The upload button will disappear when count meets limitation.
 ```vue
 <script setup lang="ts">
+import { Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -309,7 +312,7 @@ function handleAfterOpenChange(visible: boolean) {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -332,8 +335,9 @@ function handleAfterOpenChange(visible: boolean) {
 Alternative display for picture-card.
 ```vue
 <script setup lang="ts">
+import { Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -404,7 +408,7 @@ function handleAfterOpenChange(visible: boolean) {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -431,8 +435,9 @@ You can gain full control over filelist by configuring `fileList`. You can accom
 2. read from response and show file link.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -469,7 +474,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -482,8 +487,9 @@ You can drag files to a specific area, to upload. Alternatively, you can also up
 We can upload several files at once in modern browsers by giving the input the `multiple` attribute.
 ```vue
 <script setup lang="ts">
+import { Inbox } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { InboxOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -513,7 +519,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
     @drop="handleDrop"
   >
     <p class="ant-upload-drag-icon">
-      <InboxOutlined />
+      <Inbox  />
     </p>
     <p class="ant-upload-text">
       Click or drag file to this area to upload
@@ -529,8 +535,9 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 Copy the file and paste it anywhere on the page to upload.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -558,7 +565,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Paste or click to upload
     </sue-button>
@@ -568,15 +575,16 @@ const handleChange: UploadEmits['change'] = (info) => {
 ### Upload directory
 You can select and upload a whole directory. [Can still select files when uploading a folder in Safari?](#can-still-select-files-when-uploading-a-folder-in-safari)
 ```vue
+import { Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload Directory
     </sue-button>
@@ -587,8 +595,9 @@ import { UploadOutlined } from '@sue/design-web-vue'
 Upload files manually after `beforeUpload` returns `false`.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -636,7 +645,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Select File
     </sue-button>
@@ -656,8 +665,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 `beforeUpload` only prevent upload behavior when return false or reject promise, the prevented file would still show in file list. Here is the example you can keep prevented files out of list by return `UPLOAD.LIST_IGNORE`.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message, Upload } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
@@ -677,7 +687,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload :before-upload="beforeUpload" @change="handleChange">
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload png only
     </sue-button>
@@ -688,8 +698,8 @@ const handleChange: UploadEmits['change'] = (info) => {
 If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not support local thumbnail show. Please use `thumbUrl` instead.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -721,7 +731,7 @@ const defaultFileList: UploadFile[] = [
   >
     <sue-button type="primary">
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -732,8 +742,8 @@ const defaultFileList: UploadFile[] = [
 Customize local preview. Can handle with non-image format files such as video.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -754,7 +764,7 @@ const previewFile: UploadProps['previewFile'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -764,8 +774,9 @@ const previewFile: UploadProps['previewFile'] = (file) => {
 ### Max Count
 Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
 ```vue
+import { Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -777,7 +788,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 1)
       </sue-button>
@@ -790,7 +801,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 3)
       </sue-button>
@@ -802,8 +813,8 @@ import { UploadOutlined } from '@sue/design-web-vue'
 Use `beforeUpload` for transform file before request such as add a watermark.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -848,7 +859,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -859,8 +870,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 Use Aliyun OSS upload example.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
@@ -950,7 +962,7 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
       >
         <sue-button>
           <template #icon>
-            <UploadOutlined />
+            <UploadIcon  />
           </template>
           Click to Upload
         </sue-button>
@@ -963,16 +975,9 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
 Displays the corresponding by default by type icon
 ```vue
 <script setup lang="ts">
+import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import {
-  FileExcelTwoTone,
-  FilePdfTwoTone,
-  FileWordTwoTone,
-  LoadingOutlined,
-  PaperClipOutlined,
-  PictureTwoTone,
-  PlusOutlined,
-} from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -1041,20 +1046,20 @@ function handleAfterOpenChange(visible: boolean) {
 }
 
 const fileSufIconList = [
-  { icon: FilePdfTwoTone, suf: ['.pdf'] },
-  { icon: FileExcelTwoTone, suf: ['.xlsx', '.xls', '.csv'] },
-  { icon: FileWordTwoTone, suf: ['.doc', '.docx'] },
+  { icon: FileText, suf: ['.pdf'] },
+  { icon: FileSpreadsheet, suf: ['.xlsx', '.xls', '.csv'] },
+  { icon: FileText, suf: ['.doc', '.docx'] },
   {
-    icon: PictureTwoTone,
+    icon: Image,
     suf: ['.webp', '.svg', '.png', '.gif', '.jpg', '.jpeg', '.jfif', '.bmp', '.dpg'],
   },
 ]
 
 const iconRender: UploadProps['iconRender'] = (file, listType) => {
-  let icon = file.status === 'uploading' ? h(LoadingOutlined) : h(PaperClipOutlined)
+  let icon = file.status === 'uploading' ? h(Loader2) : h(Paperclip)
   if (listType === 'picture' || listType === 'picture-card' || listType === 'picture-circle') {
     if (listType === 'picture-card' && file.status === 'uploading') {
-      icon = h(LoadingOutlined)
+      icon = h(Loader2)
     }
     else {
       const suffix = file.name.slice(file.name.lastIndexOf('.'))
@@ -1080,7 +1085,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -1103,8 +1108,9 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 Use `showUploadList` for custom action icons and extra information of files.
 ```vue
 <script setup lang="ts">
+import { Star, Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { StarOutlined, UploadOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 const defaultFileList: UploadFile[] = [
@@ -1146,7 +1152,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   showDownloadIcon: true,
   downloadIcon: 'Download',
   showRemoveIcon: true,
-  removeIcon: h(StarOutlined, {
+  removeIcon: h(Star, {
     onClick: (event: MouseEvent) => console.log(event, 'custom removeIcon event'),
   }),
 }
@@ -1161,7 +1167,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -1178,8 +1184,9 @@ By using `itemRender`, we can integrate upload with drag to implement drag sorti
 ```
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -1267,7 +1274,7 @@ function handleDrop(overUid: string, event: DragEvent) {
     </template>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -1387,8 +1394,9 @@ async function handlePreview(file: UploadFile) {
 Use `progress` for customize progress bar.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -1427,7 +1435,7 @@ function formatPercent(percent?: number) {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -1438,8 +1446,8 @@ function formatPercent(percent?: number) {
 You can customize the [semantic dom](#semantic-upload) style of Upload components by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -1508,7 +1516,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>
@@ -1523,7 +1531,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>
@@ -1542,8 +1550,8 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 Component Token Debug.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -1592,7 +1600,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>

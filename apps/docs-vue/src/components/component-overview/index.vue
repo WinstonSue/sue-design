@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+
+import { Search as SearchIcon } from '@lucide/vue'
 import { storeToRefs } from 'pinia'
 import { onMounted, ref, useTemplateRef } from 'vue'
 import { RouterLink } from 'vue-router'
@@ -82,7 +83,7 @@ onMounted(() => {
       <div class="components-overview-affix" :class="{ 'components-overview-affixed': searchBarAffixed }">
         <sue-input ref="searchInput" v-model:value="search" auto-focus variant="borderless" :placeholder="t('components.overview.searchPlaceholder')" class="components-overview-search" :style="{ fontSize: searchBarAffixed ? '18px' : '' }" @change="handleSearchChange">
           <template #suffix>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-input>
       </div>

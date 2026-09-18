@@ -91,6 +91,17 @@ const Notification = defineComponent<NotificationProps>(
 
     const onInternalClose = () => {
       closableConfig.value.onClose?.()
+      const onClose = (attrs as any).onClose
+      if (typeof onClose === 'function') {
+        onClose()
+      }
+      else if (Array.isArray(onClose)) {
+        onClose.forEach((fn: unknown) => {
+          if (typeof fn === 'function') {
+            fn()
+          }
+        })
+      }
     }
 
     // ======================== Duration ========================

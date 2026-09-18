@@ -1,6 +1,8 @@
+import { SueIcon } from '../../_util/icon'
+import { Pencil } from 'lucide-react'
 import * as React from 'react';
 import type { JSX } from 'react';
-import EditOutlined from '@ant-design/icons/EditOutlined';
+
 import type { AutoSizeType } from '@rc-component/input';
 import ResizeObserver from '@rc-component/resize-observer';
 import { composeRef, omit, toArray, useControlledState, useLayoutEffect } from '@rc-component/util';
@@ -456,7 +458,7 @@ const Base = React.forwardRef<HTMLElement, BlockProps>((props, ref) => {
           aria-label={ariaLabel}
           tabIndex={tabIndex}
         >
-          {icon || <EditOutlined role="button" />}
+          {icon || <SueIcon icon={Pencil} role="button" />}
         </button>
       </Tooltip>
     ) : null;

@@ -1,5 +1,6 @@
+import { Clock } from 'lucide-react'
 import React from 'react';
-import { ClockCircleOutlined } from '@ant-design/icons';
+;
 import { Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -14,7 +15,7 @@ const App: React.FC = () => (
         color: 'green',
       },
       {
-        icon: <ClockCircleOutlined style={{ fontSize: '16px' }} />,
+        icon: <Clock style={{ fontSize: '16px' }} />,
         content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.`,
       },
       {
@@ -25,7 +26,7 @@ const App: React.FC = () => (
         content: 'Create a services site 2015-09-01',
       },
       {
-        icon: <ClockCircleOutlined style={{ fontSize: '16px' }} />,
+        icon: <Clock style={{ fontSize: '16px' }} />,
         content: 'Technical testing 2015-09-01',
       },
     ]}

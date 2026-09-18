@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import { ColorPicker, Space } from '@sue/design-web-react';
 
 const Demo = () => {
@@ -21,12 +22,11 @@ const Demo = () => {
         open={open}
         onOpenChange={setOpen}
         showText={() => (
-          <DownOutlined
+          <ChevronDown
             rotate={open ? 180 : 0}
             style={{
               color: 'rgba(0, 0, 0, 0.25)',
-            }}
-          />
+            }} />
         )}
       />
     </Space>

@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Ellipsis } from '@lucide/vue'
 import type { PaginationProps as VcPaginationProps } from './core'
 import type { App, SlotsType } from 'vue'
 import type { VueNode } from '../_util/type'
@@ -8,7 +10,6 @@ import type {
   PaginationSlots,
   PaginationStylesType,
 } from './interface'
-import { DoubleLeftOutlined, DoubleRightOutlined, EllipsisOutlined, LeftOutlined, RightOutlined } from '../_util/icons'
 import VcPagination from './core'
 import enUS from './core/locale/zh_CN'
 import { clsx } from '../_util/core'
@@ -152,19 +153,19 @@ const Pagination = defineComponent<
     // ============================= Render =============================
     const defaultEllipsis = computed(() => (
       <span class={`${prefixCls.value}-item-ellipsis`}>
-        <EllipsisOutlined />
+        <SueIcon icon={Ellipsis} />
       </span>
     ))
 
     const defaultPrevIcon = computed(() => (
       <button class={`${prefixCls.value}-item-link`} type="button" tabindex={-1}>
-        {direction.value === 'rtl' ? <RightOutlined /> : <LeftOutlined />}
+        {direction.value === 'rtl' ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />}
       </button>
     ))
 
     const defaultNextIcon = computed(() => (
       <button class={`${prefixCls.value}-item-link`} type="button" tabindex={-1}>
-        {direction.value === 'rtl' ? <LeftOutlined /> : <RightOutlined />}
+        {direction.value === 'rtl' ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />}
       </button>
     ))
 
@@ -172,8 +173,8 @@ const Pagination = defineComponent<
       <a class={`${prefixCls.value}-item-link`}>
         <div class={`${prefixCls.value}-item-container`}>
           {direction.value === 'rtl'
-            ? <DoubleRightOutlined class={`${prefixCls.value}-item-link-icon`} />
-            : <DoubleLeftOutlined class={`${prefixCls.value}-item-link-icon`} />}
+            ? <SueIcon icon={ChevronsRight} class={`${prefixCls.value}-item-link-icon`} />
+            : <SueIcon icon={ChevronsLeft} class={`${prefixCls.value}-item-link-icon`} />}
           {defaultEllipsis.value}
         </div>
       </a>
@@ -183,8 +184,8 @@ const Pagination = defineComponent<
       <a class={`${prefixCls.value}-item-link`}>
         <div class={`${prefixCls.value}-item-container`}>
           {direction.value === 'rtl'
-            ? <DoubleLeftOutlined class={`${prefixCls.value}-item-link-icon`} />
-            : <DoubleRightOutlined class={`${prefixCls.value}-item-link-icon`} />}
+            ? <SueIcon icon={ChevronsLeft} class={`${prefixCls.value}-item-link-icon`} />
+            : <SueIcon icon={ChevronsRight} class={`${prefixCls.value}-item-link-icon`} />}
           {defaultEllipsis.value}
         </div>
       </a>

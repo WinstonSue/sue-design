@@ -1,6 +1,7 @@
 <script setup lang="ts">
+import { Menu as MenuIcon } from '@lucide/vue'
 import type { MenuEmits } from '@sue/design-web-vue'
-import { BarsOutlined } from '@sue/design-web-vue'
+
 import { version } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, ref, shallowRef, watch } from 'vue'
@@ -151,7 +152,7 @@ function getSiderMenuUrl(key: string) {
             @click="drawerVisible = true"
           >
             <template #icon>
-              <BarsOutlined />
+              <MenuIcon  />
             </template>
           </sue-button>
           <router-link class="inline-flex items-center h-(--sue-doc-header-height) line-height-[var(--sue-doc-header-height)] text-18px font-bold sue-color-text hover:sue-color-text of-hidden" :class="[isMobile ? 'pl-4px' : 'pl-40px']" to="/">

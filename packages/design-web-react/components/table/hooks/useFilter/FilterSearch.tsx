@@ -1,5 +1,6 @@
+import { SueIcon } from '../../../_util/icon'
+import { Search } from 'lucide-react'
 import * as React from 'react';
-import SearchOutlined from '@ant-design/icons/SearchOutlined';
 
 import type { AnyObject } from '../../../_util/type';
 import Input from '../../../input/Input';
@@ -23,7 +24,7 @@ const FilterSearch = <RecordType extends AnyObject = AnyObject>(
   return (
     <div className={`${tablePrefixCls}-filter-dropdown-search`}>
       <Input
-        prefix={<SearchOutlined />}
+        prefix={<SueIcon icon={Search} />}
         placeholder={locale.filterSearchPlaceholder}
         onChange={onChange}
         value={value}

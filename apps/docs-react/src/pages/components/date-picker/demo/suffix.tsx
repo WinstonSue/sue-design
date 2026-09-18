@@ -1,9 +1,10 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { DatePicker, Space } from '@sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
-const smileIcon = <SmileOutlined />;
+const smileIcon = <Smile  />;
 const { RangePicker } = DatePicker;
 
 const onChange = (date: Dayjs | (Dayjs | null)[] | null, dateString: string | string[] | null) => {

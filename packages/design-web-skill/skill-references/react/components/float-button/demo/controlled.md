@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Headset, MessageSquare } from 'lucide-react'
 import React, { useState } from 'react';
-import { CommentOutlined, CustomerServiceOutlined } from '@ant-design/icons';
+;
 import { FloatButton, Switch } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -16,22 +17,22 @@ const App: React.FC = () => {
         open={open}
         trigger="click"
         style={{ insetInlineEnd: 24 }}
-        icon={<CustomerServiceOutlined />}
+        icon={<Headset  />}
       >
         <FloatButton />
         <FloatButton />
-        <FloatButton icon={<CommentOutlined />} />
+        <FloatButton icon={<MessageSquare  />} />
       </FloatButton.Group>
       <FloatButton.Group
         open={open}
         shape="square"
         trigger="click"
         style={{ insetInlineEnd: 88 }}
-        icon={<CustomerServiceOutlined />}
+        icon={<Headset  />}
       >
         <FloatButton />
         <FloatButton />
-        <FloatButton icon={<CommentOutlined />} />
+        <FloatButton icon={<MessageSquare  />} />
       </FloatButton.Group>
     </>
   );

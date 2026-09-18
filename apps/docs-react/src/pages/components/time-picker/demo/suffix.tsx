@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Space, TimePicker } from '@sue/design-web-react';
 import type { TimePickerProps } from '@sue/design-web-react';
 import dayjs from 'dayjs';
@@ -14,12 +15,12 @@ const onChange: TimePickerProps['onChange'] = (time, timeString) => {
 const App: React.FC = () => (
   <Space vertical size={12}>
     <TimePicker
-      suffixIcon={<SmileOutlined />}
+      suffixIcon={<Smile  />}
       onChange={onChange}
       defaultOpenValue={dayjs('00:00:00', 'HH:mm:ss')}
     />
-    <TimePicker prefix={<SmileOutlined />} />
-    <TimePicker.RangePicker prefix={<SmileOutlined />} />
+    <TimePicker prefix={<Smile  />} />
+    <TimePicker.RangePicker prefix={<Smile  />} />
   </Space>
 );
 

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { LinkOutlined } from '@sue/design-web-vue'
+
+import { Link as LinkIcon } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
@@ -134,7 +135,7 @@ const patternId = computed(() => `bezier-pattern-${Math.random().toString(36).sl
           target="_blank"
         >
           <template #icon>
-            <LinkOutlined />
+            <LinkIcon  />
           </template>
         </sue-button>
       </sue-tooltip>

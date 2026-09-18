@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Search as SearchIcon } from 'lucide-react'
 import React, { useState } from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 import { Button, Divider, Flex, Radio, Space, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -24,36 +25,36 @@ const App: React.FC = () => {
       <Flex gap="small" vertical>
         <Flex wrap gap="small">
           <Tooltip title="search">
-            <Button type="primary" shape="circle" icon={<SearchOutlined />} />
+            <Button type="primary" shape="circle" icon={<SearchIcon  />} />
           </Tooltip>
           <Button type="primary" shape="circle">
             A
           </Button>
-          <Button type="primary" icon={<SearchOutlined />} iconPlacement={position}>
+          <Button type="primary" icon={<SearchIcon  />} iconPlacement={position}>
             Search
           </Button>
           <Tooltip title="search">
-            <Button shape="circle" icon={<SearchOutlined />} />
+            <Button shape="circle" icon={<SearchIcon  />} />
           </Tooltip>
-          <Button icon={<SearchOutlined />} iconPlacement={position}>
+          <Button icon={<SearchIcon  />} iconPlacement={position}>
             Search
           </Button>
         </Flex>
         <Flex wrap gap="small">
           <Tooltip title="search">
-            <Button shape="circle" icon={<SearchOutlined />} />
+            <Button shape="circle" icon={<SearchIcon  />} />
           </Tooltip>
-          <Button icon={<SearchOutlined />} type="text" iconPlacement={position}>
+          <Button icon={<SearchIcon  />} type="text" iconPlacement={position}>
             Search
           </Button>
           <Tooltip title="search">
-            <Button type="dashed" shape="circle" icon={<SearchOutlined />} />
+            <Button type="dashed" shape="circle" icon={<SearchIcon  />} />
           </Tooltip>
-          <Button type="dashed" icon={<SearchOutlined />} iconPlacement={position}>
+          <Button type="dashed" icon={<SearchIcon  />} iconPlacement={position}>
             Search
           </Button>
           <Button
-            icon={<SearchOutlined />}
+            icon={<SearchIcon  />}
             href="https://www.google.com"
             target="_blank"
             iconPlacement={position}

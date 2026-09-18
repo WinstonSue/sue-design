@@ -7,8 +7,9 @@ Custom action.
 </docs>
 
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { TourStepItem } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
+
 import { Button } from '@sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
@@ -77,7 +78,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
     </sue-button>
     <sue-button ref="ref3">
       <template #icon>
-        <EllipsisOutlined />
+        <Ellipsis  />
       </template>
     </sue-button>
   </sue-space>

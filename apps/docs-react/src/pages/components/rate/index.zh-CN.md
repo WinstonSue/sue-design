@@ -32,7 +32,7 @@ description: 用于对事物进行评分操作。
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 是否允许再次点击后清除 | boolean | true |  | × |
 | allowHalf | 是否允许半选 | boolean | false |  | × |
-| character | 自定义字符 | ReactNode \| (RateProps) => ReactNode | &lt;StarFilled /> | function(): 4.4.0 | × |
+| character | 自定义字符 | ReactNode \| (RateProps) => ReactNode | &lt;Star /> | function(): 4.4.0 | × |
 | count | star 总数 | number | 5 |  | × |
 | defaultValue | 默认值 | number | 0 |  | × |
 | disabled | 只读，无法进行交互 | boolean | false |  | × |

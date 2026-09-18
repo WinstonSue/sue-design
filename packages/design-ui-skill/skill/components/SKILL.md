@@ -22,7 +22,7 @@ description: Sue Design 设计稿生成中的组件规范入口。Use when 需�
 
 ## 组件索引
 
-`Alert`、`Anchor`、`AutoComplete`、`Avatar`、`Badge`、`Breadcrumb`、`Button`、`Calendar`、`Card`、`Carousel`、`Cascader`、`Checkbox`、`Collapse`、`ColorPicker`、`DatePicker`、`Descriptions`、`Divider`、`Drawer`、`Dropdown`、`EditableText`、`Empty`、`Flex`、`FloatButton`、`Form`、`Grid`、`Icon`、`Image`、`Input`、`InputNumber`、`Layout`、`List`、`Masonry`、`Mentions`、`Menu`、`Message`、`Modal`、`Notification`、`Pagination`、`Popconfirm`、`Popover`、`Progress`、`QRCode`、`Radio`、`Rate`、`Segmented`、`Select`、`Skeleton`、`Slider`、`Space`、`Spin`、`Splitter`、`Statistic`、`Switch`、`Table`、`Tabs`、`Tag`、`TimePicker`、`Timeline`、`Tooltip`、`Tour`、`Transfer`、`Tree`、`TreeSelect`、`Upload`、`Watermark`
+`Alert`、`Anchor`、`AutoComplete`、`Avatar`、`Badge`、`Breadcrumb`、`Button`、`Calendar`、`Card`、`Carousel`、`Cascader`、`Checkbox`、`Collapse`、`ColorPicker`、`DatePicker`、`Descriptions`、`Divider`、`Drawer`、`Dropdown`、`EditableText`、`Empty`、`Flex`、`FloatButton`、`Form`、`Grid`、`Image`、`Input`、`InputNumber`、`Layout`、`List`、`Masonry`、`Mentions`、`Menu`、`Message`、`Modal`、`Notification`、`Pagination`、`Popconfirm`、`Popover`、`Progress`、`QRCode`、`Radio`、`Rate`、`Segmented`、`Select`、`Skeleton`、`Slider`、`Space`、`Spin`、`Splitter`、`Statistic`、`Switch`、`Table`、`Tabs`、`Tag`、`TimePicker`、`Timeline`、`Tooltip`、`Tour`、`Transfer`、`Tree`、`TreeSelect`、`Upload`、`Watermark`
 
 ## 共享协议约束
 

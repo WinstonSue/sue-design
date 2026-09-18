@@ -1,3 +1,5 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown, ChevronUp } from '@lucide/vue'
 import type { Ref } from 'vue'
 import type { AnyObject } from '../../_util/type.ts'
 import type { Locale } from '../../locale'
@@ -15,7 +17,6 @@ import type {
   TableLocale,
   TransformColumns,
 } from '../interface.ts'
-import { CaretDownOutlined, CaretUpOutlined } from '../../_util/icons'
 import { clsx } from '../../_util/core'
 import KeyCode from '../../_util/core/KeyCode'
 import { computed, shallowRef, unref } from 'vue'
@@ -140,14 +141,12 @@ function injectSorter<RecordType extends AnyObject = AnyObject>(prefixCls: strin
           }
           else {
             const upNode = sortDirections.includes(ASCEND) && (
-              <CaretUpOutlined
-                class={clsx(`${prefixCls}-column-sorter-up`, { active: sortOrder === ASCEND })}
-              />
+              <SueIcon icon={ChevronUp}
+                class={clsx(`${prefixCls}-column-sorter-up`, { active: sortOrder === ASCEND })} />
             )
             const downNode = sortDirections.includes(DESCEND) && (
-              <CaretDownOutlined
-                class={clsx(`${prefixCls}-column-sorter-down`, { active: sortOrder === DESCEND })}
-              />
+              <SueIcon icon={ChevronDown}
+                class={clsx(`${prefixCls}-column-sorter-down`, { active: sortOrder === DESCEND })} />
             )
             sorter = (
               <span

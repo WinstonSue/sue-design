@@ -9,45 +9,45 @@ Tree with connected line between nodes, turn on by `showLine`, customize the pre
 ```vue
 <script lang="ts" setup>
 import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
-import { CarryOutOutlined, CheckOutlined, FormOutlined } from '@sue/design-web-vue'
+import { ClipboardCheck, Check, NotebookPen } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
   {
     title: 'parent 1',
     key: '0-0',
-    icon: h(CarryOutOutlined),
+    icon: h(ClipboardCheck),
     children: [
       {
         title: 'parent 1-0',
         key: '0-0-0',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
-          { title: 'leaf', key: '0-0-0-0', icon: h(CarryOutOutlined) },
+          { title: 'leaf', key: '0-0-0-0', icon: h(ClipboardCheck) },
           {
             key: '0-0-0-1',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
-          { title: 'leaf', key: '0-0-0-2', icon: h(CarryOutOutlined) },
+          { title: 'leaf', key: '0-0-0-2', icon: h(ClipboardCheck) },
         ],
       },
       {
         title: 'parent 1-1',
         key: '0-0-1',
-        icon: h(CarryOutOutlined),
-        children: [{ title: 'leaf', key: '0-0-1-0', icon: h(CarryOutOutlined) }],
+        icon: h(ClipboardCheck),
+        children: [{ title: 'leaf', key: '0-0-1-0', icon: h(ClipboardCheck) }],
       },
       {
         title: 'parent 1-2',
         key: '0-0-2',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
-          { title: 'leaf', key: '0-0-2-0', icon: h(CarryOutOutlined) },
+          { title: 'leaf', key: '0-0-2-0', icon: h(ClipboardCheck) },
           {
             title: 'leaf',
             key: '0-0-2-1',
-            icon: h(CarryOutOutlined),
-            switcherIcon: h(FormOutlined),
+            icon: h(ClipboardCheck),
+            switcherIcon: h(NotebookPen),
           },
         ],
       },
@@ -56,15 +56,15 @@ const treeData: TreeDataNode[] = [
   {
     title: 'parent 2',
     key: '0-1',
-    icon: h(CarryOutOutlined),
+    icon: h(ClipboardCheck),
     children: [
       {
         title: 'parent 2-0',
         key: '0-1-0',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
-          { title: 'leaf', key: '0-1-0-0', icon: h(CarryOutOutlined) },
-          { title: 'leaf', key: '0-1-0-1', icon: h(CarryOutOutlined) },
+          { title: 'leaf', key: '0-1-0-0', icon: h(ClipboardCheck) },
+          { title: 'leaf', key: '0-1-0-1', icon: h(ClipboardCheck) },
         ],
       },
     ],
@@ -81,7 +81,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 
 function handleLeafIconChange(value: 'true' | 'false' | 'custom') {
   if (value === 'custom') {
-    showLeafIcon.value = h(CheckOutlined)
+    showLeafIcon.value = h(Check)
     return
   }
 

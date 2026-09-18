@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { InfoCircleOutlined, PushpinOutlined } from '@sue/design-web-vue'
+
+import { Info, Pin } from '@lucide/vue'
 import vueLang from '@shikijs/langs/vue-html'
 import darkTheme from '@shikijs/themes/vitesse-dark'
 import lightTheme from '@shikijs/themes/vitesse-light'
@@ -193,7 +194,7 @@ function togglePin(semanticName: string) {
                     @click="togglePin(semantic.name)"
                   >
                     <template #icon>
-                      <PushpinOutlined />
+                      <Pin  />
                     </template>
                   </sue-button>
                   <sue-popover :title="t('components.semanticPreview.usage')">
@@ -204,7 +205,7 @@ function togglePin(semanticName: string) {
                     </template>
                     <sue-button size="small" type="text">
                       <template #icon>
-                        <InfoCircleOutlined />
+                        <Info  />
                       </template>
                     </sue-button>
                   </sue-popover>

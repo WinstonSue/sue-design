@@ -15,7 +15,7 @@ By using `itemRender`, we can integrate upload with [dnd-kit] to implement drag 
 ```vue
 <script setup lang="ts">
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -103,7 +103,7 @@ function handleDrop(overUid: string, event: DragEvent) {
     </template>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Click to Upload
     </sue-button>

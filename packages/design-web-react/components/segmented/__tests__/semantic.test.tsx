@@ -1,5 +1,6 @@
+import { LayoutGrid } from 'lucide-react'
 import React from 'react';
-import { AppstoreOutlined } from '@ant-design/icons';
+;
 
 import Segmented from '..';
 import type { SegmentedProps, SegmentedValue } from '..';
@@ -130,7 +131,7 @@ describe('Segmented.Semantic', () => {
 
     const { container } = render(
       <Segmented
-        options={[{ label: 'Kanban', value: 'Kanban', icon: <AppstoreOutlined /> }]}
+        options={[{ label: 'Kanban', value: 'Kanban', icon: <LayoutGrid  /> }]}
         classNames={customClassNames}
         styles={customStyles}
       />,

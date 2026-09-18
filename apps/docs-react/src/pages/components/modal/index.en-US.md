@@ -43,7 +43,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | centered | Centered Modal | boolean | false |  | 5.24.0 |
 | classNames | Customize class for each semantic structure inside the Modal component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.10.0 |
 | closable | Whether a close (x) button is visible on top right or not | boolean \| [ClosableType](#closabletype) | true | - | 5.16.0 |
-| closeIcon | Custom close icon. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | &lt;CloseOutlined /> |  | 5.14.0 |
+| closeIcon | Custom close icon. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | &lt;X /> |  | 5.14.0 |
 | confirmLoading | Whether to apply loading visual effect for OK button or not | boolean | false |  | × |
 | destroyOnHidden | Whether to unmount child components on onClose | boolean | false | 5.25.0 | × |
 | footer | Footer content, set as `footer={null}` when you don't need default buttons | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | (OK and Cancel buttons) | renderFunction: 5.9.0 | × |
@@ -100,7 +100,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | focusable.autoFocusButton | Specify which button to autofocus | null \| `ok` \| `cancel` | `ok` | 6.2.0 |
 | footer | Footer content, set as `footer: null` when you don't need default buttons | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | - | renderFunction: 5.9.0 |
 | getContainer | Return the mount node for Modal | HTMLElement \| () => HTMLElement \| Selectors \| false | document.body |  |
-| icon | Custom icon | ReactNode | &lt;ExclamationCircleFilled /> |  |
+| icon | Custom icon | ReactNode | &lt;CircleAlert /> |  |
 | keyboard | Whether support press esc to close | boolean | true |  |
 | mask | Mask effect | boolean \| `{enabled?: boolean, blur?: boolean, closable?: boolean}` | true |  |
 | scrollLock | Whether to lock body scroll when modal opens | boolean | true | 6.5.0 |

@@ -1,3 +1,4 @@
+import { CircleHelp } from '@lucide/vue'
 <docs lang="zh-CN">
 右上角附带圆形徽标数字的悬浮按钮。
 </docs>
@@ -7,7 +8,7 @@ FloatButton with Badge.
 </docs>
 
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -23,7 +24,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="circle">
     <sue-float-button :badge="{ count: 12 }">
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button :badge="{ count: 123, overflowCount: 999 }" />

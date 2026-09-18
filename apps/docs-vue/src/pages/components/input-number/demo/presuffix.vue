@@ -1,3 +1,4 @@
+import { User } from '@lucide/vue'
 <docs lang="zh-CN">
 在输入框上添加前缀或后缀图标。
 </docs>
@@ -7,7 +8,7 @@ Add a prefix or suffix inside input.
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -16,7 +17,7 @@ import { UserOutlined } from '@sue/design-web-vue'
 
     <sue-space-compact block>
       <sue-space-addon>
-        <UserOutlined />
+        <User  />
       </sue-space-addon>
       <sue-input-number prefix="￥" style="width: 100%;" />
     </sue-space-compact>

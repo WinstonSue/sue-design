@@ -60,12 +60,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | labelInValue | Whether to embed label in value, turn the format of value from `string` to { value: string, label: ReactNode } | boolean | false |  | × |
 | listHeight | Config popup height | number | 256 |  | × |
 | loading | Indicate loading state | boolean | false |  | × |
-| loadingIcon | Customize the loading icon | ReactNode | `<LoadingOutlined spin />` | 6.4.0 | 6.4.0 |
+| loadingIcon | Customize the loading icon | ReactNode | `<Loader2 spin />` | 6.4.0 | 6.4.0 |
 | maxCount | The max number of items can be selected, only applies when `mode` is `multiple` or `tags` | number | - | 5.13.0 | × |
 | maxTagCount | Max tag count to show. `responsive` will cost render performance | number \| `responsive` | - | responsive: 4.10 | × |
 | maxTagPlaceholder | Placeholder for not showing tags | ReactNode \| function(omittedValues) | - |  | × |
 | maxTagTextLength | Max tag text length to show | number | - |  | × |
-| menuItemSelectedIcon | The custom menuItemSelected icon with multiple options | ReactNode | `<CheckOutlined />` |  | 6.4.0 |
+| menuItemSelectedIcon | The custom menuItemSelected icon with multiple options | ReactNode | `<Check />` |  | 6.4.0 |
 | mode | Set mode of Select | `multiple` \| `tags` | - |  | × |
 | notFoundContent | Specify content to show when no result matches | ReactNode | `Not Found` |  | × |
 | open | Controlled open state of dropdown | boolean | - |  | × |
@@ -75,12 +75,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | placeholder | Placeholder of select | ReactNode | - |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
-| removeIcon | The custom remove icon | ReactNode | `<CloseOutlined />` |  | 6.4.0 |
+| removeIcon | The custom remove icon | ReactNode | `<X />` |  | 6.4.0 |
 | showSearch | Whether select is searchable | boolean \| [Object](#showsearch) | single: false, multiple: true | Object: 6.0.0 | 6.4.0 |
 | size | Size of Select input | `large` \| `medium` \| `small` | `medium` |  | × |
 | status | Set validation status | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | Customize inline style for each semantic structure inside the Select component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | The custom suffix icon. Custom icons will not respond to clicks to open, because the replaced icon may be designed for other interactions. You can use `pointer-events: none` style to bypass | ReactNode | `<DownOutlined />` |  | 6.4.0 |
+| suffixIcon | The custom suffix icon. Custom icons will not respond to clicks to open, because the replaced icon may be designed for other interactions. You can use `pointer-events: none` style to bypass | ReactNode | `<ChevronDown />` |  | 6.4.0 |
 | tagRender | Customize tag render, only applies when `mode` is set to `multiple` or `tags` | (props) => ReactNode | - |  | × |
 | labelRender | Customize selected label render (LabelInValueType definition see [LabelInValueType](https://github.com/react-component/select/blob/b39c28aa2a94e7754ebc570f200ab5fd33bd31e7/src/Select.tsx#L70)) | (props: LabelInValueType) => ReactNode | - | 5.15.0 | × |
 | tokenSeparators | Separator used to tokenize, only applies when `mode="tags"` or `mode="multiple"` | string[] \| ((input: string) => string[]) | - | function: 6.5.0 | × |
@@ -110,7 +110,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | optionFilterProp | Which prop value of option will be used for filter if filterOption is true. <br/> If `options` is set, it should be set to `label`. <br/> When a string[] is provided, multiple fields are searched using OR matching. | string \| string[] | `value` | `string[]`: 6.1.0 |
 | searchValue | The current input "search" text | string | - |  |
 | onSearch | Callback function that is fired when input changed | function(value: string) | - |  |
-| searchIcon | Customize the search icon | ReactNode | `<SearchOutlined />` | 6.4.0 |
+| searchIcon | Customize the search icon | ReactNode | `<Search />` | 6.4.0 |
 
 ### Select Methods
 

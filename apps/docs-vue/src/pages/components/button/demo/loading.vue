@@ -7,7 +7,8 @@ A loading indicator can be added to a button by setting the `loading` property o
 </docs>
 
 <script setup lang="ts">
-import { PoweroffOutlined, SyncOutlined } from '@sue/design-web-vue'
+
+import { Power, RefreshCw } from '@lucide/vue'
 import { ref } from 'vue'
 
 const loadings = ref<boolean[]>([])
@@ -30,13 +31,13 @@ function enterLoading(index: number) {
       </sue-button>
       <sue-button type="primary" loading>
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" loading>
         Loading Icon
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button>
     </sue-flex>
@@ -50,20 +51,20 @@ function enterLoading(index: number) {
       <sue-button type="primary" :loading="loadings[1]" @click="enterLoading(1)">
         Icon Replace
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
         Loading Icon
       </sue-button>

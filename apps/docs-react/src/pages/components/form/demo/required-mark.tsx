@@ -1,5 +1,6 @@
+import { Info } from 'lucide-react'
 import React, { useState } from 'react';
-import { InfoCircleOutlined } from '@ant-design/icons';
+;
 import { Button, Form, Input, Radio, Tag } from '@sue/design-web-react';
 import type { FormProps } from '@sue/design-web-react';
 
@@ -41,7 +42,7 @@ const App: React.FC = () => {
       </Form.Item>
       <Form.Item
         label="Field B"
-        tooltip={{ title: 'Tooltip with customize icon', icon: <InfoCircleOutlined /> }}
+        tooltip={{ title: 'Tooltip with customize icon', icon: <Info  /> }}
       >
         <Input placeholder="input placeholder" />
       </Form.Item>

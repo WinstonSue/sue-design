@@ -1,4 +1,5 @@
-import { CloseOutlined } from '../_util/icons'
+import { SueIcon } from '../_util/icon'
+import { X } from '@lucide/vue'
 import { getSlotPropsFnRun } from '../_util/tools.ts'
 
 export function renderCloseIcon(prefixCls: string, closeIcon?: any) {
@@ -6,7 +7,7 @@ export function renderCloseIcon(prefixCls: string, closeIcon?: any) {
 
   return (
     <span class={`${prefixCls}-close-x`}>
-      {closeIcon || <CloseOutlined class={`${prefixCls}-close-icon`} />}
+      {closeIcon || <SueIcon icon={X} class={`${prefixCls}-close-icon`} />}
     </span>
   )
 }

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Col, DatePicker, Drawer, Form, Input, Row, Select, Space } from '@sue/design-web-react';
 import type { InputProps } from '@sue/design-web-react';
 
@@ -31,7 +32,7 @@ const App: React.FC = () => {
 
   return (
     <>
-      <Button type="primary" onClick={showDrawer} icon={<PlusOutlined />}>
+      <Button type="primary" onClick={showDrawer} icon={<Plus  />}>
         New account
       </Button>
       <Drawer

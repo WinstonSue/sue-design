@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Trash2 } from 'lucide-react'
 import * as React from 'react';
-import DeleteOutlined from '@ant-design/icons/DeleteOutlined';
+
 import { clsx } from 'clsx';
 
 import type { KeyWiseTransferItem, TransferSemanticAllType } from '.';
@@ -75,7 +77,7 @@ const ListItem = <RecordType extends KeyWiseTransferItem>(props: ListItemProps<R
           aria-label={contextLocale?.remove}
           onClick={() => onRemove?.(item)}
         >
-          <DeleteOutlined />
+          <SueIcon icon={Trash2} />
         </button>
       </li>
     );

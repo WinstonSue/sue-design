@@ -8,12 +8,12 @@ Customize clear button.
 
 ```vue
 <script setup lang="ts">
-import { CloseSquareFilled } from '@sue/design-web-vue'
+import { SquareX } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const value = ref('hello world')
 const customAllowClear = {
-  clearIcon: h(CloseSquareFilled),
+  clearIcon: h(SquareX),
 }
 </script>
 

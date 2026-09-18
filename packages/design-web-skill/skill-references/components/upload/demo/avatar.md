@@ -11,7 +11,7 @@ Click to upload user's avatar, and validate size and format of picture with `bef
 ```vue
 <script setup lang="ts">
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { LoadingOutlined, PlusOutlined } from '@sue/design-web-vue'
+import { Loader2, Plus } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -81,8 +81,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -106,8 +106,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>

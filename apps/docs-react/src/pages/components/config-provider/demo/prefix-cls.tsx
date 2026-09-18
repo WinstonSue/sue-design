@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React, { useState } from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Button, Checkbox, ConfigProvider, Radio, Select } from '@sue/design-web-react';
 
 // Ant Design site use `es` module for view
@@ -19,7 +20,7 @@ const App: React.FC = () => {
       </Button>
       <br />
       <ConfigProvider prefixCls={prefixCls} iconPrefixCls="bamboo">
-        <SmileOutlined />
+        <Smile  />
         <Select style={{ width: 120 }} />
         <Radio>test</Radio>
         <Checkbox>test</Checkbox>

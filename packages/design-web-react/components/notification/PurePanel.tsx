@@ -1,10 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, Loader2, X } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import InfoCircleFilled from '@ant-design/icons/InfoCircleFilled';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import { Notification as RcNotification } from '@rc-component/notification';
 import type { NotificationProps as RcNotificationProps } from '@rc-component/notification';
 import { clsx } from 'clsx';
@@ -22,18 +19,18 @@ import useStyle, { PurePanelStyle } from './style';
 export type AnchorSemanticAllType = GenerateSemantic<NotificationSemanticType, PurePanelProps>;
 
 export const TypeIcon = {
-  info: <InfoCircleFilled />,
-  success: <CheckCircleFilled />,
-  error: <CloseCircleFilled />,
-  warning: <ExclamationCircleFilled />,
-  loading: <LoadingOutlined />,
+  info: <SueIcon icon={Info} />,
+  success: <SueIcon icon={CircleCheck} />,
+  error: <SueIcon icon={CircleX} />,
+  warning: <SueIcon icon={CircleAlert} />,
+  loading: <SueIcon icon={Loader2} spin />,
 };
 
 export function getCloseIcon(prefixCls: string, closeIcon?: React.ReactNode): React.ReactNode {
   if (closeIcon === null || closeIcon === false) {
     return null;
   }
-  return closeIcon || <CloseOutlined className={`${prefixCls}-close-icon`} />;
+  return closeIcon || <SueIcon icon={X} className={`${prefixCls}-close-icon`} />;
 }
 
 export interface PurePanelProps
@@ -103,7 +100,7 @@ const PurePanel: React.FC<PurePanelProps> = (props) => {
     pickClosable(notificationContext),
     {
       closable: true,
-      closeIcon: <CloseOutlined className={`${prefixCls}-close-icon`} />,
+      closeIcon: <SueIcon icon={X} className={`${prefixCls}-close-icon`} />,
       closeIconRender: (icon) => getCloseIcon(prefixCls, icon),
     },
   );

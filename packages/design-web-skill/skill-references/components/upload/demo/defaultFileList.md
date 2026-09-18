@@ -9,7 +9,7 @@ Use `defaultFileList` for uploaded files when page init.
 ```vue
 <script setup lang="ts">
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -49,7 +49,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Upload
     </sue-button>

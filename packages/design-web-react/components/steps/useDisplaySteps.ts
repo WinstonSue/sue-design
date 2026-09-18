@@ -1,5 +1,6 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis } from 'lucide-react'
 import * as React from 'react';
-import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
 
 import type { StepsProps } from './index';
 
@@ -53,7 +54,7 @@ function getEllipsisStep(
     item: {
       key: `ellipsis-${prevKey}-${nextKey}`,
       title: '',
-      icon: React.createElement(EllipsisOutlined),
+      icon: React.createElement(Ellipsis),
       status: ellipsisStatus,
       disabled: true,
       className: `${prefixCls}-item-ellipsis`,

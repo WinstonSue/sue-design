@@ -511,7 +511,7 @@ const InternalTreeSelect = defineComponent<
 
       return (
         <VcTreeSelect
-          {...restAttrs}
+          {...omit(restAttrs, Object.keys(onAttrs) as any)}
           {...onAttrs}
           ref={treeSelectRef}
           classNames={mergedClassNames.value}

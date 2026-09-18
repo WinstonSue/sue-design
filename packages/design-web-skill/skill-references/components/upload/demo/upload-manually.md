@@ -9,7 +9,7 @@ Upload files manually after `beforeUpload` returns `false`.
 ```vue
 <script setup lang="ts">
 import type { UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -57,7 +57,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Select File
     </sue-button>

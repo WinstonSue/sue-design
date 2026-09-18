@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { CSSProperties } from 'vue'
-import { CheckOutlined, CopyOutlined, EditOutlined, ThunderboltOutlined } from '@sue/design-web-vue'
+
+import { Check, Copy as CopyIcon, Pencil, Zap } from '@lucide/vue'
 import { aquaBlue, atomDark } from '@codesandbox/sandpack-themes'
 import { useClipboard, useDebounceFn } from '@vueuse/core'
 import { SandpackProvider } from 'sandpack-vue3'
@@ -229,7 +229,7 @@ const cls = computed(() => {
             <slot />
           </a>
           <a target="_blank" rel="noopener norreferrer" class="ml-xs">
-            <EditOutlined class="color-text-tertiary" />
+            <Pencil class="color-text-tertiary" />
           </a>
         </div>
         <div v-if="description" class="pt-18px pb-24px px-12px sue-doc-demo-box-meta-description">
@@ -238,7 +238,7 @@ const cls = computed(() => {
         <sue-flex class="sue-doc-demo-box-actions " wrap gap="middle">
           <a class="sue-doc-demo-box-code-action" @click="handleStackBlitz">
             <sue-tooltip :title="t('ui.codeDemo.action.stackblitz')">
-              <ThunderboltOutlined />
+              <Zap  />
             </sue-tooltip>
           </a>
           <a class="sue-doc-demo-box-code-action" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
@@ -268,8 +268,8 @@ const cls = computed(() => {
         <div class="sue-doc-demo-box-code">
           <sue-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
             <div class="sue-doc-demo-box-code-copy" :class="copied ? 'sue-doc-demo-box-code-copied' : ''" @click="copy()">
-              <CopyOutlined v-if="!copied" />
-              <CheckOutlined v-else />
+              <CopyIcon v-if="!copied" />
+              <Check v-else />
             </div>
           </sue-tooltip>
           <SandpackProvider

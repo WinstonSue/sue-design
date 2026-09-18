@@ -8,7 +8,7 @@ The icon can be customized to any VueNode.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -19,7 +19,7 @@ function openNotification() {
     title: 'Notification Title',
     description:
       'This is the content of the notification. This is the content of the notification. This is the content of the notification.',
-    icon: h(SmileOutlined, { style: { color: '#108ee9' } }),
+    icon: h(Smile, { style: { color: '#108ee9' } }),
   })
 }
 </script>

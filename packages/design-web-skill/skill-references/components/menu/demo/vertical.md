@@ -9,7 +9,7 @@ Submenus open as pop-ups.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -18,7 +18,7 @@ function onClick(e: any) {
 const items: MenuItemType[] = [
   {
     key: 'sub1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     children: [
       {
@@ -43,7 +43,7 @@ const items: MenuItemType[] = [
   },
   {
     key: 'sub2',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     label: 'Navigation Two',
     children: [
       { key: '5', label: 'Option 5' },
@@ -61,7 +61,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },

@@ -1,8 +1,8 @@
-import { LeftOutlined, LoadingOutlined, RightOutlined } from '../../_util/icons'
-
-const defaultLoadingIcon = <LoadingOutlined spin />
-const defaultExpandIcon = <RightOutlined />
-const defaultRtlExpandIcon = <LeftOutlined />
+import { SueIcon } from '../../_util/icon'
+import { ChevronLeft, ChevronRight, Loader2 } from '@lucide/vue'
+const defaultLoadingIcon = <SueIcon icon={Loader2} spin />
+const defaultExpandIcon = <SueIcon icon={ChevronRight} />
+const defaultRtlExpandIcon = <SueIcon icon={ChevronLeft} />
 
 export interface UseIconsOptions {
   isRtl: boolean

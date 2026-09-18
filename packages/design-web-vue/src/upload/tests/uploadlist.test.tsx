@@ -314,7 +314,7 @@ describe('upload List', () => {
 
     wrapper.find('.sue-upload-list-item-error').trigger('mouseenter')
 
-    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .lucide-download').length).toBe(0)
   })
 
   it('in the case of listType=picture-card, the error status does not show the download.', () => {
@@ -330,7 +330,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .lucide-download').length).toBe(0)
   })
 
   it('in the case of listType=text, the error status does not show the download.', () => {
@@ -346,7 +346,7 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    expect(wrapper.findAll('div.sue-upload-list-item .anticon-download').length).toBe(0)
+    expect(wrapper.findAll('div.sue-upload-list-item .lucide-download').length).toBe(0)
   })
 
   it('should support onPreview', async () => {
@@ -362,9 +362,9 @@ describe('upload List', () => {
         </Upload>
       ),
     })
-    await wrapper.findAll('.anticon-eye')[0]!.trigger('click')
+    await wrapper.findAll('.lucide-eye')[0]!.trigger('click')
     expect(handlePreview).toHaveBeenCalledWith(expect.objectContaining({ uid: fileList![0]!.uid }))
-    await wrapper.findAll('.anticon-eye')[1]!.trigger('click')
+    await wrapper.findAll('.lucide-eye')[1]!.trigger('click')
     expect(handlePreview).toHaveBeenCalledWith(expect.objectContaining({ uid: fileList![1]!.uid }))
   })
 

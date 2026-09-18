@@ -7,8 +7,9 @@ You can config SubMenu theme with `theme` prop to enable different theme color e
 </docs>
 
 <script setup lang="ts">
+import { Mail } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { MailOutlined } from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 const menuTheme = ref<'dark' | 'light'>('light')
@@ -25,7 +26,7 @@ function onClick(e: any) {
 const items = computed<MenuItemType[]>(() => [
   {
     key: 'sub1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     theme: menuTheme.value,
     children: [

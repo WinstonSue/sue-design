@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CornerDownLeft } from 'lucide-react'
 import * as React from 'react';
-import EnterOutlined from '@ant-design/icons/EnterOutlined';
+
 import type { TextAreaProps } from '@rc-component/input';
 import { KeyCode } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -46,7 +48,7 @@ const Editable: React.FC<EditableProps> = (props) => {
     onCancel,
     onEnd,
     component,
-    enterIcon = <EnterOutlined />,
+    enterIcon = <SueIcon icon={CornerDownLeft} />,
   } = props;
   const ref = React.useRef<TextAreaRef>(null);
 

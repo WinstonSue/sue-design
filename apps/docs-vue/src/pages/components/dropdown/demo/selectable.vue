@@ -7,8 +7,8 @@ Configure the `selectable` property in `menu` to enable selectable ability.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -37,7 +37,7 @@ const items: MenuItemType[] = [
     <a>
       <sue-space>
         Selectable
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>

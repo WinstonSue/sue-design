@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { File as FileIcon, Image as ImageIcon, Loader2, Paperclip } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { UploadFile, UploadListEmits, UploadListProps, UploadListSlots, UploadLocale } from '../interface'
-import { FileTwoTone, LoadingOutlined, PaperClipOutlined, PictureTwoTone } from '../../_util/icons'
 import { clsx } from '../../_util/core'
 import { getTransitionGroupProps } from '../../_util/core/utils/transition'
 import { cloneVNode, computed, defineComponent, getCurrentInstance, isVNode, onMounted, shallowRef, TransitionGroup, watch } from 'vue'
@@ -117,11 +118,11 @@ const UploadList = defineComponent<
 
       const isLoading = file.status === 'uploading'
       if (listType.value.startsWith('picture')) {
-        const loadingIcon = listType.value === 'picture' ? <LoadingOutlined /> : props.locale?.uploading
-        const fileIcon = mergedIsImageUrl.value?.(file) ? <PictureTwoTone /> : <FileTwoTone />
+        const loadingIcon = listType.value === 'picture' ? <SueIcon icon={Loader2} spin /> : props.locale?.uploading
+        const fileIcon = mergedIsImageUrl.value?.(file) ? <SueIcon icon={ImageIcon} /> : <SueIcon icon={FileIcon} />
         return isLoading ? loadingIcon : fileIcon
       }
-      return isLoading ? <LoadingOutlined /> : <PaperClipOutlined />
+      return isLoading ? <SueIcon icon={Loader2} spin /> : <SueIcon icon={Paperclip} />
     }
 
     const actionIconRender = (

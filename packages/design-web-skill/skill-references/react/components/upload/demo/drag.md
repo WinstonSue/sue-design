@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Inbox } from 'lucide-react'
 import React from 'react';
-import { InboxOutlined } from '@ant-design/icons';
+;
 import type { UploadProps } from '@sue/design-web-react';
 import { message, Upload } from '@sue/design-web-react';
 
@@ -39,7 +40,7 @@ const App: React.FC = () => {
       {contextHolder}
       <Dragger {...props}>
         <p className="ant-upload-drag-icon">
-          <InboxOutlined />
+          <Inbox  />
         </p>
         <p className="ant-upload-text">Click or drag file to this area to upload</p>
         <p className="ant-upload-hint">

@@ -6,7 +6,7 @@
 
 ```vue
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
+import { CircleCheck, CircleX } from '@lucide/vue'
 
 const tagStyles = {
   root: {
@@ -70,7 +70,7 @@ const options2 = ['meet-student', 'thinkasany']
     <sue-flex gap="middle">
       <sue-tag :classes="{ root: 'custom-tag-root' }" :styles="tagStyles">
         <template #icon>
-          <CheckCircleOutlined />
+          <CircleCheck />
         </template>
         Object
       </sue-tag>
@@ -80,7 +80,7 @@ const options2 = ['meet-student', 'thinkasany']
         :styles="filledTagStyles"
       >
         <template #icon>
-          <CloseCircleOutlined />
+          <CircleX />
         </template>
         Function
       </sue-tag>

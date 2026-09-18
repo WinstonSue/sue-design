@@ -1,15 +1,16 @@
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
+
+import { House, User } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
   {
     href: '',
-    title: h(HomeOutlined),
+    title: h(House),
   },
   {
     href: '',
-    title: h('span', {}, [h(UserOutlined), h('span', ' Application List')]),
+    title: h('span', {}, [h(User), h('span', ' Application List')]),
   },
   {
     title: 'Application',

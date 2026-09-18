@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronRight } from 'lucide-react'
 import * as React from 'react';
-import RightOutlined from '@ant-design/icons/RightOutlined';
+
 import type { CollapseProps as RcCollapseProps } from '@rc-component/collapse';
 import RcCollapse from '@rc-component/collapse';
 import type { CSSMotionProps } from '@rc-component/motion';
@@ -136,10 +138,9 @@ const Collapse = React.forwardRef<HTMLDivElement, CollapseProps>((props, ref) =>
       const icon = isFunction(mergedExpandIcon) ? (
         mergedExpandIcon(panelProps)
       ) : (
-        <RightOutlined
+        <SueIcon icon={ChevronRight}
           rotate={panelProps.isActive ? (direction === 'rtl' ? -90 : 90) : undefined}
-          aria-label={panelProps.isActive ? 'expanded' : 'collapsed'}
-        />
+          aria-label={panelProps.isActive ? 'expanded' : 'collapsed'} />
       );
       return cloneElement(icon, (oriProps) => ({
         className: clsx(oriProps.className, `${prefixCls}-arrow`),

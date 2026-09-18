@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { Calendar, Clock } from 'lucide-react'
 import React from 'react';
-import CalendarOutlined from '@ant-design/icons/CalendarOutlined';
-import ClockCircleOutlined from '@ant-design/icons/ClockCircleOutlined';
+
 import type { PickerMode } from '@rc-component/picker/interface';
 
 import { TIME } from './constant';
@@ -20,9 +21,9 @@ const useSuffixIcon = ({ picker, hasFeedback, feedbackIcon, suffixIcon }: UseSuf
     return (
       <>
         {picker === TIME ? (
-          <ClockCircleOutlined aria-hidden="true" />
+          <SueIcon icon={Clock} aria-hidden="true" />
         ) : (
-          <CalendarOutlined aria-hidden="true" />
+          <SueIcon icon={Calendar} aria-hidden="true" />
         )}
         {hasFeedback && feedbackIcon}
       </>

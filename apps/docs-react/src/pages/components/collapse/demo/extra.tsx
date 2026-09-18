@@ -1,5 +1,6 @@
+import { Settings } from 'lucide-react'
 import React, { useState } from 'react';
-import { SettingOutlined } from '@ant-design/icons';
+;
 import type { CollapseProps } from '@sue/design-web-react';
 import { Collapse, Select } from '@sue/design-web-react';
 
@@ -22,7 +23,7 @@ const App: React.FC = () => {
   };
 
   const genExtra = () => (
-    <SettingOutlined
+    <Settings
       onClick={(event) => {
         // If you don't want click extra trigger collapse, you can prevent this:
         event.stopPropagation();

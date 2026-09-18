@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { LayoutGrid, Menu as MenuIcon } from 'lucide-react'
 import React from 'react';
-import { AppstoreOutlined, BarsOutlined } from '@ant-design/icons';
+;
 import { Segmented } from '@sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
@@ -40,8 +41,8 @@ const App: React.FC = () => {
     >
       <Segmented<string>
         options={[
-          { label: 'List', value: 'List', icon: <BarsOutlined /> },
-          { label: 'Kanban', value: 'Kanban', icon: <AppstoreOutlined /> },
+          { label: 'List', value: 'List', icon: <MenuIcon  /> },
+          { label: 'Kanban', value: 'Kanban', icon: <LayoutGrid  /> },
         ]}
       />
     </SemanticPreview>

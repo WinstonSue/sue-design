@@ -1,13 +1,6 @@
+import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  FileExcelTwoTone,
-  FilePdfTwoTone,
-  FileWordTwoTone,
-  LoadingOutlined,
-  PaperClipOutlined,
-  PictureTwoTone,
-  PlusOutlined,
-} from '@ant-design/icons';
+;
 import { Image, Upload } from '@sue/design-web-react';
 import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
 
@@ -68,19 +61,19 @@ const App: React.FC = () => {
 
   const handleIconRender: UploadProps['iconRender'] = (file, listType) => {
     const fileSufIconList = [
-      { type: <FilePdfTwoTone />, suf: ['.pdf'] },
-      { type: <FileExcelTwoTone />, suf: ['.xlsx', '.xls', '.csv'] },
-      { type: <FileWordTwoTone />, suf: ['.doc', '.docx'] },
+      { type: <FileText  />, suf: ['.pdf'] },
+      { type: <FileSpreadsheet  />, suf: ['.xlsx', '.xls', '.csv'] },
+      { type: <FileText  />, suf: ['.doc', '.docx'] },
       {
-        type: <PictureTwoTone />,
+        type: <ImageIcon  />,
         suf: ['.webp', '.svg', '.png', '.gif', '.jpg', '.jpeg', '.jfif', '.bmp', '.dpg'],
       },
     ];
     // console.log(1, file, listType);
-    let icon = file.status === 'uploading' ? <LoadingOutlined /> : <PaperClipOutlined />;
+    let icon = file.status === 'uploading' ? <Loader2  /> : <Paperclip  />;
     if (listType === 'picture' || listType === 'picture-card' || listType === 'picture-circle') {
       if (listType === 'picture-card' && file.status === 'uploading') {
-        icon = <LoadingOutlined />; // or icon = 'uploading...';
+        icon = <Loader2  />; // or icon = 'uploading...';
       } else {
         fileSufIconList.forEach((item) => {
           if (item.suf.includes(file.name.slice(file.name.lastIndexOf('.')))) {
@@ -94,7 +87,7 @@ const App: React.FC = () => {
 
   const uploadButton = (
     <button style={{ border: 0, background: 'none' }} type="button">
-      <PlusOutlined />
+      <Plus  />
       <div style={{ marginTop: 8 }}>Upload</div>
     </button>
   );

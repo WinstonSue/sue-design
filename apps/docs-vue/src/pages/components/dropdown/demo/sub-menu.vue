@@ -7,8 +7,8 @@ The menu has multiple levels.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -63,7 +63,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Cascading menu
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>

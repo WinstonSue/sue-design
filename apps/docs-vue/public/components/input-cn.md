@@ -24,7 +24,8 @@ const value = ref()
 我们为 `<Input />` 输入框定义了三种尺寸（大、中、小），高度分别为 `40px`、`32px` 和 `24px`。
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
+import { User } from '@lucide/vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -34,17 +35,17 @@ const value = ref()
   <sue-flex vertical gap="middle">
     <sue-input v-model:value="value" size="large" placeholder="large size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" placeholder="medium size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" size="small" placeholder="small size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
   </sue-flex>
@@ -72,8 +73,8 @@ const value = ref()
 ### 紧凑模式
 使用 Space.Compact 创建紧凑模式，更多请查看 [Space.Compact](/components/space-cn#spacecompact) 文档。
 ```vue
+import { Search as SearchIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
 
 // const options = [
 //   {
@@ -112,7 +113,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     </sue-space-compact> -->
     <sue-space-compact size="large">
       <sue-space-addon>
-        <SearchOutlined />
+        <SearchIcon  />
       </sue-space-addon>
       <sue-input placeholder="large size" />
       <sue-input placeholder="another input" />
@@ -123,8 +124,8 @@ import { SearchOutlined } from '@sue/design-web-vue'
 ### 搜索框
 带有搜索按钮的输入框。
 ```vue
+import { Volume2 } from '@lucide/vue'
 <script setup lang="ts">
-import { AudioOutlined } from '@sue/design-web-vue'
 
 function onSearch(value: string, _e?: Event, info?: { source?: string }) {
   console.log(info?.source, value)
@@ -155,7 +156,7 @@ function onSearch(value: string, _e?: Event, info?: { source?: string }) {
       @search="onSearch"
     >
       <template #suffix>
-        <AudioOutlined style="font-size: 16px; color: #1677ff;" />
+        <Volume2 style="font-size: 16px; color: #1677ff;" />
       </template>
     </sue-input-search>
   </sue-space>
@@ -328,19 +329,20 @@ const title = computed(() => {
 ### 前缀和后缀
 在输入框上添加前缀或后缀图标。
 ```vue
+import { Info, Lock, User } from '@lucide/vue'
 <script setup lang="ts">
-import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <div>
     <sue-input placeholder="Enter your username">
       <template #prefix>
-        <UserOutlined style="color: rgba(0, 0, 0, 0.25);" />
+        <User style="color: rgba(0, 0, 0, 0.25);" />
       </template>
       <template #suffix>
         <sue-tooltip title="Extra information">
-          <InfoCircleOutlined style="color: rgba(0, 0, 0, 0.45);" />
+          <Info style="color: rgba(0, 0, 0, 0.45);" />
         </sue-tooltip>
       </template>
     </sue-input>
@@ -354,7 +356,7 @@ import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-
     <br>
     <sue-input-password placeholder="input password support suffix">
       <template #suffix>
-        <LockOutlined />
+        <Lock  />
       </template>
     </sue-input-password>
   </div>
@@ -364,7 +366,8 @@ import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-
 密码框。
 ```vue
 <script setup lang="ts">
-import { EyeInvisibleOutlined, EyeTwoTone } from '@sue/design-web-vue'
+
+import { Eye, EyeOff } from '@lucide/vue'
 import { ref } from 'vue'
 
 const passwordVisible = ref(false)
@@ -375,8 +378,8 @@ const passwordVisible = ref(false)
     <sue-input-password placeholder="input password" />
     <sue-input-password placeholder="input password">
       <template #iconRender="{ visible }">
-        <EyeTwoTone v-if="visible" />
-        <EyeInvisibleOutlined v-else />
+        <Eye v-if="visible" />
+        <EyeOff v-else />
       </template>
     </sue-input-password>
     <sue-space>
@@ -478,8 +481,9 @@ const value3 = ref('🔥antdv')
 ### 自定义状态
 使用 `status` 为 Input 添加状态，可选 `error` 或者 `warning`。
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -488,12 +492,12 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     <sue-input status="warning" placeholder="Warning" />
     <sue-input status="error" placeholder="Error with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock  />
       </template>
     </sue-input>
     <sue-input status="warning" placeholder="Warning with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock  />
       </template>
     </sue-input>
   </sue-space>
@@ -729,7 +733,7 @@ Input 的其他属性和 Vue 自带的 [input](https://cn.vuejs.org/guide/essent
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | classes | 语义化结构 class | Record&lt;[SemanticDOM](#semantic-password), string&gt; | - | - |
-| iconRender | 自定义切换按钮 | (visible) =&gt; VueNode | (visible) =&gt; (visible ? &lt;EyeOutlined /> : &lt;EyeInvisibleOutlined />) | - |
+| iconRender | 自定义切换按钮 | (visible) =&gt; VueNode | (visible) =&gt; (visible ? &lt;Eye /> : &lt;EyeOff />) | - |
 | styles | 语义化结构 style | Record&lt;[SemanticDOM](#semantic-password), CSSProperties&gt; | - | - |
 | visibilityToggle | 是否显示切换按钮或者控制密码显隐 | boolean \| [VisibilityToggle](#visibilitytoggle) | true | - |
 

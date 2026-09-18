@@ -37,7 +37,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: \{ props \})=> Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
-| dropdownIcon | Custom dropdown icon | VueNode | `<DownOutlined />` | - |
+| dropdownIcon | Custom dropdown icon | VueNode | `<ChevronDown />` | - |
 | itemRender | Custom item renderer, work with vue-router | (route, params, routes, paths) =&gt; VueNode | - | - |
 | params | Routing parameters | object | - | - |
 | items | The routing stack information of router | [ItemType\[\]](#itemtype) | - | - |

@@ -3,16 +3,17 @@
 ## Source
 
 ```tsx
+import { Loader2 } from 'lucide-react'
 import React from 'react';
-import { LoadingOutlined } from '@ant-design/icons';
+;
 import { Flex, Spin } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex align="center" gap="medium">
-    <Spin indicator={<LoadingOutlined spin />} size="small" />
-    <Spin indicator={<LoadingOutlined spin />} />
-    <Spin indicator={<LoadingOutlined spin />} size="large" />
-    <Spin indicator={<LoadingOutlined style={{ fontSize: 48 }} spin />} />
+    <Spin indicator={<Loader2 spin />} size="small" />
+    <Spin indicator={<Loader2 spin />} />
+    <Spin indicator={<Loader2 spin />} size="large" />
+    <Spin indicator={<Loader2 style={{ fontSize: 48 }} spin />} />
   </Flex>
 );
 

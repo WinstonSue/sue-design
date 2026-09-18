@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronRight } from '@lucide/vue'
 import type { ItemType } from './core'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type.ts'
 import type { SizeType } from '../config-provider/SizeContext.tsx'
 import type { CollapsibleType } from './CollapsePanel.tsx'
-import { RightOutlined } from '../_util/icons'
 import VcCollapse from './core'
 import { classNames } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -147,10 +148,9 @@ const Collapse = defineComponent<
       const icon = typeof mergedExpandIcon === 'function'
         ? mergedExpandIcon?.(panelProps)
         : (
-            <RightOutlined
+            <SueIcon icon={ChevronRight}
               rotate={panelProps.isActive ? (direction.value === 'rtl' ? -90 : 90) : undefined}
-              aria-label={panelProps.isActive ? 'expanded' : 'collapsed'}
-            />
+              aria-label={panelProps.isActive ? 'expanded' : 'collapsed'} />
           )
       return cloneElement(icon, () => {
         return {

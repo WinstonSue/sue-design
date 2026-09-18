@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { createTheme, StyleContext as CssInJsStyleContext } from '@ant-design/cssinjs';
-import IconContext from '@ant-design/icons/lib/components/Context';
+import { createTheme } from '@ant-design/cssinjs';
 import { merge, useMemo } from '@rc-component/util';
 
 import { isFunction, isPlainObject } from '../_util/is';
@@ -611,18 +610,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     },
   );
 
-  const { layer } = React.useContext(CssInJsStyleContext);
-
-  const memoIconContextValue = React.useMemo(
-    () => ({
-      prefixCls: iconPrefixCls,
-      csp,
-      layer: layer ? 'antd' : undefined,
-      zeroRuntime: !!layer || mergedTheme?.zeroRuntime,
-    }),
-    [iconPrefixCls, csp, layer, mergedTheme?.zeroRuntime],
-  );
-
   let childNode = (
     <>
       <IconStyle iconPrefixCls={iconPrefixCls} csp={csp} />
@@ -654,12 +641,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
       <LocaleProvider locale={locale} _ANT_MARK__={ANT_MARK}>
         {childNode}
       </LocaleProvider>
-    );
-  }
-
-  if (iconPrefixCls || csp) {
-    childNode = (
-      <IconContext.Provider value={memoIconContextValue}>{childNode}</IconContext.Provider>
     );
   }
 

@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { Trash2 } from '@lucide/vue'
 import type { VueNode } from '../_util/type'
 import type {
   KeyWiseTransferItem,
   TransferSemanticClassNames,
   TransferSemanticStyles,
 } from './interface'
-import { DeleteOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { defineComponent } from 'vue'
 import Checkbox from '../checkbox'
@@ -75,7 +76,7 @@ const ListItem = defineComponent<
               aria-label={contextLocale?.value?.remove}
               onClick={() => onRemove?.(item)}
             >
-              <DeleteOutlined />
+              <SueIcon icon={Trash2} />
             </button>
           </li>
         )

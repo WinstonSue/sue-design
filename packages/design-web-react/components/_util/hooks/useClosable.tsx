@@ -1,6 +1,8 @@
+import { SueIcon } from '../../_util/icon'
+import { X } from 'lucide-react'
 import type { ReactNode } from 'react';
 import React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
+
 import type { DialogProps } from '@rc-component/dialog';
 import { mergeProps, pickAttrs } from '@rc-component/util';
 
@@ -143,7 +145,7 @@ export const computeClosable = (
   );
 
   const mergedFallback = {
-    closeIcon: <CloseOutlined />,
+    closeIcon: <SueIcon icon={X} />,
     ...fallbackCloseCollection,
   };
 
@@ -169,7 +171,7 @@ export const useClosable = (
       propCloseCollection,
       contextCloseCollection,
       {
-        closeIcon: <CloseOutlined />,
+        closeIcon: <SueIcon icon={X} />,
         ...fallbackCloseCollection,
       },
       contextLocale.close,

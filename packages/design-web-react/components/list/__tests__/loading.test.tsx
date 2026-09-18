@@ -1,5 +1,6 @@
+import { Loader2 } from 'lucide-react'
 import React from 'react';
-import { LoadingOutlined } from '@ant-design/icons';
+;
 
 import List from '..';
 import { render } from '../../../tests/utils';
@@ -24,7 +25,7 @@ describe('List', () => {
   });
 
   it('renders object loading with indicator', () => {
-    const antIcon = <LoadingOutlined style={{ fontSize: 24 }} spin />;
+    const antIcon = <Loader2 style={{ fontSize: 24 }} spin />;
 
     const loading = {
       spinning: true,
@@ -33,6 +34,6 @@ describe('List', () => {
     const { container: wrapper } = render(
       <List loading={loading} dataSource={[1]} renderItem={() => <List.Item />} />,
     );
-    expect(wrapper.querySelectorAll('.anticon-loading')).toHaveLength(1);
+    expect(wrapper.querySelectorAll('.lucide-loader-2')).toHaveLength(1);
   });
 });

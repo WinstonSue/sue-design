@@ -77,7 +77,8 @@
 会动的进度条才是好进度条。
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@sue/design-web-vue'
+
+import { Minus, Plus } from '@lucide/vue'
 import { ref } from 'vue'
 
 const percent = ref(0)
@@ -100,12 +101,12 @@ function decline() {
     <sue-space-compact>
       <sue-button @click="decline">
         <template #icon>
-          <MinusOutlined />
+          <Minus  />
         </template>
       </sue-button>
       <sue-button @click="increase">
         <template #icon>
-          <PlusOutlined />
+          <Plus  />
         </template>
       </sue-button>
     </sue-space-compact>

@@ -1,5 +1,6 @@
+import { ChevronDown, Ellipsis, User } from 'lucide-react'
 import React from 'react';
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Button, Dropdown, message, Space, Tooltip } from '@sue/design-web-react';
 
@@ -7,23 +8,23 @@ const items: MenuProps['items'] = [
   {
     label: '1st menu item',
     key: '1',
-    icon: <UserOutlined />,
+    icon: <User  />,
   },
   {
     label: '2nd menu item',
     key: '2',
-    icon: <UserOutlined />,
+    icon: <User  />,
   },
   {
     label: '3rd menu item',
     key: '3',
-    icon: <UserOutlined />,
+    icon: <User  />,
     danger: true,
   },
   {
     label: '4rd menu item',
     key: '4',
-    icon: <UserOutlined />,
+    icon: <User  />,
     danger: true,
     disabled: true,
   },
@@ -54,13 +55,13 @@ const App: React.FC = () => {
         <Space.Compact>
           <Button onClick={handleButtonClick}>Dropdown</Button>
           <Dropdown menu={menuProps} placement="bottomRight">
-            <Button icon={<EllipsisOutlined />} />
+            <Button icon={<Ellipsis  />} />
           </Dropdown>
         </Space.Compact>
         <Space.Compact>
           <Button onClick={handleButtonClick}>Dropdown</Button>
           <Dropdown menu={menuProps} placement="bottomRight">
-            <Button icon={<UserOutlined />} />
+            <Button icon={<User  />} />
           </Dropdown>
         </Space.Compact>
         <Space.Compact>
@@ -68,7 +69,7 @@ const App: React.FC = () => {
             Dropdown
           </Button>
           <Dropdown menu={menuProps} placement="bottomRight" disabled>
-            <Button icon={<EllipsisOutlined />} disabled />
+            <Button icon={<Ellipsis  />} disabled />
           </Dropdown>
         </Space.Compact>
         <Space.Compact>
@@ -80,7 +81,7 @@ const App: React.FC = () => {
           </Dropdown>
         </Space.Compact>
         <Dropdown menu={menuProps}>
-          <Button onClick={handleButtonClick} icon={<DownOutlined />} iconPlacement="end">
+          <Button onClick={handleButtonClick} icon={<ChevronDown  />} iconPlacement="end">
             Button
           </Button>
         </Dropdown>
@@ -89,7 +90,7 @@ const App: React.FC = () => {
             Danger
           </Button>
           <Dropdown menu={menuProps} placement="bottomRight">
-            <Button icon={<EllipsisOutlined />} danger />
+            <Button icon={<Ellipsis  />} danger />
           </Dropdown>
         </Space.Compact>
       </Space>

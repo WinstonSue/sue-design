@@ -8,7 +8,7 @@ You can add an icon using the `icon`/`slot` property.
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+import { Search } from '@lucide/vue'
 </script>
 
 <template>
@@ -16,7 +16,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button type="primary" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle">
@@ -24,18 +24,18 @@ import { SearchOutlined } from '@sue/design-web-vue'
       </sue-button>
       <sue-button type="primary">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
@@ -43,29 +43,29 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
       <sue-button type="dashed" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
       <sue-button type="dashed">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
       <sue-button href="https://www.google.com" target="_blank">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
     </sue-flex>

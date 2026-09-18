@@ -1,5 +1,6 @@
+import { Check, ClipboardCheck, NotebookPen } from 'lucide-react'
 import React, { useState } from 'react';
-import { CarryOutOutlined, CheckOutlined, FormOutlined } from '@ant-design/icons';
+;
 import { Select, Switch, Tree } from '@sue/design-web-react';
 import type { TreeDataNode } from '@sue/design-web-react';
 
@@ -7,14 +8,14 @@ const treeData: TreeDataNode[] = [
   {
     title: 'parent 1',
     key: '0-0',
-    icon: <CarryOutOutlined />,
+    icon: <ClipboardCheck  />,
     children: [
       {
         title: 'parent 1-0',
         key: '0-0-0',
-        icon: <CarryOutOutlined />,
+        icon: <ClipboardCheck  />,
         children: [
-          { title: 'leaf', key: '0-0-0-0', icon: <CarryOutOutlined /> },
+          { title: 'leaf', key: '0-0-0-0', icon: <ClipboardCheck  /> },
           {
             title: (
               <>
@@ -23,28 +24,28 @@ const treeData: TreeDataNode[] = [
               </>
             ),
             key: '0-0-0-1',
-            icon: <CarryOutOutlined />,
+            icon: <ClipboardCheck  />,
           },
-          { title: 'leaf', key: '0-0-0-2', icon: <CarryOutOutlined /> },
+          { title: 'leaf', key: '0-0-0-2', icon: <ClipboardCheck  /> },
         ],
       },
       {
         title: 'parent 1-1',
         key: '0-0-1',
-        icon: <CarryOutOutlined />,
-        children: [{ title: 'leaf', key: '0-0-1-0', icon: <CarryOutOutlined /> }],
+        icon: <ClipboardCheck  />,
+        children: [{ title: 'leaf', key: '0-0-1-0', icon: <ClipboardCheck  /> }],
       },
       {
         title: 'parent 1-2',
         key: '0-0-2',
-        icon: <CarryOutOutlined />,
+        icon: <ClipboardCheck  />,
         children: [
-          { title: 'leaf', key: '0-0-2-0', icon: <CarryOutOutlined /> },
+          { title: 'leaf', key: '0-0-2-0', icon: <ClipboardCheck  /> },
           {
             title: 'leaf',
             key: '0-0-2-1',
-            icon: <CarryOutOutlined />,
-            switcherIcon: <FormOutlined />,
+            icon: <ClipboardCheck  />,
+            switcherIcon: <NotebookPen  />,
           },
         ],
       },
@@ -53,15 +54,15 @@ const treeData: TreeDataNode[] = [
   {
     title: 'parent 2',
     key: '0-1',
-    icon: <CarryOutOutlined />,
+    icon: <ClipboardCheck  />,
     children: [
       {
         title: 'parent 2-0',
         key: '0-1-0',
-        icon: <CarryOutOutlined />,
+        icon: <ClipboardCheck  />,
         children: [
-          { title: 'leaf', key: '0-1-0-0', icon: <CarryOutOutlined /> },
-          { title: 'leaf', key: '0-1-0-1', icon: <CarryOutOutlined /> },
+          { title: 'leaf', key: '0-1-0-0', icon: <ClipboardCheck  /> },
+          { title: 'leaf', key: '0-1-0-1', icon: <ClipboardCheck  /> },
         ],
       },
     ],
@@ -79,7 +80,7 @@ const App: React.FC = () => {
 
   const handleLeafIconChange = (value: 'true' | 'false' | 'custom') => {
     if (value === 'custom') {
-      return setShowLeafIcon(<CheckOutlined />);
+      return setShowLeafIcon(<Check  />);
     }
 
     if (value === 'true') {

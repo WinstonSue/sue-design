@@ -8,7 +8,7 @@ Input type of password.
 
 ```vue
 <script setup lang="ts">
-import { EyeInvisibleOutlined, EyeTwoTone } from '@sue/design-web-vue'
+import { EyeOff, Eye } from '@lucide/vue'
 import { ref } from 'vue'
 
 const passwordVisible = ref(false)
@@ -19,8 +19,8 @@ const passwordVisible = ref(false)
     <sue-input-password placeholder="input password" />
     <sue-input-password placeholder="input password">
       <template #iconRender="{ visible }">
-        <EyeTwoTone v-if="visible" />
-        <EyeInvisibleOutlined v-else />
+        <Eye v-if="visible" />
+        <EyeOff v-else />
       </template>
     </sue-input-password>
     <sue-space>

@@ -7,7 +7,8 @@ You can set the `maxCount` prop to control the max number of items can be select
 </docs>
 
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const MAX_COUNT = 3
@@ -38,7 +39,7 @@ const options = [
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-select>
 </template>

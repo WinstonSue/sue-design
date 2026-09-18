@@ -1,5 +1,6 @@
+import { X } from 'lucide-react'
 import React, { useState } from 'react';
-import { CloseOutlined } from '@ant-design/icons';
+;
 import { Button, Card, Flex, Masonry, theme } from '@sue/design-web-react';
 
 const heights = [150, 50, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 70, 50, 80];
@@ -51,7 +52,7 @@ const Update: React.FC = () => {
                 insetInlineEnd: token.paddingSM,
               }}
               size="small"
-              icon={<CloseOutlined />}
+              icon={<X  />}
               onClick={() => removeItem(key)}
             />
           </Card>

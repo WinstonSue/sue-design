@@ -1,3 +1,4 @@
+import { Headset, MessageSquare } from '@lucide/vue'
 <docs lang="zh-CN">
 设置 `trigger` 属性即可开启菜单模式。提供 `hover` 和 `click` 两种触发方式。
 </docs>
@@ -7,7 +8,7 @@ Open menu mode with `trigger`, which could be `hover` or `click`.
 </docs>
 
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -18,12 +19,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -34,12 +35,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 94px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>

@@ -3,14 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, MessageSquare } from 'lucide-react'
 import React from 'react';
-import {
-  CommentOutlined,
-  DownOutlined,
-  LeftOutlined,
-  RightOutlined,
-  UpOutlined,
-} from '@ant-design/icons';
+;
 import { Flex, FloatButton } from '@sue/design-web-react';
 
 const BOX_SIZE = 100;
@@ -44,10 +39,10 @@ const bottom: React.CSSProperties['bottom'][] = [
 ];
 
 const icons = [
-  <UpOutlined key="up" />,
-  <RightOutlined key="right" />,
-  <DownOutlined key="down" />,
-  <LeftOutlined key="left" />,
+  <ChevronUp key="up" />,
+  <ChevronRight key="right" />,
+  <ChevronDown key="down" />,
+  <ChevronLeft key="left" />,
 ];
 
 const App: React.FC = () => (
@@ -68,7 +63,7 @@ const App: React.FC = () => (
             icon={icons[i]}
           >
             <FloatButton />
-            <FloatButton icon={<CommentOutlined />} />
+            <FloatButton icon={<MessageSquare  />} />
           </FloatButton.Group>
         );
       })}

@@ -9,7 +9,7 @@ Use `progress` for customize progress bar.
 ```vue
 <script setup lang="ts">
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -48,7 +48,7 @@ function formatPercent(percent?: number) {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Click to Upload
     </sue-button>

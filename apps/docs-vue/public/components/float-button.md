@@ -17,19 +17,20 @@ The most basic usage.
 ### Type
 Change the type of the FloatButton with the `type` property.
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button type="primary" style="inset-inline-end: 24px;">
     <template #icon>
-      <QuestionCircleOutlined />
+      <CircleHelp  />
     </template>
   </sue-float-button>
   <sue-float-button type="default" style="inset-inline-end: 94px;">
     <template #icon>
-      <QuestionCircleOutlined />
+      <CircleHelp  />
     </template>
   </sue-float-button>
 </template>
@@ -37,19 +38,20 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 ### Shape
 Change the shape of the FloatButton with the `shape` property.
 ```vue
+import { Headset } from '@lucide/vue'
 <script setup lang="ts">
-import { CustomerServiceOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button shape="circle" type="primary" style="inset-inline-end: 94px">
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
   </sue-float-button>
   <sue-float-button shape="square" type="primary" style="inset-inline-end: 24px">
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
   </sue-float-button>
 </template>
@@ -59,8 +61,9 @@ Setting the `content` property allows you to show a FloatButton with a descripti
 
 > supported only when `shape` is `square`. Due to narrow space for text, short sentence is recommended.
 ```vue
+import { FileText } from '@lucide/vue'
 <script setup lang="ts">
-import { FileTextOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -70,7 +73,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText  />
     </template>
   </sue-float-button>
   <sue-float-button
@@ -84,7 +87,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 164px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText  />
     </template>
   </sue-float-button>
 </template>
@@ -111,15 +114,16 @@ Setting the `tooltip` property shows the FloatButton with a tooltip.
 ### FloatButton Group
 When multiple buttons are used together, `<sue-float-button-group />` is recommended. By setting the `shape` property of FloatButton.Group, you can change the shape of group. The `shape` of the FloatButton.Group will override the `shape` of FloatButtons inside.
 ```vue
+import { CircleHelp, RefreshCw } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button-group shape="circle" style="inset-inline-end: 24px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
@@ -128,13 +132,13 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="square" style="inset-inline-end: 94px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <SyncOutlined />
+        <RefreshCw  />
       </template>
     </sue-float-button>
     <sue-float-back-top :visibility-height="0" />
@@ -144,8 +148,9 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
 ### Menu mode
 Open menu mode with `trigger`, which could be `hover` or `click`.
 ```vue
+import { Headset, MessageSquare } from '@lucide/vue'
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -156,12 +161,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -172,12 +177,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 94px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -191,7 +196,8 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
 Set the component to controlled mode through `open`, which need to be used together with `trigger`.
 ```vue
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+
+import { Headset, MessageSquare } from '@lucide/vue'
 import { ref } from 'vue'
 
 const open = ref(true)
@@ -205,13 +211,13 @@ const open = ref(true)
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -222,13 +228,13 @@ const open = ref(true)
     style="inset-inline-end: 88px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -237,9 +243,8 @@ const open = ref(true)
 ### placement
 Customize animation placement, providing four preset placement: `top`, `right`, `bottom`, `left`, the `top` position by default.
 ```vue
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, MessageSquare } from '@lucide/vue'
 <script setup lang="ts">
-import type { CSSProperties } from 'vue'
-import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@sue/design-web-vue'
 
 const BOX_SIZE = 100
 const BUTTON_SIZE = 40
@@ -272,7 +277,7 @@ const bottom = [
 ]
 
 const placements = ['top', 'right', 'bottom', 'left'] as const
-const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
+const icons = [ChevronUp, ChevronRight, ChevronDown, ChevronLeft]
 </script>
 
 <template>
@@ -295,7 +300,7 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
         <sue-float-button />
         <sue-float-button>
           <template #icon>
-            <CommentOutlined />
+            <MessageSquare  />
           </template>
         </sue-float-button>
       </sue-float-button-group>
@@ -322,8 +327,9 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
 ### badge
 FloatButton with Badge.
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -339,7 +345,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="circle">
     <sue-float-button :badge="{ count: 12 }">
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button :badge="{ count: 123, overflowCount: 999 }" />
@@ -351,8 +357,9 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 You can customize the [semantic dom](#semantic-dom) style of FloatButton by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
+import { CircleHelp } from '@lucide/vue'
 import type { FloatButtonProps } from '@sue/design-web-vue'
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -401,7 +408,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       :styles="stylesObject"
     >
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -434,7 +441,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | shape | Setting button shape of children | `circle` \| `square` | `circle` | - |
 | trigger | Which action can trigger menu open/close | `click` \| `hover` | - | - |
 | open | Whether the menu is visible or not, use it with trigger | boolean | - | - |
-| closeIcon | Customize close button icon | VueNode | `<CloseOutlined />` | - |
+| closeIcon | Customize close button icon | VueNode | `<X />` | - |
 | placement | Customize menu animation placement | `top` \| `left` \| `right` \| `bottom` | `top` | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;)=&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;)=&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |

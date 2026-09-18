@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert } from '@lucide/vue'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
 import type { ButtonProps, LegacyButtonType } from '../button'
 import type { PopoverProps, PopoverSemanticClassNames, PopoverSemanticName, PopoverSemanticStyles } from '../popover'
 import type { TooltipEmits, TooltipRef } from '../tooltip'
-import { ExclamationCircleFilled } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { removeUndefined } from '../_util/core/props-util'
 import { omit } from 'es-toolkit'
@@ -89,7 +90,7 @@ const OMITTED_PROP_KEYS: (keyof PopconfirmProps)[] = [
   'arrow',
 ]
 
-const defaultIcon = <ExclamationCircleFilled />
+const defaultIcon = <SueIcon icon={CircleAlert} />
 
 const defaults = {
   placement: 'top',

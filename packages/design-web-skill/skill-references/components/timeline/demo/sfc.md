@@ -8,7 +8,7 @@ support sfc mode
 
 ```vue
 <script setup lang="ts">
-import { ClockCircleFilled } from '@sue/design-web-vue'
+import { Clock } from '@lucide/vue'
 </script>
 
 <template>
@@ -22,7 +22,7 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
           测试
         </div>
         <template #icon>
-          <ClockCircleFilled />
+          <Clock />
         </template>
       </sue-timeline-item>
     </sue-timeline>

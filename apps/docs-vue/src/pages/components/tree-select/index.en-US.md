@@ -67,7 +67,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | size | To set the size of the select input | `large` \| `medium` \| `small` | - | - |
 | status | Set validation status | `error` \| `warning` | - | - |
 | variant | Variants of selector | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | - |
-| suffixIcon | The custom suffix icon | VueNode | `&lt;DownOutlined /&gt;` | - |
+| suffixIcon | The custom suffix icon | VueNode | `&lt;ChevronDown /&gt;` | - |
 | switcherIcon | Customize collapse/expand icon of tree node | VueNode \| ((props: AntTreeNodeProps) =&gt; VueNode) | - | - |
 | tagRender | Customize tag render when `multiple` | (props: any) =&gt; VueNode | - | - |
 | treeCheckable | Whether to show checkbox on the treeNodes | boolean | false | - |

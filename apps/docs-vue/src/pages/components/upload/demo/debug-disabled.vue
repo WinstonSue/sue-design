@@ -7,8 +7,8 @@ Disabled Style Debug.
 </docs>
 
 <script setup lang="ts">
+import { Inbox, Plus, Upload as UploadIcon } from '@lucide/vue'
 import type { UploadFile } from '@sue/design-web-vue'
-import { InboxOutlined, PlusOutlined, UploadOutlined } from '@sue/design-web-vue'
 
 const fileList: UploadFile[] = [
   {
@@ -46,7 +46,7 @@ const fileList: UploadFile[] = [
     <sue-upload disabled>
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Click to Upload
       </sue-button>
@@ -56,7 +56,7 @@ const fileList: UploadFile[] = [
         style="color: inherit; cursor: inherit; border: 0; background: none"
         type="button"
       >
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -67,7 +67,7 @@ const fileList: UploadFile[] = [
         style="color: inherit; cursor: inherit; border: 0; background: none"
         type="button"
       >
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -75,7 +75,7 @@ const fileList: UploadFile[] = [
     </sue-upload>
     <sue-upload-dragger disabled>
       <p class="ant-upload-drag-icon">
-        <InboxOutlined />
+        <Inbox  />
       </p>
       <p class="ant-upload-text">
         Click or drag file to this area to upload

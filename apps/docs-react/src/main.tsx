@@ -1,7 +1,7 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { StyleProvider } from '@ant-design/cssinjs'
-import { ConfigProvider } from '@sue/design-web-react'
+import ConfigProvider from '@sue/design-web-react/config-provider'
 import zhCN from '@sue/design-web-react/locale/zh_CN'
 import { RouterProvider, createBrowserRouter } from 'react-router-dom'
 import { routes } from './routes'

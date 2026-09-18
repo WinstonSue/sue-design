@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -38,7 +38,7 @@ const defaultFileList = [
       >
         <sue-button>
           <template #icon>
-            <UploadOutlined />
+            <Upload />
           </template>
           Upload
         </sue-button>

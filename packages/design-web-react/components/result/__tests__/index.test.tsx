@@ -45,7 +45,7 @@ describe('Result', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.anticon-check-circle')).toHaveLength(1);
+    expect(container.querySelectorAll('.lucide-circle-check')).toHaveLength(1);
   });
 
   it('🙂  different status, different class', () => {

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import { TreeSelect } from '@sue/design-web-react';
 
 const MAX_COUNT = 3;
@@ -52,7 +53,7 @@ const App: React.FC = () => {
       <span>
         {value.length} / {MAX_COUNT}
       </span>
-      <DownOutlined />
+      <ChevronDown  />
     </>
   );
 

@@ -7,16 +7,9 @@ Components which support rtl direction are listed here, you can toggle the direc
 </docs>
 
 <script setup lang="ts">
+import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
 import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
-import {
-  DownloadOutlined,
-  LeftOutlined,
-  MinusOutlined,
-  PlusOutlined,
-  RightOutlined,
-  SearchOutlined,
-  SmileOutlined,
-} from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 type DirectionType = ConfigProviderProps['direction']
@@ -206,7 +199,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             @change="onCascaderChange"
           >
             <template #suffixIcon>
-              <SearchOutlined />
+              <SearchIcon  />
             </template>
           </sue-cascader>
           &nbsp;&nbsp;&nbsp;&nbsp;With search:&nbsp;&nbsp;
@@ -218,7 +211,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             @change="onCascaderChange"
           >
             <template #suffixIcon>
-              <SmileOutlined />
+              <Smile  />
             </template>
           </sue-cascader>
         </sue-col>
@@ -265,28 +258,28 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
           <div class="button-demo">
             <sue-button type="primary">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="circle">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="round">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="round">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
               Download
             </sue-button>
             <sue-button type="primary">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
               Download
             </sue-button>
@@ -294,13 +287,13 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             <sue-space-compact>
               <sue-button type="primary">
                 <template #icon>
-                  <LeftOutlined />
+                  <ChevronLeft  />
                 </template>
                 Backward
               </sue-button>
               <sue-button type="primary" icon-placement="end">
                 <template #icon>
-                  <RightOutlined />
+                  <ChevronRight  />
                 </template>
                 Forward
               </sue-button>
@@ -516,12 +509,12 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
               <sue-space-compact>
                 <sue-button @click="declineBadge">
                   <template #icon>
-                    <MinusOutlined />
+                    <Minus  />
                   </template>
                 </sue-button>
                 <sue-button @click="increaseBadge">
                   <template #icon>
-                    <PlusOutlined />
+                    <Plus  />
                   </template>
                 </sue-button>
               </sue-space-compact>

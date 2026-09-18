@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileFilled, SmileOutlined } from '@ant-design/icons';
+;
 import { EditableParagraph, EditableText } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -10,7 +11,7 @@ const App: React.FC = () => (
     </EditableParagraph>
     <EditableParagraph
       copyable={{
-        icon: [<SmileOutlined key="copy-icon" />, <SmileFilled key="copied-icon" />],
+        icon: [<Smile key="copy-icon" />, <Smile key="copied-icon" />],
         tooltips: ['click here', 'you clicked!!'],
       }}
     >

@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Search as SearchIcon } from 'lucide-react'
 import * as React from 'react';
-import SearchOutlined from '@ant-design/icons/SearchOutlined';
+
 import { composeRef, omit, pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -157,7 +159,7 @@ const Search = React.forwardRef<InputRef, SearchProps>((props, ref) => {
 
   const searchIcon =
     typeof enterButton === 'boolean'
-      ? fallbackProp(customizeSearchIcon, contextSearchIcon, <SearchOutlined />)
+      ? fallbackProp(customizeSearchIcon, contextSearchIcon, <SueIcon icon={SearchIcon} />)
       : null;
   const btnPrefixCls = `${prefixCls}-btn`;
   const btnClassName = clsx(btnPrefixCls, {

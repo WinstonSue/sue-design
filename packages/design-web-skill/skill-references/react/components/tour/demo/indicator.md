@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Ellipsis } from 'lucide-react'
 import React, { useRef, useState } from 'react';
-import { EllipsisOutlined } from '@ant-design/icons';
+;
 import type { GetRef, TourProps } from '@sue/design-web-react';
 import { Button, Divider, Space, Tour } from '@sue/design-web-react';
 
@@ -44,7 +45,7 @@ const App: React.FC = () => {
         <Button ref={ref2} type="primary">
           Save
         </Button>
-        <Button ref={ref3} icon={<EllipsisOutlined />} />
+        <Button ref={ref3} icon={<Ellipsis  />} />
       </Space>
       <Tour
         open={open}

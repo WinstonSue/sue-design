@@ -1,5 +1,6 @@
+import { Upload as UploadIcon } from 'lucide-react'
 import React, { useState } from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import type { DragEndEvent } from '@dnd-kit/core';
 import { DndContext, PointerSensor, useSensor } from '@dnd-kit/core';
 import {
@@ -122,7 +123,7 @@ const App: React.FC = () => {
             <DraggableUploadListItem originNode={originNode} file={file} />
           )}
         >
-          <Button icon={<UploadOutlined />}>Click to Upload</Button>
+          <Button icon={<UploadIcon  />}>Click to Upload</Button>
         </Upload>
       </SortableContext>
     </DndContext>

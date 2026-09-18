@@ -8,7 +8,7 @@ Set a node as an icon or other custom element.
 
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+import { Clock } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -22,7 +22,7 @@ const items = [
     content: 'Solve initial network problems 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, {
+    icon: () => h(Clock, {
       style: {
         fontSize: '20px',
         background: token.value.colorBgContainer,

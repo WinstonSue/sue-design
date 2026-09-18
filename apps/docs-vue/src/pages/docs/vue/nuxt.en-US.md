@@ -31,9 +31,6 @@ Or install dependencies manually:
 ```ts
 export default defineNuxtConfig({
   modules: ['@sue/design-web-vue/nuxt'],
-  antd: {
-    icon: true,
-  },
 })
 ```
 
@@ -41,10 +38,16 @@ The module config key is `antd`.
 
 ## Usage
 
+Import functional icons from `@lucide/vue`. The component library no longer re-exports icons.
+
 ```vue
+<script setup>
+import { House } from '@lucide/vue'
+</script>
+
 <template>
   <sue-button type="primary">Primary</sue-button>
-  <HomeOutlined />
+  <House size="1em" />
 </template>
 ```
 
@@ -75,17 +78,14 @@ export default defineNuxtConfig({
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `icon` | `boolean` | `false` | Enable auto-registration for `@sue/design-web-vue`. |
 | `prefix` | `string` | `'A'` | Prefix for all auto-registered components. |
 | `include` | `ComponentName[]` | `undefined` | Only register listed components. Higher priority than `exclude`. |
 | `exclude` | `ComponentName[]` | `undefined` | Exclude listed components when `include` is not set. |
-| `includeIcons` | `IconName[]` | `undefined` | Only register listed icons. Higher priority than `excludeIcons`. |
-| `excludeIcons` | `IconName[]` | `undefined` | Exclude listed icons when `includeIcons` is not set. |
 
 Notes:
 
-- `includeIcons` and `excludeIcons` work only when `icon` is enabled.
-- `ComponentName` and `IconName` are exported from the module type definitions.
+- Icons are imported from `@lucide/vue`, not auto-registered by this module.
+- `ComponentName` is exported from the module type definitions.
 
 ## Full Example
 
@@ -102,9 +102,7 @@ export default defineNuxtConfig({
   css: ['~/assets/entry.css'],
   antd: {
     prefix: 'A',
-    icon: true,
     include: ['Button', 'Table', 'QRCode'],
-    includeIcons: ['HomeOutlined', 'SearchOutlined'],
   },
 })
 ```

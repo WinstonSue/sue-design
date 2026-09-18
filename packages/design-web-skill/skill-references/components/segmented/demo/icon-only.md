@@ -8,12 +8,12 @@ Set icon without label for Segmented Item.
 
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
+import { LayoutGrid, Menu } from '@lucide/vue'
 import { h } from 'vue'
 
 const options = [
-  { value: 'List', icon: h(BarsOutlined) },
-  { value: 'Kanban', icon: h(AppstoreOutlined) },
+  { value: 'List', icon: h(Menu) },
+  { value: 'Kanban', icon: h(LayoutGrid) },
 ]
 const options2 = [
   { value: 'List' },
@@ -28,10 +28,10 @@ const options2 = [
   <sue-segmented :options="options2">
     <template #iconRender="{ value }">
       <template v-if="value === 'List'">
-        <BarsOutlined />
+        <Menu />
       </template>
       <template v-else-if="value === 'Kanban'">
-        <AppstoreOutlined />
+        <LayoutGrid />
       </template>
     </template>
   </sue-segmented>

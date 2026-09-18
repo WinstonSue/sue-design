@@ -9,14 +9,14 @@ A group of radio components.
 ```vue
 <script setup lang="ts">
 import type { RadioOptionType } from '@sue/design-web-vue'
-import { BarChartOutlined, DotChartOutlined, LineChartOutlined, PieChartOutlined } from '@sue/design-web-vue'
+import { ChartColumn, ChartScatter, ChartLine, ChartPie } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const iconsMap: any = {
-  1: LineChartOutlined,
-  2: DotChartOutlined,
-  3: BarChartOutlined,
-  4: PieChartOutlined,
+  1: ChartLine,
+  2: ChartScatter,
+  3: ChartColumn,
+  4: ChartPie,
 }
 const options: RadioOptionType[] = [
   {

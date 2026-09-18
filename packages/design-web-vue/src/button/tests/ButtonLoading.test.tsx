@@ -1,9 +1,8 @@
+import { Search as SearchIcon } from '@lucide/vue'
 import { flushPromises, mount } from '/@tests/utils'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import Button, { ButtonLoading } from '..'
-import { SearchOutlined } from '../../_util/icons'
-
 describe('ButtonLoading', () => {
   it('renders default slot and passes Button props', () => {
     const wrapper = mount(() => (
@@ -38,14 +37,14 @@ describe('ButtonLoading', () => {
     const wrapper = mount(() => (
       <ButtonLoading onClick={onClick}>
         {{
-          icon: () => h(SearchOutlined),
+          icon: () => h(SearchIcon),
           loadingIcon: () => h('span', { class: 'custom-loading' }, 'loading'),
           default: () => 'Search',
         }}
       </ButtonLoading>
     ))
 
-    expect(wrapper.find('.anticon-search').exists()).toBe(true)
+    expect(wrapper.find('.lucide-search').exists()).toBe(true)
     await wrapper.find('.sue-btn').trigger('click')
     expect(wrapper.find('.custom-loading').exists()).toBe(true)
 

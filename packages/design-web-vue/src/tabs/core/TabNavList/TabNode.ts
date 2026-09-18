@@ -7,7 +7,6 @@ import RenderComponent from '../../../_util/core/RenderComponent'
 import { computed, h, onMounted, ref, toRefs, watch } from 'vue'
 import { genDataNodeKey, getRemovable } from '../utils'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'TabNode',
@@ -40,8 +39,6 @@ export default /*@__PURE__*/_defineComponent({
     styles: { type: Object, required: false }
   },
   setup(__props: any) {
-
-
 
 const props = __props
 

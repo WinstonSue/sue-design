@@ -7,7 +7,7 @@ URL: https://www.ylib.design/llms-semantic-cn.md
 
 本文档包含 Sue Design 组件的语义化 DOM 描述信息。
 
-> 总计 62 个组件包含语义化描述
+> 总计 63 个组件包含语义化描述
 
 ## Component List
 
@@ -95,6 +95,14 @@ URL: https://www.ylib.design/llms-semantic-cn.md
 - `popup`:
   - `root`: 弹出面板根容器，包含背景色、阴影效果、色彩选择面板、滑块控制和预设颜色等样式
 
+### contextMenu
+
+- `root`: 右键菜单的根元素，设置定位、层级和容器样式
+- `itemTitle`: 菜单选项的标题内容区域，设置布局和文字样式
+- `item`: 菜单的单个选项元素，设置选项的交互状态和背景样式
+- `itemContent`: 菜单选项的主要内容区域，设置内容布局和链接样式
+- `itemIcon`: 菜单选项的图标区域，设置图标的尺寸和间距样式
+
 ### datePicker
 
 - `root`: 根元素，包含相对定位、行内flex布局、内边距、边框圆角、过渡动画等日期选择器容器的基础样式
@@ -130,8 +138,7 @@ URL: https://www.ylib.design/llms-semantic-cn.md
 - `mask`: 遮罩层元素，包含绝对定位、层级、背景色、指针事件等遮罩层的样式和交互控制
 - `section`: Drawer 容器元素，包含flex布局、宽高、溢出控制、背景色、指针事件等抽屉主体的样式
 - `header`: 头部元素，包含flex布局、对齐方式、内边距、字体大小、行高、下边框等头部区域的样式
-- `body`: 内容元素，包含flex占比、最小尺寸、内边距、溢出滚动等内容区域的展示和布局样式
-- `footer`: 底部元素，包含flex收缩、内边距、上边框等底部操作区域的样式
+- `body`: 内容元素，包含flex占比、最小尺寸、溢出滚动等内容区域的展示和布局样式；无默认内边距，请在内容容器上自行设置 padding
 - `title`: 标题元素，包含flex占比、外边距、字体权重、字体大小、行高等标题文字的样式
 - `extra`: 额外元素，包含flex固定布局等额外操作内容的样式控制
 - `dragger`: 拖拽元素，用于调整抽屉大小的拖拽手柄，包含绝对定位、背景透明、指针事件控制、hover状态样式、拖拽状态样式等
@@ -800,7 +807,7 @@ npx skills add yuce-design/yuce-design-cli
 
 ### CLI — 离线知识和项目工具 {#cli}
 
-[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 将所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
+[`@yuce-design/cli`](https://github.com/yuce-design/yuce-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
 
 ```bash
 npm install -g @yuce-design/cli
@@ -1089,7 +1096,9 @@ Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供
 通过 Skills CLI 安装（包路径以仓库实际发布为准）：
 
 ```bash
-npx skills add @sue/design-web-react/skills
+npx @sue/design-web-skill
+npx --package @sue/design-web-skill design-web-components
+npx @sue/design-web-scenarios
 ```
 
 若团队使用 Cursor 项目级 skill，也可将相关 `SKILL.md` 放到仓库的 `.cursor/skills` 或约定目录中，由 Agent 自动发现。
@@ -1121,7 +1130,7 @@ use @sue/design-web-react skill, 为什么我的 Form 校验不生效？
 
 ## 与 Vue Skills 的关系
 
-Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。React 与 Vue **共享设计语言与组件清单**，但 API（Props / hooks / JSX）不同——请使用本页对应的 React Skill，避免混用 Vue SFC 示例。
+Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。请安装同一套 `@sue/design-web-skill`，由 skill 按宿主框架分流。React 与 Vue **共享设计语言与组件清单**，但 API（Props / hooks / JSX）不同，避免混用 Vue SFC 示例。
 
 ## 支持的平台
 
@@ -1713,9 +1722,7 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 ## 在我的网络环境下没法获取到 `icon` 文件。
 
-你应该自行部署 iconfont 文件到你的网络上，参考这个[例子](https://github.com/yuce-design/antd-init/tree/7c1a33cadb98f2fd8688fe527dd7f98215b9bced/examples/local-iconfont)。 [#1070](https://github.com/yuce-design/yuce-design/issues/1070)
-
-在 `3.9.x` 版本后，[我们会使用 svg 图标](/components/icon-cn#svg-icons)，你就不用担心本地部署 iconfont 的问题了！
+功能图标请直接从 `lucide-react` 按名称导入 SVG 组件，不再使用 iconfont，也不需要从组件库引入图标。
 
 ## 如何拓展 antd 的组件？
 
@@ -2850,207 +2857,6 @@ URL: https://www.ylib.design/guide/spec/illustration-cn.md
 有了丰富的资产组件，我们应该如何使用呢？在 HiTu 的设计使用指引中，我推荐设计者在使用资产的过程中构建 Z 轴向的空间概念，将整幅画面拆分成前景，中景以及背景三个层次，在组件的排放时候，前景凸显重要的元素（如人，核心元素组件等），中间交代所处环境，背景则渲染烘托氛围，在颜色的使用和透明上也是前景的饱和度和透明度最高，逐级降低。
 
 <br />
-
----
-Title: 图标
-URL: https://www.ylib.design/guide/spec/icon-cn.md
----
-
-图标是 UI 设计中必不可少的组成。通常我们理解图标设计的含义，是将某个概念转换成清晰易读的图形，从而降低用户的理解成本，提升界面的美观度。在我们的企业级应用设计范围中，图标在界面设计的诸多元素中往往只占了很小的比重，在调用时也会被缩到比设计稿小很多倍的尺寸，加上在图形素材极度丰富并且便于获取的今天，在产品设计体系中实现一套美观、一致、易用、便于延展的图标体系往往会被不小心忽略掉。Yuce Design 相信一整套优质的图标对于设计质量的影响是非常巨大的，这考验着设计师的协作能力，以及对图形塑造的系统性思维，同时也能反映一个团队对于细节的追求。
-
-Yuce Design 在「确定」和「自然」的设计价值观影响之下，对全套的基础系统图标进行了改造，现在大家可以在我们网站上直接查看并使用新版的图标，同时在这里将我们的系统性思路分享给大家，抛砖引玉，期待有更多的设计师参与到这个寂寞的微观世界中来，一起把图形设计这件事做好。
-
-[查看图标库](/components/icon-cn)
-
----
-
-## 设计师专属
-
-安装 [Kitchen Sketch 插件 💎](https://kitchen.alipay.com)，可以一键拖拽使用 Yuce Design 和 Iconfont 的海量图标，还可以关联自有项目。
-
-## 设计原则
-
-Yuce Design 的图标设计原则源自「确定」和「自然」，落实到图标设计领域，一共有四个，他们分别为：
-
-- **准确：** 设计造型准确的图标（保持偶数原则，去小数点）；选择表意准确的图标，不对用户的认知造成困扰。
-- **简单：** 在表意清晰准确的基础上，尽量保持图形的简洁，不做多余的修饰。
-- **节奏：** 挖掘构图中的秩序之美。
-- **愉悦：** 赋予适度的情感。
-
-## 设计规格
-
-- **Artboard：** Yuce Design 的系统图标都是按照 1024 x 1024 的画板进行制作的：
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/mrrFTiCWOyCsVOgAIBqg.png" alt="设计规格">
-</div>
-
-- **出血位：** 在图标的设计过程中预留出血位的做法，可以预防某些造型的图标在具体应用时出现边缘被切掉的风险；同时在设计过程中，也为设计师把握图标间平衡留下了进退的余地。新版的设计规格在图形的外围预留了 64px 的出血位，多数的图标在设计中我们都不建议超过这个区域。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/FNXMpWnyvYfydiSnPCYg.png" alt="出血位">
-</div>
-
-## 分层
-
-Yuce Design 的图标设计对于设计稿的分层也有一定的要求，其目的除了让设计师实现有序的文档管理之外，更多的是便于团队间文档的传递，统一的设计框架像是无形的共识，可以让彼此间的理解得到进一步的提升。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/bVtUZqDRbGuaoVbwYqua.png" alt="分层">
-</div>
-
-## 轮廓线与模板
-
-我们对设计模板进行了优化，根据出血位的尺寸，调整轮廓线的宽高，同时增加两个等边三角形和一个圆，这些都是图标设计中最常用的基本形式，设计师可以快速的调用并在此基础上做变形。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/ycDkLxfAqjnRsWZuHvik.png" alt="轮廓线与模板">
-</div>
-
-## 图标设计指引
-
-根据「确定性」和「自然」的价值观，当构图含义明确之后，图标设计所追求的便是秩序之美。Yuce Design 的图标主要通过四方面去实现「秩序美」，分别是：形式、韵律、平衡以及辨识。
-
-### 1、形式
-
-形式，是构成一个图形最初始的结构。Yuce Design 整套基础图标基本上都是由圆、方、三角这样的图形演变而成的。追求图形初始结构的理性，而非直觉式的设计，是秩序之美的第一步。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/HpESYoDACMTUWLEqtBRb.png" alt="形式">
-</div>
-
-### 2、韵律
-
-Yuce Design 图标的韵律感通过两个方面来体现：元素的韵律和构图的韵律。系统图标中最常见的元素基本上可以归纳称为：点、线、圆角、三角。
-
-#### 2-1. 元素的韵律
-
-- **点：** 点是很多图形中都会出现的元素。Yuce Design 会在一套图标中挖掘同一元素的规律，同时对其进行克制的运用。我们对于点的尺寸选择上会保持 16 的倍数这一原则。比如，在点的选择中，新版的图标最常用的是四种尺寸的点，分别为 80、96、112、128。当出现特殊尺寸的需求时，会按照 16 的倍数进行延展。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/qOHVVNiWAiQoHRjkuntb.png" alt="点">
-</div>
-
-- **线：** 线条也是非常通用的元素之一。新版图标在线条之间的关系采用 8 倍数原则，从小到大以 8 的规律递增。常用的规格也是 4 种，分别为 56、64、72、80。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/WqaPFOssksoRsfSEMYgc.png" alt="线">
-</div>
-
-- **圆角：** 圆角的规格采取的也是 8 倍数原则，最常用的是 3 种，分别是 8，16、32，它们之间是两倍数的关系。而图标内部空间的圆角则保持直角的处理方式。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/EycXTskdagLPlYMTvfdC.png" alt="圆角">
-</div>
-
-- **三角：** 新版图标的角度受到美式战斗机 F-14 Tomcat 的启发，将常用的角度定在约 76 度。在日常设计中，多数系统图标的角度都可以从 76 度这个数值出发，根据实际情况进行灵活的应用。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/WWnwBEQKIOhIeqbsIHZe.png" alt="三角">
-</div>
-
-除了定义角度，我们对新图标中实心箭头的规格也做了收敛，在顶角大约保持 76 度的基础上，最常用的为 4 种，他们的宽度保持 8 倍数的原则，间隔为 24 ：
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/jOZvfCdFTfpFxSkJwiMF.png" alt="实心箭头">
-</div>
-
-基本元素在使用上的规格可以用下面的表格来总结，建议设计师在一套图标的设计中尽量保持克制的态度。
-
-| 点  | 线  | 圆角 | 三角 |
-| --- | --- | ---- | ---- |
-| ... | ... | /    | ...  |
-| 80  | 56  | 8    | 144  |
-| 96  | 64  | 16   | 216  |
-| 112 | 72  | 32   | 240  |
-| 128 | 80  | ...  | 264  |
-| ... | ... |      | ...  |
-
-#### 2-2、构图的韵律
-
-在图标体系中，除了对重复出现的元素进行管理之外，我们还建议通盘的去考虑设计构图上的节奏感。
-
-- 保持类似图标在构造上的一致性也是建立图标体系节奏感的一种方法。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/jpsoohmwvVgwSsblgPbc.png" alt="节奏感">
-</div>
-
-- 此外，在单个图标的设计过程中，也建议适当理性的看待各元素间的比例关系，而非直觉式的开展绘制。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/XorcLWyrefyAmYagUpgY.png" alt="元素间的比例关系">
-</div>
-
-### 3、平衡
-
-要保持整套图标在视觉重量上的平衡，是一件不太容易的事并且是一件需要大量实践的工作。图标的造型、线条摆放的角度甚至是留白空间等，都是会影响视觉平衡的因素，因此需要设计师适时的通过对基本元素规格上的微调来达到图标的平衡感。
-
-- **弯曲的线条会比竖直的线条看起来细**。 因此在圆形的外边框上我们会适当的对 72px 的规格进行 4 px 的微调。
-
-  <div>
-    <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/GsrZFQbjQXwQoDRMnhKX.png" alt="弯曲的线条会比竖直的线条看起来细">
-  </div>
-
-- **倾斜的线条也会比竖直的线条看起来细**。 因此倾斜的线条也会进行 4 px 的微调。
-
-  <div>
-    <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/wfRqkxabWTKdQgiVSzKh.png" alt="倾斜的线条也会比竖直的线条看起来细">
-  </div>
-
-- **图形的留白空间也是值得推敲的课题**。 当某些图形的留白不足时，可以通过调节线条的粗细来达到视觉重量上的平衡。
-
-  <div>
-    <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/fVyyVdYqEXyjmxlWLtVw.png" alt="图形的留白空间也是值得推敲的课题">
-  </div>
-
-### 4、辨识
-
-辨识度是一套图标具备的可被感知的特色，通常和系统本身的品牌基因相关。Yuce Design 的系统图标在这一次除了遵循「确定」和「自然」这两块价值观，在辨识度这一块也做了两处小尝试。
-
-- **让科技有温度：** 通过对于图形圆角的定义，将过于圆润的圆角（72）调整至（32），在视觉效果上令图标看起来更为坚硬和理性（对应科技感），但又不至于太过尖锐（有温度）。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/aPRvNTmHNYxBoOeijhTM.png" alt="让科技有温度">
-</div>
-
-- **让图形有生命：** 在部分图标设计中，会适度的注入拟人化的元素，令图标具备生命力。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/scJOuEdiwCgPONdiCZYZ.png" alt="让图形有生命">
-</div>
-
-## 给设计师的一些建议
-
-在完成图标设计后，保持图形的整洁，图层结构的清晰，也是构筑图标体系必不可少的部分，Yuce Design 对设计师有几点建议如下：
-
-- 干掉多余的节点，保持图形的整洁。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/GTrZirSrsMIawXVjwoDI.png" alt="保持图形的整洁">
-</div>
-
-- 合并图形，便于输出。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/CIKruspXHoWevGWpoXJO.png" alt="合并图形">
-</div>
-
-- 对小数点以及奇数进行最后一遍的走查与修正。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/ySgIPVZBqPOWXOmTHTzT.png" alt="走查与修正">
-</div>
-
-- 整洁的图层管理。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/zxExIlRfcDTAowrkesHD.png" alt="图层管理">
-</div>
-
-## 写在最后
-
-图标的设计是 UI 设计中非常容易被忽略的环节，建立优秀的图形体系也不是一两个设计人员的事，需要整个团队在设计前、设计中以及设计后都能够达成共识并且通力合作去完成共建。本次图标的升级，仅仅是一个开始。我们建议在调用图标时，考虑具体业务对于图形化寄予的期望，以及用户操作时的心智模型等因素，结合实际情况做调用和适当的二次设计。
 
 ---
 Title: 如何使用
@@ -9505,7 +9311,6 @@ URL: https://www.ylib.design/components/alert-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | action | 自定义操作项 | ReactNode | - |  | × |
-| ~~afterClose~~ | 关闭动画结束后触发的回调函数，请使用 `closable.afterClose` 替换 | () => void | - |  | × |
 | banner | 是否用作顶部公告 | boolean | false |  | × |
 | variant | 警告提示样式变体 | `outlined` \| `filled` | `outlined` | 6.4.0 | 6.4.0 |
 | classNames | 自定义组件内部各语义化结构的类名。支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
@@ -9515,10 +9320,6 @@ URL: https://www.ylib.design/components/alert-cn.md
 | errorIcon | （仅支持全局配置）自定义错误图标 | ReactNode | - | × | 6.2.0 |
 | icon | 自定义图标，`showIcon` 为 true 时有效 | ReactNode | - |  | × |
 | infoIcon | （仅支持全局配置）自定义信息图标 | ReactNode | - | × | 6.2.0 |
-| ~~message~~ | 警告提示内容，请使用 `title` 替换 | ReactNode | - |  | × |
-| ~~onClose~~ | 关闭时触发的回调函数，请使用 `closable.onClose` 替换 | (e: MouseEvent) => void | - |  | × |
-| ~~closeIcon~~ | 自定义关闭图标，请使用 `closable.closeIcon` 替代 | ReactNode | - | - | × |
-| ~~closeText~~ | 自定义关闭文案，请使用 `closable.closeIcon` 替代 | ReactNode | - | - | × |
 | showIcon | 是否显示辅助图标 | boolean | false，`banner` 模式下默认值为 true |  | × |
 | styles | 自定义组件内部各语义化结构的内联样式。支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | successIcon | （仅支持全局配置）自定义成功图标 | ReactNode | - | × | 6.2.0 |
@@ -9539,7 +9340,6 @@ URL: https://www.ylib.design/components/alert-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | description | 自定义错误内容，如果未指定会展示报错堆栈 | ReactNode | {{ error stack }} |  |
-| ~~message~~ | 自定义错误标题，如果未指定会展示原生报错信息，请使用 `title` 替换 | ReactNode | {{ error }} |  |
 | title | 自定义错误标题，如果未指定会展示原生报错信息 | ReactNode | {{ error }} |  |
 
 ## Semantic DOM
@@ -9817,19 +9617,12 @@ URL: https://www.ylib.design/components/auto-complete-cn.md
 | backfill | 使用键盘选择选项的时候把选中项回填到输入框中 | boolean | false |  |
 | children | 自定义输入框 | HTMLInputElement \| HTMLTextAreaElement \| React.ReactElement&lt;InputProps> | &lt;Input /> |  |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  |
-| ~~dataSource~~ | 自动完成的数据源，请使用 `options` 替代 | DataSourceItemType[] | - | - |
 | defaultActiveFirstOption | 是否默认高亮第一个选项 | boolean | true |  |
 | defaultOpen | 是否默认展开下拉菜单 | boolean | - |  |
 | defaultValue | 指定默认选中的条目 | string | - |  |
 | disabled | 是否禁用 | boolean | false |  |
-| ~~dropdownClassName~~ | 下拉菜单的 className 属性，请使用 `classNames.popup.root` 替代 | string | - | - |
-| ~~dropdownMatchSelectWidth~~ | 下拉菜单和输入框是否同宽，请使用 `popupMatchSelectWidth` 替代 | boolean \| number | true | - |
-| ~~dropdownRender~~ | 自定义下拉框内容，使用 `popupRender` 替换 | (originNode: ReactNode) => ReactNode | - | 4.24.0 |
 | popupRender | 自定义下拉框内容 | (originNode: ReactNode) => ReactNode | - |  |
-| ~~popupClassName~~ | 下拉菜单的 className 属性，使用 `classNames.popup.root` 替换 | string | - | 4.23.0 |
-| ~~dropdownStyle~~ | 下拉菜单的 style 属性，使用 `styles.popup.root` 替换 | CSSProperties | - |  |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。false 时会关闭虚拟滚动 | boolean \| number | true |  |
-| ~~filterOption~~ | 是否根据输入项进行筛选。当其为一个函数时，会接收 `inputValue` `option` 两个参数，当 `option` 符合筛选条件时，应返回 true，反之则返回 false | boolean \| function(inputValue, option) | true |  |
 | getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。[示例](https://codesandbox.io/s/4j168r7jw0) | function(triggerNode) | () => document.body |  |
 | notFoundContent | 当下拉列表为空时显示的内容 | ReactNode | - |  |
 | open | 是否展开下拉菜单 | boolean | - |  |
@@ -9844,10 +9637,8 @@ URL: https://www.ylib.design/components/auto-complete-cn.md
 | virtual | 设置 false 时关闭虚拟滚动 | boolean | true | 4.1.0 |
 | onBlur | 失去焦点时的回调 | function() | - |  |
 | onChange | 选中 option，或 input 的 value 变化时，调用此函数 | function(value) | - |  |
-| ~~onDropdownVisibleChange~~ | 展开下拉菜单的回调，使用 `onOpenChange` 替换 | (open: boolean) => void | - |  |
 | onOpenChange | 展开下拉菜单的回调 | (open: boolean) => void | - |  |
 | onFocus | 获得焦点时的回调 | function() | - |  |
-| ~~onSearch~~ | 搜索补全项的时候调用 | function(value) | - |  |
 | onSelect | 被选中时调用，参数为选中项的 value 值 | function(value, option) | - |  |
 | onClear | 清除内容时的回调 | function | - | 4.6.0 |
 | onInputKeyDown | 按键按下时回调 | (event: KeyboardEvent) => void | - |  |
@@ -9932,10 +9723,6 @@ URL: https://www.ylib.design/components/avatar-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | max | 设置最多显示相关配置 | `{ count?: number; style?: CSSProperties; popover?: PopoverProps }` | - | 5.18.0 |
-| ~~maxCount~~ | 已废弃，请使用 `max={{ count: number }}` | number | - |  |
-| ~~maxPopoverPlacement~~ | 已废弃，请使用 `max={{ popover: PopoverProps }}` | `top` \| `bottom` | `top` |  |
-| ~~maxPopoverTrigger~~ | 已废弃，请使用 `max={{ popover: PopoverProps }}` | `hover` \| `focus` \| `click` | `hover` |  |
-| ~~maxStyle~~ | 已废弃，请使用 `max={{ style: CSSProperties }}` | CSSProperties | - |  |
 | size | 设置头像的大小 | number \| `large` \| `medium` \| `small` \| { xs: number, sm: number, ...} | `medium` | 4.8.0 |
 | shape | 设置头像的形状 | `circle` \| `square` | `circle` | 5.8.0 |
 
@@ -10115,7 +9902,7 @@ URL: https://www.ylib.design/components/breadcrumb-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dropdownIcon | 自定义下拉图标 | ReactNode | `<DownOutlined />` | 6.2.0 | 6.2.0 |
+| dropdownIcon | 自定义下拉图标 | ReactNode | `<ChevronDown />` | 6.2.0 | 6.2.0 |
 | items | 路由栈信息（>=5.3.0 推荐使用，旧版请使用 `Breadcrumb.Item` 子组件方式） | [ItemType\[\]](#itemtype) | - | 5.3.0 | × |
 | itemRender | 自定义链接函数，和 react-router 配合使用，详见[示例](#use-with-browserhistory) | (route, params, routes, paths) => ReactNode | - |  | × |
 | params | 路由的参数 | object | - |  | × |
@@ -10273,9 +10060,8 @@ URL: https://www.ylib.design/components/button-cn.md
 | htmlType | 设置 `button` 原生的 `type` 值，可选值请参考 [HTML 标准](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/button#type) | `submit` \| `reset` \| `button` | `button` |  | × |
 | icon | 设置按钮的图标组件 | ReactNode | - |  | × |
 | iconPlacement | 设置按钮图标组件的位置 | `start` \| `end` | `start` | - | × |
-| ~~iconPosition~~ | 设置按钮图标组件的位置,请使用 `iconPlacement` 替换 | `start` \| `end` | `start` | 5.17.0 | × |
 | loading | 设置按钮载入状态 | boolean \| { delay: number, icon: ReactNode } | false | icon: 5.23.0 | × |
-| loadingIcon | （仅支持全局配置）设置按钮的加载图标 | ReactNode | `<LoadingOutlined />` |  | 6.3.0 |
+| loadingIcon | （仅支持全局配置）设置按钮的加载图标 | ReactNode | `<Loader2 />` |  | 6.3.0 |
 | onClick | 点击按钮时的回调 | (event: React.MouseEvent<HTMLElement, MouseEvent>) => void | - |  | × |
 | shape | 设置按钮形状 | `default` \| `circle` \| `round` | `default` |  | 5.27.0 |
 | size | 设置按钮大小 | `large` \| `medium` \| `small` | `medium` |  | × |
@@ -10376,7 +10162,6 @@ URL: https://www.ylib.design/components/calendar-cn.md
 | --- | --- | --- | --- | --- | --- |
 | cellRender | 自定义单元格的内容 | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
-| ~~dateFullCellRender~~ | 自定义渲染日期单元格，返回内容覆盖单元格，>= 5.4.0 请用 `fullCellRender` | function(date: Dayjs): ReactNode | - | < 5.4.0 | × |
 | fullCellRender | 自定义单元格的内容 | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | 默认展示的日期 | [dayjs](https://day.js.org/) | - |  | × |
 | disabledDate | 不可选择的日期，参数为当前 `value`，注意使用时[不要直接修改](https://github.com/yuce-design/yuce-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
@@ -10461,21 +10246,28 @@ URL: https://www.ylib.design/components/card-cn.md
 <Card title="卡片标题">卡片内容</Card>
 ```
 
+### 尺寸
+
+未传入 `size` 时，Card 使用 `medium` 尺寸。
+
+| 尺寸 | Body 内边距 | Header 内边距 | Header 最小高度 |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium`（默认） | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | 卡片操作组，位置在卡片底部 | Array&lt;ReactNode> | - |  | × |
 | activeTabKey | 当前激活页签的 key | string | - |  | × |
-| ~~bordered~~ | 是否有边框, 请使用 `variant` 替换 | boolean | true |  | × |
-| ~~bodyStyle~~ | 卡片内容区域样式，请使用 `styles.body` 替代 | CSSProperties | - | - | × |
 | variant | 形态变体 | `outlined` \| `borderless` | `outlined` | 5.24.0 | 5.24.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.14.0 |
 | cover | 卡片封面 | ReactNode | - |  | × |
 | defaultActiveTabKey | 初始化选中页签的 key，如果没有设置 activeTabKey | string | `第一个页签的 key` |  | × |
 | extra | 卡片右上角的操作区域 | ReactNode | - |  | × |
 | hoverable | 鼠标移过时可浮起 | boolean | false |  | × |
-| ~~headStyle~~ | 卡片头部样式，请使用 `styles.header` 替代 | CSSProperties | - | - | × |
 | loading | 当卡片内容还在加载中时，可以用 loading 展示一个占位 | boolean | false |  | × |
-| size | card 的尺寸 | `medium` \| `small` | `medium` |  | × |
+| size | card 的尺寸 | `small` \| `medium` \| `large` | `medium` |  | × |
 | tabBarExtraContent | tab bar 上额外的元素 | ReactNode | - |  | × |
 | tabList | 页签标题列表 | [TabItemType](/components/tabs-cn#tabitemtype)[] | - |  | × |
 | tabProps | [Tabs](/components/tabs-cn#tabs) | - | - |  | × |
@@ -10541,7 +10333,6 @@ URL: https://www.ylib.design/components/carousel-cn.md
 | autoplaySpeed | 自动切换的间隔（毫秒） | number | 3000 |  | × |
 | adaptiveHeight | 高度自适应 | boolean | false |  | × |
 | dotPlacement | 面板指示点位置，可选 `top` `bottom` `start` `end` | string | `bottom` |  | × |
-| ~~dotPosition~~ | 面板指示点位置，可选 `top` `bottom` `left` `right` `start` `end`，请使用 `dotPlacement` 替换 | string | `bottom` |  | × |
 | dots | 是否显示面板指示点，如果为 `object` 则可以指定 `dotsClass` | boolean \| { className?: string } | true |  | × |
 | draggable | 是否启用拖拽切换 | boolean | false |  | × |
 | fade | 使用渐变切换动效 | boolean | false |  | × |
@@ -10620,8 +10411,6 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 支持清除 | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: 支持对象形式 | `clearIcon`: 6.4.0 |
-| ~~autoClearSearchValue~~ | 是否在选中项后清空搜索框，只在 `multiple` 为 `true` 时有效 | boolean | true | 5.9.0 | × |
-| ~~bordered~~ | 是否带边框，请使用 `variant` 替代 | boolean | true | - | × |
 | changeOnSelect | 单选时生效（multiple 下始终都可以选择），点选每级菜单选项值都会发生变化。 | boolean | false |  | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultOpen | 是否默认展示浮层 | boolean | - |  | × |
@@ -10629,11 +10418,7 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | disabled | 禁用 | boolean | false |  | × |
 | displayRender | 选择后展示的渲染函数 | (label, selectedOptions) => ReactNode | label => label.join(`/`) | `multiple`: 4.18.0 | × |
 | tagRender | 自定义 tag 内容 render，仅在多选时生效 | ({ label: string, onClose: function, value: string }) => ReactNode | - |  | × |
-| ~~popupClassName~~ | 自定义浮层类名，使用 `classNames.popup.root` 替换 | string | - | 4.23.0 | × |
-| ~~dropdownClassName~~ | 自定义浮层类名，请使用 `classNames.popup.root` 替代 | string | - | - | × |
-| ~~dropdownRender~~ | 自定义下拉框内容，请使用 `popupRender` 替换 | (menus: ReactNode) => ReactNode | - | 4.4.0 | × |
 | popupRender | 自定义下拉框内容 | (menus: ReactNode) => ReactNode | - |  | × |
-| ~~dropdownStyle~~ | 下拉菜单的 style 属性，使用 `styles.popup.root` 替换 | CSSProperties | - |  | × |
 | expandIcon | 自定义次级菜单展开图标 | ReactNode | - | 4.4.0 | 6.3.0 |
 | expandTrigger | 次级菜单的展开方式，可选 'click' 和 'hover' | string | `click` |  | × |
 | fieldNames | 自定义 options 中 label value children 的字段 | object | { label: `label`, value: `value`, children: `children` } |  | × |
@@ -10649,7 +10434,6 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | placeholder | 输入框占位文本 | string | - |  | × |
 | placement | 浮层预设位置 | `bottomLeft` `bottomRight` `topLeft` `topRight` | `bottomLeft` | 4.17.0 | × |
 | prefix | 自定义前缀 | ReactNode | - | 5.22.0 | × |
-| ~~showArrow~~ | 是否显示箭头图标，请使用 `suffixIcon={null}` 替代 | boolean | true | - | × |
 | showSearch | 在选择框中显示搜索框 | boolean \| [Object](#showsearch) | false |  | `searchIcon`: 6.4.0 |
 | size | 输入框大小 | `large` \| `medium` \| `small` | `medium` |  | × |
 | status | 设置校验状态 | 'error' \| 'warning' | - | 4.19.0 | × |
@@ -10659,16 +10443,10 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | variant | 形态变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | onChange | 选择完成后的回调 | (value, selectedOptions) => void | - |  | × |
 | onClear | 清除内容时回调 | () => void | - | - | × |
-| ~~onDropdownVisibleChange~~ | 显示/隐藏浮层的回调，请使用 `onOpenChange` 替换 | (value) => void | - | 4.17.0 | × |
 | onOpenChange | 显示/隐藏浮层的回调 | (value) => void | - |  | × |
-| ~~onPopupVisibleChange~~ | 显示或隐藏浮层的回调，请使用 `onOpenChange` 替代 | (value) => void | - | - | × |
 | multiple | 支持多选节点 | boolean | - | 4.17.0 | × |
 | removeIcon | 自定义的多选框清除图标 | ReactNode | - |  | 6.4.0 |
 | showCheckedStrategy | 定义选中项回填的方式（仅在 `multiple` 为 `true` 时生效）。`Cascader.SHOW_CHILD`: 只显示选中的子节点。`Cascader.SHOW_PARENT`: 只显示父节点（当父节点下所有子节点都选中时）。 | `Cascader.SHOW_PARENT` \| `Cascader.SHOW_CHILD` | `Cascader.SHOW_PARENT` | 4.20.0 | × |
-| ~~searchValue~~ | 设置搜索的值，需要与 `showSearch` 配合使用 | string | - | 4.17.0 | × |
-| ~~onSearch~~ | 监听搜索，返回输入的值 | (search: string) => void | - | 4.17.0 | × |
-| ~~dropdownMenuColumnStyle~~ | 下拉菜单列的样式，请使用 `styles.popup.listItem` 替换 | CSSProperties | - |  | × |
-| ~~popupMenuColumnStyle~~ | 下拉菜单列的样式，请使用 `styles.popup.listItem` 替换 | CSSProperties | - |  | × |
 | optionRender | 自定义渲染下拉选项 | (option: Option) => React.ReactNode | - | 5.16.0 | × |
 
 ### showSearch
@@ -10848,11 +10626,9 @@ URL: https://www.ylib.design/components/collapse-cn.md
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | collapsible | 所有子面板是否可折叠或指定可折叠触发区域 | `header` \| `icon` \| `disabled` | - | 4.9.0 | × |
 | defaultActiveKey | 初始化选中面板的 key | string\[] \| string<br/> number\[] \| number | - |  | × |
-| ~~destroyInactivePanel~~ | 销毁折叠隐藏的面板 | boolean | false |  | × |
 | destroyOnHidden | 销毁折叠隐藏的面板 | boolean | false | 5.25.0 | × |
 | expandIcon | 自定义切换图标 | (panelProps) => ReactNode | - |  | 5.15.0 |
 | expandIconPlacement | 设置图标位置 | `start` \| `end` | `start` | - | × |
-| ~~expandIconPosition~~ | 设置图标位置，请使用 `expandIconPlacement` 替换 | `start` \| `end` | - | 4.21.0 | × |
 | ghost | 使折叠面板透明且无边框 | boolean | false | 4.4.0 | × |
 | size | 设置折叠面板大小 | `large` \| `medium` \| `small` | `medium` | 5.2.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -10939,7 +10715,6 @@ URL: https://www.ylib.design/components/color-picker-cn.md
 | disabled | 禁用颜色选择器 | boolean | - |  | × |
 | disabledAlpha | 禁用透明度 | boolean | - | 5.8.0 | × |
 | disabledFormat | 禁用选择颜色格式 | boolean | - | 5.22.0 | × |
-| ~~destroyTooltipOnHide~~ | 关闭后是否销毁弹窗 | `boolean` | false | 5.7.0 | × |
 | destroyOnHidden | 关闭后是否销毁弹窗 | `boolean` | false | 5.25.0 | × |
 | format | 颜色格式 | `rgb` \| `hex` \| `hsb` | - |  | × |
 | mode | 选择器模式，用于配置单色与渐变 | `'single' \| 'gradient' \| ('single' \| 'gradient')[]` | `single` | 5.20.0 | × |
@@ -11064,8 +10839,6 @@ export default Demo;
 | variant | 设置全局输入组件形态变体 | `outlined` \| `filled` \| `borderless` | - | 5.19.0 |
 | virtual | 设置 `false` 时关闭虚拟滚动 | boolean | - | 4.3.0 |
 | warning | 设置警告等级，`strict` 为 `false` 时会将废弃相关信息聚合为单条信息 | { strict: boolean } | - | 5.10.0 |
-| ~~autoInsertSpaceInButton~~ | Button 自动空格配置，请使用 `button={{ autoInsertSpace: boolean }}` 替代 | boolean | - | - |
-| ~~dropdownMatchSelectWidth~~ | 下拉菜单和选择器是否同宽，请使用 `popupMatchSelectWidth` 替代 | boolean | - | - |
 
 ### ConfigProvider.config() {#config}
 
@@ -11238,6 +11011,66 @@ const {
 3. `message.config({ prefixCls: 'prefix-3' })`
 
 ---
+Title: ContextMenu
+URL: https://www.ylib.design/components/context-menu-cn.md
+---
+
+## 何时使用 {#when-to-use}
+
+在页面区域或元素上通过鼠标右键弹出一组命令操作。弹出位置会跟随右键点击坐标。
+
+- 用于收罗一组与当前区域相关的命令操作。
+- 与 [Dropdown](/components/dropdown-cn) 的差异：触发方式固定为右键，无需配置 `trigger`。
+- Select 用于选择，而 ContextMenu 是命令集合。
+
+## 代码演示 {#examples}
+
+<demo src="./demo/basic.tsx">基本</demo>
+<demo src="./demo/extra.tsx">额外节点</demo>
+<demo src="./demo/sub-menu.tsx">多级菜单</demo>
+<demo src="./demo/event.tsx">触发事件</demo>
+<demo src="./demo/custom.tsx">扩展菜单</demo>
+<demo src="./demo/overlay-open.tsx">菜单隐藏方式</demo>
+<demo src="./demo/style-class.tsx">自定义语义结构的样式和类</demo>
+
+## API
+
+通用属性参考：[通用属性](/docs/react/common-props)
+
+`ContextMenu` 的参数与 [Dropdown](/components/dropdown-cn) 对齐，但不包含 `trigger`（始终为右键触发）。
+
+### ContextMenu
+
+| 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
+| --- | --- | --- | --- | --- | --- |
+| arrow | 下拉框箭头是否显示 | boolean \| { pointAtCenter: boolean } | false |  | × |
+| autoAdjustOverflow | 下拉框被遮挡时自动调整位置 | boolean | true |  | × |
+| classNames | 用于自定义 ContextMenu 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | dropdown |
+| disabled | 菜单是否禁用 | boolean | - |  | × |
+| destroyOnHidden | 关闭后是否销毁 ContextMenu | boolean | false |  | × |
+| popupRender | 自定义弹出框内容 | (menus: ReactNode) => ReactNode | - |  | × |
+| getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。 | (triggerNode: HTMLElement) => HTMLElement | () => document.body |  | × |
+| menu | 菜单配置项 | [MenuProps](/components/menu-cn#api) | - |  | × |
+| placement | 菜单弹出位置：`top` `topLeft` `topRight` `bottom` `bottomLeft` `bottomRight` `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom` | string | `bottomLeft` |  | × |
+| styles | 用于自定义 ContextMenu 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom) , CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom) , CSSProperties> | - |  | dropdown |
+| open | 菜单是否显示 | boolean | - |  | × |
+| onOpenChange | 菜单显示状态改变时调用，点击菜单按钮导致的消失不会触发 | (open: boolean, info: { source: 'trigger' \| 'menu' }) => void | - |  | × |
+
+## 注意
+
+请确保 `ContextMenu` 的子元素能接受 `onContextMenu` 事件。弹出菜单位置会跟随右键点击位置。
+
+## Semantic DOM
+
+<demo src="./demo/_semantic.tsx" simplify="true"></demo>
+
+## 主题变量（Design Token）{#design-token}
+
+样式复用 Dropdown，主题变量与 [Dropdown](/components/dropdown-cn#design-token) 相同。
+
+<ComponentTokenTable component="Dropdown"></ComponentTokenTable>
+
+---
 Title: DatePicker
 URL: https://www.ylib.design/components/date-picker-cn.md
 ---
@@ -11320,7 +11153,6 @@ dayjs.locale('zh-cn');
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 自定义清除按钮 | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: 支持对象类型 | 6.4.0 |
-| ~~bordered~~ | 是否带边框，请使用 `variant` 替代 | boolean | true | - | × |
 | className | 选择器 className | string | - |  | DatePicker: 5.7.0，RangePicker: 5.11.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | DatePicker: 5.25.0，RangePicker: 5.25.0 |
 | dateRender | 自定义日期单元格的内容，5.4.0 起用 `cellRender` 代替 | function(currentDate: dayjs, today: dayjs) => React.ReactNode | - | < 5.4.0 | × |
@@ -11329,11 +11161,9 @@ dayjs.locale('zh-cn');
 | defaultOpen | 是否默认展开控制弹层 | boolean | - |  | × |
 | disabled | 禁用 | boolean | false |  | × |
 | disabledDate | 不可选择的日期 | (currentDate: dayjs, info: { from?: dayjs, type: Picker }) => boolean | - | `info`: 5.14.0 | × |
-| ~~dropdownClassName~~ | 弹出日历的 className，请使用 `classNames.popup.root` 替代 | string | - | - | × |
 | format | 设置日期格式，为数组时支持多格式匹配，展示以第一个为准。配置参考 [dayjs#format](https://day.js.org/docs/zh-CN/display/format#%E6%94%AF%E6%8C%81%E7%9A%84%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%8D%A0%E4%BD%8D%E7%AC%A6%E5%88%97%E8%A1%A8)。示例：[自定义格式](#date-picker-demo-format) | [formatType](#formattype) | [@rc-component/picker](https://github.com/react-component/picker/blob/f512f18ed59d6791280d1c3d7d37abbb9867eb0b/src/utils/uiUtil.ts#L155-L177) |  | × |
 | order | 多选、范围时是否自动排序 | boolean | true | 5.14.0 | × |
 | preserveInvalidOnBlur | 失去焦点是否要清空输入框内无效内容 | boolean | false | 5.14.0 | × |
-| ~~popupClassName~~ | 额外的弹出日历 className，使用 `classNames.popup.root` 替代 | string | - | 4.23.0 | × |
 | getPopupContainer | 定义浮层的容器，默认为 body 上新建 div | function(trigger) | - |  | × |
 | inputReadOnly | 设置输入框为只读（避免在移动设备上打开虚拟键盘） | boolean | false |  | × |
 | locale | 国际化配置 | object | [默认配置](https://github.com/yuce-design/yuce-design/blob/master/components/date-picker/locale/example.json) |  | × |
@@ -11347,7 +11177,6 @@ dayjs.locale('zh-cn');
 | picker | 设置选择器类型 | `date` \| `week` \| `month` \| `quarter` \| `year` | `date` | `quarter`: 4.1.0 | × |
 | placeholder | 输入框提示文字 | string \| \[string, string] | - |  | × |
 | placement | 选择框弹出的位置 | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
-| ~~popupStyle~~ | 额外的弹出日历样式，使用 `styles.popup.root` 替代 | CSSProperties | {} |  | × |
 | prefix | 自定义前缀 | ReactNode | - | 5.22.0 | × |
 | prevIcon | 自定义上一个图标 | ReactNode | - | 4.17.0 | × |
 | previewValue | 当用户选择日期悬停选项时，输入字段的值会发生临时更改 | false \| hover | hover | 6.0.0 | × |
@@ -11364,7 +11193,6 @@ dayjs.locale('zh-cn');
 | onClear | 点击清除按钮时的回调 | () => void | - | 6.5.0 | × |
 | onOpenChange | 弹出日历和关闭日历的回调 | function(open) | - |  | × |
 | onPanelChange | 日历面板切换的回调 | function(value, mode) | - |  | × |
-| ~~onSelect~~ | 选中日期时的回调，请使用 `onCalendarChange` 替代 | function(value) | - | - | × |
 
 ### 共同的方法
 
@@ -11386,7 +11214,6 @@ dayjs.locale('zh-cn');
 | renderExtraFooter | 在面板中添加额外的页脚 | (mode) => React.ReactNode | - |  |
 | showNow | 显示当前日期时间的快捷选择 | boolean | - |  |
 | showTime | 增加时间选择功能 | Object \| boolean | [TimePicker Options](/components/time-picker-cn#api) |  |
-| ~~showTime.defaultValue~~ | 请使用 `showTime.defaultOpenValue` | [dayjs](https://day.js.org/) | dayjs() | 5.27.3 |
 | showTime.defaultOpenValue | 设置用户选择日期时默认的时分秒，[例子](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/) | dayjs() |  |
 | showWeek | DatePicker 下展示当前周 | boolean | false | 5.14.0 |
 | value | 日期 | [dayjs](https://day.js.org/) | - |  |
@@ -11461,9 +11288,8 @@ dayjs.locale('zh-cn');
 | pickerValue | 面板日期，可以用于受控切换面板所在日期。配合 `onPanelChange` 使用。 | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - | 5.14.0 | × |
 | presets | 预设时间范围快捷选择，自 `5.8.0` 起 value 支持函数返回值 | { label: React.ReactNode, value: \[(Dayjs \| (() => Dayjs)), (Dayjs \| (() => Dayjs))] }\[] | - |  | × |
 | renderExtraFooter | 在面板中添加额外的页脚 | () => React.ReactNode | - |  | × |
-| separator | 设置分隔符 | React.ReactNode | `<SwapRightOutlined />` |  | 6.3.0 |
+| separator | 设置分隔符 | React.ReactNode | `<ArrowRight />` |  | 6.3.0 |
 | showTime | 增加时间选择功能 | Object\|boolean | [TimePicker Options](/components/time-picker-cn#api) |  | × |
-| ~~showTime.defaultValue~~ | 请使用 `showTime.defaultOpenValue` | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | \[dayjs(), dayjs()] | 5.27.3 | × |
 | showTime.defaultOpenValue | 设置用户选择日期时默认的时分秒，[例子](#date-picker-demo-disabled-date) | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | \[dayjs(), dayjs()] |  | × |
 | value | 日期 | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | onCalendarChange | 待选日期发生变化的回调。`info` 参数自 4.4.0 添加 | function(dates: \[dayjs, dayjs], dateStrings: \[string, string], info: { range:`start`\|`end` }) | - |  | × |
@@ -11620,10 +11446,8 @@ const items: DescriptionsProps['items'] = [
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | 配置 `Descriptions.Item` 的 `colon` 的默认值。表示是否显示 label 后面的冒号 | boolean | true |  | × |
 | column | 一行的 `DescriptionItems` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | number \| [Record<Breakpoint, number>](https://github.com/yuce-design/yuce-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
-| ~~contentStyle~~ | 自定义内容样式，请使用 `styles.content` 替换 | CSSProperties | - | 4.10.0 | × |
 | extra | 描述列表的操作区域，显示在右上方 | ReactNode | - | 4.5.0 | × |
 | items | 描述列表项内容 | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
-| ~~labelStyle~~ | 自定义标签样式，请使用 `styles.label` 替换 | CSSProperties | - | 4.10.0 | × |
 | layout | 描述布局 | `horizontal` \| `vertical` | `horizontal` |  | × |
 | size | 设置列表的大小。可以设置为 `medium` 、`small`, 或不填 | `large` \| `medium` \| `small` | `large` |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.23.0 |
@@ -11633,9 +11457,7 @@ const items: DescriptionsProps['items'] = [
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| ~~contentStyle~~ | 自定义内容样式，请使用 `styles.content` 替换 | CSSProperties | - | 4.9.0 |
 | label | 内容的描述 | ReactNode | - |  |
-| ~~labelStyle~~ | 自定义标签样式，请使用 `styles.label` 替换 | CSSProperties | - | 4.9.0 |
 | span | 包含列的数量（`filled` 铺满当前行剩余部分） | number\| `filled` \| [Screens](/components/grid-cn#col) | 1 | `screens: 5.9.0`，`filled: 5.22.0` |
 
 > span 是 Description.Item 的数量。 span={2} 会占用两个 DescriptionItem 的宽度。当同时配置 `style` 和 `labelStyle`（或 `contentStyle`）时，两者会同时作用。样式冲突时，后者会覆盖前者。
@@ -11679,12 +11501,10 @@ URL: https://www.ylib.design/components/divider-cn.md
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | dashed | 是否虚线 | boolean | false |  | × |
 | orientation | 水平或垂直类型 | `horizontal` \| `vertical` | `horizontal` | - | × |
-| ~~orientationMargin~~ | 标题和最近 left/right 边框之间的距离，去除了分割线，同时 `titlePlacement` 不能为 `center`。如果传入 `string` 类型的数字且不带单位，默认单位是 px | string \| number | - |  | × |
 | plain | 文字是否显示为普通正文样式 | boolean | false | 4.2.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | size | 间距大小，仅对水平布局有效 | `small` \| `medium` \| `large` | - | 5.25.0 | × |
 | titlePlacement | 分割线标题的位置 | `start` \| `end` \| `center` | `center` | - | × |
-| ~~type~~ | 水平还是垂直类型 | `horizontal` \| `vertical` | `horizontal` | - | × |
 | variant | 分割线是虚线、点线还是实线 | `dashed` \| `dotted` \| `solid` | solid | 5.20.0 | × |
 | vertical | 是否垂直，和 orientation 同时配置以 orientation 优先 | boolean | false | - | × |
 
@@ -11738,28 +11558,17 @@ URL: https://www.ylib.design/components/drawer-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | afterOpenChange | 切换抽屉时动画结束后的回调 | function(open) | - |  | × |
-| ~~bodyStyle~~ | 抽屉内容区域样式，请使用 `styles.body` 替代 | CSSProperties | - | - | × |
 | className | Drawer 容器外层 className 设置，如果需要设置最外层，请使用 rootClassName | string | - |  | 5.7.0 |
 | classNames | 用于自定义 Drawer 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.10.0 |
 | closable | 是否显示关闭按钮。可通过 `placement` 配置其位置 | boolean \| { closeIcon?: React.ReactNode; disabled?: boolean; placement?: 'start' \| 'end' } | true | placement: 5.28.0 | 5.15.0，placement: 6.1.1 |
-| ~~contentWrapperStyle~~ | 抽屉包裹层样式，请使用 `styles.wrapper` 替代 | CSSProperties | - | - | × |
-| ~~destroyOnClose~~ | 关闭时销毁 Drawer 里的子元素 | boolean | false |  | × |
-| ~~destroyInactivePanel~~ | 关闭时销毁 Drawer 里的子元素，请使用 `destroyOnHidden` 替代 | boolean | false | - | × |
 | destroyOnHidden | 关闭时销毁 Drawer 里的子元素 | boolean | false | 5.25.0 | × |
-| ~~drawerStyle~~ | 抽屉面板样式，请使用 `styles.section` 替代 | CSSProperties | - | - | × |
 | extra | 抽屉右上角的操作区域 | ReactNode | - | 4.17.0 | × |
-| footer | 抽屉的页脚 | ReactNode | - |  | × |
-| ~~footerStyle~~ | 抽屉底部样式，请使用 `styles.footer` 替代 | CSSProperties | - | - | × |
 | forceRender | 预渲染 Drawer 内元素 | boolean | false |  | × |
 | focusable | 抽屉内焦点管理的配置 | `{ trap?: boolean, focusTriggerAfterClose?: boolean }` | - | 6.2.0 | 6.4.0 |
 | getContainer | 指定 Drawer 挂载的节点，**并在容器内展现**，`false` 为挂载在当前位置 | HTMLElement \| () => HTMLElement \| Selectors \| false | body |  | × |
-| ~~headerStyle~~ | 抽屉头部的样式，请使用 `styles.header` 替换 | CSSProperties | - |  | × |
-| ~~height~~ | 高度，在 `placement` 为 `top` 或 `bottom` 时使用，请使用 `size` 替换 | string \| number | 378 |  | × |
 | keyboard | 是否支持键盘 esc 关闭 | boolean | true |  | × |
 | loading | 显示骨架屏 | boolean | false | 5.17.0 | × |
 | mask | 遮罩效果 | boolean \| `{ enabled?: boolean, blur?: boolean, closable?: boolean }` | true | mask.closable: 6.3.0 | 6.0.0，mask.closable: 6.3.0 |
-| ~~maskClosable~~ | 点击蒙层是否允许关闭 | boolean | true |  | × |
-| ~~maskStyle~~ | 抽屉遮罩样式，请使用 `styles.mask` 替代 | CSSProperties | - | - | × |
 | maxSize | 可拖拽的最大尺寸（宽度或高度，取决于 `placement`） | number | - | 6.0.0 | × |
 | open | Drawer 是否可见 | boolean | false |  | × |
 | placement | 抽屉的方向 | `top` \| `right` \| `bottom` \| `left` | `right` |  | × |
@@ -11770,7 +11579,6 @@ URL: https://www.ylib.design/components/drawer-cn.md
 | style | Drawer 面板的样式，如需仅配置 body 部分，请使用 `styles.body` | CSSProperties | - |  | 5.7.0 |
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | 标题 | ReactNode | - |  | × |
-| ~~width~~ | 宽度，请使用 `size` 替换 | string \| number | 378 |  | × |
 | zIndex | 设置 Drawer 的 `z-index` | number | 1000 |  | × |
 | onClose | 点击遮罩层或左上角叉或取消按钮的回调 | function(e) | - |  | × |
 | drawerRender | 自定义渲染抽屉 | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
@@ -11802,6 +11610,7 @@ URL: https://www.ylib.design/components/dropdown-cn.md
 
 - 用于收罗一组命令操作。
 - Select 用于选择，而 Dropdown 是命令集合。
+- 需要独立的右键菜单时，可使用 [ContextMenu](/components/context-menu-cn)。
 
 ## 代码演示 {#examples}
 
@@ -11835,14 +11644,10 @@ URL: https://www.ylib.design/components/dropdown-cn.md
 | autoAdjustOverflow | 下拉框被遮挡时自动调整位置 | boolean | true | 5.2.0 | × |
 | classNames | 用于自定义 Dropdown 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | disabled | 菜单是否禁用 | boolean | - |  | × |
-| ~~destroyPopupOnHide~~ | 关闭后是否销毁 Dropdown，使用 `destroyOnHidden` 替换 | boolean | false |  | × |
 | destroyOnHidden | 关闭后是否销毁 Dropdown | boolean | false | 5.25.0 | × |
-| ~~dropdownRender~~ | 自定义下拉框内容，使用 `popupRender` 替换 | (menus: ReactNode) => ReactNode | - | 4.24.0 | × |
 | popupRender | 自定义弹出框内容 | (menus: ReactNode) => ReactNode | - | 5.25.0 | × |
 | getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。[示例](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | (triggerNode: HTMLElement) => HTMLElement | () => document.body |  | × |
 | menu | 菜单配置项 | [MenuProps](/components/menu-cn#api) | - |  | × |
-| ~~overlayClassName~~ | 下拉根元素的类名称, 请使用 `classNames.root` 替换 | string | - |  | × |
-| ~~overlayStyle~~ | 下拉根元素的样式，请使用 `styles.root` | CSSProperties | - |  | × |
 | placement | 菜单弹出位置：`top` `topLeft` `topRight` `bottom` `bottomLeft` `bottomRight` `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom` | string | `bottomLeft` | `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom`：6.5.0 | × |
 | styles | 用于自定义 Dropdown 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom) , CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom) , CSSProperties> | - |  | 6.0.0 |
 | trigger | 触发下拉的行为，移动端不支持 hover | Array&lt;`click`\|`hover`\|`contextMenu`> | \[`hover`] |  | × |
@@ -11952,8 +11757,8 @@ URL: https://www.ylib.design/components/editable-text-cn.md
 | --- | --- | --- | --- |
 | autoSize | `autoSize` 属性的 textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - |
 | editing | 控制是否是编辑中状态 | boolean | false |
-| enterIcon | 在编辑段中自定义 enter 图标（传递 `null` 将删除图标） | ReactNode | &lt;EnterOutlined /&gt; |
-| icon | 自定义编辑图标 | ReactNode | &lt;EditOutlined /&gt; |
+| enterIcon | 在编辑段中自定义 enter 图标（传递 `null` 将删除图标） | ReactNode | &lt;CornerDownLeft /&gt; |
+| icon | 自定义编辑图标 | ReactNode | &lt;Pencil /&gt; |
 | maxLength | 编辑中文本域最大长度 | number | - |
 | tooltip | 自定义提示文本，为 false 时关闭 | ReactNode | `编辑` |
 | text | 显式地指定编辑文案，为空时将隐式地使用 children | string | - |
@@ -12023,7 +11828,6 @@ URL: https://www.ylib.design/components/empty-cn.md
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | description | 自定义描述内容 | ReactNode | - |  | × |
 | image | 设置显示图片，为 string 时表示自定义图片地址。 | ReactNode | `Empty.PRESENTED_IMAGE_DEFAULT` |  | 5.27.0 |
-| ~~imageStyle~~ | 图片样式，请使用 `styles.image` 替代 | CSSProperties | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.23.0 |
 
 ## 内置图片
@@ -12153,7 +11957,6 @@ URL: https://www.ylib.design/components/float-button-cn.md
 | icon | 自定义图标 | ReactNode | - |  | FloatButton: ×，BackTop: 5.27.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | content | 文字及其它内容 | ReactNode | - |  | × |
-| ~~description~~ | 请使用 `content` 代替 | ReactNode | - |  | × |
 | tooltip | 气泡卡片的内容 | ReactNode \| [TooltipProps](/components/tooltip-cn#api) | - | TooltipProps: 5.25.0 | × |
 | type | 设置按钮类型 | `default` \| `primary` | `default` |  | × |
 | shape | 设置按钮形状 | `circle` \| `square` | `circle` |  | × |
@@ -12172,7 +11975,7 @@ URL: https://www.ylib.design/components/float-button-cn.md
 | shape | 设置包含的 FloatButton 按钮形状 | `circle` \| `square` | `circle` |  | × |
 | trigger | 触发方式（有触发方式为菜单模式） | `click` \| `hover` | - |  | × |
 | open | 受控展开，需配合 trigger 一起使用 | boolean | - |  | × |
-| closeIcon | 自定义关闭按钮 | React.ReactNode | `<CloseOutlined />` |  | 5.16.0 |
+| closeIcon | 自定义关闭按钮 | React.ReactNode | `<X />` |  | 5.16.0 |
 | placement | 自定义菜单弹出位置 | `top` \| `left` \| `right` \| `bottom` | `top` | 5.21.0 | × |
 | onOpenChange | 展开收起时的回调，需配合 trigger 一起使用 | (open: boolean) => void | - |  | × |
 | onClick | 点击按钮时的回调（仅在菜单模式中有效） | (event) => void | - | 5.3.0 | × |
@@ -13037,220 +12840,6 @@ Yuce Design 的布局组件若不能满足你的需求，你也可以直接使�
 <ComponentTokenTable component="Grid"></ComponentTokenTable>
 
 ---
-Title: Icon
-URL: https://www.ylib.design/components/icon-cn.md
----
-
-## 使用方法 {#how-to-use}
-
-使用图标组件，你需要安装 [@yuce-design/icons](https://github.com/yuce-design/yuce-design-icons) 图标组件包：
-
-<InstallDependencies npm='npm install @yuce-design/icons@6.x --save' yarn='yarn add @yuce-design/icons@6.x' pnpm='pnpm install @yuce-design/icons@6.x --save' bun='bun add @yuce-design/icons@6.x'></InstallDependencies>
-
-
-:::info{title=温馨提示}
-使用 antd@6.x 版本时, 请确保安装配套的 `@yuce-design/icons@6.x` 版本，避免版本不匹配带来的 Context 问题。详见 [#53275](https://github.com/yuce-design/yuce-design/issues/53275#issuecomment-2747448317)
-:::
-
-## 设计师专属 {#designers-exclusive}
-
-安装 [Kitchen Sketch 插件 💎](https://kitchen.alipay.com)，就可以一键拖拽使用 Yuce Design 和 Iconfont 的海量图标，还可以关联自有项目。
-
-## 图标列表 {#list-of-icons}
-
-<IconSearch></IconSearch>
-
-## 代码演示 {#examples}
-
-
-<demo src="./demo/basic.tsx">基本用法</demo>
-<demo src="./demo/two-tone.tsx">多色图标</demo>
-<demo src="./demo/custom.tsx">自定义图标</demo>
-<demo src="./demo/iconfont.tsx">使用 iconfont.cn</demo>
-<demo src="./demo/scriptUrl.tsx">使用 iconfont.cn 的多个资源</demo>
-
-## API
-
-从 4.0 开始，antd 不再内置 Icon 组件，请使用独立的包 `@yuce-design/icons`。
-
-### 通用图标 {#common-icon}
-
-| 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| className | 设置图标的样式名 | string | - |  | × |
-| rotate | 图标旋转角度（IE9 无效） | number | - |  | × |
-| spin | 是否有旋转动画 | boolean | false |  | × |
-| style | 设置图标的样式，例如 `fontSize` 和 `color` | CSSProperties | - |  | × |
-| twoToneColor | 仅适用双色图标。设置双色图标的主要颜色，或主要颜色和次要颜色 | string \| \[string, string] | - |  | × |
-
-其中我们提供了三种主题的图标，不同主题的 Icon 组件名为图标名加主题做为后缀。
-
-```jsx
-import { StarOutlined, StarFilled, StarTwoTone } from '@yuce-design/icons';
-
-<StarOutlined />
-<StarFilled />
-<StarTwoTone twoToneColor="#eb2f96" />
-```
-
-### 自定义 Icon {#custom-icon}
-
-| 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| component | 控制如何渲染图标，通常是一个渲染根标签为 `<svg>` 的 React 组件 | ComponentType&lt;CustomIconComponentProps> | - |  | × |
-| rotate | 图标旋转角度（IE9 无效） | number | - |  | × |
-| spin | 是否有旋转动画 | boolean | false |  | × |
-| style | 设置图标的样式，例如 `fontSize` 和 `color` | CSSProperties | - |  | × |
-
-### 关于 SVG 图标 {#about-svg-icons}
-
-在 `3.9.0` 之后，我们使用了 SVG 图标替换了原先的 font 图标，从而带来了以下优势：
-
-- 完全离线化使用，不需要从 CDN 下载字体文件，图标不会因为网络问题呈现方块，也无需字体文件本地部署。
-- 在低端设备上 SVG 有更好的清晰度。
-- 支持多色图标。
-- 对于内建图标的更换可以提供更多 API，而不需要进行样式覆盖。
-
-更多讨论可参考：[#10353](https://github.com/yuce-design/yuce-design/issues/10353)。
-
-所有的图标都会以 `<svg>` 标签渲染，可以使用 `style` 和 `className` 设置图标的大小和单色图标的颜色。例如：
-
-```jsx
-import { MessageOutlined } from '@yuce-design/icons';
-
-<MessageOutlined style={{ fontSize: '16px', color: '#08c' }} />;
-```
-
-### 双色图标主色 {#set-two-tone-color}
-
-对于双色图标，可以通过使用 `getTwoToneColor()` 和 `setTwoToneColor(colorString)` 来全局设置图标主色。
-
-```jsx
-import { getTwoToneColor, setTwoToneColor } from '@yuce-design/icons';
-
-setTwoToneColor('#eb2f96');
-getTwoToneColor(); // #eb2f96
-```
-
-### 自定义 font 图标 {#custom-font-icon}
-
-在 `3.9.0` 之后，我们提供了一个 `createFromIconfontCN` 方法，方便开发者调用在 [iconfont.cn](https://iconfont.cn/) 上自行管理的图标。
-
-```jsx
-import React from 'react';
-import { createFromIconfontCN } from '@yuce-design/icons';
-import ReactDOM from 'react-dom/client';
-
-const MyIcon = createFromIconfontCN({
-  scriptUrl: '//at.alicdn.com/t/font_8d5l8fzk5b87iudi.js', // 在 iconfont.cn 上生成
-});
-
-ReactDOM.createRoot(mountNode).render(<MyIcon type="icon-example" />);
-```
-
-其本质上是创建了一个使用 `<use>` 标签来渲染图标的组件。
-
-options 的配置项如下：
-
-| 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| extraCommonProps | 给所有的 `svg` 图标 `<Icon />` 组件设置额外的属性 | { \[key: string]: any } | {} |  | × |
-| scriptUrl | [iconfont.cn](https://iconfont.cn/) 项目在线生成的 js 地址，`@yuce-design/icons@4.1.0` 之后支持 `string[]` 类型 | string \| string\[] | - |  | × |
-
-在 `scriptUrl` 都设置有效的情况下，组件在渲染前会自动引入 [iconfont.cn](https://iconfont.cn/) 项目中的图标符号集，无需手动引入。
-
-见 [iconfont.cn 使用帮助](https://iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code) 查看如何生成 js 地址。
-
-### 自定义 SVG 图标 {#custom-svg-icon}
-
-如果使用 `webpack`，可以通过配置 [@svgr/webpack](https://www.npmjs.com/package/@svgr/webpack) 来将 `svg` 图标作为 `React` 组件导入。`@svgr/webpack` 的 `options` 选项请参阅 [svgr 文档](https://github.com/smooth-code/svgr#options)。
-
-```js
-// webpack.config.js
-module.exports = {
-  // ... other config
-  test: /\.svg(\?v=\d+\.\d+\.\d+)?$/,
-  use: [
-    {
-      loader: 'babel-loader',
-    },
-    {
-      loader: '@svgr/webpack',
-      options: {
-        babel: false,
-        icon: true,
-      },
-    },
-  ],
-};
-```
-
-如果使用 `vite`，可以通过配置 [vite-plugin-svgr](https://www.npmjs.com/package/vite-plugin-svgr) 来将 `svg` 图标作为 `React` 组件导入。`vite-plugin-svgr` 的 `options` 选项请参阅 [svgr 文档](https://github.com/smooth-code/svgr#options)。
-
-```js
-// vite.config.js
-export default defineConfig(() => ({
-  // ... other config
-  plugins: [svgr({ svgrOptions: { icon: true } })],
-}));
-```
-
-```jsx
-import React from 'react';
-import Icon from '@yuce-design/icons';
-import MessageSvg from 'path/to/message.svg'; // 你的 '*.svg' 文件路径
-
-// import MessageSvg from 'path/to/message.svg?react'; // 使用vite 你的 '*.svg?react' 文件路径.
-import ReactDOM from 'react-dom/client';
-
-// in create-react-app:
-// import { ReactComponent as MessageSvg } from 'path/to/message.svg';
-
-ReactDOM.createRoot(mountNode).render(<Icon component={MessageSvg} />);
-```
-
-`Icon` 中的 `component` 组件的接受的属性如下：
-
-| 字段 | 说明 | 类型 | 只读值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| className | 计算后的 `svg` 类名 | string | - |  | × |
-| fill | `svg` 元素填充的颜色 | string | `currentColor` |  | × |
-| height | `svg` 元素高度 | string \| number | `1em` |  | × |
-| style | 计算后的 `svg` 元素样式 | CSSProperties | - |  | × |
-| width | `svg` 元素宽度 | string \| number | `1em` |  | × |
-
-## 主题变量（Design Token）{#design-token}
-
-<ComponentTokenTable component="Icon"></ComponentTokenTable>
-
-## FAQ
-
-### 为什么有时 icon 注入的样式会引起全局样式异常？{#faq-icon-bad-style}
-
-相关 issue：[#54391](https://github.com/yuce-design/yuce-design/issues/54391)
-
-启用 `layer` 时，icon 的样式可能会使 `@layer antd` 优先级降低，并导致所有组件样式异常。
-
-这个问题可以通过以下两步解决：
-
-1. 使用 `@yuce-design/icons@6.x` 配合 `antd@6.x`。
-2. 停止使用 `message`, `Modal` 和 `notification` 的静态方法，改为使用 hooks 版本或 App 提供的实例。
-
-如果无法避免使用静态方法，可以在 App 组件下立刻使用任一一个 icon 组件，以规避静态方法对样式的影响。
-
-```diff
-<StyleProvider layer>
-  <ConfigProvider>
-    <App>
-+     {/* any icon */}
-+     <RightOutlined />
-      {/* your pages */}
-    </App>
-  </ConfigProvider>
-</StyleProvider>
-```
-
----
 Title: Image
 URL: https://www.ylib.design/components/image-cn.md
 ---
@@ -13317,12 +12906,9 @@ URL: https://www.ylib.design/components/image-cn.md
 | closeIcon | 自定义关闭 Icon | React.ReactNode | - |  |
 | cover | 自定义预览遮罩 | React.ReactNode \| [CoverConfig](#coverconfig) | - | CoverConfig v6.0 开始支持 |
 | focusTrap | 预览打开时是否在预览内捕获焦点 | boolean | true | 6.4.0 |
-| ~~destroyOnClose~~ | 关闭预览时销毁子元素，已移除，不再支持 | boolean | false |  |
-| ~~forceRender~~ | 强制渲染预览图，已移除，不再支持 | boolean | - |  |
 | getContainer | 指定预览挂载的节点，但依旧为全屏展示，false 为挂载在当前位置 | string \| HTMLElement \| (() => HTMLElement) \| false | - |  |
 | imageRender | 自定义预览内容 | (originalNode: React.ReactElement, info: { transform: [TransformType](#transformtype), image: [ImgInfo](#imginfo) }) => React.ReactNode | - |  |
 | mask | 预览遮罩效果 | boolean \| { enabled?: boolean, blur?: boolean, closable?: boolean } | true | mask.closable: 6.4.0 |
-| ~~maskClassName~~ | 缩略图遮罩类名，请使用 `classNames.cover` 替换 | string | - |  |
 | maxScale | 最大缩放倍数 | number | 50 |  |
 | minScale | 最小缩放倍数 | number | 1 |  |
 | movable | 预览图片大于视口时是否可拖拽移动 | boolean | true |  |
@@ -13331,11 +12917,8 @@ URL: https://www.ylib.design/components/image-cn.md
 | scaleStep | `1 + scaleStep` 为缩放放大的每步倍数 | number | 0.5 |  |
 | src | 自定义预览 src | string | - |  |
 | styles | 自定义语义化结构样式 | Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  |
-| ~~toolbarRender~~ | 自定义工具栏，请使用 `actionsRender` 替换 | (originalNode: React.ReactElement, info: Omit<ToolbarRenderInfoType, 'current' \| 'total'>) => React.ReactNode | - |  |
-| ~~visible~~ | 是否显示，请使用 `open` 替换 | boolean | - |  |
 | onOpenChange | 预览打开状态变化的回调 | (visible: boolean) => void | - |  |
 | onTransform | 预览图 transform 变化的回调 | { transform: [TransformType](#transformtype), action: [TransformAction](#transformaction) } | - |  |
-| ~~onVisibleChange~~ | 当 `visible` 发生改变时的回调，请使用 `onOpenChange` 替换 | (visible: boolean, prevVisible: boolean) => void | - |  |
 
 ### PreviewGroup
 
@@ -13355,24 +12938,18 @@ URL: https://www.ylib.design/components/image-cn.md
 | countRender | 自定义预览计数内容 | (current: number, total: number) => React.ReactNode | - |  |
 | focusTrap | 预览打开时是否在预览内捕获焦点 | boolean | true | 6.4.0 |
 | current | 当前预览图的 index | number | - |  |
-| ~~forceRender~~ | 强制渲染预览图，已移除，不再支持 | boolean | - |  |
 | getContainer | 指定预览挂载的节点，但依旧为全屏展示，false 为挂载在当前位置 | string \| HTMLElement \| (() => HTMLElement) \| false | - |  |
 | imageRender | 自定义预览内容 | (originalNode: React.ReactElement, info: { transform: [TransformType](#transformtype), image: [ImgInfo](#imginfo), current: number }) => React.ReactNode | - |  |
 | mask | 预览遮罩效果 | boolean \| { enabled?: boolean, blur?: boolean, closable?: boolean } | true | mask.closable: 6.4.0 |
-| ~~maskClassName~~ | 缩略图遮罩类名，请使用 `classNames.cover` 替换 | string | - |  |
 | minScale | 最小缩放倍数 | number | 1 |  |
 | maxScale | 最大放大倍数 | number | 50 |  |
 | movable | 预览图片大于视口时是否可拖拽移动 | boolean | true |  |
 | open | 是否显示预览 | boolean | - |  |
-| ~~rootClassName~~ | 预览图的根 DOM 类名，会同时作用在图片和预览层最外侧，请使用 `classNames.root` 替换 | string | - |  |
 | styles | 自定义语义化结构样式 | Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  |
 | scaleStep | `1 + scaleStep` 为缩放放大的每步倍数 | number | 0.5 |  |
-| ~~toolbarRender~~ | 自定义工具栏，请使用 `actionsRender` 替换 | (originalNode: React.ReactElement, info: ToolbarRenderInfoType) => React.ReactNode | - |  |
-| ~~visible~~ | 是否显示，请使用 `open` 替换 | boolean | - |  |
 | onOpenChange | 预览打开状态变化回调，额外携带当前预览图索引 | (visible: boolean, info: { current: number }) => void | - |  |
 | onChange | 切换预览图的回调 | (current: number, prevCurrent: number) => void | - |  |
 | onTransform | 预览图 transform 变化的回调 | { transform: [TransformType](#transformtype), action: [TransformAction](#transformaction) } | - |  |
-| ~~onVisibleChange~~ | 当 `visible` 发生改变时的回调，请使用 `onOpenChange` 替换 | (visible: boolean, prevVisible: boolean, current: number) => void | - |  |
 
 ## Interface
 
@@ -13506,10 +13083,7 @@ URL: https://www.ylib.design/components/input-cn.md
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
-| ~~addonAfter~~ | 带标签的 input，设置后置标签，请使用 Space.Compact 替换 | ReactNode | - |  | × |
-| ~~addonBefore~~ | 带标签的 input，设置前置标签，请使用 Space.Compact 替换 | ReactNode | - |  | × |
 | allowClear | 可以点击清除图标删除内容 | boolean \| { clearIcon: ReactNode, disabled?: boolean } | - | disabled: 6.4.0 | 5.15.0 |
-| ~~bordered~~ | 是否有边框, 请使用 `variant` 替换 | boolean | true | 4.5.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-input), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-input), string> | - | 5.4.0 | 5.7.0 |
 | count | 字符计数配置 | [CountConfig](#countconfig) | - | 5.10.0 | × |
 | defaultValue | 输入框默认内容 | string | - |  | × |
@@ -13578,7 +13152,7 @@ interface CountConfig {
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | classNames | 语义化结构 class | Record<[SemanticDOM](#semantic-password), string> | - | 5.4.0 | 6.4.0 |
-| iconRender | 自定义切换按钮 | (visible) => ReactNode | (visible) => (visible ? &lt;EyeOutlined /> : &lt;EyeInvisibleOutlined />) | 4.3.0 | 6.4.0 |
+| iconRender | 自定义切换按钮 | (visible) => ReactNode | (visible) => (visible ? &lt;Eye /> : &lt;EyeOff />) | 4.3.0 | 6.4.0 |
 | styles | 语义化结构 style | Record<[SemanticDOM](#semantic-password), CSSProperties> | - | 5.4.0 | 6.4.0 |
 | visibilityToggle | 是否显示切换按钮或者控制密码显隐 | boolean \| [VisibilityToggle](#visibilitytoggle) | true |  | × |
 
@@ -13689,8 +13263,6 @@ URL: https://www.ylib.design/components/input-number-cn.md
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
-| ~~addonAfter~~ | 带标签的 input，设置后置标签，请使用 Space.Compact 替换 | ReactNode | - | 4.17.0 | × |
-| ~~addonBefore~~ | 带标签的 input，设置前置标签，请使用 Space.Compact 替换 | ReactNode | - | 4.17.0 | × |
 | changeOnBlur | 是否在失去焦点时，触发 `onChange` 事件（例如值超出范围时，重新限制回范围并触发事件） | boolean | true | 5.11.0 | × |
 | changeOnWheel | 允许鼠标滚轮改变数值 | boolean | - | 5.14.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
@@ -13719,7 +13291,6 @@ URL: https://www.ylib.design/components/input-number-cn.md
 | onChange | 变化回调 | function(value: number \| string \| null) | - | - | × |
 | onPressEnter | 按下回车的回调 | function(e) | - | - | × |
 | onStep | 点击上下箭头、键盘、滚轮的回调 | (value: number, info: { offset: number, type: 'up' \| 'down', emitter: 'handler' \| 'keydown' \| 'wheel' }) => void | - | 4.7.0 | × |
-| ~~bordered~~ | 是否带边框，请使用 `variant` 替代 | boolean | true | - | × |
 
 ## Ref
 
@@ -14091,7 +13662,7 @@ URL: https://www.ylib.design/components/menu-cn.md
 | mode | 菜单类型，现在支持垂直、水平、和内嵌模式三种 | `vertical` \| `horizontal` \| `inline` | `vertical` |  | × |
 | multiple | 是否允许多选 | boolean | false |  | × |
 | openKeys | 当前展开的 SubMenu 菜单项 key 数组 | string\[] | - |  | × |
-| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | ReactNode | `<EllipsisOutlined />` |  | × |
+| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | ReactNode | `<Ellipsis />` |  | × |
 | selectable | 是否允许选中 | boolean | true |  | × |
 | selectedKeys | 当前选中的菜单项 key 数组 | string\[] | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom) , CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom) , CSSProperties> | - |  | 6.0.0 |
@@ -14383,18 +13954,15 @@ URL: https://www.ylib.design/components/modal-cn.md
 | centered | 垂直居中展示 Modal | boolean | false |  | 5.24.0 |
 | classNames | 用于自定义 Modal 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.10.0 |
 | closable | 是否显示右上角的关闭按钮 | boolean \| [ClosableType](#closabletype) | true | - | 5.16.0 |
-| closeIcon | 自定义关闭图标。5.7.0：设置为 `null` 或 `false` 时隐藏关闭按钮 | ReactNode | &lt;CloseOutlined /> |  | 5.14.0 |
+| closeIcon | 自定义关闭图标。5.7.0：设置为 `null` 或 `false` 时隐藏关闭按钮 | ReactNode | &lt;X /> |  | 5.14.0 |
 | confirmLoading | 确定按钮 loading | boolean | false |  | × |
-| ~~destroyOnClose~~ | 关闭时销毁 Modal 里的子元素 | boolean | false |  | × |
 | destroyOnHidden | 关闭时销毁 Modal 里的子元素 | boolean | false | 5.25.0 | × |
-| ~~focusTriggerAfterClose~~ | 对话框关闭后是否需要聚焦触发元素。请使用 `focusable.focusTriggerAfterClose` 替代 | boolean | true | 4.9.0 | × |
 | footer | 底部内容，当不需要默认底部按钮时，可以设为 `footer={null}` | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | (确定取消按钮) | renderFunction: 5.9.0 | × |
 | forceRender | 强制渲染 Modal | boolean | false |  | × |
 | focusable | 对话框内焦点管理的配置 | `{ trap?: boolean, focusTriggerAfterClose?: boolean }` | - | 6.2.0 | 6.4.0 |
 | getContainer | 指定 Modal 挂载的节点，但依旧为全屏展示，`false` 为挂载在当前位置 | HTMLElement \| () => HTMLElement \| Selectors \| false | document.body |  | × |
 | keyboard | 是否支持键盘 esc 关闭 | boolean | true |  | × |
 | mask | 遮罩效果 | boolean \| `{enabled: boolean, blur: boolean, closable?: boolean}` | true | mask.closable: 6.3.0 | 6.0.0，mask.closable: 6.3.0 |
-| ~~maskClosable~~ | 点击蒙层是否允许关闭。请使用 `mask.closable` 替代。 | boolean | true | - | × |
 | modalRender | 自定义渲染对话框 | (node: ReactNode) => ReactNode | - | 4.7.0 | × |
 | okButtonProps | ok 按钮 props | [ButtonProps](/components/button-cn#api) | - |  | 6.0.0 |
 | okText | 确认按钮文字 | ReactNode | `确定` |  | × |
@@ -14433,7 +14001,6 @@ URL: https://www.ylib.design/components/modal-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | afterClose | Modal 完全关闭后的回调 | function | - | 4.9.0 |
-| ~~autoFocusButton~~ | 指定自动获得焦点的按钮。请使用 `focusable.autoFocusButton` 替代 | null \| `ok` \| `cancel` | `ok` |  |
 | cancelButtonProps | cancel 按钮 props | [ButtonProps](/components/button-cn#api) | - |  |
 | cancelText | 设置 Modal.confirm 取消按钮文字 | string | `取消` |  |
 | centered | 垂直居中展示 Modal | boolean | false |  |
@@ -14444,10 +14011,9 @@ URL: https://www.ylib.design/components/modal-cn.md
 | focusable.autoFocusButton | 指定自动获得焦点的按钮 | null \| `ok` \| `cancel` | `ok` | 6.2.0 |
 | footer | 底部内容，当不需要默认底部按钮时，可以设为 `footer: null` | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | - | renderFunction: 5.9.0 |
 | getContainer | 指定 Modal 挂载的 HTML 节点，false 为挂载在当前 dom | HTMLElement \| () => HTMLElement \| Selectors \| false | document.body |  |
-| icon | 自定义图标 | ReactNode | &lt;ExclamationCircleFilled /> |  |
+| icon | 自定义图标 | ReactNode | &lt;CircleAlert /> |  |
 | keyboard | 是否支持键盘 esc 关闭 | boolean | true |  |
 | mask | 遮罩效果 | boolean \| `{enabled?: boolean, blur?: boolean, closable?: boolean}` | true |  |
-| ~~maskClosable~~ | 点击蒙层是否允许关闭。请使用 `mask.closable` 替代。 | boolean | false | - |
 | scrollLock | 弹窗打开时是否锁定body滚动 | boolean | true | 6.5.0 |
 | okButtonProps | ok 按钮 props | [ButtonProps](/components/button-cn#api) | - |  |
 | okText | 确认按钮文字 | string | `确定` |  |
@@ -14615,7 +14181,6 @@ config 参数如下：
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | 自定义按钮组 | ReactNode | - | 5.24.0 | × |
-| ~~btn~~ | 自定义按钮组，请使用 `actions` 替换 | ReactNode | - | - | × |
 | className | 自定义 CSS class | string | - | - | 5.7.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | closable | 是否显示右上角的关闭按钮 | boolean \| [ClosableType](#closabletype) | true | - | × |
@@ -14627,7 +14192,6 @@ config 参数如下：
 | icon | 自定义图标 | ReactNode | - | - | × |
 | key | 当前通知唯一标志 | string | - | - | × |
 | title | 通知提醒标题 | ReactNode | - | 6.0.0 | × |
-| ~~message~~ | 通知提醒标题，请使用 `title` 替换 | ReactNode | - | - | × |
 | placement | 弹出位置，可选 `top` \| `topLeft` \| `topRight` \| `bottom` \| `bottomLeft` \| `bottomRight` | string | `topRight` | - | × |
 | role | 供屏幕阅读器识别的通知内容语义，默认为 `alert`。此情况下屏幕阅读器会立即打断当前正在阅读的其他内容，转而阅读通知内容 | `alert \| status` | `alert` | 5.6.0 | × |
 | style | 自定义内联样式 | [CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/e434515761b36830c3e58a970abf5186f005adac/types/react/index.d.ts#L794) | - | - | 5.7.0 |
@@ -14855,7 +14419,7 @@ URL: https://www.ylib.design/components/popconfirm-cn.md
 | cancelButtonProps | cancel 按钮 props | [ButtonProps](/components/button-cn#api) | - |  | × |
 | cancelText | 取消按钮文字 | string | `取消` |  | × |
 | disabled | 阻止点击 Popconfirm 子元素时弹出确认框 | boolean | false |  | × |
-| icon | 自定义弹出气泡 Icon 图标 | ReactNode | &lt;ExclamationCircleFilled /> |  | × |
+| icon | 自定义弹出气泡 Icon 图标 | ReactNode | &lt;CircleAlert /> |  | × |
 | okButtonProps | ok 按钮 props | [ButtonProps](/components/button-cn#api) | - |  | × |
 | okText | 确认按钮文字 | string | `确定` |  | × |
 | okType | 确认按钮类型 | string | `primary` |  | × |
@@ -14989,7 +14553,6 @@ URL: https://www.ylib.design/components/progress-cn.md
 | strokeLinecap | 进度条的样式 | `round` \| `butt` \| `square`，区别详见 [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap) | `round` | - | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - | 6.0.0 | 6.0.0 |
 | success | 成功进度条相关配置 | { percent: number, strokeColor: string } | - | - | × |
-| ~~trailColor~~ | 未完成的分段的颜色。已废弃，请使用 `railColor` | string | - | - | × |
 | type | 类型，可选 `line` `circle` `dashboard` | string | `line` | - | × |
 | size | 进度条的尺寸 | number \| \[number \| string, number] \| { width: number, height: number } \| "small" \| "medium" | "medium" | 5.3.0, Object: 5.18.0 | × |
 
@@ -15017,7 +14580,6 @@ URL: https://www.ylib.design/components/progress-cn.md
 | steps | 进度条总共步数，传入 object 时，count 指步数，gap 指间隔大小。传 number 类型时，gap 默认为 2。 | number \| { count: number, gap: number } | - | 5.16.0 |
 | gapDegree | 仪表盘进度条缺口角度，可取值 0 ~ 295 | number | 75 | - |
 | gapPlacement | 仪表盘进度条缺口位置 | `top` \| `bottom` \| `start` \| `end` | `bottom` | - |
-| ~~gapPosition~~ | 仪表盘进度条缺口位置，请使用 `gapPlacement` 替换 | `top` \| `bottom` \| `left` \| `right` | `bottom` | - |
 | strokeWidth | 仪表盘进度条线的宽度，单位是进度条画布宽度的百分比 | number | 6 | - |
 
 ## Semantic DOM
@@ -15253,7 +14815,7 @@ URL: https://www.ylib.design/components/rate-cn.md
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 是否允许再次点击后清除 | boolean | true |  | × |
 | allowHalf | 是否允许半选 | boolean | false |  | × |
-| character | 自定义字符 | ReactNode \| (RateProps) => ReactNode | &lt;StarFilled /> | function(): 4.4.0 | × |
+| character | 自定义字符 | ReactNode \| (RateProps) => ReactNode | &lt;Star /> | function(): 4.4.0 | × |
 | count | star 总数 | number | 5 |  | × |
 | defaultValue | 默认值 | number | 0 |  | × |
 | disabled | 只读，无法进行交互 | boolean | false |  | × |
@@ -15396,51 +14958,39 @@ URL: https://www.ylib.design/components/select-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 自定义清除按钮 | boolean \| { clearIcon?: ReactNode } | false | 5.8.0: 支持对象类型 | 6.4.0 |
-| ~~autoClearSearchValue~~ | 是否在选中项后清空搜索框，只在 `mode` 为 `multiple` 或 `tags` 时有效 | boolean | true |  | × |
-| ~~bordered~~ | 是否带边框，请使用 `variant` 替代 | boolean | true | - | × |
 | classNames | 用于自定义 Select 组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultActiveFirstOption | 是否默认高亮第一个选项 | boolean | true |  | × |
 | defaultOpen | 是否默认展开下拉菜单 | boolean | - |  | × |
 | defaultValue | 指定默认选中的条目 | string \| string\[] \|<br />number \| number\[] \| <br />LabeledValue \| LabeledValue\[] | - |  | × |
 | disabled | 是否禁用 | boolean | false |  | × |
-| ~~dropdownClassName~~ | 下拉菜单的 className 属性，请使用 `classNames.popup.root` 替代 | string | - | - | × |
-| ~~dropdownMatchSelectWidth~~ | 下拉菜单和选择器是否同宽，请使用 `popupMatchSelectWidth` 替代 | boolean \| number | true | - | × |
-| ~~popupClassName~~ | 下拉菜单的 className 属性，使用 `classNames.popup.root` 替换 | string | - | 4.23.0 | × |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。false 时会关闭虚拟滚动 | boolean \| number | true | 5.5.0 | × |
-| ~~dropdownRender~~ | 自定义下拉框内容，使用 `popupRender` 替换 | (originNode: ReactNode) => ReactNode | - |  | × |
 | popupRender | 自定义下拉框内容 | (originNode: ReactNode) => ReactNode | - | 5.25.0 | × |
-| ~~dropdownStyle~~ | 下拉菜单的 style 属性，使用 `styles.popup.root` 替换 | CSSProperties | - |  | × |
 | fieldNames | 自定义节点 label、value、options、groupLabel 的字段 | object | { label: `label`, value: `value`, options: `options`, groupLabel: `label` } | 4.17.0（`groupLabel` 在 5.6.0 新增） | × |
-| ~~filterOption~~ | 是否根据输入项进行筛选。当其为一个函数时，会接收 `inputValue` `option` 两个参数，当 `option` 符合筛选条件时，应返回 true，反之则返回 false。[示例](#select-demo-search) | boolean \| function(inputValue, option) | true |  | × |
-| ~~filterSort~~ | 搜索时对筛选结果项的排序函数, 类似[Array.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)里的 compareFunction | (optionA: Option, optionB: Option, info: { searchValue: string }) => number | - | `searchValue`: 5.19.0 | × |
 | getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。[示例](https://codesandbox.io/s/4j168r7jw0) | function(triggerNode) | () => document.body |  | × |
 | labelInValue | 是否把每个选项的 label 包装到 value 中，会把 Select 的 value 类型从 `string` 变为 { value: string, label: ReactNode } 的格式 | boolean | false |  | × |
 | listHeight | 设置弹窗滚动高度 | number | 256 |  | × |
 | loading | 加载中状态 | boolean | false |  | × |
-| loadingIcon | 自定义的加载图标 | ReactNode | `<LoadingOutlined spin />` | 6.4.0 | 6.4.0 |
+| loadingIcon | 自定义的加载图标 | ReactNode | `<Loader2 spin />` | 6.4.0 | 6.4.0 |
 | maxCount | 指定可选中的最多 items 数量，仅在 `mode` 为 `multiple` 或 `tags` 时生效 | number | - | 5.13.0 | × |
 | maxTagCount | 最多显示多少个 tag，响应式模式会对性能产生损耗 | number \| `responsive` | - | responsive: 4.10 | × |
 | maxTagPlaceholder | 隐藏 tag 时显示的内容 | ReactNode \| function(omittedValues) | - |  | × |
 | maxTagTextLength | 最大显示的 tag 文本长度 | number | - |  | × |
-| menuItemSelectedIcon | 自定义多选时当前选中的条目图标 | ReactNode | `<CheckOutlined />` |  | 6.4.0 |
+| menuItemSelectedIcon | 自定义多选时当前选中的条目图标 | ReactNode | `<Check />` |  | 6.4.0 |
 | mode | 设置 Select 的模式为多选或标签 | `multiple` \| `tags` | - |  | × |
 | notFoundContent | 当下拉列表为空时显示的内容 | ReactNode | `Not Found` |  | × |
 | open | 是否展开下拉菜单 | boolean | - |  | × |
-| ~~optionFilterProp~~ | 已废弃，见 `showSearch.optionFilterProp` |  |  |  | × |
 | optionLabelProp | 回填到选择框的 Option 的属性值，默认是 Option 的子元素。比如在子元素需要高亮效果时，此值可以设为 `value`。[示例](https://codesandbox.io/s/antd-reproduction-template-tk678) | string | `children` |  | × |
 | options | 数据化配置选项内容，相比 jsx 定义会获得更好的渲染性能 | { label, value }\[] | - |  | × |
 | optionRender | 自定义渲染下拉选项 | (option: FlattenOptionData\<BaseOptionType\> , info: { index: number }) => React.ReactNode | - | 5.11.0 | × |
 | placeholder | 选择框默认文本 | ReactNode | - |  | × |
 | placement | 选择框弹出的位置 | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | 自定义前缀 | ReactNode | - | 5.22.0 | × |
-| removeIcon | 自定义的多选框清除图标 | ReactNode | `<CloseOutlined />` |  | 6.4.0 |
-| ~~searchValue~~ | 控制搜索文本 | string | - |  | × |
-| ~~showArrow~~ | 是否显示箭头图标，请使用 `suffixIcon={null}` 替代 | boolean | true | - | × |
+| removeIcon | 自定义的多选框清除图标 | ReactNode | `<X />` |  | 6.4.0 |
 | showSearch | 配置是否可搜索 | boolean \| [Object](#showsearch) | 单选为 false，多选为 true | Object: 6.0.0 | 6.4.0 |
 | size | 选择框大小 | `large` \| `medium` \| `small` | `medium` |  | × |
 | status | 设置校验状态 | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | 用于自定义 Select 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | 自定义的选择框后缀图标。以防止图标被用于其他交互，替换的图标默认不会响应展开、收缩事件，可以通过添加 `pointer-events: none` 样式透传。 | ReactNode | `<DownOutlined />` |  | 6.4.0 |
+| suffixIcon | 自定义的选择框后缀图标。以防止图标被用于其他交互，替换的图标默认不会响应展开、收缩事件，可以通过添加 `pointer-events: none` 样式透传。 | ReactNode | `<ChevronDown />` |  | 6.4.0 |
 | tagRender | 自定义 tag 内容 render，仅在 `mode` 为 `multiple` 或 `tags` 时生效 | (props) => ReactNode | - |  | × |
 | labelRender | 自定义当前选中的 label 内容 render （LabelInValueType的定义见 [LabelInValueType](https://github.com/react-component/select/blob/b39c28aa2a94e7754ebc570f200ab5fd33bd31e7/src/Select.tsx#L70)） | (props: LabelInValueType) => ReactNode | - | 5.15.0 | × |
 | tokenSeparators | 自动分词的分隔符或自定义分词函数，仅在 `mode="tags"` 或 `mode="multiple"` 时生效 | string[] \| ((input: string) => string[]) | - | function: 6.5.0 | × |
@@ -15452,12 +15002,10 @@ URL: https://www.ylib.design/components/select-cn.md
 | onChange | 选中 option，或 input 的 value 变化时，调用此函数 | function(value, option:Option \| Array&lt;Option>) | - |  | × |
 | onClear | 清除内容时回调 | function | - | 4.6.0 | × |
 | onDeselect | 取消选中时调用，参数为选中项的 value (或 key) 值，仅在 `multiple` 或 `tags` 模式下生效 | function(value: string \| number \| LabeledValue) | - |  | × |
-| ~~onDropdownVisibleChange~~ | 展开下拉菜单的回调，使用 `onOpenChange` 替换 | (open: boolean) => void | - |  | × |
 | onOpenChange | 展开下拉菜单的回调 | (open: boolean) => void | - |  | × |
 | onFocus | 获得焦点时回调 | (event: FocusEvent) => void | - |  | × |
 | onInputKeyDown | 按键按下时回调 | (event: KeyboardEvent) => void | - |  | × |
 | onPopupScroll | 下拉列表滚动时的回调 | (event: UIEvent) => void | - |  | × |
-| ~~onSearch~~ | 文本框值变化时回调 | function(value: string) | - |  | × |
 | onSelect | 被选中时调用，参数为选中项的 value (或 key) 值 | function(value: string \| number \| LabeledValue, option: Option) | - |  | × |
 
 > 注意，如果发现下拉菜单跟随页面滚动，或者需要在其他弹层中触发 Select，请尝试使用 `getPopupContainer={triggerNode => triggerNode.parentElement}` 将下拉弹层渲染节点固定在触发器的父元素中。
@@ -15472,7 +15020,7 @@ URL: https://www.ylib.design/components/select-cn.md
 | optionFilterProp | 搜索时过滤对应的 `option` 属性，如设置为 `children` 表示对内嵌内容进行搜索。<br/> 若通过 `options` 属性配置选项内容，建议设置 `optionFilterProp="label"` 来对内容进行搜索。<br/> 当传入 `string[]` 时多个字段进行 OR 匹配搜索 | string \| string[] | `value` | `string[]`: 6.1.0 |
 | searchValue | 控制搜索文本 | string | - |  |
 | onSearch | 文本框值变化时回调 | function(value: string) | - |  |
-| searchIcon | 自定义的搜索图标 | ReactNode | `<SearchOutlined />` | 6.4.0 |
+| searchIcon | 自定义的搜索图标 | ReactNode | `<Search />` | 6.4.0 |
 
 ### Select Methods
 
@@ -15721,10 +15269,6 @@ URL: https://www.ylib.design/components/slider-cn.md
 | vertical | 值为 true 时，Slider 为垂直方向。与 `orientation` 同时存在，以 `orientation` 优先 | boolean | false |  | × |
 | onChangeComplete | 与 `mouseup` 和 `keyup` 触发时机一致，把当前值作为参数传入 | (value) => void | - |  | × |
 | onChange | 当 Slider 的值发生改变时，会触发 onChange 事件，并把改变后的值作为参数传入 | (value) => void | - |  | × |
-| ~~handleStyle~~ | 滑块手柄样式，请使用 `styles.handle` 替代 | CSSProperties | - | - | × |
-| ~~onAfterChange~~ | 与 `mouseup` 和 `keyup` 触发时机一致，请使用 `onChangeComplete` 替代 | (value) => void | - | - | × |
-| ~~railStyle~~ | 滑轨样式，请使用 `styles.rail` 替代 | CSSProperties | - | - | × |
-| ~~trackStyle~~ | 已选轨道样式，请使用 `styles.track` 替代 | CSSProperties | - | - | × |
 
 ### range
 
@@ -15800,10 +15344,8 @@ URL: https://www.ylib.design/components/space-cn.md
 | --- | --- | --- | --- | --- | --- |
 | align | 对齐方式 | `start` \| `end` \|`center` \|`baseline` | - | 4.2.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props: SpaceProps })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.6.0 |
-| ~~direction~~ | 间距方向 | `vertical` \| `horizontal` | `horizontal` | 4.1.0 | × |
 | orientation | 间距方向 | `vertical` \| `horizontal` | `horizontal` |  | × |
 | size | 间距大小 | [Size](#size) \| [Size\[\]](#size) | `small` | 4.1.0 \| Array: 4.9.0 | 5.6.0 |
-| ~~split~~ | 设置分隔符, 请使用 `separator` 替换 | ReactNode | - | 4.7.0 | × |
 | separator | 设置分隔符 | ReactNode | - | - | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props: SpaceProps })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.6.0 |
 | vertical | 是否垂直，和 `orientation` 同时配置以 `orientation` 优先 | boolean | false | - | × |
@@ -15830,7 +15372,6 @@ URL: https://www.ylib.design/components/space-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | block | 将宽度调整为父元素宽度的选项 | boolean | false | 4.24.0 |
-| ~~direction~~ | 指定排列方向 | `vertical` \| `horizontal` | `horizontal` | 4.24.0 |
 | orientation | 指定排列方向 | `vertical` \| `horizontal` | `horizontal` |  |
 | size | 子组件大小 | `large` \| `medium` \| `small` | `medium` | 4.24.0 |
 | vertical | 是否垂直，和 `orientation` 同时配置以 `orientation` 优先 | boolean | false | - |
@@ -15888,8 +15429,6 @@ URL: https://www.ylib.design/components/spin-cn.md
 | size | 组件大小，可选值为 `small` `medium` `large` | string | `medium` |  | × |
 | spinning | 是否为加载中状态 | boolean | true |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
-| ~~tip~~ | 当作为包裹元素时，可以自定义描述文案。已废弃，请使用 `description` | ReactNode | - |  | × |
-| ~~wrapperClassName~~ | 包装器的类属性。已废弃，请使用 `classNames.root` | string | - |  | × |
 
 ### 静态方法
 
@@ -15943,10 +15482,8 @@ URL: https://www.ylib.design/components/splitter-cn.md
 | --- | --- | --- | --- | --- | --- |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
 | collapsible | `motion` 是否开启折叠动画，`icon` 自定义折叠图标 | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
-| ~~collapsibleIcon~~ | 折叠图标 | `{start?: ReactNode; end?: ReactNode}` | - | 6.0.0 | × |
 | destroyOnHidden | 折叠时（size 为 0）销毁面板内容，应用于所有面板，可在单个面板上覆盖 | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | 拖拽图标 | `ReactNode` | - | 6.0.0 | × |
-| ~~layout~~ | 布局方向 | `horizontal` \| `vertical` | `horizontal` | - | × |
 | lazy | 延迟渲染模式 | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | 展开-收起时回调 | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | 布局方向 | `horizontal` \| `vertical` | `horizontal` | - | × |
@@ -16014,7 +15551,6 @@ URL: https://www.ylib.design/components/statistic-cn.md
 | suffix | 设置数值的后缀 | ReactNode | - |  | × |
 | title | 数值的标题 | ReactNode | - |  | × |
 | value | 数值内容 | string \| number | - |  | × |
-| ~~valueStyle~~ | 设置数值区域的样式，请使用 `styles.content` 替代 | CSSProperties | - |  | × |
 
 #### Statistic.Countdown <Badge type="error">Deprecated</Badge>
 
@@ -16352,7 +15888,6 @@ const columns = [
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
 | placement | 指定分页显示的位置， 取值为`topStart` \| `topCenter` \| `topEnd` \|`bottomStart` \| `bottomCenter` \| `bottomEnd`\| `none` | Array | \[`bottomEnd`] |
-| ~~position~~ | 指定分页显示的位置， 取值为`topLeft` \| `topCenter` \| `topRight` \|`bottomLeft` \| `bottomCenter` \| `bottomRight` \| `none`，请使用 `placement` 替换 | Array | \[`bottomRight`] |
 
 更多配置项，请查看 [`Pagination`](/components/pagination-cn)。
 
@@ -16378,7 +15913,6 @@ const columns = [
 | showExpandColumn | 是否显示展开图标列 | boolean | true | 4.18.0 |
 | onExpand | 点击展开图标时触发 | function(expanded, record) | - |  |
 | onExpandedRowsChange | 展开的行变化时触发 | function(expandedRows) | - |  |
-| ~~expandedRowOffset~~ | 废弃：展开行的偏移列数，设置后会强制将其前面的列设为固定列。请改用 `Table.EXPAND_COLUMN` 并通过列顺序控制位置 | number | - | 5.26.0 |
 
 ### rowSelection
 
@@ -16589,7 +16123,7 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | activeKey | 当前激活 tab 面板的 key | string | - |  | × |
-| addIcon | 自定义添加按钮，设置 `type="editable-card"` 时有效 | ReactNode | `<PlusOutlined />` | 4.4.0 | 5.14.0 |
+| addIcon | 自定义添加按钮，设置 `type="editable-card"` 时有效 | ReactNode | `<Plus />` | 4.4.0 | 5.14.0 |
 | animated | 是否使用动画切换 Tabs | boolean\| { inkBar: boolean, tabPane: boolean } | { inkBar: true, tabPane: false } |  | × |
 | centered | 标签居中展示 | boolean | false | 4.4.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
@@ -16597,9 +16131,8 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 | hideAdd | 是否隐藏加号图标，在 `type="editable-card"` 时有效 | boolean | false |  | × |
 | indicator | 自定义指示条的长度和对齐方式 | { size?: number \| (origin: number) => number; align: `start` \| `center` \| `end`; } | - | 5.13.0 | 5.13.0 |
 | items | 配置选项卡内容 | [TabItemType](#tabitemtype) | [] | 4.23.0 | × |
-| more | 自定义折叠菜单属性 | [MoreProps](#moreprops) | { icon: `<EllipsisOutlined />` , trigger: 'hover' } |  | 5.17.0 |
-| removeIcon | 自定义删除按钮，设置 `type="editable-card"` 时有效 | ReactNode | `<CloseOutlined />` | 5.15.0 | 5.15.0 |
-| ~~popupClassName~~ | 更多菜单的 `className`, 请使用 `classNames.popup` 替换 | string | - | 4.21.0 | × |
+| more | 自定义折叠菜单属性 | [MoreProps](#moreprops) | { icon: `<Ellipsis />` , trigger: 'hover' } |  | 5.17.0 |
+| removeIcon | 自定义删除按钮，设置 `type="editable-card"` 时有效 | ReactNode | `<X />` | 5.15.0 | 5.15.0 |
 | renderTabBar | 替换 TabBar，用于二次封装标签头 | (props: DefaultTabBarProps, DefaultTabBar: React.ComponentClass) => React.ReactElement | - |  | × |
 | size | 大小，提供 `large` `medium` 和 `small` 三种大小 | `large` \| `medium` \| `small` | `medium` |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -16607,8 +16140,6 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 | tabBarGutter | tabs 之间的间隙 | number | - |  | × |
 | tabBarStyle | tab bar 的样式对象 | CSSProperties | - |  | × |
 | tabPlacement | 页签位置，可选值有 `top` `end` `bottom` `start` | `top` \| `end` \| `bottom` \| `start` | `top` |  | × |
-| ~~tabPosition~~ | 页签位置，可选值有 `top` `right` `bottom` `left`，请使用 `tabPlacement` 替换 | `top` \| `right` \| `bottom` \| `left` | `top` |  | × |
-| ~~destroyInactiveTabPane~~ | 被隐藏时是否销毁 DOM 结构，使用 `destroyOnHidden` 代替 | boolean | false |  | × |
 | destroyOnHidden | 被隐藏时是否销毁 DOM 结构 | boolean | false | 5.25.0 | × |
 | type | 页签的基本样式，可选 `line`、`card` `editable-card` 类型 | `line` \| `card` \| `editable-card` | `line` |  | × |
 | onChange | 切换面板的回调 | (activeKey: string) => void | - |  | × |
@@ -16623,7 +16154,6 @@ Yuce Design 依次提供了三级选项卡，分别用于不同的场景。
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | closeIcon | 自定义关闭图标，在 `type="editable-card"` 时有效。5.7.0：设置为 `null` 或 `false` 时隐藏关闭按钮 | ReactNode | - |  |
-| ~~destroyInactiveTabPane~~ | 被隐藏时是否销毁 DOM 结构，使用 `destroyOnHidden` 代替 | boolean | false | 5.11.0 |
 | destroyOnHidden | 被隐藏时是否销毁 DOM 结构 | boolean | false | 5.25.0 |
 | disabled | 禁用某一项 | boolean | false |  |
 | forceRender | 被隐藏时是否渲染 DOM 结构 | boolean | false |  |
@@ -16688,7 +16218,6 @@ URL: https://www.ylib.design/components/tag-cn.md
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | target | 相当于 a 标签的 target 属性，href 存在时生效 | string | - | 6.0.0 | × |
 | variant | 标签变体 | `'filled' \| 'solid' \| 'outlined'` | `'filled'` | 6.0.0 | 6.0.0 |
-| ~~bordered~~ | 是否带边框，请使用 `variant="filled"` 替代 | boolean | true | - | × |
 
 ### Tag.CheckableTag
 
@@ -16760,8 +16289,6 @@ URL: https://www.ylib.design/components/timeline-cn.md
 | items | 选项配置 | [Items](#items)[] | - |  | × |
 | mode | 通过设置 `mode` 可以改变时间轴和内容的相对位置 | `start` \| `alternate` \| `end` | `start` |  | × |
 | orientation | 设置时间轴的方向 | `vertical` \| `horizontal` | `vertical` |  | × |
-| ~~pending~~ | 指定最后一个幽灵节点是否存在或内容，请使用 `item.loading` 代替 | ReactNode | false |  | × |
-| ~~pendingDot~~ | 当最后一个幽灵节点存在時，指定其时间图点，请使用 `item.icon` 代替 | ReactNode | &lt;LoadingOutlined /&gt; |  | × |
 | reverse | 节点排序 | boolean | false |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | titleSpan | 设置标题占比空间，为到 dot 中心点距离 <InlinePopover previewURL="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*1NJISa7bpqgAAAAAR5AAAAgAerJ8AQ/original"></InlinePopover> | number \| string | 12 |  | × |
@@ -16775,13 +16302,9 @@ URL: https://www.ylib.design/components/timeline-cn.md
 | --- | --- | --- | --- |
 | color | 指定圆圈颜色 `blue`、`red`、`green`、`gray`，或自定义的色值 | string | `blue` |
 | content | 设置内容 | ReactNode | - |
-| ~~children~~ | 设置内容，请使用 `content` 替换 | ReactNode | - |
-| ~~dot~~ | 自定义时间轴点，请使用 `icon` 替换 | ReactNode | - |
 | icon | 自定义节点图标 | ReactNode | - |
-| ~~label~~ | 设置标签，请使用 `title` 替换 | ReactNode | - |
 | loading | 设置加载状态 | boolean | false |
 | placement | 自定义节点位置 | `start` \| `end` | - |
-| ~~position~~ | 自定义节点位置，请使用 `placement` 替换 | `start` \| `end` | - |
 | title | 设置标题 | ReactNode | - |
 
 ## Semantic DOM
@@ -16843,7 +16366,6 @@ dayjs.extend(customParseFormat)
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 自定义清除按钮 | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: 支持对象类型 | 6.4.0 |
-| ~~addon~~ | TimePicker 面板底部的附加内容渲染函数，请使用 `renderExtraFooter` 替代 | () => ReactNode | - | - | × |
 | cellRender | 自定义单元格的内容 | (current: number, info: { originNode: React.ReactNode, today: dayjs, range?: 'start' \| 'end', subType: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | changeOnScroll | 在滚动时改变选择值 | boolean | false | 5.14.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
@@ -16860,8 +16382,6 @@ dayjs.extend(customParseFormat)
 | open | 面板是否打开 | boolean | false |  | × |
 | placeholder | 没有值的时候显示的内容 | string \| \[string, string] | `请选择时间` |  | × |
 | placement | 选择框弹出的位置 | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
-| ~~popupClassName~~ | 弹出层类名，请使用 `classNames.popup` 替换 | string | - |  | × |
-| ~~popupStyle~~ | 弹出层样式对象, 请使用 `styles.popup` 替换 | object | - |  | × |
 | prefix | 自定义前缀 | ReactNode | - | 5.22.0 | × |
 | previewValue | 当用户选择时间悬停选项时，输入字段的值会发生临时更改 | false \| hover | hover | 6.0.0 | × |
 | renderExtraFooter | 选择框底部显示自定义的内容 | () => ReactNode | - |  | × |
@@ -17174,11 +16694,8 @@ URL: https://www.ylib.design/components/transfer-cn.md
 | selectionsIcon | 自定义下拉菜单图标 | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | 根据搜索内容进行筛选，接收 `inputValue` `option` `direction` 三个参数，(`direction` 自5.9.0+支持)，当 `option` 符合筛选条件时，应返回 true，反之则返回 false | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
 | footer | 底部渲染函数 | (props, { direction }) => ReactNode | - | direction: 4.17.0 | × |
-| ~~listStyle~~ | 两个穿梭框的自定义样式，使用 `styles.section` 代替 | object\|({direction: `left` \| `right`}) => object | - |  | × |
 | locale | 各种语言 | { itemUnit: string; itemsUnit: string; searchPlaceholder: string; notFoundContent: ReactNode \| ReactNode[]; } | { itemUnit: `项`, itemsUnit: `项`, searchPlaceholder: `请输入搜索内容` } |  | × |
 | oneWay | 展示为单向样式 | boolean | false | 4.3.0 | × |
-| ~~operations~~ | 操作文案集合，顺序从上至下。使用 `actions` 代替 | string\[] | \[`>`, `<`] |  | × |
-| ~~operationStyle~~ | 操作栏的自定义样式，使用 `styles.actions` 代替 | CSSProperties | - |  | × |
 | pagination | 使用分页样式，自定义渲染列表下无效 | boolean \| { pageSize: number, simple: boolean, showSizeChanger?: boolean, showLessItems?: boolean } | false | 4.3.0 | × |
 | render | 每行数据渲染函数，该函数的入参为 `dataSource` 中的项，返回值为 ReactElement。或者返回一个普通对象，其中 `label` 字段为 ReactElement，`value` 字段为 title | (record) => ReactNode | - |  | × |
 | selectAllLabels | 自定义顶部多选框标题的集合 | (ReactNode \| (info: { selectedCount: number, totalCount: number }) => ReactNode)\[] | - |  | × |
@@ -17295,7 +16812,6 @@ URL: https://www.ylib.design/components/tree-cn.md
 | loadedKeys | （受控）已经加载的节点，需要配合 `loadData` 使用 | string\[] | \[] |  | × |
 | motion | 自定义树的动画配置 | CSSMotionProps | - |  | × |
 | multiple | 支持点选多个节点（节点本身） | boolean | false |  | × |
-| ~~rootStyle~~ | Tree 最外层样式，请使用 `styles.root` 替代 | CSSProperties | - | 4.20.0 | × |
 | selectable | 是否可选中 | boolean | true |  | × |
 | selectedKeys | （受控）设置选中的树节点，多选需设置 `multiple` 为 true | string\[] | - |  | × |
 | showIcon | 控制是否展示 `icon` 节点，没有默认样式 | boolean | false |  | × |
@@ -17419,21 +16935,13 @@ URL: https://www.ylib.design/components/tree-select-cn.md
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | 自定义清除按钮 | boolean \| { clearIcon?: ReactNode } | false | 5.8.0: 支持对象形式 | × |
-| ~~autoClearSearchValue~~ | 当多选模式下值被选择，自动清空搜索框 | boolean | true |  | × |
-| ~~bordered~~ | 是否带边框，请使用 `variant` 替代 | boolean | true | - | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultOpen | 是否默认展开下拉菜单 | boolean | - |  | × |
 | defaultValue | 指定默认选中的条目 | string \| string\[] | - |  | × |
 | disabled | 是否禁用 | boolean | false |  | × |
-| ~~dropdownClassName~~ | 下拉菜单的 className 属性，请使用 `classNames.popup.root` 替代 | string | - | - | × |
-| ~~dropdownMatchSelectWidth~~ | 下拉菜单和选择器是否同宽，请使用 `popupMatchSelectWidth` 替代 | boolean \| number | true | - | × |
-| ~~popupClassName~~ | 下拉菜单的 className 属性，使用 `classNames.popup.root` 替换 | string | - | 4.23.0 | × |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。false 时会关闭虚拟滚动 | boolean \| number | true | 5.5.0 | × |
-| ~~dropdownRender~~ | 自定义下拉框内容，使用 `popupRender` 替换 | (originNode: ReactNode, props) => ReactNode | - |  | × |
 | popupRender | 自定义下拉框内容 | (originNode: ReactNode, props) => ReactNode | - |  | × |
-| ~~dropdownStyle~~ | 下拉菜单的样式，使用 `styles.popup.root` 替换 | object | - |  | × |
 | fieldNames | 自定义节点 label、value、children 的字段 | object | { label: `label`, value: `value`, children: `children` } | 4.17.0 | × |
-| ~~filterTreeNode~~ | 是否根据输入项进行筛选，默认用 treeNodeFilterProp 的值作为要筛选的 TreeNode 的属性值 | boolean \| function(inputValue: string, treeNode: TreeNode) (函数需要返回 bool 值) | function |  | × |
 | getPopupContainer | 菜单渲染父节点。默认渲染到 body 上，如果你遇到菜单滚动定位问题，试试修改为滚动的区域，并相对其定位。[示例](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | function(triggerNode) | () => document.body |  | × |
 | labelInValue | 是否把每个选项的 label 包装到 value 中，会把 value 类型从 `string` 变为 {value: string, label: ReactNode, halfChecked: boolean(选项列表是否为半选状态，并且不会展示到值中) } 的格式 | boolean | false |  | × |
 | listHeight | 设置弹窗滚动高度 | number | 256 |  | × |
@@ -17448,14 +16956,12 @@ URL: https://www.ylib.design/components/tree-select-cn.md
 | placeholder | 选择框默认文字 | string | - |  | × |
 | placement | 选择框弹出的位置 | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | 自定义前缀 | ReactNode | - | 5.22.0 | × |
-| ~~searchValue~~ | 搜索框的值，可以通过 `onSearch` 获取用户输入 | string | - |  | × |
-| ~~showArrow~~ | 是否显示箭头图标，请使用 `suffixIcon={null}` 替代 | boolean | true | - | × |
 | showCheckedStrategy | 配置 `treeCheckable` 时，定义选中项回填的方式。`TreeSelect.SHOW_ALL`: 显示所有选中节点(包括父节点)。`TreeSelect.SHOW_PARENT`: 只显示父节点(当父节点下所有子节点都选中时)。 默认只显示子节点 | `TreeSelect.SHOW_ALL` \| `TreeSelect.SHOW_PARENT` \| `TreeSelect.SHOW_CHILD` | `TreeSelect.SHOW_CHILD` |  | × |
 | showSearch | 是否支持搜索框 | boolean \| [Object](#showsearch) | 单选：false \| 多选：true |  | × |
 | size | 选择框大小 | `large` \| `medium` \| `small` | - |  | × |
 | status | 设置校验状态 | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | 自定义的选择框后缀图标 | ReactNode | `<DownOutlined />` |  | × |
+| suffixIcon | 自定义的选择框后缀图标 | ReactNode | `<ChevronDown />` |  | × |
 | switcherIcon | 自定义树节点的展开/折叠图标 | ReactNode \| ((props: AntTreeNodeProps) => ReactNode) | - | renderProps: 4.20.0 | 5.28.0 |
 | tagRender | 自定义 tag 内容，多选时生效 | (props) => ReactNode | - |  | × |
 | treeCheckable | 显示 Checkbox | boolean | false |  | × |
@@ -17469,7 +16975,6 @@ URL: https://www.ylib.design/components/tree-select-cn.md
 | treeIcon | 是否展示 TreeNode title 前的图标，没有默认样式，如设置为 true，需要自行定义图标相关样式 | boolean | false |  | × |
 | treeLine | 是否展示线条样式，请参考 [Tree - showLine](/components/tree-cn#tree-demo-line) | boolean \| object | false | 4.17.0 | × |
 | treeLoadedKeys | （受控）已经加载的节点，需要配合 `loadData` 使用 | string[] | [] |  | × |
-| ~~treeNodeFilterProp~~ | 输入项过滤对应的 treeNode 属性 | string | `value` |  | × |
 | treeNodeLabelProp | 作为显示的 prop 设置 | string | `title` |  | × |
 | treeTitleRender | 自定义渲染节点 | (nodeData) => ReactNode | - | 5.12.0 | × |
 | value | 指定当前选中的条目 | string \| string\[] | - |  | × |
@@ -17477,10 +16982,8 @@ URL: https://www.ylib.design/components/tree-select-cn.md
 | virtual | 设置 false 时关闭虚拟滚动 | boolean | true | 4.1.0 | × |
 | onChange | 选中树节点时调用此函数 | function(value, label, extra) | - |  | × |
 | onClear | 清除内容时回调 | () => void | - | - | × |
-| ~~onDropdownVisibleChange~~ | 展开下拉菜单的回调，使用 `onOpenChange` 替换 | (open: boolean) => void | - |  | × |
 | onOpenChange | 展开下拉菜单的回调 | (open: boolean) => void | - |  | × |
 | onPopupScroll | 下拉列表滚动时的回调 | (event: UIEvent) => void | - | 5.17.0 | × |
-| ~~onSearch~~ | 文本框值变化时的回调 | function(value: string) | - |  | × |
 | onSelect | 被选中时调用 | function(value, node, extra) | - |  | × |
 | onTreeExpand | 展示节点时调用 | function(expandedKeys) | - |  | × |
 

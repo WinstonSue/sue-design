@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-react",
   "type": "module",
-  "version": "0.0.5-beta.3",
+  "version": "0.0.5",
   "description": "Sue Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [
@@ -122,7 +122,6 @@
     "@ant-design/cssinjs": "^2.1.2",
     "@ant-design/cssinjs-utils": "^2.1.2",
     "@ant-design/fast-color": "catalog:prod",
-    "@ant-design/icons": "^6.3.2",
     "@ant-design/react-slick": "~2.0.0",
     "@babel/runtime": "^7.29.2",
     "@rc-component/cascader": "~1.17.0",
@@ -163,11 +162,13 @@
     "@rc-component/util": "^1.12.0",
     "clsx": "^2.1.1",
     "dayjs": "catalog:prod",
+    "lucide-react": "catalog:prod",
     "scroll-into-view-if-needed": "^3.1.0",
     "throttle-debounce": "^5.0.2"
   },
   "devDependencies": {
     "@ant-design/static-style-extract": "^1.0.3",
+    "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@types/node": "^20.12.7",

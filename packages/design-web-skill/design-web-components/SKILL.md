@@ -88,7 +88,6 @@ React 任务不得生成 `@sue/design-web-vue` 导入、`v-model`、`#slot` 或 
 | float-button    | references/components/float-button/docs.md    | references/components/float-button/demo/    | 无                                           | 2 条      |
 | form            | references/components/form/docs.md            | references/components/form/demo/            | references/components/form/token.md          | 1 条 |
 | grid            | references/components/grid/docs.md            | references/components/grid/demo/            | 无                                           | 无        |
-| icon            | references/components/icon/docs.md            | references/components/icon/demo/            | 无                                           | 无        |
 | image           | references/components/image/docs.md           | references/components/image/demo/           | references/components/image/token.md         | 1 条 |
 | input           | references/components/input/docs.md           | references/components/input/demo/           | references/components/input/token.md         | 5 条 |
 | input-number    | references/components/input-number/docs.md    | references/components/input-number/demo/    | references/components/input-number/token.md  | 1 条 |

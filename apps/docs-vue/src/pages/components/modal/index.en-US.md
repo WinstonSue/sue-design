@@ -49,7 +49,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | centered | Centered Modal | boolean | false | - |
 | classes | Customize class for each semantic structure inside the Modal component. Supports object or function. | ModalClassNamesType | - | - |
 | closable | Whether a close (x) button is visible on top right or not | boolean \| [ClosableType](#closabletype) | true | - |
-| closeIcon | Custom close icon. Close button will be hidden when setting to `null` or `false` | VueNode | &lt;CloseOutlined /> | - |
+| closeIcon | Custom close icon. Close button will be hidden when setting to `null` or `false` | VueNode | &lt;X /> | - |
 | destroyOnHidden | Whether to unmount child components on close | boolean | false | - |
 | focusTriggerAfterClose | Whether need to focus trigger element after dialog is closed | boolean | true | - |
 | forceRender | Force render Modal | boolean | false | - |
@@ -142,7 +142,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | content | Content | VueNode | - | - |
 | footer | Footer content, set as `footer: null` when you don't need default buttons | VueNode \| (params: { originNode: VueNode, extra: { OkBtn: any, CancelBtn: any } }) => any | - | - |
 | getContainer | Return the mount node for Modal | string \| HTMLElement \| (() => HTMLElement) \| false | document.body | - |
-| icon | Custom icon | VueNode | &lt;ExclamationCircleFilled /> | - |
+| icon | Custom icon | VueNode | &lt;CircleAlert /> | - |
 | keyboard | Whether support press esc to close | boolean | true | - |
 | mask | Mask effect | boolean \| [MaskType](#masktype) | true | - |
 | maskClosable | Whether to close the modal dialog when the mask is clicked | boolean | false | - |

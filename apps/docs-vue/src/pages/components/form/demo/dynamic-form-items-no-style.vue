@@ -7,7 +7,8 @@ Combine fields with noStyle form items.
 </docs>
 
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
+
+import { CircleMinus, Plus } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -49,7 +50,7 @@ function removeItem(index: number) {
           >
             <sue-input v-model:value="item.last" placeholder="Last Name" />
           </sue-form-item>
-          <MinusCircleOutlined @click="removeItem(index)" />
+          <CircleMinus @click="removeItem(index)" />
         </sue-space>
       </sue-space>
     </sue-form-item>
@@ -57,7 +58,7 @@ function removeItem(index: number) {
     <sue-form-item :label="null">
       <sue-button type="dashed" block @click="addItem">
         <template #icon>
-          <PlusOutlined />
+          <Plus  />
         </template>
         Add field
       </sue-button>

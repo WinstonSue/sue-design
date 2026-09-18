@@ -39,7 +39,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | shape | Setting button shape of children | `circle` \| `square` | `circle` | - |
 | trigger | Which action can trigger menu open/close | `click` \| `hover` | - | - |
 | open | Whether the menu is visible or not, use it with trigger | boolean | - | - |
-| closeIcon | Customize close button icon | VueNode | `<CloseOutlined />` | - |
+| closeIcon | Customize close button icon | VueNode | `<X />` | - |
 | placement | Customize menu animation placement | `top` \| `left` \| `right` \| `bottom` | `top` | - |
 
 #### Events 

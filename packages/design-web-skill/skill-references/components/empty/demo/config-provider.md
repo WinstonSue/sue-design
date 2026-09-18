@@ -8,7 +8,7 @@ Use ConfigProvider to customize empty content.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const customize = ref(true)
@@ -19,7 +19,7 @@ function renderEmpty() {
     'div',
     { style: { textAlign: 'center' } },
     [
-      h(SmileOutlined, { style: { fontSize: '20px' } }),
+      h(Smile, { style: { fontSize: '20px' } }),
       h('p', 'Data Not Found'),
     ],
   )
@@ -55,7 +55,7 @@ const renderTransferItem = (item: any) => item.title
     </sue-space>
     <!--    <template #renderEmpty> -->
     <!--      <div style="text-align: center"> -->
-    <!--        <SmileOutlined style="font-size: 20px" /> -->
+    <!--        <Smile style="font-size: 20px" /> -->
     <!--        <p>Data Not Found</p> -->
     <!--      </div> -->
     <!--    </template> -->

@@ -1,5 +1,6 @@
+import { SquareX } from 'lucide-react'
 import React, { useState } from 'react';
-import { CloseSquareFilled } from '@ant-design/icons';
+;
 import { Mentions } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -12,7 +13,7 @@ const App: React.FC = () => {
       <Mentions
         value={value}
         onChange={setValue}
-        allowClear={{ clearIcon: <CloseSquareFilled /> }}
+        allowClear={{ clearIcon: <SquareX  /> }}
       />
       <br />
       <br />

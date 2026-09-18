@@ -51,7 +51,8 @@ function toggle() {
 带有文字和图标。
 ```vue
 <script setup lang="ts">
-import { CheckOutlined, CloseOutlined } from '@sue/design-web-vue'
+
+import { Check, X } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const checked = shallowRef(true)
@@ -65,10 +66,10 @@ const checked2 = shallowRef(true)
     <sue-switch v-model:checked="checked1" checked-children="1" un-checked-children="0" />
     <sue-switch v-model:checked="checked2">
       <template #checkedChildren>
-        <CheckOutlined />
+        <Check  />
       </template>
       <template #unCheckedChildren>
-        <CloseOutlined />
+        <X  />
       </template>
     </sue-switch>
   </sue-space>

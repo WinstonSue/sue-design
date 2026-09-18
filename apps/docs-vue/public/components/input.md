@@ -24,7 +24,8 @@ const value = ref()
 There are three sizes of an Input box: `large` (40px), `medium` (32px) and `small` (24px).
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
+import { User } from '@lucide/vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -34,17 +35,17 @@ const value = ref()
   <sue-flex vertical gap="middle">
     <sue-input v-model:value="value" size="large" placeholder="large size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" placeholder="medium size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" size="small" placeholder="small size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
   </sue-flex>
@@ -72,8 +73,8 @@ const value = ref()
 ### Compact Style
 Use Space.Compact create compact style, See the [Space.Compact](/components/space#spacecompact) documentation for more.
 ```vue
+import { Search as SearchIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
 
 // const options = [
 //   {
@@ -112,7 +113,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     </sue-space-compact> -->
     <sue-space-compact size="large">
       <sue-space-addon>
-        <SearchOutlined />
+        <SearchIcon  />
       </sue-space-addon>
       <sue-input placeholder="large size" />
       <sue-input placeholder="another input" />
@@ -123,8 +124,8 @@ import { SearchOutlined } from '@sue/design-web-vue'
 ### Search box
 Example of creating a search box by grouping a standard input with a search button.
 ```vue
+import { Volume2 } from '@lucide/vue'
 <script setup lang="ts">
-import { AudioOutlined } from '@sue/design-web-vue'
 
 function onSearch(value: string, _e?: Event, info?: { source?: string }) {
   console.log(info?.source, value)
@@ -155,7 +156,7 @@ function onSearch(value: string, _e?: Event, info?: { source?: string }) {
       @search="onSearch"
     >
       <template #suffix>
-        <AudioOutlined style="font-size: 16px; color: #1677ff;" />
+        <Volume2 style="font-size: 16px; color: #1677ff;" />
       </template>
     </sue-input-search>
   </sue-space>
@@ -328,19 +329,20 @@ const title = computed(() => {
 ### prefix and suffix
 Add a prefix or suffix icons inside input.
 ```vue
+import { Info, Lock, User } from '@lucide/vue'
 <script setup lang="ts">
-import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <div>
     <sue-input placeholder="Enter your username">
       <template #prefix>
-        <UserOutlined style="color: rgba(0, 0, 0, 0.25);" />
+        <User style="color: rgba(0, 0, 0, 0.25);" />
       </template>
       <template #suffix>
         <sue-tooltip title="Extra information">
-          <InfoCircleOutlined style="color: rgba(0, 0, 0, 0.45);" />
+          <Info style="color: rgba(0, 0, 0, 0.45);" />
         </sue-tooltip>
       </template>
     </sue-input>
@@ -354,7 +356,7 @@ import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-
     <br>
     <sue-input-password placeholder="input password support suffix">
       <template #suffix>
-        <LockOutlined />
+        <Lock  />
       </template>
     </sue-input-password>
   </div>
@@ -364,7 +366,8 @@ import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-
 Input type of password.
 ```vue
 <script setup lang="ts">
-import { EyeInvisibleOutlined, EyeTwoTone } from '@sue/design-web-vue'
+
+import { Eye, EyeOff } from '@lucide/vue'
 import { ref } from 'vue'
 
 const passwordVisible = ref(false)
@@ -375,8 +378,8 @@ const passwordVisible = ref(false)
     <sue-input-password placeholder="input password" />
     <sue-input-password placeholder="input password">
       <template #iconRender="{ visible }">
-        <EyeTwoTone v-if="visible" />
-        <EyeInvisibleOutlined v-else />
+        <Eye v-if="visible" />
+        <EyeOff v-else />
       </template>
     </sue-input-password>
     <sue-space>
@@ -478,8 +481,9 @@ const value3 = ref('🔥antdv')
 ### Status
 Add status to Input with `status`, which could be `error` or `warning`.
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -488,12 +492,12 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     <sue-input status="warning" placeholder="Warning" />
     <sue-input status="error" placeholder="Error with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock  />
       </template>
     </sue-input>
     <sue-input status="warning" placeholder="Warning with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock  />
       </template>
     </sue-input>
   </sue-space>
@@ -727,7 +731,7 @@ Supports all props of `Input`.
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | classes | Semantic DOM class | Record&lt;[SemanticDOM](#semantic-password), string&gt; | - | - |
-| iconRender | Custom toggle button | (visible) =&gt; VueNode | (visible) =&gt; (visible ? &lt;EyeOutlined /> : &lt;EyeInvisibleOutlined />) | - |
+| iconRender | Custom toggle button | (visible) =&gt; VueNode | (visible) =&gt; (visible ? &lt;Eye /> : &lt;EyeOff />) | - |
 | styles | Semantic DOM style | Record&lt;[SemanticDOM](#semantic-password), CSSProperties&gt; | - | - |
 | visibilityToggle | Whether show toggle button or control password visible | boolean \| [VisibilityToggle](#visibilitytoggle) | true | - |
 

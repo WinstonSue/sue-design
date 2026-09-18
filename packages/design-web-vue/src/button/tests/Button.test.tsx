@@ -1,4 +1,4 @@
-import { SearchOutlined } from '../../_util/icons'
+import { Search as SearchIcon } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import Button from '..'
@@ -128,27 +128,27 @@ describe('button', () => {
   it('should render icon', () => {
     const wrapper = mount(Button, {
       props: {
-        icon: h(SearchOutlined),
+        icon: h(SearchIcon),
       },
       slots: { default: () => 'Search' },
     })
-    expect(wrapper.find('.anticon-search').exists()).toBe(true)
+    expect(wrapper.find('.lucide-search').exists()).toBe(true)
   })
 
   it('should render icon slot', () => {
     const wrapper = mount(Button, {
       slots: {
-        icon: () => h(SearchOutlined),
+        icon: () => h(SearchIcon),
         default: () => 'Search',
       },
     })
-    expect(wrapper.find('.anticon-search').exists()).toBe(true)
+    expect(wrapper.find('.lucide-search').exists()).toBe(true)
   })
 
   it('should support icon placement end', () => {
     const wrapper = mount(Button, {
       props: {
-        icon: h(SearchOutlined),
+        icon: h(SearchIcon),
         iconPlacement: 'end',
       },
       slots: { default: () => 'Search' },
@@ -160,7 +160,7 @@ describe('button', () => {
     const wrapper = mount(Button, {
       props: {
         shape: 'circle',
-        icon: h(SearchOutlined),
+        icon: h(SearchIcon),
       },
     })
     expect(wrapper.find('.sue-btn-circle').exists()).toBe(true)
@@ -261,7 +261,7 @@ describe('button', () => {
 
   it('should match icon button snapshot', () => {
     const wrapper = mount(() => (
-      <Button type="primary" shape="circle" icon={h(SearchOutlined)} />
+      <Button type="primary" shape="circle" icon={h(SearchIcon)} />
     ))
     expect(wrapper.html()).toMatchSnapshot()
   })

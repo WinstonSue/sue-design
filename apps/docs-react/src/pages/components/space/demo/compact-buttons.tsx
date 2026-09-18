@@ -1,38 +1,28 @@
+import { Download, Ellipsis, Heart, Mail, MessageSquare, Share2, Smartphone, Star, ThumbsUp, TriangleAlert } from 'lucide-react'
 import React from 'react';
-import {
-  CommentOutlined,
-  DownloadOutlined,
-  EllipsisOutlined,
-  HeartOutlined,
-  LikeOutlined,
-  MailOutlined,
-  MobileOutlined,
-  ShareAltOutlined,
-  StarOutlined,
-  WarningOutlined,
-} from '@ant-design/icons';
+;
 import { Button, Dropdown, Space, Tooltip } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <div>
     <Space.Compact block>
       <Tooltip title="Like">
-        <Button icon={<LikeOutlined />} />
+        <Button icon={<ThumbsUp  />} />
       </Tooltip>
       <Tooltip title="Comment">
-        <Button icon={<CommentOutlined />} />
+        <Button icon={<MessageSquare  />} />
       </Tooltip>
       <Tooltip title="Star">
-        <Button icon={<StarOutlined />} />
+        <Button icon={<Star  />} />
       </Tooltip>
       <Tooltip title="Heart">
-        <Button icon={<HeartOutlined />} />
+        <Button icon={<Heart  />} />
       </Tooltip>
       <Tooltip title="Share">
-        <Button icon={<ShareAltOutlined />} />
+        <Button icon={<Share2  />} />
       </Tooltip>
       <Tooltip title="Download">
-        <Button icon={<DownloadOutlined />} />
+        <Button icon={<Download  />} />
       </Tooltip>
       <Dropdown
         placement="bottomRight"
@@ -41,23 +31,23 @@ const App: React.FC = () => (
             {
               key: '1',
               label: 'Report',
-              icon: <WarningOutlined />,
+              icon: <TriangleAlert  />,
             },
             {
               key: '2',
               label: 'Mail',
-              icon: <MailOutlined />,
+              icon: <Mail  />,
             },
             {
               key: '3',
               label: 'Mobile',
-              icon: <MobileOutlined />,
+              icon: <Smartphone  />,
             },
           ],
         }}
         trigger={['click']}
       >
-        <Button icon={<EllipsisOutlined />} />
+        <Button icon={<Ellipsis  />} />
       </Dropdown>
     </Space.Compact>
     <br />
@@ -67,10 +57,10 @@ const App: React.FC = () => (
       <Button type="primary">Button 3</Button>
       <Button type="primary">Button 4</Button>
       <Tooltip title="Tooltip">
-        <Button type="primary" icon={<DownloadOutlined />} disabled />
+        <Button type="primary" icon={<Download  />} disabled />
       </Tooltip>
       <Tooltip title="Tooltip">
-        <Button type="primary" icon={<DownloadOutlined />} />
+        <Button type="primary" icon={<Download  />} />
       </Tooltip>
     </Space.Compact>
     <br />
@@ -79,10 +69,10 @@ const App: React.FC = () => (
       <Button>Button 2</Button>
       <Button>Button 3</Button>
       <Tooltip title="Tooltip">
-        <Button icon={<DownloadOutlined />} disabled />
+        <Button icon={<Download  />} disabled />
       </Tooltip>
       <Tooltip title="Tooltip">
-        <Button icon={<DownloadOutlined />} />
+        <Button icon={<Download  />} />
       </Tooltip>
       <Button type="primary">Button 4</Button>
       <Dropdown
@@ -105,7 +95,7 @@ const App: React.FC = () => (
         }}
         trigger={['click']}
       >
-        <Button type="primary" icon={<EllipsisOutlined />} />
+        <Button type="primary" icon={<Ellipsis  />} />
       </Dropdown>
     </Space.Compact>
   </div>

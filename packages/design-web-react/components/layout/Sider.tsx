@@ -1,8 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight, Menu as MenuIcon } from 'lucide-react'
 import * as React from 'react';
 import { useContext, useEffect, useRef, useState } from 'react';
-import BarsOutlined from '@ant-design/icons/BarsOutlined';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
-import RightOutlined from '@ant-design/icons/RightOutlined';
+
 import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -203,15 +203,15 @@ const Sider = React.forwardRef<HTMLDivElement, SiderProps>((props, ref) => {
         )}
         style={zeroWidthTriggerStyle}
       >
-        {trigger || <BarsOutlined />}
+        {trigger || <SueIcon icon={MenuIcon} />}
       </span>
     ) : null;
 
   const reverseIcon = (direction === 'rtl') === !reverseArrow;
 
   const iconObj = {
-    expanded: reverseIcon ? <RightOutlined /> : <LeftOutlined />,
-    collapsed: reverseIcon ? <LeftOutlined /> : <RightOutlined />,
+    expanded: reverseIcon ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />,
+    collapsed: reverseIcon ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />,
   };
 
   const status = collapsed ? 'collapsed' : 'expanded';

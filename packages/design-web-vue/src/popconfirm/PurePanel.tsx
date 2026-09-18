@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
 import type { PopconfirmProps, PopconfirmSemanticClassNames, PopconfirmSemanticStyles } from '.'
 import type { ButtonProps } from '../button'
-import { ExclamationCircleFilled } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { computed, defineComponent } from 'vue'
 import ActionButton from '../_util/ActionButton'
@@ -48,7 +49,7 @@ export const Overlay = defineComponent<OverlayProps>(
     return () => {
       const {
         prefixCls,
-        icon = <ExclamationCircleFilled />,
+        icon = <SueIcon icon={CircleAlert} />,
         title,
         description,
         cancelText,

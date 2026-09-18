@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown, ChevronUp } from 'lucide-react'
 import * as React from 'react';
-import CaretDownOutlined from '@ant-design/icons/CaretDownOutlined';
-import CaretUpOutlined from '@ant-design/icons/CaretUpOutlined';
+
 import { KeyCode } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -144,14 +145,12 @@ const injectSorter = <RecordType extends AnyObject = AnyObject>(
         sorter = column.sortIcon({ sortOrder });
       } else {
         const upNode: React.ReactNode = sortDirections.includes(ASCEND) && (
-          <CaretUpOutlined
-            className={clsx(`${prefixCls}-column-sorter-up`, { active: sortOrder === ASCEND })}
-          />
+          <SueIcon icon={ChevronUp}
+            className={clsx(`${prefixCls}-column-sorter-up`, { active: sortOrder === ASCEND })} />
         );
         const downNode: React.ReactNode = sortDirections.includes(DESCEND) && (
-          <CaretDownOutlined
-            className={clsx(`${prefixCls}-column-sorter-down`, { active: sortOrder === DESCEND })}
-          />
+          <SueIcon icon={ChevronDown}
+            className={clsx(`${prefixCls}-column-sorter-down`, { active: sortOrder === DESCEND })} />
         );
         sorter = (
           <span

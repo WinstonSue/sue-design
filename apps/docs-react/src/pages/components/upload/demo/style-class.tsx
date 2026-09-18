@@ -1,5 +1,6 @@
+import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import { Button, Flex, Upload } from '@sue/design-web-react';
 import type { GetProp, UploadProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -83,10 +84,10 @@ const App: React.FC = () => {
   return (
     <Flex gap="large" vertical>
       <Upload {...uploadProps} styles={stylesObject}>
-        <Button icon={<UploadOutlined />}>Upload</Button>
+        <Button icon={<UploadIcon  />}>Upload</Button>
       </Upload>
       <Upload {...uploadProps} styles={stylesFn} multiple>
-        <Button icon={<UploadOutlined />}>Upload</Button>
+        <Button icon={<UploadIcon  />}>Upload</Button>
       </Upload>
     </Flex>
   );

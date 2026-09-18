@@ -1,3 +1,4 @@
+import { Info, Lock, User } from '@lucide/vue'
 <docs lang="zh-CN">
 在输入框上添加前缀或后缀图标。
 </docs>
@@ -7,18 +8,18 @@ Add a prefix or suffix icons inside input.
 </docs>
 
 <script setup lang="ts">
-import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <div>
     <sue-input placeholder="Enter your username">
       <template #prefix>
-        <UserOutlined style="color: rgba(0, 0, 0, 0.25);" />
+        <User style="color: rgba(0, 0, 0, 0.25);" />
       </template>
       <template #suffix>
         <sue-tooltip title="Extra information">
-          <InfoCircleOutlined style="color: rgba(0, 0, 0, 0.45);" />
+          <Info style="color: rgba(0, 0, 0, 0.45);" />
         </sue-tooltip>
       </template>
     </sue-input>
@@ -32,7 +33,7 @@ import { InfoCircleOutlined, LockOutlined, UserOutlined } from '@sue/design-web-
     <br>
     <sue-input-password placeholder="input password support suffix">
       <template #suffix>
-        <LockOutlined />
+        <Lock  />
       </template>
     </sue-input-password>
   </div>

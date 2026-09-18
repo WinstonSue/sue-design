@@ -284,8 +284,9 @@ function handleOpenChange(value: boolean) {
 ### 自定义 Icon 图标
 自定义提示 `icon`。
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -294,7 +295,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
     description="Are you sure to delete this task?"
   >
     <template #icon>
-      <QuestionCircleOutlined style="color: red" />
+      <CircleHelp style="color: red" />
     </template>
     <sue-button danger>
       Delete
@@ -460,7 +461,7 @@ const stylesFn: PopconfirmProps['styles'] = (info) => {
 | cancelButtonProps | cancel 按钮 props | ButtonProps | - | - |
 | cancelText | 取消按钮文字 | VueNode | `取消` | - |
 | disabled | 阻止点击 Popconfirm 子元素时弹出确认框 | boolean | false | - |
-| icon | 自定义弹出气泡 Icon 图标 | VueNode | &lt;ExclamationCircleFilled /&gt; | - |
+| icon | 自定义弹出气泡 Icon 图标 | VueNode | &lt;CircleAlert /&gt; | - |
 | okButtonProps | ok 按钮 props | ButtonProps | - | - |
 | okText | 确认按钮文字 | VueNode | `确定` | - |
 | okType | 确认按钮类型 | LegacyButtonType | `primary` | - |

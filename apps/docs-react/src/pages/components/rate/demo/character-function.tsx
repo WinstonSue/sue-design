@@ -1,13 +1,14 @@
+import { Frown, Meh, Smile } from 'lucide-react'
 import React from 'react';
-import { FrownOutlined, MehOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import { Flex, Rate } from '@sue/design-web-react';
 
 const customIcons: Record<number, React.ReactNode> = {
-  1: <FrownOutlined />,
-  2: <FrownOutlined />,
-  3: <MehOutlined />,
-  4: <SmileOutlined />,
-  5: <SmileOutlined />,
+  1: <Frown  />,
+  2: <Frown  />,
+  3: <Meh  />,
+  4: <Smile  />,
+  5: <Smile  />,
 };
 
 const App: React.FC = () => (

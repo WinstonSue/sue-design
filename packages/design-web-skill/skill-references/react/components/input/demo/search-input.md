@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Volume2 } from 'lucide-react'
 import React from 'react';
-import { AudioOutlined } from '@ant-design/icons';
+;
 import { Input, Space } from '@sue/design-web-react';
 import type { GetProps } from '@sue/design-web-react';
 
@@ -12,7 +13,7 @@ type SearchProps = GetProps<typeof Input.Search>;
 
 const { Search } = Input;
 
-const suffix = <AudioOutlined style={{ fontSize: 16, color: '#1677ff' }} />;
+const suffix = <Volume2 style={{ fontSize: 16, color: '#1677ff' }} />;
 
 const onSearch: SearchProps['onSearch'] = (value, _e, info) => console.log(info?.source, value);
 

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import type { TableColumnsType } from '@sue/design-web-react';
 import { Badge, Dropdown, Space, Table } from '@sue/design-web-react';
 
@@ -65,7 +66,7 @@ const expandColumns: TableColumnsType<ExpandedDataType> = [
         <a>Stop</a>
         <Dropdown menu={{ items }}>
           <a>
-            More <DownOutlined />
+            More <ChevronDown  />
           </a>
         </Dropdown>
       </Space>

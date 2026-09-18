@@ -15,7 +15,6 @@ import TabNavListWrapper from './TabNavList/Wrapper'
 import TabPanelList from './TabPanelList/index'
 import { getUUid, setUUid } from './utils'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'Tabs',
@@ -50,8 +49,6 @@ export default /*@__PURE__*/_defineComponent({
     indicator: { type: Object, required: false }
   },
   setup(__props: any) {
-
-
 
 const props = __props
 

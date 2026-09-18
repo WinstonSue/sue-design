@@ -114,7 +114,8 @@ Cards usually cooperate with grid column layout in overview page.
 Shows a loading indicator while the contents of the card is being fetched.
 ```vue
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+
+import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 import { ref } from 'vue'
 
 const loading = ref(true)
@@ -125,9 +126,9 @@ const loading = ref(true)
     <sue-switch :checked="!loading" @change="(checked: boolean) => loading = !checked" />
     <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
-        <EditOutlined key="edit" />
-        <SettingOutlined key="setting" />
-        <EllipsisOutlined key="ellipsis" />
+        <Pencil key="edit" />
+        <Settings key="setting" />
+        <Ellipsis key="ellipsis" />
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
@@ -141,9 +142,9 @@ const loading = ref(true)
     </sue-card>
     <sue-card :loading="loading" style="min-width: 300px">
       <template #actions>
-        <EditOutlined key="edit" />
-        <SettingOutlined key="setting" />
-        <EllipsisOutlined key="ellipsis" />
+        <Pencil key="edit" />
+        <Settings key="setting" />
+        <Ellipsis key="ellipsis" />
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
@@ -317,8 +318,9 @@ const content2 = computed(() => contentListNoTitle[activeTabKey2.value])
 ### Support more content configuration
 A Card that supports `cover`, `avatar`, `title` and `description`.
 ```vue
+import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -331,9 +333,9 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
       >
     </template>
     <template #actions>
-      <SettingOutlined key="setting" />
-      <EditOutlined key="edit" />
-      <EllipsisOutlined key="ellipsis" />
+      <Settings key="setting" />
+      <Pencil key="edit" />
+      <Ellipsis key="ellipsis" />
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
@@ -347,8 +349,9 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
 You can customize the [semantic dom](#semantic-dom) style of Card by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
+import { Heart, Pencil, Share2 } from '@lucide/vue'
 import type { CardProps } from '@sue/design-web-vue'
-import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
@@ -418,9 +421,9 @@ const stylesCardMeta = {
         </sue-button>
       </template>
       <template #actions>
-        <HeartOutlined key="heart" style="color: #ff6b6b" />
-        <ShareAltOutlined key="share" style="color: #4ecdc4" />
-        <EditOutlined key="edit" style="color: #45b7d1" />
+        <Heart key="heart" style="color: #ff6b6b" />
+        <Share2 key="share" style="color: #4ecdc4" />
+        <Pencil key="edit" style="color: #45b7d1" />
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
@@ -439,9 +442,9 @@ const stylesCardMeta = {
         </sue-button>
       </template>
       <template #actions>
-        <HeartOutlined key="heart" style="color: #ff6b6b" />
-        <ShareAltOutlined key="share" style="color: #4ecdc4" />
-        <EditOutlined key="edit" style="color: #45b7d1" />
+        <Heart key="heart" style="color: #ff6b6b" />
+        <Share2 key="share" style="color: #4ecdc4" />
+        <Pencil key="edit" style="color: #45b7d1" />
       </template>
       <sue-card-meta
         title="Function Card Meta title"

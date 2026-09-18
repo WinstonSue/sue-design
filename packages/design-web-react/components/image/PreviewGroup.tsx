@@ -1,12 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ArrowLeftRight, ChevronLeft, ChevronRight, RotateCcw, RotateCw, X, ZoomIn, ZoomOut } from 'lucide-react'
 import * as React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
-import RightOutlined from '@ant-design/icons/RightOutlined';
-import RotateLeftOutlined from '@ant-design/icons/RotateLeftOutlined';
-import RotateRightOutlined from '@ant-design/icons/RotateRightOutlined';
-import SwapOutlined from '@ant-design/icons/SwapOutlined';
-import ZoomInOutlined from '@ant-design/icons/ZoomInOutlined';
-import ZoomOutOutlined from '@ant-design/icons/ZoomOutOutlined';
+
 import RcImage from '@rc-component/image';
 import { clsx } from 'clsx';
 
@@ -21,15 +16,15 @@ import usePreviewConfig from './hooks/usePreviewConfig';
 import useStyle from './style';
 
 export const icons = {
-  rotateLeft: <RotateLeftOutlined />,
-  rotateRight: <RotateRightOutlined />,
-  zoomIn: <ZoomInOutlined />,
-  zoomOut: <ZoomOutOutlined />,
-  close: <CloseOutlined />,
-  left: <LeftOutlined />,
-  right: <RightOutlined />,
-  flipX: <SwapOutlined />,
-  flipY: <SwapOutlined rotate={90} />,
+  rotateLeft: <SueIcon icon={RotateCcw} />,
+  rotateRight: <SueIcon icon={RotateCw} />,
+  zoomIn: <SueIcon icon={ZoomIn} />,
+  zoomOut: <SueIcon icon={ZoomOut} />,
+  close: <SueIcon icon={X} />,
+  left: <SueIcon icon={ChevronLeft} />,
+  right: <SueIcon icon={ChevronRight} />,
+  flipX: <SueIcon icon={ArrowLeftRight} />,
+  flipY: <SueIcon icon={ArrowLeftRight} rotate={90} />,
 };
 
 type RcPreviewGroupProps = GetProps<typeof RcImage.PreviewGroup>;
@@ -86,8 +81,8 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
   const memoizedIcons = React.useMemo(
     () => ({
       ...icons,
-      left: direction === 'rtl' ? <RightOutlined /> : <LeftOutlined />,
-      right: direction === 'rtl' ? <LeftOutlined /> : <RightOutlined />,
+      left: direction === 'rtl' ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />,
+      right: direction === 'rtl' ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />,
     }),
     [direction],
   );

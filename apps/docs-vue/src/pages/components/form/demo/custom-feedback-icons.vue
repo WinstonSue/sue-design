@@ -7,8 +7,9 @@ Custom validation feedback icons.
 </docs>
 
 <script setup lang="ts">
+import { Bell, SquareX } from '@lucide/vue'
 import type { FormProps } from '@sue/design-web-vue'
-import { AlertFilled, CloseSquareFilled } from '@sue/design-web-vue'
+
 import { Tooltip } from '@sue/design-web-vue'
 import { h, reactive } from 'vue'
 
@@ -30,7 +31,7 @@ const feedbackIcons: FormProps['feedbackIcons'] = ({ errors }) => ({
       title: renderErrors(errors),
     },
     {
-      default: () => h(CloseSquareFilled),
+      default: () => h(SquareX),
     },
   ),
 })
@@ -44,7 +45,7 @@ function customItemIcons({ errors }: { errors?: string[] }) {
         title: renderErrors(errors),
       },
       {
-        default: () => h(AlertFilled),
+        default: () => h(Bell),
       },
     ),
     success: false,

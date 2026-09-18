@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from '@lucide/vue'
 import type { ComputedRef } from 'vue'
 
 import type { TimelineItemType, TimelineMode } from './Timeline'
-import { LoadingOutlined } from '../_util/icons'
 import { classNames as clsx } from '../_util/core'
 import { computed } from 'vue'
 import { genCssVar } from '../theme/util/genStyleUtils'
@@ -62,7 +63,7 @@ function useItems(
 
       let mergedIcon = icon
       if (!mergedIcon && loading) {
-        mergedIcon = <LoadingOutlined />
+        mergedIcon = <SueIcon icon={Loader2} spin />
       }
 
       return {

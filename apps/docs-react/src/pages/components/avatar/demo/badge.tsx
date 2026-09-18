@@ -1,14 +1,15 @@
+import { User } from 'lucide-react'
 import React from 'react';
-import { UserOutlined } from '@ant-design/icons';
+;
 import { Avatar, Badge, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space size={24}>
     <Badge count={1}>
-      <Avatar shape="square" icon={<UserOutlined />} />
+      <Avatar shape="square" icon={<User  />} />
     </Badge>
     <Badge dot>
-      <Avatar shape="square" icon={<UserOutlined />} />
+      <Avatar shape="square" icon={<User  />} />
     </Badge>
   </Space>
 );

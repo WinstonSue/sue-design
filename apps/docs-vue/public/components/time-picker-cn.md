@@ -267,7 +267,8 @@ TimePicker 形态变体，可选 `outlined` `filled` `borderless` `underlined` �
 自定义前缀 `prefix` 和后缀图标 `suffixIcon`。
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 
@@ -287,17 +288,17 @@ function onChange(time: any, timeString: string) {
       @change="onChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-time-picker>
     <sue-time-picker>
       <template #prefix>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-time-picker>
     <sue-time-range-picker>
       <template #prefix>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-time-range-picker>
   </sue-space>

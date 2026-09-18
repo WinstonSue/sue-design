@@ -1,6 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { X } from 'lucide-react'
 import type { ReactNode } from 'react';
 import React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
+
 import { pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -61,7 +63,7 @@ const TourPanel: React.FC<TourPanelProps> = (props) => {
       aria-label={contextLocaleGlobal?.close}
       {...ariaProps}
     >
-      {closable?.closeIcon || <CloseOutlined className={`${prefixCls}-close-icon`} />}
+      {closable?.closeIcon || <SueIcon icon={X} className={`${prefixCls}-close-icon`} />}
     </button>
   );
 

@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-upload) style of Upload component
 </docs>
 
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -77,7 +77,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>
@@ -92,7 +92,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>

@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { AlertOutlined, BugOutlined, BulbOutlined } from '@sue/design-web-vue'
+import { Bell, Bug, Lightbulb } from '@lucide/vue'
 import { FloatButton } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
@@ -28,15 +28,15 @@ const semantics = computed(() => [
 
 const items = [
   {
-    icon: h(AlertOutlined),
+    icon: h(Bell),
     content: 'warn',
   },
   {
-    icon: h(BugOutlined),
+    icon: h(Bug),
     content: 'bug',
   },
   {
-    icon: h(BulbOutlined),
+    icon: h(Lightbulb),
     content: 'idea',
   },
 ]

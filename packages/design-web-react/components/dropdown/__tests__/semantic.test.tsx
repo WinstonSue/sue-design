@@ -1,7 +1,7 @@
 import React from 'react';
 import type { MenuProps } from '../../menu';
 import Dropdown from '..';
-import { SaveOutlined } from '@ant-design/icons';
+import { Save } from 'lucide-react';
 import { render } from '../../../tests/utils';
 
 describe('Dropdown.Semantic', () => {
@@ -15,12 +15,12 @@ describe('Dropdown.Semantic', () => {
           {
             key: '1-1',
             label: '1st menu item',
-            icon: <SaveOutlined />,
+            icon: <Save />,
           },
           {
             key: '1-2',
             label: '2nd menu item',
-            icon: <SaveOutlined />,
+            icon: <Save />,
           },
         ],
       },

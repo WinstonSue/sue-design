@@ -1,9 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown, File, Loader2, SquareMinus, SquarePlus } from 'lucide-react'
 import * as React from 'react';
-import CaretDownFilled from '@ant-design/icons/CaretDownFilled';
-import FileOutlined from '@ant-design/icons/FileOutlined';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
-import MinusSquareOutlined from '@ant-design/icons/MinusSquareOutlined';
-import PlusSquareOutlined from '@ant-design/icons/PlusSquareOutlined';
+
 import { clsx } from 'clsx';
 
 import { isFunction, isPlainObject } from '../../_util/is';
@@ -27,7 +25,7 @@ const SwitcherIconCom: React.FC<SwitcherIconProps> = (props) => {
     if (React.isValidElement(switcherLoadingIcon)) {
       return switcherLoadingIcon;
     }
-    return <LoadingOutlined className={`${prefixCls}-switcher-loading-icon`} />;
+    return <SueIcon icon={Loader2} spin className={`${prefixCls}-switcher-loading-icon`} />;
   }
   let showLeafIcon: boolean | TreeLeafIcon;
   if (isPlainObject(showLine)) {
@@ -53,7 +51,7 @@ const SwitcherIconCom: React.FC<SwitcherIconProps> = (props) => {
     }
 
     return showLeafIcon ? (
-      <FileOutlined className={`${prefixCls}-switcher-line-icon`} />
+      <SueIcon icon={File} className={`${prefixCls}-switcher-line-icon`} />
     ) : (
       <span className={`${prefixCls}-switcher-leaf-line`} />
     );
@@ -78,12 +76,12 @@ const SwitcherIconCom: React.FC<SwitcherIconProps> = (props) => {
 
   if (showLine) {
     return expanded ? (
-      <MinusSquareOutlined className={`${prefixCls}-switcher-line-icon`} />
+      <SueIcon icon={SquareMinus} className={`${prefixCls}-switcher-line-icon`} />
     ) : (
-      <PlusSquareOutlined className={`${prefixCls}-switcher-line-icon`} />
+      <SueIcon icon={SquarePlus} className={`${prefixCls}-switcher-line-icon`} />
     );
   }
-  return <CaretDownFilled className={switcherCls} />;
+  return <SueIcon icon={ChevronDown} className={switcherCls} />;
 };
 
 export default SwitcherIconCom;

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { GripVertical } from 'lucide-react'
 import React, { useContext, useMemo } from 'react';
-import { HolderOutlined } from '@ant-design/icons';
+;
 import type { DragEndEvent } from '@dnd-kit/core';
 import { DndContext } from '@dnd-kit/core';
 import type { SyntheticListenerMap } from '@dnd-kit/core/dist/hooks/utilities';
@@ -39,7 +40,7 @@ const DragHandle: React.FC = () => {
     <Button
       type="text"
       size="small"
-      icon={<HolderOutlined />}
+      icon={<GripVertical  />}
       style={{ cursor: 'move' }}
       ref={setActivatorNodeRef}
       {...listeners}

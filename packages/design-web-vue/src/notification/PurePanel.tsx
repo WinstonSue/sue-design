@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, X } from '@lucide/vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
 import type {
@@ -5,7 +7,6 @@ import type {
   NotificationSemanticClassNames,
   NotificationSemanticStyles,
 } from './interface'
-import { CheckCircleFilled, CloseCircleFilled, CloseOutlined, ExclamationCircleFilled, InfoCircleFilled } from '../_util/icons'
 import { Notification } from './core'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -34,7 +35,7 @@ export function getCloseIcon(prefixCls: string, closeIcon?: VueNode): VueNode {
   if (closeIcon === null || closeIcon === false) {
     return null
   }
-  return closeIcon || <CloseOutlined class={`${prefixCls}-close-icon`} />
+  return closeIcon || <SueIcon icon={X} class={`${prefixCls}-close-icon`} />
 }
 
 export interface PureContentProps {
@@ -50,10 +51,10 @@ export interface PureContentProps {
 }
 
 export const TypeIcon: Record<IconType, any> = {
-  success: CheckCircleFilled,
-  info: InfoCircleFilled,
-  error: CloseCircleFilled,
-  warning: ExclamationCircleFilled,
+  success: CircleCheck,
+  info: Info,
+  error: CircleX,
+  warning: CircleAlert,
 }
 
 const typeToIcon = TypeIcon
@@ -66,7 +67,7 @@ export function resolveIconNode(
     return icon
   }
   if (type && typeToIcon[type]) {
-    return createVNode(typeToIcon[type])
+    return createVNode(SueIcon, { icon: typeToIcon[type] })
   }
   return null
 }
@@ -218,7 +219,7 @@ const PurePanel = defineComponent<PurePanelProps>(
       computed(() => {
         return {
           closable: true,
-          closeIcon: <CloseOutlined class={`${prefixCls.value}-close-icon`} />,
+          closeIcon: <SueIcon icon={X} class={`${prefixCls.value}-close-icon`} />,
           closeIconRender: (icon: any) => getCloseIcon(prefixCls.value, icon as any),
         } as any
       }),

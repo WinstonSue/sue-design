@@ -7,13 +7,14 @@ Round shape of Segmented.
 </docs>
 
 <script setup lang="ts">
-import { MoonOutlined, SunOutlined } from '@sue/design-web-vue'
+
+import { Moon, Sun } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const size = shallowRef<any>('medium')
 const iconObj: Record<string, any> = {
-  light: SunOutlined,
-  dark: MoonOutlined,
+  light: Sun,
+  dark: Moon,
 }
 </script>
 

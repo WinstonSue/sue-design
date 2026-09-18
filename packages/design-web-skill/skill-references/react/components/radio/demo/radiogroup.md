@@ -3,13 +3,9 @@
 ## Source
 
 ```tsx
+import { ChartColumn, ChartLine, ChartPie, ChartScatter } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  BarChartOutlined,
-  DotChartOutlined,
-  LineChartOutlined,
-  PieChartOutlined,
-} from '@ant-design/icons';
+;
 import type { RadioChangeEvent } from '@sue/design-web-react';
 import { Flex, Radio } from '@sue/design-web-react';
 
@@ -30,7 +26,7 @@ const App: React.FC = () => {
           className: 'option-1',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <LineChartOutlined style={{ fontSize: 18 }} />
+              <ChartLine style={{ fontSize: 18 }} />
               LineChart
             </Flex>
           ),
@@ -40,7 +36,7 @@ const App: React.FC = () => {
           className: 'option-2',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <DotChartOutlined style={{ fontSize: 18 }} />
+              <ChartScatter style={{ fontSize: 18 }} />
               DotChart
             </Flex>
           ),
@@ -50,7 +46,7 @@ const App: React.FC = () => {
           className: 'option-3',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <BarChartOutlined style={{ fontSize: 18 }} />
+              <ChartColumn style={{ fontSize: 18 }} />
               BarChart
             </Flex>
           ),
@@ -60,7 +56,7 @@ const App: React.FC = () => {
           className: 'option-4',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <PieChartOutlined style={{ fontSize: 18 }} />
+              <ChartPie style={{ fontSize: 18 }} />
               PieChart
             </Flex>
           ),

@@ -1,8 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, TriangleAlert } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import WarningFilled from '@ant-design/icons/WarningFilled';
+
 import { pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -18,10 +17,10 @@ import useStyle from './style';
 import unauthorized from './unauthorized';
 
 export const IconMap = {
-  success: CheckCircleFilled,
-  error: CloseCircleFilled,
-  info: ExclamationCircleFilled,
-  warning: WarningFilled,
+  success: CircleCheck,
+  error: CircleX,
+  info: CircleAlert,
+  warning: TriangleAlert,
 };
 
 export const ExceptionMap = {
@@ -106,8 +105,8 @@ const Icon: React.FC<IconProps> = ({ icon, status, className, style }) => {
     );
   }
 
-  const iconNode = React.createElement(
-    IconMap[status as Exclude<ResultStatusType, ExceptionStatusType>],
+  const iconNode = (
+    <SueIcon icon={IconMap[status as Exclude<ResultStatusType, ExceptionStatusType>]} />
   );
 
   if (icon === null || icon === false) {

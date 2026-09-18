@@ -284,8 +284,9 @@ function handleOpenChange(value: boolean) {
 ### Customize icon
 Set `icon` props to customize the icon.
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -294,7 +295,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
     description="Are you sure to delete this task?"
   >
     <template #icon>
-      <QuestionCircleOutlined style="color: red" />
+      <CircleHelp style="color: red" />
     </template>
     <sue-button danger>
       Delete
@@ -460,7 +461,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | cancelButtonProps | The cancel button props | ButtonProps | - | - |
 | cancelText | The text of the Cancel button | VueNode | `Cancel` | - |
 | disabled | Whether to show popconfirm when clicking its children node | boolean | false | - |
-| icon | Customize icon of confirmation | VueNode | &lt;ExclamationCircleFilled /&gt; | - |
+| icon | Customize icon of confirmation | VueNode | &lt;CircleAlert /&gt; | - |
 | okButtonProps | The ok button props | ButtonProps | - | - |
 | okText | The text of the Confirm button | VueNode | `OK` | - |
 | okType | Button `type` of the Confirm button | LegacyButtonType | `primary` | - |

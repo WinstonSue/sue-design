@@ -176,7 +176,8 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 提供可编辑的交互能力。
 ```vue
 <script setup lang="ts">
-import { HighlightOutlined } from '@sue/design-web-vue'
+
+import { Highlighter } from '@lucide/vue'
 import { computed, h, ref } from 'vue'
 
 const editableStr = ref('This is an editable text.')
@@ -235,7 +236,7 @@ function onRadioChange(e: any) {
   </sue-editable-paragraph>
   <sue-editable-paragraph
     :editable="{
-      icon: h(HighlightOutlined),
+      icon: h(Highlighter),
       tooltip: 'click to edit text',
       onChange: (val: string) => customIconStr = val,
     }"
@@ -304,11 +305,12 @@ function onRadioChange(e: any) {
 提供可复制的交互能力。
 ```vue
 <script setup lang="ts">
-import { SmileFilled, SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
 const customCopyConfig = {
-  icon: [h(SmileOutlined), h(SmileFilled)],
+  icon: [h(Smile), h(Smile)],
   tooltips: ['click here', 'you clicked!!'],
 }
 
@@ -555,7 +557,7 @@ function onEllipsis(ellipsis: boolean) {
 | autoSize | `autoSize` 属性的 textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - |
 | bordered | 编辑态 textarea 是否显示边框 | boolean | false |
 | editing | 控制是否是编辑中状态 | boolean | false |
-| icon | 自定义编辑图标 | VueNode | &lt;EditOutlined /&gt; |
+| icon | 自定义编辑图标 | VueNode | &lt;Pencil /&gt; |
 | maxLength | 编辑中文本域最大长度 | number | - |
 | tooltip | 自定义提示文本，为 false 时关闭 | VueNode | `编辑` |
 | text | 显式地指定编辑文案，为空时将隐式地使用 children | string | - |

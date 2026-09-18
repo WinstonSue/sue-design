@@ -9,7 +9,7 @@ A loading indicator can be added to a button by setting the `loading` property.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined } from '@sue/design-web-vue'
+import { ChevronDown, Ellipsis } from '@lucide/vue'
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [
@@ -42,7 +42,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -54,7 +54,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -66,7 +66,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -78,7 +78,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button>
           <template #icon>
-            <DownOutlined />
+            <ChevronDown />
           </template>
         </sue-button>
       </sue-dropdown>

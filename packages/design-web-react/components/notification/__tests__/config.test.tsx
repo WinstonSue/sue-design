@@ -103,7 +103,7 @@ describe('notification.config', () => {
     notification.open({ title: 'Notification message' });
     await awaitPromise();
     expect(document.querySelectorAll('.ant-message')).toHaveLength(0);
-    expect(document.querySelectorAll('.anticon-close')).toHaveLength(0);
+    expect(document.querySelectorAll('.lucide-x')).toHaveLength(0);
     expect(document.querySelectorAll('.test-notification')).toHaveLength(1);
     expect(document.querySelectorAll('.icon-close')).toHaveLength(1);
     ConfigProvider.config({ holderRender: undefined });

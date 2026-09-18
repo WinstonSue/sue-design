@@ -1,3 +1,4 @@
+import { CircleCheck } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import Progress from '..'
 import { mount } from '/@tests/utils'
@@ -310,9 +311,9 @@ describe('progress', () => {
     const wrapper = mount(Progress, {
       props: { percent: 50, status: 'success' },
     })
-    // CheckCircleFilled icon should be rendered in indicator
+    // CircleCheck icon should be rendered in indicator
     const indicator = wrapper.find('.sue-progress-indicator')
-    expect(indicator.find('.anticon').exists()).toBe(true)
+    expect(indicator.find('.sue-icon').exists()).toBe(true)
   })
 
   it('shows icon for exception status on line', () => {
@@ -320,21 +321,21 @@ describe('progress', () => {
       props: { percent: 50, status: 'exception' },
     })
     const indicator = wrapper.find('.sue-progress-indicator')
-    expect(indicator.find('.anticon').exists()).toBe(true)
+    expect(indicator.find('.sue-icon').exists()).toBe(true)
   })
 
   it('shows icon for success on circle', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 100, status: 'success' },
     })
-    expect(wrapper.find('.anticon-check').exists()).toBe(true)
+    expect(wrapper.find('.lucide-check').exists()).toBe(true)
   })
 
   it('shows icon for exception on circle', () => {
     const wrapper = mount(Progress, {
       props: { type: 'circle', percent: 50, status: 'exception' },
     })
-    expect(wrapper.find('.anticon-close').exists()).toBe(true)
+    expect(wrapper.find('.lucide-x').exists()).toBe(true)
   })
 
   // ========================= Snapshot =========================

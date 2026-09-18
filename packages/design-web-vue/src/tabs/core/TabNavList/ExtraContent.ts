@@ -7,7 +7,6 @@ import RenderComponent from '../../../_util/core/RenderComponent'
 import { ensureValidVNode } from '../../../_util/core/vnode'
 import { computed, isVNode, ref, toRefs } from 'vue'
 
-
 export default /*@__PURE__*/_defineComponent({
   __name: 'ExtraContent',
   props: {

@@ -1,6 +1,6 @@
 {
   "name": "@sue/design-web-skill",
-  "version": "0.0.5-beta.3",
+  "version": "0.0.5",
   "description": "Sue Design Web skills：Vue3 TSX 与 React 执行策略及组件 API 资料库",
   "type": "module",
   "bin": {

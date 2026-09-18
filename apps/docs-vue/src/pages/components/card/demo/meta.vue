@@ -1,3 +1,4 @@
+import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 <docs lang="zh-CN">
 一种支持封面、头像、标题和描述信息的卡片。
 </docs>
@@ -7,7 +8,7 @@ A Card that supports `cover`, `avatar`, `title` and `description`.
 </docs>
 
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -20,9 +21,9 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
       >
     </template>
     <template #actions>
-      <SettingOutlined key="setting" />
-      <EditOutlined key="edit" />
-      <EllipsisOutlined key="ellipsis" />
+      <Settings key="setting" />
+      <Pencil key="edit" />
+      <Ellipsis key="ellipsis" />
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>

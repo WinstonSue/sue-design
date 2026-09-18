@@ -23,12 +23,12 @@ const value = ref('Daily')
 ### 垂直方向
 垂直方向。
 ```vue
+import { LayoutGrid, Menu as MenuIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
 
 const iconObj: Record<string, any> = {
-  List: BarsOutlined,
-  Kanban: AppstoreOutlined,
+  List: Menu,
+  Kanban: LayoutGrid,
 }
 </script>
 
@@ -64,13 +64,14 @@ const value = ref(data[0])
 胶囊型的 Segmented。
 ```vue
 <script setup lang="ts">
-import { MoonOutlined, SunOutlined } from '@sue/design-web-vue'
+
+import { Moon, Sun } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const size = shallowRef<any>('medium')
 const iconObj: Record<string, any> = {
-  light: SunOutlined,
-  dark: MoonOutlined,
+  light: Sun,
+  dark: Moon,
 }
 </script>
 
@@ -257,12 +258,13 @@ const value3 = ref(data[0])
 给 Segmented Item 设置 Icon。
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
+
+import { LayoutGrid, Menu as MenuIcon } from '@lucide/vue'
 import { h } from 'vue'
 
 const options = [
-  { label: 'List', value: 'List', icon: h(BarsOutlined) },
-  { label: 'Kanban', value: 'Kanban', icon: h(AppstoreOutlined) },
+  { label: 'List', value: 'List', icon: h(MenuIcon) },
+  { label: 'Kanban', value: 'Kanban', icon: h(LayoutGrid) },
 ]
 
 const options2 = [
@@ -278,10 +280,10 @@ const options2 = [
   <sue-segmented :options="options2">
     <template #iconRender="{ value }">
       <template v-if="value === 'List'">
-        <BarsOutlined />
+        <MenuIcon  />
       </template>
       <template v-else-if="value === 'Kanban'">
-        <AppstoreOutlined />
+        <LayoutGrid  />
       </template>
     </template>
   </sue-segmented>
@@ -291,12 +293,13 @@ const options2 = [
 在 Segmented Item 选项中只设置 Icon。
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
+
+import { LayoutGrid, Menu as MenuIcon } from '@lucide/vue'
 import { h } from 'vue'
 
 const options = [
-  { value: 'List', icon: h(BarsOutlined) },
-  { value: 'Kanban', icon: h(AppstoreOutlined) },
+  { value: 'List', icon: h(MenuIcon) },
+  { value: 'Kanban', icon: h(LayoutGrid) },
 ]
 const options2 = [
   { value: 'List' },
@@ -311,10 +314,10 @@ const options2 = [
   <sue-segmented :options="options2">
     <template #iconRender="{ value }">
       <template v-if="value === 'List'">
-        <BarsOutlined />
+        <MenuIcon  />
       </template>
       <template v-else-if="value === 'Kanban'">
-        <AppstoreOutlined />
+        <LayoutGrid  />
       </template>
     </template>
   </sue-segmented>
@@ -337,8 +340,9 @@ const value = ref('Weekly')
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Segmented 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
+import { Cloud, Rocket, Zap } from '@lucide/vue'
 import type { SegmentedProps } from '@sue/design-web-vue'
-import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 const classes: SegmentedProps['classes'] = {
@@ -374,17 +378,17 @@ const options: SegmentedProps['options'] = [
   {
     label: 'Boost',
     value: 'boost',
-    icon: h(RocketOutlined),
+    icon: h(Rocket),
   },
   {
     label: 'Stream',
     value: 'stream',
-    icon: h(ThunderboltOutlined),
+    icon: h(Zap),
   },
   {
     label: 'Cloud',
     value: 'cloud',
-    icon: h(CloudOutlined),
+    icon: h(Cloud),
   },
 ]
 const segmentedSharedProps: SegmentedProps = {

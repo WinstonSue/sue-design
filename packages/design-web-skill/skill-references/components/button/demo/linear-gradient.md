@@ -8,7 +8,7 @@ You can add custom styles by setting `button.classes` in ConfigProvider. This ex
 
 ```vue
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+import { Hexagon } from '@lucide/vue'
 </script>
 
 <template>
@@ -22,7 +22,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
     <sue-space>
       <sue-button type="primary" size="large">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon />
         </template>
         Gradient Button
       </sue-button>

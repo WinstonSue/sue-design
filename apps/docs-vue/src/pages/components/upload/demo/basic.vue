@@ -7,8 +7,9 @@ Classic mode. File selection dialog pops up when upload button is clicked.
 </docs>
 
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -38,7 +39,7 @@ const onChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>

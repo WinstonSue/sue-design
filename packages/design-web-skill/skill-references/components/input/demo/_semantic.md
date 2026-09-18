@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { EditOutlined, UserOutlined } from '@sue/design-web-vue'
+import { Pencil, User } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -36,10 +36,10 @@ const semantics = computed(() => [
           :classes="classes"
         >
           <template #prefix>
-            <UserOutlined />
+            <User />
           </template>
           <template #suffix>
-            <EditOutlined />
+            <Pencil />
           </template>
         </sue-input>
       </div>

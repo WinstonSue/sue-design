@@ -6,7 +6,6 @@ import RenderComponent from '../../../_util/core/RenderComponent'
 import { computed, h } from 'vue'
 import TabNavList from './index'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'TabNavListWrapper',
@@ -38,8 +37,6 @@ export default /*@__PURE__*/_defineComponent({
     children: { type: Function, required: false }
   },
   setup(__props: any) {
-
-
 
 const props = __props
 

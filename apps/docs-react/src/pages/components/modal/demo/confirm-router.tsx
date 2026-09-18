@@ -1,5 +1,6 @@
+import { CircleAlert } from 'lucide-react'
 import React from 'react';
-import { ExclamationCircleOutlined } from '@ant-design/icons';
+;
 import { Button, Modal } from '@sue/design-web-react';
 
 const { confirm } = Modal;
@@ -12,7 +13,7 @@ const showConfirm = () => {
   for (let i = 0; i < 3; i += 1) {
     setTimeout(() => {
       confirm({
-        icon: <ExclamationCircleOutlined />,
+        icon: <CircleAlert  />,
         content: <Button onClick={destroyAll}>Click to destroy all</Button>,
         onOk() {
           console.log('OK');

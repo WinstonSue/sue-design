@@ -1,5 +1,6 @@
+import { Check, Highlighter, Smile, ThumbsUp } from 'lucide-react'
 import React from 'react';
-import { CheckOutlined, HighlightOutlined, LikeOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import { KeyCode, warning } from '@rc-component/util';
 import userEvent from '@testing-library/user-event';
 
@@ -117,9 +118,9 @@ describe('Typography', () => {
           );
 
           if (icon) {
-            expect(container.querySelector('.anticon-smile')).toBeTruthy();
+            expect(container.querySelector('.lucide-smile')).toBeTruthy();
           } else {
-            expect(container.querySelector('.anticon-copy')).toBeTruthy();
+            expect(container.querySelector('.lucide-copy')).toBeTruthy();
           }
 
           // Mouse enter to show tooltip
@@ -155,11 +156,11 @@ describe('Typography', () => {
 
           expect(onCopy).toHaveBeenCalled();
 
-          let copiedIcon = '.anticon-check';
+          let copiedIcon = '.lucide-check';
           if (icon && (icon as string).length > 1) {
-            copiedIcon = '.anticon-like';
+            copiedIcon = '.lucide-thumbs-up';
           } else {
-            copiedIcon = '.anticon-check';
+            copiedIcon = '.lucide-check';
           }
 
           expect(container.querySelector(copiedIcon)).toBeTruthy();
@@ -217,13 +218,13 @@ describe('Typography', () => {
         undefined,
         'text/html',
       );
-      copyTest('customize copy icon with one', 'bamboo', 'bamboo', <SmileOutlined />);
+      copyTest('customize copy icon with one', 'bamboo', 'bamboo', <Smile  />);
       copyTest('customize copy icon by pass array', 'bamboo', 'bamboo', [
-        <SmileOutlined key="copy-icon" />,
+        <Smile key="copy-icon" />,
       ]);
       copyTest('customize copy icon and copied icon ', 'bamboo', 'bamboo', [
-        <SmileOutlined key="copy-icon" />,
-        <LikeOutlined key="copied-icon" />,
+        <Smile key="copy-icon" />,
+        <ThumbsUp key="copied-icon" />,
       ]);
       copyTest('customize copy show tooltips', 'bamboo', 'bamboo', undefined, true);
       copyTest('customize copy hide tooltips', 'bamboo', 'bamboo', undefined, false);
@@ -275,9 +276,9 @@ describe('Typography', () => {
 
           if (triggerType === undefined || triggerType.includes('icon')) {
             if (icon) {
-              expect(wrapper.querySelectorAll('.anticon-highlight').length).toBeGreaterThan(0);
+              expect(wrapper.querySelectorAll('.lucide-highlighter').length).toBeGreaterThan(0);
             } else {
-              expect(wrapper.querySelectorAll('.anticon-edit').length).toBeGreaterThan(0);
+              expect(wrapper.querySelectorAll('.lucide-pencil').length).toBeGreaterThan(0);
             }
 
             if (triggerType === undefined || !triggerType.includes('text')) {
@@ -315,8 +316,8 @@ describe('Typography', () => {
 
           if (triggerType?.includes('text')) {
             if (!triggerType?.includes('icon')) {
-              expect(wrapper.querySelectorAll('.anticon-highlight').length).toBe(0);
-              expect(wrapper.querySelectorAll('.anticon-edit').length).toBe(0);
+              expect(wrapper.querySelectorAll('.lucide-highlighter').length).toBe(0);
+              expect(wrapper.querySelectorAll('.lucide-pencil').length).toBe(0);
             }
             fireEvent.click(wrapper.firstChild!);
             expect(onStart).toHaveBeenCalled();
@@ -330,17 +331,14 @@ describe('Typography', () => {
           fireEvent.change(wrapper.querySelector('textarea')!, { target: { value: 'Bamboo' } });
 
           if (enterIcon === undefined) {
-            expect(
-              wrapper.querySelectorAll('span.ant-typography-edit-content-confirm')[0].className,
-            ).toContain('anticon-enter');
+            expect(wrapper.querySelector('.lucide-corner-down-left')).toBeTruthy();
           } else if (enterIcon === null) {
+            expect(wrapper.querySelector('.lucide-corner-down-left')).toBeFalsy();
             expect(
               wrapper.querySelectorAll('span.ant-typography-edit-content-confirm').length,
             ).toBe(0);
           } else {
-            expect(
-              wrapper.querySelectorAll('span.ant-typography-edit-content-confirm')[0],
-            ).not.toHaveClass('anticon-enter');
+            expect(wrapper.querySelector('.lucide-corner-down-left')).toBeFalsy();
           }
 
           if (submitFunc) {
@@ -385,13 +383,13 @@ describe('Typography', () => {
         fireEvent.blur(wrapper.querySelector('textarea')!);
       });
 
-      testStep({ name: 'customize edit icon', icon: <HighlightOutlined /> });
+      testStep({ name: 'customize edit icon', icon: <Highlighter  /> });
       testStep({ name: 'customize edit show tooltip', tooltip: true });
       testStep({ name: 'customize edit hide tooltip', tooltip: false });
       testStep({ name: 'customize edit tooltip text', tooltip: 'click to edit text' });
       testStep({ name: 'enter icon - default', enterIcon: undefined });
       testStep({ name: 'enter icon - null', enterIcon: null });
-      testStep({ name: 'enter icon - custom', enterIcon: <CheckOutlined /> });
+      testStep({ name: 'enter icon - custom', enterIcon: <Check  /> });
 
       testStep({ name: 'trigger by icon', triggerType: ['icon'] });
       testStep({ name: 'trigger by text', triggerType: ['text'] });

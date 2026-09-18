@@ -1,3 +1,4 @@
+import { User } from '@lucide/vue'
 <docs lang="zh-CN">
 支持三种类型：图片、Icon 以及字符，其中 Icon 和字符型可以自定义图标颜色及背景色。
 </docs>
@@ -7,7 +8,6 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
 
 const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
 </script>
@@ -16,7 +16,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
   <sue-space :size="16" wrap>
     <sue-avatar>
       <template #icon>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-avatar>
     <sue-avatar>U</sue-avatar>
@@ -34,7 +34,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
     </sue-avatar>
     <sue-avatar style="background-color: #87d068;">
       <template #icon>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-avatar>
   </sue-space>

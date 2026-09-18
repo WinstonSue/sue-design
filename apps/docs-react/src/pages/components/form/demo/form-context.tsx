@@ -1,5 +1,6 @@
+import { Smile, User } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react';
-import { SmileOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Avatar, Button, Flex, Form, Input, InputNumber, Modal, Space } from '@sue/design-web-react';
 import Typography from '@/components/docs-typography';
 import type { GetRef } from '@sue/design-web-react';
@@ -110,14 +111,14 @@ const App: React.FC = () => {
               <Flex vertical gap={8}>
                 {users.map((user) => (
                   <Space key={user.name}>
-                    <Avatar icon={<UserOutlined />} />
+                    <Avatar icon={<User  />} />
                     {`${user.name} - ${user.age}`}
                   </Space>
                 ))}
               </Flex>
             ) : (
               <Typography.Text className="ant-form-text" type="secondary">
-                ( <SmileOutlined /> No user yet. )
+                ( <Smile  /> No user yet. )
               </Typography.Text>
             );
           }}

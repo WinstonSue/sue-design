@@ -8,7 +8,7 @@ You can set the position of a button's icon by setting the `iconPlacement` to `s
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+import { Search } from '@lucide/vue'
 import { ref } from 'vue'
 
 const position = ref<'start' | 'end'>('end')
@@ -33,7 +33,7 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button type="primary" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <Search />
           </template>
         </sue-button>
       </sue-tooltip>
@@ -42,20 +42,20 @@ const position = ref<'start' | 'end'>('end')
       </sue-button>
       <sue-button type="primary" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <Search />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
@@ -64,26 +64,26 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <Search />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="text" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button type="dashed" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <Search />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="dashed" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
         Search
       </sue-button>
@@ -93,7 +93,7 @@ const position = ref<'start' | 'end'>('end')
         :icon-placement="position"
       >
         <template #icon>
-          <SearchOutlined />
+          <Search />
         </template>
       </sue-button>
       <sue-button type="primary" loading :icon-placement="position">

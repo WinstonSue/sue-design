@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { DatePicker, Flex, Segmented } from '@sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
@@ -62,7 +63,7 @@ const Block: React.FC<BlockProps<any>> = (props) => {
 
   const config = {
     ...restProps,
-    prefix: <SmileOutlined />,
+    prefix: <Smile  />,
     zIndex: 1,
     open: true,
     getPopupContainer: () => divRef?.current!,

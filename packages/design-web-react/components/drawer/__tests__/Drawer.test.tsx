@@ -370,7 +370,7 @@ describe('Drawer', () => {
         </Drawer>,
       );
       expect(baseElement.querySelector('.custom-drawer1 .ant-drawer-close')).not.toBeNull();
-      expect(baseElement.querySelector('.custom-drawer1 .anticon-close')).toBeNull();
+      expect(baseElement.querySelector('.custom-drawer1 .lucide-x')).toBeNull();
 
       rerender(
         <Drawer open closeIcon="" className="custom-drawer2">
@@ -378,21 +378,21 @@ describe('Drawer', () => {
         </Drawer>,
       );
       expect(baseElement.querySelector('.custom-drawer2 .ant-drawer-close')).not.toBeNull();
-      expect(baseElement.querySelector('.custom-drawer2 .anticon-close')).toBeNull();
+      expect(baseElement.querySelector('.custom-drawer2 .lucide-x')).toBeNull();
 
       rerender(
         <Drawer open closeIcon className="custom-drawer3">
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.custom-drawer3 .anticon-close')).not.toBeNull();
+      expect(baseElement.querySelector('.custom-drawer3 .lucide-x')).not.toBeNull();
 
       rerender(
         <Drawer open closable>
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.anticon-close')).not.toBeNull();
+      expect(baseElement.querySelector('.lucide-x')).not.toBeNull();
     });
 
     it('styles props apply to drawer sections', () => {

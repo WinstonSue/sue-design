@@ -1,5 +1,6 @@
+import { ArrowDown, ArrowUp } from 'lucide-react'
 import React from 'react';
-import { ArrowDownOutlined, ArrowUpOutlined } from '@ant-design/icons';
+;
 
 import InputNumber from '..';
 import focusTest from '../../../tests/shared/focusTest';
@@ -47,8 +48,8 @@ describe('InputNumber', () => {
     const { asFragment } = render(
       <InputNumber
         controls={{
-          upIcon: <ArrowUpOutlined />,
-          downIcon: <ArrowDownOutlined />,
+          upIcon: <ArrowUp  />,
+          downIcon: <ArrowDown  />,
         }}
       />,
     );
@@ -73,16 +74,16 @@ describe('InputNumber', () => {
     const { container } = render(
       <InputNumber
         controls={{
-          upIcon: <ArrowUpOutlined className="my-class-name" />,
-          downIcon: <ArrowDownOutlined className="my-class-name" />,
+          upIcon: <ArrowUp className="my-class-name" />,
+          downIcon: <ArrowDown className="my-class-name" />,
         }}
       />,
     );
-    expect(container.querySelector('.anticon-arrow-up')?.className.includes('my-class-name')).toBe(
+    expect(container.querySelector('.sue-icon-arrow-up')?.className.includes('my-class-name')).toBe(
       true,
     );
     expect(
-      container.querySelector('.anticon-arrow-down')?.className.includes('my-class-name'),
+      container.querySelector('.sue-icon-arrow-down')?.className.includes('my-class-name'),
     ).toBe(true);
   });
 

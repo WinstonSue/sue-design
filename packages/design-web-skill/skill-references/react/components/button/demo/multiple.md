@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Ellipsis } from 'lucide-react'
 import React from 'react';
-import { EllipsisOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Button, Dropdown, Flex, Space } from '@sue/design-web-react';
 
@@ -34,7 +35,7 @@ const App: React.FC = () => (
     <Space.Compact>
       <Button>Actions</Button>
       <Dropdown menu={{ items, onClick: onMenuClick }} placement="bottomRight">
-        <Button icon={<EllipsisOutlined />} />
+        <Button icon={<Ellipsis  />} />
       </Dropdown>
     </Space.Compact>
   </Flex>

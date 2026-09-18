@@ -1,11 +1,12 @@
+import { Smile } from 'lucide-react'
 import React, { useState } from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Cascader, ConfigProvider, Divider, Select, Space, Switch, Table, Transfer, TreeSelect } from '@sue/design-web-react';
 import List from '@/components/docs-list';
 
 const customizeRenderEmpty = () => (
   <div style={{ textAlign: 'center' }}>
-    <SmileOutlined style={{ fontSize: 20 }} />
+    <Smile style={{ fontSize: 20 }} />
     <p>Data Not Found</p>
   </div>
 );

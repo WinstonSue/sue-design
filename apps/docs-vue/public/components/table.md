@@ -1182,8 +1182,9 @@ Implement a customized column search example via `filterDropdown`.
 Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`. Whether to close the filter menu is `true` by default. Add the `boolean` type parameter `confirm` to clear whether to submit the option during filtering. The default is `true`.
 ```vue
 <script setup lang="ts">
+import { Search as SearchIcon } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { SearchOutlined } from '@sue/design-web-vue'
+
 import { h, nextTick, ref } from 'vue'
 
 interface DataType {
@@ -1294,7 +1295,7 @@ function getDataIndex(column: any): DataIndex | null {
 <template>
   <sue-table :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ filtered }">
-      <SearchOutlined :style="{ color: filtered ? '#1677ff' : undefined }" />
+      <SearchIcon :style="{ color: filtered ? '#1677ff' : undefined }" />
     </template>
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if="getDataIndex(column)">
@@ -2673,8 +2674,8 @@ const dataSource: DataType[] = [
 Showing more detailed info of every row.
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -2761,7 +2762,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -2798,7 +2799,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -2835,7 +2836,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -3699,8 +3700,9 @@ Select different settings to see the result.
 </style>
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -3938,7 +3940,7 @@ function handleAction() {}
           <a @click.prevent="handleAction">
             <sue-space>
               More actions
-              <DownOutlined />
+              <ChevronDown  />
             </sue-space>
           </a>
         </sue-space>

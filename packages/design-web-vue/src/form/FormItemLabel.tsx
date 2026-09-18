@@ -1,9 +1,10 @@
+import { SueIcon } from '../_util/icon'
+import { CircleHelp } from '@lucide/vue'
 import type { VueNode } from '../_util/type.ts'
 import type { ColProps } from '../grid'
 import type { TooltipProps } from '../tooltip'
 import type { RequiredMark } from './Form'
 import type { FormLabelAlign } from './interface'
-import { QuestionCircleOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
 import { defineComponent } from 'vue'
@@ -93,7 +94,7 @@ const FormItemLabel = defineComponent<
       const tooltipProps = convertToTooltipProps(tooltip, contextTooltip)
       if (tooltipProps) {
         const { ...restTooltipProps } = tooltipProps
-        const icon = getSlotPropsFnRun({}, tooltipProps, 'icon') ?? <QuestionCircleOutlined />
+        const icon = getSlotPropsFnRun({}, tooltipProps, 'icon') ?? <SueIcon icon={CircleHelp} />
         const tooltipNode = (
           <Tooltip {...omit(restTooltipProps, ['icon'])}>
             <span

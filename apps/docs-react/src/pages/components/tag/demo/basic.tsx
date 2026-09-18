@@ -1,5 +1,6 @@
+import { CircleX, Trash2 } from 'lucide-react'
 import React from 'react';
-import { CloseCircleOutlined, DeleteOutlined } from '@ant-design/icons';
+;
 import { Flex, Tag } from '@sue/design-web-react';
 
 const preventDefault = (e: React.MouseEvent<HTMLElement>) => {
@@ -23,12 +24,12 @@ const App: React.FC = () => (
     <Tag closeIcon onClose={preventDefault}>
       Prevent Default
     </Tag>
-    <Tag closeIcon={<CloseCircleOutlined />} onClose={console.log}>
+    <Tag closeIcon={<CircleX  />} onClose={console.log}>
       Tag 2
     </Tag>
     <Tag
       closable={{
-        closeIcon: <DeleteOutlined />,
+        closeIcon: <Trash2  />,
         'aria-label': 'Close Button',
       }}
       onClose={console.log}

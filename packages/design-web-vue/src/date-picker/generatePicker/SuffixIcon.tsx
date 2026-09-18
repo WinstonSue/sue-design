@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { Calendar, Clock } from '@lucide/vue'
 import type { PickerMode } from '../core'
 import type { VueNode } from '../../_util/type'
-import { CalendarOutlined, ClockCircleOutlined } from '../../_util/icons'
 import { defineComponent } from 'vue'
 import { TIME } from './constant'
 
@@ -22,8 +23,8 @@ const SuffixIcon = defineComponent<SuffixIconProps>(
         return (
           <>
             {picker === TIME
-              ? <ClockCircleOutlined aria-hidden="true" />
-              : <CalendarOutlined aria-hidden="true" />}
+              ? <SueIcon icon={Clock} aria-hidden="true" />
+              : <SueIcon icon={Calendar} aria-hidden="true" />}
             {hasFeedback ? feedbackIcon : null}
           </>
         )

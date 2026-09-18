@@ -1,3 +1,4 @@
+import { Smile } from '@lucide/vue'
 <docs lang="zh-CN">
 自定义校验状态展示。
 </docs>
@@ -7,7 +8,7 @@ Custom validation status display.
 </docs>
 
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -27,7 +28,7 @@ import { SmileOutlined } from '@sue/design-web-vue'
     <sue-form-item label="Warning" validate-status="warning">
       <sue-input placeholder="Warning">
         <template #prefix>
-          <SmileOutlined />
+          <Smile  />
         </template>
       </sue-input>
     </sue-form-item>

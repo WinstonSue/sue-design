@@ -35,7 +35,8 @@ const items = [
 Alternate timeline.
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
@@ -47,7 +48,7 @@ const items = [
     color: 'green',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.`,
   },
   {
@@ -58,7 +59,7 @@ const items = [
     content: 'Create a services site 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: 'Technical testing 2015-09-01',
   },
 ]
@@ -72,7 +73,8 @@ const items = [
 Set a node as an icon or other custom element.
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -86,7 +88,7 @@ const items = [
     content: 'Solve initial network problems 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, {
+    icon: () => h(Clock, {
       style: {
         fontSize: '20px',
         background: token.value.colorBgContainer,
@@ -108,8 +110,9 @@ const items = [
 ### SFC Mode
 support sfc mode
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleFilled } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -123,7 +126,7 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
           测试
         </div>
         <template #icon>
-          <ClockCircleFilled />
+          <Clock  />
         </template>
       </sue-timeline-item>
     </sue-timeline>
@@ -240,7 +243,8 @@ const items = [
 End alternate timeline.
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
@@ -251,7 +255,7 @@ const items = [
     content: 'Solve initial network problems 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined),
+    icon: () => h(Clock),
     color: 'red',
     content: 'Technical testing 2015-09-01',
   },
@@ -442,7 +446,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | items | Each node of timeline | TimelineItemProps[] | - | - |
 | mode | By sending `alternate` the timeline will distribute the nodes to the left and right | `left` \| `alternate` \| `right` | - | - |
 | pending | Set the last ghost node's existence or its content. Use `item.loading` instead | VueNode | false | - |
-| pendingDot | Set the dot of the last ghost node when pending is true. Use `item.icon` instead | VueNode | &lt;LoadingOutlined /&gt; | - |
+| pendingDot | Set the dot of the last ghost node when pending is true. Use `item.icon` instead | VueNode | &lt;Loader2 /&gt; | - |
 | reverse | Whether reverse nodes or not | boolean | false | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;SemanticDOM, CSSProperties&gt; | - | - |
 | dotRender | Custom rendering function for timeline dot | (params: &#123; item: TimelineItemProps, index: number &#125;) =&gt; VueNode | - | - |

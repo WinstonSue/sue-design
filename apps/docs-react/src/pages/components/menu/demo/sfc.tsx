@@ -1,11 +1,6 @@
+import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from 'lucide-react'
 import React, { useEffect, useMemo, useState } from 'react';
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@ant-design/icons';
+;
 import { Divider, Menu, Switch } from '@sue/design-web-react';
 import type { GetProp, MenuProps } from '@sue/design-web-react';
 
@@ -56,13 +51,13 @@ const App: React.FC = () => {
         mode={mode}
         theme={theme}
       >
-        <Menu.Item key="1" icon={<MailOutlined />}>
+        <Menu.Item key="1" icon={<Mail  />}>
           Navigation One
         </Menu.Item>
-        <Menu.Item key="2" icon={<CalendarOutlined />}>
+        <Menu.Item key="2" icon={<CalendarIcon  />}>
           Navigation Two
         </Menu.Item>
-        <Menu.SubMenu key="sub1" icon={<AppstoreOutlined />} title="Navigation Two">
+        <Menu.SubMenu key="sub1" icon={<LayoutGrid  />} title="Navigation Two">
           <Menu.Item key="3">Option 3</Menu.Item>
           <Menu.Item key="4">Option 4</Menu.Item>
           <Menu.SubMenu key="sub1-2" title="Submenu">
@@ -70,13 +65,13 @@ const App: React.FC = () => {
             <Menu.Item key="6">Option 6</Menu.Item>
           </Menu.SubMenu>
         </Menu.SubMenu>
-        <Menu.SubMenu key="sub2" icon={<SettingOutlined />} title="Navigation Three">
+        <Menu.SubMenu key="sub2" icon={<Settings  />} title="Navigation Three">
           <Menu.Item key="7">Option 7</Menu.Item>
           <Menu.Item key="8">Option 8</Menu.Item>
           <Menu.Item key="9">Option 9</Menu.Item>
           <Menu.Item key="10">Option 10</Menu.Item>
         </Menu.SubMenu>
-        <Menu.Item key="link" icon={<LinkOutlined />}>
+        <Menu.Item key="link" icon={<LinkIcon  />}>
           <a href="https://antdv-next.com" target="_blank" rel="noopener noreferrer">
             Antdv Next
           </a>

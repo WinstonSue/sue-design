@@ -1,5 +1,6 @@
+import { Clock } from 'lucide-react'
 import React from 'react';
-import { ClockCircleOutlined } from '@ant-design/icons';
+;
 import { theme, Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -16,13 +17,12 @@ const App: React.FC = () => {
         },
         {
           icon: (
-            <ClockCircleOutlined
+            <Clock
               style={{
                 fontSize: 20,
                 // Only need to set when `fontSize` is customized
                 background: token.colorBgContainer,
-              }}
-            />
+              }} />
           ),
           color: 'red',
           content: 'Technical testing 2015-09-01',

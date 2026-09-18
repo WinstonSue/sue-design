@@ -11,16 +11,9 @@ Here is [a complete demo](/components/layout/#layout-demo-side) with sider layou
 </docs>
 
 <script setup lang="ts">
+import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  AppstoreOutlined,
-  ContainerOutlined,
-  DesktopOutlined,
-  MailOutlined,
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  PieChartOutlined,
-} from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const collapsed = ref(false)
@@ -30,13 +23,13 @@ function toggleCollapsed() {
 }
 
 const items: MenuItemType[] = [
-  { key: '1', icon: PieChartOutlined, label: 'Option 1' },
-  { key: '2', icon: DesktopOutlined, label: 'Option 2' },
-  { key: '3', icon: ContainerOutlined, label: 'Option 3' },
+  { key: '1', icon: ChartPie, label: 'Option 1' },
+  { key: '2', icon: Monitor, label: 'Option 2' },
+  { key: '3', icon: Box, label: 'Option 3' },
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -47,7 +40,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -71,8 +64,8 @@ const items: MenuItemType[] = [
       style="margin-bottom: 16px"
       @click="toggleCollapsed"
     >
-      <MenuUnfoldOutlined v-if="collapsed" />
-      <MenuFoldOutlined v-else />
+      <PanelLeftOpen v-if="collapsed" />
+      <PanelLeftClose v-else />
     </sue-button>
     <sue-menu
       :default-selected-keys="['1']"

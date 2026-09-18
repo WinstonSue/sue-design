@@ -11,8 +11,9 @@ We can upload several files at once in modern browsers by giving the input the `
 </docs>
 
 <script setup lang="ts">
+import { Inbox } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { InboxOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -42,7 +43,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
     @drop="handleDrop"
   >
     <p class="ant-upload-drag-icon">
-      <InboxOutlined />
+      <Inbox  />
     </p>
     <p class="ant-upload-text">
       Click or drag file to this area to upload

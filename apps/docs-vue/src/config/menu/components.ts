@@ -64,7 +64,6 @@ export const components: AntdvMenuItem[] = [
     children: [
       { key: '/components/button', label: '/components/button' },
       { key: '/components/float-button', label: '/components/float-button' },
-      { key: '/components/icon', label: '/components/icon' },
       { key: '/components/editable-text', label: '/components/editable-text' },
     ],
   },

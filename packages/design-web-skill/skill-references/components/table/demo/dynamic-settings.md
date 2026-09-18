@@ -16,7 +16,7 @@ Select different settings to see the result.
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@lucide/vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -254,7 +254,7 @@ function handleAction() {}
           <a @click.prevent="handleAction">
             <sue-space>
               More actions
-              <DownOutlined />
+              <ChevronDown />
             </sue-space>
           </a>
         </sue-space>

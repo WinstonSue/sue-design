@@ -1,7 +1,8 @@
+import { SueIcon } from '../../_util/icon'
+import { Check, Copy as CopyIcon, Loader2 } from '@lucide/vue'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { Locale } from '../../locale'
 import type { CopyConfig } from '../interface'
-import { CheckOutlined, CopyOutlined, LoadingOutlined } from '../../_util/icons'
 import { classNames } from '../../_util/core'
 import { defineComponent } from 'vue'
 import Tooltip from '../../tooltip'
@@ -64,8 +65,8 @@ const CopyBtn = defineComponent<
             style={props.style}
           >
             {props.copied
-              ? getNode(iconNodes[1], <CheckOutlined />, true)
-              : getNode(iconNodes[0], props.loading ? <LoadingOutlined /> : <CopyOutlined />, true)}
+              ? getNode(iconNodes[1], <SueIcon icon={Check} />, true)
+              : getNode(iconNodes[0], props.loading ? <SueIcon icon={Loader2} spin /> : <SueIcon icon={CopyIcon} />, true)}
           </button>
         </Tooltip>
       )

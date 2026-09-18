@@ -15,8 +15,9 @@
 ### Basic Usage
 Horizontal spacing between adjacent components.
 ```vue
+import { Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -28,7 +29,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     <sue-upload>
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Click to Upload
       </sue-button>
@@ -191,7 +192,8 @@ Separator between adjacent components.
 Compact layout component, suitable for combining input boxes, selectors and other components.
 ```vue
 <script setup lang="ts">
-import { CopyOutlined } from '@sue/design-web-vue'
+
+import { Copy as CopyIcon } from '@lucide/vue'
 import { ref } from 'vue'
 
 const zhejiangJiangsuOptions = [
@@ -314,7 +316,7 @@ const value = ref('leaf1')
       <sue-tooltip title="copy git url">
         <sue-button>
           <template #icon>
-            <CopyOutlined />
+            <CopyIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
@@ -461,18 +463,8 @@ const value = ref('leaf1')
 Compact button group.
 ```vue
 <script setup lang="ts">
-import {
-  CommentOutlined,
-  DownloadOutlined,
-  EllipsisOutlined,
-  HeartOutlined,
-  LinkOutlined,
-  MailOutlined,
-  MobileOutlined,
-  ShareAltOutlined,
-  StarOutlined,
-  WarningOutlined,
-} from '@sue/design-web-vue'
+
+import { Download, Ellipsis, Heart, Link as LinkIcon, Mail, MessageSquare, Share2, Smartphone, Star, TriangleAlert } from '@lucide/vue'
 import { h } from 'vue'
 </script>
 
@@ -481,42 +473,42 @@ import { h } from 'vue'
     <sue-tooltip title="Link">
       <sue-button>
         <template #icon>
-          <LinkOutlined />
+          <LinkIcon  />
         </template>
       </sue-button>
     </sue-tooltip>
     <sue-tooltip title="Comment">
       <sue-button>
         <template #icon>
-          <CommentOutlined />
+          <MessageSquare  />
         </template>
       </sue-button>
     </sue-tooltip>
     <sue-tooltip title="Star">
       <sue-button>
         <template #icon>
-          <StarOutlined />
+          <Star  />
         </template>
       </sue-button>
     </sue-tooltip>
     <sue-tooltip title="Heart">
       <sue-button>
         <template #icon>
-          <HeartOutlined />
+          <Heart  />
         </template>
       </sue-button>
     </sue-tooltip>
     <sue-tooltip title="Share">
       <sue-button>
         <template #icon>
-          <ShareAltOutlined />
+          <Share2  />
         </template>
       </sue-button>
     </sue-tooltip>
     <sue-tooltip title="Download">
       <sue-button>
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
     </sue-tooltip>
@@ -527,17 +519,17 @@ import { h } from 'vue'
           {
             key: '1',
             label: 'Report',
-            icon: () => h(WarningOutlined),
+            icon: () => h(TriangleAlert),
           },
           {
             key: '2',
             label: 'Mail',
-            icon: () => h(MailOutlined),
+            icon: () => h(Mail),
           },
           {
             key: '3',
             label: 'Mobile',
-            icon: () => h(MobileOutlined),
+            icon: () => h(Smartphone),
           },
         ],
         onClick: () => console.log('click dropdown'),
@@ -546,7 +538,7 @@ import { h } from 'vue'
     >
       <sue-button>
         <template #icon>
-          <EllipsisOutlined />
+          <Ellipsis  />
         </template>
       </sue-button>
     </sue-dropdown>
@@ -569,12 +561,12 @@ import { h } from 'vue'
     </sue-button>
     <sue-tooltip title="Tooltip">
       <sue-button type="primary" disabled>
-        <DownloadOutlined />
+        <Download  />
       </sue-button>
     </sue-tooltip>
     <sue-tooltip type="primary" title="Tooltip">
       <sue-button>
-        <DownloadOutlined />
+        <Download  />
       </sue-button>
     </sue-tooltip>
   </sue-space-compact>
@@ -593,12 +585,12 @@ import { h } from 'vue'
     </sue-button>
     <sue-tooltip title="Tooltip">
       <sue-button type="primary" disabled>
-        <DownloadOutlined />
+        <Download  />
       </sue-button>
     </sue-tooltip>
     <sue-tooltip type="primary" title="Tooltip">
       <sue-button>
-        <DownloadOutlined />
+        <Download  />
       </sue-button>
     </sue-tooltip>
     <sue-button type="primary">
@@ -627,7 +619,7 @@ import { h } from 'vue'
     >
       <sue-button type="primary">
         <template #icon>
-          <EllipsisOutlined />
+          <Ellipsis  />
         </template>
       </sue-button>
     </sue-dropdown>

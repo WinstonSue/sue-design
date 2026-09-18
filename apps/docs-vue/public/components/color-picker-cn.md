@@ -102,7 +102,8 @@ function handleChangeComplete(value: any) {
 渲染触发器的默认文本，`showText` 为 `true` 时生效。自定义文本时，可以使用 `showText` 为函数的方式，返回自定义的文本。
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const value = shallowRef('#1677ff')
@@ -124,7 +125,7 @@ const open = shallowRef(false)
       v-model:open="open"
     >
       <template #showText>
-        <DownOutlined :rotate="open ? 180 : 0" style="color: rgba(0, 0, 0, 0.25)" />
+        <ChevronDown :rotate="open ? 180 : 0" style="color: rgba(0, 0, 0, 0.25)" />
       </template>
     </sue-color-picker>
   </sue-space>

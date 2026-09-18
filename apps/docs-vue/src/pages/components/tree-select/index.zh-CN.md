@@ -69,7 +69,7 @@ demo:
 | size | 选择框大小 | `large` \| `medium` \| `small` | - | - |
 | status | 设置校验状态 | 'error' \| 'warning' | - | - |
 | variant | 形态变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | - |
-| suffixIcon | 自定义的选择框后缀图标 | VueNode | `&lt;DownOutlined /&gt;` | - |
+| suffixIcon | 自定义的选择框后缀图标 | VueNode | `&lt;ChevronDown /&gt;` | - |
 | switcherIcon | 自定义树节点的展开/折叠图标 | VueNode \| ((props: AntTreeNodeProps) =&gt; VueNode) | - | - |
 | tagRender | 自定义 tag 内容，多选时生效 | (props: any) =&gt; VueNode | - | - |
 | treeCheckable | 显示 Checkbox | boolean | false | - |

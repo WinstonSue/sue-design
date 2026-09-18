@@ -1,3 +1,4 @@
+import { X } from '@lucide/vue'
 import type { NotificationInstance } from '../interface'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { defineComponent, h, nextTick } from 'vue'
@@ -1012,7 +1013,7 @@ describe('notification', () => {
         expect(getCloseIcon('sue-notification', icon)).toBe(icon)
       })
 
-      it('returns default CloseOutlined when closeIcon is undefined', () => {
+      it('returns default X when closeIcon is undefined', () => {
         const result = getCloseIcon('sue-notification')
         expect(result).toBeTruthy()
       })

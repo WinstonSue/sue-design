@@ -437,7 +437,7 @@ describe('Upload', () => {
 
     const { container: wrapper } = render(<Upload {...props} />);
 
-    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .anticon-delete')!);
+    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .lucide-trash-2')!);
 
     await waitFakeTimer();
 
@@ -471,7 +471,7 @@ describe('Upload', () => {
         onRemove={onRemove}
       />,
     );
-    fireEvent.click(container.querySelector('div.ant-upload-list-item .anticon-delete')!);
+    fireEvent.click(container.querySelector('div.ant-upload-list-item .lucide-trash-2')!);
 
     // Delay return true for remove
     await waitFakeTimer();
@@ -502,7 +502,7 @@ describe('Upload', () => {
 
     const { container: wrapper } = render(<Upload {...props} onDownload={() => {}} />);
 
-    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .anticon-download')!);
+    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .lucide-download')!);
 
     await waitFakeTimer();
     expect(props.fileList).toHaveLength(1);

@@ -7,7 +7,7 @@
 ```vue
 <script setup lang="ts">
 import type { CardProps } from '@sue/design-web-vue'
-import { EditOutlined, HeartOutlined, ShareAltOutlined } from '@sue/design-web-vue'
+import { Pencil, Heart, Share2 } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
@@ -77,9 +77,9 @@ const stylesCardMeta = {
         </sue-button>
       </template>
       <template #actions>
-        <HeartOutlined key="heart" style="color: #ff6b6b" />
-        <ShareAltOutlined key="share" style="color: #4ecdc4" />
-        <EditOutlined key="edit" style="color: #45b7d1" />
+        <Heart key="heart" style="color: #ff6b6b" />
+        <Share2 key="share" style="color: #4ecdc4" />
+        <Pencil key="edit" style="color: #45b7d1" />
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
@@ -98,9 +98,9 @@ const stylesCardMeta = {
         </sue-button>
       </template>
       <template #actions>
-        <HeartOutlined key="heart" style="color: #ff6b6b" />
-        <ShareAltOutlined key="share" style="color: #4ecdc4" />
-        <EditOutlined key="edit" style="color: #45b7d1" />
+        <Heart key="heart" style="color: #ff6b6b" />
+        <Share2 key="share" style="color: #4ecdc4" />
+        <Pencil key="edit" style="color: #45b7d1" />
       </template>
       <sue-card-meta
         title="Function Card Meta title"

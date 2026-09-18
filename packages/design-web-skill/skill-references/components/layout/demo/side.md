@@ -13,15 +13,7 @@ The level of the aside navigation is scalable. The first, second, and third leve
 ```vue
 <script setup lang="ts">
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import {
-  DesktopOutlined,
-  FileOutlined,
-  LeftOutlined,
-  PieChartOutlined,
-  RightOutlined,
-  TeamOutlined,
-  UserOutlined,
-} from '@sue/design-web-vue'
+import { Monitor, File, ChevronLeft, ChartPie, ChevronRight, Users, User } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -31,11 +23,11 @@ const year = new Date().getFullYear()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: PieChartOutlined, label: 'Option 1' },
-  { key: '2', icon: DesktopOutlined, label: 'Option 2' },
+  { key: '1', icon: ChartPie, label: 'Option 1' },
+  { key: '2', icon: Monitor, label: 'Option 2' },
   {
     key: 'sub1',
-    icon: UserOutlined,
+    icon: User,
     label: 'User',
     children: [
       { key: '3', label: 'Tom' },
@@ -45,14 +37,14 @@ const items: MenuItemType[] = [
   },
   {
     key: 'sub2',
-    icon: TeamOutlined,
+    icon: Users,
     label: 'Team',
     children: [
       { key: '6', label: 'Team 1' },
       { key: '8', label: 'Team 2' },
     ],
   },
-  { key: '9', icon: FileOutlined, label: 'Files' },
+  { key: '9', icon: File, label: 'Files' },
 ]
 
 const breadcrumbItems: BreadcrumbItemType[] = [
@@ -65,8 +57,8 @@ const breadcrumbItems: BreadcrumbItemType[] = [
   <sue-layout class="side-layout">
     <sue-layout-sider v-model:collapsed="collapsed" collapsible>
       <template #trigger>
-        <RightOutlined v-if="collapsed" />
-        <LeftOutlined v-else />
+        <ChevronRight v-if="collapsed" />
+        <ChevronLeft v-else />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu

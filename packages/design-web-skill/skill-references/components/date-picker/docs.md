@@ -182,7 +182,7 @@ Added in `4.1.0`.
 | pickerValue | Panel date. Used for controlled switching of panel date. Work with `onPanelChange` | [dayjs](https://day.js.org/)[] | - | - |
 | presets | The preset ranges for quick selection, Since `5.8.0`, preset value supports callback function. | { label: VueNode, value: (Dayjs \| ( => Dayjs))[] }[] | - | - |
 | renderExtraFooter | Render extra footer in panel |  => VueNode | - | - |
-| separator | Set separator between inputs | VueNode | `<SwapRightOutlined />` | - |
+| separator | Set separator between inputs | VueNode | `<ArrowRight />` | - |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](../time-picker/docs.md/#api) | - |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | value | To set date, support `v-model:value` | [dayjs](https://day.js.org/)[] | - | - |

@@ -336,8 +336,6 @@ export { default as version } from './version';
 export { default as Watermark } from './watermark';
 export type { WatermarkContent, WatermarkFont, WatermarkProps, WatermarkText } from './watermark';
 
-export * from './_util/icons';
-
 export const unstableSetRender: any = () => {
   warning(
     false,

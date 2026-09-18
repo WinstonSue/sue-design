@@ -17,19 +17,20 @@
 ### 类型
 通过 `type` 改变悬浮按钮的类型。
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button type="primary" style="inset-inline-end: 24px;">
     <template #icon>
-      <QuestionCircleOutlined />
+      <CircleHelp  />
     </template>
   </sue-float-button>
   <sue-float-button type="default" style="inset-inline-end: 94px;">
     <template #icon>
-      <QuestionCircleOutlined />
+      <CircleHelp  />
     </template>
   </sue-float-button>
 </template>
@@ -37,19 +38,20 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 ### 形状
 通过 `shape` 设置不同的形状。
 ```vue
+import { Headset } from '@lucide/vue'
 <script setup lang="ts">
-import { CustomerServiceOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button shape="circle" type="primary" style="inset-inline-end: 94px">
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
   </sue-float-button>
   <sue-float-button shape="square" type="primary" style="inset-inline-end: 24px">
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
   </sue-float-button>
 </template>
@@ -59,8 +61,9 @@ import { CustomerServiceOutlined } from '@sue/design-web-vue'
 
 > 仅当 `shape` 属性为 `square` 时支持。由于空间较小，推荐使用比较精简的双数文字。
 ```vue
+import { FileText } from '@lucide/vue'
 <script setup lang="ts">
-import { FileTextOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -70,7 +73,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText  />
     </template>
   </sue-float-button>
   <sue-float-button
@@ -84,7 +87,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 164px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText  />
     </template>
   </sue-float-button>
 </template>
@@ -111,15 +114,16 @@ import { FileTextOutlined } from '@sue/design-web-vue'
 ### 浮动按钮组
 按钮组合使用时，推荐使用 `<sue-float-button-group />`，并通过设置 `shape` 属性改变悬浮按钮组的形状。悬浮按钮组的 `shape` 会覆盖内部 FloatButton 的 `shape` 属性。
 ```vue
+import { CircleHelp, RefreshCw } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button-group shape="circle" style="inset-inline-end: 24px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
@@ -128,13 +132,13 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="square" style="inset-inline-end: 94px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <SyncOutlined />
+        <RefreshCw  />
       </template>
     </sue-float-button>
     <sue-float-back-top :visibility-height="0" />
@@ -144,8 +148,9 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
 ### 菜单模式
 设置 `trigger` 属性即可开启菜单模式。提供 `hover` 和 `click` 两种触发方式。
 ```vue
+import { Headset, MessageSquare } from '@lucide/vue'
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -156,12 +161,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -172,12 +177,12 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 94px"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -191,7 +196,8 @@ import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
 通过 `open` 设置组件为受控模式，需要配合 `trigger` 一起使用。
 ```vue
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+
+import { Headset, MessageSquare } from '@lucide/vue'
 import { ref } from 'vue'
 
 const open = ref(true)
@@ -205,13 +211,13 @@ const open = ref(true)
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -222,13 +228,13 @@ const open = ref(true)
     style="inset-inline-end: 88px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset  />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -237,9 +243,8 @@ const open = ref(true)
 ### 弹出方向
 自定义弹出位置，提供了四个预设值：`top`、`right`、`bottom`、`left`，默认值为 `top`。
 ```vue
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, MessageSquare } from '@lucide/vue'
 <script setup lang="ts">
-import type { CSSProperties } from 'vue'
-import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@sue/design-web-vue'
 
 const BOX_SIZE = 100
 const BUTTON_SIZE = 40
@@ -272,7 +277,7 @@ const bottom = [
 ]
 
 const placements = ['top', 'right', 'bottom', 'left'] as const
-const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
+const icons = [ChevronUp, ChevronRight, ChevronDown, ChevronLeft]
 </script>
 
 <template>
@@ -295,7 +300,7 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
         <sue-float-button />
         <sue-float-button>
           <template #icon>
-            <CommentOutlined />
+            <MessageSquare  />
           </template>
         </sue-float-button>
       </sue-float-button-group>
@@ -322,8 +327,9 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
 ### 徽标数
 右上角附带圆形徽标数字的悬浮按钮。
 ```vue
+import { CircleHelp } from '@lucide/vue'
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -339,7 +345,7 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="circle">
     <sue-float-button :badge="{ count: 12 }">
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button :badge="{ count: 123, overflowCount: 999 }" />
@@ -351,8 +357,9 @@ import { QuestionCircleOutlined } from '@sue/design-web-vue'
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 FloatButton 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
+import { CircleHelp } from '@lucide/vue'
 import type { FloatButtonProps } from '@sue/design-web-vue'
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -401,7 +408,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       :styles="stylesObject"
     >
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -434,7 +441,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
 | shape | 设置包含的 FloatButton 按钮形状 | `circle` \| `square` | `circle` | - |
 | trigger | 触发方式（有触发方式为菜单模式） | `click` \| `hover` | - | - |
 | open | 受控展开，需配合 trigger 一起使用 | boolean | - | - |
-| closeIcon | 自定义关闭按钮 | VueNode | `<CloseOutlined />` | - |
+| closeIcon | 自定义关闭按钮 | VueNode | `<X />` | - |
 | placement | 自定义菜单弹出位置 | `top` \| `left` \| `right` \| `bottom` | `top` | - |
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;)=&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;)=&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |

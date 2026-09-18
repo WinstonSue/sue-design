@@ -358,41 +358,42 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 Use `treeLine` to show the line style.
 ```vue
 <script setup lang="ts">
-import { CarryOutOutlined } from '@sue/design-web-vue'
+
+import { ClipboardCheck } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const treeData = [
   {
     value: 'parent 1',
     title: 'parent 1',
-    icon: h(CarryOutOutlined),
+    icon: h(ClipboardCheck),
     children: [
       {
         value: 'parent 1-0',
         title: 'parent 1-0',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'leaf1',
             title: 'leaf1',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
           {
             value: 'leaf2',
             title: 'leaf2',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },
       {
         value: 'parent 1-1',
         title: 'parent 1-1',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'sss',
             title: 'sss',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },
@@ -549,7 +550,8 @@ Add status to TreeSelect with `status`, which could be `error` or `warning`.
 You can set the `maxCount` prop to control the max number of items can be selected. When the limit is exceeded, the options will become disabled.
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -603,7 +605,7 @@ const value = ref<string[]>(['child1-1'])
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree-select>
 </template>
@@ -612,7 +614,8 @@ const value = ref<string[]>(['child1-1'])
 When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `treeCheckStrictly=false`, `maxCount` will not take effect.
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -671,7 +674,7 @@ const value = ref<string[]>([])
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree-select>
 </template>
@@ -680,8 +683,9 @@ const value = ref<string[]>([])
 Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { TreeSelectEmits } from '@sue/design-web-vue'
-import { SmileOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const treeData = [
@@ -744,7 +748,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
     @change="onChange"
   >
     <template #suffixIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-tree-select>
   <br>
@@ -906,7 +910,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | size | To set the size of the select input | `large` \| `medium` \| `small` | - | - |
 | status | Set validation status | `error` \| `warning` | - | - |
 | variant | Variants of selector | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | - |
-| suffixIcon | The custom suffix icon | VueNode | `&lt;DownOutlined /&gt;` | - |
+| suffixIcon | The custom suffix icon | VueNode | `&lt;ChevronDown /&gt;` | - |
 | switcherIcon | Customize collapse/expand icon of tree node | VueNode \| ((props: AntTreeNodeProps) =&gt; VueNode) | - | - |
 | tagRender | Customize tag render when `multiple` | (props: any) =&gt; VueNode | - | - |
 | treeCheckable | Whether to show checkbox on the treeNodes | boolean | false | - |

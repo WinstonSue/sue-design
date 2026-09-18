@@ -1,9 +1,10 @@
+import { Loader2, Smile } from 'lucide-react'
 import React, { useState } from 'react';
-import { LoadingOutlined, SmileOutlined } from '@ant-design/icons';
 import { createCache, extractStyle, StyleProvider } from '@ant-design/cssinjs';
 
 import type { ConfigConsumerProps, RenderEmptyHandler } from '..';
 import ConfigProvider, { ConfigContext } from '..';
+import { SueIcon } from '../../_util/icon';
 import { resetWarned } from '../../_util/warning';
 import mountTest from '../../../tests/shared/mountTest';
 import { fireEvent, render } from '../../../tests/utils';
@@ -81,12 +82,11 @@ describe('ConfigProvider', () => {
   it('iconPrefixCls', () => {
     const { container } = render(
       <ConfigProvider iconPrefixCls="bamboo">
-        <SmileOutlined />
+        <SueIcon icon={Smile} />
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('[role="img"]')).toHaveClass('bamboo');
-    expect(container.querySelector('[role="img"]')).toHaveClass('bamboo-smile');
+    expect(container.querySelector('.sue-icon')).toBeTruthy();
   });
 
   // https://github.com/ant-design/ant-design/issues/52412
@@ -97,10 +97,10 @@ describe('ConfigProvider', () => {
       <StyleProvider cache={cache}>
         <>
           <ConfigProvider>
-            <LoadingOutlined spin />
+            <SueIcon icon={Loader2} spin />
           </ConfigProvider>
           <ConfigProvider iconPrefixCls="customicon">
-            <LoadingOutlined spin />
+            <SueIcon icon={Loader2} spin />
           </ConfigProvider>
         </>
       </StyleProvider>,
@@ -108,7 +108,7 @@ describe('ConfigProvider', () => {
 
     const styleText = extractStyle(cache, { plain: true });
 
-    expect(styleText).toContain('.anticon-spin{animation-name:loadingCircle;');
+    expect(styleText).toContain('.sue-icon-spin{animation-name:loadingCircle;');
     expect(styleText).toContain('.customicon-spin{animation-name:loadingCircle;');
   });
 

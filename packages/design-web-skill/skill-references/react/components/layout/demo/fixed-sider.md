@@ -3,17 +3,9 @@
 ## Source
 
 ```tsx
+import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from 'lucide-react'
 import React from 'react';
-import {
-  AppstoreOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  ShopOutlined,
-  TeamOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Layout, Menu, theme } from '@sue/design-web-react';
 
@@ -30,14 +22,14 @@ const siderStyle: React.CSSProperties = {
 };
 
 const items: MenuProps['items'] = [
-  UserOutlined,
-  VideoCameraOutlined,
-  UploadOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  AppstoreOutlined,
-  TeamOutlined,
-  ShopOutlined,
+  User,
+  Video,
+  Upload,
+  ChartColumn,
+  Cloud,
+  LayoutGrid,
+  Users,
+  Store,
 ].map((icon, index) => ({
   key: String(index + 1),
   icon: React.createElement(icon),

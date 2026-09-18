@@ -40,7 +40,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | cancelButtonProps | The cancel button props | ButtonProps | - | - |
 | cancelText | The text of the Cancel button | VueNode | `Cancel` | - |
 | disabled | Whether to show popconfirm when clicking its children node | boolean | false | - |
-| icon | Customize icon of confirmation | VueNode | &lt;ExclamationCircleFilled /&gt; | - |
+| icon | Customize icon of confirmation | VueNode | &lt;CircleAlert /&gt; | - |
 | okButtonProps | The ok button props | ButtonProps | - | - |
 | okText | The text of the Confirm button | VueNode | `OK` | - |
 | okType | Button `type` of the Confirm button | LegacyButtonType | `primary` | - |

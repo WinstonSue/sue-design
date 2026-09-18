@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Moon, Sun } from 'lucide-react'
 import React, { useState } from 'react';
-import { MoonOutlined, SunOutlined } from '@ant-design/icons';
+;
 import { Flex, Segmented } from '@sue/design-web-react';
 import type { SegmentedProps } from '@sue/design-web-react';
 
@@ -19,8 +20,8 @@ const Demo: React.FC = () => {
         size={size}
         shape="round"
         options={[
-          { value: 'light', icon: <SunOutlined /> },
-          { value: 'dark', icon: <MoonOutlined /> },
+          { value: 'light', icon: <Sun  /> },
+          { value: 'dark', icon: <Moon  /> },
         ]}
       />
     </Flex>

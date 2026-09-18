@@ -15,7 +15,7 @@ export function useLocale() {
 
   /**
    * Get a nested value from locale messages using dot notation
-   * @param path - The path to the locale message (e.g., 'iconSearch.themes.outlined')
+   * @param path - The path to the locale message (e.g., 'docSearch.placeholder')
    * @returns The locale message value
    */
   function t(path: string): string {

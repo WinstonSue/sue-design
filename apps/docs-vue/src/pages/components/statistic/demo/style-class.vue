@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of the Statistic by pa
 </docs>
 
 <script setup lang="ts">
+import { ArrowDown, ArrowUp } from '@lucide/vue'
 import type { StatisticProps } from '@sue/design-web-vue'
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',
@@ -40,7 +40,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="users"
     >
       <template #prefix>
-        <ArrowUpOutlined />
+        <ArrowUp  />
       </template>
     </sue-statistic>
 
@@ -53,7 +53,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="%"
     >
       <template #prefix>
-        <ArrowDownOutlined />
+        <ArrowDown  />
       </template>
     </sue-statistic>
   </sue-flex>

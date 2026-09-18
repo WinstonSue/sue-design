@@ -8,7 +8,7 @@ Set the `disabled` property to make the tag unusable.
 
 ```vue
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
+import { CircleCheck, CircleX } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -34,7 +34,7 @@ function handleClose(tagName: string) {
       <sue-tag disabled color="success">
         Icon Tag
         <template #icon>
-          <CheckCircleOutlined />
+          <CircleCheck />
         </template>
       </sue-tag>
     </sue-flex>
@@ -73,13 +73,13 @@ function handleClose(tagName: string) {
     <sue-tag disabled closable color="success" @close="() => handleClose('Closable Success')">
       Closable with Icon
       <template #icon>
-        <CheckCircleOutlined />
+        <CircleCheck />
       </template>
     </sue-tag>
     <sue-tag disabled closable>
       Closable with Custom Icon
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX />
       </template>
     </sue-tag>
   </sue-flex>
@@ -91,7 +91,7 @@ function handleClose(tagName: string) {
     <sue-tag disabled variant="filled" color="success">
       Borderless with Icon
       <template #icon>
-        <CheckCircleOutlined />
+        <CircleCheck />
       </template>
     </sue-tag>
     <sue-tag disabled variant="filled" closable @close="() => handleClose('Borderless Closable')">

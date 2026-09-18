@@ -1,8 +1,9 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { Alert } from '@sue/design-web-react';
 
-const icon = <SmileOutlined />;
+const icon = <Smile  />;
 
 const App: React.FC = () => (
   <>

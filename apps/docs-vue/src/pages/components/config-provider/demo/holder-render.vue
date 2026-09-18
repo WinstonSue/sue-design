@@ -7,8 +7,9 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 </docs>
 
 <script setup lang="ts">
+import { CircleAlert } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { ExclamationCircleFilled } from '@sue/design-web-vue'
+import { CircleAlert } from '@sue/design-web-vue'
 import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
@@ -49,7 +50,7 @@ function showNotification() {
 function showModal() {
   Modal.confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
   })
 }

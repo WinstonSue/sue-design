@@ -7,7 +7,8 @@ There are three sizes of an Input box: `large` (40px), `medium` (32px) and `smal
 </docs>
 
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
+import { User } from '@lucide/vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -17,17 +18,17 @@ const value = ref()
   <sue-flex vertical gap="middle">
     <sue-input v-model:value="value" size="large" placeholder="large size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" placeholder="medium size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
     <sue-input v-model:value="value" size="small" placeholder="small size">
       <template #prefix>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-input>
   </sue-flex>

@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { RotateCw } from '@lucide/vue'
 import type { Locale } from '../locale'
 import type { QRCodeProps, StatusRenderInfo } from './interface.ts'
-import { ReloadOutlined } from '../_util/icons'
 import { defineComponent } from 'vue'
 import Button from '../button'
 import Spin from '../spin'
@@ -23,7 +24,7 @@ const QRcodeStatus = defineComponent<QRcodeStatusProps>(
         <>
           <p class={`${prefixCls}-expired`}>{locale?.expired}</p>
           {onRefresh && (
-            <Button type="link" icon={() => <ReloadOutlined />} onClick={onRefresh}>
+            <Button type="link" icon={() => <SueIcon icon={RotateCw} />} onClick={onRefresh}>
               {locale?.refresh}
             </Button>
           )}

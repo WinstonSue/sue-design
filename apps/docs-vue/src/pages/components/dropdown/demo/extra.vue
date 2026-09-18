@@ -7,8 +7,8 @@ The dropdown menu with shortcut.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SettingOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -32,7 +32,7 @@ const items: MenuItemType[] = [
   {
     key: '4',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
     extra: '⌘S',
   },
 ]
@@ -43,7 +43,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>

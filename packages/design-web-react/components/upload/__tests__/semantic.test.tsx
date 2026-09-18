@@ -196,7 +196,7 @@ describe('Upload.Semantic', () => {
     const styleText = extractStyle(cache, { plain: true });
 
     expect(styleText).toContain(
-      '.ant-upload-list-item-error .ant-upload-list-item-thumbnail.ant-upload-list-item-file .anticon{color:var(--ant-color-error);}',
+      '.ant-upload-list-item-error .ant-upload-list-item-thumbnail.ant-upload-list-item-file .sue-icon{color:var(--ant-color-error);}',
     );
   });
 });

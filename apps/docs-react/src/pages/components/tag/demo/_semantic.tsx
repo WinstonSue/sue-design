@@ -1,5 +1,6 @@
+import { Hexagon } from 'lucide-react'
 import React from 'react';
-import { AntDesignOutlined } from '@ant-design/icons';
+;
 import { Tag } from '@sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
@@ -33,7 +34,7 @@ const App: React.FC = () => {
         { name: 'close', desc: locale.close, version: '6.4.0' },
       ]}
     >
-      <Tag icon={<AntDesignOutlined />} closeIcon>
+      <Tag icon={<Hexagon  />} closeIcon>
         Ant Design
       </Tag>
     </SemanticPreview>

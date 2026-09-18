@@ -97,7 +97,8 @@ const items = [
 内容在时间轴两侧轮流出现。
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
@@ -109,7 +110,7 @@ const items = [
     color: 'green',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.`,
   },
   {
@@ -120,7 +121,7 @@ const items = [
     content: 'Create a services site 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, { style: { fontSize: '16px' } }),
+    icon: () => h(Clock, { style: { fontSize: '16px' } }),
     content: 'Technical testing 2015-09-01',
   },
 ]
@@ -164,7 +165,8 @@ const items = [
 可以设置为图标或其他自定义元素。
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -178,7 +180,7 @@ const items = [
     content: 'Solve initial network problems 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined, {
+    icon: () => h(Clock, {
       style: {
         fontSize: '20px',
         background: token.value.colorBgContainer,
@@ -200,8 +202,9 @@ const items = [
 ### SFC 模式
 支持sfc的模式
 ```vue
+import { Clock } from '@lucide/vue'
 <script setup lang="ts">
-import { ClockCircleFilled } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -215,7 +218,7 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
           测试
         </div>
         <template #icon>
-          <ClockCircleFilled />
+          <Clock  />
         </template>
       </sue-timeline-item>
     </sue-timeline>
@@ -226,7 +229,8 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
 时间轴点可以在另一侧。
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { h } from 'vue'
 
 const items = [
@@ -237,7 +241,7 @@ const items = [
     content: 'Solve initial network problems 2015-09-01',
   },
   {
-    icon: () => h(ClockCircleOutlined),
+    icon: () => h(Clock),
     color: 'red',
     content: 'Technical testing 2015-09-01',
   },
@@ -442,7 +446,7 @@ const items = [
 | items | 选项配置 | TimelineItemProps[] | - | - |
 | mode | 通过设置 `mode` 可以改变时间轴和内容的相对位置 | `left` \| `alternate` \| `right` | - | - |
 | pending | 指定最后一个幽灵节点是否存在或内容，请使用 `item.loading` 代替 | VueNode | false | - |
-| pendingDot | 当最后一个幽灵节点存在时，指定其时间图点，请使用 `item.icon` 代替 | VueNode | &lt;LoadingOutlined /&gt; | - |
+| pendingDot | 当最后一个幽灵节点存在时，指定其时间图点，请使用 `item.icon` 代替 | VueNode | &lt;Loader2 /&gt; | - |
 | reverse | 节点排序 | boolean | false | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record&lt;SemanticDOM, CSSProperties&gt; | - | - |
 | dotRender | 自定义时间轴点渲染函数 | (params: &#123; item: TimelineItemProps, index: number &#125;) =&gt; VueNode | - | - |

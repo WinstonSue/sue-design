@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Loader2, Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { LoadingOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Flex, message, Upload } from '@sue/design-web-react';
 import type { GetProp, UploadProps } from '@sue/design-web-react';
 
@@ -49,7 +50,7 @@ const App: React.FC = () => {
 
   const uploadButton = (
     <button style={{ border: 0, background: 'none' }} type="button">
-      {loading ? <LoadingOutlined /> : <PlusOutlined />}
+      {loading ? <Loader2  /> : <Plus  />}
       <div style={{ marginTop: 8 }}>Upload</div>
     </button>
   );

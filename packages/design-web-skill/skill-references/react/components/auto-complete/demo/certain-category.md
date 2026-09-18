@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { User } from 'lucide-react'
 import React from 'react';
-import { UserOutlined } from '@ant-design/icons';
+;
 import { AutoComplete, Flex, Input } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
@@ -48,7 +49,7 @@ const renderItem = (title: string, count: number) => ({
     <Flex align="center" justify="space-between">
       {title}
       <span>
-        <UserOutlined /> {count}
+        <User  /> {count}
       </span>
     </Flex>
   ),

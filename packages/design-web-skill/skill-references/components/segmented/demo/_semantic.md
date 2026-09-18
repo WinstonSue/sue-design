@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
+import { LayoutGrid, Menu } from '@lucide/vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -20,8 +20,8 @@ const semantics = computed(() => [
 ])
 
 const options = [
-  { label: 'List', value: 'List', icon: h(BarsOutlined) },
-  { label: 'Kanban', value: 'Kanban', icon: h(AppstoreOutlined) },
+  { label: 'List', value: 'List', icon: h(Menu) },
+  { label: 'Kanban', value: 'Kanban', icon: h(LayoutGrid) },
 ]
 </script>
 

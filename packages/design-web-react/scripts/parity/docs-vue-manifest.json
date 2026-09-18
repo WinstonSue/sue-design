@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-09-17T06:51:31.759Z",
+  "generatedAt": "2026-09-17T14:34:47.850Z",
   "source": "apps/docs-vue/src/pages/components + config/menu/components.ts",
   "menuKeys": [
     "overview",
     "changelog",
     "button",
     "float-button",
-    "icon",
     "editable-text",
     "divider",
     "flex",
@@ -116,18 +115,6 @@
       "tag": null,
       "reactDir": "float-button",
       "vueDir": "float-button"
-    },
-    {
-      "key": "/components/icon",
-      "slug": "icon",
-      "group": "general",
-      "groupLabel": {
-        "zh-CN": "通用",
-        "en-US": "General"
-      },
-      "tag": null,
-      "reactDir": "icon",
-      "vueDir": "icon"
     },
     {
       "key": "/components/editable-text",
@@ -960,13 +947,6 @@
       "style-class",
       "tooltip",
       "type"
-    ],
-    "icon": [
-      "basic",
-      "custom",
-      "iconfont",
-      "scriptUrl",
-      "two-tone"
     ],
     "editable-text": [
       "_semantic",

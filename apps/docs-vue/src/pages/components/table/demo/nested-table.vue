@@ -7,8 +7,8 @@ Showing more detailed info of every row.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -95,7 +95,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -132,7 +132,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -169,7 +169,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>

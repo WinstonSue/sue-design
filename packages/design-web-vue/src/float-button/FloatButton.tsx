@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { FileText } from '@lucide/vue'
 import type { CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
@@ -6,7 +8,6 @@ import type { ButtonHTMLType, ButtonSemanticName } from '../button'
 import type { ButtonSemanticClassNames, ButtonSemanticStyles } from '../button/Button.tsx'
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { TooltipProps } from '../tooltip'
-import { FileTextOutlined } from '../_util/icons'
 import { classNames } from '../_util/core'
 import { filterEmpty, removeUndefined } from '../_util/core/props-util'
 import { omit } from 'es-toolkit'
@@ -170,7 +171,7 @@ const InternalFloatButton = defineComponent<
         : contentNodes !== null && contentNodes !== undefined && contentNodes !== false
 
       const iconNode = getSlotPropsFnRun(slots, props, 'icon')
-      const mergedIcon = iconNode ?? props.icon ?? (!hasContent ? <FileTextOutlined /> : null)
+      const mergedIcon = iconNode ?? props.icon ?? (!hasContent ? <SueIcon icon={FileText} /> : null)
 
       const tooltipSlotNodes = filterEmpty(slots.tooltip?.() ?? [])
       const tooltipNode = tooltipSlotNodes.length

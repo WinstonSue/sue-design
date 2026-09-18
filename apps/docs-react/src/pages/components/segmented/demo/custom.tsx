@@ -1,5 +1,6 @@
+import { User } from 'lucide-react'
 import React from 'react';
-import { UserOutlined } from '@ant-design/icons';
+;
 import { Avatar, Flex, Segmented } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -31,7 +32,7 @@ const App: React.FC = () => (
         {
           label: (
             <div style={{ padding: 4 }}>
-              <Avatar style={{ backgroundColor: '#87d068' }} icon={<UserOutlined />} alt="User 3" />
+              <Avatar style={{ backgroundColor: '#87d068' }} icon={<User  />} alt="User 3" />
               <div>User 3</div>
             </div>
           ),

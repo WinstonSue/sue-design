@@ -30,8 +30,9 @@ Simplest Usage.
 ### Unit
 Add unit through `prefix` and `suffix`.
 ```vue
+import { ThumbsUp } from '@lucide/vue'
 <script lang="ts" setup>
-import { LikeOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -39,7 +40,7 @@ import { LikeOutlined } from '@sue/design-web-vue'
     <sue-col :span="12">
       <sue-statistic title="Feedback" :value="1128">
         <template #prefix>
-          <LikeOutlined />
+          <ThumbsUp  />
         </template>
       </sue-statistic>
     </sue-col>
@@ -52,8 +53,9 @@ import { LikeOutlined } from '@sue/design-web-vue'
 ### In Card
 Display statistic data in Card.
 ```vue
+import { ArrowDown, ArrowUp } from '@lucide/vue'
 <script setup lang="ts">
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -62,7 +64,7 @@ import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
       <sue-card variant="borderless">
         <sue-statistic title="Active" :value="11.28" :precision="2" :styles="{ content: { color: '#3f8600' } }" suffix="%">
           <template #prefix>
-            <ArrowUpOutlined />
+            <ArrowUp  />
           </template>
         </sue-statistic>
       </sue-card>
@@ -71,7 +73,7 @@ import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
       <sue-card variant="borderless">
         <sue-statistic title="Idle" :value="9.3" :precision="2" :styles="{ content: { color: '#cf1322' } }" suffix="%">
           <template #prefix>
-            <ArrowDownOutlined />
+            <ArrowDown  />
           </template>
         </sue-statistic>
       </sue-card>
@@ -137,8 +139,8 @@ function onChange(val?: number) {
 You can customize the [semantic dom](#semantic-dom) style of the Statistic by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
+import { ArrowDown, ArrowUp } from '@lucide/vue'
 import type { StatisticProps } from '@sue/design-web-vue'
-import { ArrowDownOutlined, ArrowUpOutlined } from '@sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',
@@ -170,7 +172,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="users"
     >
       <template #prefix>
-        <ArrowUpOutlined />
+        <ArrowUp  />
       </template>
     </sue-statistic>
 
@@ -183,7 +185,7 @@ const styleFn: StatisticProps['styles'] = ({ props }) => {
       suffix="%"
     >
       <template #prefix>
-        <ArrowDownOutlined />
+        <ArrowDown  />
       </template>
     </sue-statistic>
   </sue-flex>

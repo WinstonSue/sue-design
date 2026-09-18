@@ -8,7 +8,8 @@ Used in standalone when children is empty.
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+
+import { Clock } from '@lucide/vue'
 import { ref } from 'vue'
 
 const show = ref(true)
@@ -21,7 +22,7 @@ const show = ref(true)
     <sue-badge :count="show ? 25 : 0" />
     <sue-badge :count="show ? 1 : 0">
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
     </sue-badge>
     <sue-badge

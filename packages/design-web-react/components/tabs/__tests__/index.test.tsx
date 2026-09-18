@@ -35,7 +35,7 @@ describe('Tabs', () => {
     });
 
     it('remove card', () => {
-      fireEvent.click(wrapper.querySelector('.anticon-close')!);
+      fireEvent.click(wrapper.querySelector('.lucide-x')!);
       expect(handleEdit).toHaveBeenCalledWith('1', 'remove');
     });
 

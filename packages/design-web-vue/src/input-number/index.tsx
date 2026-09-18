@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown, ChevronUp, Minus, Plus } from '@lucide/vue'
 import type { ValueType, InputNumberProps as VcInputNumberProps, InputNumberRef as VcInputNumberRef } from './core'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
@@ -5,7 +7,6 @@ import type { InputStatus } from '../_util/statusUtils'
 import type { VueNode } from '../_util/type'
 import type { ComponentBaseProps, Variant } from '../config-provider/context'
 import type { SizeType } from '../config-provider/SizeContext'
-import { DownOutlined, MinusOutlined, PlusOutlined, UpOutlined } from '../_util/icons'
 import VcInputNumber from './core'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -268,14 +269,14 @@ const InputNumber = defineComponent<
 
     const hasLegacyAddon = computed(() => !!(props.addonBefore || props.addonAfter))
     const upIcon = computed(() => {
-      let icon: VueNode = props.mode === 'spinner' ? <PlusOutlined /> : <UpOutlined />
+      let icon: VueNode = props.mode === 'spinner' ? <SueIcon icon={Plus} /> : <SueIcon icon={ChevronUp} />
       if (typeof mergedControls.value === 'object' && mergedControls.value?.upIcon) {
         icon = mergedControls.value.upIcon
       }
       return icon
     })
     const downIcon = computed(() => {
-      let icon: VueNode = props.mode === 'spinner' ? <MinusOutlined /> : <DownOutlined />
+      let icon: VueNode = props.mode === 'spinner' ? <SueIcon icon={Minus} /> : <SueIcon icon={ChevronDown} />
       if (typeof mergedControls.value === 'object' && mergedControls.value?.downIcon) {
         icon = mergedControls.value.downIcon
       }

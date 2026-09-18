@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 
 const tabList = [
   {
@@ -40,9 +40,9 @@ const tabList = [
   >
     <sue-card title="Card title" extra="More" :tab-list="tabList">
       <template #actions>
-        <SettingOutlined key="setting" />
-        <EditOutlined key="edit" />
-        <EllipsisOutlined key="ellipsis" />
+        <Settings key="setting" />
+        <Pencil key="edit" />
+        <Ellipsis key="ellipsis" />
       </template>
       <p>Card content</p>
       <p>Card content</p>

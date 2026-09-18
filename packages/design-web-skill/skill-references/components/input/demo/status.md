@@ -8,7 +8,7 @@ Add status to Input with `status`, which could be `error` or `warning`.
 
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+import { Clock } from '@lucide/vue'
 </script>
 
 <template>
@@ -17,12 +17,12 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     <sue-input status="warning" placeholder="Warning" />
     <sue-input status="error" placeholder="Error with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock />
       </template>
     </sue-input>
     <sue-input status="warning" placeholder="Warning with prefix">
       <template #prefix>
-        <ClockCircleOutlined />
+        <Clock />
       </template>
     </sue-input>
   </sue-space>

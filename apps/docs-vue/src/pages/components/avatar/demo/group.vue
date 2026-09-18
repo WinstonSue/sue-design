@@ -1,3 +1,4 @@
+import { Hexagon, User } from '@lucide/vue'
 <docs lang="zh-CN">
 头像组合展现。
 </docs>
@@ -7,7 +8,7 @@ Avatar group display.
 </docs>
 
 <script setup lang="ts">
-import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -22,13 +23,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -46,13 +47,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -71,13 +72,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -97,13 +98,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -117,12 +118,12 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       </sue-avatar>
       <sue-avatar style="background-color: #87d068;">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>

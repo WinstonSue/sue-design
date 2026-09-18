@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import { Button, Space, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -14,7 +15,7 @@ const App: React.FC = () => (
       listType="picture"
       maxCount={1}
     >
-      <Button icon={<UploadOutlined />}>Upload (Max: 1)</Button>
+      <Button icon={<UploadIcon  />}>Upload (Max: 1)</Button>
     </Upload>
     <Upload
       action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
@@ -22,7 +23,7 @@ const App: React.FC = () => (
       maxCount={3}
       multiple
     >
-      <Button icon={<UploadOutlined />}>Upload (Max: 3)</Button>
+      <Button icon={<UploadIcon  />}>Upload (Max: 3)</Button>
     </Upload>
   </Space>
 );

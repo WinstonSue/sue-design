@@ -7,9 +7,10 @@ Custom menu, external selection panel.
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -188,7 +189,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
         <a @click.prevent>
           <sue-space>
             <span>{{ dateValue?.format('YYYY-MM-DD') }}</span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>
@@ -215,7 +216,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
                   : 'Select range'
               }}
             </span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>

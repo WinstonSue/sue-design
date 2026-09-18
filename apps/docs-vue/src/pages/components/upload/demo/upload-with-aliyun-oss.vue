@@ -7,8 +7,9 @@ Use Aliyun OSS upload example.
 </docs>
 
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
@@ -98,7 +99,7 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
       >
         <sue-button>
           <template #icon>
-            <UploadOutlined />
+            <UploadIcon  />
           </template>
           Click to Upload
         </sue-button>

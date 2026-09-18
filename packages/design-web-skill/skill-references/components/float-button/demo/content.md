@@ -10,7 +10,7 @@ Setting the `content` property allows you to show a FloatButton with a descripti
 
 ```vue
 <script setup lang="ts">
-import { FileTextOutlined } from '@sue/design-web-vue'
+import { FileText } from '@lucide/vue'
 </script>
 
 <template>
@@ -20,7 +20,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText />
     </template>
   </sue-float-button>
   <sue-float-button
@@ -34,7 +34,7 @@ import { FileTextOutlined } from '@sue/design-web-vue'
     style="inset-inline-end: 164px;"
   >
     <template #icon>
-      <FileTextOutlined />
+      <FileText />
     </template>
   </sue-float-button>
 </template>

@@ -1,6 +1,7 @@
+import { SueIcon } from '../../../_util/icon'
+import { Search } from '@lucide/vue'
 import type { AnyObject } from '../../../_util/type.ts'
 import type { FilterSearchType, TableLocale } from '../../interface.ts'
-import { SearchOutlined } from '../../../_util/icons'
 import Input from '../../../input'
 
 interface FilterSearchProps<RecordType = AnyObject> {
@@ -19,7 +20,7 @@ function FilterSearch<RecordType extends AnyObject = AnyObject>(props: FilterSea
   return (
     <div class={`${tablePrefixCls}-filter-dropdown-search`}>
       <Input
-        prefix={<SearchOutlined />}
+        prefix={<SueIcon icon={Search} />}
         placeholder={locale.filterSearchPlaceholder}
         onChange={onChange}
         value={value}

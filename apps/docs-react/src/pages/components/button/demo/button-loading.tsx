@@ -1,5 +1,6 @@
+import { RefreshCw, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { SyncOutlined, UploadOutlined } from '@ant-design/icons';
+;
 import { ButtonLoading, Flex } from '@sue/design-web-react';
 
 function delay() {
@@ -17,10 +18,10 @@ const App: React.FC = () => (
       <ButtonLoading danger onClick={delay}>
         Delete
       </ButtonLoading>
-      <ButtonLoading type="primary" icon={<UploadOutlined />} onClick={delay}>
+      <ButtonLoading type="primary" icon={<UploadIcon  />} onClick={delay}>
         Upload
       </ButtonLoading>
-      <ButtonLoading type="primary" icon={<SyncOutlined spin />} onClick={delay}>
+      <ButtonLoading type="primary" icon={<RefreshCw spin />} onClick={delay}>
         Custom Loading
       </ButtonLoading>
     </Flex>

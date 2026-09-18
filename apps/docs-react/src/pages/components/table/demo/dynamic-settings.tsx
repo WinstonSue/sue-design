@@ -1,5 +1,6 @@
+import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import type { GetProp, RadioChangeEvent, TableProps } from '@sue/design-web-react';
 import { Form, Radio, Space, Switch, Table } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -69,7 +70,7 @@ const columns: ColumnsType<DataType> = [
         <a>
           <Space>
             More actions
-            <DownOutlined />
+            <ChevronDown  />
           </Space>
         </a>
       </Space>

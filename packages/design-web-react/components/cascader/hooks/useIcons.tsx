@@ -1,11 +1,10 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react'
 import * as React from 'react';
-import RightOutlined from '@ant-design/icons/RightOutlined';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
 
-const defaultLoadingIcon = <LoadingOutlined spin />;
-const defaultExpandIcon = <RightOutlined />;
-const defaultRtlExpandIcon = <LeftOutlined />;
+const defaultLoadingIcon = <SueIcon icon={Loader2} spin />;
+const defaultExpandIcon = <SueIcon icon={ChevronRight} />;
+const defaultRtlExpandIcon = <SueIcon icon={ChevronLeft} />;
 
 export interface UseIconsOptions {
   isRtl: boolean;

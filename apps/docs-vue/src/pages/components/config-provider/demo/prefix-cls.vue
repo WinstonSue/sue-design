@@ -7,7 +7,8 @@ Config component and icon prefixCls.
 </docs>
 
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { ref } from 'vue'
 
 const prefixCls = ref('light')
@@ -23,7 +24,7 @@ function togglePrefix() {
   </sue-button>
   <br>
   <sue-config-provider :prefix-cls="prefixCls" icon-prefix-cls="bamboo">
-    <SmileOutlined />
+    <Smile  />
     <sue-select style="width: 120px" />
     <sue-radio>test</sue-radio>
     <sue-checkbox>test</sue-checkbox>

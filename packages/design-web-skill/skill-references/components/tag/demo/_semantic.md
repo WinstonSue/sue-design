@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+import { Hexagon } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -28,7 +28,7 @@ const semantics = computed(() => [
     <template #default="{ classes }">
       <sue-tag closable :classes="classes">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon />
         </template>
         Ant Design
       </sue-tag>

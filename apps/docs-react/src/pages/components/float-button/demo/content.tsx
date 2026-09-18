@@ -1,18 +1,19 @@
+import { FileText } from 'lucide-react'
 import React from 'react';
-import { FileTextOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <>
     <FloatButton
-      icon={<FileTextOutlined />}
+      icon={<FileText  />}
       content="HELP INFO"
       shape="square"
       style={{ insetInlineEnd: 24 }}
     />
     <FloatButton content="HELP INFO" shape="square" style={{ insetInlineEnd: 94 }} />
     <FloatButton
-      icon={<FileTextOutlined />}
+      icon={<FileText  />}
       content="HELP"
       shape="square"
       style={{ insetInlineEnd: 164 }}

@@ -8,11 +8,11 @@ Make it vertical.
 
 ```vue
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
+import { LayoutGrid, Menu } from '@lucide/vue'
 
 const iconObj: Record<string, any> = {
-  List: BarsOutlined,
-  Kanban: AppstoreOutlined,
+  List: Menu,
+  Kanban: LayoutGrid,
 }
 </script>
 

@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { FileText } from 'lucide-react'
 import React from 'react';
-import FileTextOutlined from '@ant-design/icons/FileTextOutlined';
+
 import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -130,7 +132,7 @@ const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProp
   );
 
   // ============================= Icon =============================
-  const mergedIcon = !mergedContent && !icon ? <FileTextOutlined /> : icon;
+  const mergedIcon = !mergedContent && !icon ? <SueIcon icon={FileText} /> : icon;
 
   // ============================ zIndex ============================
 

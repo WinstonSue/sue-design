@@ -1,5 +1,6 @@
+import { SueIcon } from '../_util/icon'
+import { RotateCw } from 'lucide-react'
 import React from 'react';
-import ReloadOutlined from '@ant-design/icons/ReloadOutlined';
 
 import Button from '../button/Button';
 import type { Locale } from '../locale';
@@ -27,7 +28,7 @@ export default function QRcodeStatus({
     <>
       <p className={`${prefixCls}-expired`}>{locale?.expired}</p>
       {onRefresh && (
-        <Button type="link" icon={<ReloadOutlined />} onClick={onRefresh}>
+        <Button type="link" icon={<SueIcon icon={RotateCw} />} onClick={onRefresh}>
           {locale?.refresh}
         </Button>
       )}

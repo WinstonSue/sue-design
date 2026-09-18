@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis, Plus, X } from '@lucide/vue'
 import type { MoreProps, TabsProps as VcTabsProps, Tab as VcTabType } from './core'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type.ts'
 import type { ComponentBaseProps } from '../config-provider/context.ts'
 import type { SizeType } from '../config-provider/SizeContext.tsx'
-import { CloseOutlined, EllipsisOutlined, PlusOutlined } from '../_util/icons'
 import VcTabs from './core'
 import { clsx } from '../_util/core'
 import { getAttrStyleAndClass } from '../_util/core/props-util'
@@ -252,9 +253,9 @@ const InternalTabs = defineComponent<
 
     return () => {
       const { className: attrClassName, style: attrStyle, restAttrs } = getAttrStyleAndClass(attrs)
-      const addIcon = getSlotPropsFnRun(slots, props, 'addIcon') ?? <PlusOutlined />
-      const removeIcon = getSlotPropsFnRun(slots, props, 'removeIcon') ?? <CloseOutlined />
-      const moreIcon = getSlotPropsFnRun(slots, props, 'moreIcon') ?? <EllipsisOutlined />
+      const addIcon = getSlotPropsFnRun(slots, props, 'addIcon') ?? <SueIcon icon={Plus} />
+      const removeIcon = getSlotPropsFnRun(slots, props, 'removeIcon') ?? <SueIcon icon={X} />
+      const moreIcon = getSlotPropsFnRun(slots, props, 'moreIcon') ?? <SueIcon icon={Ellipsis} />
       const editableFn = () => {
         if (type.value !== 'editable-card') {
           return undefined

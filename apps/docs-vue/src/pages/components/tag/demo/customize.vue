@@ -1,3 +1,4 @@
+import { CircleX } from '@lucide/vue'
 <docs lang="zh-CN">
 可用 `closeIcon` 自定义关闭按钮。
 </docs>
@@ -7,7 +8,7 @@ The close icon can be customized using `closeIcon`.
 </docs>
 
 <script setup lang="ts">
-import { CloseCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -18,7 +19,7 @@ import { CloseCircleOutlined } from '@sue/design-web-vue'
     <sue-tag closable>
       Tag 2
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX  />
       </template>
     </sue-tag>
   </sue-flex>

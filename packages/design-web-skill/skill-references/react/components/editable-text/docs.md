@@ -86,8 +86,8 @@ Common props ref: [Common props](../../docs/react/common-props.md)
 | --- | --- | --- | --- | --- |
 | autoSize | `autoSize` attribute of textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - | - |
 | editing | Whether it is editing | boolean | false | - |
-| enterIcon | Custom "enter" icon in the edit field (passing `null` removes the icon) | ReactNode | &lt;EnterOutlined /&gt; | - |
-| icon | Custom editable icon | ReactNode | &lt;EditOutlined /&gt; | - |
+| enterIcon | Custom "enter" icon in the edit field (passing `null` removes the icon) | ReactNode | &lt;CornerDownLeft /&gt; | - |
+| icon | Custom editable icon | ReactNode | &lt;Pencil /&gt; | - |
 | maxLength | `maxLength` attribute of textarea | number | - | - |
 | tooltip | Custom tooltip text, hide when it is false | ReactNode | `Edit` | - |
 | text | Edit text, specify the editing content instead of using the children implicitly | string | - | - |

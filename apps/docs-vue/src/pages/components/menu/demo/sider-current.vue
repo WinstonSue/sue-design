@@ -7,14 +7,15 @@ Click the menu and you will see that all the other menus gets collapsed to keep 
 </docs>
 
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [
   {
     key: '1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     children: [
       { key: '11', label: 'Option 1' },
@@ -25,7 +26,7 @@ const items: MenuItemType[] = [
   },
   {
     key: '2',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     label: 'Navigation Two',
     children: [
       { key: '21', label: 'Option 1' },
@@ -52,7 +53,7 @@ const items: MenuItemType[] = [
   },
   {
     key: '3',
-    icon: SettingOutlined,
+    icon: Settings,
     label: 'Navigation Three',
     children: [
       { key: '31', label: 'Option 1' },

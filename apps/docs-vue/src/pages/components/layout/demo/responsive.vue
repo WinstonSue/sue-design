@@ -11,14 +11,15 @@ a-layout-sider supports responsive layout.
 </docs>
 
 <script setup lang="ts">
+import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { BarsOutlined, UploadOutlined, UserOutlined, VideoCameraOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
 
-const items: MenuItemType[] = [UserOutlined, VideoCameraOutlined, UploadOutlined, UserOutlined].map(
+const items: MenuItemType[] = [User, Video, Upload, User].map(
   (icon, index) => ({
     key: String(index + 1),
     icon,
@@ -44,7 +45,7 @@ function handleCollapse(collapsed: boolean, type: string) {
       @collapse="handleCollapse"
     >
       <template #trigger>
-        <BarsOutlined />
+        <MenuIcon  />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu

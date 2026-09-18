@@ -7,8 +7,8 @@ If you need several buttons, we recommend that you use 1 primary button + n seco
 </docs>
 
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { MenuEmits } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -41,7 +41,7 @@ const items = [
       <sue-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>

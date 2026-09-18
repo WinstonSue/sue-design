@@ -64,6 +64,8 @@ catalogs:
     domhandler: ^5.0.3
     es-toolkit: 1.45.1
     htmlparser2: ^10.1.0
+    '@lucide/vue': ^1.47.0
+    lucide-react: ^1.47.0
     lru-cache: ^11.2.7
     mlly: ^1.8.1
     nanoid: ^5.1.7

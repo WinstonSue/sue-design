@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from 'lucide-react'
 import React, { forwardRef } from 'react';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import CSSMotion from '@rc-component/motion';
 import { clsx } from 'clsx';
 
@@ -19,7 +21,7 @@ const InnerLoadingIcon = forwardRef<HTMLSpanElement, InnerLoadingIconProps>((pro
 
   return (
     <IconWrapper prefixCls={prefixCls} className={mergedIconCls} style={style} ref={ref}>
-      <LoadingOutlined className={iconClassName} />
+      <SueIcon icon={Loader2} spin className={iconClassName} />
     </IconWrapper>
   );
 });

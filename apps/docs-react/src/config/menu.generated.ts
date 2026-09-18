@@ -40,12 +40,6 @@ export const menuEntries: MenuEntry[] = [
     "order": 2
   },
   {
-    "key": "/components/icon",
-    "label": "Icon",
-    "group": "通用",
-    "order": 2
-  },
-  {
     "key": "/components/divider",
     "label": "Divider",
     "group": "布局",

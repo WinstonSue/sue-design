@@ -7,7 +7,6 @@ export default {
     general: '通用',
     button: 'Button 按钮',
     floatButton: 'FloatButton 悬浮按钮',
-    icon: 'Icon 图标',
     editableText: 'EditableText 可编辑文本',
     // Layout
     layoutGroup: '布局',

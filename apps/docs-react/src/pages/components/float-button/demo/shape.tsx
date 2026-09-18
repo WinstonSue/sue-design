@@ -1,5 +1,6 @@
+import { Headset } from 'lucide-react'
 import React from 'react';
-import { CustomerServiceOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -8,13 +9,13 @@ const App: React.FC = () => (
       shape="circle"
       type="primary"
       style={{ insetInlineEnd: 94 }}
-      icon={<CustomerServiceOutlined />}
+      icon={<Headset  />}
     />
     <FloatButton
       shape="square"
       type="primary"
       style={{ insetInlineEnd: 24 }}
-      icon={<CustomerServiceOutlined />}
+      icon={<Headset  />}
     />
   </>
 );

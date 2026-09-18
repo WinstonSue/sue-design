@@ -571,7 +571,8 @@ function warning() {
 使用 `confirm()` 可以快捷地弹出确认框。onCancel/onOk 返回 promise 可以延迟关闭。
 ```vue
 <script setup lang="ts">
-import { ExclamationCircleFilled } from '@sue/design-web-vue'
+
+import { CircleAlert } from '@lucide/vue'
 import { Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -579,7 +580,7 @@ const confirm = Modal.confirm
 function showConfirm() {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     onOk() {
       console.log('OK')
@@ -593,7 +594,7 @@ function showConfirm() {
 function showPromiseConfirm() {
   confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'When clicked the OK button, this dialog will be closed after 1 second',
     onOk() {
       return new Promise((resolve, reject) => {
@@ -607,7 +608,7 @@ function showPromiseConfirm() {
 function showDeleteConfirm() {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',
@@ -624,7 +625,7 @@ function showDeleteConfirm() {
 function showPropsConfirm() {
   confirm({
     title: 'Are you sure delete this task?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
     okText: 'Yes',
     okType: 'danger',
@@ -663,7 +664,8 @@ function showPropsConfirm() {
 使用 `Modal.destroyAll()` 可以销毁弹出的确认窗。通常用于路由监听当中，处理路由前进、后退不能销毁确认对话框的问题。
 ```vue
 <script setup lang="ts">
-import { ExclamationCircleOutlined } from '@sue/design-web-vue'
+
+import { CircleAlert } from '@lucide/vue'
 import { Button, Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -677,7 +679,7 @@ function showConfirm() {
   for (let i = 0; i < 3; i += 1) {
     setTimeout(() => {
       confirm({
-        icon: h(ExclamationCircleOutlined),
+        icon: h(CircleAlert),
         content: h(Button, {
           onClick: destroyAll,
         }, {
@@ -839,7 +841,7 @@ const sharedProps = computed<ModalProps>(() => ({
 | centered | 垂直居中展示 Modal | boolean | false | - |
 | classes | 用于自定义 Modal 组件内部各语义化结构的 class，支持对象或函数 | ModalClassNamesType | - | - |
 | closable | 是否显示右上角的关闭按钮 | boolean \| [ClosableType](#closabletype) | true | - |
-| closeIcon | 自定义关闭图标。设置为 `null` 或 `false` 时隐藏关闭按钮 | VueNode | &lt;CloseOutlined /> | - |
+| closeIcon | 自定义关闭图标。设置为 `null` 或 `false` 时隐藏关闭按钮 | VueNode | &lt;X /> | - |
 | destroyOnHidden | 关闭时销毁 Modal 里的子元素 | boolean | false | - |
 | focusTriggerAfterClose | 对话框关闭后是否需要聚焦触发元素 | boolean | true | - |
 | forceRender | 强制渲染 Modal | boolean | false | - |
@@ -933,7 +935,7 @@ modal.destroy()
 | content | 内容 | VueNode | - | - |
 | footer | 底部内容，当不需要默认底部按钮时，可以设为 `footer: null` | VueNode \| (params: { originNode: VueNode, extra: { OkBtn: any, CancelBtn: any } }) => any | - | - |
 | getContainer | 指定 Modal 挂载的 HTML 节点，false 为挂载在当前 dom | string \| HTMLElement \| (() => HTMLElement) \| false | document.body | - |
-| icon | 自定义图标 | VueNode | &lt;ExclamationCircleFilled /> | - |
+| icon | 自定义图标 | VueNode | &lt;CircleAlert /> | - |
 | keyboard | 是否支持键盘 esc 关闭 | boolean | true | - |
 | mask | 遮罩效果 | boolean \| [MaskType](#masktype) | true |  |
 | ~~maskClosable~~ | 点击蒙层是否允许关闭 | boolean | false |  |

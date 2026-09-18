@@ -9,7 +9,7 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 ```vue
 <script setup lang="ts">
 import type { UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -41,7 +41,7 @@ const defaultFileList: UploadFile[] = [
   >
     <sue-button type="primary">
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Upload
     </sue-button>

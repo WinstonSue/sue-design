@@ -1,3 +1,4 @@
+import { Upload as UploadIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 相邻组件水平间距。
 </docs>
@@ -7,7 +8,7 @@ Horizontal spacing between adjacent components.
 </docs>
 
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -19,7 +20,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     <sue-upload>
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Click to Upload
       </sue-button>

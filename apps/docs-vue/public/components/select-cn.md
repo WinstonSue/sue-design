@@ -625,7 +625,8 @@ function handleSearch(val: string) {
 自定义 `prefix` 和 `suffixIcon`。
 ```vue
 <script setup lang="ts">
-import { MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Meh, Smile } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const options = [
@@ -667,7 +668,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -678,7 +679,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
     <br>
@@ -700,7 +701,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -712,7 +713,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
   </sue-space>
@@ -722,7 +723,8 @@ function handleChange(val: string | string[]) {
 使用 `popupRender` 对下拉菜单进行自由扩展。如果需要点击自定义内容后关闭下拉菜单，需要控制 `open` 属性。
 ```vue
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web-vue'
+
+import { Plus } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 let index = 0
@@ -754,7 +756,7 @@ function addItem(e: MouseEvent) {
         />
         <sue-button type="text" @click="addItem">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
           Add item
         </sue-button>
@@ -1101,7 +1103,8 @@ const options = [
 可以通过 `maxCount` 属性控制可选择的最大项数。当达到限制时，选项将变为禁用状态。
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const MAX_COUNT = 3
@@ -1132,7 +1135,7 @@ const options = [
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-select>
 </template>
@@ -1140,8 +1143,8 @@ const options = [
 ### 自定义语义结构的样式和类
 您可以通过 `classes` 和 `styles` 传入对象/函数来自定义 Select 的语义化 DOM 样式。
 ```vue
+import { Meh } from '@lucide/vue'
 <script setup lang="ts">
-import { MehOutlined } from '@sue/design-web-vue'
 
 const options = [
   { value: 'GuangZhou', label: 'GuangZhou' },
@@ -1181,7 +1184,7 @@ const stylesFilled = {
       placeholder="Object"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
     <sue-select
@@ -1192,7 +1195,7 @@ const stylesFilled = {
       variant="filled"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
   </sue-flex>
@@ -1248,7 +1251,7 @@ const stylesFilled = {
 | size | 选择框大小 | `large` \| `medium` \| `small` | - | - |
 | status | 设置校验状态 | 'error' \| 'warning' | - | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
-| suffixIcon | 自定义的选择框后缀图标。以防止图标被用于其他交互，替换的图标默认不会响应展开、收缩事件，可以通过添加 `pointer-events: none` 样式透传 | VueNode | `<DownOutlined />` | - |
+| suffixIcon | 自定义的选择框后缀图标。以防止图标被用于其他交互，替换的图标默认不会响应展开、收缩事件，可以通过添加 `pointer-events: none` 样式透传 | VueNode | `<ChevronDown />` | - |
 | tagRender | 自定义 tag 内容 render，仅在 `mode` 为 `multiple` 或 `tags` 时生效 | (props) =&gt; VueNode | - | - |
 | labelRender | 自定义当前选中的 label 内容 render | (props: LabelInValueType) =&gt; VueNode | - | - |
 | tokenSeparators | 自动分词的分隔符，仅在 `mode="tags"` 时生效 | string[] | - | - |

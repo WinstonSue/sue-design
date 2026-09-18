@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import Typography from '@/components/docs-typography';
 import { Dropdown, Space } from '@sue/design-web-react';
@@ -35,7 +36,7 @@ const App: React.FC = () => (
     <Typography.Link>
       <Space>
         Selectable
-        <DownOutlined />
+        <ChevronDown  />
       </Space>
     </Typography.Link>
   </Dropdown>

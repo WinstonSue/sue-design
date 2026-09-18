@@ -103,7 +103,8 @@ const val1 = ref(3)
 可以将星星替换为其他字符，比如字母，数字，字体图标甚至中文。
 ```vue
 <script lang="ts" setup>
-import { HeartOutlined } from '@sue/design-web-vue'
+
+import { Heart } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const value1 = ref(0)
@@ -113,7 +114,7 @@ const value3 = ref(0)
 
 <template>
   <sue-flex vertical gap="middle">
-    <sue-rate v-model:value="value1" :character="h(HeartOutlined)" allow-half />
+    <sue-rate v-model:value="value1" :character="h(Heart)" allow-half />
     <sue-rate v-model:value="value2" character="A" allow-half style="font-size: 36px" />
     <sue-rate v-model:value="value3" character="好" allow-half />
   </sue-flex>
@@ -123,15 +124,16 @@ const value3 = ref(0)
 可以使用 `(RateProps) => ReactNode` 的方式自定义每一个字符。
 ```vue
 <script lang="ts" setup>
-import { FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Frown, Meh, Smile } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const customIcons: Record<number, any> = {
-  1: h(FrownOutlined),
-  2: h(FrownOutlined),
-  3: h(MehOutlined),
-  4: h(SmileOutlined),
-  5: h(SmileOutlined),
+  1: h(Frown),
+  2: h(Frown),
+  3: h(Meh),
+  4: h(Smile),
+  5: h(Smile),
 }
 const value = ref(2)
 const value2 = ref(3)
@@ -200,7 +202,7 @@ const value = ref(2.5)
 | --- | --- | --- | --- | --- |
 | allowClear | 是否允许再次点击后清除 | boolean | true |  |
 | allowHalf | 是否允许半选 | boolean | false |  |
-| character | 自定义字符 | VueNode \| (RateProps) => VueNode | &lt;StarFilled /> | - |
+| character | 自定义字符 | VueNode \| (RateProps) => VueNode | &lt;Star /> | - |
 | count | star 总数 | number | 5 |  |
 | defaultValue | 默认值 | number | 0 |  |
 | disabled | 只读，无法进行交互 | boolean | false |  |

@@ -7,7 +7,6 @@ import type { AddButtonProps } from '../interface'
 import { RenderComponent } from '../../../_util/core'
 import { ref, toRefs } from 'vue'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'AddButton',
@@ -21,8 +20,6 @@ export default /*@__PURE__*/_defineComponent({
     style: { type: Object, required: false }
   },
   setup(__props: any, { expose: __expose }) {
-
-
 
 const props = __props
 

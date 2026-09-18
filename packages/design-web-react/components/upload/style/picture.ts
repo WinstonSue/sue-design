@@ -198,9 +198,7 @@ const genPictureCardStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
           transition: `all ${token.motionDurationSlow}`,
 
           [`
-            ${iconCls}-eye,
-            ${iconCls}-download,
-            ${iconCls}-delete
+            ${iconCls}
           `]: {
             zIndex: 10,
             width: fontSizeLG,
@@ -212,10 +210,6 @@ const genPictureCardStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
 
             '&:hover': {
               color: colorTextLightSolid,
-            },
-
-            svg: {
-              verticalAlign: 'baseline',
             },
           },
         },
@@ -245,7 +239,7 @@ const genPictureCardStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
             backgroundColor: token.colorFillAlter,
           },
 
-          [`&::before, ${iconCls}-eye, ${iconCls}-download, ${iconCls}-delete`]: {
+          [`&::before, ${iconCls}`]: {
             display: 'none',
           },
         },

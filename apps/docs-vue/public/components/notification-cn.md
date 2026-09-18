@@ -14,12 +14,8 @@
 通过 `notification.useNotification` 创建支持读取 context 的 `contextHolder`。请注意，我们推荐通过顶层注册的方式代替 `notification` 静态方法，因为静态方法无法消费上下文，因而 ConfigProvider 的数据也不会生效。
 ```vue
 <script setup lang="ts">
-import {
-  RadiusBottomleftOutlined,
-  RadiusBottomrightOutlined,
-  RadiusUpleftOutlined,
-  RadiusUprightOutlined,
-} from '@sue/design-web-vue'
+
+import { Radius } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
@@ -54,13 +50,13 @@ function openNotification(placement: NotificationPlacement) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('topLeft')">
       <template #icon>
-        <RadiusUpleftOutlined />
+        <Radius  />
       </template>
       topLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('topRight')">
       <template #icon>
-        <RadiusUprightOutlined />
+        <Radius  />
       </template>
       topRight
     </sue-button>
@@ -69,13 +65,13 @@ function openNotification(placement: NotificationPlacement) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('bottomLeft')">
       <template #icon>
-        <RadiusBottomleftOutlined />
+        <Radius  />
       </template>
       bottomLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottomRight')">
       <template #icon>
-        <RadiusBottomrightOutlined />
+        <Radius  />
       </template>
       bottomRight
     </sue-button>
@@ -206,7 +202,8 @@ function openNotification() {
 图标可以被自定义。
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -217,7 +214,7 @@ function openNotification() {
     title: 'Notification Title',
     description:
       'This is the content of the notification. This is the content of the notification. This is the content of the notification.',
-    icon: h(SmileOutlined, { style: { color: '#108ee9' } }),
+    icon: h(Smile, { style: { color: '#108ee9' } }),
   })
 }
 </script>
@@ -233,7 +230,8 @@ function openNotification() {
 使用 `placement` 可以配置通知从上面、下面、左上角、右上角、左下角、右下角弹出。
 ```vue
 <script lang="ts" setup>
-import { BorderBottomOutlined, BorderTopOutlined, RadiusBottomleftOutlined, RadiusBottomrightOutlined, RadiusUpleftOutlined, RadiusUprightOutlined } from '@sue/design-web-vue'
+
+import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -252,13 +250,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('top')">
       <template #icon>
-        <BorderTopOutlined />
+        <PanelTop  />
       </template>
       top
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottom')">
       <template #icon>
-        <BorderBottomOutlined />
+        <PanelBottom  />
       </template>
       bottom
     </sue-button>
@@ -267,13 +265,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('topLeft')">
       <template #icon>
-        <RadiusUpleftOutlined />
+        <Radius  />
       </template>
       topLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('topRight')">
       <template #icon>
-        <RadiusUprightOutlined />
+        <Radius  />
       </template>
       topRight
     </sue-button>
@@ -282,13 +280,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('bottomLeft')">
       <template #icon>
-        <RadiusBottomleftOutlined />
+        <Radius  />
       </template>
       bottomLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottomRight')">
       <template #icon>
-        <RadiusBottomrightOutlined />
+        <Radius  />
       </template>
       bottomRight
     </sue-button>

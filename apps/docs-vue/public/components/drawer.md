@@ -372,7 +372,8 @@ const containerStyle = computed<CSSProperties>(() => ({
 Use a form in Drawer with bottom actions. Wrap body content with Flex `full -> fill + fixed` so the form scrolls and actions stay at the bottom.
 ```vue
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web-vue'
+
+import { Plus } from '@lucide/vue'
 import { reactive, ref } from 'vue'
 
 const open = ref(false)
@@ -404,7 +405,7 @@ const approverOptions = [
 <template>
   <sue-button type="primary" @click="open = true">
     <template #icon>
-      <PlusOutlined />
+      <Plus  />
     </template>
     New account
   </sue-button>
@@ -1104,7 +1105,6 @@ Common props ref：[Common props](/docs/vue/common-props)
 | keyboard | Whether support press esc to close | boolean | true | - |
 | loading | Show the Skeleton | boolean | false | - |
 | mask | Mask effect | MaskType | true | - |
-| maskClosable | Clicking on the mask (area outside the Drawer) to close the Drawer or not | boolean | true | - |
 | placement | The placement of the Drawer | `top` \| `right` \| `bottom` \| `left` | `right` | - |
 | push | Nested drawers push behavior | boolean \| \{ distance: string \| number \} | \{ distance: 180 \} | - |
 | resizable | Enable resizable by dragging | boolean \| [ResizableConfig](#resizableconfig) | - | - |

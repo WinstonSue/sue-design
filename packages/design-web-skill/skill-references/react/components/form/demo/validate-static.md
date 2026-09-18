@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import {
   Cascader,
   DatePicker,
@@ -39,7 +40,7 @@ const App: React.FC = () => (
     </Form.Item>
 
     <Form.Item label="Warning" validateStatus="warning">
-      <Input placeholder="Warning" id="warning" prefix={<SmileOutlined />} />
+      <Input placeholder="Warning" id="warning" prefix={<Smile  />} />
     </Form.Item>
 
     <Form.Item

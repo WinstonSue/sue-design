@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import { Avatar, Card } from '@sue/design-web-react';
 
 const { Meta } = Card;
@@ -20,9 +21,9 @@ const App: React.FC = () => (
       />
     }
     actions={[
-      <SettingOutlined key="setting" />,
-      <EditOutlined key="edit" />,
-      <EllipsisOutlined key="ellipsis" />,
+      <Settings key="setting" />,
+      <Pencil key="edit" />,
+      <Ellipsis key="ellipsis" />,
     ]}
   >
     <Meta

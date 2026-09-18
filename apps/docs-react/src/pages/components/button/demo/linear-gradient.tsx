@@ -1,5 +1,6 @@
+import { Hexagon } from 'lucide-react'
 import React from 'react';
-import { AntDesignOutlined } from '@ant-design/icons';
+;
 import { Button, ConfigProvider, Space } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 
@@ -37,7 +38,7 @@ const App: React.FC = () => {
       }}
     >
       <Space>
-        <Button type="primary" size="large" icon={<AntDesignOutlined />}>
+        <Button type="primary" size="large" icon={<Hexagon  />}>
           Gradient Button
         </Button>
         <Button size="large">Button</Button>

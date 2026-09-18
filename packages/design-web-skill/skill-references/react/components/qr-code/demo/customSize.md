@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { MinusOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Button, QRCode, Space } from '@sue/design-web-react';
 
 const MIN_SIZE = 48;
@@ -36,10 +37,10 @@ const App: React.FC = () => {
   return (
     <>
       <Space.Compact style={{ marginBottom: 16 }}>
-        <Button onClick={decline} disabled={size <= MIN_SIZE} icon={<MinusOutlined />}>
+        <Button onClick={decline} disabled={size <= MIN_SIZE} icon={<Minus  />}>
           Smaller
         </Button>
-        <Button onClick={increase} disabled={size >= MAX_SIZE} icon={<PlusOutlined />}>
+        <Button onClick={increase} disabled={size >= MAX_SIZE} icon={<Plus  />}>
           Larger
         </Button>
       </Space.Compact>

@@ -7,8 +7,9 @@ Custom `prefix` and `suffixIcon`.
 </docs>
 
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { TreeSelectEmits } from '@sue/design-web-vue'
-import { SmileOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const treeData = [
@@ -71,7 +72,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
     @change="onChange"
   >
     <template #suffixIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-tree-select>
   <br>

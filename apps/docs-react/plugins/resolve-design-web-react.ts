@@ -5,6 +5,8 @@ import fs from 'node:fs'
 const componentsRoot = path.resolve(import.meta.dirname, '../../../packages/design-web-react/components')
 
 function resolveDesignWebReact(id: string): string | null {
+  if (id === 'antd')
+    return path.resolve(import.meta.dirname, '../src/shims/antd.ts')
   if (id === '@sue/design-web-react')
     return path.join(componentsRoot, 'index.ts')
   if (id.startsWith('@sue/design-web-react/')) {

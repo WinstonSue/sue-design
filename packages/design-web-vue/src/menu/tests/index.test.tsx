@@ -1,5 +1,5 @@
+import { Mail } from '@lucide/vue'
 import type { MenuProps } from '..'
-import { MailOutlined } from '../../_util/icons'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { nextTick } from 'vue'
 import Menu, { MenuItem, MenuItemGroup, SubMenu } from '..'
@@ -266,7 +266,7 @@ describe('menu', () => {
             {
               key: 'sub1',
               label: 'Navigation One',
-              icon: MailOutlined,
+              icon: Mail,
               children: [{ key: '1', label: 'Option 1' }],
             },
           ]}

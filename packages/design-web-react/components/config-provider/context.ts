@@ -71,7 +71,7 @@ import type { RenderEmptyHandler } from './defaultRenderEmpty';
 
 export const defaultPrefixCls = 'sue';
 
-export const defaultIconPrefixCls = 'sueicon';
+export const defaultIconPrefixCls = 'sue-icon';
 
 export interface Theme {
   primaryColor?: string;

@@ -8,10 +8,10 @@ A relevant icon makes information clearer and more friendly.
 
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const icon = () => h(SmileOutlined)
+const icon = () => h(Smile)
 </script>
 
 <template>

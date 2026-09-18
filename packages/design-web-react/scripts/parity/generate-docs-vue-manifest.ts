@@ -23,7 +23,6 @@ export const VUE_COMPONENT_MENU = [
     children: [
       '/components/button',
       '/components/float-button',
-      '/components/icon',
       '/components/editable-text',
     ],
   },

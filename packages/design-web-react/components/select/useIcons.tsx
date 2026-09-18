@@ -1,11 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Check, ChevronDown, CircleX, Loader2, Search as SearchIcon, X } from 'lucide-react'
 import type { ReactNode } from 'react';
 import * as React from 'react';
-import CheckOutlined from '@ant-design/icons/CheckOutlined';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import DownOutlined from '@ant-design/icons/DownOutlined';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
-import SearchOutlined from '@ant-design/icons/SearchOutlined';
 
 import fallbackProp from '../_util/fallbackProp';
 
@@ -53,7 +49,7 @@ export default function useIcons({
 }) {
   return React.useMemo(() => {
     // Clear Icon
-    const mergedClearIcon = fallbackProp(clearIcon, contextClearIcon, <CloseCircleFilled />);
+    const mergedClearIcon = fallbackProp(clearIcon, contextClearIcon, <SueIcon icon={CircleX} />);
 
     // Validation Feedback Icon
     const getSuffixIconNode = (arrowIcon?: ReactNode) => {
@@ -74,14 +70,14 @@ export default function useIcons({
       mergedSuffixIcon = getSuffixIconNode(suffixIcon);
     } else if (loading) {
       mergedSuffixIcon = getSuffixIconNode(
-        fallbackProp(loadingIcon, contextLoadingIcon, <LoadingOutlined spin />),
+        fallbackProp(loadingIcon, contextLoadingIcon, <SueIcon icon={Loader2} spin />),
       );
     } else {
       mergedSuffixIcon = ({ open, showSearch }: { open: boolean; showSearch: boolean }) => {
         if (open && showSearch) {
-          return getSuffixIconNode(fallbackProp(searchIcon, contextSearchIcon, <SearchOutlined />));
+          return getSuffixIconNode(fallbackProp(searchIcon, contextSearchIcon, <SueIcon icon={SearchIcon} />));
         }
-        return getSuffixIconNode(fallbackProp(contextSuffixIcon, <DownOutlined />));
+        return getSuffixIconNode(fallbackProp(contextSuffixIcon, <SueIcon icon={ChevronDown} />));
       };
     }
 
@@ -89,9 +85,9 @@ export default function useIcons({
     const mergedItemIcon = fallbackProp(
       menuItemSelectedIcon,
       contextMenuItemSelectedIcon,
-      multiple ? <CheckOutlined /> : null,
+      multiple ? <SueIcon icon={Check} /> : null,
     );
-    const mergedRemoveIcon = fallbackProp(removeIcon, contextRemoveIcon, <CloseOutlined />);
+    const mergedRemoveIcon = fallbackProp(removeIcon, contextRemoveIcon, <SueIcon icon={X} />);
 
     return {
       clearIcon: mergedClearIcon,

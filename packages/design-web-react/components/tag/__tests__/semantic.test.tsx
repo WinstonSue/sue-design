@@ -1,6 +1,7 @@
+import { CircleCheck } from 'lucide-react'
 import React from 'react';
 
-import { CheckCircleOutlined } from '@ant-design/icons';
+;
 import Tag from '..';
 import { render } from '../../../tests/utils';
 import ConfigProvider from '../../config-provider';
@@ -13,7 +14,7 @@ describe('Tag.Semantic', () => {
   it('support classNames and styles as objects', () => {
     const { container } = render(
       <Tag
-        icon={<CheckCircleOutlined />}
+        icon={<CircleCheck  />}
         classNames={{
           root: 'custom-tag-root',
           icon: 'custom-tag-icon',
@@ -74,7 +75,7 @@ describe('Tag.Semantic', () => {
         color="blue"
         variant="filled"
         disabled={false}
-        icon={<CheckCircleOutlined />}
+        icon={<CircleCheck  />}
         classNames={(info) => ({
           root: info.props.variant === 'filled' ? 'filled-tag' : 'outlined-tag',
           icon: `icon-${info.props.color}`,

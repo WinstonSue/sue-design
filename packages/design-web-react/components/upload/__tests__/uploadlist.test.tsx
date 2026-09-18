@@ -168,7 +168,7 @@ describe('Upload List', () => {
     );
     expect(container.querySelectorAll('.ant-upload-list-item').length).toBe(2);
     fireEvent.click(
-      container.querySelectorAll('.ant-upload-list-item')[0].querySelector('.anticon-delete')!,
+      container.querySelectorAll('.ant-upload-list-item')[0].querySelector('.lucide-trash-2')!,
     );
 
     // Upload use Promise to wait remove action. Let's wait this also.
@@ -310,7 +310,7 @@ describe('Upload List', () => {
     // Has error item className
     fireEvent.mouseEnter(wrapper.querySelector('.ant-upload-list-item-error')!);
 
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item i.anticon-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -328,7 +328,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item i.anticon-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -344,7 +344,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item i.anticon-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -356,9 +356,9 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    fireEvent.click(wrapper.querySelectorAll('.anticon-eye')[0]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-eye')[0]);
     expect(handlePreview).toHaveBeenCalledWith(fileList[0]);
-    fireEvent.click(wrapper.querySelectorAll('.anticon-eye')[1]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-eye')[1]);
     expect(handlePreview).toHaveBeenCalledWith(fileList[1]);
 
     unmount();
@@ -377,9 +377,9 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    fireEvent.click(wrapper.querySelectorAll('.anticon-delete')[0]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-trash-2')[0]);
     expect(handleRemove).toHaveBeenCalledWith(fileList[0]);
-    fireEvent.click(wrapper.querySelectorAll('.anticon-delete')[1]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-trash-2')[1]);
     expect(handleRemove).toHaveBeenCalledWith(fileList[1]);
     await waitFakeTimer();
     expect(handleChange).toHaveBeenCalledTimes(2);
@@ -408,7 +408,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    fireEvent.click(wrapper.querySelectorAll('.anticon-download')[0]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-download')[0]);
     expect(handleDownload).toHaveBeenCalled();
 
     unmount();
@@ -433,7 +433,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    fireEvent.click(wrapper.querySelectorAll('.anticon-download')[0]);
+    fireEvent.click(wrapper.querySelectorAll('.lucide-download')[0]);
 
     unmount();
   });
@@ -631,7 +631,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(wrapper.querySelector('.anticon-delete')).toBeTruthy();
+    expect(wrapper.querySelector('.lucide-trash-2')).toBeTruthy();
     unmount();
   });
 
@@ -977,7 +977,7 @@ describe('Upload List', () => {
         showDownloadIcon
       />,
     );
-    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .anticon-download')!);
+    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .lucide-download')!);
   });
 
   it('when picture-card is loading, icon should render correctly', () => {
@@ -1005,11 +1005,11 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .anticon-file')).toBeTruthy();
+    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file')).toBeTruthy();
     expect(
-      wrapper.querySelector('.ant-upload-list-item-thumbnail .anticon-file svg[data-icon="file"]'),
+      wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file svg.lucide-file'),
     ).toBeTruthy();
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .anticon-picture')).toBeFalsy();
+    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-image')).toBeFalsy();
 
     unmount();
   });
@@ -1024,13 +1024,13 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .anticon-picture')).toBeTruthy();
+    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-image')).toBeTruthy();
     expect(
       wrapper.querySelector(
-        '.ant-upload-list-item-thumbnail .anticon-picture svg[data-icon="picture"]',
+        '.ant-upload-list-item-thumbnail .lucide-image svg.lucide-image',
       ),
     ).toBeTruthy();
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .anticon-file')).toBeFalsy();
+    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file')).toBeFalsy();
 
     unmount();
   });
@@ -1730,7 +1730,7 @@ describe('Upload List', () => {
       />,
     );
 
-    fireEvent.click(container.querySelector('.anticon-delete')!);
+    fireEvent.click(container.querySelector('.lucide-trash-2')!);
 
     await waitFakeTimer();
 

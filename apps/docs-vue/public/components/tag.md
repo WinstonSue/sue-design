@@ -11,7 +11,8 @@
 Usage of basic Tag, and it could be closable and customize close button by set `closeIcon` property, will display default close button when `closeIcon` is setting to `true`. Closable Tag supports `onClose` events.
 ```vue
 <script setup lang="ts">
-import { CloseCircleOutlined, DeleteOutlined } from '@sue/design-web-vue'
+
+import { CircleX, Trash2 } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 function preventDefault() {
@@ -46,7 +47,7 @@ function handleClick() {
     </sue-tag>
     <sue-tag v-if="tag2" @close="handleCloseTag2">
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX  />
       </template>
       Tag 2
     </sue-tag>
@@ -59,7 +60,7 @@ function handleClick() {
       @close="handleCloseTag3"
     >
       <template #closeIcon>
-        <DeleteOutlined />
+        <Trash2  />
       </template>
       Tag 3
     </sue-tag>
@@ -118,8 +119,9 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 Generating a set of Tags by array, you can add and remove dynamically.
 ```vue
 <script setup lang="ts">
+import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+import { Plus } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { ref, watch } from 'vue'
 
@@ -228,7 +230,7 @@ const tagPlusStyle: CSSProperties = {
     </template>
     <template v-else>
       <sue-tag :style="tagPlusStyle" @click="showInput">
-        <PlusOutlined />
+        <Plus  />
         New Tag
       </sue-tag>
     </template>
@@ -267,7 +269,8 @@ const multipleSelected = ref<string[]>(['Movies', 'Music'])
 You can add a custom icon to the tag via the `icon` slot.
 ```vue
 <script setup lang="ts">
-import { FacebookOutlined, LinkedinOutlined, TwitterOutlined, YoutubeOutlined } from '@sue/design-web-vue'
+
+import { Facebook, Linkedin, Twitter, Youtube } from '@/components/brand-icons'
 import { ref } from 'vue'
 
 const checked = ref<[boolean, boolean, boolean, boolean]>([true, false, false, false])
@@ -284,25 +287,25 @@ function handleChange(index: number, value: boolean) {
   <sue-flex gap="small" wrap align="center">
     <sue-tag color="#55acee">
       <template #icon>
-        <TwitterOutlined />
+        <Twitter  />
       </template>
       Twitter
     </sue-tag>
     <sue-tag color="#cd201f">
       <template #icon>
-        <YoutubeOutlined />
+        <Youtube  />
       </template>
       Youtube
     </sue-tag>
     <sue-tag color="#3b5999">
       <template #icon>
-        <FacebookOutlined />
+        <Facebook  />
       </template>
       Facebook
     </sue-tag>
     <sue-tag color="#55acee">
       <template #icon>
-        <LinkedinOutlined />
+        <Linkedin  />
       </template>
       LinkedIn
     </sue-tag>
@@ -316,7 +319,7 @@ function handleChange(index: number, value: boolean) {
       @change="(value: boolean) => handleChange(0, value)"
     >
       <template #icon>
-        <TwitterOutlined />
+        <Twitter  />
       </template>
       Twitter
     </sue-checkable-tag>
@@ -325,7 +328,7 @@ function handleChange(index: number, value: boolean) {
       @change="(value: boolean) => handleChange(1, value)"
     >
       <template #icon>
-        <YoutubeOutlined />
+        <Youtube  />
       </template>
       Youtube
     </sue-checkable-tag>
@@ -334,7 +337,7 @@ function handleChange(index: number, value: boolean) {
       @change="(value: boolean) => handleChange(2, value)"
     >
       <template #icon>
-        <FacebookOutlined />
+        <Facebook  />
       </template>
       Facebook
     </sue-checkable-tag>
@@ -343,7 +346,7 @@ function handleChange(index: number, value: boolean) {
       @change="(value: boolean) => handleChange(3, value)"
     >
       <template #icon>
-        <LinkedinOutlined />
+        <Linkedin  />
       </template>
       LinkedIn
     </sue-checkable-tag>
@@ -353,22 +356,16 @@ function handleChange(index: number, value: boolean) {
 ### Status Tag
 We preset five different colors, you can set color property such as `success`,`processing`,`error`,`default` and `warning` to indicate specific status.
 ```vue
+import { CircleAlert, CircleCheck, CircleX, Clock, RefreshCw } from '@lucide/vue'
 <script setup lang="ts">
-import {
-  CheckCircleOutlined,
-  ClockCircleOutlined,
-  CloseCircleOutlined,
-  ExclamationCircleOutlined,
-  SyncOutlined,
-} from '@sue/design-web-vue'
 
 const variants = ['filled', 'solid', 'outlined'] as const
 const presets = [
-  { status: 'success', icon: CheckCircleOutlined },
-  { status: 'processing', icon: SyncOutlined },
-  { status: 'warning', icon: ExclamationCircleOutlined },
-  { status: 'error', icon: CloseCircleOutlined },
-  { status: 'default', icon: ClockCircleOutlined },
+  { status: 'success', icon: CircleCheck },
+  { status: 'processing', icon: RefreshCw },
+  { status: 'warning', icon: CircleAlert },
+  { status: 'error', icon: CircleX },
+  { status: 'default', icon: Clock },
 ]
 </script>
 
@@ -381,7 +378,7 @@ const presets = [
       <template v-for="preset in presets" :key="preset.status">
         <sue-tag :variant="variant" :color="preset.status">
           <template #icon>
-            <component :is="preset.icon" :spin="preset.icon === SyncOutlined" />
+            <component :is="preset.icon" :spin="preset.icon === RefreshCw" />
           </template>
           {{ preset.status }}
         </sue-tag>
@@ -393,8 +390,9 @@ const presets = [
 ### Customize close
 The close icon can be customized using `closeIcon`.
 ```vue
+import { CircleX } from '@lucide/vue'
 <script setup lang="ts">
-import { CloseCircleOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -405,7 +403,7 @@ import { CloseCircleOutlined } from '@sue/design-web-vue'
     <sue-tag closable>
       Tag 2
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX  />
       </template>
     </sue-tag>
   </sue-flex>
@@ -415,7 +413,8 @@ import { CloseCircleOutlined } from '@sue/design-web-vue'
 Set the `disabled` property to make the tag unusable.
 ```vue
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
+
+import { CircleCheck, CircleX } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -441,7 +440,7 @@ function handleClose(tagName: string) {
       <sue-tag disabled color="success">
         Icon Tag
         <template #icon>
-          <CheckCircleOutlined />
+          <CircleCheck  />
         </template>
       </sue-tag>
     </sue-flex>
@@ -480,13 +479,13 @@ function handleClose(tagName: string) {
     <sue-tag disabled closable color="success" @close="() => handleClose('Closable Success')">
       Closable with Icon
       <template #icon>
-        <CheckCircleOutlined />
+        <CircleCheck  />
       </template>
     </sue-tag>
     <sue-tag disabled closable>
       Closable with Custom Icon
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX  />
       </template>
     </sue-tag>
   </sue-flex>
@@ -498,7 +497,7 @@ function handleClose(tagName: string) {
     <sue-tag disabled variant="filled" color="success">
       Borderless with Icon
       <template #icon>
-        <CheckCircleOutlined />
+        <CircleCheck  />
       </template>
     </sue-tag>
     <sue-tag disabled variant="filled" closable @close="() => handleClose('Borderless Closable')">
@@ -510,8 +509,8 @@ function handleClose(tagName: string) {
 ### Custom semantic dom styling
 You can customize the [semantic dom](#semantic-dom) style of Tag by passing objects/functions through `classes` and `styles`.
 ```vue
+import { CircleCheck, CircleX } from '@lucide/vue'
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
 
 const tagStyles = {
   root: {
@@ -575,7 +574,7 @@ const options2 = ['meet-student', 'thinkasany']
     <sue-flex gap="middle">
       <sue-tag :classes="{ root: 'custom-tag-root' }" :styles="tagStyles">
         <template #icon>
-          <CheckCircleOutlined />
+          <CircleCheck  />
         </template>
         Object
       </sue-tag>
@@ -585,7 +584,7 @@ const options2 = ['meet-student', 'thinkasany']
         :styles="filledTagStyles"
       >
         <template #icon>
-          <CloseCircleOutlined />
+          <CircleX  />
         </template>
         Function
       </sue-tag>

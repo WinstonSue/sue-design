@@ -1,5 +1,6 @@
+import { LayoutGrid, Menu as MenuIcon } from 'lucide-react'
 import React, { useState } from 'react';
-import { AppstoreOutlined, BarsOutlined } from '@ant-design/icons';
+;
 
 import type { SegmentedValue } from '..';
 import Segmented from '..';
@@ -315,12 +316,12 @@ describe('Segmented', () => {
         options={[
           {
             value: 'List',
-            icon: <BarsOutlined />,
+            icon: <MenuIcon  />,
           },
           {
             value: 'Kanban',
             label: 'KanbanYes',
-            icon: <AppstoreOutlined />,
+            icon: <LayoutGrid  />,
           },
         ]}
       />,

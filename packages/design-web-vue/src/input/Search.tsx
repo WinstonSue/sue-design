@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { Search as SearchIcon } from '@lucide/vue'
 import type { CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNames, SemanticClassNamesType, SemanticSchema, SemanticStyles, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
@@ -6,7 +8,6 @@ import type { ButtonSemanticClassNames, ButtonSemanticStyles } from '../button/B
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { SizeType } from '../config-provider/SizeContext'
 import type { InputClassNamesType as BaseInputClassNamesType, InputEmits as BaseInputEmits, InputProps as BaseInputProps, InputStylesType as BaseInputStylesType, InputRef } from './Input'
-import { SearchOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import pickAttrs from '../_util/core/pickAttrs'
 import { omit } from 'es-toolkit'
@@ -247,10 +248,10 @@ const InternalSearch = defineComponent<
 
       const enterButtonValue = props.enterButton ?? false
       const isBooleanEnterButton = typeof enterButtonValue === 'boolean'
-      // Slot > prop > default SearchOutlined.
+      // Slot > prop > default Search.
       const searchIconFromSlot = getSlotPropsFnRun(slots, props, 'searchIcon', false)
       const searchIcon = isBooleanEnterButton
-        ? (searchIconFromSlot ?? props.searchIcon ?? <SearchOutlined />)
+        ? (searchIconFromSlot ?? props.searchIcon ?? <SueIcon icon={SearchIcon} />)
         : null
       const buttonChildren = isBooleanEnterButton ? undefined : enterButtonValue
 

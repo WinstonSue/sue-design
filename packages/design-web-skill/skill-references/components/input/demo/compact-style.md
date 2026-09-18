@@ -8,7 +8,7 @@ Use Space.Compact create compact style, See the [Space.Compact](../../space/docs
 
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+import { Search } from '@lucide/vue'
 
 // const options = [
 //   {
@@ -47,7 +47,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     </sue-space-compact> -->
     <sue-space-compact size="large">
       <sue-space-addon>
-        <SearchOutlined />
+        <Search />
       </sue-space-addon>
       <sue-input placeholder="large size" />
       <sue-input placeholder="another input" />

@@ -8,7 +8,7 @@ Usage of basic Tag, and it could be closable and customize close button by set `
 
 ```vue
 <script setup lang="ts">
-import { CloseCircleOutlined, DeleteOutlined } from '@sue/design-web-vue'
+import { CircleX, Trash2 } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 function preventDefault {
@@ -43,7 +43,7 @@ function handleClick {
     </sue-tag>
     <sue-tag v-if="tag2" @close="handleCloseTag2">
       <template #closeIcon>
-        <CloseCircleOutlined />
+        <CircleX />
       </template>
       Tag 2
     </sue-tag>
@@ -56,7 +56,7 @@ function handleClick {
       @close="handleCloseTag3"
     >
       <template #closeIcon>
-        <DeleteOutlined />
+        <Trash2 />
       </template>
       Tag 3
     </sue-tag>

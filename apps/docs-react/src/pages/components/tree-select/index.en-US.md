@@ -59,7 +59,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | size | To set the size of the select input | `large` \| `medium` \| `small` | - |  | × |
 | status | Set validation status | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | The custom suffix icon | ReactNode | `<DownOutlined />` |  | × |
+| suffixIcon | The custom suffix icon | ReactNode | `<ChevronDown />` |  | × |
 | switcherIcon | Customize collapse/expand icon of tree node | ReactNode \| ((props: AntTreeNodeProps) => ReactNode) | - | renderProps: 4.20.0 | 5.28.0 |
 | tagRender | Customize tag render when `multiple` | (props) => ReactNode | - |  | × |
 | treeCheckable | Whether to show checkbox on the treeNodes | boolean | false |  | × |

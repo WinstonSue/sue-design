@@ -89,7 +89,7 @@ describe('notification.hooks', () => {
     const { container } = render(<Demo />);
     fireEvent.click(container.querySelector('button')!);
     expect(document.querySelectorAll('.my-test-notification-notice')).toHaveLength(1);
-    expect(document.querySelectorAll('.anticon-check-circle')).toHaveLength(1);
+    expect(document.querySelectorAll('.lucide-circle-check')).toHaveLength(1);
     expect(document.querySelector('.hook-test-result')!.textContent).toBe('bamboo');
   });
 

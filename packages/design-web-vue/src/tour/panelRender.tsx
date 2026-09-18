@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { X } from '@lucide/vue'
 import type { ButtonProps } from '../button'
 import type { TourProps, TourStepProps } from './interface.ts'
-import { CloseOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import pickAttrs from '../_util/core/pickAttrs'
 import { filterEmpty } from '../_util/core/props-util'
@@ -68,7 +69,7 @@ const TourPanel = defineComponent<
           aria-label={contextLocaleGlobal?.value.close}
           {...ariaProps}
         >
-          {closable?.closeIcon || <CloseOutlined class={`${prefixCls}-close-icon`} />}
+          {closable?.closeIcon || <SueIcon icon={X} class={`${prefixCls}-close-icon`} />}
         </button>
       )
 

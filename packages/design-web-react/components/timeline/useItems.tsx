@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from 'lucide-react'
 import * as React from 'react';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import { clsx } from 'clsx';
 
 import { genCssVar } from '../theme/util/genStyleUtils';
@@ -52,7 +54,7 @@ const useItems = (
 
       let mergedIcon = icon;
       if (!mergedIcon && loading) {
-        mergedIcon = <LoadingOutlined />;
+        mergedIcon = <SueIcon icon={Loader2} spin />;
       }
 
       return {

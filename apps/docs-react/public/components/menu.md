@@ -44,7 +44,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | mode | Type of menu | `vertical` \| `horizontal` \| `inline` | `vertical` |  | × |
 | multiple | Allows selection of multiple items | boolean | false |  | × |
 | openKeys | Array with the keys of currently opened sub-menus | string\[] | - |  | × |
-| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | ReactNode | `<EllipsisOutlined />` |  | × |
+| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | ReactNode | `<Ellipsis />` |  | × |
 | selectable | Allows selecting menu items | boolean | true |  | × |
 | selectedKeys | Array with the keys of currently selected menu items | string\[] | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |

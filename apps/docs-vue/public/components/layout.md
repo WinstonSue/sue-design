@@ -256,8 +256,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 Both the top navigation and the sidebar, commonly used in documentation site.
 ```vue
 <script setup lang="ts">
+import { Bell, Laptop, User } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -268,7 +269,7 @@ const items1: MenuItemType[] = ['1', '2', '3'].map(key => ({
   label: `nav ${key}`,
 }))
 
-const items2: MenuItemType[] = [UserOutlined, LaptopOutlined, NotificationOutlined].map((icon, index) => {
+const items2: MenuItemType[] = [User, Laptop, Bell].map((icon, index) => {
   const key = String(index + 1)
   return {
     key: `sub${key}`,
@@ -381,8 +382,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 Both the top navigation and the sidebar, commonly used in application site.
 ```vue
 <script setup lang="ts">
+import { Bell, Laptop, User } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -392,7 +394,7 @@ const items1: MenuItemType[] = ['1', '2', '3'].map(key => ({
   label: `nav ${key}`,
 }))
 
-const items2: MenuItemType[] = [UserOutlined, LaptopOutlined, NotificationOutlined].map((icon, index) => {
+const items2: MenuItemType[] = [User, Laptop, Bell].map((icon, index) => {
   const key = String(index + 1)
   return {
     key: `sub${key}`,
@@ -500,16 +502,9 @@ Generally, the mainnav is placed on the left side of the page, and the secondary
 The level of the aside navigation is scalable. The first, second, and third level navigations could be present more fluently and relevantly, and aside navigation can be fixed, allowing the user to quickly switch and spot the current position, improving the user experience. However, this navigation occupies some horizontal space of the contents.
 ```vue
 <script setup lang="ts">
+import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import {
-  DesktopOutlined,
-  FileOutlined,
-  LeftOutlined,
-  PieChartOutlined,
-  RightOutlined,
-  TeamOutlined,
-  UserOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -519,11 +514,11 @@ const year = new Date().getFullYear()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: PieChartOutlined, label: 'Option 1' },
-  { key: '2', icon: DesktopOutlined, label: 'Option 2' },
+  { key: '1', icon: ChartPie, label: 'Option 1' },
+  { key: '2', icon: Monitor, label: 'Option 2' },
   {
     key: 'sub1',
-    icon: UserOutlined,
+    icon: User,
     label: 'User',
     children: [
       { key: '3', label: 'Tom' },
@@ -533,14 +528,14 @@ const items: MenuItemType[] = [
   },
   {
     key: 'sub2',
-    icon: TeamOutlined,
+    icon: Users,
     label: 'Team',
     children: [
       { key: '6', label: 'Team 1' },
       { key: '8', label: 'Team 2' },
     ],
   },
-  { key: '9', icon: FileOutlined, label: 'Files' },
+  { key: '9', icon: File, label: 'Files' },
 ]
 
 const breadcrumbItems: BreadcrumbItemType[] = [
@@ -553,8 +548,8 @@ const breadcrumbItems: BreadcrumbItemType[] = [
   <sue-layout class="side-layout">
     <sue-layout-sider v-model:collapsed="collapsed" collapsible>
       <template #trigger>
-        <RightOutlined v-if="collapsed" />
-        <LeftOutlined v-else />
+        <ChevronRight v-if="collapsed" />
+        <ChevronLeft v-else />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu
@@ -623,14 +618,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 If you want to use a customized trigger, you can hide the default one.
 ```vue
 <script setup lang="ts">
+import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -639,9 +629,9 @@ const { token } = theme.useToken()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: UserOutlined, label: 'nav 1' },
-  { key: '2', icon: VideoCameraOutlined, label: 'nav 2' },
-  { key: '3', icon: UploadOutlined, label: 'nav 3' },
+  { key: '1', icon: User, label: 'nav 1' },
+  { key: '2', icon: Video, label: 'nav 2' },
+  { key: '3', icon: Upload, label: 'nav 3' },
 ]
 
 function toggleCollapsed() {
@@ -664,8 +654,8 @@ function toggleCollapsed() {
       <sue-layout-header class="custom-header" :style="{ background: token.colorBgContainer }">
         <sue-button type="text" class="trigger-button" @click="toggleCollapsed">
           <template #icon>
-            <MenuUnfoldOutlined v-if="collapsed" />
-            <MenuFoldOutlined v-else />
+            <PanelLeftOpen v-if="collapsed" />
+            <PanelLeftClose v-else />
           </template>
         </sue-button>
       </sue-layout-header>
@@ -713,14 +703,15 @@ a-layout-sider supports responsive layout.
 > Note: You can get a responsive layout by setting `breakpoint`. The Sider will collapse to the width of `collapsedWidth` when window width is below the `breakpoint`. A special trigger will appear if `collapsedWidth` is set to 0.
 ```vue
 <script setup lang="ts">
+import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { BarsOutlined, UploadOutlined, UserOutlined, VideoCameraOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
 
-const items: MenuItemType[] = [UserOutlined, VideoCameraOutlined, UploadOutlined, UserOutlined].map(
+const items: MenuItemType[] = [User, Video, Upload, User].map(
   (icon, index) => ({
     key: String(index + 1),
     icon,
@@ -746,7 +737,7 @@ function handleCollapse(collapsed: boolean, type: string) {
       @collapse="handleCollapse"
     >
       <template #trigger>
-        <BarsOutlined />
+        <MenuIcon  />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu
@@ -899,18 +890,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 When dealing with long content, a sticky sider can provide a better user experience.
 ```vue
 <script setup lang="ts">
+import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import type { CSSProperties } from 'vue'
-import {
-  AppstoreOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  ShopOutlined,
-  TeamOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -927,14 +909,14 @@ const siderStyle: CSSProperties = {
 }
 
 const items: MenuItemType[] = [
-  UserOutlined,
-  VideoCameraOutlined,
-  UploadOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  AppstoreOutlined,
-  TeamOutlined,
-  ShopOutlined,
+  User,
+  Video,
+  Upload,
+  ChartColumn,
+  Cloud,
+  LayoutGrid,
+  Users,
+  Store,
 ].map((icon, index) => ({
   key: String(index + 1),
   icon,

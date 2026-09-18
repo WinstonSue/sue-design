@@ -1,7 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { Download, Eye, Trash2 } from 'lucide-react'
 import * as React from 'react';
-import DeleteOutlined from '@ant-design/icons/DeleteOutlined';
-import DownloadOutlined from '@ant-design/icons/DownloadOutlined';
-import EyeOutlined from '@ant-design/icons/EyeOutlined';
+
 import CSSMotion from '@rc-component/motion';
 import { clsx } from 'clsx';
 
@@ -148,7 +148,7 @@ const ListItem = React.forwardRef<HTMLDivElement, ListItemProps>(
     const removeIcon = (isFunction(showRemoveIcon) ? showRemoveIcon(file) : showRemoveIcon)
       ? actionIconRender(
           (isFunction(customRemoveIcon) ? customRemoveIcon(file) : customRemoveIcon) || (
-            <DeleteOutlined />
+            <SueIcon icon={Trash2} />
           ),
           () => onClose(file),
           prefixCls,
@@ -164,7 +164,7 @@ const ListItem = React.forwardRef<HTMLDivElement, ListItemProps>(
       mergedStatus === 'done'
         ? actionIconRender(
             (isFunction(customDownloadIcon) ? customDownloadIcon(file) : customDownloadIcon) || (
-              <DownloadOutlined />
+              <SueIcon icon={Download} />
             ),
             () => onDownload(file),
             prefixCls,
@@ -234,7 +234,7 @@ const ListItem = React.forwardRef<HTMLDivElement, ListItemProps>(
         >
           {isFunction(customPreviewIcon)
             ? customPreviewIcon(file)
-            : customPreviewIcon || <EyeOutlined />}
+            : customPreviewIcon || <SueIcon icon={Eye} />}
         </a>
       ) : null;
 

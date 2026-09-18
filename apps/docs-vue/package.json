@@ -17,6 +17,7 @@
     "@codesandbox/sandpack-themes": "catalog:docs",
     "@vue/compiler-sfc": "catalog:docs",
     "@vueuse/core": "catalog:prod",
+    "@lucide/vue": "catalog:prod",
     "@sue/cssinjs": "workspace:^",
     "@sue/design-spec": "workspace:^",
     "@sue/design-web-vue": "workspace:^",

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
+import { Upload as UploadIcon } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -33,7 +34,7 @@ const defaultFileList = [
       >
         <sue-button>
           <template #icon>
-            <UploadOutlined />
+            <UploadIcon  />
           </template>
           Upload
         </sue-button>

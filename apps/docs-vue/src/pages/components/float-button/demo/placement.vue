@@ -1,3 +1,4 @@
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, MessageSquare } from '@lucide/vue'
 <docs lang="zh-CN">
 自定义弹出位置，提供了四个预设值：`top`、`right`、`bottom`、`left`，默认值为 `top`。
 </docs>
@@ -7,8 +8,6 @@ Customize animation placement, providing four preset placement: `top`, `right`, 
 </docs>
 
 <script setup lang="ts">
-import type { CSSProperties } from 'vue'
-import { CommentOutlined, DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '@sue/design-web-vue'
 
 const BOX_SIZE = 100
 const BUTTON_SIZE = 40
@@ -41,7 +40,7 @@ const bottom = [
 ]
 
 const placements = ['top', 'right', 'bottom', 'left'] as const
-const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
+const icons = [ChevronUp, ChevronRight, ChevronDown, ChevronLeft]
 </script>
 
 <template>
@@ -64,7 +63,7 @@ const icons = [UpOutlined, RightOutlined, DownOutlined, LeftOutlined]
         <sue-float-button />
         <sue-float-button>
           <template #icon>
-            <CommentOutlined />
+            <MessageSquare  />
           </template>
         </sue-float-button>
       </sue-float-button-group>

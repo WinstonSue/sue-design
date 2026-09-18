@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from 'lucide-react'
 import * as React from 'react';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import RcSwitch from '@rc-component/switch';
 import type { SwitchChangeEventHandler, SwitchClickEventHandler } from '@rc-component/switch';
 import { useControlledState } from '@rc-component/util';
@@ -134,7 +136,7 @@ const InternalSwitch = React.forwardRef<HTMLButtonElement, SwitchProps>((props, 
       className={clsx(`${prefixCls}-handle`, mergedClassNames.indicator)}
       style={mergedStyles.indicator}
     >
-      {loading && <LoadingOutlined className={`${prefixCls}-loading-icon`} />}
+      {loading && <SueIcon icon={Loader2} spin className={`${prefixCls}-loading-icon`} />}
     </div>
   );
 

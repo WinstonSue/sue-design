@@ -8,7 +8,6 @@ import RenderComponent from '../../../_util/core/RenderComponent'
 import { ensureValidVNode } from '../../../_util/core/vnode'
 import { computed, ref, useSlots } from 'vue'
 
-
 export default /*@__PURE__*/_defineComponent({
   ...{
   name: 'TabPane',
@@ -33,10 +32,6 @@ export default /*@__PURE__*/_defineComponent({
     destroyOnHidden: { type: Boolean, required: false }
   },
   setup(__props: any) {
-
-
-
-
 
 const slots = useSlots()
 const childrenNode = computed(() => ensureValidVNode(slots.default?.() || []))

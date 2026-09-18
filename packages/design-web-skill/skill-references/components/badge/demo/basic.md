@@ -8,7 +8,7 @@ Simplest Usage. Badge will be hidden when `count` is `0`, but we can use `showZe
 
 ```vue
 <script setup lang="ts">
-import { ClockCircleOutlined } from '@sue/design-web-vue'
+import { Clock } from '@lucide/vue'
 </script>
 
 <template>
@@ -21,7 +21,7 @@ import { ClockCircleOutlined } from '@sue/design-web-vue'
     </sue-badge>
     <sue-badge>
       <template #count>
-        <ClockCircleOutlined style="color: #f5222d" />
+        <Clock style="color: #f5222d" />
       </template>
       <sue-avatar shape="square" size="large" />
     </sue-badge>

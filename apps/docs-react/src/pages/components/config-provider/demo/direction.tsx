@@ -1,13 +1,6 @@
+import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  DownloadOutlined,
-  LeftOutlined,
-  MinusOutlined,
-  PlusOutlined,
-  RightOutlined,
-  SearchOutlined as SearchIcon,
-  SmileOutlined,
-} from '@ant-design/icons';
+;
 import type { ConfigProviderProps, RadioChangeEvent } from '@sue/design-web-react';
 import Steps from '@/components/docs-steps';
 import { Badge, Button, Cascader, Col, ConfigProvider, Divider, Flex, Input, InputNumber, Modal, Pagination, Radio, Rate, Row, Select, Space, Switch, Tree, TreeSelect } from '@sue/design-web-react';
@@ -219,7 +212,7 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
           />
           &nbsp;&nbsp;&nbsp;&nbsp;With search:&nbsp;&nbsp;
           <Cascader
-            suffixIcon={<SmileOutlined />}
+            suffixIcon={<Smile  />}
             options={cascaderOptions}
             onChange={onCascaderChange}
             placeholder="Select an item"
@@ -254,20 +247,20 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
         <Col span={12}>
           <Divider titlePlacement="start">Button example</Divider>
           <Flex wrap gap="small">
-            <Button type="primary" icon={<DownloadOutlined />} />
-            <Button type="primary" shape="circle" icon={<DownloadOutlined />} />
-            <Button type="primary" shape="round" icon={<DownloadOutlined />} />
-            <Button type="primary" shape="round" icon={<DownloadOutlined />}>
+            <Button type="primary" icon={<Download  />} />
+            <Button type="primary" shape="circle" icon={<Download  />} />
+            <Button type="primary" shape="round" icon={<Download  />} />
+            <Button type="primary" shape="round" icon={<Download  />}>
               Download
             </Button>
-            <Button type="primary" icon={<DownloadOutlined />}>
+            <Button type="primary" icon={<Download  />}>
               Download
             </Button>
             <Space.Compact>
-              <Button type="primary" icon={<LeftOutlined />}>
+              <Button type="primary" icon={<ChevronLeft  />}>
                 Backward
               </Button>
-              <Button type="primary" icon={<RightOutlined />} iconPlacement="end">
+              <Button type="primary" icon={<ChevronRight  />} iconPlacement="end">
                 Forward
               </Button>
             </Space.Compact>
@@ -319,7 +312,7 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
                 <Input style={{ width: '50%' }} defaultValue="input content" />
                 <InputNumber />
               </Space.Compact>
-              <Search placeholder="input search text" enterButton="Search" size="large" />
+              <SearchIcon placeholder="input search text" enterButton="Search" size="large" />
               <Space.Compact>
                 {selectBefore}
                 <Input defaultValue="mysite" />
@@ -464,8 +457,8 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
                     <a href="#" className={styles.headerExample} />
                   </Badge>
                   <Space.Compact>
-                    <Button icon={<MinusOutlined />} onClick={declineBadge} />
-                    <Button icon={<PlusOutlined />} onClick={increaseBadge} />
+                    <Button icon={<Minus  />} onClick={declineBadge} />
+                    <Button icon={<Plus  />} onClick={increaseBadge} />
                   </Space.Compact>
                 </Flex>
                 <Flex align="center" gap="middle" style={{ marginTop: 12 }}>

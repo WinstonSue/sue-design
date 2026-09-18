@@ -73,6 +73,12 @@
       ],
       "leafCount": 5
     },
+    "context-menu": {
+      "keys": [
+        "contextMenu"
+      ],
+      "leafCount": 5
+    },
     "date-picker": {
       "keys": [
         "datePicker"
@@ -95,7 +101,7 @@
       "keys": [
         "drawer"
       ],
-      "leafCount": 10
+      "leafCount": 9
     },
     "dropdown": {
       "keys": [
@@ -509,6 +515,20 @@
       "variant": null
     },
     {
+      "component": "context-menu",
+      "key": "contextMenu",
+      "leafCount": 5,
+      "semantics": {
+        "root": "Root element of the context menu, sets positioning, z-index and container styles",
+        "itemTitle": "Title content area of a menu option, sets layout and text styles",
+        "item": "Individual menu option element, sets interaction states and background styles",
+        "itemContent": "Main content area of a menu option, sets content layout and link styles",
+        "itemIcon": "Icon area of a menu option, sets icon size and spacing styles"
+      },
+      "sourceDemo": "apps/docs-react/src/pages/components/context-menu/demo/_semantic.tsx",
+      "variant": null
+    },
+    {
       "component": "date-picker",
       "key": "datePicker",
       "leafCount": 10,
@@ -559,14 +579,13 @@
     {
       "component": "drawer",
       "key": "drawer",
-      "leafCount": 10,
+      "leafCount": 9,
       "semantics": {
         "root": "Root element with fixed positioning, z-index control, pointer events, color and other basic styles and layout control for drawer container",
         "mask": "Mask element with absolute positioning, z-index, background color, pointer events and other mask layer styles and interaction controls",
         "section": "Drawer container element with flex layout, width/height, overflow control, background color, pointer events and other drawer body styles",
         "header": "Header element with flex layout, alignment, padding, font size, line height, bottom border and other header area styles",
-        "body": "Body element with flex ratio, minimum size, padding, overflow scroll and other content area display and layout styles",
-        "footer": "Footer element with flex shrink, padding, top border and other bottom operation area styles",
+        "body": "Body element with flex ratio, minimum size, overflow scroll and other content area display and layout styles; no default padding — apply padding on inner content containers",
         "title": "Title element with flex ratio, margin, font weight, font size, line height and other title text styles",
         "extra": "Extra element with flex fixed layout and other additional operation content style controls",
         "dragger": "Dragger element used to resize the drawer, with absolute positioning, transparent background, pointer events control, hover state styles, and dragging state styles",
@@ -1258,16 +1277,16 @@
       "variant": null
     }
   ],
-  "generatedAt": "2026-07-27T05:45:01.988Z",
+  "generatedAt": "2026-09-17T14:35:31.619Z",
   "language": "en-US",
   "source": {
     "componentsDir": "apps/docs-react/src/pages/components",
     "repo": "repos/@sue/design-web-react"
   },
   "totals": {
-    "components": 55,
-    "entries": 62,
-    "semanticNodes": 340
+    "components": 56,
+    "entries": 63,
+    "semanticNodes": 344
   },
   "version": 1
 }

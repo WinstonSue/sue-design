@@ -8,7 +8,7 @@
 
 ```vue
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@sue/design-web-vue'
+import { RefreshCw, Upload } from '@lucide/vue'
 
 function delay() {
   return new Promise<void>((resolve) => {
@@ -28,14 +28,14 @@ function delay() {
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         <template #icon>
-          <UploadOutlined />
+          <Upload />
         </template>
         Upload
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         Custom Loading
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button-loading>
     </sue-flex>

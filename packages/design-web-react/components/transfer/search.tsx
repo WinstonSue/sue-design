@@ -1,5 +1,6 @@
+import { SueIcon } from '../_util/icon'
+import { Search as SearchIcon } from 'lucide-react'
 import * as React from 'react';
-import SearchOutlined from '@ant-design/icons/SearchOutlined';
 
 import Input from '../input/Input';
 
@@ -33,7 +34,7 @@ const Search: React.FC<TransferSearchProps> = (props) => {
       onChange={handleChange}
       disabled={disabled}
       allowClear
-      prefix={<SearchOutlined />}
+      prefix={<SueIcon icon={SearchIcon} />}
     />
   );
 };

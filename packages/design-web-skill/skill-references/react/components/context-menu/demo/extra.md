@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Settings } from 'lucide-react'
 import React from 'react';
-import { SettingOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { ContextMenu, theme } from '@sue/design-web-react';
 
@@ -30,7 +31,7 @@ const items: MenuProps['items'] = [
   {
     key: '4',
     label: 'Settings',
-    icon: <SettingOutlined />,
+    icon: <Settings  />,
     extra: '⌘S',
   },
 ];

@@ -37,7 +37,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | activeKey | Current TabPane's key | string | - |  | × |
-| addIcon | Customize add icon, only works with `type="editable-card"` | ReactNode | `<PlusOutlined />` | 4.4.0 | 5.14.0 |
+| addIcon | Customize add icon, only works with `type="editable-card"` | ReactNode | `<Plus />` | 4.4.0 | 5.14.0 |
 | animated | Whether to change tabs with animation. | boolean \| { inkBar: boolean, tabPane: boolean } | { inkBar: true, tabPane: false } |  | × |
 | centered | Centers tabs | boolean | false | 4.4.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
@@ -45,9 +45,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | hideAdd | Hide plus icon or not. Only works while `type="editable-card"` | boolean | false |  | × |
 | indicator | Customize `size` and `align` of indicator | { size?: number \| (origin: number) => number; align: `start` \| `center` \| `end`; } | - | 5.13.0 | 5.13.0 |
 | items | Configure tab content | [TabItemType](#tabitemtype) | [] | 4.23.0 | × |
-| more | Customize the collapse menu | [MoreProps](#moreprops) | { icon: `<EllipsisOutlined />` , trigger: 'hover' } |  | 5.17.0 |
-| removeIcon | The custom icon of remove, only works with `type="editable-card"` | ReactNode | `<CloseOutlined />` | 5.15.0 | 5.15.0 |
-| ~~popupClassName~~ | `className` for more dropdown, please use `classNames.popup` instead | string | - | 4.21.0 | × |
+| more | Customize the collapse menu | [MoreProps](#moreprops) | { icon: `<Ellipsis />` , trigger: 'hover' } |  | 5.17.0 |
+| removeIcon | The custom icon of remove, only works with `type="editable-card"` | ReactNode | `<X />` | 5.15.0 | 5.15.0 |
 | renderTabBar | Replace the TabBar | (props: DefaultTabBarProps, DefaultTabBar: React.ComponentClass) => React.ReactElement | - |  | × |
 | size | Preset tab bar size | `large` \| `medium` \| `small` | `medium` |  | × |
 | styles |  Customize inline style for each semantic structure inside the component. Supports object or function.  | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -55,8 +54,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | tabBarGutter | The gap between tabs | number | - |  | × |
 | tabBarStyle | Tab bar style object | CSSProperties | - |  | × |
 | tabPlacement | Placement of tabs | `top` \| `end` \| `bottom` \| `start` | `top` |  | × |
-| ~~tabPosition~~ | Position of tabs | `top` \| `right` \| `bottom` \| `left`, please use `tabPlacement` instead | `top` |  | × |
-| ~~destroyInactiveTabPane~~ | Whether destroy inactive TabPane when change tab, use `destroyOnHidden` instead | boolean | false |  | × |
 | destroyOnHidden | Whether destroy inactive TabPane when change tab | boolean | false | 5.25.0 | × |
 | type | Basic style of tabs | `line` \| `card` \| `editable-card` | `line` |  | × |
 | onChange | Callback executed when active tab is changed | (activeKey: string) => void | - |  | × |
@@ -71,7 +68,6 @@ More option at [@rc-component/tabs](https://github.com/react-component/tabs#tabs
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | closeIcon | Customize close icon in TabPane's head. Only works while `type="editable-card"`. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | - |  |
-| ~~destroyInactiveTabPane~~ | Whether destroy inactive TabPane when change tab, use `destroyOnHidden` instead | boolean | false | 5.11.0 |
 | destroyOnHidden | Whether destroy inactive TabPane when change tab | boolean | false | 5.25.0 |
 | disabled | Set TabPane disabled | boolean | false |  |
 | forceRender | Forced render of content in tabs, not lazy render after clicking on tabs | boolean | false |  |

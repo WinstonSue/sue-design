@@ -1,5 +1,6 @@
+import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import { Button, Popconfirm, Space, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -7,7 +8,7 @@ const App: React.FC = () => (
     Space
     <Button type="primary">Button</Button>
     <Upload>
-      <Button icon={<UploadOutlined />}>Click to Upload</Button>
+      <Button icon={<UploadIcon  />}>Click to Upload</Button>
     </Upload>
     <Popconfirm title="Are you sure delete this task?" okText="Yes" cancelText="No">
       <Button>Confirm</Button>

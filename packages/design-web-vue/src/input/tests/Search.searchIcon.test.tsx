@@ -1,12 +1,13 @@
+import { Search as SearchIcon } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { h } from 'vue'
 import Input from '..'
 import { mount } from '/@tests/utils'
 
 describe('input.Search searchIcon', () => {
-  it('renders the default SearchOutlined when enterButton is boolean and no searchIcon is supplied', () => {
+  it('renders the default Search when enterButton is boolean and no searchIcon is supplied', () => {
     const wrapper = mount(Input.Search, { props: { enterButton: true } })
-    // SearchOutlined renders an <svg> inside the search button.
+    // Search renders an <svg> inside the search button.
     const trigger = wrapper.find('.sue-input-search-btn')
     expect(trigger.exists()).toBe(true)
     expect(trigger.find('svg').exists()).toBe(true)

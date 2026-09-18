@@ -885,8 +885,9 @@ const onChange: CascaderEmits['change'] = (value) => {
 通过 `prefix` 自定前缀，通过 `suffixIcon` 自定义选择框后缀图标，通过 `expandIcon` 自定义次级菜单展开图标。
 ```vue
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { CascaderEmits } from '@sue/design-web-vue'
-import { SmileOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 interface Option {
@@ -934,7 +935,7 @@ const onChange: CascaderEmits['change'] = (value) => {
   console.log(value)
 }
 
-const prefixIcon = h(SmileOutlined)
+const prefixIcon = h(Smile)
 </script>
 
 <template>
@@ -944,7 +945,7 @@ const prefixIcon = h(SmileOutlined)
     @change="onChange"
   >
     <template #suffixIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-cascader>
   <br>
@@ -963,7 +964,7 @@ const prefixIcon = h(SmileOutlined)
     @change="onChange"
   >
     <template #expandIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-cascader>
   <br>

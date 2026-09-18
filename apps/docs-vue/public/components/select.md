@@ -625,7 +625,8 @@ function handleSearch(val: string) {
 Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
-import { MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Meh, Smile } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const options = [
@@ -667,7 +668,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -678,7 +679,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
     <br>
@@ -700,7 +701,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -712,7 +713,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
   </sue-space>
@@ -722,7 +723,8 @@ function handleChange(val: string | string[]) {
 Customize the dropdown menu via `popupRender`. If you want to close the dropdown after clicking the custom content, you need to control `open` prop.
 ```vue
 <script setup lang="ts">
-import { PlusOutlined } from '@sue/design-web-vue'
+
+import { Plus } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 let index = 0
@@ -754,7 +756,7 @@ function addItem(e: MouseEvent) {
         />
         <sue-button type="text" @click="addItem">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
           Add item
         </sue-button>
@@ -1101,7 +1103,8 @@ const options = [
 You can set the `maxCount` prop to control the max number of items can be selected. When the limit is exceeded, the options will become disabled.
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const MAX_COUNT = 3
@@ -1132,7 +1135,7 @@ const options = [
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-select>
 </template>
@@ -1140,8 +1143,8 @@ const options = [
 ### Custom semantic dom styling
 You can customize the semantic dom style of Select by passing objects/functions through `classes` and `styles`.
 ```vue
+import { Meh } from '@lucide/vue'
 <script setup lang="ts">
-import { MehOutlined } from '@sue/design-web-vue'
 
 const options = [
   { value: 'GuangZhou', label: 'GuangZhou' },
@@ -1181,7 +1184,7 @@ const stylesFilled = {
       placeholder="Object"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
     <sue-select
@@ -1192,7 +1195,7 @@ const stylesFilled = {
       variant="filled"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
   </sue-flex>
@@ -1248,7 +1251,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | size | Size of Select input | `large` \| `medium` \| `small` | - | - |
 | status | Set validation status | 'error' \| 'warning' | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
-| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<DownOutlined />` | - |
+| suffixIcon | The custom suffix icon. Customize icon will not response click open to avoid icon designed to do other interactive. You can use `pointer-events: none` style to bypass | VueNode | `<ChevronDown />` | - |
 | tagRender | Customize tag render, only applies when `mode` is set to `multiple` or `tags` | (props) =&gt; VueNode | - | - |
 | labelRender | Customize selected label render | (props: LabelInValueType) =&gt; VueNode | - | - |
 | tokenSeparators | Separator used to tokenize, only applies when `mode="tags"` | string[] | - | - |

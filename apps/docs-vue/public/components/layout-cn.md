@@ -254,8 +254,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 拥有顶部导航及侧边栏的页面，多用于展示类网站。
 ```vue
 <script setup lang="ts">
+import { Bell, Laptop, User } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -266,7 +267,7 @@ const items1: MenuItemType[] = ['1', '2', '3'].map(key => ({
   label: `nav ${key}`,
 }))
 
-const items2: MenuItemType[] = [UserOutlined, LaptopOutlined, NotificationOutlined].map((icon, index) => {
+const items2: MenuItemType[] = [User, Laptop, Bell].map((icon, index) => {
   const key = String(index + 1)
   return {
     key: `sub${key}`,
@@ -379,8 +380,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 同样拥有顶部导航及侧边栏，区别是两边未留边距，多用于应用型的网站。
 ```vue
 <script setup lang="ts">
+import { Bell, Laptop, User } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -390,7 +392,7 @@ const items1: MenuItemType[] = ['1', '2', '3'].map(key => ({
   label: `nav ${key}`,
 }))
 
-const items2: MenuItemType[] = [UserOutlined, LaptopOutlined, NotificationOutlined].map((icon, index) => {
+const items2: MenuItemType[] = [User, Laptop, Bell].map((icon, index) => {
   const key = String(index + 1)
   return {
     key: `sub${key}`,
@@ -496,16 +498,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 侧边导航在页面布局上采用的是左右的结构，一般主导航放置于页面的左侧固定位置，辅助菜单放置于工作区顶部。内容根据浏览器终端进行自适应，能提高横向空间的使用率，但是整个页面排版不稳定。侧边导航的模式层级扩展性强，一、二、三级导航项目可以更为顺畅且具关联性的被展示，同时侧边导航可以固定，使得用户在操作和浏览中可以快速的定位和切换当前位置，有很高的操作效率。但这类导航横向页面内容的空间会被牺牲一部分。
 ```vue
 <script setup lang="ts">
+import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import {
-  DesktopOutlined,
-  FileOutlined,
-  LeftOutlined,
-  PieChartOutlined,
-  RightOutlined,
-  TeamOutlined,
-  UserOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -515,11 +510,11 @@ const year = new Date().getFullYear()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: PieChartOutlined, label: 'Option 1' },
-  { key: '2', icon: DesktopOutlined, label: 'Option 2' },
+  { key: '1', icon: ChartPie, label: 'Option 1' },
+  { key: '2', icon: Monitor, label: 'Option 2' },
   {
     key: 'sub1',
-    icon: UserOutlined,
+    icon: User,
     label: 'User',
     children: [
       { key: '3', label: 'Tom' },
@@ -529,14 +524,14 @@ const items: MenuItemType[] = [
   },
   {
     key: 'sub2',
-    icon: TeamOutlined,
+    icon: Users,
     label: 'Team',
     children: [
       { key: '6', label: 'Team 1' },
       { key: '8', label: 'Team 2' },
     ],
   },
-  { key: '9', icon: FileOutlined, label: 'Files' },
+  { key: '9', icon: File, label: 'Files' },
 ]
 
 const breadcrumbItems: BreadcrumbItemType[] = [
@@ -549,8 +544,8 @@ const breadcrumbItems: BreadcrumbItemType[] = [
   <sue-layout class="side-layout">
     <sue-layout-sider v-model:collapsed="collapsed" collapsible>
       <template #trigger>
-        <RightOutlined v-if="collapsed" />
-        <LeftOutlined v-else />
+        <ChevronRight v-if="collapsed" />
+        <ChevronLeft v-else />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu
@@ -619,14 +614,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 要使用自定义触发器，可以隐藏默认触发器。
 ```vue
 <script setup lang="ts">
+import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -635,9 +625,9 @@ const { token } = theme.useToken()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: UserOutlined, label: 'nav 1' },
-  { key: '2', icon: VideoCameraOutlined, label: 'nav 2' },
-  { key: '3', icon: UploadOutlined, label: 'nav 3' },
+  { key: '1', icon: User, label: 'nav 1' },
+  { key: '2', icon: Video, label: 'nav 2' },
+  { key: '3', icon: Upload, label: 'nav 3' },
 ]
 
 function toggleCollapsed() {
@@ -660,8 +650,8 @@ function toggleCollapsed() {
       <sue-layout-header class="custom-header" :style="{ background: token.colorBgContainer }">
         <sue-button type="text" class="trigger-button" @click="toggleCollapsed">
           <template #icon>
-            <MenuUnfoldOutlined v-if="collapsed" />
-            <MenuFoldOutlined v-else />
+            <PanelLeftOpen v-if="collapsed" />
+            <PanelLeftClose v-else />
           </template>
         </sue-button>
       </sue-layout-header>
@@ -709,14 +699,15 @@ a-layout-sider 支持响应式布局。
 > 说明：配置 `breakpoint` 属性即生效，视窗宽度小于 `breakpoint` 时 Sider 缩小为 `collapsedWidth` 宽度，若将 `collapsedWidth` 设置为 0，会出现特殊 trigger。
 ```vue
 <script setup lang="ts">
+import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { BarsOutlined, UploadOutlined, UserOutlined, VideoCameraOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
 
-const items: MenuItemType[] = [UserOutlined, VideoCameraOutlined, UploadOutlined, UserOutlined].map(
+const items: MenuItemType[] = [User, Video, Upload, User].map(
   (icon, index) => ({
     key: String(index + 1),
     icon,
@@ -742,7 +733,7 @@ function handleCollapse(collapsed: boolean, type: string) {
       @collapse="handleCollapse"
     >
       <template #trigger>
-        <BarsOutlined />
+        <MenuIcon  />
       </template>
       <div class="demo-logo-vertical" />
       <sue-menu
@@ -895,18 +886,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 当内容较长时，使用固定侧边栏可以提供更好的体验。
 ```vue
 <script setup lang="ts">
+import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import type { CSSProperties } from 'vue'
-import {
-  AppstoreOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  ShopOutlined,
-  TeamOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -923,14 +905,14 @@ const siderStyle: CSSProperties = {
 }
 
 const items: MenuItemType[] = [
-  UserOutlined,
-  VideoCameraOutlined,
-  UploadOutlined,
-  BarChartOutlined,
-  CloudOutlined,
-  AppstoreOutlined,
-  TeamOutlined,
-  ShopOutlined,
+  User,
+  Video,
+  Upload,
+  ChartColumn,
+  Cloud,
+  LayoutGrid,
+  Users,
+  Store,
 ].map((icon, index) => ({
   key: String(index + 1),
   icon,

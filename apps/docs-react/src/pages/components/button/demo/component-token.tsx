@@ -1,5 +1,6 @@
+import { Search as SearchIcon } from 'lucide-react'
 import React from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 import { Button, ConfigProvider, Flex } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -129,7 +130,7 @@ const App: React.FC = () => (
         },
       }}
     >
-      <Button icon={<SearchOutlined />}>icon gap 40</Button>
+      <Button icon={<SearchIcon  />}>icon gap 40</Button>
     </ConfigProvider>
     <ConfigProvider
       theme={{
@@ -161,9 +162,9 @@ const App: React.FC = () => (
       }}
     >
       <Flex gap="small" align="center">
-        <Button size="small" icon={<SearchOutlined />} />
-        <Button icon={<SearchOutlined />} />
-        <Button size="large" icon={<SearchOutlined />} />
+        <Button size="small" icon={<SearchIcon  />} />
+        <Button icon={<SearchIcon  />} />
+        <Button size="large" icon={<SearchIcon  />} />
       </Flex>
     </ConfigProvider>
     <ConfigProvider

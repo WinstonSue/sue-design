@@ -1,6 +1,6 @@
+import { Smile } from '@lucide/vue'
 import type { NotificationConfig } from '../../notification/interface'
 import type { AppConfig } from '../context'
-import { SmileOutlined } from '../../_util/icons'
 import { afterAll, afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { defineComponent, onMounted } from 'vue'
 import App from '..'
@@ -218,15 +218,15 @@ describe('app', () => {
       const wrapper = mount(() => (
         <ConfigProvider>
           <App>
-            <SmileOutlined />
+            <Smile  />
           </App>
         </ConfigProvider>
       ))
 
       await waitFakeTimer(0, 1)
-      expect(wrapper.find('.sueicon').exists()).toBe(true)
+      expect(wrapper.find('.lucide').exists()).toBe(true)
       const dynamicStyles = Array.from(document.querySelectorAll('style[data-css-hash]'))
-      const regex = /\.sueicon\s*\{[^}]*\}/
+      const regex = /\.sue-icon\s*\{[^}]*\}/
       expect(
         dynamicStyles.some((style) => {
           return regex.test(style.innerHTML)

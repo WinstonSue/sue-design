@@ -7,8 +7,9 @@ Use `measureRowRender` to fix  .
 </docs>
 
 <script setup lang="ts">
+import { Funnel, Search as SearchIcon } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { FilterFilled, SearchOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 interface DataType {
@@ -139,11 +140,10 @@ const columns: TableProps['columns'] = [
 <template>
   <sue-table sticky :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ column, filtered }">
-      <SearchOutlined
+      <SearchIcon
         v-if="isSearchColumn(column as any)"
-        :style="{ color: filtered ? '#1677ff' : undefined }"
-      />
-      <FilterFilled v-else />
+        :style="{ color: filtered ? '#1677ff' : undefined }" />
+      <Funnel v-else />
     </template>
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if=" isSearchColumn(column as any)">
@@ -164,7 +164,7 @@ const columns: TableProps['columns'] = [
               @click="handleSearch(selectedKeys as string[], confirm, getDataIndex(column as any)!)"
             >
               <template #icon>
-                <SearchOutlined />
+                <SearchIcon  />
               </template>
               Search
             </sue-button>

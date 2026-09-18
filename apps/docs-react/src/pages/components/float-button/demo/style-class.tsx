@@ -1,5 +1,6 @@
+import { CircleHelp } from 'lucide-react'
 import React from 'react';
-import { QuestionCircleOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 import type { FloatButtonProps, GetProp } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -52,7 +53,7 @@ const App: React.FC = () => {
         type="default"
         classNames={classNames}
         styles={stylesObject}
-        icon={<QuestionCircleOutlined />}
+        icon={<CircleHelp  />}
       />
     </FloatButton.Group>
   );

@@ -9,7 +9,7 @@ Alternative display for picture-card.
 ```vue
 <script setup lang="ts">
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+import { Plus } from '@lucide/vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -80,7 +80,7 @@ function handleAfterOpenChange(visible: boolean) {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus />
         <div style="margin-top: 8px">
           Upload
         </div>

@@ -56,7 +56,7 @@ There are some products to recommend for developer/designer/product manager.
 | Category          | Recommended Products                                                  |
 | ----------------- | --------------------------------------------------------------------- |
 | Documentation     | [🐦 Yuque](https://www.yuque.com/?chInfo=ch_antd)                     |
-| Icon              | [Iconfont](https://www.iconfont.cn/)                                  |
+| Icon              | [Lucide](https://lucide.dev) (`lucide-react`)                         |
 | Sketch plugin     | [Kitchen](https://kitchen.alipay.com)                                 |
 | Online Playground | [codesandbox](https://codesandbox.io/) [codepen](https://codepen.io/) |
 | Image Compressor  | [tinypng](https://tinypng.com/)                                       |

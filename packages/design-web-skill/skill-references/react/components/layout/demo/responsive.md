@@ -3,13 +3,14 @@
 ## Source
 
 ```tsx
+import { Upload as UploadIcon, User, Video } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined, UserOutlined, VideoCameraOutlined } from '@ant-design/icons';
+;
 import { Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 
-const items = [UserOutlined, VideoCameraOutlined, UploadOutlined, UserOutlined].map(
+const items = [User, Video, Upload, User].map(
   (icon, index) => ({
     key: String(index + 1),
     icon: React.createElement(icon),

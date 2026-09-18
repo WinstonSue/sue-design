@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown } from '@lucide/vue'
 import type { MenuProps } from '../menu'
 import type {
   KeyWiseTransferItem,
@@ -7,7 +9,6 @@ import type {
   TransferSearchOption,
 } from './interface'
 import type { ListBodyRef } from './ListBody'
-import { DownOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { filterEmpty } from '../_util/core/props-util'
 import { omit } from 'es-toolkit'
@@ -336,7 +337,7 @@ const TransferSection = defineComponent<
 
       const dropdown = (
         <Dropdown class={`${listPrefixCls.value}-header-dropdown`} menu={{ items }} disabled={props.disabled}>
-          {isValidIcon(props.selectionsIcon) ? props.selectionsIcon : <DownOutlined />}
+          {isValidIcon(props.selectionsIcon) ? props.selectionsIcon : <SueIcon icon={ChevronDown} />}
         </Dropdown>
       )
 

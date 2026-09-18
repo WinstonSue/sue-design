@@ -1,6 +1,6 @@
 {
   "name": "@sue/design-web-scenarios",
-  "version": "0.0.5-beta.3",
+  "version": "0.0.5",
   "description": "Sue Design Web 场景实现 skill：指导使用 @sue/design-web-vue 或 @sue/design-web-react 编写企业级页面",
   "type": "module",
   "bin": {

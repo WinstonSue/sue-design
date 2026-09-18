@@ -1,9 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, X } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import InfoCircleFilled from '@ant-design/icons/InfoCircleFilled';
+
 import CSSMotion from '@rc-component/motion';
 import { composeRef, pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -99,10 +97,10 @@ interface IconNodeProps {
 const IconNode: React.FC<IconNodeProps> = (props) => {
   const { icon, type, className, style, successIcon, infoIcon, warningIcon, errorIcon } = props;
   const iconMapFilled = {
-    success: successIcon ?? <CheckCircleFilled />,
-    info: infoIcon ?? <InfoCircleFilled />,
-    error: errorIcon ?? <CloseCircleFilled />,
-    warning: warningIcon ?? <ExclamationCircleFilled />,
+    success: successIcon ?? <SueIcon icon={CircleCheck} />,
+    info: infoIcon ?? <SueIcon icon={Info} />,
+    error: errorIcon ?? <SueIcon icon={CircleX} />,
+    warning: warningIcon ?? <SueIcon icon={CircleAlert} />,
   };
   return (
     <span className={className} style={style}>
@@ -124,7 +122,7 @@ type CloseIconProps = {
 const CloseIconNode: React.FC<CloseIconProps> = (props) => {
   const { isClosable, prefixCls, closeIcon, handleClose, ariaProps, className, style } = props;
   const mergedCloseIcon =
-    closeIcon === true || closeIcon === undefined ? <CloseOutlined /> : closeIcon;
+    closeIcon === true || closeIcon === undefined ? <SueIcon icon={X} /> : closeIcon;
   return isClosable ? (
     <button
       type="button"

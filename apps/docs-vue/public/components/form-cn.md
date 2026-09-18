@@ -363,8 +363,9 @@ const variantOptions = [
 必选样式展示。
 ```vue
 <script setup lang="ts">
+import { Info } from '@lucide/vue'
 import type { FormProps } from '@sue/design-web-vue'
-import { InfoCircleOutlined } from '@sue/design-web-vue'
+
 import { h, reactive } from 'vue'
 
 const model = reactive({
@@ -428,7 +429,7 @@ function formRequiredMark(value: string | boolean) {
     </sue-form-item>
     <sue-form-item
       label="Field B"
-      :tooltip="{ title: 'Tooltip with customize icon', icon: InfoCircleOutlined }"
+      :tooltip="{ title: 'Tooltip with customize icon', icon: Info }"
     >
       <sue-input v-model:value="model.fieldB" placeholder="input placeholder" />
     </sue-form-item>
@@ -757,7 +758,8 @@ const model = reactive({
 动态增减表单项。
 ```vue
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
+
+import { CircleMinus, Plus } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -805,7 +807,7 @@ function handleFinish(values: any) {
         :rules="[{ required: true, message: 'Please input passenger\'s name or delete this field.' }]"
       >
         <sue-input v-model:value="model.names[index]" placeholder="passenger name" style="width: 60%" />
-        <MinusCircleOutlined
+        <CircleMinus
           v-if="model.names.length > 1"
           class="dynamic-delete-button"
           style="margin-left: 8px"
@@ -818,13 +820,13 @@ function handleFinish(values: any) {
       <sue-space direction="vertical" style="width: 60%">
         <sue-button type="dashed" block @click="addField()">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
           Add field
         </sue-button>
         <sue-button type="dashed" block @click="addFieldAtHead">
           <template #icon>
-            <PlusOutlined />
+            <Plus  />
           </template>
           Add field at head
         </sue-button>
@@ -843,7 +845,8 @@ function handleFinish(values: any) {
 动态嵌套表单项。
 ```vue
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
+
+import { CircleMinus, Plus } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -886,13 +889,13 @@ function handleFinish(values: any) {
       >
         <sue-input v-model:value="user.last" placeholder="Last Name" />
       </sue-form-item>
-      <MinusCircleOutlined @click="removeUser(index)" />
+      <CircleMinus @click="removeUser(index)" />
     </sue-space>
 
     <sue-form-item>
       <sue-button type="dashed" block @click="addUser">
         <template #icon>
-          <PlusOutlined />
+          <Plus  />
         </template>
         Add field
       </sue-button>
@@ -910,7 +913,8 @@ function handleFinish(values: any) {
 复杂动态嵌套表单项。
 ```vue
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web-vue'
+
+import { X } from '@lucide/vue'
 import { reactive } from 'vue'
 
 interface SubItem { first: string, second: string }
@@ -957,7 +961,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
         :extra="null"
       >
         <template #extra>
-          <CloseOutlined @click="removeItem(index)" />
+          <X @click="removeItem(index)" />
         </template>
 
         <sue-form-item :name="['items', index, 'name']" label="Name">
@@ -977,7 +981,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
               <sue-form-item no-style :name="['items', index, 'list', subIndex, 'second']">
                 <sue-input v-model:value="subItem.second" placeholder="second" />
               </sue-form-item>
-              <CloseOutlined @click="removeSubItem(index, subIndex)" />
+              <X @click="removeSubItem(index, subIndex)" />
             </sue-space>
             <sue-button type="dashed" block @click="addSubItem(index)">
               + Add Sub Item
@@ -1303,8 +1307,9 @@ const model = reactive({
 多表单协作示例。
 ```vue
 <script setup lang="ts">
+import { Smile, User } from '@lucide/vue'
 import type { FormInstance } from '@sue/design-web-vue'
-import { SmileOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { reactive, ref, shallowRef } from 'vue'
 
 interface UserType { name: string, age: number }
@@ -1359,13 +1364,13 @@ function handleFinish(values: any) {
       <sue-flex v-if="users.length" vertical gap="8">
         <sue-space v-for="user in users" :key="`${user.name}-${user.age}`">
           <sue-avatar>
-            <UserOutlined />
+            <User  />
           </sue-avatar>
           {{ `${user.name} - ${user.age}` }}
         </sue-space>
       </sue-flex>
       <sue-editable-text v-else type="secondary" class="ant-form-text">
-        (<SmileOutlined /> No user yet.)
+        (<Smile  /> No user yet.)
       </sue-editable-text>
     </sue-form-item>
 
@@ -1402,7 +1407,8 @@ function handleFinish(values: any) {
 内联登录表单。
 ```vue
 <script setup lang="ts">
-import { LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
+import { Lock, User } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -1420,14 +1426,14 @@ function handleFinish(values: any) {
     <sue-form-item name="username" :rules="[{ required: true, message: 'Please input your username!' }]">
       <sue-input v-model:value="model.username" placeholder="Username">
         <template #prefix>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-input>
     </sue-form-item>
     <sue-form-item name="password" :rules="[{ required: true, message: 'Please input your password!' }]">
       <sue-input v-model:value="model.password" type="password" placeholder="Password">
         <template #prefix>
-          <LockOutlined />
+          <Lock  />
         </template>
       </sue-input>
     </sue-form-item>
@@ -1443,7 +1449,8 @@ function handleFinish(values: any) {
 登录表单示例。
 ```vue
 <script setup lang="ts">
-import { LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
+import { Lock, User } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -1465,7 +1472,7 @@ function handleFinish(values: any) {
     >
       <sue-input v-model:value="model.username" placeholder="Username">
         <template #prefix>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-input>
     </sue-form-item>
@@ -1475,7 +1482,7 @@ function handleFinish(values: any) {
     >
       <sue-input v-model:value="model.password" type="password" placeholder="Password">
         <template #prefix>
-          <LockOutlined />
+          <Lock  />
         </template>
       </sue-input>
     </sue-form-item>
@@ -1737,8 +1744,9 @@ function handleFinish(values: any) {
 可展开的高级搜索表单。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { FormInstance } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { computed, reactive, ref, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -1809,7 +1817,7 @@ function handleReset() {
           Clear
         </sue-button>
         <sue-button type="link" size="small" @click="expand = !expand">
-          <DownOutlined :style="{ transform: expand ? 'rotate(180deg)' : undefined }" />
+          <ChevronDown :style="{ transform: expand ? 'rotate(180deg)' : undefined }" />
           {{ expand ? 'Collapse' : 'Expand' }}
         </sue-button>
       </sue-space>
@@ -2018,8 +2026,9 @@ validatePrimeNumber(state.value)
 ### 自定义校验展示
 自定义校验状态展示。
 ```vue
+import { Smile } from '@lucide/vue'
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -2039,7 +2048,7 @@ import { SmileOutlined } from '@sue/design-web-vue'
     <sue-form-item label="Warning" validate-status="warning">
       <sue-input placeholder="Warning">
         <template #prefix>
-          <SmileOutlined />
+          <Smile  />
         </template>
       </sue-input>
     </sue-form-item>

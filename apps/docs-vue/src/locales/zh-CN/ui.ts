@@ -30,26 +30,6 @@ export default {
     },
   },
 
-  iconSearch: {
-    themes: {
-      outlined: '线框风格',
-      filled: '实底风格',
-      twoTone: '双色风格',
-    },
-
-    categories: {
-      direction: '方向性图标',
-      suggestion: '提示建议性图标',
-      editor: '编辑类图标',
-      data: '数据类图标',
-      logo: '品牌和标识',
-      other: '网站通用图标',
-    },
-
-    searchPlaceholder: '搜索图标',
-    copiedMessage: '复制成功 🎉',
-  },
-
   docSearch: {
     placeholder: '输入关键字搜索...',
     emptyText: '暂无匹配结果',

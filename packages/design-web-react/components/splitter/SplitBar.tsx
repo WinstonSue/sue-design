@@ -1,8 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from 'lucide-react'
 import React, { useRef, useState } from 'react';
-import DownOutlined from '@ant-design/icons/DownOutlined';
-import LeftOutlined from '@ant-design/icons/LeftOutlined';
-import RightOutlined from '@ant-design/icons/RightOutlined';
-import UpOutlined from '@ant-design/icons/UpOutlined';
+
 import { useEvent, useLayoutEffect } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -233,11 +232,11 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
     const endCustomize = collapsibleIcon?.end !== undefined;
 
     if (vertical) {
-      startIcon = startCustomize ? collapsibleIcon.start : <UpOutlined />;
-      endIcon = endCustomize ? collapsibleIcon.end : <DownOutlined />;
+      startIcon = startCustomize ? collapsibleIcon.start : <SueIcon icon={ChevronUp} />;
+      endIcon = endCustomize ? collapsibleIcon.end : <SueIcon icon={ChevronDown} />;
     } else {
-      startIcon = startCustomize ? collapsibleIcon.start : <LeftOutlined />;
-      endIcon = endCustomize ? collapsibleIcon.end : <RightOutlined />;
+      startIcon = startCustomize ? collapsibleIcon.start : <SueIcon icon={ChevronLeft} />;
+      endIcon = endCustomize ? collapsibleIcon.end : <SueIcon icon={ChevronRight} />;
     }
 
     return [startIcon, endIcon, startCustomize, endCustomize];

@@ -8,7 +8,7 @@ Dynamic nested form items.
 
 ```vue
 <script setup lang="ts">
-import { MinusCircleOutlined, PlusOutlined } from '@sue/design-web-vue'
+import { CircleMinus, Plus } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -51,13 +51,13 @@ function handleFinish(values: any) {
       >
         <sue-input v-model:value="user.last" placeholder="Last Name" />
       </sue-form-item>
-      <MinusCircleOutlined @click="removeUser(index)" />
+      <CircleMinus @click="removeUser(index)" />
     </sue-space>
 
     <sue-form-item>
       <sue-button type="dashed" block @click="addUser">
         <template #icon>
-          <PlusOutlined />
+          <Plus />
         </template>
         Add field
       </sue-button>

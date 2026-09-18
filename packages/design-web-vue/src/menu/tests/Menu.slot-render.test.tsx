@@ -1,4 +1,4 @@
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '../../_util/icons'
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import Menu from '..'
 import { mount } from '/@tests/utils'
@@ -7,7 +7,7 @@ const items = [
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       {
         key: 'g1',
@@ -32,7 +32,7 @@ const items = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -52,7 +52,7 @@ const items = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },

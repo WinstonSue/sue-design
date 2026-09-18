@@ -8,41 +8,41 @@ Use `treeLine` to show the line style.
 
 ```vue
 <script setup lang="ts">
-import { CarryOutOutlined } from '@sue/design-web-vue'
+import { ClipboardCheck } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const treeData = [
   {
     value: 'parent 1',
     title: 'parent 1',
-    icon: h(CarryOutOutlined),
+    icon: h(ClipboardCheck),
     children: [
       {
         value: 'parent 1-0',
         title: 'parent 1-0',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'leaf1',
             title: 'leaf1',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
           {
             value: 'leaf2',
             title: 'leaf2',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },
       {
         value: 'parent 1-1',
         title: 'parent 1-1',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'sss',
             title: 'sss',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },

@@ -1,6 +1,6 @@
 import React, { useContext, useLayoutEffect } from 'react';
 import { StyleProvider } from '@ant-design/cssinjs';
-import { ExclamationCircleFilled } from '@ant-design/icons';
+import { CircleAlert } from 'lucide-react';
 import { App, Button, ConfigProvider, message, Modal, notification, Space } from '@sue/design-web-react';
 
 const Demo: React.FC = () => {
@@ -47,7 +47,7 @@ const Demo: React.FC = () => {
           onClick={() => {
             Modal.confirm({
               title: 'Do you want to delete these items?',
-              icon: <ExclamationCircleFilled />,
+              icon: <CircleAlert />,
               content: 'Some descriptions',
             });
           }}

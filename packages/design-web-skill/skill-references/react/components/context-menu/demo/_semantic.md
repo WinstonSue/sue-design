@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Pencil, Save, Trash2 } from 'lucide-react'
 import React from 'react';
-import { DeleteOutlined, EditOutlined, SaveOutlined } from '@ant-design/icons';
+;
 import { ContextMenu } from '@sue/design-web-react';
 import type { ContextMenuProps, MenuProps } from '@sue/design-web-react';
 
@@ -37,12 +38,12 @@ const items: MenuProps['items'] = [
       {
         key: '1-1',
         label: '1st menu item',
-        icon: <SaveOutlined />,
+        icon: <Save  />,
       },
       {
         key: '1-2',
         label: '2nd menu item',
-        icon: <EditOutlined />,
+        icon: <Pencil  />,
       },
     ],
   },
@@ -68,7 +69,7 @@ const items: MenuProps['items'] = [
   {
     key: '4',
     label: 'Delete',
-    icon: <DeleteOutlined />,
+    icon: <Trash2  />,
     danger: true,
   },
 ];

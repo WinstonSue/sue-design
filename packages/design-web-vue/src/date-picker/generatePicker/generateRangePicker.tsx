@@ -1,9 +1,10 @@
+import { SueIcon } from '../../_util/icon'
+import { ArrowRight } from '@lucide/vue'
 import type { PickerMode, PickerRef } from '../core'
 import type { GenerateConfig } from '../core/generate'
 import type { SlotsType } from 'vue'
 import type { AnyObject, VueNode } from '../../_util/type'
 import type { RangePickerProps } from './interface'
-import { SwapRightOutlined } from '../../_util/icons'
 import { RangePicker } from '../core'
 import { clsx } from '../../_util/core'
 import { getTransitionName } from '../../_util/core/utils/transition'
@@ -289,7 +290,7 @@ function generateRangePicker<DateType extends AnyObject = AnyObject>(generateCon
               ref={innerRef as any}
               separator={(
                 <span aria-label="to" class={`${prefixCls.value}-separator`}>
-                  { mergedSeparator ?? <SwapRightOutlined />}
+                  { mergedSeparator ?? <SueIcon icon={ArrowRight} />}
                 </span>
               )}
               disabled={mergedDisabled.value}

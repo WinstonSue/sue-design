@@ -1,5 +1,6 @@
+import { Clock } from 'lucide-react'
 import React from 'react';
-import { ClockCircleFilled } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Menu } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -47,7 +48,7 @@ function withSlotRender(items: MenuItem[], styles: ReturnType<typeof useStyles>[
       ...item,
       icon: key ? (
         <span className={styles.icon}>
-          <ClockCircleFilled />
+          <Clock  />
         </span>
       ) : undefined,
       label: (

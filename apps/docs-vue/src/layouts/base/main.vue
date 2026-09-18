@@ -1,7 +1,7 @@
 <script setup lang="ts">
+import { ChevronLeft, ChevronRight } from '@lucide/vue'
 import type { MenuProps } from '@sue/design-web-vue'
-import type { AntdvMenuItem } from '../../config/menu/interface'
-import { LeftOutlined, RightOutlined } from '@sue/design-web-vue'
+
 import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -106,7 +106,7 @@ const pageTurning = computed(() => {
         <!-- prev and next -->
         <div class="sue-doc-main-section-pageTurning">
           <RouterLink v-show="pageTurning.prev" :to="pageTurning.prevPath" class="sue-doc-main-section-pageTurning-prev">
-            <LeftOutlined class="sue-doc-main-section-pageTurning-arrow" />
+            <ChevronLeft class="sue-doc-main-section-pageTurning-arrow" />
             <span class="sue-doc-main-section-pageTurning-content">
               <span class="sue-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '上一篇' : 'Previous' }}</span>
               <span class="sue-doc-main-section-pageTurning-title">{{ pageTurning.prevLocale }}</span>
@@ -117,7 +117,7 @@ const pageTurning = computed(() => {
               <span class="sue-doc-main-section-pageTurning-label">{{ locale === 'zh-CN' ? '下一篇' : 'Next' }}</span>
               <span class="sue-doc-main-section-pageTurning-title">{{ pageTurning.nextLocale }}</span>
             </span>
-            <RightOutlined class="sue-doc-main-section-pageTurning-arrow" />
+            <ChevronRight class="sue-doc-main-section-pageTurning-arrow" />
           </RouterLink>
         </div>
       </article>

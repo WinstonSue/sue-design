@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ArrowUpToLine } from 'lucide-react'
 import React, { useContext, useEffect, useState } from 'react';
-import VerticalAlignTopOutlined from '@ant-design/icons/VerticalAlignTopOutlined';
+
 import CSSMotion from '@rc-component/motion';
 import { composeRef } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -26,7 +28,7 @@ export interface BackTopProps extends Omit<FloatButtonProps, 'target'> {
   duration?: number;
 }
 
-const defaultIcon = <VerticalAlignTopOutlined />;
+const defaultIcon = <SueIcon icon={ArrowUpToLine} />;
 
 const BackTop = React.forwardRef<FloatButtonRef, BackTopProps>((props, ref) => {
   const { backTopIcon: contextIcon } = useComponentConfig('floatButton');

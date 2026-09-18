@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown, Smile } from 'lucide-react'
 import React from 'react';
-import { DownOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Dropdown, Space } from '@sue/design-web-react';
 
@@ -24,7 +25,7 @@ const items: MenuProps['items'] = [
         2nd menu item (disabled)
       </a>
     ),
-    icon: <SmileOutlined />,
+    icon: <Smile  />,
     disabled: true,
   },
   {
@@ -48,7 +49,7 @@ const App: React.FC = () => (
     <a onClick={(e) => e.preventDefault()}>
       <Space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </Space>
     </a>
   </Dropdown>

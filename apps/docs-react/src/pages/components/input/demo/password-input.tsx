@@ -1,5 +1,6 @@
+import { Eye, EyeOff } from 'lucide-react'
 import React from 'react';
-import { EyeInvisibleOutlined, EyeTwoTone } from '@ant-design/icons';
+;
 import { Button, Input, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -10,7 +11,7 @@ const App: React.FC = () => {
       <Input.Password placeholder="input password" />
       <Input.Password
         placeholder="input password"
-        iconRender={(visible) => (visible ? <EyeTwoTone /> : <EyeInvisibleOutlined />)}
+        iconRender={(visible) => (visible ? <Eye  /> : <EyeOff  />)}
       />
       <Space>
         <Input.Password

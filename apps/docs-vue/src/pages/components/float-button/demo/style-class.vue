@@ -7,8 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of FloatButton by pass
 </docs>
 
 <script setup lang="ts">
+import { CircleHelp } from '@lucide/vue'
 import type { FloatButtonProps } from '@sue/design-web-vue'
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -57,7 +58,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       :styles="stylesObject"
     >
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
   </sue-float-button-group>

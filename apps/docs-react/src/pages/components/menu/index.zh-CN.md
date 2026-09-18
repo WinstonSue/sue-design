@@ -50,7 +50,7 @@ description: 为页面和功能提供导航的菜单列表。
 | mode | 菜单类型，现在支持垂直、水平、和内嵌模式三种 | `vertical` \| `horizontal` \| `inline` | `vertical` |  | × |
 | multiple | 是否允许多选 | boolean | false |  | × |
 | openKeys | 当前展开的 SubMenu 菜单项 key 数组 | string\[] | - |  | × |
-| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | ReactNode | `<EllipsisOutlined />` |  | × |
+| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | ReactNode | `<Ellipsis />` |  | × |
 | selectable | 是否允许选中 | boolean | true |  | × |
 | selectedKeys | 当前选中的菜单项 key 数组 | string\[] | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom) , CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom) , CSSProperties> | - |  | 6.0.0 |

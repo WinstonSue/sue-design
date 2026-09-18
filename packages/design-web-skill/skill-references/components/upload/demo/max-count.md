@@ -8,7 +8,7 @@ Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 </script>
 
 <template>
@@ -20,7 +20,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <Upload />
         </template>
         Upload (Max: 1)
       </sue-button>
@@ -33,7 +33,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <Upload />
         </template>
         Upload (Max: 3)
       </sue-button>

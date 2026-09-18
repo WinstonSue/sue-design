@@ -8,7 +8,7 @@ Example of creating a search box by grouping a standard input with a search butt
 
 ```vue
 <script setup lang="ts">
-import { AudioOutlined } from '@sue/design-web-vue'
+import { Volume2 } from '@lucide/vue'
 
 function onSearch(value: string, _e?: Event, info?: { source?: string }) {
   console.log(info?.source, value)
@@ -39,7 +39,7 @@ function onSearch(value: string, _e?: Event, info?: { source?: string }) {
       @search="onSearch"
     >
       <template #suffix>
-        <AudioOutlined style="font-size: 16px; color: #1677ff;" />
+        <Volume2 style="font-size: 16px; color: #1677ff;" />
       </template>
     </sue-input-search>
   </sue-space>

@@ -8,7 +8,7 @@
 
 ```vue
 <script setup lang="ts">
-import { ExclamationCircleOutlined } from '@sue/design-web-vue'
+import { CircleAlert } from '@lucide/vue'
 import { Button, Modal } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -22,7 +22,7 @@ function showConfirm() {
   for (let i = 0; i < 3; i += 1) {
     setTimeout(() => {
       confirm({
-        icon: h(ExclamationCircleOutlined),
+        icon: h(CircleAlert),
         content: h(Button, {
           onClick: destroyAll,
         }, {

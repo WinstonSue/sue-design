@@ -1,5 +1,6 @@
+import { Inbox, Plus, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { InboxOutlined, PlusOutlined, UploadOutlined } from '@ant-design/icons';
+;
 import { Button, Space, Upload } from '@sue/design-web-react';
 import type { UploadFile } from '@sue/design-web-react';
 
@@ -38,7 +39,7 @@ const App: React.FC = () => {
       style={{ color: 'inherit', cursor: 'inherit', border: 0, background: 'none' }}
       type="button"
     >
-      <PlusOutlined />
+      <Plus  />
       <div style={{ marginTop: 8 }}>Upload</div>
     </button>
   );
@@ -47,7 +48,7 @@ const App: React.FC = () => {
     <Space vertical>
       <Upload disabled>Click Text to Upload</Upload>
       <Upload disabled>
-        <Button icon={<UploadOutlined />}>Click to Upload</Button>
+        <Button icon={<UploadIcon  />}>Click to Upload</Button>
       </Upload>
       <Upload name="avatar" listType="picture-card" fileList={fileList} disabled>
         {uploadButton}
@@ -57,7 +58,7 @@ const App: React.FC = () => {
       </Upload>
       <Dragger disabled>
         <p className="ant-upload-drag-icon">
-          <InboxOutlined />
+          <Inbox  />
         </p>
         <p className="ant-upload-text">Click or drag file to this area to upload</p>
         <p className="ant-upload-hint">

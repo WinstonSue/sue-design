@@ -10,7 +10,7 @@ Components which need localization support are listed here, you can toggle the l
 <script setup lang="ts">
 import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
 
-import { EllipsisOutlined } from '@sue/design-web-vue'
+import { Ellipsis } from '@lucide/vue'
 import { Modal, theme } from '@sue/design-web-vue'
 import enUS from '@sue/design-web-vue/locale/en_US'
 import zhCN from '@sue/design-web-vue/locale/zh_CN'
@@ -222,7 +222,7 @@ function confirm() {
         </sue-button>
         <sue-button ref="tourRef3">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-space>

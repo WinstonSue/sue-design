@@ -1,6 +1,8 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown } from 'lucide-react'
 import * as React from 'react';
 import { useCallback, useMemo } from 'react';
-import DownOutlined from '@ant-design/icons/DownOutlined';
+
 import { INTERNAL_COL_DEFINE } from '@rc-component/table';
 import type { FixedType } from '@rc-component/table';
 import { arrAdd, arrDel, conductCheck, convertDataToEntities } from '@rc-component/tree';
@@ -450,7 +452,7 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
             <div className={`${prefixCls}-selection-extra`}>
               <Dropdown menu={menu} getPopupContainer={getPopupContainer}>
                 <span>
-                  <DownOutlined />
+                  <SueIcon icon={ChevronDown} />
                 </span>
               </Dropdown>
             </div>

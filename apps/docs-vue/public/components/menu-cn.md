@@ -17,8 +17,9 @@
 水平的顶部导航菜单。
 ```vue
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const current = ref('mail')
@@ -32,18 +33,18 @@ const items: MenuItemType[] = [
   {
     label: 'Navigation One',
     key: 'mail',
-    icon: MailOutlined,
+    icon: Mail,
   },
   {
     label: 'Navigation Two',
     key: 'app',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     disabled: true,
   },
   {
     label: 'Navigation Three - Submenu',
     key: 'SubMenu',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       {
         type: 'group',
@@ -91,8 +92,9 @@ const items: MenuItemType[] = [
 垂直菜单，子菜单内嵌在菜单区域。
 ```vue
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 function handleClick(e: any) {
@@ -103,7 +105,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       {
         key: 'g1',
@@ -128,7 +130,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -148,7 +150,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -187,16 +189,9 @@ const selectedKeys = ref(['1'])
 你可以在 [Layout](/components/layout-cn/#layout-demo-side) 里查看侧边布局结合的完整示例。
 ```vue
 <script setup lang="ts">
+import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  AppstoreOutlined,
-  ContainerOutlined,
-  DesktopOutlined,
-  MailOutlined,
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  PieChartOutlined,
-} from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const collapsed = ref(false)
@@ -206,13 +201,13 @@ function toggleCollapsed() {
 }
 
 const items: MenuItemType[] = [
-  { key: '1', icon: PieChartOutlined, label: 'Option 1' },
-  { key: '2', icon: DesktopOutlined, label: 'Option 2' },
-  { key: '3', icon: ContainerOutlined, label: 'Option 3' },
+  { key: '1', icon: ChartPie, label: 'Option 1' },
+  { key: '2', icon: Monitor, label: 'Option 2' },
+  { key: '3', icon: Box, label: 'Option 3' },
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -223,7 +218,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -247,8 +242,8 @@ const items: MenuItemType[] = [
       style="margin-bottom: 16px"
       @click="toggleCollapsed"
     >
-      <MenuUnfoldOutlined v-if="collapsed" />
-      <MenuFoldOutlined v-else />
+      <PanelLeftOpen v-if="collapsed" />
+      <PanelLeftClose v-else />
     </sue-button>
     <sue-menu
       :default-selected-keys="['1']"
@@ -265,14 +260,15 @@ const items: MenuItemType[] = [
 点击菜单，收起其他展开的所有菜单，保持菜单聚焦简洁。
 ```vue
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [
   {
     key: '1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     children: [
       { key: '11', label: 'Option 1' },
@@ -283,7 +279,7 @@ const items: MenuItemType[] = [
   },
   {
     key: '2',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     label: 'Navigation Two',
     children: [
       { key: '21', label: 'Option 1' },
@@ -310,7 +306,7 @@ const items: MenuItemType[] = [
   },
   {
     key: '3',
-    icon: SettingOutlined,
+    icon: Settings,
     label: 'Navigation Three',
     children: [
       { key: '31', label: 'Option 1' },
@@ -377,8 +373,8 @@ function onOpenChange(openKeys: string[]) {
 子菜单是弹出的形式。
 ```vue
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -387,7 +383,7 @@ function onClick(e: any) {
 const items: MenuItemType[] = [
   {
     key: 'sub1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     children: [
       {
@@ -412,7 +408,7 @@ const items: MenuItemType[] = [
   },
   {
     key: 'sub2',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     label: 'Navigation Two',
     children: [
       { key: '5', label: 'Option 5' },
@@ -430,7 +426,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -454,8 +450,9 @@ const items: MenuItemType[] = [
 内建了两套主题 `light` 和 `dark`，默认 `light`。
 ```vue
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const theme = ref<'dark' | 'light'>('dark')
@@ -465,7 +462,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       { key: '1', label: 'Option 1' },
       { key: '2', label: 'Option 2' },
@@ -476,7 +473,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -493,7 +490,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },
@@ -537,8 +534,9 @@ function onClick(e: any) {
 你可以通过 `theme` 属性来设置 SubMenu 的主题从而达到不同目录树下不同主题色的效果。该例子默认为根目录深色，子目录浅色效果。
 ```vue
 <script setup lang="ts">
+import { Mail } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { MailOutlined } from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 const menuTheme = ref<'dark' | 'light'>('light')
@@ -555,7 +553,7 @@ function onClick(e: any) {
 const items = computed<MenuItemType[]>(() => [
   {
     key: 'sub1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
     theme: menuTheme.value,
     children: [
@@ -596,14 +594,9 @@ const items = computed<MenuItemType[]>(() => [
 展示动态切换模式。
 ```vue
 <script setup lang="ts">
+import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')
@@ -612,18 +605,18 @@ const theme = ref<'dark' | 'light'>('light')
 const items: MenuItemType[] = [
   {
     key: '1',
-    icon: MailOutlined,
+    icon: Mail,
     label: 'Navigation One',
   },
   {
     key: '2',
-    icon: CalendarOutlined,
+    icon: Calendar,
     label: 'Navigation Two',
   },
   {
     key: 'sub1',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '3', label: 'Option 3' },
       { key: '4', label: 'Option 4' },
@@ -640,7 +633,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '7', label: 'Option 7' },
       { key: '8', label: 'Option 8' },
@@ -650,7 +643,7 @@ const items: MenuItemType[] = [
   },
   {
     key: 'link',
-    icon: LinkOutlined,
+    icon: Link,
     label: h(
       'a',
       {
@@ -694,13 +687,8 @@ function changeTheme(value: boolean) {
 使用声明式 `sue-menu-item`、`sue-sub-menu` 编写与 `items` 结构等价的 SFC 菜单。
 ```vue
 <script setup lang="ts">
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@sue/design-web-vue'
+
+import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
 import { computed, ref, shallowRef, watch } from 'vue'
 
 const mode = ref<'vertical' | 'inline'>('inline')
@@ -769,21 +757,21 @@ const selectedKeys = shallowRef(['1'])
     >
       <sue-menu-item key="1">
         <template #icon>
-          <MailOutlined />
+          <Mail  />
         </template>
         Navigation One
       </sue-menu-item>
 
       <sue-menu-item key="2">
         <template #icon>
-          <CalendarOutlined />
+          <CalendarIcon  />
         </template>
         Navigation Two
       </sue-menu-item>
 
       <sue-sub-menu key="sub1">
         <template #icon>
-          <AppstoreOutlined />
+          <LayoutGrid  />
         </template>
         <template #title>
           Navigation Two
@@ -812,7 +800,7 @@ const selectedKeys = shallowRef(['1'])
 
       <sue-sub-menu key="sub2">
         <template #icon>
-          <SettingOutlined />
+          <Settings  />
         </template>
         <template #title>
           Navigation Three
@@ -834,7 +822,7 @@ const selectedKeys = shallowRef(['1'])
 
       <sue-menu-item key="link">
         <template #icon>
-          <LinkOutlined />
+          <LinkIcon  />
         </template>
         <a
           href="https://antdv-next.com"
@@ -852,8 +840,8 @@ const selectedKeys = shallowRef(['1'])
 通过 `labelRender`、`extraRender` 与 `iconRender` 插槽自定义菜单项渲染。
 ```vue
 <script setup lang="ts">
+import { Clock } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { ClockCircleFilled } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -946,7 +934,7 @@ const items: MenuItemType[] = [
 
     <template #iconRender="item">
       <span v-if="item?.key" class="menu-slot-icon">
-        <ClockCircleFilled />
+        <Clock  />
       </span>
     </template>
   </sue-menu>
@@ -1220,7 +1208,7 @@ const themeConfig = {
 | mode | 菜单类型，现在支持垂直、水平、和内嵌模式三种 | `vertical` \| `horizontal` \| `inline` | `vertical` | - |
 | multiple | 是否允许多选 | boolean | false | - |
 | openKeys | 当前展开的 SubMenu 菜单项 key 数组 | string[] | - | - |
-| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | VueNode | `<EllipsisOutlined />` | - |
+| overflowedIndicator | 用于自定义 Menu 水平空间不足时的省略收缩的图标 | VueNode | `<Ellipsis />` | - |
 | selectable | 是否允许选中 | boolean | true | - |
 | selectedKeys | 当前选中的菜单项 key 数组 | string[] | - | - |
 | subMenuCloseDelay | 用户鼠标离开子菜单后关闭延时，单位：秒 | number | 0.1 | - |

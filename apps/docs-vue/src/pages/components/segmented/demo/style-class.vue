@@ -7,8 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of Segmented by passin
 </docs>
 
 <script setup lang="ts">
+import { Cloud, Rocket, Zap } from '@lucide/vue'
 import type { SegmentedProps } from '@sue/design-web-vue'
-import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 const classes: SegmentedProps['classes'] = {
@@ -44,17 +45,17 @@ const options: SegmentedProps['options'] = [
   {
     label: 'Boost',
     value: 'boost',
-    icon: h(RocketOutlined),
+    icon: h(Rocket),
   },
   {
     label: 'Stream',
     value: 'stream',
-    icon: h(ThunderboltOutlined),
+    icon: h(Zap),
   },
   {
     label: 'Cloud',
     value: 'cloud',
-    icon: h(CloudOutlined),
+    icon: h(Cloud),
   },
 ]
 const segmentedSharedProps: SegmentedProps = {

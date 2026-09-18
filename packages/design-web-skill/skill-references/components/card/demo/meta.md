@@ -8,7 +8,7 @@ A Card that supports `cover`, `avatar`, `title` and `description`.
 
 ```vue
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { Pencil, Ellipsis, Settings } from '@lucide/vue'
 </script>
 
 <template>
@@ -21,9 +21,9 @@ import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web
       >
     </template>
     <template #actions>
-      <SettingOutlined key="setting" />
-      <EditOutlined key="edit" />
-      <EllipsisOutlined key="ellipsis" />
+      <Settings key="setting" />
+      <Pencil key="edit" />
+      <Ellipsis key="ellipsis" />
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>

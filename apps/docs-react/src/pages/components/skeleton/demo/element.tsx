@@ -1,5 +1,6 @@
+import { ChartScatter } from 'lucide-react'
 import React, { useState } from 'react';
-import { DotChartOutlined } from '@ant-design/icons';
+;
 import type { RadioChangeEvent } from '@sue/design-web-react';
 import { Divider, Flex, Form, Radio, Skeleton, Space, Switch } from '@sue/design-web-react';
 
@@ -47,7 +48,7 @@ const App: React.FC = () => {
         <Skeleton.Image active={active} />
         <Skeleton.Node active={active} style={{ width: 160 }} />
         <Skeleton.Node active={active}>
-          <DotChartOutlined style={{ fontSize: 40, color: '#bfbfbf' }} />
+          <ChartScatter style={{ fontSize: 40, color: '#bfbfbf' }} />
         </Skeleton.Node>
       </Space>
       <Divider />

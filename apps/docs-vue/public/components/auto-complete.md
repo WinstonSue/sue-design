@@ -161,7 +161,8 @@ const showSearch = {
 Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spec/reaction#lookup-patterns). Basic Usage, set options of autocomplete with `options` property.
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
+import { User } from '@lucide/vue'
 import { h } from 'vue'
 
 function renderTitle(title: string) {
@@ -212,7 +213,7 @@ function renderItem(title: string, count: number) {
               gap: '4px',
             },
           },
-          [h(UserOutlined), String(count)],
+          [h(User), String(count)],
         ),
       ],
     ),
@@ -444,7 +445,8 @@ function handleSelect(value: string) {
 Customize clear button
 ```vue
 <script setup lang="ts">
-import { CloseSquareFilled } from '@sue/design-web-vue'
+
+import { SquareX } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const options = ref<{ value: string }[]>([])
@@ -461,7 +463,7 @@ function handleSearch(text: string) {
   options.value = getPanelValue(text)
 }
 
-const clearIcon = h(CloseSquareFilled)
+const clearIcon = h(SquareX)
 </script>
 
 <template>

@@ -1,9 +1,9 @@
+import { SueIcon } from '../_util/icon'
+import { Check, CircleCheck, CircleX, X } from '@lucide/vue'
 import type { App, AriaAttributes, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { EmptyEmit } from '../_util/type'
 import type { ComponentBaseProps } from '../config-provider/context'
-import { FastColor } from '@ant-design/fast-color'
-import { CheckCircleFilled, CheckOutlined, CloseCircleFilled, CloseOutlined } from '../_util/icons'
 import { computed, defineComponent } from 'vue'
 import {
   getAttrStyleAndClass,
@@ -218,10 +218,10 @@ const Progress = defineComponent<
         text = textFormatter(validProgress(mergedPercent.value), validProgress(successPercent))
       }
       else if (progressStatus.value === 'exception') {
-        text = isLineType.value ? <CloseCircleFilled /> : <CloseOutlined />
+        text = isLineType.value ? <SueIcon icon={CircleX} /> : <SueIcon icon={X} />
       }
       else if (progressStatus.value === 'success') {
-        text = isLineType.value ? <CheckCircleFilled /> : <CheckOutlined />
+        text = isLineType.value ? <SueIcon icon={CircleCheck} /> : <SueIcon icon={Check} />
       }
 
       return (

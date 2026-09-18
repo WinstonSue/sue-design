@@ -1,9 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { Check, CircleCheck, CircleX, X } from 'lucide-react'
 import * as React from 'react';
 import { FastColor } from '@ant-design/fast-color';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CheckOutlined from '@ant-design/icons/CheckOutlined';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
+
 import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -189,9 +188,9 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>((props, ref) =>
     ) {
       text = textFormatter(validProgress(percent), validProgress(successPercent));
     } else if (progressStatus === 'exception') {
-      text = isLineType ? <CloseCircleFilled /> : <CloseOutlined />;
+      text = isLineType ? <SueIcon icon={CircleX} /> : <SueIcon icon={X} />;
     } else if (progressStatus === 'success') {
-      text = isLineType ? <CheckCircleFilled /> : <CheckOutlined />;
+      text = isLineType ? <SueIcon icon={CircleCheck} /> : <SueIcon icon={Check} />;
     }
 
     return (

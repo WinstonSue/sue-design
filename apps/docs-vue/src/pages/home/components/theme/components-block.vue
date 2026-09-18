@@ -1,11 +1,7 @@
 <script setup lang="ts">
+import { Check, ChevronDown, X } from '@lucide/vue'
 import type { ConfigProviderProps } from '@sue/design-web-vue'
-import type { CSSProperties } from 'vue'
-import {
-  CheckOutlined,
-  CloseOutlined,
-  DownOutlined,
-} from '@sue/design-web-vue'
+
 import { Modal } from '@sue/design-web-vue'
 import { createStyles } from 'antdv-style'
 import { computed } from 'vue'
@@ -142,7 +138,7 @@ const segmentedOptions = computed(() => [
                 <sue-dropdown :menu="{ items: dropdownItems }">
                   <sue-button>
                     <template #icon>
-                      <DownOutlined />
+                      <ChevronDown  />
                     </template>
                   </sue-button>
                 </sue-dropdown>
@@ -196,10 +192,10 @@ const segmentedOptions = computed(() => [
           <sue-flex gap="middle">
             <sue-switch :default-value="true" style="width: 48px;">
               <template #checkedChildren>
-                <CheckOutlined />
+                <Check  />
               </template>
               <template #unCheckedChildren>
-                <CloseOutlined />
+                <X  />
               </template>
             </sue-switch>
             <sue-checkbox-group

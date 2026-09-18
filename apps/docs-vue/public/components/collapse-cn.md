@@ -219,9 +219,10 @@ const items = [
 自定义各个面板的背景色、圆角、边距和图标。
 ```vue
 <script setup lang="ts">
+import { ChevronRight } from '@lucide/vue'
 import type { CollapseProps } from '@sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { CaretRightOutlined } from '@sue/design-web-vue'
+import { ChevronRight } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 
@@ -262,7 +263,7 @@ const items = computed(() => [
 ])
 
 const expandIcon: CollapseProps['expandIcon'] = (panelProps) => {
-  return h(CaretRightOutlined, { rotate: panelProps.isActive ? 90 : 0 })
+  return h(ChevronRight, { rotate: panelProps.isActive ? 90 : 0 })
 }
 </script>
 
@@ -347,8 +348,9 @@ function onChange(key: string[]) {
 自定义渲染每个面板右上角的内容。
 ```vue
 <script setup lang="ts">
+import { Settings } from '@lucide/vue'
 import type { CollapseProps } from '@sue/design-web-vue'
-import { SettingOutlined } from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const text = `
@@ -369,7 +371,7 @@ function onChange(key: string[]) {
 }
 
 function genExtra() {
-  return h(SettingOutlined, {
+  return h(Settings, {
     onClick: (event: Event) => {
       event.stopPropagation()
     },

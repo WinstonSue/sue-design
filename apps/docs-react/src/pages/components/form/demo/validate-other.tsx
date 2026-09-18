@@ -1,5 +1,6 @@
+import { Inbox, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { InboxOutlined, UploadOutlined } from '@ant-design/icons';
+;
 import {
   Button,
   Checkbox,
@@ -176,14 +177,14 @@ const App: React.FC = () => (
       extra="longgggggggggggggggggggggggggggggggggg"
     >
       <Upload name="logo" action="/upload.do" listType="picture">
-        <Button icon={<UploadOutlined />}>Click to upload</Button>
+        <Button icon={<UploadIcon  />}>Click to upload</Button>
       </Upload>
     </Form.Item>
     <Form.Item label="Dragger">
       <Form.Item name="dragger" valuePropName="fileList" getValueFromEvent={normFile} noStyle>
         <Upload.Dragger name="files" action="/upload.do">
           <p className="ant-upload-drag-icon">
-            <InboxOutlined />
+            <Inbox  />
           </p>
           <p className="ant-upload-text">Click or drag file to this area to upload</p>
           <p className="ant-upload-hint">Support for a single or bulk upload.</p>

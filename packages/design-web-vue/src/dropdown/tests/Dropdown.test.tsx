@@ -1,3 +1,4 @@
+import { ChevronLeft, ChevronRight } from '@lucide/vue'
 import type { DropdownProps } from '..'
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
@@ -666,7 +667,7 @@ describe('dropdown', () => {
     expect(overlay?.classList.contains('sue-dropdown-rtl')).toBe(true)
   })
 
-  it('should render RightOutlined arrow in LTR submenu', async () => {
+  it('should render ChevronRight arrow in LTR submenu', async () => {
     const subMenu: DropdownProps['menu'] = {
       items: [
         {
@@ -687,7 +688,7 @@ describe('dropdown', () => {
     expect(document.querySelector('.sue-dropdown-menu-submenu-arrow-icon')).toBeTruthy()
   })
 
-  it('should render LeftOutlined arrow in RTL submenu', async () => {
+  it('should render ChevronLeft arrow in RTL submenu', async () => {
     const subMenu: DropdownProps['menu'] = {
       items: [
         {

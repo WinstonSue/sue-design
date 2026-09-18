@@ -1,5 +1,6 @@
+import { CircleCheck, CircleX } from 'lucide-react'
 import React from 'react';
-import { CheckCircleOutlined, CloseCircleOutlined } from '@ant-design/icons';
+;
 import { Flex, Space, Tag } from '@sue/design-web-react';
 import type { GetProp, GetProps, TagProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
@@ -82,14 +83,14 @@ const App: React.FC = () => {
   return (
     <Space size="large" vertical>
       <Flex gap="medium">
-        <Tag classNames={classNames} styles={styles} icon={<CheckCircleOutlined />}>
+        <Tag classNames={classNames} styles={styles} icon={<CircleCheck  />}>
           Object
         </Tag>
         <Tag
           variant="filled"
           classNames={classNames}
           styles={stylesFn}
-          icon={<CloseCircleOutlined />}
+          icon={<CircleX  />}
         >
           Function
         </Tag>

@@ -113,7 +113,8 @@ const items = imageList.map((img, index) => ({
 动态添加和删除项。通过 `layoutChange` 事件可以获取到每个项的列信息。
 ```vue
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web-vue'
+
+import { X } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -184,7 +185,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
             @click="() => removeItem(key as any)"
           >
             <template #icon>
-              <CloseOutlined />
+              <X  />
             </template>
           </sue-button>
         </sue-card>

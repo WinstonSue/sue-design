@@ -185,8 +185,9 @@ const { xl } = useResponsive()
 ### 按钮图标
 可以通过 `icon`属性/插槽添加图标。
 ```vue
+import { Search as SearchIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -194,7 +195,7 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button type="primary" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle">
@@ -202,18 +203,18 @@ import { SearchOutlined } from '@sue/design-web-vue'
       </sue-button>
       <sue-button type="primary">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -221,29 +222,29 @@ import { SearchOutlined } from '@sue/design-web-vue'
     <sue-flex wrap gap="small">
       <sue-button shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button>
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button type="dashed" shape="circle">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="dashed">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-button href="https://www.google.com" target="_blank">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
     </sue-flex>
@@ -254,7 +255,8 @@ import { SearchOutlined } from '@sue/design-web-vue'
 通过设置 `iconPlacement` 为 `start` 或 `end` 分别设置按钮图标的位置。
 ```vue
 <script setup lang="ts">
-import { SearchOutlined } from '@sue/design-web-vue'
+
+import { Search as SearchIcon } from '@lucide/vue'
 import { ref } from 'vue'
 
 const position = ref<'start' | 'end'>('end')
@@ -279,7 +281,7 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button type="primary" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
@@ -288,20 +290,20 @@ const position = ref<'start' | 'end'>('end')
       </sue-button>
       <sue-button type="primary" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -310,26 +312,26 @@ const position = ref<'start' | 'end'>('end')
       <sue-tooltip title="search">
         <sue-button shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="text" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
       <sue-tooltip title="search">
         <sue-button type="dashed" shape="circle">
           <template #icon>
-            <SearchOutlined />
+            <SearchIcon  />
           </template>
         </sue-button>
       </sue-tooltip>
       <sue-button type="dashed" :icon-placement="position">
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
         Search
       </sue-button>
@@ -339,7 +341,7 @@ const position = ref<'start' | 'end'>('end')
         :icon-placement="position"
       >
         <template #icon>
-          <SearchOutlined />
+          <SearchIcon  />
         </template>
       </sue-button>
       <sue-button type="primary" loading :icon-placement="position">
@@ -439,7 +441,8 @@ const position = ref<'start' | 'end'>('end')
 添加 `loading` 属性即可让按钮处于加载状态，`loading.icon` 可以自定义加载图标，最后三个按钮演示点击后进入加载状态。
 ```vue
 <script setup lang="ts">
-import { PoweroffOutlined, SyncOutlined } from '@sue/design-web-vue'
+
+import { Power, RefreshCw } from '@lucide/vue'
 import { ref } from 'vue'
 
 const loadings = ref<boolean[]>([])
@@ -462,13 +465,13 @@ function enterLoading(index: number) {
       </sue-button>
       <sue-button type="primary" loading>
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" loading>
         Loading Icon
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button>
     </sue-flex>
@@ -482,20 +485,20 @@ function enterLoading(index: number) {
       <sue-button type="primary" :loading="loadings[1]" @click="enterLoading(1)">
         Icon Replace
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
       </sue-button>
       <sue-button type="primary" :loading="loadings[3]" @click="enterLoading(3)">
         <template #icon>
-          <PoweroffOutlined />
+          <Power  />
         </template>
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
         Loading Icon
       </sue-button>
@@ -506,8 +509,8 @@ function enterLoading(index: number) {
 ### 自动加载按钮
 `ButtonLoading` 会监听点击回调返回值，返回 Promise 时自动进入加载状态，完成后解除加载。它支持 Button 的常用属性和插槽，但 `loading` 由组件内部接管。
 ```vue
+import { RefreshCw, Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { SyncOutlined, UploadOutlined } from '@sue/design-web-vue'
 
 function delay() {
   return new Promise<void>((resolve) => {
@@ -527,14 +530,14 @@ function delay() {
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button-loading>
       <sue-button-loading type="primary" :on-click="delay">
         Custom Loading
         <template #loadingIcon>
-          <SyncOutlined spin />
+          <RefreshCw spin />
         </template>
       </sue-button-loading>
     </sue-flex>
@@ -618,8 +621,9 @@ function cancel() {
 通过设置 `size` 为 `large` `small` 分别把按钮设为大、小尺寸。若不设置 `size`，则尺寸默认为中。
 ```vue
 <script setup lang="ts">
+import { Download } from '@lucide/vue'
 import type { SizeType } from '@sue/design-web-vue'
-import { DownloadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const size = ref<SizeType>('large')
@@ -658,28 +662,28 @@ const size = ref<SizeType>('large')
     <sue-flex gap="small" wrap>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>
@@ -714,8 +718,8 @@ const size = ref<SizeType>('large')
 按钮组合使用时，推荐使用 1 个主操作 + n 个次操作，3 个以上操作时把更多操作放到 [Dropdown](/components/dropdown-cn/#dropdown-demo-dropdown-button) 中组合使用。
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { MenuEmits } from '@sue/design-web-vue'
-import { EllipsisOutlined } from '@sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -748,7 +752,7 @@ const items = [
       <sue-dropdown :menu="{ items, onClick: onMenuClick }" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -785,8 +789,9 @@ const items = [
 ### 渐变按钮
 通过 ConfigProvider 设置 `button.classes` 可以添加自定义样式,这里展示了如何为按钮添加渐变色效果。
 ```vue
+import { Hexagon } from '@lucide/vue'
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -800,7 +805,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
     <sue-space>
       <sue-button type="primary" size="large">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
         Gradient Button
       </sue-button>

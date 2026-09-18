@@ -1,5 +1,5 @@
+import { Search as SearchIcon } from '@lucide/vue'
 import type { BaseButtonProps } from '..'
-import { SearchOutlined } from '../../_util/icons'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import Button from '..'
@@ -10,7 +10,7 @@ describe('button.Semantic', () => {
   it('should support classNames and styles', () => {
     const wrapper = mount(Button, {
       props: {
-        icon: h(SearchOutlined),
+        icon: h(SearchIcon),
         classes: { root: 'custom-root', icon: 'custom-icon', content: 'custom-content' },
         styles: { root: { margin: '10px' }, icon: { fontSize: '20px' }, content: { padding: '5px' } },
       },
@@ -115,7 +115,7 @@ describe('button.Semantic', () => {
       slots: {
         default: () => (
           <Button
-            icon={h(SearchOutlined)}
+            icon={h(SearchIcon)}
             classes={componentClassNames}
             styles={componentStyles}
           >

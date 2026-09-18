@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 
 import notification, { actWrapper } from '..';
 import { act, fireEvent, render } from '../../../tests/utils';
@@ -52,7 +53,7 @@ describe('notification semantic styles and classNames', () => {
           title: 'Notification Title',
           description: 'Description of notification.',
           duration: 0,
-          icon: <SmileOutlined />,
+          icon: <Smile  />,
           actions: <button type="button">My Button</button>,
           styles: {
             root: { color: 'rgb(255, 0, 0)' },

@@ -1,5 +1,6 @@
+import { Power, RefreshCw } from 'lucide-react'
 import React, { useState } from 'react';
-import { PoweroffOutlined, SyncOutlined } from '@ant-design/icons';
+;
 import { Button, Flex } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -32,8 +33,8 @@ const App: React.FC = () => {
         <Button type="primary" size="small" loading>
           Loading
         </Button>
-        <Button type="primary" icon={<PoweroffOutlined />} loading />
-        <Button type="primary" loading={{ icon: <SyncOutlined spin /> }}>
+        <Button type="primary" icon={<Power  />} loading />
+        <Button type="primary" loading={{ icon: <RefreshCw spin /> }}>
           Loading Icon
         </Button>
       </Flex>
@@ -51,7 +52,7 @@ const App: React.FC = () => {
         </Button>
         <Button
           type="primary"
-          icon={<PoweroffOutlined />}
+          icon={<Power  />}
           loading={loadings[1]}
           onClick={() => enterLoading(1)}
         >
@@ -59,14 +60,14 @@ const App: React.FC = () => {
         </Button>
         <Button
           type="primary"
-          icon={<PoweroffOutlined />}
+          icon={<Power  />}
           loading={loadings[3]}
           onClick={() => enterLoading(3)}
         />
         <Button
           type="primary"
-          icon={<PoweroffOutlined />}
-          loading={loadings[3] && { icon: <SyncOutlined spin /> }}
+          icon={<Power  />}
+          loading={loadings[3] && { icon: <RefreshCw spin /> }}
           onClick={() => enterLoading(3)}
         >
           Loading Icon

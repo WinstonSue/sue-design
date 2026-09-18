@@ -9,7 +9,7 @@ The default is to close the menu when you click on menu items, this feature can 
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@lucide/vue'
 import { ref } from 'vue'
 
 const open = ref(false)
@@ -51,7 +51,7 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown />
       </sue-space>
     </a>
   </sue-dropdown>

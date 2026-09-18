@@ -8,14 +8,14 @@ You can select and upload a whole directory. [Can still select files when upload
 
 ```vue
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 </script>
 
 <template>
   <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Upload Directory
     </sue-button>

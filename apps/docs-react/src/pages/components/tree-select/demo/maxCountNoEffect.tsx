@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { TreeSelect } from '@sue/design-web-react';
-import { DownOutlined } from '@ant-design/icons';
+import { ChevronDown } from 'lucide-react';
 
 const treeData = [
   {
@@ -49,7 +49,7 @@ function MaxCountNoEffectDemo() {
       <span>
         {value.length} / {MAX_COUNT}
       </span>
-      <DownOutlined />
+      <ChevronDown />
     </>
   );
 

@@ -2,7 +2,7 @@
 
 This document contains semantic DOM descriptions for Sue Design components.
 
-> Total 65 components with semantic descriptions
+> Total 64 components with semantic descriptions
 
 ## Component List
 
@@ -112,6 +112,14 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `popup`:
   - `root`: Popup panel root container with background color, shadow effects, color selection panel, slider controls and preset colors
 
+### contextMenu
+
+- `root`: Root element of the context menu, sets positioning, z-index and container styles
+- `itemTitle`: Title content area of a menu option, sets layout and text styles
+- `item`: Individual menu option element, sets interaction states and background styles
+- `itemContent`: Main content area of a menu option, sets content layout and link styles
+- `itemIcon`: Icon area of a menu option, sets icon size and spacing styles
+
 ### datePicker
 
 - `root`: Root element with relative positioning, inline-flex layout, padding, border-radius, transition animations and other basic styles for date picker container
@@ -150,8 +158,7 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `header`: Header element with flex layout, alignment, padding, font size, line height, bottom border and other header area styles
 - `title`: Title element with flex ratio, margin, font weight, font size, line height and other title text styles
 - `extra`: Extra element with flex fixed layout and other additional operation content style controls
-- `body`: Body element with flex ratio, minimum size, padding, overflow scroll and other content area display and layout styles
-- `footer`: Footer element with flex shrink, padding, top border and other bottom operation area styles
+- `body`: Body element with flex ratio, minimum size, overflow scroll and other content area display and layout styles; no default padding — apply padding on inner content containers
 - `dragger`: Dragger element used to resize the drawer, with absolute positioning, transparent background, pointer events control, hover state styles, and dragging state styles
 - `close`: Close button element with basic button styling
 
@@ -300,7 +307,6 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `header`: Header element with padding, bottom border and other header area styles
 - `title`: Title element with margin, color, font-weight, font-size, line-height, word-wrap and other title text styles
 - `body`: Body element with content area background color, padding and other content display styles
-- `footer`: Footer element with footer background color, padding, top border, border-radius and other footer area styles
 - `close`: Close button element with base button styles, positioning and interaction effects
 
 ### notification
@@ -474,7 +480,8 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `header`: Header element with tab navigation header layout, background, borders and other styles
 - `item`: Item element with relative positioning, padding, colors, text ellipsis, border-radius, transitions and other tab item styles and interactive effects
 - `indicator`: Indicator element with indicator bar color, position, dimensions, transitions and other active state indication styles
-- `content`: Content element with tab content panel layout, padding and other content display styles
+- `body`: Body element with tab panel container layout, animation and size control styles
+- `content`: Content element with single tab panel layout, padding and other content display styles
 - `popup`:
   - `root`: Popup menu element with dropdown absolute positioning, z-index, display control, max-height, scrolling and other styles
 
@@ -583,3 +590,4 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `root`: Root container element with layout styles, disabled text color, user-select control, cursor styles and other basic styles
 - `list`: File list container with layout arrangement, transition animations, spacing control and other styles
 - `item`: File item element with padding, background color, border styles, hover effects, status colors, transition animations and other styles
+

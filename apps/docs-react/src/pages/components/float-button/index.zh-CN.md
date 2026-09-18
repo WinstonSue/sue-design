@@ -57,7 +57,7 @@ description: 悬浮于页面上方的按钮。
 | shape | 设置包含的 FloatButton 按钮形状 | `circle` \| `square` | `circle` |  | × |
 | trigger | 触发方式（有触发方式为菜单模式） | `click` \| `hover` | - |  | × |
 | open | 受控展开，需配合 trigger 一起使用 | boolean | - |  | × |
-| closeIcon | 自定义关闭按钮 | React.ReactNode | `<CloseOutlined />` |  | 5.16.0 |
+| closeIcon | 自定义关闭按钮 | React.ReactNode | `<X />` |  | 5.16.0 |
 | placement | 自定义菜单弹出位置 | `top` \| `left` \| `right` \| `bottom` | `top` | 5.21.0 | × |
 | onOpenChange | 展开收起时的回调，需配合 trigger 一起使用 | (open: boolean) => void | - |  | × |
 | onClick | 点击按钮时的回调（仅在菜单模式中有效） | (event) => void | - | 5.3.0 | × |

@@ -7,8 +7,9 @@ Horizontal top navigation menu.
 </docs>
 
 <script setup lang="ts">
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 const current = ref('mail')
@@ -22,18 +23,18 @@ const items: MenuItemType[] = [
   {
     label: 'Navigation One',
     key: 'mail',
-    icon: MailOutlined,
+    icon: Mail,
   },
   {
     label: 'Navigation Two',
     key: 'app',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     disabled: true,
   },
   {
     label: 'Navigation Three - Submenu',
     key: 'SubMenu',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       {
         type: 'group',

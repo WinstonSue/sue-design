@@ -1,5 +1,6 @@
+import { Pencil, User } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { fireEvent, render } from '@testing-library/react';
 
 import focusTest from '../../../tests/shared/focusTest';
@@ -347,8 +348,8 @@ describe('Input.Search', () => {
     const { container, rerender } = render(
       <Search
         showCount
-        prefix={<UserOutlined />}
-        suffix={<EditOutlined />}
+        prefix={<User  />}
+        suffix={<Pencil  />}
         defaultValue="Hello, Ant Design"
         classNames={functionClassNames}
         styles={functionStyles}
@@ -406,8 +407,8 @@ describe('Input.Search', () => {
     rerender(
       <Search
         showCount
-        prefix={<UserOutlined />}
-        suffix={<EditOutlined />}
+        prefix={<User  />}
+        suffix={<Pencil  />}
         defaultValue="Hello, Ant Design"
         classNames={objectClassNames}
         styles={objectStyles}
@@ -416,7 +417,7 @@ describe('Input.Search', () => {
           <Button
             classNames={objectButtonClassNames}
             styles={objectButtonStyles}
-            icon={<UserOutlined />}
+            icon={<User  />}
           >
             button text
           </Button>

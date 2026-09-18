@@ -1,5 +1,6 @@
+import { Pencil, User } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Input } from '@sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
@@ -41,8 +42,8 @@ const App: React.FC = () => {
       <Input.Password
         allowClear
         showCount
-        prefix={<UserOutlined />}
-        suffix={<EditOutlined />}
+        prefix={<User  />}
+        suffix={<Pencil  />}
         defaultValue="Hello, Ant Design"
       />
     </SemanticPreview>

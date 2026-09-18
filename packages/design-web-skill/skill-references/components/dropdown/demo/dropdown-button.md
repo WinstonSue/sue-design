@@ -9,7 +9,7 @@ A button is on the left, and a related functional menu is on the right. You can 
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web-vue'
+import { ChevronDown, Ellipsis, User } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -28,23 +28,23 @@ const items: MenuItemType[] = [
   {
     label: '1st menu item',
     key: '1',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '2nd menu item',
     key: '2',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '3rd menu item',
     key: '3',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
   },
   {
     label: '4rd menu item',
     key: '4',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
     disabled: true,
   },
@@ -66,7 +66,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -79,7 +79,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <UserOutlined />
+            <User />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -92,7 +92,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight" disabled>
         <sue-button disabled>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -112,7 +112,7 @@ const menuProps = {
     <sue-dropdown :menu="menuProps">
       <sue-button icon-placement="end" @click="handleButtonClick">
         <template #icon>
-          <DownOutlined />
+          <ChevronDown />
         </template>
         Button
       </sue-button>
@@ -125,7 +125,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button danger>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis />
           </template>
         </sue-button>
       </sue-dropdown>

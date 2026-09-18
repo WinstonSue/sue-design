@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Search as SearchIcon } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { VueNode } from '../_util/type'
-import { SearchOutlined } from '../_util/icons'
 import { defineComponent } from 'vue'
 import Input from '../input/Input'
 
@@ -50,7 +51,7 @@ const Search = defineComponent<
         onChange={handleChange}
         disabled={props.disabled}
         allowClear
-        prefix={slots?.prefix?.() ?? <SearchOutlined />}
+        prefix={slots?.prefix?.() ?? <SueIcon icon={SearchIcon} />}
       />
     )
   },

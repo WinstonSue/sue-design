@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ExternalLink, Settings, X } from '@lucide/vue'
 import { computed, reactive, ref } from 'vue'
 
 type PageKey = 'workbench' | 'cockpit' | 'employees' | 'market' | 'settings'
@@ -889,7 +890,7 @@ function categoryToggle(category: string) {
         </button>
       </nav>
       <div class="topbar-actions">
-        <button class="icon-button" title="外部产品入口" @click="notify('info', '模拟打开外部产品入口')">↗</button>
+        <button class="icon-button" title="外部产品入口" @click="notify('info', '模拟打开外部产品入口')"><ExternalLink :size="16" /></button>
         <div class="avatar-menu-wrap">
           <button class="avatar-button" @click="showUserMenu = !showUserMenu">{{ userProfile.avatar }}</button>
           <div v-if="showUserMenu" class="user-menu">
@@ -1086,7 +1087,7 @@ function categoryToggle(category: string) {
               <p>#{{ employee.role }}</p>
             </div>
             <button class="tiny" @click.stop="startNewExecution(employee.id)">新执行</button>
-            <button class="icon-button small" @click.stop="openMyEmployee(employee.id)">⚙</button>
+            <button class="icon-button small" @click.stop="openMyEmployee(employee.id)"><Settings :size="14" /></button>
           </article>
         </aside>
 
@@ -1162,7 +1163,7 @@ function categoryToggle(category: string) {
         <aside v-if="showHistory" class="history-panel">
           <div class="section-head">
             <h2>历史对话</h2>
-            <button class="icon-button small" @click="showHistory = false">×</button>
+            <button class="icon-button small" @click="showHistory = false"><X :size="16" /></button>
           </div>
           <div v-if="employeeReports.length === 0" class="empty-state compact">暂无历史对话</div>
           <article
@@ -1332,7 +1333,7 @@ function categoryToggle(category: string) {
 
     <div v-if="recruitDrawer.open && recruitEmployee" class="drawer-mask" @click.self="recruitDrawer.open = false">
       <aside class="drawer recruit-drawer">
-        <header><h2>招募</h2><button class="icon-button" @click="recruitDrawer.open = false">×</button></header>
+        <header><h2>招募</h2><button class="icon-button" @click="recruitDrawer.open = false"><X :size="16" /></button></header>
         <div class="drawer-body">
           <section class="employee-summary">
             <span class="avatar xl">{{ recruitEmployee.avatar }}</span>
@@ -1354,7 +1355,7 @@ function categoryToggle(category: string) {
 
     <div v-if="myEmployeeDrawer.open && drawerEmployee" class="drawer-mask" @click.self="myEmployeeDrawer.open = false">
       <aside class="drawer my-employee-drawer">
-        <header><h2>我的员工</h2><button class="icon-button" @click="myEmployeeDrawer.open = false">×</button></header>
+        <header><h2>我的员工</h2><button class="icon-button" @click="myEmployeeDrawer.open = false"><X :size="16" /></button></header>
         <div class="drawer-body">
           <section class="employee-summary">
             <span class="avatar xl">{{ drawerEmployee.avatar }}</span>
@@ -1399,7 +1400,7 @@ function categoryToggle(category: string) {
 
     <div v-if="immediateModal.open && immediateSkill" class="modal-mask">
       <section class="modal modal-520">
-        <header><h2>立即执行技能</h2><button class="icon-button" @click="immediateModal.open = false">×</button></header>
+        <header><h2>立即执行技能</h2><button class="icon-button" @click="immediateModal.open = false"><X :size="16" /></button></header>
         <div class="form-stack">
           <label v-for="field in immediateSkill.fields" :key="field.key">{{ field.label }}<input :placeholder="field.placeholder || `请选择${field.label}`"></label>
         </div>
@@ -1409,7 +1410,7 @@ function categoryToggle(category: string) {
 
     <div v-if="scheduleModal.open && scheduleSkill" class="modal-mask">
       <section class="modal modal-560">
-        <header><h2>{{ scheduleSkill.name }}</h2><button class="icon-button" @click="scheduleModal.open = false">×</button></header>
+        <header><h2>{{ scheduleSkill.name }}</h2><button class="icon-button" @click="scheduleModal.open = false"><X :size="16" /></button></header>
         <div class="form-stack">
           <label>执行频率<select v-model="scheduleModal.frequency"><option>每天一次</option><option>每周一次</option><option>仅一次</option></select></label>
           <label v-if="scheduleModal.frequency === '每周一次'">星期选择<select v-model="scheduleModal.weekday"><option v-for="day in weekdays" :key="day">{{ day }}</option></select></label>
@@ -1430,7 +1431,7 @@ function categoryToggle(category: string) {
 
     <div v-if="reportModal.open && modalReport" class="modal-mask">
       <section class="modal modal-report">
-        <header><h2>执行结果详情</h2><button class="icon-button" @click="reportModal.open = false">×</button></header>
+        <header><h2>执行结果详情</h2><button class="icon-button" @click="reportModal.open = false"><X :size="16" /></button></header>
         <div class="report-detail">
           <div class="owner-row">
             <template v-if="ownerEditing">
@@ -1459,7 +1460,7 @@ function categoryToggle(category: string) {
 
     <div v-if="renameModal.open" class="modal-mask">
       <section class="modal modal-520">
-        <header><h2>重命名历史对话</h2><button class="icon-button" @click="renameModal.open = false">×</button></header>
+        <header><h2>重命名历史对话</h2><button class="icon-button" @click="renameModal.open = false"><X :size="16" /></button></header>
         <label class="form-stack">会话名称<input v-model="renameModal.value"></label>
         <footer><button @click="renameModal.open = false">取消</button><button class="primary" @click="renameReport">确认</button></footer>
       </section>
@@ -1467,7 +1468,7 @@ function categoryToggle(category: string) {
 
     <div v-if="confirmModal.open" class="modal-mask">
       <section class="modal modal-520">
-        <header><h2>{{ confirmModal.title }}</h2><button class="icon-button" @click="confirmModal.open = false">×</button></header>
+        <header><h2>{{ confirmModal.title }}</h2><button class="icon-button" @click="confirmModal.open = false"><X :size="16" /></button></header>
         <p>{{ confirmModal.content }}</p>
         <footer><button @click="confirmModal.open = false">返回</button><button :class="confirmModal.danger ? 'danger-button' : 'primary'" @click="runConfirm">{{ confirmModal.confirmText }}</button></footer>
       </section>

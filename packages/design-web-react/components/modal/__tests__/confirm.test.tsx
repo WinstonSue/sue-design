@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import * as React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 import { warning } from '@rc-component/util';
 
 import type { ModalFuncProps } from '..';
@@ -546,7 +547,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     // We check icon is not exist in the body
     expect(document.querySelector('.ant-modal-confirm-body')!.children).toHaveLength(1);
     expect(
-      document.querySelector('.ant-modal-confirm-body')!.querySelector('.anticon'),
+      document.querySelector('.ant-modal-confirm-body')!.querySelector('.sue-icon'),
     ).toBeFalsy();
 
     jest.useRealTimers();
@@ -580,7 +581,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
 
   it('should be able to global config rootPrefixCls', async () => {
     configWarp({ prefixCls: 'my', iconPrefixCls: 'bamboo' });
-    confirm({ title: 'title', icon: <SmileOutlined /> });
+    confirm({ title: 'title', icon: <Smile  /> });
 
     await waitFakeTimer();
 
@@ -990,7 +991,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     Modal.confirm({ content: 'hai' });
     await waitFakeTimer();
     expect(document.querySelectorAll('.ant-modal-root')).toHaveLength(0);
-    expect(document.querySelectorAll('.anticon-exclamation-circle')).toHaveLength(0);
+    expect(document.querySelectorAll('.lucide-circle-alert')).toHaveLength(0);
     expect(document.querySelectorAll('.test-modal-root')).toHaveLength(1);
     expect(document.querySelectorAll('.icon-exclamation-circle')).toHaveLength(1);
     configWarp({ holderRender: undefined });

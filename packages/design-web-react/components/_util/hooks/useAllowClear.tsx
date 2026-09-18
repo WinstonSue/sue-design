@@ -1,5 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { CircleX } from 'lucide-react'
 import React, { useMemo } from 'react';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
+
 import type { BaseInputProps } from '@rc-component/input';
 
 import fallbackProp from '../fallbackProp';
@@ -26,7 +28,7 @@ export const useAllowClear = (options: UseAllowClearOptions): AllowClear => {
       clearIcon: fallbackProp(
         isPlainObject(allowClear) ? allowClear?.clearIcon : undefined,
         isPlainObject(contextAllowClear) ? contextAllowClear?.clearIcon : contextClearIcon,
-        <CloseCircleFilled />,
+        <SueIcon icon={CircleX} />,
       ),
       disabled:
         (isPlainObject(allowClear) ? allowClear?.disabled : undefined) ??

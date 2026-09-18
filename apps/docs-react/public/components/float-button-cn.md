@@ -33,7 +33,6 @@
 | icon | 自定义图标 | ReactNode | - |  | FloatButton: ×，BackTop: 5.27.0 |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | content | 文字及其它内容 | ReactNode | - |  | × |
-| ~~description~~ | 请使用 `content` 代替 | ReactNode | - |  | × |
 | tooltip | 气泡卡片的内容 | ReactNode \| [TooltipProps](/components/tooltip-cn#api) | - | TooltipProps: 5.25.0 | × |
 | type | 设置按钮类型 | `default` \| `primary` | `default` |  | × |
 | shape | 设置按钮形状 | `circle` \| `square` | `circle` |  | × |
@@ -52,7 +51,7 @@
 | shape | 设置包含的 FloatButton 按钮形状 | `circle` \| `square` | `circle` |  | × |
 | trigger | 触发方式（有触发方式为菜单模式） | `click` \| `hover` | - |  | × |
 | open | 受控展开，需配合 trigger 一起使用 | boolean | - |  | × |
-| closeIcon | 自定义关闭按钮 | React.ReactNode | `<CloseOutlined />` |  | 5.16.0 |
+| closeIcon | 自定义关闭按钮 | React.ReactNode | `<X />` |  | 5.16.0 |
 | placement | 自定义菜单弹出位置 | `top` \| `left` \| `right` \| `bottom` | `top` | 5.21.0 | × |
 | onOpenChange | 展开收起时的回调，需配合 trigger 一起使用 | (open: boolean) => void | - |  | × |
 | onClick | 点击按钮时的回调（仅在菜单模式中有效） | (event) => void | - | 5.3.0 | × |

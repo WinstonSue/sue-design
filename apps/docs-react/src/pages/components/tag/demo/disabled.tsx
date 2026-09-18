@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Flex, message, Tag } from '@sue/design-web-react';
-import { CheckCircleOutlined, CloseCircleOutlined } from '@ant-design/icons';
+import { CircleCheck, CircleX } from 'lucide-react';
 
 const { CheckableTag } = Tag;
 
@@ -33,7 +33,7 @@ const App: React.FC = () => {
           <Tag disabled href="https://ant.design">
             Href Tag
           </Tag>
-          <Tag disabled color="success" icon={<CheckCircleOutlined />}>
+          <Tag disabled color="success" icon={<CircleCheck />}>
             Icon Tag
           </Tag>
         </Flex>
@@ -77,12 +77,12 @@ const App: React.FC = () => {
             disabled
             closable
             color="success"
-            icon={<CheckCircleOutlined />}
+            icon={<CircleCheck />}
             onClose={() => handleClose('Closable Success')}
           >
             Closable with Icon
           </Tag>
-          <Tag disabled closable closeIcon={<CloseCircleOutlined />}>
+          <Tag disabled closable closeIcon={<CircleX />}>
             Closable with Custom Icon
           </Tag>
         </Flex>
@@ -91,7 +91,7 @@ const App: React.FC = () => {
           <Tag disabled variant="filled">
             Borderless Basic
           </Tag>
-          <Tag disabled variant="filled" color="success" icon={<CheckCircleOutlined />}>
+          <Tag disabled variant="filled" color="success" icon={<CircleCheck />}>
             Borderless with Icon
           </Tag>
           <Tag

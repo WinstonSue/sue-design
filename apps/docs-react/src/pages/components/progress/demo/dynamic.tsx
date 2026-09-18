@@ -1,5 +1,6 @@
+import { Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
-import { MinusOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Flex, Progress, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -32,8 +33,8 @@ const App: React.FC = () => {
         <Progress percent={percent} type="circle" />
       </Flex>
       <Space.Compact>
-        <Button onClick={decline} icon={<MinusOutlined />} />
-        <Button onClick={increase} icon={<PlusOutlined />} />
+        <Button onClick={decline} icon={<Minus  />} />
+        <Button onClick={increase} icon={<Plus  />} />
       </Space.Compact>
     </Flex>
   );

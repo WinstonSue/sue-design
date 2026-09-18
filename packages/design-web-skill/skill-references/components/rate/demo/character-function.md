@@ -8,15 +8,15 @@ Can customize each character using `(RateProps) => ReactNode`.
 
 ```vue
 <script lang="ts" setup>
-import { FrownOutlined, MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+import { Frown, Meh, Smile } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const customIcons: Record<number, any> = {
-  1: h(FrownOutlined),
-  2: h(FrownOutlined),
-  3: h(MehOutlined),
-  4: h(SmileOutlined),
-  5: h(SmileOutlined),
+  1: h(Frown),
+  2: h(Frown),
+  3: h(Meh),
+  4: h(Smile),
+  5: h(Smile),
 }
 const value = ref(2)
 const value2 = ref(3)

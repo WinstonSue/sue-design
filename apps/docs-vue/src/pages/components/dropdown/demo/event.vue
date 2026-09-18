@@ -7,8 +7,9 @@ An event will be triggered when you click menu items, in which you can make diff
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -39,7 +40,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me, Click menu item
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>

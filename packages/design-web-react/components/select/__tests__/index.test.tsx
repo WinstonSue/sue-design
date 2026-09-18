@@ -1,5 +1,6 @@
+import { X } from 'lucide-react'
 import React from 'react';
-import { CloseOutlined } from '@ant-design/icons';
+;
 
 import type { SelectProps } from '..';
 import Select from '..';
@@ -89,28 +90,28 @@ describe('Select', () => {
   it('should show search icon when showSearch and open', () => {
     jest.useFakeTimers();
     const { container } = render(<Select options={[{ label: '1', value: '1' }]} showSearch />);
-    expect(container.querySelector('.anticon-down')).toBeTruthy();
-    expect(container.querySelector('.anticon-search')).toBeFalsy();
+    expect(container.querySelector('.lucide-chevron-down')).toBeTruthy();
+    expect(container.querySelector('.lucide-search')).toBeFalsy();
     toggleOpen(container);
-    expect(container.querySelector('.anticon-down')).toBeFalsy();
-    expect(container.querySelector('.anticon-search')).toBeTruthy();
+    expect(container.querySelector('.lucide-chevron-down')).toBeFalsy();
+    expect(container.querySelector('.lucide-search')).toBeTruthy();
   });
 
   describe('Select Custom Icons', () => {
     it('should support customized icons', () => {
       const { rerender, asFragment } = render(
         <Select
-          removeIcon={<CloseOutlined />}
-          allowClear={{ clearIcon: <CloseOutlined /> }}
-          menuItemSelectedIcon={<CloseOutlined />}
+          removeIcon={<X  />}
+          allowClear={{ clearIcon: <X  /> }}
+          menuItemSelectedIcon={<X  />}
           options={[{ label: '1', value: '1' }]}
         />,
       );
       rerender(
         <Select
-          removeIcon={<CloseOutlined />}
-          allowClear={{ clearIcon: <CloseOutlined /> }}
-          menuItemSelectedIcon={<CloseOutlined />}
+          removeIcon={<X  />}
+          allowClear={{ clearIcon: <X  /> }}
+          menuItemSelectedIcon={<X  />}
           options={[{ label: '1', value: '1' }]}
         />,
       );

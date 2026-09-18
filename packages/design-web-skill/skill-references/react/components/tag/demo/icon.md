@@ -3,13 +3,9 @@
 ## Source
 
 ```tsx
+import { Facebook, Linkedin, Twitter, Youtube } from '@/components/brand-icons'
 import React from 'react';
-import {
-  FacebookOutlined,
-  LinkedinOutlined,
-  TwitterOutlined,
-  YoutubeOutlined,
-} from '@ant-design/icons';
+;
 import { Divider, Flex, Tag } from '@sue/design-web-react';
 
 // Icons from third-party libraries render as a bare `<svg>` rather than an `.anticon` wrapper.
@@ -39,44 +35,44 @@ const App: React.FC = () => {
     <>
       <Divider titlePlacement="start">Tag with icon</Divider>
       <Flex gap="small" wrap align="center">
-        <Tag icon={<TwitterOutlined />} color="#55acee">
+        <Tag icon={<Twitter  />} color="#55acee">
           Twitter
         </Tag>
-        <Tag icon={<YoutubeOutlined />} color="#cd201f">
+        <Tag icon={<Youtube  />} color="#cd201f">
           Youtube
         </Tag>
-        <Tag icon={<FacebookOutlined />} color="#3b5999">
+        <Tag icon={<Facebook  />} color="#3b5999">
           Facebook
         </Tag>
-        <Tag icon={<LinkedinOutlined />} color="#55acee">
+        <Tag icon={<Linkedin  />} color="#55acee">
           LinkedIn
         </Tag>
       </Flex>
       <Divider titlePlacement="start">CheckableTag with icon</Divider>
       <Flex gap="small" wrap align="center">
         <Tag.CheckableTag
-          icon={<TwitterOutlined />}
+          icon={<Twitter  />}
           checked={checked[0]}
           onChange={(checked) => handleChange(0, checked)}
         >
           Twitter
         </Tag.CheckableTag>
         <Tag.CheckableTag
-          icon={<YoutubeOutlined />}
+          icon={<Youtube  />}
           checked={checked[1]}
           onChange={(checked) => handleChange(1, checked)}
         >
           Youtube
         </Tag.CheckableTag>
         <Tag.CheckableTag
-          icon={<FacebookOutlined />}
+          icon={<Facebook  />}
           checked={checked[2]}
           onChange={(checked) => handleChange(2, checked)}
         >
           Facebook
         </Tag.CheckableTag>
         <Tag.CheckableTag
-          icon={<LinkedinOutlined />}
+          icon={<Linkedin  />}
           checked={checked[3]}
           onChange={(checked) => handleChange(3, checked)}
         >

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { DeleteOutlined, EditOutlined, SaveOutlined } from '@sue/design-web-vue'
+
+import { Pencil, Save, Trash2 } from '@lucide/vue'
 import { computed, h, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -23,8 +24,8 @@ const items: any[] = [
     type: 'group',
     label: 'Group title',
     children: [
-      { key: '1-1', label: '1st menu item', icon: h(SaveOutlined) },
-      { key: '1-2', label: '2nd menu item', icon: h(EditOutlined) },
+      { key: '1-1', label: '1st menu item', icon: h(Save) },
+      { key: '1-2', label: '2nd menu item', icon: h(Pencil) },
     ],
   },
   {
@@ -43,7 +44,7 @@ const items: any[] = [
     ],
   },
   { key: '3', type: 'divider' },
-  { key: '4', label: 'Delete', icon: h(DeleteOutlined), danger: true },
+  { key: '4', label: 'Delete', icon: h(Trash2), danger: true },
 ]
 </script>
 

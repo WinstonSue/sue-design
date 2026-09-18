@@ -1,4 +1,5 @@
-import { LoadingOutlined } from '../_util/icons'
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from '@lucide/vue'
 import { classNames } from '../_util/core'
 import { getTransitionProps } from '../_util/core/utils/transition'
 import { defineComponent, Transition } from 'vue'
@@ -15,7 +16,7 @@ const InnerLoadingIcon = defineComponent<InnerLoadingIconProps>(
       const mergedIconCls = classNames(`${prefixCls}-loading-icon`)
       return (
         <IconWrapper prefixCls={prefixCls} class={mergedIconCls}>
-          <LoadingOutlined class={iconClassName} />
+          <SueIcon icon={Loader2} spin class={iconClassName} />
         </IconWrapper>
       )
     }

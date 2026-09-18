@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
 import type { VueNode } from '../_util/type'
 import type { DirectionType } from '../config-provider/context'
-import { LeftOutlined, RightOutlined } from '../_util/icons'
 import { cloneVNode, defineComponent, isVNode } from 'vue'
 import Button from '../button'
 
@@ -32,9 +33,9 @@ interface ActionProps {
 function getArrowIcon(type: 'left' | 'right', direction?: DirectionType) {
   const isRight = type === 'right'
   if (direction !== 'rtl') {
-    return isRight ? <RightOutlined /> : <LeftOutlined />
+    return isRight ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />
   }
-  return isRight ? <LeftOutlined /> : <RightOutlined />
+  return isRight ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />
 }
 
 const Action = defineComponent<ActionProps>(

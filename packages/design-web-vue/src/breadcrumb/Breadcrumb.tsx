@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown } from '@lucide/vue'
 import type { Key } from '../_util/core/type'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { AnyObject, VueNode } from '../_util/type'
 import type { DropdownProps } from '../dropdown'
 import type { BreadcrumbItemProps, MenuItem } from './BreadcrumbItem'
-import { DownOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import pickAttrs from '../_util/core/pickAttrs'
 import { computed, defineComponent } from 'vue'
@@ -185,7 +186,7 @@ const Breadcrumb = defineComponent<
         ? (route: ItemType, slotParams: AnyObject, routes: ItemType[], paths: string[]) =>
             slots.itemRender?.({ route, params: slotParams, routes, paths })
         : props?.itemRender
-      const mergedDropdownIcon = getSlotPropsFnRun(slots, props, 'dropdownIcon') ?? contextDropdownIcon.value ?? <DownOutlined />
+      const mergedDropdownIcon = getSlotPropsFnRun(slots, props, 'dropdownIcon') ?? contextDropdownIcon.value ?? <SueIcon icon={ChevronDown} />
 
       const titleRender = slots?.titleRender ?? props?.titleRender
 

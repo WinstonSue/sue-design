@@ -224,10 +224,11 @@ function handleAfterClose() {
 可口的图标让信息类型更加醒目。
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const icon = () => h(SmileOutlined)
+const icon = () => h(Smile)
 </script>
 
 <template>
@@ -341,10 +342,11 @@ const icon = () => h(SmileOutlined)
 自定义组件 Token。
 ```vue
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
+
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const icon = () => h(SmileOutlined)
+const icon = () => h(Smile)
 </script>
 
 <template>

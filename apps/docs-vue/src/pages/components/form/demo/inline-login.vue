@@ -7,7 +7,8 @@ Inline login form.
 </docs>
 
 <script setup lang="ts">
-import { LockOutlined, UserOutlined } from '@sue/design-web-vue'
+
+import { Lock, User } from '@lucide/vue'
 import { reactive } from 'vue'
 
 const model = reactive({
@@ -25,14 +26,14 @@ function handleFinish(values: any) {
     <sue-form-item name="username" :rules="[{ required: true, message: 'Please input your username!' }]">
       <sue-input v-model:value="model.username" placeholder="Username">
         <template #prefix>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-input>
     </sue-form-item>
     <sue-form-item name="password" :rules="[{ required: true, message: 'Please input your password!' }]">
       <sue-input v-model:value="model.password" type="password" placeholder="Password">
         <template #prefix>
-          <LockOutlined />
+          <Lock  />
         </template>
       </sue-input>
     </sue-form-item>

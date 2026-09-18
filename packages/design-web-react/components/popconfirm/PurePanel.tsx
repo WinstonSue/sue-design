@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert } from 'lucide-react'
 import * as React from 'react';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
+
 import { clsx } from 'clsx';
 
 import ActionButton from '../_util/ActionButton';
@@ -51,7 +53,7 @@ export const Overlay: React.FC<OverlayProps> = (props) => {
     cancelText,
     okText,
     okType = 'primary',
-    icon = <ExclamationCircleFilled />,
+    icon = <SueIcon icon={CircleAlert} />,
     showCancel = true,
     close,
     onConfirm,

@@ -1,3 +1,4 @@
+import { CircleHelp, RefreshCw } from '@lucide/vue'
 <docs lang="zh-CN">
 按钮组合使用时，推荐使用 `<sue-float-button-group />`，并通过设置 `shape` 属性改变悬浮按钮组的形状。悬浮按钮组的 `shape` 会覆盖内部 FloatButton 的 `shape` 属性。
 </docs>
@@ -7,14 +8,14 @@ When multiple buttons are used together, `<sue-float-button-group />` is recomme
 </docs>
 
 <script setup lang="ts">
-import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-float-button-group shape="circle" style="inset-inline-end: 24px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
@@ -23,13 +24,13 @@ import { QuestionCircleOutlined, SyncOutlined } from '@sue/design-web-vue'
   <sue-float-button-group shape="square" style="inset-inline-end: 94px;">
     <sue-float-button>
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp  />
       </template>
     </sue-float-button>
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <SyncOutlined />
+        <RefreshCw  />
       </template>
     </sue-float-button>
     <sue-float-back-top :visibility-height="0" />

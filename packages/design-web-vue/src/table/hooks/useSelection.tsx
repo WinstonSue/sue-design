@@ -1,3 +1,5 @@
+import { SueIcon } from '../../_util/icon'
+import { ChevronDown } from '@lucide/vue'
 import type { CheckboxChangeEvent } from '../../checkbox/core'
 import type { DataNode } from '../../tree/core'
 import type { Ref } from 'vue'
@@ -14,7 +16,6 @@ import type {
   TableRowSelection,
   TransformColumns,
 } from '../interface.ts'
-import { DownOutlined } from '../../_util/icons'
 import { INTERNAL_COL_DEFINE } from '../core'
 import { arrAdd, arrDel, conductCheck, convertDataToEntities } from '../../tree/core'
 import { clsx } from '../../_util/core'
@@ -403,7 +404,7 @@ export default function useSelection<RecordType extends AnyObject = AnyObject>(
               }}
             >
               <span>
-                <DownOutlined />
+                <SueIcon icon={ChevronDown} />
               </span>
             </Dropdown>
           </div>

@@ -7,7 +7,8 @@ Custom `prefix` and `suffixIcon`.
 </docs>
 
 <script setup lang="ts">
-import { MehOutlined, SmileOutlined } from '@sue/design-web-vue'
+
+import { Meh, Smile } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const options = [
@@ -49,7 +50,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -60,7 +61,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
     <br>
@@ -82,7 +83,7 @@ function handleChange(val: string | string[]) {
       @change="handleChange"
     >
       <template #suffixIcon>
-        <SmileOutlined />
+        <Smile  />
       </template>
     </sue-select>
     <sue-select
@@ -94,7 +95,7 @@ function handleChange(val: string | string[]) {
       :options="[{ value: 'lucy', label: 'Lucy' }]"
     >
       <template #suffixIcon>
-        <MehOutlined />
+        <Meh  />
       </template>
     </sue-select>
   </sue-space>

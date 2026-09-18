@@ -1,5 +1,5 @@
 import React from 'react';
-import { CaretLeftOutlined, CaretRightOutlined, ColumnWidthOutlined } from '@ant-design/icons';
+import { ChevronLeft, ChevronRight, Columns3 } from 'lucide-react';
 import { spyElementPrototypes } from '@rc-component/util';
 
 import Splitter from '..';
@@ -1093,7 +1093,7 @@ describe('Splitter', () => {
   describe('customize', () => {
     it('customize draggerIcon', () => {
       const { container } = render(
-        <SplitterDemo draggerIcon={<ColumnWidthOutlined className="customize-dragger-icon" />} />,
+        <SplitterDemo draggerIcon={<Columns3 className="customize-dragger-icon" />} />,
       );
       const draggerEle = container.querySelector('.ant-splitter-bar-dragger')!;
 
@@ -1108,8 +1108,8 @@ describe('Splitter', () => {
           items={[{ size: 20, collapsible: true }, { collapsible: true }]}
           collapsible={{
             icon: {
-              start: <CaretLeftOutlined className="customize-icon-start" />,
-              end: <CaretRightOutlined className="customize-icon-end" />,
+              start: <ChevronLeft className="customize-icon-start" />,
+              end: <ChevronRight className="customize-icon-end" />,
             },
           }}
         />,

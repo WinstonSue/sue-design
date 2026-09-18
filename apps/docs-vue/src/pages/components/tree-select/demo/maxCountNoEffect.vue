@@ -7,7 +7,8 @@ When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `tr
 </docs>
 
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -66,7 +67,7 @@ const value = ref<string[]>([])
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree-select>
 </template>

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Bell, Bug, Lightbulb } from 'lucide-react'
 import React from 'react';
-import { AlertOutlined, BugOutlined, BulbOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
@@ -62,15 +63,15 @@ const App: React.FC = () => {
         shape="square"
         items={[
           {
-            icon: <AlertOutlined />,
+            icon: <Bell  />,
             content: 'warn',
           },
           {
-            icon: <BugOutlined />,
+            icon: <Bug  />,
             content: 'bug',
           },
           {
-            icon: <BulbOutlined />,
+            icon: <Lightbulb  />,
             content: 'idea',
           },
         ]}

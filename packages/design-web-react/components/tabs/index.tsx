@@ -1,7 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis, Plus, X } from 'lucide-react'
 import * as React from 'react';
-import CloseOutlined from '@ant-design/icons/CloseOutlined';
-import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
-import PlusOutlined from '@ant-design/icons/PlusOutlined';
+
 import type { EditableConfig, MoreProps, TabsProps as RcTabsProps, Tab } from '@rc-component/tabs';
 import RcTabs from '@rc-component/tabs';
 import { clsx } from 'clsx';
@@ -124,8 +124,8 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
       onEdit: (editType, { key, event }) => {
         onEdit?.(editType === 'add' ? event : key!, editType);
       },
-      removeIcon: removeIcon ?? tabs?.removeIcon ?? <CloseOutlined />,
-      addIcon: (addIcon ?? tabs?.addIcon) || <PlusOutlined />,
+      removeIcon: removeIcon ?? tabs?.removeIcon ?? <SueIcon icon={X} />,
+      addIcon: (addIcon ?? tabs?.addIcon) || <SueIcon icon={Plus} />,
       showAdd: hideAdd !== true,
     };
   }
@@ -222,7 +222,7 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
       style={mergedStyles.root}
       editable={editable}
       more={{
-        icon: tabs?.more?.icon ?? tabs?.moreIcon ?? moreIcon ?? <EllipsisOutlined />,
+        icon: tabs?.more?.icon ?? tabs?.moreIcon ?? moreIcon ?? <SueIcon icon={Ellipsis} />,
         transitionName: `${rootPrefixCls}-slide-up`,
         ...more,
       }}

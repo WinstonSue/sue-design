@@ -1,5 +1,6 @@
+import { ArrowUp } from 'lucide-react'
 import React from 'react';
-import { ArrowUpOutlined } from '@ant-design/icons';
+;
 import { Flex, Statistic } from '@sue/design-web-react';
 import type { GetProp, StatisticProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
@@ -39,7 +40,7 @@ const styleFn: StatisticProps['styles'] = ({
 const Demo: React.FC = () => {
   const statisticSharedProps: StatisticProps = {
     classNames: { root: classNames.root },
-    prefix: <ArrowUpOutlined />,
+    prefix: <ArrowUp  />,
   };
   return (
     <Flex vertical gap="medium">

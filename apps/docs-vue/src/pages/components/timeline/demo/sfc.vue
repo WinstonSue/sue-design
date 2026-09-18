@@ -1,3 +1,4 @@
+import { Clock } from '@lucide/vue'
 <docs lang="zh-CN">
 支持sfc的模式
 </docs>
@@ -7,7 +8,7 @@ support sfc mode
 </docs>
 
 <script setup lang="ts">
-import { ClockCircleFilled } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -21,7 +22,7 @@ import { ClockCircleFilled } from '@sue/design-web-vue'
           测试
         </div>
         <template #icon>
-          <ClockCircleFilled />
+          <Clock  />
         </template>
       </sue-timeline-item>
     </sue-timeline>

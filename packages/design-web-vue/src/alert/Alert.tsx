@@ -1,9 +1,10 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, X } from '@lucide/vue'
 import type { AriaAttributes, CSSProperties, SlotsType } from 'vue'
 import type { SemanticType } from '../_util/hooks'
 import type { ClosableType } from '../_util/hooks/useClosable'
 import type { SlotsDefineType, VueNode } from '../_util/type.ts'
 import type { ComponentBaseProps } from '../config-provider/context'
-import { CheckCircleFilled, CloseCircleFilled, CloseOutlined, ExclamationCircleFilled, InfoCircleFilled } from '../_util/icons'
 import { classNames, clsx } from '../_util/core'
 import { filterEmpty, getAttrStyleAndClass } from '../_util/core/props-util'
 import { computed, defineComponent, shallowRef, Transition } from 'vue'
@@ -117,10 +118,10 @@ const IconNode = defineComponent<IconNodeProps>(
       const errorIcon = getSlotPropsFnRun({}, props, 'errorIcon')
       const { className, style } = getAttrStyleAndClass(attrs)
       const iconMapFilled = {
-        success: successIcon ?? <CheckCircleFilled />,
-        info: infoIcon ?? <InfoCircleFilled />,
-        error: errorIcon ?? <CloseCircleFilled />,
-        warning: warningIcon ?? <ExclamationCircleFilled />,
+        success: successIcon ?? <SueIcon icon={CircleCheck} />,
+        info: infoIcon ?? <SueIcon icon={Info} />,
+        error: errorIcon ?? <SueIcon icon={CircleX} />,
+        warning: warningIcon ?? <SueIcon icon={CircleAlert} />,
       }
       return (
         <span class={clsx(`${props.prefixCls}-icon`, className)} style={style}>
@@ -145,7 +146,7 @@ const CloseIconNode = defineComponent<CloseIconProps>(
       const { isClosable, prefixCls, handleClose, ariaProps } = props
       const { className, style } = getAttrStyleAndClass(attrs)
       const closeIcon = getSlotPropsFnRun(slots, props, 'closeIcon')
-      const mergedCloseIcon = !closeIcon ? <CloseOutlined /> : closeIcon
+      const mergedCloseIcon = !closeIcon ? <SueIcon icon={X} /> : closeIcon
       return isClosable
         ? (
             <button

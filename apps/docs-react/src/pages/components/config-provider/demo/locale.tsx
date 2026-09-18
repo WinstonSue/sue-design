@@ -1,5 +1,6 @@
+import { Ellipsis } from 'lucide-react'
 import React, { useState } from 'react';
-import { EllipsisOutlined } from '@ant-design/icons';
+;
 import type {
   ConfigProviderProps,
   RadioChangeEvent,
@@ -226,7 +227,7 @@ const Page: React.FC = () => {
           ref={(node) => {
             node && tourRefs.current.splice(2, 0, node);
           }}
-          icon={<EllipsisOutlined />}
+          icon={<Ellipsis  />}
         />
       </Space>
       <Tour open={tourOpen} steps={steps} onClose={() => setTourOpen(false)} />

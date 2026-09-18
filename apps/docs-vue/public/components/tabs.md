@@ -93,11 +93,12 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 The Tab with Icon.
 ```vue
 <script setup lang="ts">
+import { MonitorSmartphone, Smartphone } from '@lucide/vue'
 import type { TabsProps } from '@sue/design-web-vue'
-import { AndroidOutlined, AppleOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
-const icons = [AppleOutlined, AndroidOutlined]
+const icons = [MonitorSmartphone, Smartphone]
 
 const items: TabsProps['items'] = icons.map((Icon, i) => {
   const id = String(i + 1)
@@ -790,7 +791,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | activeKey | Current TabPane's key, support `v-model:active-key` | string | - | - |
-| addIcon | Customize add icon, only works with `type="editable-card"` | VueNode | `<PlusOutlined />` | - |
+| addIcon | Customize add icon, only works with `type="editable-card"` | VueNode | `<Plus />` | - |
 | animated | Whether to change tabs with animation | boolean \| \{ inkBar: boolean, tabPane: boolean \} | \{ inkBar: true, tabPane: false \} | - |
 | centered | Centers tabs | boolean | false | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function | TabsClassNamesType | - | - |
@@ -798,9 +799,9 @@ Common props ref：[Common props](/docs/vue/common-props)
 | hideAdd | Hide plus icon or not. Only works while `type="editable-card"` | boolean | false | - |
 | indicator | Customize `size` and `align` of indicator | \{ size?: number \| (origin: number) => number; align?: `start` \| `center` \| `end` \} | - | - |
 | items | Configure tab content | TabItemType[] | [] | - |
-| more | Customize the collapse menu | MoreProps | \{ icon: `<EllipsisOutlined />`, trigger: 'hover' \} | - |
-| moreIcon | Custom icon of the collapse menu | VueNode | `<EllipsisOutlined />` | - |
-| removeIcon | The custom icon of remove, only works with `type="editable-card"` | VueNode | `<CloseOutlined />` | - |
+| more | Customize the collapse menu | MoreProps | \{ icon: `<Ellipsis />`, trigger: 'hover' \} | - |
+| moreIcon | Custom icon of the collapse menu | VueNode | `<Ellipsis />` | - |
+| removeIcon | The custom icon of remove, only works with `type="editable-card"` | VueNode | `<X />` | - |
 | renderTabBar | Replace the TabBar | (ctx: \{ props: any; TabNavListComponent: any \}) => VueNode | - | - |
 | size | Preset tab bar size | `large` \| `medium` \| `small` | `medium` | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | TabsStylesType | - | - |

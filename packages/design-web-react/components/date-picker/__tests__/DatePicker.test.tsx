@@ -4,7 +4,7 @@ import dayjs from 'dayjs';
 import 'dayjs/locale/mk'; // to test local in 'prop locale should works' test case
 
 import React from 'react';
-import { CloseCircleFilled } from '@ant-design/icons';
+import { CircleX } from 'lucide-react';
 import dayJsGenerateConfig from '@rc-component/picker/generate/dayjs';
 import { warning } from '@rc-component/util';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
@@ -490,7 +490,7 @@ describe('DatePicker', () => {
     rerender(<DatePicker value={somePoint} allowClear={false} />);
     expect(getClearButton()).toBeFalsy();
 
-    rerender(<DatePicker value={somePoint} allowClear={{ clearIcon: <CloseCircleFilled /> }} />);
+    rerender(<DatePicker value={somePoint} allowClear={{ clearIcon: <CircleX /> }} />);
     expect(getClearButton()).toBeTruthy();
 
     rerender(
@@ -605,7 +605,7 @@ describe('DatePicker', () => {
       const { container } = render(<DatePicker value={somePoint} allowClear={false} />);
       expect(getClearButton()).toBeFalsy();
 
-      render(<DatePicker value={somePoint} allowClear={{ clearIcon: <CloseCircleFilled /> }} />, {
+      render(<DatePicker value={somePoint} allowClear={{ clearIcon: <CircleX /> }} />, {
         container,
       });
       expect(getClearButton()).toBeTruthy();
@@ -621,7 +621,7 @@ describe('DatePicker', () => {
       expect(getClearButton()).toBeFalsy();
 
       render(
-        <ConfigProvider datePicker={{ allowClear: { clearIcon: <CloseCircleFilled /> } }}>
+        <ConfigProvider datePicker={{ allowClear: { clearIcon: <CircleX /> } }}>
           <DatePicker value={somePoint} />
         </ConfigProvider>,
         { container },
@@ -633,7 +633,7 @@ describe('DatePicker', () => {
       const somePoint = dayjs('2023-08-01');
       render(
         <ConfigProvider datePicker={{ allowClear: false }}>
-          <DatePicker value={somePoint} allowClear={{ clearIcon: <CloseCircleFilled /> }} />
+          <DatePicker value={somePoint} allowClear={{ clearIcon: <CircleX /> }} />
         </ConfigProvider>,
       );
       expect(getClearButton()).toBeTruthy();

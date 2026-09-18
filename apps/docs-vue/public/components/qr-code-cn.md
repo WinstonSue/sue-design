@@ -51,8 +51,8 @@ const value = 'https://www.@sue/design-web-vue.com'
 ### 自定义状态渲染器
 可以通过 `statusRender` 的值控制二维码不同状态的渲染逻辑。
 ```vue
+import { CircleCheck, CircleX, RotateCw } from '@lucide/vue'
 <script setup lang="ts">
-import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@sue/design-web-vue'
 
 const value = 'https://antdv-next.com'
 </script>
@@ -73,10 +73,10 @@ const value = 'https://antdv-next.com'
       <template #statusRender="info">
         <template v-if="info.status === 'expired'">
           <div>
-            <CloseCircleFilled style="color: red" /> {{ info?.locale?.expired }}
+            <CircleX style="color: red" /> {{ info?.locale?.expired }}
             <p>
               <sue-button type="link" @click="info?.onRefresh">
-                <ReloadOutlined /> {{ info?.locale?.refresh }}
+                <RotateCw  /> {{ info?.locale?.refresh }}
               </sue-button>
             </p>
           </div>
@@ -88,7 +88,7 @@ const value = 'https://antdv-next.com'
       <template #statusRender="info">
         <template v-if="info.status === 'scanned'">
           <div>
-            <CheckCircleFilled style="color:green" /> {{ info?.locale?.scanned }}
+            <CircleCheck style="color:green" /> {{ info?.locale?.scanned }}
           </div>
         </template>
       </template>
@@ -110,7 +110,8 @@ const value = 'https://antdv-next.com'
 自定义尺寸。
 ```vue
 <script setup lang="ts">
-import { MinusOutlined, PlusOutlined } from '@sue/design-web-vue'
+
+import { Minus, Plus } from '@lucide/vue'
 import { shallowRef } from 'vue'
 
 const size = shallowRef(160)
@@ -143,13 +144,13 @@ function decline() {
   <sue-space-compact class="mb-16px">
     <sue-button :disabled="size <= MIN_SIZE" @click="decline">
       <template #icon>
-        <MinusOutlined />
+        <Minus  />
       </template>
       Smaller
     </sue-button>
     <sue-button :disabled="size >= MAX_SIZE" @click="increase">
       <template #icon>
-        <PlusOutlined />
+        <Plus  />
       </template>
       Larger
     </sue-button>
@@ -264,7 +265,7 @@ defineOptions({ name: 'Popover' })
 
 Demo source not found: `demo/style-class.vue`
 
-> ENOENT: no such file or directory, open '/Users/xuwenhua/code/application-mine/ui-design/apps/docs-vue/src/pages/components/qr-code/demo/style-class.vue'
+> ENOENT: no such file or directory, open '/Users/winstonsue/personal/code/project/ui-design/apps/docs-vue/src/pages/components/qr-code/demo/style-class.vue'
 
 ## API
 

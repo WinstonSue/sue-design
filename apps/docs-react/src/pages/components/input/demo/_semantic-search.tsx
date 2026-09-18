@@ -1,5 +1,6 @@
+import { Pencil, User } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Input } from '@sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
@@ -52,8 +53,8 @@ const App: React.FC = () => {
         allowClear
         enterButton="Searching..."
         showCount
-        prefix={<UserOutlined />}
-        suffix={<EditOutlined />}
+        prefix={<User  />}
+        suffix={<Pencil  />}
         defaultValue="Hello, Ant Design"
       />
     </SemanticPreview>

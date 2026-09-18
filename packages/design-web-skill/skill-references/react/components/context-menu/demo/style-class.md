@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { LogOut, Settings } from 'lucide-react'
 import React from 'react';
-import { LogoutOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import { ContextMenu, Flex, Space, theme } from '@sue/design-web-react';
 import type { ContextMenuProps, GetProp, MenuProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -25,7 +26,7 @@ const items: MenuProps['items'] = [
   {
     key: '2',
     label: 'Settings',
-    icon: <SettingOutlined />,
+    icon: <Settings  />,
   },
   {
     type: 'divider',
@@ -33,7 +34,7 @@ const items: MenuProps['items'] = [
   {
     key: '3',
     label: 'Logout',
-    icon: <LogoutOutlined />,
+    icon: <LogOut  />,
     danger: true,
   },
 ];

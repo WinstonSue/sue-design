@@ -1,4 +1,4 @@
-import { CustomerServiceOutlined, QuestionCircleOutlined } from '../../_util/icons'
+import { CircleHelp, FileText, Headset } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h, nextTick } from 'vue'
 import FloatButton, { BackTop, FloatButtonGroup } from '..'
@@ -15,9 +15,9 @@ describe('floatButton', () => {
     expect(wrapper.find('.sue-float-btn-default').exists()).toBe(true)
   })
 
-  it('should render default icon (FileTextOutlined) when no content', () => {
+  it('should render default icon (FileText) when no content', () => {
     const wrapper = mount(FloatButton)
-    expect(wrapper.find('.anticon-file-text').exists()).toBe(true)
+    expect(wrapper.find('.lucide-file-text').exists()).toBe(true)
   })
 
   it('should render primary type', () => {
@@ -36,20 +36,20 @@ describe('floatButton', () => {
 
   it('should render custom icon', () => {
     const wrapper = mount(FloatButton, {
-      props: { icon: h(QuestionCircleOutlined) },
+      props: { icon: h(CircleHelp) },
     })
-    expect(wrapper.find('.anticon-question-circle').exists()).toBe(true)
+    expect(wrapper.find('.lucide-circle-help').exists()).toBe(true)
     // default icon should not exist
-    expect(wrapper.find('.anticon-file-text').exists()).toBe(false)
+    expect(wrapper.find('.lucide-file-text').exists()).toBe(false)
   })
 
   it('should render icon via slot', () => {
     const wrapper = mount(FloatButton, {
       slots: {
-        icon: () => h(CustomerServiceOutlined),
+        icon: () => h(Headset),
       },
     })
-    expect(wrapper.find('.anticon-customer-service').exists()).toBe(true)
+    expect(wrapper.find('.lucide-headset').exists()).toBe(true)
   })
 
   it('should render content via prop', () => {
@@ -177,14 +177,14 @@ describe('floatButton', () => {
 
   it('should match snapshot', () => {
     const wrapper = mount(() => (
-      <FloatButton icon={h(QuestionCircleOutlined)} type="primary" />
+      <FloatButton icon={h(CircleHelp)} type="primary" />
     ))
     expect(wrapper.html()).toMatchSnapshot()
   })
 
   it('should match snapshot with content', () => {
     const wrapper = mount(() => (
-      <FloatButton icon={h(QuestionCircleOutlined)} content="Help" shape="square" />
+      <FloatButton icon={h(CircleHelp)} content="Help" shape="square" />
     ))
     expect(wrapper.html()).toMatchSnapshot()
   })
@@ -320,7 +320,7 @@ describe('floatButtonGroup', () => {
 
   it('should render custom close icon', () => {
     const wrapper = mount(FloatButtonGroup, {
-      props: { trigger: 'click', open: true, closeIcon: h(QuestionCircleOutlined) },
+      props: { trigger: 'click', open: true, closeIcon: h(CircleHelp) },
       slots: {
         default: () => h(FloatButton),
       },
@@ -328,7 +328,7 @@ describe('floatButtonGroup', () => {
     // When open, trigger shows close icon
     // rootClass is on the same element as sue-float-btn
     const triggerEl = wrapper.find('.sue-float-btn-group-trigger')
-    expect(triggerEl.find('.anticon-question-circle').exists()).toBe(true)
+    expect(triggerEl.find('.lucide-circle-help').exists()).toBe(true)
   })
 
   it('should render close icon via slot', () => {
@@ -399,8 +399,8 @@ describe('floatButtonGroup', () => {
   it('should match group snapshot', () => {
     const wrapper = mount(() => (
       <FloatButtonGroup>
-        <FloatButton icon={h(QuestionCircleOutlined)} />
-        <FloatButton icon={h(CustomerServiceOutlined)} />
+        <FloatButton icon={h(CircleHelp)} />
+        <FloatButton icon={h(Headset)} />
       </FloatButtonGroup>
     ))
     expect(wrapper.html()).toMatchSnapshot()
@@ -421,24 +421,24 @@ describe('backTop', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0 },
     })
-    expect(wrapper.find('.anticon-vertical-align-top').exists()).toBe(true)
+    expect(wrapper.find('.lucide-arrow-up-to-line').exists()).toBe(true)
   })
 
   it('should render custom icon', () => {
     const wrapper = mount(BackTop, {
-      props: { visibilityHeight: 0, icon: h(QuestionCircleOutlined) },
+      props: { visibilityHeight: 0, icon: h(CircleHelp) },
     })
-    expect(wrapper.find('.anticon-question-circle').exists()).toBe(true)
+    expect(wrapper.find('.lucide-circle-help').exists()).toBe(true)
   })
 
   it('should render icon via slot', () => {
     const wrapper = mount(BackTop, {
       props: { visibilityHeight: 0 },
       slots: {
-        icon: () => h(CustomerServiceOutlined),
+        icon: () => h(Headset),
       },
     })
-    expect(wrapper.find('.anticon-customer-service').exists()).toBe(true)
+    expect(wrapper.find('.lucide-headset').exists()).toBe(true)
   })
 
   it('should be hidden by default (visibilityHeight=400)', () => {

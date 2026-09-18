@@ -10,7 +10,7 @@ Customize the background, border, margin styles and icon for each panel.
 <script setup lang="ts">
 import type { CollapseProps } from '@sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { CaretRightOutlined } from '@sue/design-web-vue'
+import { ChevronRight } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 
@@ -51,7 +51,7 @@ const items = computed(() => [
 ])
 
 const expandIcon: CollapseProps['expandIcon'] = (panelProps) => {
-  return h(CaretRightOutlined, { rotate: panelProps.isActive ? 90 : 0 })
+  return h(ChevronRight, { rotate: panelProps.isActive ? 90 : 0 })
 }
 </script>
 

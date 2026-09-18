@@ -1,9 +1,10 @@
 import * as React from 'react';
 import { createCache, StyleProvider } from '@ant-design/cssinjs';
-import { SmileOutlined } from '@ant-design/icons';
+import { Smile } from 'lucide-react';
 
 import ConfigProvider from '..';
 import { render } from '../../../tests/utils';
+import { SueIcon } from '../../_util/icon';
 import Button from '../../button';
 import Divider from '../../divider';
 
@@ -81,11 +82,11 @@ describe('ConfigProvider.DynamicTheme', () => {
   it('should support iconPrefixCls', () => {
     const { container } = render(
       <ConfigProvider iconPrefixCls="test-icon">
-        <SmileOutlined />
+          <SueIcon icon={Smile} />
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.test-icon')).toBeTruthy();
+    expect(container.querySelector('.sue-icon')).toBeTruthy();
 
     const dynamicStyles = Array.from(document.querySelectorAll('style[data-css-hash]'));
     expect(
@@ -99,7 +100,7 @@ describe('ConfigProvider.DynamicTheme', () => {
   it('icon styles should use cssVar key from theme config', () => {
     render(
       <ConfigProvider theme={{ cssVar: { key: 'custom-css-var' } }}>
-        <SmileOutlined />
+          <SueIcon icon={Smile} />
       </ConfigProvider>,
     );
 
@@ -128,7 +129,7 @@ describe('ConfigProvider.DynamicTheme', () => {
     render(
       <StyleProvider layer cache={createCache()}>
         <ConfigProvider>
-          <SmileOutlined />
+          <SueIcon icon={Smile} />
         </ConfigProvider>
       </StyleProvider>,
     );

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Hexagon } from 'lucide-react'
 import React from 'react';
-import { AntDesignOutlined } from '@ant-design/icons';
+;
 import { Button } from '@sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
@@ -36,7 +37,7 @@ const App: React.FC = () => {
         { name: 'content', desc: locale.content, version: '6.0.0' },
       ]}
     >
-      <Button type="primary" icon={<AntDesignOutlined />}>
+      <Button type="primary" icon={<Hexagon  />}>
         Ant Design
       </Button>
     </SemanticPreview>

@@ -1,6 +1,7 @@
 // @ts-expect-error this is type
+import { SueIcon } from '../_util/icon'
+import { CircleX } from '@lucide/vue'
 import type { BaseInputProps } from '../input/core/interface'
-import { CloseCircleFilled } from './icons'
 
 export type AllowClear = BaseInputProps['allowClear']
 
@@ -11,7 +12,7 @@ function getAllowClear(allowClear: AllowClear): AllowClear {
   }
   else if (allowClear) {
     mergedAllowClear = {
-      clearIcon: <CloseCircleFilled />,
+      clearIcon: <SueIcon icon={CircleX} />,
     }
   }
 

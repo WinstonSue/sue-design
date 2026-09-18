@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import type { DropdownProps, MenuProps } from '@sue/design-web-react';
 import { Dropdown, Space } from '@sue/design-web-react';
 
@@ -50,7 +51,7 @@ const App: React.FC = () => {
       <a onClick={(e) => e.preventDefault()}>
         <Space>
           Hover me
-          <DownOutlined />
+          <ChevronDown  />
         </Space>
       </a>
     </Dropdown>

@@ -1,7 +1,8 @@
+import { SueIcon } from '../_util/icon'
+import { ArrowUpToLine } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { FloatButtonProps, FloatButtonRef, FloatButtonShape } from './FloatButton'
-import { VerticalAlignTopOutlined } from '../_util/icons'
 import { filterEmpty } from '../_util/core/props-util'
 import { getTransitionProps } from '../_util/core/utils/transition'
 import { omit } from 'es-toolkit'
@@ -36,7 +37,7 @@ export interface BackTopSlots {
   icon?: () => any
 }
 
-const defaultIcon = <VerticalAlignTopOutlined />
+const defaultIcon = <SueIcon icon={ArrowUpToLine} />
 
 const BackTop = defineComponent<
   BackTopProps,

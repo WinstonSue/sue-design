@@ -1,5 +1,6 @@
+import { LayoutGrid, Mail, Settings } from 'lucide-react'
 import React, { useState } from 'react';
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import type { MenuProps, MenuTheme } from '@sue/design-web-react';
 import { Menu, Switch } from '@sue/design-web-react';
 
@@ -9,7 +10,7 @@ const items: MenuItem[] = [
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: <MailOutlined />,
+    icon: <Mail  />,
     children: [
       { key: '1', label: 'Option 1' },
       { key: '2', label: 'Option 2' },
@@ -20,7 +21,7 @@ const items: MenuItem[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: <AppstoreOutlined />,
+    icon: <LayoutGrid  />,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -37,7 +38,7 @@ const items: MenuItem[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: <SettingOutlined />,
+    icon: <Settings  />,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },

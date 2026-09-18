@@ -3,15 +3,24 @@ import { classNames } from './core'
 import { filterEmpty } from './core/props-util'
 import { toRef } from 'vue'
 
-function isVueComponentType(val: any) {
-  // `@ant-design/icons-vue` 导出的是带 displayName / inheritAttrs 的 functional component，
-  // 不能当作普通 slot/render 函数直接调用。
-  return typeof val === 'function' && (
+export function isVueComponentType(val: any) {
+  if (typeof val !== 'function') {
+    return false
+  }
+  // Vue SFC / declared functional components.
+  if (
     !!val.displayName
     || !!val.setup
     || !!val.render
     || val.inheritAttrs === false
-  )
+    || typeof val.__name === 'string'
+    || val.props != null
+  ) {
+    return true
+  }
+  // Lucide Vue icons are anonymous FCs: (props, { slots }) => h(Icon, { ...props, icon }, ...)
+  const src = Function.prototype.toString.call(val)
+  return val.length >= 2 && src.includes('{ slots }') && src.includes('icon')
 }
 
 export function getSlotPropFn(slots: any, props: any, key: string) {

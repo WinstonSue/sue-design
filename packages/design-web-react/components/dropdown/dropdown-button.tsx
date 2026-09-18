@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Ellipsis } from 'lucide-react'
 import * as React from 'react';
-import EllipsisOutlined from '@ant-design/icons/EllipsisOutlined';
+
 import { clsx } from 'clsx';
 
 import Button from '../button';
@@ -59,7 +61,7 @@ const DropdownButton: CompoundedComponent = (props) => {
     placement,
     getPopupContainer,
     href,
-    icon = <EllipsisOutlined />,
+    icon = <SueIcon icon={Ellipsis} />,
     title,
     buttonsRender = (buttons: React.ReactNode[]) => buttons,
     mouseEnterDelay,

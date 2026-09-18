@@ -9,7 +9,7 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { ClockCircleFilled } from '@sue/design-web-vue'
+import { Clock } from '@lucide/vue'
 
 const items: MenuItemType[] = [
   {
@@ -102,7 +102,7 @@ const items: MenuItemType[] = [
 
     <template #iconRender="item">
       <span v-if="item?.key" class="menu-slot-icon">
-        <ClockCircleFilled />
+        <Clock />
       </span>
     </template>
   </sue-menu>

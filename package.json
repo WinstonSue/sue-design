@@ -20,6 +20,7 @@
     "typecheck": "pnpm -r --if-present run typecheck",
     "test": "vitest run",
     "test:watch": "vitest",
+    "icon:validate": "node scripts/validate-icon-system.mjs",
     "docs-vue:dev": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue dev",
     "docs-vue:build": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue build",
     "docs-vue:preview": "pnpm --filter docs-vue preview",

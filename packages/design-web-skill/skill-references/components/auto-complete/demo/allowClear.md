@@ -8,7 +8,7 @@ Customize clear button
 
 ```vue
 <script setup lang="ts">
-import { CloseSquareFilled } from '@sue/design-web-vue'
+import { SquareX } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const options = ref<{ value: string }[]>([])
@@ -25,7 +25,7 @@ function handleSearch(text: string) {
   options.value = getPanelValue(text)
 }
 
-const clearIcon = h(CloseSquareFilled)
+const clearIcon = h(SquareX)
 </script>
 
 <template>

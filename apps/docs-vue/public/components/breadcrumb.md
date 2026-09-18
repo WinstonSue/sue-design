@@ -38,8 +38,8 @@ const items = [
 The icon should be placed in front of the text.
 ```vue
 <script lang="ts" setup>
+import { House, User } from '@lucide/vue'
 import type { BreadcrumbItemType } from '@sue/design-web-vue'
-import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -58,10 +58,10 @@ const items: BreadcrumbItemType[] = [
   <sue-breadcrumb :items="items">
     <template #titleRender="{ index }">
       <template v-if="index === 0">
-        <HomeOutlined />
+        <House  />
       </template>
       <template v-if="index === 1">
-        <UserOutlined />
+        <User  />
         <span>Application List</span>
       </template>
     </template>
@@ -319,7 +319,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: \{ props \})=> Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
-| dropdownIcon | Custom dropdown icon | VueNode | `<DownOutlined />` | - |
+| dropdownIcon | Custom dropdown icon | VueNode | `<ChevronDown />` | - |
 | itemRender | Custom item renderer, work with vue-router | (route, params, routes, paths) =&gt; VueNode | - | - |
 | params | Routing parameters | object | - | - |
 | items | The routing stack information of router | [ItemType\[\]](#itemtype) | - | - |

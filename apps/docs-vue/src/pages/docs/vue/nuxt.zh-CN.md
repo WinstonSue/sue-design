@@ -31,9 +31,6 @@ npx nuxi@latest module add @sue/design-web-vue/nuxt
 ```ts
 export default defineNuxtConfig({
   modules: ['@sue/design-web-vue/nuxt'],
-  antd: {
-    icon: true,
-  },
 })
 ```
 
@@ -41,10 +38,16 @@ export default defineNuxtConfig({
 
 ## 使用
 
+功能图标请从 `@lucide/vue` 导入。组件库不再重导出图标。
+
 ```vue
+<script setup>
+import { House } from '@lucide/vue'
+</script>
+
 <template>
   <sue-button type="primary">Primary</sue-button>
-  <HomeOutlined />
+  <House size="1em" />
 </template>
 ```
 
@@ -75,17 +78,14 @@ export default defineNuxtConfig({
 
 | 选项 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
-| `icon` | `boolean` | `false` | 是否自动注册 `@sue/design-web-vue` 图标组件。 |
 | `prefix` | `string` | `'A'` | 自动注册组件的统一前缀。 |
 | `include` | `ComponentName[]` | `undefined` | 仅注册列表中的组件，优先级高于 `exclude`。 |
 | `exclude` | `ComponentName[]` | `undefined` | 当未设置 `include` 时，排除列表中的组件。 |
-| `includeIcons` | `IconName[]` | `undefined` | 仅注册列表中的图标，优先级高于 `excludeIcons`。 |
-| `excludeIcons` | `IconName[]` | `undefined` | 当未设置 `includeIcons` 时，排除列表中的图标。 |
 
 说明：
 
-- `includeIcons` 和 `excludeIcons` 仅在 `icon` 开启时生效。
-- `ComponentName` 和 `IconName` 类型可从模块类型定义中获取。
+- 图标从 `@lucide/vue` 导入，不再由该模块自动注册。
+- `ComponentName` 类型可从模块类型定义中获取。
 
 ## 完整示例
 
@@ -102,9 +102,7 @@ export default defineNuxtConfig({
   css: ['~/assets/entry.css'],
   antd: {
     prefix: 'A',
-    icon: true,
     include: ['Button', 'Table', 'QRCode'],
-    includeIcons: ['HomeOutlined', 'SearchOutlined'],
   },
 })
 ```

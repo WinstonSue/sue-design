@@ -34,9 +34,9 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 Components which need localization support are listed here, you can toggle the language in the demo.
 ```vue
 <script setup lang="ts">
+import { Ellipsis } from '@lucide/vue'
 import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
 
-import { EllipsisOutlined } from '@sue/design-web-vue'
 import { Modal, theme } from '@sue/design-web-vue'
 import enUS from '@sue/design-web-vue/locale/en_US'
 import zhCN from '@sue/design-web-vue/locale/zh_CN'
@@ -248,7 +248,7 @@ function confirm() {
         </sue-button>
         <sue-button ref="tourRef3">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-space>
@@ -261,16 +261,9 @@ function confirm() {
 Components which support rtl direction are listed here, you can toggle the direction in the demo.
 ```vue
 <script setup lang="ts">
+import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
 import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
-import {
-  DownloadOutlined,
-  LeftOutlined,
-  MinusOutlined,
-  PlusOutlined,
-  RightOutlined,
-  SearchOutlined,
-  SmileOutlined,
-} from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 type DirectionType = ConfigProviderProps['direction']
@@ -460,7 +453,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             @change="onCascaderChange"
           >
             <template #suffixIcon>
-              <SearchOutlined />
+              <SearchIcon  />
             </template>
           </sue-cascader>
           &nbsp;&nbsp;&nbsp;&nbsp;With search:&nbsp;&nbsp;
@@ -472,7 +465,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             @change="onCascaderChange"
           >
             <template #suffixIcon>
-              <SmileOutlined />
+              <Smile  />
             </template>
           </sue-cascader>
         </sue-col>
@@ -519,28 +512,28 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
           <div class="button-demo">
             <sue-button type="primary">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="circle">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="round">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
             </sue-button>
             <sue-button type="primary" shape="round">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
               Download
             </sue-button>
             <sue-button type="primary">
               <template #icon>
-                <DownloadOutlined />
+                <Download  />
               </template>
               Download
             </sue-button>
@@ -548,13 +541,13 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
             <sue-space-compact>
               <sue-button type="primary">
                 <template #icon>
-                  <LeftOutlined />
+                  <ChevronLeft  />
                 </template>
                 Backward
               </sue-button>
               <sue-button type="primary" icon-placement="end">
                 <template #icon>
-                  <RightOutlined />
+                  <ChevronRight  />
                 </template>
                 Forward
               </sue-button>
@@ -770,12 +763,12 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
               <sue-space-compact>
                 <sue-button @click="declineBadge">
                   <template #icon>
-                    <MinusOutlined />
+                    <Minus  />
                   </template>
                 </sue-button>
                 <sue-button @click="increaseBadge">
                   <template #icon>
-                    <PlusOutlined />
+                    <Plus  />
                   </template>
                 </sue-button>
               </sue-space-compact>
@@ -1162,8 +1155,9 @@ const configs: Array<{ name: string, wave: WaveConfig }> = [
 Use `holderRender` to set the `Provider` for the static methods `message`,`modal`,`notification`.
 ```vue
 <script setup lang="ts">
+import { CircleAlert } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { ExclamationCircleFilled } from '@sue/design-web-vue'
+import { CircleAlert } from '@sue/design-web-vue'
 import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
@@ -1204,7 +1198,7 @@ function showNotification() {
 function showModal() {
   Modal.confirm({
     title: 'Do you want to delete these items?',
-    icon: h(ExclamationCircleFilled),
+    icon: h(CircleAlert),
     content: 'Some descriptions',
   })
 }

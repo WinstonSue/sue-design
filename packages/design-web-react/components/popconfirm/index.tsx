@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert } from 'lucide-react'
 import * as React from 'react';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
+
 import { omit, useControlledState } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -56,7 +58,7 @@ const InternalPopconfirm = React.forwardRef<TooltipRef, PopconfirmProps>((props,
     placement = 'top',
     trigger,
     okType = 'primary',
-    icon = <ExclamationCircleFilled />,
+    icon = <SueIcon icon={CircleAlert} />,
     children,
     overlayClassName,
     onOpenChange,

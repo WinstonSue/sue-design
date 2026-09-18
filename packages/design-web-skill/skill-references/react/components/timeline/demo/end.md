@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Clock } from 'lucide-react'
 import React from 'react';
-import { ClockCircleOutlined } from '@ant-design/icons';
+;
 import { Timeline } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -18,7 +19,7 @@ const App: React.FC = () => (
         content: 'Solve initial network problems 2015-09-01',
       },
       {
-        icon: <ClockCircleOutlined />,
+        icon: <Clock  />,
         color: 'red',
         content: 'Technical testing 2015-09-01',
       },

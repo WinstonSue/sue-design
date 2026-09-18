@@ -3,14 +3,9 @@
 ## Source
 
 ```tsx
+import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  AppstoreOutlined,
-  CalendarOutlined,
-  LinkOutlined,
-  MailOutlined,
-  SettingOutlined,
-} from '@ant-design/icons';
+;
 import { Divider, Menu, Switch } from '@sue/design-web-react';
 import type { GetProp, MenuProps } from '@sue/design-web-react';
 
@@ -21,18 +16,18 @@ type MenuItem = GetProp<MenuProps, 'items'>[number];
 const items: MenuItem[] = [
   {
     key: '1',
-    icon: <MailOutlined />,
+    icon: <Mail  />,
     label: 'Navigation One',
   },
   {
     key: '2',
-    icon: <CalendarOutlined />,
+    icon: <CalendarIcon  />,
     label: 'Navigation Two',
   },
   {
     key: 'sub1',
     label: 'Navigation Two',
-    icon: <AppstoreOutlined />,
+    icon: <LayoutGrid  />,
     children: [
       { key: '3', label: 'Option 3' },
       { key: '4', label: 'Option 4' },
@@ -49,7 +44,7 @@ const items: MenuItem[] = [
   {
     key: 'sub2',
     label: 'Navigation Three',
-    icon: <SettingOutlined />,
+    icon: <Settings  />,
     children: [
       { key: '7', label: 'Option 7' },
       { key: '8', label: 'Option 8' },
@@ -59,7 +54,7 @@ const items: MenuItem[] = [
   },
   {
     key: 'link',
-    icon: <LinkOutlined />,
+    icon: <LinkIcon  />,
     label: (
       <a href="https://ant.design" target="_blank" rel="noopener noreferrer">
         Ant Design

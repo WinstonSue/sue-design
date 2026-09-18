@@ -162,6 +162,24 @@ const omitKeys: (keyof AutoCompleteProps)[] = [
   'classes',
   'styles',
   'popupRender',
+  'onClear',
+  'onKeydown',
+  'onKeyup',
+  'onBlur',
+  'onClick',
+  'onActive',
+  'onChange',
+  'onDeselect',
+  'onInputKeydown',
+  'onMousedown',
+  'onMouseleave',
+  'onMouseenter',
+  'onFocus',
+  'onPopupScroll',
+  'onSelect',
+  'onSearch',
+  'onOpenChange',
+  'onUpdate:value',
 ]
 
 const InternalAutoComplete = defineComponent<
@@ -331,7 +349,7 @@ const InternalAutoComplete = defineComponent<
       const inputProps = getInputElement ? ({ getInputElement } as any) : {}
       return (
         <Select
-          {...restAttrs}
+          {...omit(restAttrs, omitKeys)}
           {...selectProps}
           {...onAttrs}
           {...inputProps}

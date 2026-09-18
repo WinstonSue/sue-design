@@ -7,8 +7,9 @@ customize collapse/expand icon of tree node
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -77,7 +78,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
     @select="onSelect"
   >
     <template #switcherIcon>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree>
 </template>

@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { CircleMinus, Plus } from 'lucide-react'
 import React from 'react';
-import { MinusCircleOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Form, Input, Space } from '@sue/design-web-react';
 
 const onFinish = (values: any) => {
@@ -37,11 +38,11 @@ const App: React.FC = () => (
               >
                 <Input placeholder="Last Name" />
               </Form.Item>
-              <MinusCircleOutlined onClick={() => remove(name)} />
+              <CircleMinus onClick={() => remove(name)} />
             </Space>
           ))}
           <Form.Item>
-            <Button type="dashed" onClick={() => add()} block icon={<PlusOutlined />}>
+            <Button type="dashed" onClick={() => add()} block icon={<Plus  />}>
               Add field
             </Button>
           </Form.Item>

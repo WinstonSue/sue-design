@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import { Button, Col, Form, Input, Row, Select, Space, theme } from '@sue/design-web-react';
 
 const AdvancedSearchForm = () => {
@@ -96,7 +97,7 @@ const AdvancedSearchForm = () => {
               setExpand(!expand);
             }}
           >
-            <DownOutlined rotate={expand ? 180 : 0} /> Collapse
+            <ChevronDown rotate={expand ? 180 : 0} /> Collapse
           </a>
         </Space>
       </div>

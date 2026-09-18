@@ -1,6 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { Pencil } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { BlockProps, CopyConfig, EditableTextBaseEmits, EditableTextClassNamesType, EditableTextSlots, EditableTextStylesType, EditConfig, EllipsisConfig } from '../interface'
-import { EditOutlined } from '../../_util/icons'
 import ResizeObserver from '../../splitter/resize-observer'
 import { classNames } from '../../_util/core'
 import { filterEmpty } from '../../_util/core/props-util'
@@ -397,7 +398,7 @@ const Base = defineComponent<
                 tabindex={tabIndex}
                 style={mergedStyles.value.action}
               >
-                {icon || <EditOutlined {...{ role: 'button' }} />}
+                {icon || <SueIcon icon={Pencil} {...{ role: 'button' }} />}
               </button>
             </Tooltip>
           )

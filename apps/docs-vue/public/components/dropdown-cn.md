@@ -6,6 +6,7 @@
 
 - 用于收罗一组命令操作。
 - Select 用于选择，而 Dropdown 是命令集合。
+- 需要独立的右键菜单时，可使用 [ContextMenu](/components/context-menu)。
 
 ## 代码演示 {#examples}
 
@@ -13,8 +14,8 @@
 最简单的下拉菜单。
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Smile } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SmileOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -24,7 +25,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: '2nd menu item (disabled)',
-    icon: SmileOutlined,
+    icon: Smile,
     disabled: true,
   },
   {
@@ -50,7 +51,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -67,8 +68,8 @@ const href: Record<string, string> = {
 带有快捷方式的下拉菜单。
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Settings } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, SettingOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -92,7 +93,7 @@ const items: MenuItemType[] = [
   {
     key: '4',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
     extra: '⌘S',
   },
 ]
@@ -103,7 +104,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -343,8 +344,8 @@ const href: Record<string, string> = {
 分割线和不可用菜单项。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -376,7 +377,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -511,8 +512,8 @@ const href: Record<string, string> = {
 默认是移入触发菜单，可以点击触发。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -543,7 +544,7 @@ const href: Record<string, string> = {
     <a @click.prevent>
       <sue-space>
         Click me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -563,8 +564,9 @@ const href: Record<string, string> = {
 点击菜单项后会触发事件，用户可以通过相应的菜单项 key 进行不同的操作。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -595,7 +597,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Hover me, Click menu item
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -605,8 +607,9 @@ const items: MenuItemType[] = [
 左边是按钮，右边是额外的相关功能菜单。可设置 `icon` 属性来修改右边的图标。
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Ellipsis, User } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined, UserOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -625,23 +628,23 @@ const items: MenuItemType[] = [
   {
     label: '1st menu item',
     key: '1',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '2nd menu item',
     key: '2',
-    icon: UserOutlined,
+    icon: User,
   },
   {
     label: '3rd menu item',
     key: '3',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
   },
   {
     label: '4rd menu item',
     key: '4',
-    icon: UserOutlined,
+    icon: User,
     danger: true,
     disabled: true,
   },
@@ -663,7 +666,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -676,7 +679,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button>
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -689,7 +692,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight" disabled>
         <sue-button disabled>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -709,7 +712,7 @@ const menuProps = {
     <sue-dropdown :menu="menuProps">
       <sue-button icon-placement="end" @click="handleButtonClick">
         <template #icon>
-          <DownOutlined />
+          <ChevronDown  />
         </template>
         Button
       </sue-button>
@@ -722,7 +725,7 @@ const menuProps = {
       <sue-dropdown :menu="menuProps" placement="bottomRight">
         <sue-button danger>
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -734,8 +737,9 @@ const menuProps = {
 使用 `popupRender` 对下拉菜单进行自由扩展。如果你并不需要 Menu 内容，请直接使用 Popover 组件。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
@@ -791,7 +795,7 @@ const menuStyle = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">
@@ -808,8 +812,8 @@ const menuStyle = {
 传入的菜单里有多个层级。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -864,7 +868,7 @@ const items: MenuItemType[] = [
     <a @click.prevent>
       <sue-space>
         Cascading menu
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -874,8 +878,9 @@ const items: MenuItemType[] = [
 默认是点击关闭菜单，可以关闭此功能。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const open = ref(false)
@@ -917,7 +922,7 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -968,8 +973,9 @@ const { token } = theme.useToken()
 添加 `loading` 属性即可让按钮处于加载状态，最后两个按钮演示点击后进入加载状态。
 ```vue
 <script setup lang="ts">
+import { ChevronDown, Ellipsis } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, EllipsisOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const items: MenuItemType[] = [
@@ -1002,7 +1008,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1014,7 +1020,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1026,7 +1032,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button type="primary">
           <template #icon>
-            <EllipsisOutlined />
+            <Ellipsis  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1038,7 +1044,7 @@ function enterLoading(index: number) {
       <sue-dropdown :menu="{ items }">
         <sue-button>
           <template #icon>
-            <DownOutlined />
+            <ChevronDown  />
           </template>
         </sue-button>
       </sue-dropdown>
@@ -1050,8 +1056,8 @@ function enterLoading(index: number) {
 添加 `menu` 中的 `selectable` 属性可以开启选择能力。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -1080,7 +1086,7 @@ const items: MenuItemType[] = [
     <a>
       <sue-space>
         Selectable
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
   </sue-dropdown>
@@ -1090,8 +1096,9 @@ const items: MenuItemType[] = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Dropdown 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
+import { ChevronDown, LogOut, Settings } from '@lucide/vue'
 import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, LogoutOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -1104,7 +1111,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
   },
   {
     type: 'divider',
@@ -1112,7 +1119,7 @@ const items: MenuItemType[] = [
   {
     key: '3',
     label: 'Logout',
-    icon: LogoutOutlined,
+    icon: LogOut,
     danger: true,
   },
 ]
@@ -1170,7 +1177,7 @@ const sharedProps: DropdownProps = {
         <sue-button>
           <sue-space>
             Object Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>
@@ -1179,7 +1186,7 @@ const sharedProps: DropdownProps = {
         <sue-button type="primary">
           <sue-space>
             Function Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>

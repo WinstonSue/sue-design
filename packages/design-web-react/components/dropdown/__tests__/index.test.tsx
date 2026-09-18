@@ -1,5 +1,6 @@
+import { Save } from 'lucide-react'
 import React from 'react';
-import { SaveOutlined } from '@ant-design/icons';
+;
 import type { TriggerProps } from '@rc-component/trigger';
 
 import type { DropDownProps } from '..';
@@ -394,7 +395,7 @@ describe('Dropdown', () => {
       container.querySelector(
         '.ant-dropdown-menu-submenu-arrow .ant-dropdown-menu-submenu-arrow-icon',
       ),
-    ).toHaveClass('anticon-left');
+    ).toHaveClass('lucide-chevron-left');
   });
 
   it('closure item click', () => {
@@ -481,7 +482,7 @@ describe('Dropdown', () => {
               {
                 key: '1-1',
                 label: '1st menu item',
-                icon: <SaveOutlined />,
+                icon: <Save  />,
               },
               {
                 key: '1-2',

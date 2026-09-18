@@ -1,5 +1,6 @@
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import { DatePicker, Dropdown, Space } from '@sue/design-web-react';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';
@@ -82,7 +83,7 @@ const DatePickerDemo: React.FC = () => {
     >
       <Space>
         <span>{date?.format('YYYY-MM-DD')}</span>
-        <DownOutlined />
+        <ChevronDown  />
       </Space>
     </Dropdown>
   );
@@ -177,7 +178,7 @@ const RangePickerDemo: React.FC = () => {
             ? `${dates[0].format('YYYY-MM-DD')} ~ ${dates[1].format('YYYY-MM-DD')}`
             : 'Select range'}
         </span>
-        <DownOutlined />
+        <ChevronDown  />
       </Space>
     </Dropdown>
   );

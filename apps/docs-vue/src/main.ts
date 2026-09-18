@@ -8,7 +8,6 @@ import { setupRouterGuard } from '@/routes/guard'
 import App from './App.vue'
 import CodeDemo from './components/code-demo'
 import ComponentOverview from './components/component-overview/index.vue'
-import IconSearch from './components/icon-search/index.vue'
 import InstallDependencies from './components/install-dependencies/index.vue'
 import StackBlitz from './components/stackblitz/index.vue'
 import ComponentTokenTable from './components/token/component-token-table.vue'
@@ -31,7 +30,6 @@ app.component('DocHeading', DocHeading)
 app.component('ComponentOverview', ComponentOverview)
 app.component('ComponentTokenTable', ComponentTokenTable)
 app.component('InstallDependencies', InstallDependencies)
-app.component('IconSearch', IconSearch)
 app.component('stackblitz', StackBlitz)
 app.component('TokenTable', TokenTable)
 app.mount('#app')

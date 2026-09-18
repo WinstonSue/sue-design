@@ -1,20 +1,15 @@
+import { CircleAlert, CircleCheck, CircleX, Clock, RefreshCw } from 'lucide-react'
 import React from 'react';
-import {
-  CheckCircleOutlined,
-  ClockCircleOutlined,
-  CloseCircleOutlined,
-  ExclamationCircleOutlined,
-  SyncOutlined,
-} from '@ant-design/icons';
+;
 import { Divider, Flex, Tag } from '@sue/design-web-react';
 
 const variants = ['filled', 'solid', 'outlined'] as const;
 const presets = [
-  { status: 'success', icon: <CheckCircleOutlined /> },
-  { status: 'processing', icon: <SyncOutlined spin /> },
-  { status: 'warning', icon: <ExclamationCircleOutlined /> },
-  { status: 'error', icon: <CloseCircleOutlined /> },
-  { status: 'default', icon: <ClockCircleOutlined /> },
+  { status: 'success', icon: <CircleCheck  /> },
+  { status: 'processing', icon: <RefreshCw spin /> },
+  { status: 'warning', icon: <CircleAlert  /> },
+  { status: 'error', icon: <CircleX  /> },
+  { status: 'default', icon: <Clock  /> },
 ];
 
 const App: React.FC = () => (

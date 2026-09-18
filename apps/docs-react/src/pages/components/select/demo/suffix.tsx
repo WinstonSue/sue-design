@@ -1,9 +1,10 @@
+import { Meh, Smile } from 'lucide-react'
 import React from 'react';
-import { MehOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import { Select, Space } from '@sue/design-web-react';
 
-const smileIcon = <SmileOutlined />;
-const mehIcon = <MehOutlined />;
+const smileIcon = <Smile  />;
+const mehIcon = <Meh  />;
 
 const handleChange = (value: string | string[]) => {
   console.log(`selected ${value}`);

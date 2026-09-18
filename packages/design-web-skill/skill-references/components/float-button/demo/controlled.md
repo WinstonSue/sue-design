@@ -8,7 +8,7 @@ Set the component to controlled mode through `open`, which need to be used toget
 
 ```vue
 <script setup lang="ts">
-import { CommentOutlined, CustomerServiceOutlined } from '@sue/design-web-vue'
+import { MessageSquare, Headset } from '@lucide/vue'
 import { ref } from 'vue'
 
 const open = ref(true)
@@ -22,13 +22,13 @@ const open = ref(true)
     style="inset-inline-end: 24px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare />
       </template>
     </sue-float-button>
   </sue-float-button-group>
@@ -39,13 +39,13 @@ const open = ref(true)
     style="inset-inline-end: 88px;"
   >
     <template #icon>
-      <CustomerServiceOutlined />
+      <Headset />
     </template>
     <sue-float-button />
     <sue-float-button />
     <sue-float-button>
       <template #icon>
-        <CommentOutlined />
+        <MessageSquare />
       </template>
     </sue-float-button>
   </sue-float-button-group>

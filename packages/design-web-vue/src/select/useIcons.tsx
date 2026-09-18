@@ -1,13 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { Check, ChevronDown, CircleX, Loader2, Search as SearchIcon, X } from '@lucide/vue'
 import type { VueNode } from '../_util/type.ts'
 
-import {
-  CheckOutlined,
-  CloseCircleFilled,
-  CloseOutlined,
-  DownOutlined,
-  LoadingOutlined,
-  SearchOutlined,
-} from '../_util/icons'
 import { getSlotPropsFnRun } from '../_util/tools.ts'
 
 type RenderNode = VueNode
@@ -41,7 +35,7 @@ export default function useIcons({
   componentName?: string
 }) {
   // Clear Icon
-  const mergedClearIcon = clearIcon ?? <CloseCircleFilled />
+  const mergedClearIcon = clearIcon ?? <SueIcon icon={CircleX} />
 
   // Validation Feedback Icon
   const getSuffixIconNode = (arrowIcon?: VueNode) => {
@@ -63,14 +57,14 @@ export default function useIcons({
     mergedSuffixIcon = getSuffixIconNode(suffixIcon)
   }
   else if (loading) {
-    mergedSuffixIcon = getSuffixIconNode(loadingIcon ?? <LoadingOutlined spin />)
+    mergedSuffixIcon = getSuffixIconNode(loadingIcon ?? <SueIcon icon={Loader2} spin />)
   }
   else {
     mergedSuffixIcon = ({ open, showSearch }: { open: boolean, showSearch: boolean }) => {
       if (open && showSearch) {
-        return getSuffixIconNode(<SearchOutlined />)
+        return getSuffixIconNode(<SueIcon icon={SearchIcon} />)
       }
-      return getSuffixIconNode(<DownOutlined />)
+      return getSuffixIconNode(<SueIcon icon={ChevronDown} />)
     }
   }
 
@@ -80,7 +74,7 @@ export default function useIcons({
     mergedItemIcon = menuItemSelectedIcon
   }
   else if (multiple) {
-    mergedItemIcon = <CheckOutlined />
+    mergedItemIcon = <SueIcon icon={Check} />
   }
   else {
     mergedItemIcon = null
@@ -91,7 +85,7 @@ export default function useIcons({
     mergedRemoveIcon = removeIcon
   }
   else {
-    mergedRemoveIcon = <CloseOutlined />
+    mergedRemoveIcon = <SueIcon icon={X} />
   }
   return {
     // TODO: remove as when all the deps bumped

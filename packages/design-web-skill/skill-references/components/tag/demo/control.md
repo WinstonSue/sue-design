@@ -9,7 +9,7 @@ Generating a set of Tags by array, you can add and remove dynamically.
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+import { Plus } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 import { ref, watch } from 'vue'
 
@@ -118,7 +118,7 @@ const tagPlusStyle: CSSProperties = {
     </template>
     <template v-else>
       <sue-tag :style="tagPlusStyle" @click="showInput">
-        <PlusOutlined />
+        <Plus />
         New Tag
       </sue-tag>
     </template>

@@ -1,3 +1,4 @@
+import { Upload as UploadIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 支持上传一个文件夹里的所有文件。 [Safari 里仍然能选择文件?](#%E6%96%87%E4%BB%B6%E5%A4%B9%E4%B8%8A%E4%BC%A0%E5%9C%A8-safari-%E4%BB%8D%E7%84%B6%E5%8F%AF%E4%BB%A5%E9%80%89%E4%B8%AD%E6%96%87%E4%BB%B6)
 </docs>
@@ -7,14 +8,14 @@ You can select and upload a whole directory. [Can still select files when upload
 </docs>
 
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload Directory
     </sue-button>

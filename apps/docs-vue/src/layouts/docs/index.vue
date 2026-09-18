@@ -1,6 +1,7 @@
 <script setup lang="ts">
+import { Wechat } from '@/components/brand-icons'
 import type { Frontmatter } from '@/composables/doc-page.ts'
-import { WechatOutlined } from '@sue/design-web-vue'
+import { Wechat } from '@sue/design-web-vue'
 import { QRCode } from '@sue/design-web-vue'
 import throttleByAnimationFrameFn from '@sue/design-web-vue/_util/throttleByAnimationFrame'
 import { h, shallowRef, watch } from 'vue'
@@ -73,7 +74,7 @@ watch(
   <sue-float-button-group :shape="scroll ? 'square' : 'circle'">
     <sue-float-button :tooltip="tooltip">
       <template #icon>
-        <WechatOutlined />
+        <Wechat  />
       </template>
     </sue-float-button>
     <sue-float-back-top />

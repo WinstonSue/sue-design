@@ -1,5 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown } from 'lucide-react'
 import * as React from 'react';
-import DownOutlined from '@ant-design/icons/DownOutlined';
+
 import { pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -119,7 +121,7 @@ const Breadcrumb = <T extends AnyObject = AnyObject>(props: BreadcrumbProps<T>) 
   } = useComponentConfig('breadcrumb');
 
   const mergedSeparator = separator ?? contextSeparator ?? '/';
-  const mergedDropdownIcon = dropdownIcon ?? contextDropdownIcon ?? <DownOutlined />;
+  const mergedDropdownIcon = dropdownIcon ?? contextDropdownIcon ?? <SueIcon icon={ChevronDown} />;
 
   let crumbs: React.ReactNode;
 

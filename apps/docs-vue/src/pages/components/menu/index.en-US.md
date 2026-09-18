@@ -56,7 +56,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | mode | Type of menu | `vertical` \| `horizontal` \| `inline` | `vertical` | - |
 | multiple | Allows selection of multiple items | boolean | false | - |
 | openKeys | Array with the keys of currently opened sub-menus | string[] | - | - |
-| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | VueNode | `<EllipsisOutlined />` | - |
+| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | VueNode | `<Ellipsis />` | - |
 | selectable | Allows selecting menu items | boolean | true | - |
 | selectedKeys | Array with the keys of currently selected menu items | string[] | - | - |
 | subMenuCloseDelay | Delay time to hide submenu when mouse leaves (in seconds) | number | 0.1 | - |

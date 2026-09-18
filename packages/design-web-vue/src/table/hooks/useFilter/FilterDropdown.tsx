@@ -1,3 +1,5 @@
+import { SueIcon } from '../../../_util/icon'
+import { Funnel } from '@lucide/vue'
 import type { CheckboxChangeEvent } from '../../../checkbox/core'
 import type { EventDataNode, DataNode as FieldDataNode } from '../../../tree/core'
 import type { SlotsType } from 'vue'
@@ -17,7 +19,6 @@ import type {
   TableLocale,
 } from '../../interface.ts'
 import type { FilterState } from './index.tsx'
-import { FilterFilled } from '../../../_util/icons'
 import { clsx } from '../../../_util/core'
 import isEqual from '../../../_util/core/isEqual'
 import { filterEmpty } from '../../../_util/core/props-util'
@@ -566,7 +567,7 @@ const FilterDropdown = defineComponent<
           filterIcon = column.value.filterIcon
         }
         else {
-          filterIcon = <FilterFilled />
+          filterIcon = <SueIcon icon={Funnel} />
         }
 
         return (

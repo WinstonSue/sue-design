@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Bell, Laptop, User } from 'lucide-react'
 import React from 'react';
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '@sue/design-web-react';
 import { Breadcrumb, Layout, Menu, theme } from '@sue/design-web-react';
 
@@ -15,7 +16,7 @@ const items1: MenuProps['items'] = ['1', '2', '3'].map((key) => ({
   label: `nav ${key}`,
 }));
 
-const items2: MenuProps['items'] = [UserOutlined, LaptopOutlined, NotificationOutlined].map(
+const items2: MenuProps['items'] = [User, Laptop, Bell].map(
   (icon, index) => {
     const key = String(index + 1);
 

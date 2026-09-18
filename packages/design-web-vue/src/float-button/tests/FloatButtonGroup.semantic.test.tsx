@@ -1,5 +1,5 @@
+import { CircleHelp } from '@lucide/vue'
 import type { FloatButtonGroupProps } from '../FloatButtonGroup'
-import { QuestionCircleOutlined } from '../../_util/icons'
 import { describe, expect, it, vi } from 'vitest'
 import { h } from 'vue'
 import FloatButton, { FloatButtonGroup } from '..'
@@ -45,7 +45,7 @@ describe('floatButtonGroup.Semantic', () => {
         },
       },
       slots: {
-        default: () => h(FloatButton, { icon: h(QuestionCircleOutlined), content: 'Help' }),
+        default: () => h(FloatButton, { icon: h(CircleHelp), content: 'Help' }),
       },
     })
 
@@ -85,7 +85,7 @@ describe('floatButtonGroup.Semantic', () => {
     const wrapper = mount(FloatButtonGroup, {
       props: {
         trigger: 'click',
-        icon: h(QuestionCircleOutlined),
+        icon: h(CircleHelp),
         content: 'Menu',
         classes: {
           triggerIcon: 'custom-trigger-icon',

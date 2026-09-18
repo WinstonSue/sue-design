@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-import { HomeOutlined, UserOutlined } from '@sue/design-web-vue'
+import { House, User } from '@lucide/vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -19,8 +19,8 @@ const semantics = computed(() => [
 ])
 
 const items = [
-  { href: '', title: h(HomeOutlined) },
-  { href: '', title: [h(UserOutlined), h('span', 'Application List')] },
+  { href: '', title: h(House) },
+  { href: '', title: [h(User), h('span', 'Application List')] },
   { title: 'Application' },
 ]
 </script>

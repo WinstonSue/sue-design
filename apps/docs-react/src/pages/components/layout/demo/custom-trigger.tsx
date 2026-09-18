@@ -1,11 +1,6 @@
+import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@ant-design/icons';
+;
 import { Button, Layout, Menu, theme } from '@sue/design-web-react';
 
 const { Header, Sider, Content } = Layout;
@@ -27,17 +22,17 @@ const App: React.FC = () => {
           items={[
             {
               key: '1',
-              icon: <UserOutlined />,
+              icon: <User  />,
               label: 'nav 1',
             },
             {
               key: '2',
-              icon: <VideoCameraOutlined />,
+              icon: <Video  />,
               label: 'nav 2',
             },
             {
               key: '3',
-              icon: <UploadOutlined />,
+              icon: <UploadIcon  />,
               label: 'nav 3',
             },
           ]}
@@ -47,7 +42,7 @@ const App: React.FC = () => {
         <Header style={{ padding: 0, background: colorBgContainer }}>
           <Button
             type="text"
-            icon={collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}
+            icon={collapsed ? <PanelLeftOpen  /> : <PanelLeftClose  />}
             onClick={() => setCollapsed(!collapsed)}
             style={{
               fontSize: '16px',

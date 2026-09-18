@@ -8,7 +8,7 @@ You can control the rendering logic of the QR code in different states through t
 
 ```vue
 <script setup lang="ts">
-import { CheckCircleFilled, CloseCircleFilled, ReloadOutlined } from '@sue/design-web-vue'
+import { CircleCheck, CircleX, RotateCw } from '@lucide/vue'
 
 const value = 'https://@sue/design-web-vue.com'
 </script>
@@ -29,10 +29,10 @@ const value = 'https://@sue/design-web-vue.com'
       <template #statusRender="info">
         <template v-if="info.status === 'expired'">
           <div>
-            <CloseCircleFilled style="color: red" /> {{ info?.locale?.expired }}
+            <CircleX style="color: red" /> {{ info?.locale?.expired }}
             <p>
               <sue-button type="link" @click="info?.onRefresh">
-                <ReloadOutlined /> {{ info?.locale?.refresh }}
+                <RotateCw /> {{ info?.locale?.refresh }}
               </sue-button>
             </p>
           </div>
@@ -44,7 +44,7 @@ const value = 'https://@sue/design-web-vue.com'
       <template #statusRender="info">
         <template v-if="info.status === 'scanned'">
           <div>
-            <CheckCircleFilled style="color:green" /> {{ info?.locale?.scanned }}
+            <CircleCheck style="color:green" /> {{ info?.locale?.scanned }}
           </div>
         </template>
       </template>

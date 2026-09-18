@@ -7,14 +7,9 @@ If you want to use a customized trigger, you can hide the default one.
 </docs>
 
 <script setup lang="ts">
+import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import {
-  MenuFoldOutlined,
-  MenuUnfoldOutlined,
-  UploadOutlined,
-  UserOutlined,
-  VideoCameraOutlined,
-} from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -23,9 +18,9 @@ const { token } = theme.useToken()
 const collapsed = ref(false)
 
 const items: MenuItemType[] = [
-  { key: '1', icon: UserOutlined, label: 'nav 1' },
-  { key: '2', icon: VideoCameraOutlined, label: 'nav 2' },
-  { key: '3', icon: UploadOutlined, label: 'nav 3' },
+  { key: '1', icon: User, label: 'nav 1' },
+  { key: '2', icon: Video, label: 'nav 2' },
+  { key: '3', icon: Upload, label: 'nav 3' },
 ]
 
 function toggleCollapsed() {
@@ -48,8 +43,8 @@ function toggleCollapsed() {
       <sue-layout-header class="custom-header" :style="{ background: token.colorBgContainer }">
         <sue-button type="text" class="trigger-button" @click="toggleCollapsed">
           <template #icon>
-            <MenuUnfoldOutlined v-if="collapsed" />
-            <MenuFoldOutlined v-else />
+            <PanelLeftOpen v-if="collapsed" />
+            <PanelLeftClose v-else />
           </template>
         </sue-button>
       </sue-layout-header>

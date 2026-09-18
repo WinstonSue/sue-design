@@ -1,5 +1,6 @@
+import { CircleHelp } from 'lucide-react'
 import React from 'react';
-import { QuestionCircleOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -14,7 +15,7 @@ const App: React.FC = () => (
       <FloatButton badge={{ count: 5 }} />
     </FloatButton.Group>
     <FloatButton.Group shape="circle">
-      <FloatButton badge={{ count: 12 }} icon={<QuestionCircleOutlined />} />
+      <FloatButton badge={{ count: 12 }} icon={<CircleHelp  />} />
       <FloatButton badge={{ count: 123, overflowCount: 999 }} />
       <FloatButton.BackTop visibilityHeight={0} />
     </FloatButton.Group>

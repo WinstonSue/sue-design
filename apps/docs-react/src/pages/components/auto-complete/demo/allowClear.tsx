@@ -1,5 +1,6 @@
+import { SquareX } from 'lucide-react'
 import React, { useState } from 'react';
-import { CloseSquareFilled } from '@ant-design/icons';
+;
 import { AutoComplete } from '@sue/design-web-react';
 import type { AutoCompleteProps } from '@sue/design-web-react';
 
@@ -29,7 +30,7 @@ const App: React.FC = () => {
         style={{ width: 200 }}
         showSearch={{ onSearch: (text) => setOptions(getPanelValue(text)) }}
         placeholder="Customized clear icon"
-        allowClear={{ clearIcon: <CloseSquareFilled /> }}
+        allowClear={{ clearIcon: <SquareX  /> }}
       />
     </>
   );

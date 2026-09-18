@@ -1292,7 +1292,7 @@ describe('ConfigProvider support style and className props', () => {
     );
     const element = container.querySelector<HTMLSpanElement>('.ant-tag');
     expect(element?.querySelector('.ant-tag-close-icon')).toBeTruthy();
-    expect(element?.querySelector('.anticon-close')).toBeTruthy();
+    expect(element?.querySelector('.lucide-x')).toBeTruthy();
   });
 
   it('Should Table className & style works', () => {

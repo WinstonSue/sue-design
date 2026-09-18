@@ -145,6 +145,8 @@ const omitKeyList: string[] = [
 
   // Search
   'showSearch',
+  'onSearch',
+  'onSearchSplit',
 
   // Select
   'onSelect',
@@ -594,6 +596,10 @@ const Select = defineComponent<SelectProps>({
           triggerChange(searchText)
         }
 
+        const onSearch = props.onSearch ?? (attrs as any).onSearch
+        if (typeof onSearch === 'function') {
+          onSearch(searchText)
+        }
         searchConfig.value.onSearch?.(searchText)
       }
     }
@@ -667,7 +673,7 @@ const Select = defineComponent<SelectProps>({
         }
       }
 
-      const restAttrs = { ...attrs }
+      const restAttrs = omit(attrs as any, ['onSearch', 'onSearchSplit'])
       const restProps = omit(props, omitKeyList as any)
       const {
         prefixCls,

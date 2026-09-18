@@ -1,3 +1,4 @@
+import { Hexagon } from '@lucide/vue'
 <docs lang="zh-CN">
 通过 ConfigProvider 设置 `button.classes` 可以添加自定义样式,这里展示了如何为按钮添加渐变色效果。
 </docs>
@@ -7,7 +8,7 @@ You can add custom styles by setting `button.classes` in ConfigProvider. This ex
 </docs>
 
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -21,7 +22,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
     <sue-space>
       <sue-button type="primary" size="large">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
         Gradient Button
       </sue-button>

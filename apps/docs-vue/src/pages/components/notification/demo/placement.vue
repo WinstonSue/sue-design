@@ -7,7 +7,8 @@ A notification box can appear from the `top` `bottom` `topLeft` `topRight` `bott
 </docs>
 
 <script lang="ts" setup>
-import { BorderBottomOutlined, BorderTopOutlined, RadiusBottomleftOutlined, RadiusBottomrightOutlined, RadiusUpleftOutlined, RadiusUprightOutlined } from '@sue/design-web-vue'
+
+import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -26,13 +27,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('top')">
       <template #icon>
-        <BorderTopOutlined />
+        <PanelTop  />
       </template>
       top
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottom')">
       <template #icon>
-        <BorderBottomOutlined />
+        <PanelBottom  />
       </template>
       bottom
     </sue-button>
@@ -41,13 +42,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('topLeft')">
       <template #icon>
-        <RadiusUpleftOutlined />
+        <Radius  />
       </template>
       topLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('topRight')">
       <template #icon>
-        <RadiusUprightOutlined />
+        <Radius  />
       </template>
       topRight
     </sue-button>
@@ -56,13 +57,13 @@ function openNotification(placement: string) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('bottomLeft')">
       <template #icon>
-        <RadiusBottomleftOutlined />
+        <Radius  />
       </template>
       bottomLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottomRight')">
       <template #icon>
-        <RadiusBottomrightOutlined />
+        <Radius  />
       </template>
       bottomRight
     </sue-button>

@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { Loader2 } from '@lucide/vue'
 import type { SwitchChangeEventHandler, SwitchClickEventHandler } from './core'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { SizeType } from '../config-provider/SizeContext.tsx'
-import { LoadingOutlined } from '../_util/icons'
 import VcSwitch from './core'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -208,7 +209,7 @@ const Switch = defineComponent<
           class={clsx(`${prefixCls.value}-handle`, mergedClassNames.value.indicator)}
           style={mergedStyles.value.indicator}
         >
-          {loading && <LoadingOutlined class={`${prefixCls.value}-loading-icon`} />}
+          {loading && <SueIcon icon={Loader2} spin class={`${prefixCls.value}-loading-icon`} />}
         </div>
       )
 

@@ -11,7 +11,7 @@ import { ConfigProvider } from '@sue/design-web-react';
       // Global token configuration
     },
     components: {
-      Dropdown: {
+      ContextMenu: {
         // Token name: value
       },
     },

@@ -1,8 +1,9 @@
+import { SueIcon } from '../_util/icon'
+import { X } from '@lucide/vue'
 import type { DialogProps } from './core'
 import type { SlotsType } from 'vue'
 import type { Breakpoint } from '../_util/responsiveObserver'
 import type { ModalClassNamesType, ModalEmits, ModalProps, ModalSlots, ModalStylesType, MousePosition } from './interface'
-import { CloseOutlined } from '../_util/icons'
 import Dialog from './core'
 import { clsx } from '../_util/core'
 import { getTransitionName } from '../_util/core/utils/transition'
@@ -147,7 +148,7 @@ const Modal = defineComponent<
       computed(() => {
         return {
           closable: true,
-          closeIcon: <CloseOutlined class={`${prefixCls.value}-close-icon`} />,
+          closeIcon: <SueIcon icon={X} class={`${prefixCls.value}-close-icon`} />,
           closeIconRender: icon => renderCloseIcon(prefixCls.value, icon as any),
         }
       }),

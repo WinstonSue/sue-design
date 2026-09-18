@@ -1,3 +1,4 @@
+import { ThumbsUp } from '@lucide/vue'
 <docs lang="zh-CN">
 通过前缀和后缀添加单位。
 </docs>
@@ -7,7 +8,7 @@ Add unit through `prefix` and `suffix`.
 </docs>
 
 <script lang="ts" setup>
-import { LikeOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -15,7 +16,7 @@ import { LikeOutlined } from '@sue/design-web-vue'
     <sue-col :span="12">
       <sue-statistic title="Feedback" :value="1128">
         <template #prefix>
-          <LikeOutlined />
+          <ThumbsUp  />
         </template>
       </sue-statistic>
     </sue-col>

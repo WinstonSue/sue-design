@@ -7,8 +7,9 @@ You can customize the [semantic dom](#semantic-dom) style of the Dropdown by pas
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown, LogOut, Settings } from '@lucide/vue'
 import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined, LogoutOutlined, SettingOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -21,7 +22,7 @@ const items: MenuItemType[] = [
   {
     key: '2',
     label: 'Settings',
-    icon: SettingOutlined,
+    icon: Settings,
   },
   {
     type: 'divider',
@@ -29,7 +30,7 @@ const items: MenuItemType[] = [
   {
     key: '3',
     label: 'Logout',
-    icon: LogoutOutlined,
+    icon: LogOut,
     danger: true,
   },
 ]
@@ -87,7 +88,7 @@ const sharedProps: DropdownProps = {
         <sue-button>
           <sue-space>
             Object Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>
@@ -96,7 +97,7 @@ const sharedProps: DropdownProps = {
         <sue-button type="primary">
           <sue-space>
             Function Style
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </sue-button>
       </sue-dropdown>

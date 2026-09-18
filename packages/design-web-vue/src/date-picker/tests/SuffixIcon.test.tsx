@@ -7,7 +7,7 @@ describe('date picker suffix icon', () => {
   it('marks default calendar icon as decorative', () => {
     const wrapper = mount(SuffixIcon)
 
-    expect(wrapper.find('.anticon-calendar').attributes('aria-hidden')).toBe('true')
+    expect(wrapper.find('.lucide-calendar').attributes('aria-hidden')).toBe('true')
   })
 
   it('marks default time icon as decorative without hiding feedback icon', () => {
@@ -19,7 +19,7 @@ describe('date picker suffix icon', () => {
       },
     })
 
-    expect(wrapper.find('.anticon-clock-circle').attributes('aria-hidden')).toBe('true')
+    expect(wrapper.find('.lucide-clock').attributes('aria-hidden')).toBe('true')
     expect(wrapper.find('.feedback-icon').attributes('aria-label')).toBe('feedback')
   })
 })

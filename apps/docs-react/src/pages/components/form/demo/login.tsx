@@ -1,5 +1,6 @@
+import { Lock, User } from 'lucide-react'
 import React from 'react';
-import { LockOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Button, Checkbox, Flex, Form, Input } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -18,13 +19,13 @@ const App: React.FC = () => {
         name="username"
         rules={[{ required: true, message: 'Please input your Username!' }]}
       >
-        <Input prefix={<UserOutlined />} placeholder="Username" />
+        <Input prefix={<User  />} placeholder="Username" />
       </Form.Item>
       <Form.Item
         name="password"
         rules={[{ required: true, message: 'Please input your Password!' }]}
       >
-        <Input prefix={<LockOutlined />} type="password" placeholder="Password" />
+        <Input prefix={<Lock  />} type="password" placeholder="Password" />
       </Form.Item>
       <Form.Item>
         <Flex justify="space-between" align="center">

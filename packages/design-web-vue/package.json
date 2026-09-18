@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-vue",
   "type": "module",
-  "version": "0.0.5-beta.3",
+  "version": "0.0.5",
   "description": "Sue Design Vue3 Component Library",
   "author": {
     "email": "aibayanyu@gamil.com",
@@ -181,8 +181,7 @@
   "dependencies": {
     "@ant-design/colors": "^7.2.1",
     "@ant-design/fast-color": "^3.0.1",
-    "@ant-design/icons-svg": "^4.5.0",
-    "@ant-design/icons-vue": "^7.0.1",
+    "@lucide/vue": "catalog:prod",
     "@sue/cssinjs": "workspace:^",
     "@vueuse/core": "^10.11.1",
     "dayjs": "^1.11.21",

@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, Loader2 } from '@lucide/vue'
 import type { NotificationProps } from '../notification/core'
 import type { VueNode } from '../_util/type'
 import type {
@@ -7,7 +9,6 @@ import type {
   MessageSemanticStyles,
   NoticeType,
 } from './interface'
-import { CheckCircleFilled, CloseCircleFilled, ExclamationCircleFilled, InfoCircleFilled, LoadingOutlined } from '../_util/icons'
 import { Notification } from '../notification/core'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
@@ -27,11 +28,11 @@ export interface PureContentProps {
 }
 
 export const TypeIcon: Record<NoticeType, any> = {
-  info: InfoCircleFilled,
-  success: CheckCircleFilled,
-  error: CloseCircleFilled,
-  warning: ExclamationCircleFilled,
-  loading: LoadingOutlined,
+  info: Info,
+  success: CircleCheck,
+  error: CircleX,
+  warning: CircleAlert,
+  loading: Loader2,
 }
 
 /**
@@ -49,7 +50,7 @@ export function resolveMessageIcon(
     return icon as VueNode
   }
   const IconNode = type ? TypeIcon[type] : null
-  return IconNode ? <IconNode /> : null
+  return IconNode ? <SueIcon icon={IconNode} spin={type === 'loading'} /> : null
 }
 
 export const PureContent = defineComponent<PureContentProps>(

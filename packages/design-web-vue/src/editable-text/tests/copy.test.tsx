@@ -1,4 +1,4 @@
-import { LikeOutlined, SmileOutlined } from '../../_util/icons'
+import { Smile, ThumbsUp } from '@lucide/vue'
 import { mount } from '@vue/test-utils'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { defineComponent, onBeforeUnmount, onMounted, ref } from 'vue'
@@ -153,8 +153,8 @@ describe('editable text copy', () => {
           4
         </>
       )
-      const copy = '.anticon-copy'
-      const check = '.anticon-check'
+      const copy = '.lucide-copy'
+      const check = '.lucide-check'
 
       copyTest({
         name: 'icon basic copy',
@@ -168,44 +168,44 @@ describe('editable text copy', () => {
       copyTest({ name: 'icon custom element', icon: [dom, dom2], iconTexts: ['12', '34'] })
       copyTest({
         name: 'icon custom icon',
-        icon: <SmileOutlined />,
-        iconClassNames: ['.anticon-smile', check],
+        icon: <Smile  />,
+        iconClassNames: ['.lucide-smile', check],
       })
       copyTest({
         name: 'icon custom icon2',
-        icon: [<SmileOutlined key="a" />, <LikeOutlined key="b" />],
-        iconClassNames: ['.anticon-smile', '.anticon-like'],
+        icon: [<Smile key="a" />, <ThumbsUp key="b" />],
+        iconClassNames: ['.lucide-smile', '.lucide-thumbs-up'],
       })
       copyTest({
         name: 'icon custom icon3',
         icon: [
           [
-            <SmileOutlined key="a" />,
-            <SmileOutlined key="b" />,
+            <Smile key="a" />,
+            <Smile key="b" />,
           ],
-          <LikeOutlined key="c" />,
+          <ThumbsUp key="c" />,
         ],
-        iconClassNames: ['.anticon-smile', '.anticon-like'],
+        iconClassNames: ['.lucide-smile', '.lucide-thumbs-up'],
       })
       copyTest({
         name: 'icon custom icon4',
         icon: (
           <>
-            <SmileOutlined />
-            <LikeOutlined />
+            <Smile  />
+            <ThumbsUp  />
           </>
         ),
-        iconClassNames: ['.anticon-smile', check],
+        iconClassNames: ['.lucide-smile', check],
       })
       copyTest({
         name: 'icon custom icon5',
         icon: (
           <>
-            <SmileOutlined />
-            <LikeOutlined />
+            <Smile  />
+            <ThumbsUp  />
           </>
         ),
-        iconClassNames: ['.anticon-like', check],
+        iconClassNames: ['.lucide-thumbs-up', check],
       })
       copyTest({
         name: 'tooltips true',
@@ -332,11 +332,11 @@ describe('editable text copy', () => {
         },
       })
       await wrapper.find('.sue-editable-text-copy').trigger('click')
-      expect(wrapper.find('.anticon-loading').exists()).toBeTruthy()
+      expect(wrapper.find('.lucide-loader-2').exists()).toBeTruthy()
       await waitFakeTimer()
       expect(copyMock.mock.calls![0]![0]).toEqual('Request text')
       copyMock.mockClear()
-      expect(wrapper.find('.anticon-loading').exists()).toBeFalsy()
+      expect(wrapper.find('.lucide-loader-2').exists()).toBeFalsy()
     })
 
     it('useCopyClick error', async () => {

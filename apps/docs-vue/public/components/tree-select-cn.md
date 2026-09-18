@@ -358,41 +358,42 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 通过 `treeLine` 配置线性样式。
 ```vue
 <script setup lang="ts">
-import { CarryOutOutlined } from '@sue/design-web-vue'
+
+import { ClipboardCheck } from '@lucide/vue'
 import { h, ref } from 'vue'
 
 const treeData = [
   {
     value: 'parent 1',
     title: 'parent 1',
-    icon: h(CarryOutOutlined),
+    icon: h(ClipboardCheck),
     children: [
       {
         value: 'parent 1-0',
         title: 'parent 1-0',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'leaf1',
             title: 'leaf1',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
           {
             value: 'leaf2',
             title: 'leaf2',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },
       {
         value: 'parent 1-1',
         title: 'parent 1-1',
-        icon: h(CarryOutOutlined),
+        icon: h(ClipboardCheck),
         children: [
           {
             value: 'sss',
             title: 'sss',
-            icon: h(CarryOutOutlined),
+            icon: h(ClipboardCheck),
           },
         ],
       },
@@ -549,7 +550,8 @@ const style = {
 你可以通过设置 `maxCount` 约束最多可选中的数量，当超出限制时会变成禁止选中状态。
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -603,7 +605,7 @@ const value = ref<string[]>(['child1-1'])
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree-select>
 </template>
@@ -612,7 +614,8 @@ const value = ref<string[]>(['child1-1'])
 当 `showCheckedStrategy='SHOW_PARENT'` 或 `showCheckedStrategy='SHOW_ALL'` 且 `treeCheckStrictly=false` 时，`maxCount` 就不会生效。
 ```vue
 <script setup lang="ts">
-import { DownOutlined } from '@sue/design-web-vue'
+
+import { ChevronDown } from '@lucide/vue'
 import { TreeSelect } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -671,7 +674,7 @@ const value = ref<string[]>([])
   >
     <template #suffixIcon>
       <span>{{ value.length }} / {{ MAX_COUNT }}</span>
-      <DownOutlined />
+      <ChevronDown  />
     </template>
   </sue-tree-select>
 </template>
@@ -680,8 +683,9 @@ const value = ref<string[]>([])
 自定义前缀 `prefix` 和后缀图标 `suffixIcon`。
 ```vue
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { TreeSelectEmits } from '@sue/design-web-vue'
-import { SmileOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const treeData = [
@@ -744,7 +748,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
     @change="onChange"
   >
     <template #suffixIcon>
-      <SmileOutlined />
+      <Smile  />
     </template>
   </sue-tree-select>
   <br>
@@ -907,7 +911,7 @@ const treeData: TreeSelectProps['treeData'] = [
 | size | 选择框大小 | `large` \| `medium` \| `small` | - | - |
 | status | 设置校验状态 | 'error' \| 'warning' | - | - |
 | variant | 形态变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | - |
-| suffixIcon | 自定义的选择框后缀图标 | VueNode | `&lt;DownOutlined /&gt;` | - |
+| suffixIcon | 自定义的选择框后缀图标 | VueNode | `&lt;ChevronDown /&gt;` | - |
 | switcherIcon | 自定义树节点的展开/折叠图标 | VueNode \| ((props: AntTreeNodeProps) =&gt; VueNode) | - | - |
 | tagRender | 自定义 tag 内容，多选时生效 | (props: any) =&gt; VueNode | - | - |
 | treeCheckable | 显示 Checkbox | boolean | false | - |

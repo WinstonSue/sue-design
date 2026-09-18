@@ -159,6 +159,7 @@ export const genIconStyle = (iconPrefixCls: string): CSSObject => ({
   },
 
   [`.${iconPrefixCls}-spin`]: {
+    display: 'inline-block',
     animationName: loadingCircle,
     animationDuration: '1s',
     animationIterationCount: 'infinite',

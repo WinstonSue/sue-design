@@ -1,9 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info, Loader2 } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import InfoCircleFilled from '@ant-design/icons/InfoCircleFilled';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import { Notification as RcNotification } from '@rc-component/notification';
 import type { NotificationProps as RcNotificationProps } from '@rc-component/notification';
 import { clsx } from 'clsx';
@@ -15,11 +13,11 @@ import type { ArgsProps, MessageSemanticAllType, NoticeType } from './interface'
 import useStyle, { PurePanelStyle } from './style';
 
 export const TypeIcon = {
-  info: <InfoCircleFilled />,
-  success: <CheckCircleFilled />,
-  error: <CloseCircleFilled />,
-  warning: <ExclamationCircleFilled />,
-  loading: <LoadingOutlined />,
+  info: <SueIcon icon={Info} />,
+  success: <SueIcon icon={CircleCheck} />,
+  error: <SueIcon icon={CircleX} />,
+  warning: <SueIcon icon={CircleAlert} />,
+  loading: <SueIcon icon={Loader2} spin />,
 };
 
 export const getMessageIcon = (type?: NoticeType, icon?: React.ReactNode) =>

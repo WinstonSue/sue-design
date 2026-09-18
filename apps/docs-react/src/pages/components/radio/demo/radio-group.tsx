@@ -1,10 +1,6 @@
+import { ChartColumn, ChartLine, ChartPie, ChartScatter } from 'lucide-react'
 import React, { useState } from 'react';
-import {
-  BarChartOutlined,
-  DotChartOutlined,
-  LineChartOutlined,
-  PieChartOutlined,
-} from '@ant-design/icons';
+;
 import type { RadioChangeEvent } from '@sue/design-web-react';
 import { Flex, Radio } from '@sue/design-web-react';
 
@@ -25,7 +21,7 @@ const App: React.FC = () => {
           className: 'option-1',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <LineChartOutlined />
+              <ChartLine  />
               LineChart
             </Flex>
           ),
@@ -35,7 +31,7 @@ const App: React.FC = () => {
           className: 'option-2',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <DotChartOutlined />
+              <ChartScatter  />
               DotChart
             </Flex>
           ),
@@ -45,7 +41,7 @@ const App: React.FC = () => {
           className: 'option-3',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <BarChartOutlined />
+              <ChartColumn  />
               BarChart
             </Flex>
           ),
@@ -55,7 +51,7 @@ const App: React.FC = () => {
           className: 'option-4',
           label: (
             <Flex gap="small" justify="center" align="center" vertical>
-              <PieChartOutlined />
+              <ChartPie  />
               PieChart
             </Flex>
           ),

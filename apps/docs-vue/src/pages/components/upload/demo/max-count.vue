@@ -1,3 +1,4 @@
+import { Upload as UploadIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 通过 `maxCount` 限制上传数量。当为 `1` 时，始终用最新上传的代替当前。
 </docs>
@@ -7,7 +8,7 @@ Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
 </docs>
 
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -19,7 +20,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 1)
       </sue-button>
@@ -32,7 +33,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 3)
       </sue-button>

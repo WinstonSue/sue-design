@@ -1,8 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Info } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import InfoCircleFilled from '@ant-design/icons/InfoCircleFilled';
+
 import { clsx } from 'clsx';
 
 import fallbackProp from '../_util/fallbackProp';
@@ -100,16 +99,16 @@ export const ConfirmContent: React.FC<
   if (icon === undefined) {
     switch (type) {
       case 'info':
-        mergedIcon = fallbackProp(infoIcon, <InfoCircleFilled />);
+        mergedIcon = fallbackProp(infoIcon, <SueIcon icon={Info} />);
         break;
       case 'success':
-        mergedIcon = fallbackProp(successIcon, <CheckCircleFilled />);
+        mergedIcon = fallbackProp(successIcon, <SueIcon icon={CircleCheck} />);
         break;
       case 'error':
-        mergedIcon = fallbackProp(errorIcon, <CloseCircleFilled />);
+        mergedIcon = fallbackProp(errorIcon, <SueIcon icon={CircleX} />);
         break;
       default:
-        mergedIcon = fallbackProp(warningIcon, <ExclamationCircleFilled />);
+        mergedIcon = fallbackProp(warningIcon, <SueIcon icon={CircleAlert} />);
     }
   }
 

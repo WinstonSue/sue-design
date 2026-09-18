@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { X } from 'lucide-react'
 import React from 'react';
-import { CloseOutlined } from '@ant-design/icons';
+;
 import { Button, Card, Form, Input, Space } from '@sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
@@ -30,7 +31,7 @@ const App: React.FC = () => {
                 title={`Item ${field.name + 1}`}
                 key={field.key}
                 extra={
-                  <CloseOutlined
+                  <X
                     onClick={() => {
                       remove(field.name);
                     }}
@@ -54,7 +55,7 @@ const App: React.FC = () => {
                             <Form.Item noStyle name={[subField.name, 'second']}>
                               <Input placeholder="second" />
                             </Form.Item>
-                            <CloseOutlined
+                            <X
                               onClick={() => {
                                 subOpt.remove(subField.name);
                               }}

@@ -1,12 +1,13 @@
+import { LayoutGrid, Menu as MenuIcon } from 'lucide-react'
 import React from 'react';
-import { AppstoreOutlined, BarsOutlined } from '@ant-design/icons';
+;
 import { Segmented } from '@sue/design-web-react';
 
 const Demo: React.FC = () => (
   <Segmented
     options={[
-      { label: 'List', value: 'List', icon: <BarsOutlined /> },
-      { label: 'Kanban', value: 'Kanban', icon: <AppstoreOutlined /> },
+      { label: 'List', value: 'List', icon: <MenuIcon  /> },
+      { label: 'Kanban', value: 'Kanban', icon: <LayoutGrid  /> },
     ]}
   />
 );

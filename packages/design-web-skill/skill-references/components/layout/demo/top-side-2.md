@@ -9,7 +9,7 @@ Both the top navigation and the sidebar, commonly used in application site.
 ```vue
 <script setup lang="ts">
 import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { LaptopOutlined, NotificationOutlined, UserOutlined } from '@sue/design-web-vue'
+import { Laptop, Bell, User } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -19,7 +19,7 @@ const items1: MenuItemType[] = ['1', '2', '3'].map(key => ({
   label: `nav ${key}`,
 }))
 
-const items2: MenuItemType[] = [UserOutlined, LaptopOutlined, NotificationOutlined].map((icon, index) => {
+const items2: MenuItemType[] = [User, Laptop, Bell].map((icon, index) => {
   const key = String(index + 1)
   return {
     key: `sub${key}`,

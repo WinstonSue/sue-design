@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import { Avatar, Card } from '@sue/design-web-react';
 import type { CardProps } from '@sue/design-web-react';
 
@@ -57,9 +58,9 @@ const BlockCard: React.FC<React.PropsWithChildren<CardProps>> = (props) => {
           />
         }
         actions={[
-          <SettingOutlined key="setting" />,
-          <EditOutlined key="edit" />,
-          <EllipsisOutlined key="ellipsis" />,
+          <Settings key="setting" />,
+          <Pencil key="edit" />,
+          <Ellipsis key="ellipsis" />,
         ]}
       />
     </div>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
+import { Hexagon, Link as LinkIcon, Minimize2, Moon, Palette, RefreshCw, Store, Sun } from '@lucide/vue'
 import type { MenuProps } from '@sue/design-web-vue'
-import { AntDesignOutlined, BgColorsOutlined, CompressOutlined, LinkOutlined, MoonOutlined, ShopOutlined, SunOutlined, SyncOutlined } from '@sue/design-web-vue'
+
 import { Modal } from '@sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, h } from 'vue'
@@ -37,19 +38,19 @@ const themeMenuItems = computed<MenuProps['items']>(() => [
   {
     key: 'system',
     label: t('ui.themeBtn.system'),
-    icon: h(SyncOutlined),
+    icon: h(RefreshCw),
     extra: themeMode.value === 'system' ? BlueDot : undefined,
   },
   {
     key: 'light',
     label: t('ui.themeBtn.light'),
-    icon: h(SunOutlined),
+    icon: h(Sun),
     extra: themeMode.value === 'light' ? BlueDot : undefined,
   },
   {
     key: 'dark',
     label: t('ui.themeBtn.dark'),
-    icon: h(MoonOutlined),
+    icon: h(Moon),
     extra: themeMode.value === 'dark' ? BlueDot : undefined,
   },
   {
@@ -58,7 +59,7 @@ const themeMenuItems = computed<MenuProps['items']>(() => [
   {
     key: 'compact',
     label: t('ui.themeBtn.compact'),
-    icon: h(CompressOutlined),
+    icon: h(Minimize2),
     extra: compactMode.value ? BlueDot : undefined,
   },
   {
@@ -67,13 +68,13 @@ const themeMenuItems = computed<MenuProps['items']>(() => [
   {
     key: 'ai-theme',
     label: t('ui.themeBtn.aiTheme'),
-    icon: h(ShopOutlined),
+    icon: h(Store),
   },
   {
     key: 'theme-editor',
     label: t('ui.themeBtn.themeEditor'),
-    icon: h(BgColorsOutlined),
-    extra: h(LinkOutlined),
+    icon: h(Palette),
+    extra: h(LinkIcon),
   },
 ])
 
@@ -89,7 +90,7 @@ function handleMenuClick(info: { key: string, domEvent: MouseEvent }) {
   else if (key === 'ai-theme') {
     confirm({
       title: t('ui.themeBtn.aiThemeModal.title'),
-      icon: h(AntDesignOutlined),
+      icon: h(Hexagon),
       content: t('ui.themeBtn.aiThemeModal.content'),
       okText: t('ui.themeBtn.aiThemeModal.okText'),
       cancelText: t('ui.themeBtn.aiThemeModal.cancelText'),

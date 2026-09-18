@@ -30,26 +30,6 @@ export default {
     },
   },
 
-  iconSearch: {
-    themes: {
-      outlined: 'Outlined',
-      filled: 'Filled',
-      twoTone: 'TwoTone',
-    },
-
-    categories: {
-      direction: 'Directional Icons',
-      suggestion: 'Suggested Icons',
-      editor: 'Editor Icons',
-      data: 'Data Icons',
-      logo: 'Brand and Logos',
-      other: 'Application Icons',
-    },
-
-    searchPlaceholder: 'Search icons',
-    copiedMessage: 'copied 🎉',
-  },
-
   docSearch: {
     placeholder: 'Search docs and components...',
     emptyText: 'No results found',

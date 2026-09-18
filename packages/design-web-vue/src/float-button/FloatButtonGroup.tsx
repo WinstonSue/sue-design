@@ -1,10 +1,11 @@
+import { SueIcon } from '../_util/icon'
+import { FileText, X } from '@lucide/vue'
 import type { CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { VueNode } from '../_util/type'
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { GroupContextProps } from './context'
 import type { FloatButtonGroupTrigger, FloatButtonProps, FloatButtonShape } from './FloatButton'
-import { CloseOutlined, FileTextOutlined } from '../_util/icons'
 import { classNames } from '../_util/core'
 import { filterEmpty } from '../_util/core/props-util'
 import { getTransitionProps } from '../_util/core/utils/transition'
@@ -107,7 +108,7 @@ const groupOmittedProps: (keyof FloatButtonGroupProps)[] = [
 const defaults = {
   shape: 'circle',
   type: 'default',
-  icon: () => <FileTextOutlined />,
+  icon: () => <SueIcon icon={FileText} />,
 } as any
 
 const InternalFloatButtonGroup = defineComponent<
@@ -290,8 +291,8 @@ const InternalFloatButtonGroup = defineComponent<
       const _contextCloseIcon = getSlotPropsFnRun({}, {
         closeIcon: contextCloseIcon?.value,
       }, 'closeIcon')
-      const mergedCloseIcon = closeIcon ?? _contextCloseIcon ?? <CloseOutlined />
-      const mergedTriggerIcon = icon ?? <FileTextOutlined />
+      const mergedCloseIcon = closeIcon ?? _contextCloseIcon ?? <SueIcon icon={X} />
+      const mergedTriggerIcon = icon ?? <SueIcon icon={FileText} />
       const motionName = `${listCls.value}-motion`
       const transitionProps = getTransitionProps(motionName)
 

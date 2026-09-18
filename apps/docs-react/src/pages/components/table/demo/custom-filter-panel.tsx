@@ -1,5 +1,6 @@
+import { Search as SearchIcon } from 'lucide-react'
 import React, { useRef, useState } from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 import type { InputRef, TableColumnsType, TableColumnType } from '@sue/design-web-react';
 import { Button, Input, Space, Table } from '@sue/design-web-react';
 import type { FilterDropdownProps } from '@sue/design-web-react/table/interface';
@@ -76,7 +77,7 @@ const App: React.FC = () => {
           <Button
             type="primary"
             onClick={() => handleSearch(selectedKeys as string[], confirm, dataIndex)}
-            icon={<SearchOutlined />}
+            icon={<SearchIcon  />}
             size="small"
             style={{ width: 90 }}
           >
@@ -113,7 +114,7 @@ const App: React.FC = () => {
       </div>
     ),
     filterIcon: (filtered: boolean) => (
-      <SearchOutlined style={{ color: filtered ? '#1677ff' : undefined }} />
+      <SearchIcon style={{ color: filtered ? '#1677ff' : undefined }} />
     ),
     onFilter: (value, record) =>
       record[dataIndex]

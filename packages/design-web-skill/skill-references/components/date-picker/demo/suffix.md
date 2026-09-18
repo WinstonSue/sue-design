@@ -9,10 +9,10 @@ Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@lucide/vue'
 import { h } from 'vue'
 
-const smileIcon = h(SmileOutlined)
+const smileIcon = h(Smile)
 
 function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string | string[] | null) {
   console.log(date, dateString)

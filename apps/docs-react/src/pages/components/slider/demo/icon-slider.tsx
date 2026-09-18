@@ -1,5 +1,6 @@
+import { Frown, Smile } from 'lucide-react'
 import React, { useState } from 'react';
-import { FrownOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import { Flex, Slider } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
 import { clsx } from 'clsx';
@@ -41,9 +42,9 @@ const IconSlider: React.FC<IconSliderProps> = (props) => {
 
   return (
     <Flex justify="space-between" align="center" gap="small" className={styles.wrapper}>
-      <FrownOutlined className={clsx({ isActive: value < mid })} />
+      <Frown className={clsx({ isActive: value < mid })} />
       <Slider {...props} onChange={setValue} value={value} className={styles.slider} />
-      <SmileOutlined className={clsx({ isActive: value >= mid })} />
+      <Smile className={clsx({ isActive: value >= mid })} />
     </Flex>
   );
 };

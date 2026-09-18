@@ -1,3 +1,5 @@
+import { SueIcon } from '../../_util/icon'
+import { Download, Eye, Trash2 } from '@lucide/vue'
 import type { SlotsType } from 'vue'
 import type { EmptyEmit } from '../../_util/type.ts'
 import type {
@@ -9,7 +11,6 @@ import type {
   UploadSemanticClassNames,
   UploadSemanticStyles,
 } from '../interface'
-import { DeleteOutlined, DownloadOutlined, EyeOutlined } from '../../_util/icons'
 import { clsx } from '../../_util/core'
 import { getTransitionProps } from '../../_util/core/utils/transition'
 import { computed, defineComponent, onBeforeUnmount, onMounted, shallowRef, Transition, watch } from 'vue'
@@ -171,7 +172,7 @@ const ListItem = defineComponent<
           : showRemoveIcon)
           ? actionIconRender(
               (typeof customRemoveIcon === 'function' ? customRemoveIcon(file) : customRemoveIcon) || (
-                <DeleteOutlined />
+                <SueIcon icon={Trash2} />
               ),
               () => onClose(file),
               prefixCls,
@@ -186,7 +187,7 @@ const ListItem = defineComponent<
           ? actionIconRender(
               (typeof customDownloadIcon === 'function'
                 ? customDownloadIcon(file)
-                : customDownloadIcon) || <DownloadOutlined />,
+                : customDownloadIcon) || <SueIcon icon={Download} />,
               () => onDownload(file),
               prefixCls,
               locale.downloadFile,
@@ -250,7 +251,7 @@ const ListItem = defineComponent<
               >
                 {typeof customPreviewIcon === 'function'
                   ? customPreviewIcon(file)
-                  : customPreviewIcon || <EyeOutlined />}
+                  : customPreviewIcon || <SueIcon icon={Eye} />}
               </a>
             )
           : null

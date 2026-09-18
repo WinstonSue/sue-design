@@ -11,8 +11,9 @@ If a large or small button is desired, set the `size` property to either `large`
 </docs>
 
 <script setup lang="ts">
+import { Download } from '@lucide/vue'
 import type { SizeType } from '@sue/design-web-vue'
-import { DownloadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const size = ref<SizeType>('large')
@@ -51,28 +52,28 @@ const size = ref<SizeType>('large')
     <sue-flex gap="small" wrap>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="circle" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
       </sue-button>
       <sue-button type="primary" shape="round" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>
       <sue-button type="primary" :size="size">
         <template #icon>
-          <DownloadOutlined />
+          <Download  />
         </template>
         Download
       </sue-button>

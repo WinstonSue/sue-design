@@ -1,11 +1,12 @@
+import { MonitorSmartphone, Smartphone } from 'lucide-react'
 import React from 'react';
-import { AndroidOutlined, AppleOutlined } from '@ant-design/icons';
+;
 import { Tabs } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Tabs
     defaultActiveKey="2"
-    items={[AppleOutlined, AndroidOutlined].map((Icon, i) => {
+    items={[MonitorSmartphone, Smartphone].map((Icon, i) => {
       const id = String(i + 1);
       return {
         key: id,

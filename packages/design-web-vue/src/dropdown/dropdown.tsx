@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight } from '@lucide/vue'
 import type { MenuInfo, MenuProps as VcMenuProps } from '../menu/core'
 import type { AlignType } from '../tooltip/trigger'
 import type { App, CSSProperties, SlotsType } from 'vue'
@@ -5,7 +7,6 @@ import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { AdjustOverflow } from '../_util/placements'
 import type { ComponentBaseProps } from '../config-provider/context'
 import type { MenuEmits, MenuProps, MenuSlots } from '../menu'
-import { LeftOutlined, RightOutlined } from '../_util/icons'
 import VcDropdown from './core'
 import { clsx } from '../_util/core'
 import { filterEmpty } from '../_util/core/props-util'
@@ -308,8 +309,8 @@ const Dropdown = defineComponent<
                 <span class={`${prefixCls.value}-menu-submenu-arrow`}>
                   {direction.value === 'rtl'
                     ? (
-                        <LeftOutlined class={`${prefixCls.value}-menu-submenu-arrow-icon`}></LeftOutlined>)
-                    : <RightOutlined class={`${prefixCls.value}-menu-submenu-arrow-icon`}></RightOutlined>}
+                        <SueIcon icon={ChevronLeft} class={`${prefixCls.value}-menu-submenu-arrow-icon`}></SueIcon>)
+                    : <SueIcon icon={ChevronRight} class={`${prefixCls.value}-menu-submenu-arrow-icon`}></SueIcon>}
                 </span>
               ),
               mode: 'vertical',

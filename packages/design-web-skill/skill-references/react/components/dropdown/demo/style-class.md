@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown, LogOut, Settings } from 'lucide-react'
 import React from 'react';
-import { DownOutlined, LogoutOutlined, SettingOutlined } from '@ant-design/icons';
+;
 import { Button, Dropdown, Flex, Space } from '@sue/design-web-react';
 import type { DropdownProps, GetProp, MenuProps } from '@sue/design-web-react';
 import { createStyles } from 'antd-style';
@@ -25,7 +26,7 @@ const items: MenuProps['items'] = [
   {
     key: '2',
     label: 'Settings',
-    icon: <SettingOutlined />,
+    icon: <Settings  />,
   },
   {
     type: 'divider',
@@ -33,7 +34,7 @@ const items: MenuProps['items'] = [
   {
     key: '3',
     label: 'Logout',
-    icon: <LogoutOutlined />,
+    icon: <LogOut  />,
     danger: true,
   },
 ];
@@ -92,7 +93,7 @@ const App: React.FC = () => {
           <Button>
             <Space>
               Object Style
-              <DownOutlined />
+              <ChevronDown  />
             </Space>
           </Button>
         </Dropdown>
@@ -101,7 +102,7 @@ const App: React.FC = () => {
           <Button type="primary">
             <Space>
               Function Style
-              <DownOutlined />
+              <ChevronDown  />
             </Space>
           </Button>
         </Dropdown>

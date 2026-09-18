@@ -1,3 +1,4 @@
+import { ChevronRight } from '@lucide/vue'
 import type { CollapseItemType } from '../Collapse'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
@@ -223,7 +224,7 @@ describe('collapse', () => {
       },
     })
     expect(wrapper.find('.custom-icon').exists()).toBe(true)
-    // Default RightOutlined SVG should not be rendered
+    // Default ChevronRight SVG should not be rendered
     expect(wrapper.find('[data-icon="right"]').exists()).toBe(false)
   })
 

@@ -1,5 +1,6 @@
+import { Highlighter } from 'lucide-react'
 import React, { useMemo, useState } from 'react';
-import { HighlightOutlined } from '@ant-design/icons';
+;
 import { EditableParagraph, EditableText, Radio } from '@sue/design-web-react';
 
 const App: React.FC = () => {
@@ -57,7 +58,7 @@ const App: React.FC = () => {
       </EditableParagraph>
       <EditableParagraph
         editable={{
-          icon: <HighlightOutlined />,
+          icon: <Highlighter  />,
           tooltip: 'click to edit text',
           onChange: setCustomIconStr,
         }}

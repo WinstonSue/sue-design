@@ -1,5 +1,6 @@
+import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
-import { UploadOutlined } from '@ant-design/icons';
+;
 import { Button, Upload } from '@sue/design-web-react';
 import type { UploadFile } from '@sue/design-web-react';
 
@@ -30,7 +31,7 @@ const App: React.FC = () => (
     listType="picture"
     defaultFileList={fileList}
   >
-    <Button type="primary" icon={<UploadOutlined />}>
+    <Button type="primary" icon={<UploadIcon  />}>
       Upload
     </Button>
   </Upload>

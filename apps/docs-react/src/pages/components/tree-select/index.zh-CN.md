@@ -60,7 +60,7 @@ description: 树型选择控件。
 | size | 选择框大小 | `large` \| `medium` \| `small` | - |  | × |
 | status | 设置校验状态 | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | 自定义的选择框后缀图标 | ReactNode | `<DownOutlined />` |  | × |
+| suffixIcon | 自定义的选择框后缀图标 | ReactNode | `<ChevronDown />` |  | × |
 | switcherIcon | 自定义树节点的展开/折叠图标 | ReactNode \| ((props: AntTreeNodeProps) => ReactNode) | - | renderProps: 4.20.0 | 5.28.0 |
 | tagRender | 自定义 tag 内容，多选时生效 | (props) => ReactNode | - |  | × |
 | treeCheckable | 显示 Checkbox | boolean | false |  | × |

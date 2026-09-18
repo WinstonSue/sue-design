@@ -8,7 +8,7 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 
 ```vue
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+import { User } from '@lucide/vue'
 
 const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
 </script>
@@ -17,7 +17,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
   <sue-space :size="16" wrap>
     <sue-avatar>
       <template #icon>
-        <UserOutlined />
+        <User />
       </template>
     </sue-avatar>
     <sue-avatar>U</sue-avatar>
@@ -35,7 +35,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
     </sue-avatar>
     <sue-avatar style="background-color: #87d068;">
       <template #icon>
-        <UserOutlined />
+        <User />
       </template>
     </sue-avatar>
   </sue-space>

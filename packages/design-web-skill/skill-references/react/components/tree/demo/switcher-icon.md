@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ChevronDown } from 'lucide-react'
 import React from 'react';
-import { DownOutlined } from '@ant-design/icons';
+;
 import { Tree } from '@sue/design-web-react';
 import type { TreeDataNode, TreeProps } from '@sue/design-web-react';
 
@@ -68,9 +69,8 @@ const App: React.FC = () => {
     <Tree
       showLine
       switcherIcon={({ expanded }) => (
-        <DownOutlined
-          style={{ transform: `rotate(${expanded ? 0 : -90}deg)`, transition: 'transform 0.3s' }}
-        />
+        <ChevronDown
+          style={{ transform: `rotate(${expanded ? 0 : -90}deg)`, transition: 'transform 0.3s' }} />
       )}
       defaultExpandedKeys={['0-0-0']}
       onSelect={onSelect}

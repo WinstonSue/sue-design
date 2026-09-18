@@ -254,17 +254,5 @@ export const reactMappingRules = {
       events: {},
       notes: "List is in design-spec but is not exported by @sue/design-web-react. Do not invent a List import.",
     },
-    {
-      componentType: "Icon",
-      importSource: "@sue/design-web-react",
-      importName: null,
-      renderStrategy: "manual",
-      props: {
-        name: "Use an approved project icon source when available; do not invent @sue/design-web-react Icon imports.",
-      },
-      slots: {},
-      events: {},
-      notes: "Icon is a semantic placeholder; @sue/design-web-react currently relies on icon packages and component-specific icon props.",
-    },
   ],
 } satisfies WebMappingRules;

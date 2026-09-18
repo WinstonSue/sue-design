@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { CircleHelp } from 'lucide-react'
 import React from 'react';
-import { QuestionCircleOutlined } from '@ant-design/icons';
+;
 import { FloatButton } from '@sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
@@ -38,7 +39,7 @@ const App: React.FC = () => {
       <FloatButton._InternalPanelDoNotUseOrYouWillBeFired
         type="primary"
         shape="square"
-        icon={<QuestionCircleOutlined />}
+        icon={<CircleHelp  />}
         content="HELP"
       />
     </SemanticPreview>

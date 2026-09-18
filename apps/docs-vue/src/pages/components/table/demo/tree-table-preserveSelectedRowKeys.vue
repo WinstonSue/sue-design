@@ -1,12 +1,10 @@
 <docs lang="zh-CN">
 treeData Table 使用 CheckStrictly: false & preserveSelectedRowKeys: true 的示例
 
-
 </docs>
 
 <docs lang="en-US">
 treeData Table using CheckStrictly: false & preserveSelectedRowKeys: true example
-
 
 </docs>
 

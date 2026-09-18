@@ -1,5 +1,5 @@
 import { createCache, extractStyle, StyleProvider } from '@sue/cssinjs'
-import { SearchOutlined } from '../../_util/icons'
+import { Search as SearchIcon } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { createSSRApp, h } from 'vue'
 import { renderToString } from 'vue/server-renderer'
@@ -13,7 +13,7 @@ async function extractButtonStyle() {
       h(ConfigProvider, { theme: { hashed: false, cssVar: { key: 'button-test' } } }, {
         default: () =>
           h(StyleProvider, { cache, mock: 'server' }, {
-            default: () => h(Button, { icon: h(SearchOutlined) }),
+            default: () => h(Button, { icon: h(SearchIcon) }),
           }),
       }),
   })

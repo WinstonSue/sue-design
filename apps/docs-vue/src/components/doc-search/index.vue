@@ -1,7 +1,6 @@
 <script setup lang="ts">
-import type { Id } from 'flexsearch'
-import type { RouteLocationRaw } from 'vue-router'
-import { AppstoreOutlined, FileTextOutlined, ProfileOutlined } from '@sue/design-web-vue'
+
+import { FileText, IdCard, LayoutGrid } from '@lucide/vue'
 import { onClickOutside, useDebounceFn } from '@vueuse/core'
 import { Charset, Document } from 'flexsearch'
 import { storeToRefs } from 'pinia'
@@ -60,13 +59,13 @@ const indexCache = new Map<Locale, Document<SearchDocument>>()
 const indexLoading = new Map<Locale, Promise<Document<SearchDocument>>>()
 
 const sectionIcons = {
-  components: AppstoreOutlined,
-  docs: FileTextOutlined,
-  blog: ProfileOutlined,
+  components: LayoutGrid,
+  docs: FileText,
+  blog: IdCard,
 }
 
 function resolveSectionIcon(section: string) {
-  return sectionIcons[section as keyof typeof sectionIcons] ?? FileTextOutlined
+  return sectionIcons[section as keyof typeof sectionIcons] ?? FileText
 }
 
 function sanitizeText(value: string) {

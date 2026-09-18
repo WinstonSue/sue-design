@@ -1,5 +1,6 @@
+import { House, User } from 'lucide-react'
 import React from 'react';
-import { HomeOutlined, UserOutlined } from '@ant-design/icons';
+;
 import { Breadcrumb } from '@sue/design-web-react';
 import type { BreadcrumbProps } from '@sue/design-web-react';
 
@@ -26,13 +27,13 @@ const Block: React.FC<Readonly<BreadcrumbProps>> = (props) => {
       items={[
         {
           href: '',
-          title: <HomeOutlined />,
+          title: <House  />,
         },
         {
           href: '',
           title: (
             <>
-              <UserOutlined />
+              <User  />
               <span>Application List</span>
             </>
           ),

@@ -264,7 +264,7 @@ describe('message.config', () => {
     await awaitPromise();
 
     expect(document.querySelectorAll('.ant-message')).toHaveLength(0);
-    expect(document.querySelectorAll('.anticon-info-circle')).toHaveLength(0);
+    expect(document.querySelectorAll('.lucide-info')).toHaveLength(0);
     expect(document.querySelectorAll('.test-message')).toHaveLength(1);
     expect(document.querySelectorAll('.icon-info-circle')).toHaveLength(1);
     ConfigProvider.config({ holderRender: undefined });

@@ -772,9 +772,10 @@ function handleChange(date: any, dateString: string | string[]) {
 自定义菜单，外置选择面板。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { DownOutlined } from '@sue/design-web-vue'
+import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -953,7 +954,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
         <a @click.prevent>
           <sue-space>
             <span>{{ dateValue?.format('YYYY-MM-DD') }}</span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>
@@ -980,7 +981,7 @@ function handleRangeOpenChange(nextOpen: boolean) {
                   : 'Select range'
               }}
             </span>
-            <DownOutlined />
+            <ChevronDown  />
           </sue-space>
         </a>
       </sue-dropdown>
@@ -1174,11 +1175,12 @@ const placement = shallowRef<PlacementType>('topLeft')
 自定义前缀 `prefix` 和后缀图标 `suffixIcon`。
 ```vue
 <script setup lang="ts">
+import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { SmileOutlined } from '@sue/design-web-vue'
+import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
-const smileIcon = h(SmileOutlined)
+const smileIcon = h(Smile)
 
 function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string | string[] | null) {
   console.log(date, dateString)
@@ -1365,7 +1367,7 @@ dayjs.locale('zh-cn')
 | pickerValue | 面板日期，可以用于受控切换面板所在日期。配合 `onPanelChange` 使用。 | [dayjs](https://day.js.org/)[] | - | - |
 | presets | 预设时间范围快捷选择，自 `5.8.0` 起 value 支持函数返回值 | { label: VueNode, value: (Dayjs \| ( => Dayjs))[] }[] | - | - |
 | renderExtraFooter | 在面板中添加额外的页脚 |  => VueNode | - | - |
-| separator | 设置分隔符 | VueNode | `<SwapRightOutlined />` | - |
+| separator | 设置分隔符 | VueNode | `<ArrowRight />` | - |
 | showTime | 增加时间选择功能 | Object\|boolean | [TimePicker Options](/components/time-picker-cn#api) | - |
 | ~~showTime.defaultValue~~ | 请使用 `showTime.defaultOpenValue` | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |
 | showTime.defaultOpenValue | 设置用户选择日期时默认的时分秒，[例子](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)[] | [dayjs, dayjs] | - |

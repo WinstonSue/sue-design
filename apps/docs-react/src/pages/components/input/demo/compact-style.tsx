@@ -1,5 +1,6 @@
+import { Search as SearchIcon } from 'lucide-react'
 import React from 'react';
-import { SearchOutlined } from '@ant-design/icons';
+;
 import { Button, Input, Select, Space } from '@sue/design-web-react';
 
 const { Search } = Input;
@@ -26,7 +27,7 @@ const App: React.FC = () => (
     </Space.Compact>
     <Space.Compact>
       <Space.Addon>https://</Space.Addon>
-      <Search placeholder="input search text" allowClear />
+      <SearchIcon placeholder="input search text" allowClear />
     </Space.Compact>
     <Space.Compact style={{ width: '100%' }}>
       <Input defaultValue="Combine input and button" />
@@ -38,7 +39,7 @@ const App: React.FC = () => (
     </Space.Compact>
     <Space.Compact size="large">
       <Space.Addon>
-        <SearchOutlined />
+        <SearchIcon  />
       </Space.Addon>
       <Input placeholder="large size" />
       <Input placeholder="another input" />

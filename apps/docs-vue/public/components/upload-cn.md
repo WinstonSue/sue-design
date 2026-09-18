@@ -14,8 +14,9 @@
 经典款式，用户点击按钮弹出文件选择框。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -45,7 +46,7 @@ const onChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -58,8 +59,9 @@ const onChange: UploadEmits['change'] = (info) => {
 > `beforeUpload` 的返回值可以是一个 Promise 以支持异步处理，如服务端校验等：[示例](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)。
 ```vue
 <script setup lang="ts">
+import { Loader2, Plus } from '@lucide/vue'
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { LoadingOutlined, PlusOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -129,8 +131,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -154,8 +156,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
         style="width: 100%"
       >
       <button v-else style="border: 0; background: none" type="button">
-        <LoadingOutlined v-if="loading" />
-        <PlusOutlined v-else />
+        <Loader2 v-if="loading" />
+        <Plus v-else />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -168,8 +170,8 @@ const handleChange: UploadEmits['change'] = async (info) => {
 使用 `defaultFileList` 设置已上传的内容。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -209,7 +211,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -220,8 +222,9 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 用户可以上传图片并在列表中显示缩略图。当上传照片数到达限制后，上传按钮消失。
 ```vue
 <script setup lang="ts">
+import { Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -309,7 +312,7 @@ function handleAfterOpenChange(visible: boolean) {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -332,8 +335,9 @@ function handleAfterOpenChange(visible: boolean) {
 图片卡的替代显示。
 ```vue
 <script setup lang="ts">
+import { Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { PlusOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -404,7 +408,7 @@ function handleAfterOpenChange(visible: boolean) {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -431,8 +435,9 @@ function handleAfterOpenChange(visible: boolean) {
 2. 读取远程路径并显示链接。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -469,7 +474,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -482,8 +487,9 @@ const handleChange: UploadEmits['change'] = (info) => {
 设置 `multiple` 后，在 `IE10+` 可以一次上传多个文件。
 ```vue
 <script setup lang="ts">
+import { Inbox } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { InboxOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -513,7 +519,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
     @drop="handleDrop"
   >
     <p class="ant-upload-drag-icon">
-      <InboxOutlined />
+      <Inbox  />
     </p>
     <p class="ant-upload-text">
       Click or drag file to this area to upload
@@ -529,8 +535,9 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 复制文件后，在页面任意位置粘贴即可完成上传。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -558,7 +565,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Paste or click to upload
     </sue-button>
@@ -568,15 +575,16 @@ const handleChange: UploadEmits['change'] = (info) => {
 ### 文件夹上传
 支持上传一个文件夹里的所有文件。 [Safari 里仍然能选择文件?](#%E6%96%87%E4%BB%B6%E5%A4%B9%E4%B8%8A%E4%BC%A0%E5%9C%A8-safari-%E4%BB%8D%E7%84%B6%E5%8F%AF%E4%BB%A5%E9%80%89%E4%B8%AD%E6%96%87%E4%BB%B6)
 ```vue
+import { Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
   <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload Directory
     </sue-button>
@@ -587,8 +595,9 @@ import { UploadOutlined } from '@sue/design-web-vue'
 `beforeUpload` 返回 `false` 后，手动上传文件。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { ref } from 'vue'
 
@@ -636,7 +645,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Select File
     </sue-button>
@@ -656,8 +665,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 `beforeUpload` 返回 `false` 或 `Promise.reject` 时，只用于拦截上传行为，不会阻止文件进入上传列表（[原因]）。如果需要阻止列表展现，可以通过返回 `Upload.LIST_IGNORE` 实现。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message, Upload } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
@@ -677,7 +687,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload :before-upload="beforeUpload" @change="handleChange">
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload png only
     </sue-button>
@@ -688,8 +698,8 @@ const handleChange: UploadEmits['change'] = (info) => {
 上传文件为图片，可展示本地缩略图。`IE8/9` 不支持浏览器本地缩略图展示（[Ref](https://developer.mozilla.org/en-US/docs/Web/API/FileReader/readAsDataURL)），可以写 `thumbUrl` 属性来代替。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -721,7 +731,7 @@ const defaultFileList: UploadFile[] = [
   >
     <sue-button type="primary">
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -732,8 +742,8 @@ const defaultFileList: UploadFile[] = [
 自定义本地预览，用于处理非图片格式文件（例如视频文件）。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -754,7 +764,7 @@ const previewFile: UploadProps['previewFile'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -764,8 +774,9 @@ const previewFile: UploadProps['previewFile'] = (file) => {
 ### 限制数量
 通过 `maxCount` 限制上传数量。当为 `1` 时，始终用最新上传的代替当前。
 ```vue
+import { Upload as UploadIcon } from '@lucide/vue'
 <script setup lang="ts">
-import { UploadOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -777,7 +788,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 1)
       </sue-button>
@@ -790,7 +801,7 @@ import { UploadOutlined } from '@sue/design-web-vue'
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload (Max: 3)
       </sue-button>
@@ -802,8 +813,8 @@ import { UploadOutlined } from '@sue/design-web-vue'
 使用 `beforeUpload` 转换上传的文件（例如添加水印）。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -848,7 +859,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -859,8 +870,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 使用阿里云 OSS 上传示例.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
@@ -950,7 +962,7 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
       >
         <sue-button>
           <template #icon>
-            <UploadOutlined />
+            <UploadIcon  />
           </template>
           Click to Upload
         </sue-button>
@@ -963,16 +975,9 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
 根据类型默认显示对应 icon
 ```vue
 <script setup lang="ts">
+import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import {
-  FileExcelTwoTone,
-  FilePdfTwoTone,
-  FileWordTwoTone,
-  LoadingOutlined,
-  PaperClipOutlined,
-  PictureTwoTone,
-  PlusOutlined,
-} from '@sue/design-web-vue'
+
 import { h, ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -1041,20 +1046,20 @@ function handleAfterOpenChange(visible: boolean) {
 }
 
 const fileSufIconList = [
-  { icon: FilePdfTwoTone, suf: ['.pdf'] },
-  { icon: FileExcelTwoTone, suf: ['.xlsx', '.xls', '.csv'] },
-  { icon: FileWordTwoTone, suf: ['.doc', '.docx'] },
+  { icon: FileText, suf: ['.pdf'] },
+  { icon: FileSpreadsheet, suf: ['.xlsx', '.xls', '.csv'] },
+  { icon: FileText, suf: ['.doc', '.docx'] },
   {
-    icon: PictureTwoTone,
+    icon: Image,
     suf: ['.webp', '.svg', '.png', '.gif', '.jpg', '.jpeg', '.jfif', '.bmp', '.dpg'],
   },
 ]
 
 const iconRender: UploadProps['iconRender'] = (file, listType) => {
-  let icon = file.status === 'uploading' ? h(LoadingOutlined) : h(PaperClipOutlined)
+  let icon = file.status === 'uploading' ? h(Loader2) : h(Paperclip)
   if (listType === 'picture' || listType === 'picture-card' || listType === 'picture-circle') {
     if (listType === 'picture-card' && file.status === 'uploading') {
-      icon = h(LoadingOutlined)
+      icon = h(Loader2)
     }
     else {
       const suffix = file.name.slice(file.name.lastIndexOf('.'))
@@ -1080,7 +1085,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
   >
     <template v-if="fileList.length < 8">
       <button style="border: 0; background: none" type="button">
-        <PlusOutlined />
+        <Plus  />
         <div style="margin-top: 8px">
           Upload
         </div>
@@ -1103,8 +1108,9 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 使用 `showUploadList` 设置列表交互图标和其他文件信息。
 ```vue
 <script setup lang="ts">
+import { Star, Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { StarOutlined, UploadOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
 const defaultFileList: UploadFile[] = [
@@ -1146,7 +1152,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   showDownloadIcon: true,
   downloadIcon: 'Download',
   showRemoveIcon: true,
-  removeIcon: h(StarOutlined, {
+  removeIcon: h(Star, {
     onClick: (event: MouseEvent) => console.log(event, 'custom removeIcon event'),
   }),
 }
@@ -1161,7 +1167,7 @@ const showUploadList: UploadProps['showUploadList'] = {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Upload
     </sue-button>
@@ -1172,8 +1178,9 @@ const showUploadList: UploadProps['showUploadList'] = {
 使用 `itemRender` ，我们可以使用原生 drag 来实现对上传列表拖拽排序。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([
@@ -1261,7 +1268,7 @@ function handleDrop(overUid: string, event: DragEvent) {
     </template>
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -1381,8 +1388,9 @@ async function handlePreview(file: UploadFile) {
 使用 `progress` 属性自定义进度条样式。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -1421,7 +1429,7 @@ function formatPercent(percent?: number) {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <UploadIcon  />
       </template>
       Click to Upload
     </sue-button>
@@ -1432,8 +1440,8 @@ function formatPercent(percent?: number) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Upload 的[语义化结构](#semantic-upload)样式。
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -1502,7 +1510,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>
@@ -1517,7 +1525,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>
@@ -1536,8 +1544,8 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 Component Token Debug.
 ```vue
 <script setup lang="ts">
+import { Upload as UploadIcon } from '@lucide/vue'
 import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -1586,7 +1594,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     >
       <sue-button>
         <template #icon>
-          <UploadOutlined />
+          <UploadIcon  />
         </template>
         Upload
       </sue-button>

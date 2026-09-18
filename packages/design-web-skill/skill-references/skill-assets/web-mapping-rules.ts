@@ -208,17 +208,5 @@ export const webMappingRules = {
       events: {},
       notes: "List is in design-spec but is not exported by @sue/design-web-vue yet.",
     },
-    {
-      componentType: "Icon",
-      importSource: "@sue/design-web-vue",
-      importName: null,
-      renderStrategy: "manual",
-      props: {
-        name: "Use an approved project icon source when available; do not invent @sue/design-web-vue Icon imports.",
-      },
-      slots: {},
-      events: {},
-      notes: "Icon is a semantic placeholder; @sue/design-web-vue currently relies on icon packages and component-specific icon props.",
-    },
   ],
 } satisfies WebMappingRules;

@@ -1,3 +1,5 @@
+import { SueIcon } from '../_util/icon'
+import { X } from '@lucide/vue'
 import type { LiteralUnion } from '../_util/core/type'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { PresetColorType, PresetStatusColorType } from '../_util/colors.ts'
@@ -186,7 +188,7 @@ const InternalTag = defineComponent<
                 },
                 role: 'button',
                 // camelCase is required when the close icon is an icon component
-                // like CloseOutlined — AntdIcon declares `tabIndex` as a typed
+                // like X — AntdIcon declares `tabIndex` as a typed
                 // prop and renders `<span tabindex={iconTabIndex}>` after its
                 // attr spread, so a lowercase `tabindex` lands only in attrs
                 // and is then overridden back to `-1` by that hardcoded

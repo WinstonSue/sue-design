@@ -9,7 +9,7 @@ Copy the file and paste it anywhere on the page to upload.
 ```vue
 <script setup lang="ts">
 import type { UploadEmits } from '@sue/design-web-vue'
-import { UploadOutlined } from '@sue/design-web-vue'
+import { Upload } from '@lucide/vue'
 import { message } from '@sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
@@ -37,7 +37,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   >
     <sue-button>
       <template #icon>
-        <UploadOutlined />
+        <Upload />
       </template>
       Paste or click to upload
     </sue-button>

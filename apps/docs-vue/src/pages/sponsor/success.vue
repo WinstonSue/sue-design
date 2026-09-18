@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { LoadingOutlined } from '@sue/design-web-vue'
+
+import { Loader2 } from '@lucide/vue'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -302,7 +303,7 @@ onUnmounted(() => {
 
               <div class="relative inline-flex items-center justify-center mb-6">
                 <div class="icon-circle icon-loading">
-                  <LoadingOutlined class="text-white text-4xl spinner" />
+                  <Loader2 class="text-white text-4xl spinner" />
                 </div>
               </div>
 

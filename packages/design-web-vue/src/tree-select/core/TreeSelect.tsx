@@ -128,6 +128,7 @@ const omitKeyList: string[] = [
 
   // Search
   'showSearch',
+  'onSearch',
 
   // Select
   'onSelect',
@@ -658,7 +659,7 @@ const TreeSelect = defineComponent<TreeSelectProps>({
         }
       }
 
-      const restAttrs = { ...attrs }
+      const restAttrs = omit(attrs as any, ['onSearch'])
       const restProps = omit(props, omitKeyList as any)
       return (
         <BaseSelect

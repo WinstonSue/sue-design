@@ -7,7 +7,7 @@ URL: https://www.ylib.design/llms-semantic.md
 
 This document contains semantic DOM descriptions for Sue Design components.
 
-> Total 62 components with semantic descriptions
+> Total 63 components with semantic descriptions
 
 ## Component List
 
@@ -95,6 +95,14 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `popup`:
   - `root`: Popup panel root container with background color, shadow effects, color selection panel, slider controls and preset colors
 
+### contextMenu
+
+- `root`: Root element of the context menu, sets positioning, z-index and container styles
+- `itemTitle`: Title content area of a menu option, sets layout and text styles
+- `item`: Individual menu option element, sets interaction states and background styles
+- `itemContent`: Main content area of a menu option, sets content layout and link styles
+- `itemIcon`: Icon area of a menu option, sets icon size and spacing styles
+
 ### datePicker
 
 - `root`: Root element with relative positioning, inline-flex layout, padding, border-radius, transition animations and other basic styles for date picker container
@@ -130,8 +138,7 @@ This document contains semantic DOM descriptions for Sue Design components.
 - `mask`: Mask element with absolute positioning, z-index, background color, pointer events and other mask layer styles and interaction controls
 - `section`: Drawer container element with flex layout, width/height, overflow control, background color, pointer events and other drawer body styles
 - `header`: Header element with flex layout, alignment, padding, font size, line height, bottom border and other header area styles
-- `body`: Body element with flex ratio, minimum size, padding, overflow scroll and other content area display and layout styles
-- `footer`: Footer element with flex shrink, padding, top border and other bottom operation area styles
+- `body`: Body element with flex ratio, minimum size, overflow scroll and other content area display and layout styles; no default padding — apply padding on inner content containers
 - `title`: Title element with flex ratio, margin, font weight, font size, line height and other title text styles
 - `extra`: Extra element with flex fixed layout and other additional operation content style controls
 - `dragger`: Dragger element used to resize the drawer, with absolute positioning, transparent background, pointer events control, hover state styles, and dragging state styles
@@ -2413,7 +2420,9 @@ Agent Skills are reusable, file-system based resources that provide domain workf
 Install via the Skills CLI (adjust the package path to match your registry):
 
 ```bash
-npx skills add @sue/design-web-react/skills
+npx @sue/design-web-skill
+npx --package @sue/design-web-skill design-web-components
+npx @sue/design-web-scenarios
 ```
 
 For Cursor project skills, you can also place a `SKILL.md` under `.cursor/skills` (or your team's skill directory) so the agent can discover it.
@@ -2445,7 +2454,7 @@ use @sue/design-web-react skill, why isn't my Form validation working?
 
 ## Relation to Vue Skills
 
-The Vue docs site ships Skills for `@sue/design-web-vue`. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Use the React Skill from this page; do not mix Vue SFC examples into React work.
+The Vue docs site ships Skills for `@sue/design-web-vue`. Install the same `@sue/design-web-skill` package; the skill routes by host framework. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Do not mix Vue SFC examples into React work.
 
 ## Supported platforms
 
@@ -5705,148 +5714,6 @@ Neutral color is mainly used in a large part of the text interface, in addition 
 ## Color Application In Enterprise Product Design
 
 In the design of background applications of Ant Financial, our attitude towards color is restrained. Color is used more based on information delivery, operational guidance and interactive feedback purposes. Above these principles that do not undermine operational efficiency and affect the clear communication of information, a rational choice of color is key. Of course, with illustrations and display page can be properly broken this idea.
-
----
-Title: Icons
-URL: https://www.ylib.design/guide/spec/icon.md
----
-
-An icon is a graphical representation of meaning. Icons can be used to express actions, state, and even to categorize data. Yuce Design's icons adhere to the following two principles and are designed for cross-platform consistency:
-
-- Graphics that are clear, intuitive, and simple enjoy a higher degree of recognition and are more easily understood
-- All icons in the user interface should be consistent in style (detail design, perspective, stroke weight, etc.)
-
----
-
-## System Icons
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/XzOPonWCsPjvgkrklCzo.png" alt="System Icons">
-</ImagePreview>
-
-System icons are often used to represent commonly used operations, such as: save, edit, delete. Yuce Design also includes icons to represent file types and state.
-
-- [View the icons](/components/icon/)
-
-### Key Contour Lines
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/beTZeZjJBVuhMyTOhebs.png" alt="Yuce Design's grid and key contour lines" alt="Key Contour Lines">
-</ImagePreview>
-
-Contour lines play an important role in making various icons with the same visual effect.
-
-Please make all icons in the 1024×1024 resolution (16×16 64 times).
-
-- [Illustrator tips](https://zos.alipayobjects.com/rmsportal/hmNuLjCkBssupcZgYAde.png)
-
-<ImagePreview>
-<img class="preview-img no-padding inline" src="https://gw.alipayobjects.com/zos/rmsportal/rxuHAKGEGLuqBJAAhnSm.png" alt="Square contour">
-</ImagePreview>
-
-<ImagePreview>
-<img class="preview-img no-padding inline" src="https://gw.alipayobjects.com/zos/rmsportal/fhkmysGZiTkPVszWHgUy.png" alt="Horizontal rectangle contour">
-</ImagePreview>
-
-<ImagePreview>
-<img class="preview-img no-padding inline" src="https://gw.alipayobjects.com/zos/rmsportal/BiraoJgbXokyzmUFqVuf.png" alt="Circular contour">
-</ImagePreview>
-
-<ImagePreview>
-<img class="preview-img no-padding inline" src="https://gw.alipayobjects.com/zos/rmsportal/wgQLwFnPaeEalmmSuBMO.png" alt="Vertical rectangle contour">
-</ImagePreview>
-
-### Stroke Weight
-
-<ImagePreview>
-<img class="preview-img no-padding good" src="https://gw.alipayobjects.com/zos/rmsportal/uoNmxXiqKpfoFDdEVjUB.png" alt="Correct example" description="Line thickness is consistently 72px">
-<img class="preview-img no-padding bad" src="https://gw.alipayobjects.com/zos/rmsportal/cnFYbWzcKaPFSiHcptCF.png" alt="Incorrect example" description="Line thickness is not uniform">
-</ImagePreview>
-
-Consistent stroke weight is the key to maintaining the visual unity of the entire icon system. Yuce Design's icons have a consistent line width of 72px.
-
-### Corners
-
-<ImagePreview>
-<img class="preview-img no-padding good" src="https://gw.alipayobjects.com/zos/rmsportal/tGbuhPmvEJXmOFoYAkPK.png" alt="Correct example" description="The icon's corners are properly rounded">
-<img class="preview-img no-padding bad" src="https://gw.alipayobjects.com/zos/rmsportal/JekevTlqdDJQLIQwrppm.png" alt="Incorrect example" description="The icon's corners are not rounded">
-</ImagePreview>
-
-Consistent rounding of corners and sizing of angles is also an important element in maintaining visual unity.
-
-Icons that follow Yuce Design should have rounded corners and edges using a 72px radius.
-
-### Visual Correction
-
-<ImagePreview>
-<img class="preview-img no-padding good" src="https://gw.alipayobjects.com/zos/rmsportal/VghPLyDUdFmjhGJlNxjV.png" alt="Correct example" description="For the intricate “JPG” lettering, an outline is added for readability">
-<img class="preview-img no-padding bad" src="https://gw.alipayobjects.com/zos/rmsportal/qnzloxRQmvHzHAhWWwCS.png" alt="Incorrect example" description="The text in the icon is crowded and hard to read">
-</ImagePreview>
-
-In certain special cases (for example, when the icon is too compact), adjustments to line width, outlines, or other subtle changes may be made to increase readability.
-
-### Perspective
-
-<ImagePreview>
-<img class="preview-img no-padding good" src="https://gw.alipayobjects.com/zos/rmsportal/tIePnIOTXtgzVKbqwucm.png" alt="Correct example" description="Maintains a flat, simple style">
-<img class="preview-img no-padding bad" src="https://gw.alipayobjects.com/zos/rmsportal/ALNOEelXeFhxUobLqyCq.png" alt="Incorrect example" description="Icons should not have depth nor varying perspectives">
-</ImagePreview>
-
-Always keep a simple, flat style. Icons should not have a sense of depth nor a large amount of detail.
-
-### Naming Conventions
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/NFOvbdbVWeeEqOkdUfVB.png" alt="Naming Conventions">
-</ImagePreview>
-
-Uniform naming conventions make finding icons faster and easier. For example, icons with a surrounding outline have a uniform "-o" suffix.
-
-### Icon Sizing
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/jAuedlyhNIDyOIZTqbqN.png" alt="Icon Sizing">
-</ImagePreview>
-
-Icons should be scaled according to the text size, according to the Yuce Design specification.
-
-For example, icons inline with 12pt font should be 12px in size with 8px of spacing.
-
-### Color
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/LxGLhtnwvCqZWYqGDAAr.png" description="Colors demonstrated - @Black = #000000, @White = #FFFFFF, @Blue-6 = #1890FF" alt="Color">
-</ImagePreview>
-
-The color of the icon should be consistent the color of the surrounding copy, unless the icon is being used to express state (in which case it should be colored accordingly).
-
----
-
-## Business Icons
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/EADAnRecKSTxvpxPzKoq.png" alt="Business Icons">
-</ImagePreview>
-
-Business icons, unlike system icons, do not themselves have functional operations, but rather an abstraction that assists with copywriting. Compared to the system icon, the business icon is more rich in the details of the design, the size of the use of relatively large.
-
-> Note: Business icons design principles and system icons are basically the same, the details of the processing (such as stroke weight, fillet size, etc.) depending on the specific scene may be.
-
-### Icon Sizing
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/uwAgfciGszhdiVlMSBXK.png" alt="Icon Sizing">
-</ImagePreview>
-
-In normal use, there are 32px (minimum size), 48px and 64px (maximum size) three options.
-
-### Color
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/wUxhTxZlHoTxDvneWBWO.png" alt="Color">
-</ImagePreview>
-
-There are two kinds of business icon, single-color (neutral color) and double-color (neutral color + primary color), the area of primary color does not exceed 40% of the entire icon.
 
 ---
 Title: Illustrations
@@ -9228,7 +9095,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | action | The action of Alert | ReactNode | - |  | × |
-| ~~afterClose~~ | Called when close animation is finished, please use `closable.afterClose` instead | () => void | - |  | × |
 | banner | Whether to show as banner | boolean | false |  | × |
 | variant | Variant of Alert style | `outlined` \| `filled` | `outlined` | 6.4.0 | 6.4.0 |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
@@ -9238,10 +9104,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | errorIcon | (Only supports global configuration) Custom error icon in Alert icon | ReactNode | - | × | 6.2.0 |
 | icon | Custom icon, effective when `showIcon` is true | ReactNode | - |  | × |
 | infoIcon | (Only supports global configuration) Custom info icon in Alert icon | ReactNode | - | × | 6.2.0 |
-| ~~message~~ | Content of Alert, please use `title` instead | ReactNode | - |  | × |
-| ~~onClose~~ | Callback when Alert is closed, please use `closable.onClose` instead | (e: MouseEvent) => void | - |  | × |
-| ~~closeIcon~~ | Custom close icon, please use `closable.closeIcon` instead | ReactNode | - | - | × |
-| ~~closeText~~ | Close text to show, please use `closable.closeIcon` instead | ReactNode | - | - | × |
 | showIcon | Whether to show icon | boolean | false, in `banner` mode default is true |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | successIcon | (Only supports global configuration) Custom success icon in Alert icon | ReactNode | - | × | 6.2.0 |
@@ -9262,7 +9124,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | description | Custom error description to show | ReactNode | {{ error stack }} |  |
-| ~~message~~ | Custom error message to show, please use `title` instead | ReactNode | {{ error }} |  |
 | title | Custom error title to show | ReactNode | {{ error }} |  |
 
 ## Semantic DOM
@@ -9540,19 +9401,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | backfill | If backfill selected item the input when using keyboard | boolean | false |  |
 | children | Customize input element | HTMLInputElement \| HTMLTextAreaElement \| React.ReactElement&lt;InputProps> | &lt;Input /> |  |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  |
-| ~~dataSource~~ | Data source of autocomplete options, please use `options` instead | DataSourceItemType[] | - | - |
 | defaultActiveFirstOption | Whether active first option by default | boolean | true |  |
 | defaultOpen | Initial open state of dropdown | boolean | - |  |
 | defaultValue | Initial selected option | string | - |  |
 | disabled | Whether disabled select | boolean | false |  |
-| ~~dropdownClassName~~ | The className of dropdown menu, please use `classNames.popup.root` instead | string | - | - |
-| ~~dropdownMatchSelectWidth~~ | Determine whether the dropdown menu and the input are the same width, please use `popupMatchSelectWidth` instead | boolean \| number | true | - |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (originNode: ReactNode) => ReactNode | - | 4.24.0 |
 | popupRender | Customize dropdown content | (originNode: ReactNode) => ReactNode | - |  |
-| ~~dropdownStyle~~ | The style of dropdown menu, use `styles.popup.root` instead | CSSProperties | - |  |
-| ~~popupClassName~~ | The className of dropdown menu, use `classNames.popup.root` instead | string | - | 4.23.0 |
 | popupMatchSelectWidth | Determine whether the dropdown menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | true |  |
-| ~~filterOption~~ | If true, filter options by input, if function, filter options against it. The function will receive two arguments, `inputValue` and `option`, if the function returns true, the option will be included in the filtered set; Otherwise, it will be excluded | boolean \| function(inputValue, option) | true |  |
 | getPopupContainer | Parent node of the dropdown. Default to body, if you encountered positioning problems during scroll, try changing to the scrollable area and position relative to it. [Example](https://codesandbox.io/s/4j168r7jw0) | function(triggerNode) | () => document.body |  |
 | notFoundContent | Specify content to show when no result matches | ReactNode | - |  |
 | open | Controlled open state of dropdown | boolean | - |  |
@@ -9567,10 +9421,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | virtual | Disable virtual scroll when set to false | boolean | true | 4.1.0 |
 | onBlur | Called when leaving the component | function() | - |  |
 | onChange | Called when selecting an option or changing an input value | function(value) | - |  |
-| ~~onDropdownVisibleChange~~ | Called when dropdown open, use `onOpenChange` instead | (open: boolean) => void | - |  |
 | onOpenChange | Called when dropdown open | (open: boolean) => void | - |  |
 | onFocus | Called when entering the component | function() | - |  |
-| ~~onSearch~~ | Called when searching items | function(value) | - |  |
 | onSelect | Called when a option is selected. param is option's value and option instance | function(value, option) | - |  |
 | onClear | Called when clear | function | - | 4.6.0 |
 | onInputKeyDown | Called when key pressed | (event: KeyboardEvent) => void | - |  |
@@ -9651,10 +9503,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | max | Set maximum display related configurations | `{ count?: number; style?: CSSProperties; popover?: PopoverProps }` | - | 5.18.0 |
-| ~~maxCount~~ | Deprecated, please use `max={{ count: number }}` | number | - |  |
-| ~~maxPopoverPlacement~~ | Deprecated, please use `max={{ popover: PopoverProps }}` | `top` \| `bottom` | `top` |  |
-| ~~maxPopoverTrigger~~ | Deprecated, please use `max={{ popover: PopoverProps }}` | `hover` \| `focus` \| `click` | `hover` |  |
-| ~~maxStyle~~ | Deprecated, please use `max={{ style: CSSProperties }}` | CSSProperties | - |  |
 | size | The size of the avatar | number \| `large` \| `medium` \| `small` \| { xs: number, sm: number, ...} | `medium` | 4.8.0 |
 | shape | The shape of the avatar | `circle` \| `square` | `circle` | 5.8.0 |
 
@@ -9834,7 +9682,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dropdownIcon | Custom dropdown icon | ReactNode | `<DownOutlined />` | 6.2.0 | 6.2.0 |
+| dropdownIcon | Custom dropdown icon | ReactNode | `<ChevronDown />` | 6.2.0 | 6.2.0 |
 | items | The routing stack information of router (>=5.3.0 recommended, use `Breadcrumb.Item` children for older versions) | [ItemType\[\]](#itemtype) | - | 5.3.0 | × |
 | itemRender | Custom item renderer, work with react-router, see [example](#use-with-browserhistory) | (route, params, routes, paths) => ReactNode | - |  | × |
 | params | Routing parameters | object | - |  | × |
@@ -9988,9 +9836,8 @@ Different button styles generated by setting Button properties. The recommended 
 | htmlType | Set the original html `type` of `button`, see: [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#type) | `submit` \| `reset` \| `button` | `button` |  | × |
 | icon | Set the icon component of button | ReactNode | - |  | × |
 | iconPlacement | Set the icon position of button | `start` \| `end` | `start` | - | × |
-| ~~iconPosition~~ | Set the icon position of button, please use `iconPlacement` instead | `start` \| `end` | `start` | 5.17.0 | × |
 | loading | Set the loading status of button | boolean \| { delay: number, icon: ReactNode } | false | icon: 5.23.0 | × |
-| loadingIcon | (Only supports global configuration) Set the loading icon of button | ReactNode | `<LoadingOutlined />` |  | 6.3.0 |
+| loadingIcon | (Only supports global configuration) Set the loading icon of button | ReactNode | `<Loader2 />` |  | 6.3.0 |
 | onClick | Set the handler to handle `click` event | (event: React.MouseEvent<HTMLElement, MouseEvent>) => void | - |  | × |
 | shape | Can be used to set button shape | `default` \| `circle` \| `round` | `default` |  | 5.27.0 |
 | size | Set the size of button | `large` \| `medium` \| `small` | `medium` |  | × |
@@ -10091,7 +9938,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | cellRender | Customize cell content | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
-| ~~dateFullCellRender~~ | Customize the display of the date cell, the returned content will override the cell. Please use `fullCellRender` instead in 5.4.0 and later | function(date: Dayjs): ReactNode | - | < 5.4.0 | × |
 | fullCellRender | Customize cell content | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | The date selected by default | [dayjs](https://day.js.org/) | - |  | × |
 | disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/yuce-design/yuce-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
@@ -10176,21 +10022,28 @@ Common props ref：[Common props](/docs/react/common-props)
 <Card title="Card title">Card content</Card>
 ```
 
+### Size
+
+When `size` is omitted, Card uses `medium` spacing.
+
+| Size | Body padding | Header padding | Header min height |
+| --- | --- | --- | --- |
+| `small` | `8px 12px` | `0 12px` | `38px` |
+| `medium` (default) | `12px 16px` | `0 16px` | `48px` |
+| `large` | `16px 24px` | `0 24px` | `56px` |
+
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | The action list, shows at the bottom of the Card | Array&lt;ReactNode> | - |  | × |
 | activeTabKey | Current TabPane's key | string | - |  | × |
-| ~~bordered~~ | Toggles rendering of the border around the card, please use `variant` instead | boolean | true |  | × |
-| ~~bodyStyle~~ | Style of card body, please use `styles.body` instead | CSSProperties | - | - | × |
 | variant | Variants of Card | `outlined` \| `borderless` | `outlined` | 5.24.0 | 5.24.0 |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.14.0 |
 | cover | Card cover | ReactNode | - |  | × |
 | defaultActiveTabKey | Initial active TabPane's key, if `activeTabKey` is not set | string | `The key of first tab` |  | × |
 | extra | Content to render in the top-right corner of the card | ReactNode | - |  | × |
 | hoverable | Lift up when hovering card | boolean | false |  | × |
-| ~~headStyle~~ | Style of card head, please use `styles.header` instead | CSSProperties | - | - | × |
 | loading | Shows a loading indicator while the contents of the card are being fetched | boolean | false |  | × |
-| size | Size of card | `medium` \| `small` | `medium` |  | × |
+| size | Size of card | `small` \| `medium` \| `large` | `medium` |  | × |
 | tabBarExtraContent | Extra content in tab bar | ReactNode | - |  | × |
 | tabList | List of TabPane's head | [TabItemType](/components/tabs#tabitemtype)[] | - |  | × |
 | tabProps | [Tabs](/components/tabs/#tabs) | - | - |  | × |
@@ -10256,7 +10109,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | autoplaySpeed | Delay between each auto scroll (in milliseconds) | number | 3000 |  | × |
 | adaptiveHeight | Adjust the slide's height automatically | boolean | false |  | × |
 | dotPlacement | The position of the dots, which can be one of `top` `bottom` `start` `end` | string | `bottom` |  | × |
-| ~~dotPosition~~ | The position of the dots, which can be one of `top` `bottom` `left` `right` `start` `end`, Please use `dotPlacement` instead | string | `bottom` |  | × |
 | dots | Whether to show the dots at the bottom of the gallery, `object` for `dotsClass` | boolean \| { className?: string } | true |  | × |
 | draggable | Enable scrollable via dragging on desktop | boolean | false |  | × |
 | fade | Whether to use fade transition | boolean | false |  | × |
@@ -10335,8 +10187,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Show clear button | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: Support object type | `clearIcon`: 6.4.0 |
-| ~~autoClearSearchValue~~ | Whether the current search will be cleared on selecting an item. Only applies when `multiple` is `true` | boolean | true | 5.9.0 | × |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 | changeOnSelect | Change value on each selection if set to true, see above demo for details | boolean | false |  | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultOpen | Initial visible of cascader popup | boolean | - |  | × |
@@ -10344,11 +10194,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | disabled | Whether disabled select | boolean | false |  | × |
 | displayRender | The render function of displaying selected options | (label, selectedOptions) => ReactNode | label => label.join(`/`) | `multiple`: 4.18.0 | × |
 | tagRender | Custom render function for tags in `multiple` mode | (label: string, onClose: function, value: string) => ReactNode | - |  | × |
-| ~~popupClassName~~ | The additional className of popup overlay, use `classNames.popup.root` instead | string | - | 4.23.0 | × |
-| ~~dropdownClassName~~ | The additional className of popup overlay, please use `classNames.popup.root` instead | string | - | - | × |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (menus: ReactNode) => ReactNode | - | 4.4.0 | × |
 | popupRender | Customize dropdown content | (menus: ReactNode) => ReactNode | - |  | × |
-| ~~dropdownStyle~~ | The style of dropdown menu, use `styles.popup.root` instead | CSSProperties | - |  | × |
 | expandIcon | Customize the current item expand icon | ReactNode | - | 4.4.0 | 6.3.0 |
 | expandTrigger | expand current item when click or hover, one of `click` `hover` | string | `click` |  | × |
 | fieldNames | Custom field name for label and value and children | object | { label: `label`, value: `value`, children: `children` } |  | × |
@@ -10364,7 +10210,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | placeholder | The input placeholder | string | - |  | × |
 | placement | Use preset popup align config from builtinPlacements | `bottomLeft` `bottomRight` `topLeft` `topRight` | `bottomLeft` | 4.17.0 | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
-| ~~showArrow~~ | Whether to show the arrow icon, please use `suffixIcon={null}` instead | boolean | true | - | × |
 | showSearch | Whether show search input in single mode | boolean \| [Object](#showsearch) | false |  | `searchIcon`: 6.4.0 |
 | size | The input size | `large` \| `medium` \| `small` | `medium` |  | × |
 | status | Set validation status | 'error' \| 'warning' | - | 4.19.0 | × |
@@ -10374,16 +10219,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | variant | Variants of selector | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | onChange | Callback when finishing cascader select | (value, selectedOptions) => void | - |  | × |
 | onClear | Called when clear | () => void | - | - | × |
-| ~~onDropdownVisibleChange~~ | Callback when popup shown or hidden, use `onOpenChange` instead | (value) => void | - | 4.17.0 | × |
 | onOpenChange | Callback when popup shown or hidden | (value) => void | - |  | × |
-| ~~onPopupVisibleChange~~ | Callback when popup shown or hidden, please use `onOpenChange` instead | (value) => void | - | - | × |
 | multiple | Support multiple or not | boolean | - | 4.17.0 | × |
 | removeIcon | The custom remove icon | ReactNode | - |  | 6.4.0 |
 | showCheckedStrategy | The way to show selected items in the box (only effective when `multiple` is `true`). `Cascader.SHOW_CHILD`: just show child treeNode. `Cascader.SHOW_PARENT`: just show parent treeNode (when all child treeNode under the parent treeNode are checked) | `Cascader.SHOW_PARENT` \| `Cascader.SHOW_CHILD` | `Cascader.SHOW_PARENT` | 4.20.0 | × |
-| ~~searchValue~~ | Set search value, Need work with `showSearch` | string | - | 4.17.0 | × |
-| ~~onSearch~~ | The callback function triggered when input changed | (search: string) => void | - | 4.17.0 | × |
-| ~~dropdownMenuColumnStyle~~ | The style of the drop-down menu column, use `styles.popup.listItem` instead | CSSProperties | - |  | × |
-| ~~popupMenuColumnStyle~~ | The style of the drop-down menu column, use `styles.popup.listItem` instead | CSSProperties | - |  | × |
 | optionRender | Customize the rendering dropdown options | (option: Option) => React.ReactNode | - | 5.16.0 | × |
 
 ### showSearch
@@ -10560,11 +10399,9 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | collapsible | Specify how to trigger Collapse. Either by clicking icon or by clicking any area in header or disable collapse functionality itself | `header` \| `icon` \| `disabled` | - | 4.9.0 | × |
 | defaultActiveKey | Key of the initial active panel | string\[] \| string <br/> number\[] \| number | - |  | × |
-| ~~destroyInactivePanel~~ | Destroy Inactive Panel | boolean | false |  | × |
 | destroyOnHidden | Destroy Inactive Panel | boolean | false | 5.25.0 | × |
 | expandIcon | Customize the collapse expand icon | (panelProps) => ReactNode | - |  | 5.15.0 |
 | expandIconPlacement | Set expand icon placement | `start` \| `end` | `start` | - | × |
-| ~~expandIconPosition~~ | Set expand icon position, Please use `expandIconPlacement` instead | `start` \| `end` | - | 4.21.0 | × |
 | ghost | Make the collapse borderless and its background transparent | boolean | false | 4.4.0 | × |
 | size | Set the size of collapse | `large` \| `medium` \| `small` | `medium` | 5.2.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -10651,7 +10488,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | disabled | Disable ColorPicker | boolean | - |  | × |
 | disabledAlpha | Disable Alpha | boolean | - | 5.8.0 | × |
 | disabledFormat | Disable format of color | boolean | - | 5.22.0 | × |
-| ~~destroyTooltipOnHide~~ | Whether destroy dom when close | `boolean` | false | 5.7.0 | × |
 | destroyOnHidden | Whether destroy dom when close | `boolean` | false | 5.25.0 | × |
 | format | Format of color | `rgb` \| `hex` \| `hsb` | - |  | × |
 | mode | Configure single or gradient color | `'single' \| 'gradient' \| ('single' \| 'gradient')[]` | `single` | 5.20.0 | × |
@@ -10820,8 +10656,6 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 | variant | Set variant of data entry components | `outlined` \| `filled` \| `borderless` | - | 5.19.0 |
 | virtual | Disable virtual scroll when set to `false` | boolean | - | 4.3.0 |
 | warning | Config warning level, when `strict` is `false`, it will aggregate deprecated information into a single message | { strict: boolean } | - | 5.10.0 |
-| ~~autoInsertSpaceInButton~~ | Button auto spacing config, please use `button={{ autoInsertSpace: boolean }}` instead | boolean | - | - |
-| ~~dropdownMatchSelectWidth~~ | Determine whether the dropdown menu and the select input are the same width, please use `popupMatchSelectWidth` instead | boolean | - | - |
 
 ### ConfigProvider.config() {#config}
 
@@ -10994,6 +10828,66 @@ In production mode of Vite, default exports from cjs file should be used like th
 3. `message.config({ prefixCls: 'prefix-3' })`
 
 ---
+Title: ContextMenu
+URL: https://www.ylib.design/components/context-menu.md
+---
+
+## When To Use
+
+Use ContextMenu to show a command menu when the user right-clicks a region or element. The popup follows the cursor position.
+
+- Collect a group of commands related to the current area.
+- Compared with [Dropdown](/components/dropdown), the trigger is always right-click, so you do not need to set `trigger`.
+- Prefer Select for choosing form values and ContextMenu for command groups.
+
+## Examples
+
+<demo src="./demo/basic.tsx">Basic</demo>
+<demo src="./demo/extra.tsx">Extra node</demo>
+<demo src="./demo/sub-menu.tsx">Cascading menu</demo>
+<demo src="./demo/event.tsx">Click event</demo>
+<demo src="./demo/custom.tsx">Custom dropdown</demo>
+<demo src="./demo/overlay-open.tsx">The way of hiding menu.</demo>
+<demo src="./demo/style-class.tsx">Custom semantic dom styling</demo>
+
+## API
+
+Common props ref：[Common props](/docs/react/common-props)
+
+`ContextMenu` aligns with [Dropdown](/components/dropdown) props, except `trigger` is omitted (always right-click).
+
+### ContextMenu
+
+| Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
+| --- | --- | --- | --- | --- | --- |
+| arrow | Whether the dropdown arrow should be visible | boolean \| { pointAtCenter: boolean } | false |  | × |
+| autoAdjustOverflow | Whether to adjust dropdown placement automatically when dropdown is off screen | boolean | true |  | × |
+| classNames | Customize class for each semantic structure inside the ContextMenu component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | dropdown |
+| disabled | Whether the dropdown menu is disabled | boolean | - |  | × |
+| destroyOnHidden | Whether destroy dropdown when hidden | boolean | false |  | × |
+| popupRender | Customize popup content | (menus: ReactNode) => ReactNode | - |  | × |
+| getPopupContainer | To set the container of the dropdown menu. The default is to create a div element in body, but you can reset it to the scrolling area and make a relative reposition. | (triggerNode: HTMLElement) => HTMLElement | () => document.body |  | × |
+| menu | The menu props | [MenuProps](/components/menu/#api) | - |  | × |
+| placement | Placement of popup menu: `top` `topLeft` `topRight` `bottom` `bottomLeft` `bottomRight` `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom` | string | `bottomLeft` |  | × |
+| styles | Customize inline style for each semantic structure inside the ContextMenu component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | dropdown |
+| open | Whether the dropdown menu is currently open | boolean | - |  | × |
+| onOpenChange | Called when the open state is changed. Not trigger when hidden by click item | (open: boolean, info: { source: 'trigger' \| 'menu' }) => void | - |  | × |
+
+## Note
+
+Please ensure that the child node of `ContextMenu` accepts `onContextMenu` events. The pop-up menu position will follow the right-click position.
+
+## Semantic DOM
+
+<demo src="./demo/_semantic.tsx" simplify="true"></demo>
+
+## Design Token
+
+Styles are reused from Dropdown. Token names are the same as [Dropdown](/components/dropdown#design-token).
+
+<ComponentTokenTable component="Dropdown"></ComponentTokenTable>
+
+---
 Title: DatePicker
 URL: https://www.ylib.design/components/date-picker.md
 ---
@@ -11076,7 +10970,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Customize clear button | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: Support object type | 6.4.0 |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 | className | The picker className | string | - |  | DatePicker: 5.7.0, RangePicker: 5.11.0 |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | DatePicker: 5.25.0, RangePicker: 5.25.0 |
 | dateRender | Custom rendering function for date cells, >= 5.4.0 use `cellRender` instead. | function(currentDate: dayjs, today: dayjs) => React.ReactNode | - | < 5.4.0 | × |
@@ -11085,10 +10978,8 @@ The following APIs are shared by DatePicker, RangePicker.
 | defaultOpen | Initial open state of picker | boolean | - |  | × |
 | disabled | Determine whether the DatePicker is disabled | boolean | false |  | × |
 | disabledDate | Specify the date that cannot be selected | (currentDate: dayjs, info: { from?: dayjs, type: Picker }) => boolean | - | `info`: 5.14.0 | × |
-| ~~dropdownClassName~~ | The className of popup calendar, please use `classNames.popup.root` instead | string | - | - | × |
 | format | To set the date format, support multi-format matching when it is an array, display the first one shall prevail. refer to [dayjs#format](https://day.js.org/docs/en/display/format). for example: [Custom Format](#date-picker-demo-format) | [formatType](#formattype) | [@rc-component/picker](https://github.com/react-component/picker/blob/f512f18ed59d6791280d1c3d7d37abbb9867eb0b/src/utils/uiUtil.ts#L155-L177) |  | × |
 | order | Auto order date when multiple or range selection | boolean | true | 5.14.0 | × |
-| ~~popupClassName~~ | To customize the className of the popup calendar, use `classNames.popup.root` instead | string | - | 4.23.0 | × |
 | preserveInvalidOnBlur | Don't clear the input on blur even when the typed value is invalid | boolean | false | 5.14.0 | × |
 | getPopupContainer | To set the container of the floating layer, while the default is to create a `div` element in `body` | function(trigger) | - |  | × |
 | inputReadOnly | Set the `readonly` attribute of the input tag (avoids virtual keyboard on touch devices) | boolean | false |  | × |
@@ -11103,7 +10994,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | picker | Set picker type | `date` \| `week` \| `month` \| `quarter` \| `year` | `date` | `quarter`: 4.1.0 | × |
 | placeholder | The placeholder of date input | string \| \[string,string] | - |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
-| ~~popupStyle~~ | To customize the style of the popup calendar, use `styles.popup.root` instead | CSSProperties | {} |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
 | presets | The preset ranges for quick selection, Since `5.8.0`, preset value supports callback function. | { label: React.ReactNode, value: Dayjs \| (() => Dayjs) }\[] | - |  | × |
 | prevIcon | The custom prev icon | ReactNode | - | 4.17.0 | × |
@@ -11120,7 +11010,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | onClear | Callback when click the clear button | () => void | - | 6.5.0 | × |
 | onOpenChange | Callback function, can be executed whether the popup calendar is popped up or closed | function(open) | - |  | × |
 | onPanelChange | Callback when picker panel mode is changed | function(value, mode) | - |  | × |
-| ~~onSelect~~ | Callback when a date is selected, please use `onCalendarChange` instead | function(value) | - | - | × |
 
 ### Common Methods
 
@@ -11142,7 +11031,6 @@ The following APIs are shared by DatePicker, RangePicker.
 | renderExtraFooter | Render extra footer in panel | (mode) => React.ReactNode | - |  |
 | showNow | Show the fast access of current datetime | boolean | - | 4.4.0 |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](/components/time-picker/#api) |  |
-| ~~showTime.defaultValue~~ | Use `showTime.defaultOpenValue` instead | [dayjs](https://day.js.org/) | dayjs() | 5.27.3 |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | [dayjs](https://day.js.org/) | dayjs() |  |
 | showWeek | Show week info when in DatePicker | boolean | false | 5.14.0 |
 | value | To set date | [dayjs](https://day.js.org/) | - |  |
@@ -11217,9 +11105,8 @@ Added in `4.1.0`.
 | pickerValue | Panel date. Used for controlled switching of panel date. Work with `onPanelChange` | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - | 5.14.0 | × |
 | presets | The preset ranges for quick selection, Since `5.8.0`, preset value supports callback function. | { label: React.ReactNode, value: \[(Dayjs \| (() => Dayjs)), (Dayjs \| (() => Dayjs))] }\[] | - |  | × |
 | renderExtraFooter | Render extra footer in panel | () => React.ReactNode | - |  | × |
-| separator | Set separator between inputs | React.ReactNode | `<SwapRightOutlined />` |  | 6.3.0 |
+| separator | Set separator between inputs | React.ReactNode | `<ArrowRight />` |  | 6.3.0 |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](/components/time-picker/#api) |  | × |
-| ~~showTime.defaultValue~~ | Use `showTime.defaultOpenValue` instead | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | \[dayjs(), dayjs()] | 5.27.3 | × |
 | showTime.defaultOpenValue | To set default time of selected date, [demo](#date-picker-demo-disabled-date) | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | \[dayjs(), dayjs()] |  | × |
 | value | To set date | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | onCalendarChange | Callback function, can be executed when the start time or the end time of the range is changing. `info` argument is added in 4.4.0 | function(dates: \[dayjs, dayjs], dateStrings: \[string, string], info: { range:`start`\|`end` }) | - |  | × |
@@ -11382,10 +11269,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | Change default props `colon` value of Descriptions.Item. Indicates whether the colon after the label is displayed | boolean | true |  | × |
 | column | The number of `DescriptionItems` in a row, could be an object (like `{ xs: 8, sm: 16, md: 24}`, but must have `bordered={true}`) or a number | number \| [Record<Breakpoint, number>](https://github.com/yuce-design/yuce-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
-| ~~contentStyle~~ | Customize content style, Please use `styles.content` instead | CSSProperties | - | 4.10.0 | × |
 | extra | The action area of the description list, placed at the top-right | ReactNode | - | 4.5.0 | × |
 | items | Describe the contents of the list item | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
-| ~~labelStyle~~ | Customize label style, Please use `styles.label` instead | CSSProperties | - | 4.10.0 | × |
 | layout | Define description layout | `horizontal` \| `vertical` | `horizontal` |  | × |
 | size | Set the size of the list. Can be set to `medium`,`small`, or not filled | `large` \| `medium` \| `small` | `large` |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.23.0 |
@@ -11395,9 +11280,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| ~~contentStyle~~ | Customize content style, Please use `styles.content` instead | CSSProperties | - | 4.9.0 |
 | label | The description of the content | ReactNode | - |  |
-| ~~labelStyle~~ | Customize label style, Please use `styles.label` instead | CSSProperties | - | 4.9.0 |
 | span | The number of columns included(`filled` Fill the remaining part of the current row) | number \| `filled` \| [Screens](/components/grid#col) | 1 | `screens: 5.9.0`, `filled: 5.22.0` |
 
 > The number of span Description.Item. Span={2} takes up the width of two DescriptionItems. When both `style` and `labelStyle`(or `contentStyle`) configured, both of them will work. And next one will overwrite first when conflict.
@@ -11441,12 +11324,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | dashed | Whether line is dashed | boolean | false |  | × |
 | orientation | Whether line is horizontal or vertical | `horizontal` \| `vertical` | `horizontal` | - | × |
-| ~~orientationMargin~~ | The margin-left/right between the title and its closest border, while the `titlePlacement` should not be `center`, If a numeric value of type `string` is provided without a unit, it is assumed to be in pixels (px) by default. | string \| number | - |  | × |
 | plain | Divider text show as plain style | boolean | false | 4.2.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | size | The size of divider. Only valid for horizontal layout | `small` \| `medium` \| `large` | - | 5.25.0 | × |
 | titlePlacement | The position of title inside divider | `start` \| `end` \| `center` | `center` | - | × |
-| ~~type~~ | The direction type of divider | `horizontal` \| `vertical` | `horizontal` | - | × |
 | variant | Whether line is dashed, dotted or solid | `dashed` \| `dotted` \| `solid` | solid | 5.20.0 | × |
 | vertical | Orientation, Simultaneously configure with `orientation` and prioritize `orientation` | boolean | false | - | × |
 
@@ -11501,28 +11382,17 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | afterOpenChange | Callback after the animation ends when switching drawers | function(open) | - |  | × |
-| ~~bodyStyle~~ | Style of the drawer body, please use `styles.body` instead | CSSProperties | - | - | × |
 | className | Config Drawer Panel className. Use `rootClassName` if want to config top DOM style | string | - |  | 5.7.0 |
 | classNames | Customize class for each semantic structure inside the Drawer component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.10.0 |
 | closable | Whether to show a close button. The position can be configured with `placement` | boolean \| { closeIcon?: React.ReactNode; disabled?: boolean; placement?: 'start' \| 'end' } | true | placement: 5.28.0 | 5.15.0, placement: 6.1.1 |
-| ~~contentWrapperStyle~~ | Style of the drawer wrapper, please use `styles.wrapper` instead | CSSProperties | - | - | × |
-| ~~destroyOnClose~~ | Whether to unmount child components on closing drawer or not | boolean | false |  | × |
-| ~~destroyInactivePanel~~ | Whether to unmount child components on closing drawer or not, please use `destroyOnHidden` instead | boolean | false | - | × |
 | destroyOnHidden | Whether to unmount child components on closing drawer or not | boolean | false | 5.25.0 | × |
-| ~~drawerStyle~~ | Style of the drawer panel, please use `styles.section` instead | CSSProperties | - | - | × |
 | extra | Extra actions area at corner | ReactNode | - | 4.17.0 | × |
-| footer | The footer for Drawer | ReactNode | - |  | × |
-| ~~footerStyle~~ | Style of the drawer footer, please use `styles.footer` instead | CSSProperties | - | - | × |
 | forceRender | Pre-render Drawer component forcibly | boolean | false |  | × |
 | focusable | Configuration for focus management in the Drawer | `{ trap?: boolean, focusTriggerAfterClose?: boolean }` | - | 6.2.0 | 6.4.0 |
 | getContainer | mounted node and display window for Drawer | HTMLElement \| () => HTMLElement \| Selectors \| false | body |  | × |
-| ~~headerStyle~~ | Style of the drawer header part, please use `styles.header` instead | CSSProperties | - |  | × |
-| ~~height~~ | Placement is `top` or `bottom`, height of the Drawer dialog, please use `size` instead | string \| number | 378 |  | × |
 | keyboard | Whether support press esc to close | boolean | true |  | × |
 | loading | Show the Skeleton | boolean | false | 5.17.0 | × |
 | mask | Mask effect | boolean \| `{ enabled?: boolean, blur?: boolean, closable?: boolean }` | true | mask.closable: 6.3.0 | 6.0.0, mask.closable: 6.3.0 |
-| ~~maskClosable~~ | Clicking on the mask (area outside the Drawer) to close the Drawer or not | boolean | true |  | × |
-| ~~maskStyle~~ | Style of the drawer mask, please use `styles.mask` instead | CSSProperties | - | - | × |
 | maxSize | Maximum size (width or height depending on `placement`) when resizable | number | - | 6.0.0 | × |
 | open | Whether the Drawer dialog is visible or not | boolean | false |  | × |
 | placement | The placement of the Drawer | `top` \| `right` \| `bottom` \| `left` | `right` |  | × |
@@ -11533,7 +11403,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | style | Style of Drawer panel. Use `styles.body` if want to config body only | CSSProperties | - |  | 5.7.0 |
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | The title for Drawer | ReactNode | - |  | × |
-| ~~width~~ | Width of the Drawer dialog, please use `size` instead | string \| number | 378 |  | × |
 | zIndex | The `z-index` of the Drawer | number | 1000 |  | × |
 | onClose | Specify a callback that will be called when a user clicks mask, close button or Cancel button | function(e) | - |  | × |
 | drawerRender | Custom drawer content render | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
@@ -11561,7 +11430,7 @@ URL: https://www.ylib.design/components/dropdown.md
 
 ## When To Use
 
-When there are more than a few options to choose from, you can wrap them in a `Dropdown`. By hovering or clicking on the trigger, a dropdown menu will appear, which allows you to choose an option and execute the relevant action.
+When there are more than a few options to choose from, you can wrap them in a `Dropdown`. By hovering or clicking on the trigger, a dropdown menu will appear, which allows you to choose an option and execute the relevant action. For a dedicated right-click menu, see [ContextMenu](/components/context-menu).
 
 ## Examples
 
@@ -11595,14 +11464,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | autoAdjustOverflow | Whether to adjust dropdown placement automatically when dropdown is off screen | boolean | true | 5.2.0 | × |
 | classNames | Customize class for each semantic structure inside the Dropdown component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | disabled | Whether the dropdown menu is disabled | boolean | - |  | × |
-| ~~destroyPopupOnHide~~ | Whether destroy dropdown when hidden, use `destroyOnHidden` instead | boolean | false |  | × |
 | destroyOnHidden | Whether destroy dropdown when hidden | boolean | false | 5.25.0 | × |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (menus: ReactNode) => ReactNode | - | 4.24.0 | × |
 | popupRender | Customize popup content | (menus: ReactNode) => ReactNode | - | 5.25.0 | × |
 | getPopupContainer | To set the container of the dropdown menu. The default is to create a div element in body, but you can reset it to the scrolling area and make a relative reposition. [Example on CodePen](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | (triggerNode: HTMLElement) => HTMLElement | () => document.body |  | × |
 | menu | The menu props | [MenuProps](/components/menu/#api) | - |  | × |
-| ~~overlayClassName~~ | The class name of the dropdown root element, please use `classNames.root` instead | string | - |  | × |
-| ~~overlayStyle~~ | The style of the dropdown root element, please use `styles.root` instead | CSSProperties | - |  | × |
 | placement | Placement of popup menu: `top` `topLeft` `topRight` `bottom` `bottomLeft` `bottomRight` `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom` | string | `bottomLeft` | `left` `leftTop` `leftBottom` `right` `rightTop` `rightBottom`: 6.5.0 | × |
 | styles | Customize inline style for each semantic structure inside the Dropdown component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | trigger | The trigger mode which executes the dropdown action. Note that hover can't be used on touchscreens | Array&lt;`click`\|`hover`\|`contextMenu`> | \[`hover`] |  | × |
@@ -11712,8 +11577,8 @@ Common props ref: [Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- |
 | autoSize | `autoSize` attribute of textarea | boolean \| &#123; minRows: number, maxRows: number &#125; | - | - |
 | editing | Whether it is editing | boolean | false | - |
-| enterIcon | Custom "enter" icon in the edit field (passing `null` removes the icon) | ReactNode | &lt;EnterOutlined /&gt; | - |
-| icon | Custom editable icon | ReactNode | &lt;EditOutlined /&gt; | - |
+| enterIcon | Custom "enter" icon in the edit field (passing `null` removes the icon) | ReactNode | &lt;CornerDownLeft /&gt; | - |
+| icon | Custom editable icon | ReactNode | &lt;Pencil /&gt; | - |
 | maxLength | `maxLength` attribute of textarea | number | - | - |
 | tooltip | Custom tooltip text, hide when it is false | ReactNode | `Edit` | - |
 | text | Edit text, specify the editing content instead of using the children implicitly | string | - | - |
@@ -11783,7 +11648,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | description | Customize description | ReactNode | - |  | × |
 | image | Customize image. Will treat as image url when string provided | ReactNode | `Empty.PRESENTED_IMAGE_DEFAULT` |  | 5.27.0 |
-| ~~imageStyle~~ | The style of image, please use `styles.image` instead | CSSProperties | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.23.0 |
 
 ## Built-in images
@@ -11913,7 +11777,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | icon | Set the icon component of button | ReactNode | - |  | FloatButton: ×, BackTop: 5.27.0 |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | content | Text and other | ReactNode | - |  | × |
-| ~~description~~ | Please use `content` instead | ReactNode | - |  | × |
 | tooltip | The text shown in the tooltip | ReactNode \| [TooltipProps](/components/tooltip#api) | - | TooltipProps: 5.25.0 | × |
 | type | Setting button type | `default` \| `primary` | `default` |  | × |
 | shape | Setting button shape | `circle` \| `square` | `circle` |  | × |
@@ -11930,7 +11793,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | open | Whether the menu is visible or not, use it with trigger | boolean | - |  | × |
-| closeIcon | Customize close button icon | React.ReactNode | `<CloseOutlined />` |  | 5.16.0 |
+| closeIcon | Customize close button icon | React.ReactNode | `<X />` |  | 5.16.0 |
 | placement | Customize menu animation placement | `top` \| `left` \| `right` \| `bottom` | `top` | 5.21.0 | × |
 | shape | Setting button shape of children | `circle` \| `square` | `circle` |  | × |
 | trigger | Which action can trigger menu open/close | `click` \| `hover` | - |  | × |
@@ -12801,226 +12664,6 @@ The breakpoints of responsive grid follow [BootStrap 4 media queries rules](http
 <ComponentTokenTable component="Grid"></ComponentTokenTable>
 
 ---
-Title: Icon
-URL: https://www.ylib.design/components/icon.md
----
-
-## How to use
-
-Before using icons, you need to install the [@yuce-design/icons](https://github.com/yuce-design/yuce-design-icons) package:
-
-<InstallDependencies npm='npm install @yuce-design/icons@6.x --save' yarn='yarn add @yuce-design/icons@6.x' pnpm='pnpm install @yuce-design/icons@6.x --save' bun='bun add @yuce-design/icons@6.x'></InstallDependencies>
-
-
-:::info{title=Tips}
-Remember to use `@yuce-design/icons@6.x` with `antd@6.x`, see: [#53275](https://github.com/yuce-design/yuce-design/issues/53275#issuecomment-2747448317)
-:::
-
-## List of icons
-
-<IconSearch></IconSearch>
-
-## Examples
-
-
-<demo src="./demo/basic.tsx">Basic</demo>
-<demo src="./demo/two-tone.tsx">Two-tone icon and colorful icon</demo>
-<demo src="./demo/custom.tsx">Custom Icon</demo>
-<demo src="./demo/iconfont.tsx">Use iconfont.cn</demo>
-<demo src="./demo/scriptUrl.tsx">Multiple resources from iconfont.cn</demo>
-
-## API
-
-### Common Icon
-
-| Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| className | The className of Icon | string | - |  | × |
-| rotate | Rotate by n degrees (not working in IE9) | number | - |  | × |
-| spin | Rotate icon with animation | boolean | false |  | × |
-| style | The style properties of icon, like `fontSize` and `color` | CSSProperties | - |  | × |
-| twoToneColor | Only supports the two-tone icon. Specify the primary color, or primary and secondary colors | string \| \[string, string] | - |  | × |
-
-We still have three different themes for icons, icon component name is the icon name suffixed by the theme name.
-
-```jsx
-import { StarOutlined, StarFilled, StarTwoTone } from '@yuce-design/icons';
-
-<StarOutlined />
-<StarFilled />
-<StarTwoTone twoToneColor="#eb2f96" />
-```
-
-### Custom Icon
-
-| Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| component | The component used for the root node | ComponentType&lt;CustomIconComponentProps> | - |  | × |
-| rotate | Rotate degrees (not working in IE9) | number | - |  | × |
-| spin | Rotate icon with animation | boolean | false |  | × |
-| style | The style properties of icon, like `fontSize` and `color` | CSSProperties | - |  | × |
-
-### About SVG icons
-
-We introduced SVG icons in version `3.9.0`, replacing font icons. This has the following benefits:
-
-- Complete offline usage of icons, without dependency on a CDN-hosted font icon file (No more empty square during downloading and no need to deploy icon font files locally either!)
-- Much more display accuracy on lower-resolution screens
-- The ability to choose icon color
-- No need to change built-in icons with overriding styles by providing more props in component
-
-More discussion of SVG icon reference at [#10353](https://github.com/yuce-design/yuce-design/issues/10353).
-
-> ⚠️ Given the extra bundle size caused by all SVG icons imported in 3.9.0, we will provide a new API to allow developers to import icons as needed, you can track [#12011](https://github.com/yuce-design/yuce-design/issues/12011) for updates.
->
-> While you wait, you can use [webpack plugin](https://github.com/Beven91/webpack-ant-icon-loader) from the community to chunk the icon file.
-
-The properties `theme`, `component` and `twoToneColor` were added in `3.9.0`. The best practice is to pass the property `theme` to every `<Icon />` component.
-
-```jsx
-import { MessageOutlined } from '@yuce-design/icons';
-
-<MessageOutlined style={{ fontSize: '16px', color: '#08c' }} />;
-```
-
-All the icons will render to `<svg>`. You can still set `style` and `className` for size and color of icons.
-
-```jsx
-<Icon type="message" style={{ fontSize: '16px', color: '#08c' }} theme="outlined" />
-```
-
-### Set TwoTone Color
-
-When using the two-tone icons, you can use the static methods `getTwoToneColor()` and `setTwoToneColor(colorString)` to specify the primary color.
-
-```jsx
-import { getTwoToneColor, setTwoToneColor } from '@yuce-design/icons';
-
-setTwoToneColor('#eb2f96');
-getTwoToneColor(); // #eb2f96
-```
-
-### Custom Font Icon
-
-We added a `createFromIconfontCN` function to help developer use their own icons deployed at [iconfont.cn](https://iconfont.cn/) in a convenient way.
-
-> This method is specified for [iconfont.cn](https://iconfont.cn/).
-
-```jsx
-import React from 'react';
-import { createFromIconfontCN } from '@yuce-design/icons';
-import ReactDOM from 'react-dom/client';
-
-const MyIcon = createFromIconfontCN({
-  scriptUrl: '//at.alicdn.com/t/font_8d5l8fzk5b87iudi.js', // generate in iconfont.cn
-});
-
-ReactDOM.createRoot(mountNode).render(<MyIcon type="icon-example" />);
-```
-
-It creates a component that uses SVG sprites in essence.
-
-The following options are available:
-
-| Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| extraCommonProps | Define extra properties to the component | { \[key: string]: any } | {} |  | × |
-| scriptUrl | The URL generated by [iconfont.cn](https://iconfont.cn/) project. Support `string[]` after `@yuce-design/icons@4.1.0` | string \| string\[] | - |  | × |
-
-The property `scriptUrl` should be set to import the SVG sprite symbols.
-
-See [iconfont.cn documents](https://iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code) to learn about how to generate `scriptUrl`.
-
-### Custom SVG Icon
-
-You can import SVG icon as a react component by using `webpack` and [`@svgr/webpack`](https://www.npmjs.com/package/@svgr/webpack). `@svgr/webpack`'s `options` [reference](https://github.com/smooth-code/svgr#options).
-
-```js
-// webpack.config.js
-module.exports = {
-  // ... other config
-  test: /\.svg(\?v=\d+\.\d+\.\d+)?$/,
-  use: [
-    {
-      loader: 'babel-loader',
-    },
-    {
-      loader: '@svgr/webpack',
-      options: {
-        babel: false,
-        icon: true,
-      },
-    },
-  ],
-};
-```
-
-You can import SVG icon as a react component by using `vite` and [`vite-plugin-svgr`](https://www.npmjs.com/package/vite-plugin-svgr). `@svgr/webpack`'s `options` [reference](https://github.com/smooth-code/svgr#options).
-
-```js
-// vite.config.js
-export default defineConfig(() => ({
-  // ... other config
-  plugins: [svgr({ svgrOptions: { icon: true } })],
-}));
-```
-
-```jsx
-import React from 'react';
-import Icon from '@yuce-design/icons';
-import MessageSvg from 'path/to/message.svg'; // path to your '*.svg' file.
-
-// import MessageSvg from 'path/to/message.svg?react'; // use vite path to your '*.svg?react' file.
-import ReactDOM from 'react-dom/client';
-
-// in create-react-app:
-// import { ReactComponent as MessageSvg } from 'path/to/message.svg';
-
-ReactDOM.createRoot(mountNode).render(<Icon component={MessageSvg} />);
-```
-
-The following properties are available for the component:
-
-| Property | Description | Type | Readonly | Version | [Global Config](/components/config-provider#component-config) |
-| --- | --- | --- | --- | --- | --- |
-| className | The computed class name of the `svg` element | string | - |  | × |
-| fill | Define the color used to paint the `svg` element | string | `currentColor` |  | × |
-| height | The height of the `svg` element | string \| number | `1em` |  | × |
-| style | The computed style of the `svg` element | CSSProperties | - |  | × |
-| width | The width of the `svg` element | string \| number | `1em` |  | × |
-
-## Design Token
-
-<ComponentTokenTable component="Icon"></ComponentTokenTable>
-
-## FAQ
-
-### Why does icon style sometimes cause global style error? {#faq-icon-bad-style}
-
-Related issue: [#54391](https://github.com/yuce-design/yuce-design/issues/54391)
-
-When enable `layer`, icon style may deprioritize `@layer antd` and cause all components to be styled abnormally.
-
-This problem can be resolved by two steps below:
-
-1. use `@yuce-design/icons@6.x` with `antd@6.x`.
-2. stop to use static methods of `message`, `Modal` and `notification`. use hooks version or `App` provided instance.
-
-If you must use static methods, you can put any of icon components just under `App`, what helps to avoid style impact caused by static methods.
-
-```diff
-<StyleProvider layer>
-  <ConfigProvider>
-    <App>
-+     {/* any icon */}
-+     <RightOutlined />
-      {/* your pages */}
-    </App>
-  </ConfigProvider>
-</StyleProvider>
-```
-
----
 Title: Image
 URL: https://www.ylib.design/components/image.md
 ---
@@ -13087,12 +12730,9 @@ Other Property ref [&lt;img>](https://developer.mozilla.org/en-US/docs/Web/HTML/
 | closeIcon | Custom close icon | React.ReactNode | - |  |
 | cover | Custom preview mask | React.ReactNode \| [CoverConfig](#coverconfig) | - | CoverConfig support after v6.0 |
 | focusTrap | Whether to trap focus within the preview when open | boolean | true | 6.4.0 |
-| ~~destroyOnClose~~ | Destroy child elements on preview close (removed, no longer supported) | boolean | false |  |
-| ~~forceRender~~ | Force render preview image (removed, no longer supported) | boolean | - |  |
 | getContainer | Specify container for preview mounting; still full screen; false mounts at current location | string \| HTMLElement \| (() => HTMLElement) \| false | - |  |
 | imageRender | Custom preview content | (originalNode: React.ReactElement, info: { transform: [TransformType](#transformtype), image: [ImgInfo](#imginfo) }) => React.ReactNode | - |  |
 | mask | preview mask effect | boolean \| { enabled?: boolean, blur?: boolean, closable?: boolean } | true | mask.closable: 6.4.0 |
-| ~~maskClassName~~ | Thumbnail mask class name; please use 'classNames.cover' instead | string | - |  |
 | maxScale | Maximum zoom scale | number | 50 |  |
 | minScale | Minimum zoom scale | number | 1 |  |
 | movable | Whether the preview image can be dragged when it is larger than the viewport | boolean | true |  |
@@ -13101,11 +12741,8 @@ Other Property ref [&lt;img>](https://developer.mozilla.org/en-US/docs/Web/HTML/
 | scaleStep | Each step's zoom multiplier is 1 + scaleStep | number | 0.5 |  |
 | src | Custom preview src | string | - |  |
 | styles | Custom semantic structure styles | Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  |
-| ~~toolbarRender~~ | Custom toolbar; please use 'actionsRender' instead | (originalNode: React.ReactElement, info: Omit<ToolbarRenderInfoType, 'current' \| 'total'>) => React.ReactNode | - |  |
-| ~~visible~~ | Whether to show; please use 'open' instead | boolean | - |  |
 | onOpenChange | Callback when preview open state changes | (visible: boolean) => void | - |  |
 | onTransform | Callback for preview transform changes | { transform: [TransformType](#transformtype), action: [TransformAction](#transformaction) } | - |  |
-| ~~onVisibleChange~~ | Callback when 'visible' changes; please use 'onOpenChange' instead | (visible: boolean, prevVisible: boolean) => void | - |  |
 
 ### PreviewGroup
 
@@ -13125,24 +12762,18 @@ Other Property ref [&lt;img>](https://developer.mozilla.org/en-US/docs/Web/HTML/
 | countRender | Custom preview count render | (current: number, total: number) => React.ReactNode | - |  |
 | focusTrap | Whether to trap focus within the preview when open | boolean | true | 6.4.0 |
 | current | Index of the current preview image | number | - |  |
-| ~~forceRender~~ | Force render preview image (removed, no longer supported) | boolean | - |  |
 | getContainer | Specify container for preview mounting; still full screen; false mounts at current location | string \| HTMLElement \| (() => HTMLElement) \| false | - |  |
 | imageRender | Custom preview content | (originalNode: React.ReactElement, info: { transform: [TransformType](#transformtype), image: [ImgInfo](#imginfo), current: number }) => React.ReactNode | - |  |
 | mask | preview mask effect | boolean \| { enabled?: boolean, blur?: boolean, closable?: boolean } | true | mask.closable: 6.4.0 |
-| ~~maskClassName~~ | Thumbnail mask class name; please use 'classNames.cover' instead | string | - |  |
 | minScale | Minimum zoom scale | number | 1 |  |
 | maxScale | Maximum zoom scale | number | 50 |  |
 | movable | Whether the preview image can be dragged when it is larger than the viewport | boolean | true |  |
 | open | Whether to display preview | boolean | - |  |
-| ~~rootClassName~~ | Root DOM class name for preview; applies to both image and preview wrapper. Use 'classNames.root' instead | string | - |  |
 | styles | Custom semantic structure styles | Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  |
 | scaleStep | Each step's zoom multiplier is 1 + scaleStep | number | 0.5 |  |
-| ~~toolbarRender~~ | Custom toolbar; please use 'actionsRender' instead | (originalNode: React.ReactElement, info: ToolbarRenderInfoType) => React.ReactNode | - |  |
-| ~~visible~~ | Whether to show; please use 'open' instead | boolean | - |  |
 | onOpenChange | Callback when preview open state changes, includes current preview index | (visible: boolean, info: { current: number }) => void | - |  |
 | onChange | Callback when changing preview image | (current: number, prevCurrent: number) => void | - |  |
 | onTransform | Callback for preview transform changes | { transform: [TransformType](#transformtype), action: [TransformAction](#transformaction) } | - |  |
-| ~~onVisibleChange~~ | Callback when 'visible' changes; please use 'onOpenChange' instead | (visible: boolean, prevVisible: boolean, current: number) => void | - |  |
 
 ## Interface
 
@@ -13276,10 +12907,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
-| ~~addonAfter~~ | The label text displayed after (on the right side of) the input field, please use Space.Compact instead | ReactNode | - |  | × |
-| ~~addonBefore~~ | The label text displayed before (on the left side of) the input field, please use Space.Compact instead | ReactNode | - |  | × |
 | allowClear | Whether to show a clear icon to remove input content | boolean \| { clearIcon: ReactNode, disabled?: boolean } | - | disabled: 6.4.0 | 5.15.0 |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | 4.5.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-input), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-input), string> | - | 5.4.0 | 5.7.0 |
 | count | Character count config | [CountConfig](#countconfig) | - | 5.10.0 | × |
 | defaultValue | The initial input content | string | - |  | × |
@@ -13348,7 +12976,7 @@ Supports all props of `Input`.
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | classNames | Semantic DOM class | Record<[SemanticDOM](#semantic-password), string> | - | 5.4.0 | 6.4.0 |
-| iconRender | Custom toggle button | (visible) => ReactNode | (visible) => (visible ? &lt;EyeOutlined /> : &lt;EyeInvisibleOutlined />) | 4.3.0 | 6.4.0 |
+| iconRender | Custom toggle button | (visible) => ReactNode | (visible) => (visible ? &lt;Eye /> : &lt;EyeOff />) | 4.3.0 | 6.4.0 |
 | styles | Semantic DOM style | Record<[SemanticDOM](#semantic-password), CSSProperties> | - | 5.4.0 | 6.4.0 |
 | visibilityToggle | Whether show toggle button or control password visible | boolean \| [VisibilityToggle](#visibilitytoggle) | true |  | × |
 
@@ -13459,8 +13087,6 @@ Common props ref：[Common props](/docs/react/common-props)
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
-| ~~addonAfter~~ | The label text displayed after (on the right side of) the input field, please use Space.Compact instead | ReactNode | - | 4.17.0 | × |
-| ~~addonBefore~~ | The label text displayed before (on the left side of) the input field, please use Space.Compact instead | ReactNode | - | 4.17.0 | × |
 | changeOnBlur | Trigger `onChange` when blur. e.g. reset value in range by blur | boolean | true | 5.11.0 | × |
 | changeOnWheel | Allows control with mouse wheel | boolean | - | 5.14.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
@@ -13489,7 +13115,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | onChange | The callback triggered when the value is changed | function(value: number \| string \| null) | - | - | × |
 | onPressEnter | The callback function that is triggered when Enter key is pressed | function(e) | - | - | × |
 | onStep | The callback function that is triggered when click up or down buttons / Keyboard / Wheel | (value: number, info: { offset: number, type: 'up' \| 'down', emitter: 'handler' \| 'keydown' \| 'wheel' }) => void | - |  | × |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 
 ## Ref
 
@@ -13861,7 +13486,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | mode | Type of menu | `vertical` \| `horizontal` \| `inline` | `vertical` |  | × |
 | multiple | Allows selection of multiple items | boolean | false |  | × |
 | openKeys | Array with the keys of currently opened sub-menus | string\[] | - |  | × |
-| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | ReactNode | `<EllipsisOutlined />` |  | × |
+| overflowedIndicator | Customized the ellipsis icon when menu is collapsed horizontally | ReactNode | `<Ellipsis />` |  | × |
 | selectable | Allows selecting menu items | boolean | true |  | × |
 | selectedKeys | Array with the keys of currently selected menu items | string\[] | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -14153,18 +13778,15 @@ Common props ref：[Common props](/docs/react/common-props)
 | centered | Centered Modal | boolean | false |  | 5.24.0 |
 | classNames | Customize class for each semantic structure inside the Modal component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.10.0 |
 | closable | Whether a close (x) button is visible on top right or not | boolean \| [ClosableType](#closabletype) | true | - | 5.16.0 |
-| closeIcon | Custom close icon. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | &lt;CloseOutlined /> |  | 5.14.0 |
+| closeIcon | Custom close icon. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | &lt;X /> |  | 5.14.0 |
 | confirmLoading | Whether to apply loading visual effect for OK button or not | boolean | false |  | × |
-| ~~destroyOnClose~~ | Whether to unmount child components on onClose | boolean | false |  | × |
 | destroyOnHidden | Whether to unmount child components on onClose | boolean | false | 5.25.0 | × |
-| ~~focusTriggerAfterClose~~ | Whether need to focus trigger element after dialog is closed. Please use `focusable.focusTriggerAfterClose` instead | boolean | true | 4.9.0 | × |
 | footer | Footer content, set as `footer={null}` when you don't need default buttons | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | (OK and Cancel buttons) | renderFunction: 5.9.0 | × |
 | forceRender | Force render Modal | boolean | false |  | × |
 | focusable | Configuration for focus management in the Modal | `{ trap?: boolean, focusTriggerAfterClose?: boolean }` | - | 6.2.0 | 6.4.0 |
 | getContainer | The mounted node for Modal but still display at fullscreen | HTMLElement \| () => HTMLElement \| Selectors \| false | document.body |  | × |
 | keyboard | Whether support press esc to close | boolean | true |  | × |
 | mask | Mask effect | boolean \| `{enabled?: boolean, blur?: boolean, closable?: boolean}` | true | mask.closable: 6.3.0 | 6.0.0, mask.closable: 6.3.0 |
-| ~~maskClosable~~ | Whether to close the modal dialog when the mask (area outside the modal) is clicked. Please use `mask.closable` instead. | boolean | true | - | × |
 | modalRender | Custom modal content render | (node: ReactNode) => ReactNode | - | 4.7.0 | × |
 | okButtonProps | The ok button props | [ButtonProps](/components/button/#api) | - |  | 6.0.0 |
 | okText | Text of the OK button | ReactNode | `OK` |  | × |
@@ -14203,7 +13825,6 @@ The items listed above are all functions, expecting a settings object as paramet
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | afterClose | Specify a function that will be called when modal is closed completely | function | - | 4.9.0 |
-| ~~autoFocusButton~~ | Specify which button to autofocus. Please use `focusable.autoFocusButton` instead | null \| `ok` \| `cancel` | `ok` |  |
 | cancelButtonProps | The cancel button props | [ButtonProps](/components/button/#api) | - |  |
 | cancelText | Text of the Cancel button with Modal.confirm | string | `Cancel` |  |
 | centered | Centered Modal | boolean | false |  |
@@ -14214,10 +13835,9 @@ The items listed above are all functions, expecting a settings object as paramet
 | focusable.autoFocusButton | Specify which button to autofocus | null \| `ok` \| `cancel` | `ok` | 6.2.0 |
 | footer | Footer content, set as `footer: null` when you don't need default buttons | ReactNode \| (originNode: ReactNode, extra: { OkBtn: React.FC, CancelBtn: React.FC }) => ReactNode | - | renderFunction: 5.9.0 |
 | getContainer | Return the mount node for Modal | HTMLElement \| () => HTMLElement \| Selectors \| false | document.body |  |
-| icon | Custom icon | ReactNode | &lt;ExclamationCircleFilled /> |  |
+| icon | Custom icon | ReactNode | &lt;CircleAlert /> |  |
 | keyboard | Whether support press esc to close | boolean | true |  |
 | mask | Mask effect | boolean \| `{enabled?: boolean, blur?: boolean, closable?: boolean}` | true |  |
-| ~~maskClosable~~ | Whether to close the modal dialog when the mask (area outside the modal) is clicked. Please use `mask.closable` instead. | boolean | false | - |
 | scrollLock | Whether to lock body scroll when modal opens | boolean | true | 6.5.0 |
 | okButtonProps | The ok button props | [ButtonProps](/components/button/#api) | - |  |
 | okText | Text of the OK button | string | `OK` |  |
@@ -14387,7 +14007,6 @@ The properties of config are as follows:
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | actions | Customized button group | ReactNode | - | 5.24.0 | × |
-| ~~btn~~ | Customized close button group, please use `actions` instead | ReactNode | - | - | × |
 | className | Customized CSS class | string | - | - | 5.7.0 |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | closable | Whether to show the close button | boolean \| [ClosableType](#closabletype) | true | - | × |
@@ -14399,7 +14018,6 @@ The properties of config are as follows:
 | icon | Customized icon | ReactNode | - | - | × |
 | key | The unique identifier of the Notification | string | - | - | × |
 | title | The title of notification box | ReactNode | - | 6.0.0 | × |
-| ~~message~~ | The title of notification box (deprecated), please use `title` instead | ReactNode | - | - | × |
 | placement | Position of Notification, can be one of `top` \| `topLeft` \| `topRight` \| `bottom` \| `bottomLeft` \| `bottomRight` | string | `topRight` | - | × |
 | role | The semantics of notification content recognized by screen readers. The default value is `alert`. When set as the default value, the screen reader will promptly interrupt any ongoing content reading and prioritize the notification content for immediate attention. | `alert \| status` | `alert` | 5.6.0 | × |
 | style | Customized inline style | [CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/e434515761b36830c3e58a970abf5186f005adac/types/react/index.d.ts#L794) | - | - | 5.7.0 |
@@ -14627,7 +14245,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | cancelButtonProps | The cancel button props | [ButtonProps](/components/button/#api) | - |  | × |
 | cancelText | The text of the Cancel button | string | `Cancel` |  | × |
 | disabled | Whether show popconfirm when click its childrenNode | boolean | false |  | × |
-| icon | Customize icon of confirmation | ReactNode | &lt;ExclamationCircleFilled /> |  | × |
+| icon | Customize icon of confirmation | ReactNode | &lt;CircleAlert /> |  | × |
 | okButtonProps | The ok button props | [ButtonProps](/components/button/#api) | - |  | × |
 | okText | The text of the Confirm button | string | `OK` |  | × |
 | okType | Button `type` of the Confirm button | string | `primary` |  | × |
@@ -14761,7 +14379,6 @@ Properties that shared by all types.
 | strokeLinecap | To set the style of the progress linecap | `round` \| `butt` \| `square`, see [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap) | `round` | - | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - | 6.0.0 | 6.0.0 |
 | success | Configs of successfully progress bar | { percent: number, strokeColor: string } | - | - | × |
-| ~~trailColor~~ | The color of unfilled part. Please use `railColor` instead | string | - | - | × |
 | type | To set the type, options: `line` `circle` `dashboard` | string | `line` | - | × |
 | size | Progress size | number \| \[number \| string, number] \| { width: number, height: number } \| "small" \| "medium" | "medium" | 5.3.0, Object: 5.18.0 | × |
 
@@ -14789,7 +14406,6 @@ Properties that shared by all types.
 | steps | The total step count. When passing an object, `count` refers to the number of steps, and `gap` refers to the distance between them. When passing a number, the default value for `gap` is 2. | number \| { count: number, gap: number } | - | 5.16.0 |
 | gapDegree | The gap degree of half circle, 0 ~ 295 | number | 75 | - |
 | gapPlacement | The gap placement, options: `top` `bottom` `start` `end` | string | `bottom` | - |
-| ~~gapPosition~~ | The gap position, options: `top` `bottom` `left` `right`, please use `gapPlacement` instead | string | `bottom` | - |
 | strokeWidth | To set the width of the dashboard progress, unit: percentage of the canvas width | number | 6 | - |
 
 ## Semantic DOM
@@ -15027,7 +14643,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Whether to allow clear when click again | boolean | true |  | × |
 | allowHalf | Whether to allow semi selection | boolean | false |  | × |
-| character | The custom character of rate | ReactNode \| (RateProps) => ReactNode | &lt;StarFilled /> | function(): 4.4.0 | × |
+| character | The custom character of rate | ReactNode \| (RateProps) => ReactNode | &lt;Star /> | function(): 4.4.0 | × |
 | count | Star count | number | 5 |  | × |
 | defaultValue | The default value | number | 0 |  | × |
 | disabled | If read only, unable to interact | boolean | false |  | × |
@@ -15170,51 +14786,39 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Customize clear icon | boolean \| { clearIcon?: ReactNode } | false | 5.8.0: Support object type | 6.4.0 |
-| ~~autoClearSearchValue~~ | Whether the current search will be cleared on selecting an item. Only applies when `mode` is set to `multiple` or `tags` | boolean | true |  | × |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 | classNames | Customize class for each semantic structure inside the Select component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultActiveFirstOption | Whether active first option by default | boolean | true |  | × |
 | defaultOpen | Initial open state of dropdown | boolean | - |  | × |
 | defaultValue | Initial selected option | string \| string\[] \| <br />number \| number\[] \| <br />LabeledValue \| LabeledValue\[] | - |  | × |
 | disabled | Whether disabled select | boolean | false |  | × |
-| ~~dropdownClassName~~ | The className of dropdown menu, please use `classNames.popup.root` instead | string | - | - | × |
-| ~~dropdownMatchSelectWidth~~ | Determine whether the popup menu and the select input are the same width, please use `popupMatchSelectWidth` instead | boolean \| number | true | - | × |
-| ~~popupClassName~~ | The className of dropdown menu, use `classNames.popup.root` instead | string | - | 4.23.0 | × |
 | popupMatchSelectWidth | Determine whether the popup menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | true | 5.5.0 | × |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (originNode: ReactNode) => ReactNode | - |  | × |
 | popupRender | Customize dropdown content | (originNode: ReactNode) => ReactNode | - | 5.25.0 | × |
-| ~~dropdownStyle~~ | The style of dropdown menu, use `styles.popup.root` instead | CSSProperties | - |  | × |
 | fieldNames | Customize node label, value, options，groupLabel field name | object | { label: `label`, value: `value`, options: `options`, groupLabel: `label` } | 4.17.0 (`groupLabel` added in 5.6.0) | × |
-| ~~filterOption~~ | If true, filter options by input, if function, filter options against it. The function will receive two arguments, `inputValue` and `option`, if the function returns `true`, the option will be included in the filtered set; Otherwise, it will be excluded | boolean \| function(inputValue, option) | true |  | × |
-| ~~filterSort~~ | Sort function for search options sorting, see [Array.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)'s compareFunction | (optionA: Option, optionB: Option, info: { searchValue: string }) => number | - | `searchValue`: 5.19.0 | × |
 | getPopupContainer | Parent Node which the selector should be rendered to. Default to `body`. When position issues happen, try to modify it into scrollable content and position it relative. [Example](https://codesandbox.io/s/4j168r7jw0) | function(triggerNode) | () => document.body |  | × |
 | labelInValue | Whether to embed label in value, turn the format of value from `string` to { value: string, label: ReactNode } | boolean | false |  | × |
 | listHeight | Config popup height | number | 256 |  | × |
 | loading | Indicate loading state | boolean | false |  | × |
-| loadingIcon | Customize the loading icon | ReactNode | `<LoadingOutlined spin />` | 6.4.0 | 6.4.0 |
+| loadingIcon | Customize the loading icon | ReactNode | `<Loader2 spin />` | 6.4.0 | 6.4.0 |
 | maxCount | The max number of items can be selected, only applies when `mode` is `multiple` or `tags` | number | - | 5.13.0 | × |
 | maxTagCount | Max tag count to show. `responsive` will cost render performance | number \| `responsive` | - | responsive: 4.10 | × |
 | maxTagPlaceholder | Placeholder for not showing tags | ReactNode \| function(omittedValues) | - |  | × |
 | maxTagTextLength | Max tag text length to show | number | - |  | × |
-| menuItemSelectedIcon | The custom menuItemSelected icon with multiple options | ReactNode | `<CheckOutlined />` |  | 6.4.0 |
+| menuItemSelectedIcon | The custom menuItemSelected icon with multiple options | ReactNode | `<Check />` |  | 6.4.0 |
 | mode | Set mode of Select | `multiple` \| `tags` | - |  | × |
 | notFoundContent | Specify content to show when no result matches | ReactNode | `Not Found` |  | × |
 | open | Controlled open state of dropdown | boolean | - |  | × |
-| ~~optionFilterProp~~ | Deprecated, see `showSearch.optionFilterProp` |  |  |  | × |
 | optionLabelProp | Which prop value of option will render as content of select. [Example](https://codesandbox.io/s/antd-reproduction-template-tk678) | string | `children` |  | × |
 | options | Select options. Will get better perf than jsx definition | { label, value }\[] | - |  | × |
 | optionRender | Customize the rendering dropdown options | (option: FlattenOptionData\<BaseOptionType\> , info: { index: number }) => React.ReactNode | - | 5.11.0 | × |
 | placeholder | Placeholder of select | ReactNode | - |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
-| removeIcon | The custom remove icon | ReactNode | `<CloseOutlined />` |  | 6.4.0 |
-| ~~searchValue~~ | The current input "search" text | string | - |  | × |
-| ~~showArrow~~ | Whether to show the arrow icon, please use `suffixIcon={null}` instead | boolean | true | - | × |
+| removeIcon | The custom remove icon | ReactNode | `<X />` |  | 6.4.0 |
 | showSearch | Whether select is searchable | boolean \| [Object](#showsearch) | single: false, multiple: true | Object: 6.0.0 | 6.4.0 |
 | size | Size of Select input | `large` \| `medium` \| `small` | `medium` |  | × |
 | status | Set validation status | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | Customize inline style for each semantic structure inside the Select component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | The custom suffix icon. Custom icons will not respond to clicks to open, because the replaced icon may be designed for other interactions. You can use `pointer-events: none` style to bypass | ReactNode | `<DownOutlined />` |  | 6.4.0 |
+| suffixIcon | The custom suffix icon. Custom icons will not respond to clicks to open, because the replaced icon may be designed for other interactions. You can use `pointer-events: none` style to bypass | ReactNode | `<ChevronDown />` |  | 6.4.0 |
 | tagRender | Customize tag render, only applies when `mode` is set to `multiple` or `tags` | (props) => ReactNode | - |  | × |
 | labelRender | Customize selected label render (LabelInValueType definition see [LabelInValueType](https://github.com/react-component/select/blob/b39c28aa2a94e7754ebc570f200ab5fd33bd31e7/src/Select.tsx#L70)) | (props: LabelInValueType) => ReactNode | - | 5.15.0 | × |
 | tokenSeparators | Separator used to tokenize, only applies when `mode="tags"` or `mode="multiple"` | string[] \| ((input: string) => string[]) | - | function: 6.5.0 | × |
@@ -15226,12 +14830,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | onChange | Called when select an option or input value change | function(value, option:Option \| Array&lt;Option>) | - |  | × |
 | onClear | Called when clear | function | - | 4.6.0 | × |
 | onDeselect | Called when an option is deselected, param is the selected option's value. Only called for `multiple` or `tags`, effective in multiple or tags mode only | function(value: string \| number \| LabeledValue) | - |  | × |
-| ~~onDropdownVisibleChange~~ | Called when dropdown open, use `onOpenChange` instead | (open: boolean) => void | - |  | × |
 | onOpenChange | Called when dropdown open | (open: boolean) => void | - |  | × |
 | onFocus | Called when focus | (event: FocusEvent) => void | - |  | × |
 | onInputKeyDown | Called when key pressed | (event: KeyboardEvent) => void | - |  | × |
 | onPopupScroll | Called when dropdown scrolls | (event: UIEvent) => void | - |  | × |
-| ~~onSearch~~ | Callback function that is fired when input changed | function(value: string) | - |  | × |
 | onSelect | Called when an option is selected, the params are option's value (or key) and option instance | function(value: string \| number \| LabeledValue, option: Option) | - |  | × |
 
 > Note, if you find that the drop-down menu scrolls with the page, or you need to trigger Select in other popup layers, please try to use `getPopupContainer={triggerNode => triggerNode.parentElement}` to fix the drop-down popup rendering node in the parent element of the trigger .
@@ -15246,7 +14848,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | optionFilterProp | Which prop value of option will be used for filter if filterOption is true. <br/> If `options` is set, it should be set to `label`. <br/> When a string[] is provided, multiple fields are searched using OR matching. | string \| string[] | `value` | `string[]`: 6.1.0 |
 | searchValue | The current input "search" text | string | - |  |
 | onSearch | Callback function that is fired when input changed | function(value: string) | - |  |
-| searchIcon | Customize the search icon | ReactNode | `<SearchOutlined />` | 6.4.0 |
+| searchIcon | Customize the search icon | ReactNode | `<Search />` | 6.4.0 |
 
 ### Select Methods
 
@@ -15495,10 +15097,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | vertical | If true, the slider will be vertical. Simultaneously existing with `orientation`, `orientation` takes priority | boolean | false |  | × |
 | onChangeComplete | Fire when `mouseup` or `keyup` is fired | (value) => void | - |  | × |
 | onChange | Callback function that is fired when the user changes the slider's value | (value) => void | - |  | × |
-| ~~handleStyle~~ | Style of the slider handle, please use `styles.handle` instead | CSSProperties | - | - | × |
-| ~~onAfterChange~~ | Callback fired when `mouseup` or `keyup` is fired, please use `onChangeComplete` instead | (value) => void | - | - | × |
-| ~~railStyle~~ | Style of the slider rail, please use `styles.rail` instead | CSSProperties | - | - | × |
-| ~~trackStyle~~ | Style of the slider track, please use `styles.track` instead | CSSProperties | - | - | × |
 
 ### range
 
@@ -15571,10 +15169,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | align | Align items | `start` \| `end` \|`center` \|`baseline` | - | 4.2.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props: SpaceProps })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.6.0 |
-| ~~direction~~ | The space direction | `vertical` \| `horizontal` | `horizontal` | 4.1.0 | × |
 | orientation | The space direction | `vertical` \| `horizontal` | `horizontal` |  | × |
 | size | The space size | [Size](#size) \| [Size\[\]](#size) | `small` | 4.1.0 \| Array: 4.9.0 | 5.6.0 |
-| ~~split~~ | Set split, please use `separator` instead | ReactNode | - | 4.7.0 | × |
 | separator | Set separator | ReactNode | - | - | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props: SpaceProps })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.6.0 |
 | vertical | Orientation, Simultaneously configure with `orientation` and prioritize `orientation` | boolean | false | - | × |
@@ -15601,7 +15197,6 @@ Use Space.Compact when child form components are compactly connected and the bor
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | block | Option to fit width to its parent\'s width | boolean | false | 4.24.0 |
-| ~~direction~~ | Set direction of layout | `vertical` \| `horizontal` | `horizontal` | 4.24.0 |
 | orientation | Set direction of layout | `vertical` \| `horizontal` | `horizontal` |  |
 | vertical | Orientation, Simultaneously configure with `orientation` and prioritize `orientation` | boolean | false | - |
 | size | Set child component size | `large` \| `medium` \| `small` | `medium` | 4.24.0 |
@@ -15659,8 +15254,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | size | The size of Spin, options: `small`, `medium` and `large` | string | `medium` |  | × |
 | spinning | Whether Spin is visible | boolean | true |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props }) => Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
-| ~~tip~~ | Customize description content when Spin has children. Deprecated, use `description` instead | ReactNode | - |  | × |
-| ~~wrapperClassName~~ | The className of wrapper when Spin has children. Deprecated, use `classNames.root` instead | string | - |  | × |
 
 ### Static Method
 
@@ -15714,10 +15307,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
 | collapsible | `motion` to enable collapse animation, `icon` to customize collapse icons | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
-| ~~collapsibleIcon~~ | custom collapsible icon | `{start?: ReactNode; end?: ReactNode}` | - | 6.0.0 | × |
 | destroyOnHidden | Destroy panel content when collapsed (size is 0). Applies to all panels, can be overridden per panel | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | custom dragger icon | `ReactNode` | - | 6.0.0 | × |
-| ~~layout~~ | Layout direction | `horizontal` \| `vertical` | `horizontal` | - | × |
 | lazy | Lazy mode | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | Callback when expanding or collapsing | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | Orientation direction | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -15785,7 +15376,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | suffix | The suffix node of value | ReactNode | - |  | × |
 | title | Display title | ReactNode | - |  | × |
 | value | Display value | string \| number | - |  | × |
-| ~~valueStyle~~ | Set value section style, please use `styles.content` instead | CSSProperties | - |  | × |
 
 #### Statistic.Countdown <Badge type="error">Deprecated</Badge>
 
@@ -16122,7 +15712,6 @@ Properties for pagination.
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
 | placement | Specify the placement of `Pagination`, could be`topStart` \| `topCenter` \| `topEnd` \|`bottomStart` \| `bottomCenter` \| `bottomEnd` \| `none` | Array | \[`bottomEnd`] |
-| ~~position~~ | Specify the position of `Pagination`, could be`topLeft` \| `topCenter` \| `topRight` \|`bottomLeft` \| `bottomCenter` \| `bottomRight` \| `none`, please use `placement` instead | Array | \[`bottomRight`] |
 
 More about pagination, please check [`Pagination`](/components/pagination/).
 
@@ -16148,7 +15737,6 @@ Properties for expandable.
 | showExpandColumn | Show expand column | boolean | true | 4.18.0 |
 | onExpand | Callback executed when the row expand icon is clicked | function(expanded, record) | - |  |
 | onExpandedRowsChange | Callback executed when the expanded rows change | function(expandedRows) | - |  |
-| ~~expandedRowOffset~~ | Deprecated: Expand the number of offset columns of the row. After setting, it will force the columns in front of it to be fixed columns. Please use'Table. EXPAND_COLUMN 'instead and control the position through column order | number | - | 5.26.0 |
 
 ### rowSelection
 
@@ -16359,7 +15947,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | activeKey | Current TabPane's key | string | - |  | × |
-| addIcon | Customize add icon, only works with `type="editable-card"` | ReactNode | `<PlusOutlined />` | 4.4.0 | 5.14.0 |
+| addIcon | Customize add icon, only works with `type="editable-card"` | ReactNode | `<Plus />` | 4.4.0 | 5.14.0 |
 | animated | Whether to change tabs with animation. | boolean \| { inkBar: boolean, tabPane: boolean } | { inkBar: true, tabPane: false } |  | × |
 | centered | Centers tabs | boolean | false | 4.4.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
@@ -16367,9 +15955,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | hideAdd | Hide plus icon or not. Only works while `type="editable-card"` | boolean | false |  | × |
 | indicator | Customize `size` and `align` of indicator | { size?: number \| (origin: number) => number; align: `start` \| `center` \| `end`; } | - | 5.13.0 | 5.13.0 |
 | items | Configure tab content | [TabItemType](#tabitemtype) | [] | 4.23.0 | × |
-| more | Customize the collapse menu | [MoreProps](#moreprops) | { icon: `<EllipsisOutlined />` , trigger: 'hover' } |  | 5.17.0 |
-| removeIcon | The custom icon of remove, only works with `type="editable-card"` | ReactNode | `<CloseOutlined />` | 5.15.0 | 5.15.0 |
-| ~~popupClassName~~ | `className` for more dropdown, please use `classNames.popup` instead | string | - | 4.21.0 | × |
+| more | Customize the collapse menu | [MoreProps](#moreprops) | { icon: `<Ellipsis />` , trigger: 'hover' } |  | 5.17.0 |
+| removeIcon | The custom icon of remove, only works with `type="editable-card"` | ReactNode | `<X />` | 5.15.0 | 5.15.0 |
 | renderTabBar | Replace the TabBar | (props: DefaultTabBarProps, DefaultTabBar: React.ComponentClass) => React.ReactElement | - |  | × |
 | size | Preset tab bar size | `large` \| `medium` \| `small` | `medium` |  | × |
 | styles |  Customize inline style for each semantic structure inside the component. Supports object or function.  | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
@@ -16377,8 +15964,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | tabBarGutter | The gap between tabs | number | - |  | × |
 | tabBarStyle | Tab bar style object | CSSProperties | - |  | × |
 | tabPlacement | Placement of tabs | `top` \| `end` \| `bottom` \| `start` | `top` |  | × |
-| ~~tabPosition~~ | Position of tabs | `top` \| `right` \| `bottom` \| `left`, please use `tabPlacement` instead | `top` |  | × |
-| ~~destroyInactiveTabPane~~ | Whether destroy inactive TabPane when change tab, use `destroyOnHidden` instead | boolean | false |  | × |
 | destroyOnHidden | Whether destroy inactive TabPane when change tab | boolean | false | 5.25.0 | × |
 | type | Basic style of tabs | `line` \| `card` \| `editable-card` | `line` |  | × |
 | onChange | Callback executed when active tab is changed | (activeKey: string) => void | - |  | × |
@@ -16393,7 +15978,6 @@ More option at [@rc-component/tabs](https://github.com/react-component/tabs#tabs
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
 | closeIcon | Customize close icon in TabPane's head. Only works while `type="editable-card"`. 5.7.0: close button will be hidden when setting to `null` or `false` | ReactNode | - |  |
-| ~~destroyInactiveTabPane~~ | Whether destroy inactive TabPane when change tab, use `destroyOnHidden` instead | boolean | false | 5.11.0 |
 | destroyOnHidden | Whether destroy inactive TabPane when change tab | boolean | false | 5.25.0 |
 | disabled | Set TabPane disabled | boolean | false |  |
 | forceRender | Forced render of content in tabs, not lazy render after clicking on tabs | boolean | false |  |
@@ -16459,7 +16043,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | target | Same as target attribute of a, works when href is specified | string | - | 6.0.0 | × |
 | variant | Variant of the tag | `'filled' \| 'solid' \| 'outlined'` | `'filled'` | 6.0.0 | 6.0.0 |
-| ~~bordered~~ | Whether has border style, please use `variant="filled"` instead | boolean | true | - | × |
 
 ### Tag.CheckableTag
 
@@ -16531,8 +16114,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | items | Each node of timeline | [Items](#items)[] | - |  | × |
 | mode | By sending `alternate` the timeline will distribute the nodes to the left and right | `start` \| `alternate` \| `end` | `start` |  | × |
 | orientation | Set the direction of the timeline | `vertical` \| `horizontal` | `vertical` |  | × |
-| ~~pending~~ | Set the last ghost node's existence or its content. Use `item.loading` instead | ReactNode | false |  | × |
-| ~~pendingDot~~ | Set the dot of the last ghost node when pending is true. Use `item.icon` instead | ReactNode | &lt;LoadingOutlined /&gt; |  | × |
 | reverse | Whether reverse nodes or not | boolean | false |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | titleSpan | Set the title span space. It is the distance to the center of the dot <InlinePopover previewURL="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*1NJISa7bpqgAAAAAR5AAAAgAerJ8AQ/original"></InlinePopover> | number \| string | 12 |  | × |
@@ -16546,13 +16127,9 @@ Node of timeline.
 | --- | --- | --- | --- |
 | color | Set the circle's color to `blue`, `red`, `green`, `gray` or other custom colors | string | `blue` |
 | content | Set the content | ReactNode | - |
-| ~~children~~ | Set the content. Please use `content` instead | ReactNode | - |
-| ~~dot~~ | Customize timeline dot. Please use `icon` instead | ReactNode | - |
 | icon | Customize node icon | ReactNode | - |
-| ~~label~~ | Set the label. Please use `title` instead | ReactNode | - |
 | loading | Set loading state | boolean | false |
 | placement | Customize node placement | `start` \| `end` | - |
-| ~~position~~ | Customize node position. Please use `placement` instead | `start` \| `end` | - |
 | title | Set the title | ReactNode | - |
 
 ## Semantic DOM
@@ -16615,7 +16192,6 @@ dayjs.extend(customParseFormat)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Customize clear icon | boolean \| { clearIcon?: ReactNode } | true | 5.8.0: Support object type | 6.4.0 |
-| ~~addon~~ | Called from time picker panel to render an addon to its bottom, please use `renderExtraFooter` instead | () => ReactNode | - | - | × |
 | cellRender | Custom rendering function for picker cells | (current: number, info: { originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', subType: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | changeOnScroll | Trigger selection when scroll the column | boolean | false | 5.14.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
@@ -16632,8 +16208,6 @@ dayjs.extend(customParseFormat)
 | open | Whether to popup panel | boolean | false |  | × |
 | placeholder | Display when there's no value | string \| \[string, string] | `Select a time` |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
-| ~~popupClassName~~ | The className of panel, please use `classNames.popup` instead | string | - |  | × |
-| ~~popupStyle~~ | The style of panel, please use `styles.popup` instead | CSSProperties | - |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
 | previewValue | When the user selects the time hover option, the value of the input field undergoes a temporary change | false \| hover | hover | 6.0.0 | × |
 | renderExtraFooter | Called from time picker panel to render some addon to its bottom | () => ReactNode | - |  | × |
@@ -16945,11 +16519,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | selectionsIcon | custom dropdown icon | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | A function to determine whether an item should show in search result list, only works when searching, (add `direction` support since 5.9.0+) | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
 | footer | A function used for rendering the footer | (props, { direction }) => ReactNode | - | direction: 4.17.0 | × |
-| ~~listStyle~~ | A custom CSS style used for rendering the transfer columns. Use `styles.section` instead | object \| ({direction: `left` \| `right`}) => object | - |  | × |
 | locale | The i18n text including filter, empty text, item unit, etc | { itemUnit: string; itemsUnit: string; searchPlaceholder: string; notFoundContent: ReactNode \| ReactNode[]; } | { itemUnit: `item`, itemsUnit: `items`, notFoundContent: `The list is empty`, searchPlaceholder: `Search here` } |  | × |
 | oneWay | Display as single direction style | boolean | false | 4.3.0 | × |
-| ~~operations~~ | A set of operations that are sorted from top to bottom. Use `actions` instead. | string\[] | \[`>`, `<`] |  | × |
-| ~~operationStyle~~ | A custom CSS style used for rendering the operations column. Use `styles.actions` instead. | object | - |  | × |
 | pagination | Use pagination. Not work in render props | boolean \| { pageSize: number, simple: boolean, showSizeChanger?: boolean, showLessItems?: boolean } | false | 4.3.0 | × |
 | render | The function to generate the item shown on a column. Based on an record (element of the dataSource array), this function should return a React element which is generated from that record. Also, it can return a plain object with `value` and `label`, `label` is a React element and `value` is for title | (record) => ReactNode | - |  | × |
 | selectAllLabels | A set of customized labels for select all checkboxes on the header | (ReactNode \| (info: { selectedCount: number, totalCount: number }) => ReactNode)\[] | - |  | × |
@@ -17066,7 +16637,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | loadedKeys | (Controlled) Set loaded tree nodes. Need to work with `loadData` | string\[] | \[] |  | × |
 | motion | Custom motion config for the tree | CSSMotionProps | - |  | × |
 | multiple | Allows selecting multiple treeNodes | boolean | false |  | × |
-| ~~rootStyle~~ | Style on the root element, please use `styles.root` instead | CSSProperties | - | 4.20.0 | × |
 | selectable | Whether it can be selected | boolean | true |  | × |
 | selectedKeys | (Controlled) Specifies the keys of the selected treeNodes, multiple selection needs to set `multiple` to true | string\[] | - |  | × |
 | showIcon | Controls whether to display the `icon` node (no default style) | boolean | false |  | × |
@@ -17190,21 +16760,13 @@ Common props ref：[Common props](/docs/react/common-props)
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | --- | --- | --- | --- | --- | --- |
 | allowClear | Customize clear icon | boolean \| { clearIcon?: ReactNode } | false | 5.8.0: Support object type | × |
-| ~~autoClearSearchValue~~ | If auto clear search input value when multiple select is selected/deselected | boolean | true |  | × |
-| ~~bordered~~ | Whether has border style, please use `variant` instead | boolean | true | - | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.25.0 |
 | defaultOpen | Initial open state of dropdown | boolean | - |  | × |
 | defaultValue | To set the initial selected treeNode(s) | string \| string\[] | - |  | × |
 | disabled | Disabled or not | boolean | false |  | × |
-| ~~dropdownClassName~~ | The className of dropdown menu, please use `classNames.popup.root` instead | string | - | - | × |
-| ~~dropdownMatchSelectWidth~~ | Determine whether the popup menu and the select input are the same width, please use `popupMatchSelectWidth` instead | boolean \| number | true | - | × |
-| ~~popupClassName~~ | The className of dropdown menu, use `classNames.popup.root` instead | string | - | 4.23.0 | × |
 | popupMatchSelectWidth | Determine whether the popup menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | true | 5.5.0 | × |
-| ~~dropdownRender~~ | Customize dropdown content, use `popupRender` instead | (originNode: ReactNode, props) => ReactNode | - |  | × |
 | popupRender | Customize dropdown content | (originNode: ReactNode, props) => ReactNode | - |  | × |
-| ~~dropdownStyle~~ | To set the style of the dropdown menu, use `styles.popup.root` instead | CSSProperties | - |  | × |
 | fieldNames | Customize node label, value, children field name | object | { label: `label`, value: `value`, children: `children` } | 4.17.0 | × |
-| ~~filterTreeNode~~ | Whether to filter treeNodes by input value. The value of `treeNodeFilterProp` is used for filtering by default | boolean \| function(inputValue: string, treeNode: TreeNode) (should return boolean) | function |  | × |
 | getPopupContainer | To set the container of the dropdown menu. The default is to create a `div` element in `body`, you can reset it to the scrolling area and make a relative reposition. [example](https://codepen.io/afc163/pen/zEjNOy?editors=0010) | function(triggerNode) | () => document.body |  | × |
 | labelInValue | Whether to embed label in value, turn the format of value from `string` to {value: string, label: ReactNode, halfChecked: boolean (Is the option list in a semi selected state and not displayed in the values)} | boolean | false |  | × |
 | listHeight | Config popup height | number | 256 |  | × |
@@ -17219,14 +16781,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | placeholder | Placeholder of the select input | string | - |  | × |
 | placement | The position where the selection box pops up | `bottomLeft` `bottomRight` `topLeft` `topRight` | bottomLeft |  | × |
 | prefix | The custom prefix | ReactNode | - | 5.22.0 | × |
-| ~~searchValue~~ | Work with `onSearch` to make search value controlled | string | - |  | × |
-| ~~showArrow~~ | Whether to show the arrow icon, please use `suffixIcon={null}` instead | boolean | true | - | × |
 | showCheckedStrategy | The way show selected item in box when `treeCheckable` set. **Default:** just show child nodes. **`TreeSelect.SHOW_ALL`:** show all checked treeNodes (include parent treeNode). **`TreeSelect.SHOW_PARENT`:** show checked treeNodes (just show parent treeNode) | `TreeSelect.SHOW_ALL` \| `TreeSelect.SHOW_PARENT` \| `TreeSelect.SHOW_CHILD` | `TreeSelect.SHOW_CHILD` |  | × |
 | showSearch | Support search or not | boolean \| [Object](#showsearch) | single: false \| multiple: true |  | × |
 | size | To set the size of the select input | `large` \| `medium` \| `small` | - |  | × |
 | status | Set validation status | 'error' \| 'warning' | - | 4.19.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.25.0 |
-| suffixIcon | The custom suffix icon | ReactNode | `<DownOutlined />` |  | × |
+| suffixIcon | The custom suffix icon | ReactNode | `<ChevronDown />` |  | × |
 | switcherIcon | Customize collapse/expand icon of tree node | ReactNode \| ((props: AntTreeNodeProps) => ReactNode) | - | renderProps: 4.20.0 | 5.28.0 |
 | tagRender | Customize tag render when `multiple` | (props) => ReactNode | - |  | × |
 | treeCheckable | Whether to show checkbox on the treeNodes | boolean | false |  | × |
@@ -17240,7 +16800,6 @@ Common props ref：[Common props](/docs/react/common-props)
 | treeIcon | Shows the icon before a TreeNode's title. There is no default style; you must set a custom style for it if set to `true` | boolean | false |  | × |
 | treeLine | Show the line. Ref [Tree - showLine](/components/tree/#tree-demo-line) | boolean \| object | false | 4.17.0 | × |
 | treeLoadedKeys | (Controlled) Set loaded tree nodes, work with `loadData` only | string[] | [] |  | × |
-| ~~treeNodeFilterProp~~ | Will be used for filtering if `filterTreeNode` returns true | string | `value` |  | × |
 | treeNodeLabelProp | Will render as content of select | string | `title` |  | × |
 | treeTitleRender | Customize tree node title render | (nodeData) => ReactNode | - | 5.12.0 | × |
 | value | To set the current selected treeNode(s) | string \| string\[] | - |  | × |
@@ -17248,10 +16807,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | virtual | Disable virtual scroll when set to false | boolean | true | 4.1.0 | × |
 | onChange | A callback function, can be executed when selected treeNodes or input value change | function(value, label, extra) | - |  | × |
 | onClear | Called when clear | () => void | - | - | × |
-| ~~onDropdownVisibleChange~~ | Called when dropdown open, use `onOpenChange` instead | function(open) | - |  | × |
 | onOpenChange | Called when dropdown open | (open: boolean) => void | - |  | × |
 | onPopupScroll | Called when dropdown scrolls | (event: UIEvent) => void | - | 5.17.0 | × |
-| ~~onSearch~~ | A callback function, can be executed when the search input changes | function(value: string) | - |  | × |
 | onSelect | A callback function, can be executed when you select a treeNode | function(value, node, extra) | - |  | × |
 | onTreeExpand | A callback function, can be executed when treeNode expanded | function(expandedKeys) | - |  | × |
 

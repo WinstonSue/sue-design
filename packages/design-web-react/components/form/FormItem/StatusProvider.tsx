@@ -1,8 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { CircleAlert, CircleCheck, CircleX, Loader2 } from 'lucide-react'
 import * as React from 'react';
-import CheckCircleFilled from '@ant-design/icons/CheckCircleFilled';
-import CloseCircleFilled from '@ant-design/icons/CloseCircleFilled';
-import ExclamationCircleFilled from '@ant-design/icons/ExclamationCircleFilled';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import type { Meta, NamePath } from '@rc-component/form';
 import { clsx } from 'clsx';
 
@@ -12,10 +11,10 @@ import type { FormItemStatusContextProps } from '../context';
 import { getStatus } from '../util';
 
 const iconMap = {
-  success: CheckCircleFilled,
-  warning: ExclamationCircleFilled,
-  error: CloseCircleFilled,
-  validating: LoadingOutlined,
+  success: CircleCheck,
+  warning: CircleAlert,
+  error: CircleX,
+  validating: Loader2,
 };
 
 export interface StatusProviderProps {

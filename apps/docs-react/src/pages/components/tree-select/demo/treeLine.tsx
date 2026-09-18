@@ -1,39 +1,40 @@
+import { ClipboardCheck } from 'lucide-react'
 import React, { useState } from 'react';
-import { CarryOutOutlined } from '@ant-design/icons';
+;
 import { Space, Switch, TreeSelect } from '@sue/design-web-react';
 
 const treeData = [
   {
     value: 'parent 1',
     title: 'parent 1',
-    icon: <CarryOutOutlined />,
+    icon: <ClipboardCheck  />,
     children: [
       {
         value: 'parent 1-0',
         title: 'parent 1-0',
-        icon: <CarryOutOutlined />,
+        icon: <ClipboardCheck  />,
         children: [
           {
             value: 'leaf1',
             title: 'leaf1',
-            icon: <CarryOutOutlined />,
+            icon: <ClipboardCheck  />,
           },
           {
             value: 'leaf2',
             title: 'leaf2',
-            icon: <CarryOutOutlined />,
+            icon: <ClipboardCheck  />,
           },
         ],
       },
       {
         value: 'parent 1-1',
         title: 'parent 1-1',
-        icon: <CarryOutOutlined />,
+        icon: <ClipboardCheck  />,
         children: [
           {
             value: 'sss',
             title: 'sss',
-            icon: <CarryOutOutlined />,
+            icon: <ClipboardCheck  />,
           },
         ],
       },

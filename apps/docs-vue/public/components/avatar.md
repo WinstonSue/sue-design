@@ -7,8 +7,9 @@
 ### Basic
 Three sizes and two shapes are available.
 ```vue
+import { User } from '@lucide/vue'
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -16,54 +17,54 @@ import { UserOutlined } from '@sue/design-web-vue'
     <sue-space wrap :size="16">
       <sue-avatar :size="64">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar size="large">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar>
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar size="small">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar :size="14">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-space>
     <sue-space wrap :size="16">
       <sue-avatar shape="square" :size="64">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" size="large">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" size="small">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar shape="square" :size="14">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-space>
@@ -73,8 +74,8 @@ import { UserOutlined } from '@sue/design-web-vue'
 ### Type
 Image, Icon and letter are supported, and the latter two kinds of avatar can have custom colors and background colors.
 ```vue
+import { User } from '@lucide/vue'
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
 
 const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
 </script>
@@ -83,7 +84,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
   <sue-space :size="16" wrap>
     <sue-avatar>
       <template #icon>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-avatar>
     <sue-avatar>U</sue-avatar>
@@ -101,7 +102,7 @@ const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
     </sue-avatar>
     <sue-avatar style="background-color: #87d068;">
       <template #icon>
-        <UserOutlined />
+        <User  />
       </template>
     </sue-avatar>
   </sue-space>
@@ -162,8 +163,9 @@ function changeGap() {
 ### With Badge
 Usually used for reminders and notifications.
 ```vue
+import { User } from '@lucide/vue'
 <script setup lang="ts">
-import { UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -171,14 +173,14 @@ import { UserOutlined } from '@sue/design-web-vue'
     <sue-badge :count="1">
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-badge>
     <sue-badge dot>
       <sue-avatar shape="square">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
     </sue-badge>
@@ -188,8 +190,9 @@ import { UserOutlined } from '@sue/design-web-vue'
 ### Avatar.Group
 Avatar group display.
 ```vue
+import { Hexagon, User } from '@lucide/vue'
 <script setup lang="ts">
-import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -204,13 +207,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -228,13 +231,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -253,13 +256,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -279,13 +282,13 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
-            <UserOutlined />
+            <User  />
           </template>
         </sue-avatar>
       </sue-tooltip>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -299,12 +302,12 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
       </sue-avatar>
       <sue-avatar style="background-color: #87d068;">
         <template #icon>
-          <UserOutlined />
+          <User  />
         </template>
       </sue-avatar>
       <sue-avatar style="background-color: #1677ff;">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
       </sue-avatar>
     </sue-avatar-group>
@@ -314,8 +317,9 @@ import { AntDesignOutlined, UserOutlined } from '@sue/design-web-vue'
 ### Responsive Size
 Avatar size can be automatically adjusted based on the screen size.
 ```vue
+import { Hexagon } from '@lucide/vue'
 <script setup lang="ts">
-import { AntDesignOutlined } from '@sue/design-web-vue'
+
 </script>
 
 <template>
@@ -323,7 +327,7 @@ import { AntDesignOutlined } from '@sue/design-web-vue'
     :size="{ xs: 24, sm: 32, md: 40, lg: 64, xl: 80, xxl: 100 }"
   >
     <template #icon>
-      <AntDesignOutlined />
+      <Hexagon  />
     </template>
   </sue-avatar>
 </template>

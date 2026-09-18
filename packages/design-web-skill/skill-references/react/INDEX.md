@@ -34,7 +34,6 @@
 | float-button | references/react/components/float-button/docs.md | references/react/components/float-button/demo/ | 无 | 2 条 |
 | form | references/react/components/form/docs.md | references/react/components/form/demo/ | references/react/components/form/token.md | 1 条 |
 | grid | references/react/components/grid/docs.md | references/react/components/grid/demo/ | 无 | 无 |
-| icon | references/react/components/icon/docs.md | references/react/components/icon/demo/ | 无 | 无 |
 | image | references/react/components/image/docs.md | references/react/components/image/demo/ | references/react/components/image/token.md | 1 条 |
 | input | references/react/components/input/docs.md | references/react/components/input/demo/ | references/react/components/input/token.md | 无 |
 | input-number | references/react/components/input-number/docs.md | references/react/components/input-number/demo/ | references/react/components/input-number/token.md | 1 条 |

@@ -1,5 +1,6 @@
+import { Cloud, Rocket, Zap } from 'lucide-react'
 import React from 'react';
-import { CloudOutlined, RocketOutlined, ThunderboltOutlined } from '@ant-design/icons';
+;
 import { Flex, Segmented } from '@sue/design-web-react';
 import type { GetProp, SegmentedProps } from '@sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
@@ -40,17 +41,17 @@ const options: SegmentedProps['options'] = [
   {
     label: 'Boost',
     value: 'boost',
-    icon: <RocketOutlined />,
+    icon: <Rocket  />,
   },
   {
     label: 'Stream',
     value: 'stream',
-    icon: <ThunderboltOutlined />,
+    icon: <Zap  />,
   },
   {
     label: 'Cloud',
     value: 'cloud',
-    icon: <CloudOutlined />,
+    icon: <Cloud  />,
   },
 ];
 

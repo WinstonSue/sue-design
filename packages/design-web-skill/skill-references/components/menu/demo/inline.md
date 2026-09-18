@@ -9,7 +9,7 @@ Vertical menu with inline submenus.
 ```vue
 <script setup lang="ts">
 import type { MenuItemType } from '@sue/design-web-vue'
-import { AppstoreOutlined, MailOutlined, SettingOutlined } from '@sue/design-web-vue'
+import { LayoutGrid, Mail, Settings } from '@lucide/vue'
 import { ref } from 'vue'
 
 function handleClick(e: any) {
@@ -20,7 +20,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub1',
     label: 'Navigation One',
-    icon: MailOutlined,
+    icon: Mail,
     children: [
       {
         key: 'g1',
@@ -45,7 +45,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub2',
     label: 'Navigation Two',
-    icon: AppstoreOutlined,
+    icon: LayoutGrid,
     children: [
       { key: '5', label: 'Option 5' },
       { key: '6', label: 'Option 6' },
@@ -65,7 +65,7 @@ const items: MenuItemType[] = [
   {
     key: 'sub4',
     label: 'Navigation Three',
-    icon: SettingOutlined,
+    icon: Settings,
     children: [
       { key: '9', label: 'Option 9' },
       { key: '10', label: 'Option 10' },

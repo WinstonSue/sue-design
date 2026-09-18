@@ -8,7 +8,7 @@ You can customize the semantic dom style of Select by passing objects/functions 
 
 ```vue
 <script setup lang="ts">
-import { MehOutlined } from '@sue/design-web-vue'
+import { Meh } from '@lucide/vue'
 
 const options = [
   { value: 'GuangZhou', label: 'GuangZhou' },
@@ -48,7 +48,7 @@ const stylesFilled = {
       placeholder="Object"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh />
       </template>
     </sue-select>
     <sue-select
@@ -59,7 +59,7 @@ const stylesFilled = {
       variant="filled"
     >
       <template #prefix>
-        <MehOutlined />
+        <Meh />
       </template>
     </sue-select>
   </sue-flex>

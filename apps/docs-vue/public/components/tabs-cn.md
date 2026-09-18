@@ -95,11 +95,12 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 有图标的标签。
 ```vue
 <script setup lang="ts">
+import { MonitorSmartphone, Smartphone } from '@lucide/vue'
 import type { TabsProps } from '@sue/design-web-vue'
-import { AndroidOutlined, AppleOutlined } from '@sue/design-web-vue'
+
 import { h } from 'vue'
 
-const icons = [AppleOutlined, AndroidOutlined]
+const icons = [MonitorSmartphone, Smartphone]
 
 const items: TabsProps['items'] = icons.map((Icon, i) => {
   const id = String(i + 1)
@@ -792,7 +793,7 @@ const stylesFn: TabsProps['styles'] = (info) => {
 | 属性 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
 | activeKey | 当前激活 tab 面板的 key，支持 `v-model:active-key` | string | - | - |
-| addIcon | 自定义添加按钮，设置 `type="editable-card"` 时有效 | VueNode | `<PlusOutlined />` | - |
+| addIcon | 自定义添加按钮，设置 `type="editable-card"` 时有效 | VueNode | `<Plus />` | - |
 | animated | 是否使用动画切换 Tabs | boolean \| \{ inkBar: boolean, tabPane: boolean \} | \{ inkBar: true, tabPane: false \} | - |
 | centered | 标签居中展示 | boolean | false | - |
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | TabsClassNamesType | - | - |
@@ -800,9 +801,9 @@ const stylesFn: TabsProps['styles'] = (info) => {
 | hideAdd | 是否隐藏加号图标，在 `type="editable-card"` 时有效 | boolean | false | - |
 | indicator | 自定义指示条的长度和对齐方式 | \{ size?: number \| (origin: number) => number; align?: `start` \| `center` \| `end` \} | - | - |
 | items | 配置选项卡内容 | TabItemType[] | [] | - |
-| more | 自定义折叠菜单属性 | MoreProps | \{ icon: `<EllipsisOutlined />`, trigger: 'hover' \} | - |
-| moreIcon | 自定义折叠图标 | VueNode | `<EllipsisOutlined />` | - |
-| removeIcon | 自定义删除按钮，设置 `type="editable-card"` 时有效 | VueNode | `<CloseOutlined />` | - |
+| more | 自定义折叠菜单属性 | MoreProps | \{ icon: `<Ellipsis />`, trigger: 'hover' \} | - |
+| moreIcon | 自定义折叠图标 | VueNode | `<Ellipsis />` | - |
+| removeIcon | 自定义删除按钮，设置 `type="editable-card"` 时有效 | VueNode | `<X />` | - |
 | renderTabBar | 替换 TabBar，用于二次封装标签头 | (ctx: \{ props: any; TabNavListComponent: any \}) => VueNode | - | - |
 | size | 大小，提供 `large` `medium` 和 `small` 三种大小 | `large` \| `medium` \| `small` | `medium` | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | TabsStylesType | - | - |

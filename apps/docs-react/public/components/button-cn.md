@@ -59,9 +59,8 @@
 | htmlType | 设置 `button` 原生的 `type` 值，可选值请参考 [HTML 标准](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/button#type) | `submit` \| `reset` \| `button` | `button` |  | × |
 | icon | 设置按钮的图标组件 | ReactNode | - |  | × |
 | iconPlacement | 设置按钮图标组件的位置 | `start` \| `end` | `start` | - | × |
-| ~~iconPosition~~ | 设置按钮图标组件的位置,请使用 `iconPlacement` 替换 | `start` \| `end` | `start` | 5.17.0 | × |
 | loading | 设置按钮载入状态 | boolean \| { delay: number, icon: ReactNode } | false | icon: 5.23.0 | × |
-| loadingIcon | （仅支持全局配置）设置按钮的加载图标 | ReactNode | `<LoadingOutlined />` |  | 6.3.0 |
+| loadingIcon | （仅支持全局配置）设置按钮的加载图标 | ReactNode | `<Loader2 />` |  | 6.3.0 |
 | onClick | 点击按钮时的回调 | (event: React.MouseEvent<HTMLElement, MouseEvent>) => void | - |  | × |
 | shape | 设置按钮形状 | `default` \| `circle` \| `round` | `default` |  | 5.27.0 |
 | size | 设置按钮大小 | `large` \| `medium` \| `small` | `medium` |  | × |

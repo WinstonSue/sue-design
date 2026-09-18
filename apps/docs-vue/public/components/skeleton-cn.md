@@ -34,7 +34,8 @@
 骨架按钮、头像、输入框、图像和自定义节点。
 ```vue
 <script setup lang="ts">
-import { DotChartOutlined } from '@sue/design-web-vue'
+
+import { ChartScatter } from '@lucide/vue'
 import { ref } from 'vue'
 
 type SizeType = 'large' | 'medium' | 'small'
@@ -61,7 +62,7 @@ const avatarShape = ref<AvatarShapeType>('circle')
       <sue-skeleton-image :active="active" />
       <sue-skeleton-node :active="active" style="width: 160px" />
       <sue-skeleton-node :active="active">
-        <DotChartOutlined style="font-size: 40px; color: #bfbfbf" />
+        <ChartScatter style="font-size: 40px; color: #bfbfbf" />
       </sue-skeleton-node>
     </sue-space>
     <sue-divider />

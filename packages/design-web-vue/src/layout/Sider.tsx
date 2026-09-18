@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronLeft, ChevronRight, Menu as MenuIcon } from '@lucide/vue'
 import type { CSSProperties, InjectionKey, Ref, SlotsType } from 'vue'
 import type { Breakpoint } from '../_util/responsiveObserver'
-import { BarsOutlined, LeftOutlined, RightOutlined } from '../_util/icons'
 import { classNames } from '../_util/core'
 import canUseDom from '../_util/core/Dom/canUseDom'
 import { omit } from 'es-toolkit'
@@ -196,15 +197,15 @@ const Sider = defineComponent<
             )}
             style={zeroWidthTriggerStyle}
           >
-            {trigger || <BarsOutlined />}
+            {trigger || <SueIcon icon={MenuIcon} />}
           </span>
         )
       : null
 
     const reverseIcon = (direction.value === 'rtl') === !reverseArrow
     const iconObj = {
-      expanded: reverseIcon ? <RightOutlined /> : <LeftOutlined />,
-      collapsed: reverseIcon ? <LeftOutlined /> : <RightOutlined />,
+      expanded: reverseIcon ? <SueIcon icon={ChevronRight} /> : <SueIcon icon={ChevronLeft} />,
+      collapsed: reverseIcon ? <SueIcon icon={ChevronLeft} /> : <SueIcon icon={ChevronRight} />,
     }
 
     const status = collapsed.value ? 'collapsed' : 'expanded'

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+
+import { CircleHelp } from '@lucide/vue'
 import { FloatButton } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
@@ -30,7 +31,7 @@ const semantics = computed(() => [
         :classes="classes"
       >
         <template #icon>
-          <QuestionCircleOutlined />
+          <CircleHelp  />
         </template>
       </PurePanel>
     </template>

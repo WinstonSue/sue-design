@@ -7,8 +7,9 @@ Customize the dropdown menu via `popupRender`. If you don't need the Menu conten
 </docs>
 
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { theme } from '@sue/design-web-vue'
 import { computed } from 'vue'
 
@@ -64,7 +65,7 @@ const menuStyle = {
     <a @click.prevent>
       <sue-space>
         Hover me
-        <DownOutlined />
+        <ChevronDown  />
       </sue-space>
     </a>
     <template #labelRender="item">

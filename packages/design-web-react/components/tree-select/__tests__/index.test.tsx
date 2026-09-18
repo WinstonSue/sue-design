@@ -1,5 +1,6 @@
+import { Smile } from 'lucide-react'
 import React from 'react';
-import { SmileOutlined } from '@ant-design/icons';
+;
 
 import TreeSelect, { TreeNode } from '..';
 import focusTest from '../../../tests/shared/focusTest';
@@ -104,7 +105,7 @@ describe('TreeSelect', () => {
         styles={customStyles}
         showSearch
         prefix="P"
-        suffixIcon={<SmileOutlined />}
+        suffixIcon={<Smile  />}
         treeData={treeData}
       />,
     );

@@ -7,7 +7,8 @@ Complex nested dynamic form items.
 </docs>
 
 <script setup lang="ts">
-import { CloseOutlined } from '@sue/design-web-vue'
+
+import { X } from '@lucide/vue'
 import { reactive } from 'vue'
 
 interface SubItem { first: string, second: string }
@@ -54,7 +55,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
         :extra="null"
       >
         <template #extra>
-          <CloseOutlined @click="removeItem(index)" />
+          <X @click="removeItem(index)" />
         </template>
 
         <sue-form-item :name="['items', index, 'name']" label="Name">
@@ -74,7 +75,7 @@ function removeSubItem(itemIndex: number, subIndex: number) {
               <sue-form-item no-style :name="['items', index, 'list', subIndex, 'second']">
                 <sue-input v-model:value="subItem.second" placeholder="second" />
               </sue-form-item>
-              <CloseOutlined @click="removeSubItem(index, subIndex)" />
+              <X @click="removeSubItem(index, subIndex)" />
             </sue-space>
             <sue-button type="dashed" block @click="addSubItem(index)">
               + Add Sub Item

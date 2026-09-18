@@ -1,7 +1,7 @@
+import { SueIcon } from '../../_util/icon'
+import { Check, Copy as CopyIcon, Loader2 } from 'lucide-react'
 import * as React from 'react';
-import CheckOutlined from '@ant-design/icons/CheckOutlined';
-import CopyOutlined from '@ant-design/icons/CopyOutlined';
-import LoadingOutlined from '@ant-design/icons/LoadingOutlined';
+
 import { clsx } from 'clsx';
 
 import type { CopyConfig } from '.';
@@ -56,8 +56,8 @@ const CopyBtn: React.FC<CopyBtnProps> = (props) => {
         tabIndex={tabIndex}
       >
         {copied
-          ? getNode(iconNodes[1], <CheckOutlined />, true)
-          : getNode(iconNodes[0], btnLoading ? <LoadingOutlined /> : <CopyOutlined />, true)}
+          ? getNode(iconNodes[1], <SueIcon icon={Check} />, true)
+          : getNode(iconNodes[0], btnLoading ? <SueIcon icon={Loader2} spin /> : <SueIcon icon={CopyIcon} />, true)}
       </button>
     </Tooltip>
   );

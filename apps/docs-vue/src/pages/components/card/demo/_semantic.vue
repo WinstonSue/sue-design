@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { EditOutlined, EllipsisOutlined, SettingOutlined } from '@sue/design-web-vue'
+
+import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 import { computed } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'
@@ -39,9 +40,9 @@ const semantics = computed(() => [
             >
           </template>
           <template #actions>
-            <SettingOutlined key="setting" />
-            <EditOutlined key="edit" />
-            <EllipsisOutlined key="ellipsis" />
+            <Settings key="setting" />
+            <Pencil key="edit" />
+            <Ellipsis key="ellipsis" />
           </template>
           <sue-card-meta
             title="Card Meta title"

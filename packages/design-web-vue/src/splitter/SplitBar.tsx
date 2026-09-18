@@ -1,6 +1,7 @@
+import { SueIcon } from '../_util/icon'
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
 import type { SplitterProps, SplitterSemanticDraggerClassNames } from './interface'
-import { DownOutlined, LeftOutlined, RightOutlined, UpOutlined } from '../_util/icons'
 import { clsx } from '../_util/core'
 import { computed, defineComponent, shallowRef, watch } from 'vue'
 import { getSlotPropsFnRun, toPropsRefs } from '../_util/tools.ts'
@@ -243,12 +244,12 @@ const SplitBar = defineComponent<SplitBarProps>(
         const startCustomize = collapsibleIconStart !== undefined
         const endCustomize = collapsibleIconEnd !== undefined
         if (vertical.value) {
-          startIcon = startCustomize ? collapsibleIconStart : <UpOutlined />
-          endIcon = endCustomize ? collapsibleIconEnd : <DownOutlined />
+          startIcon = startCustomize ? collapsibleIconStart : <SueIcon icon={ChevronUp} />
+          endIcon = endCustomize ? collapsibleIconEnd : <SueIcon icon={ChevronDown} />
         }
         else {
-          startIcon = startCustomize ? collapsibleIconStart : <LeftOutlined />
-          endIcon = endCustomize ? collapsibleIconEnd : <RightOutlined />
+          startIcon = startCustomize ? collapsibleIconStart : <SueIcon icon={ChevronLeft} />
+          endIcon = endCustomize ? collapsibleIconEnd : <SueIcon icon={ChevronRight} />
         }
         return [startIcon, endIcon, startCustomize, endCustomize]
       }

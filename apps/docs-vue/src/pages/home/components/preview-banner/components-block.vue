@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { AntDesignOutlined, CheckOutlined, CloseOutlined, DownOutlined } from '@sue/design-web-vue'
+
+import { Check, ChevronDown, Hexagon, X } from '@lucide/vue'
 import { message, Modal, theme, Tooltip } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
@@ -54,7 +55,7 @@ const checkboxOptions = computed(() => [
           <sue-dropdown :menu="{ items: dropdownItems }">
             <sue-button>
               <template #icon>
-                <DownOutlined />
+                <ChevronDown  />
               </template>
             </sue-button>
           </sue-dropdown>
@@ -106,7 +107,7 @@ const checkboxOptions = computed(() => [
       </sue-button>
       <sue-button class="ptg_20">
         <template #icon>
-          <AntDesignOutlined />
+          <Hexagon  />
         </template>
         {{ t('homePage.componentsBlock.icon') }}
       </sue-button>
@@ -119,10 +120,10 @@ const checkboxOptions = computed(() => [
           default-checked
         >
           <template #checkedChildren>
-            <CheckOutlined />
+            <Check  />
           </template>
           <template #unCheckedChildren>
-            <CloseOutlined />
+            <X  />
           </template>
         </sue-switch>
         <sue-checkbox-group

@@ -1,5 +1,6 @@
+import { CircleX } from 'lucide-react'
 import React, { useState } from 'react';
-import { CloseCircleFilled } from '@ant-design/icons';
+;
 import { warning } from '@rc-component/util';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
@@ -206,7 +207,7 @@ describe('RangePicker', () => {
       <RangePicker
         locale={enUS}
         value={[somePoint, somePoint]}
-        allowClear={{ clearIcon: <CloseCircleFilled /> }}
+        allowClear={{ clearIcon: <CircleX  /> }}
       />,
     );
     expect(getClearButton()).toBeTruthy();

@@ -8,12 +8,7 @@ Use `notification.useNotification` to get `contextHolder` with context accessibl
 
 ```vue
 <script setup lang="ts">
-import {
-  RadiusBottomleftOutlined,
-  RadiusBottomrightOutlined,
-  RadiusUpleftOutlined,
-  RadiusUprightOutlined,
-} from '@sue/design-web-vue'
+import { Radius } from '@lucide/vue'
 import { notification } from '@sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
@@ -48,13 +43,13 @@ function openNotification(placement: NotificationPlacement) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('topLeft')">
       <template #icon>
-        <RadiusUpleftOutlined />
+        <Radius />
       </template>
       topLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('topRight')">
       <template #icon>
-        <RadiusUprightOutlined />
+        <Radius />
       </template>
       topRight
     </sue-button>
@@ -63,13 +58,13 @@ function openNotification(placement: NotificationPlacement) {
   <sue-space>
     <sue-button type="primary" @click="openNotification('bottomLeft')">
       <template #icon>
-        <RadiusBottomleftOutlined />
+        <Radius />
       </template>
       bottomLeft
     </sue-button>
     <sue-button type="primary" @click="openNotification('bottomRight')">
       <template #icon>
-        <RadiusBottomrightOutlined />
+        <Radius />
       </template>
       bottomRight
     </sue-button>

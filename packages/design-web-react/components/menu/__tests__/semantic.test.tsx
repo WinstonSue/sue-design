@@ -1,5 +1,6 @@
+import { Mail } from 'lucide-react'
 import React from 'react';
-import { MailOutlined } from '@ant-design/icons';
+;
 import type { MenuProps } from '..';
 import Menu from '..';
 import { render } from '../../../tests/utils';
@@ -15,19 +16,19 @@ describe('Menu.Semantic', () => {
       {
         label: 'Navigation One',
         key: 'mail',
-        icon: <MailOutlined />,
+        icon: <Mail  />,
       },
       {
         key: 'SubMenu',
         label: 'Navigation One',
-        icon: <MailOutlined />,
+        icon: <Mail  />,
         children: [
           {
             key: 'g1',
             label: 'Item 1',
             type: 'group',
             children: [
-              { key: '1', label: 'Option 1', icon: <MailOutlined /> },
+              { key: '1', label: 'Option 1', icon: <Mail  /> },
               { key: '2', label: 'Option 2' },
             ],
           },

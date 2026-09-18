@@ -1,3 +1,4 @@
+import { LayoutGrid, Menu as MenuIcon } from '@lucide/vue'
 <docs lang="zh-CN">
 垂直方向。
 </docs>
@@ -7,11 +8,10 @@ Make it vertical.
 </docs>
 
 <script setup lang="ts">
-import { AppstoreOutlined, BarsOutlined } from '@sue/design-web-vue'
 
 const iconObj: Record<string, any> = {
-  List: BarsOutlined,
-  Kanban: AppstoreOutlined,
+  List: Menu,
+  Kanban: LayoutGrid,
 }
 </script>
 

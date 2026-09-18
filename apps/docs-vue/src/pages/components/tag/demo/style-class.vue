@@ -1,3 +1,4 @@
+import { CircleCheck, CircleX } from '@lucide/vue'
 <docs lang="zh-CN">
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tag 的[语义化结构](#semantic-dom)样式。
 </docs>
@@ -7,7 +8,6 @@ You can customize the [semantic dom](#semantic-dom) style of Tag by passing obje
 </docs>
 
 <script setup lang="ts">
-import { CheckCircleOutlined, CloseCircleOutlined } from '@sue/design-web-vue'
 
 const tagStyles = {
   root: {
@@ -71,7 +71,7 @@ const options2 = ['meet-student', 'thinkasany']
     <sue-flex gap="middle">
       <sue-tag :classes="{ root: 'custom-tag-root' }" :styles="tagStyles">
         <template #icon>
-          <CheckCircleOutlined />
+          <CircleCheck  />
         </template>
         Object
       </sue-tag>
@@ -81,7 +81,7 @@ const options2 = ['meet-student', 'thinkasany']
         :styles="filledTagStyles"
       >
         <template #icon>
-          <CloseCircleOutlined />
+          <CircleX  />
         </template>
         Function
       </sue-tag>

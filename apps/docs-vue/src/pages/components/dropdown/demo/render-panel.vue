@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SmileOutlined } from '@sue/design-web-vue'
 
+import { Smile } from '@lucide/vue'
 import { Dropdown } from '@sue/design-web-vue'
 import { h } from 'vue'
 
@@ -30,7 +30,7 @@ const menu = [
       },
       '2nd menu item (disabled)',
     ),
-    icon: () => h(SmileOutlined),
+    icon: () => h(Smile),
     disabled: true,
   },
   {

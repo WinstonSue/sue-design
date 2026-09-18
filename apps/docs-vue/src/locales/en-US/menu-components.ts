@@ -7,7 +7,6 @@ export default {
     general: 'General',
     button: 'Button',
     floatButton: 'FloatButton',
-    icon: 'Icon',
     editableText: 'EditableText',
     // Layout
     layoutGroup: 'Layout',

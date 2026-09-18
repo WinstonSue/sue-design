@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Button, message, Transfer } from '@sue/design-web-react';
-import { DoubleLeftOutlined, DoubleRightOutlined } from '@ant-design/icons';
+import { ChevronsLeft, ChevronsRight } from 'lucide-react';
 import type { TransferProps } from '@sue/design-web-react';
 
 interface RecordType {
@@ -89,7 +89,7 @@ const App: React.FC = () => {
           <Button
             key="to-right"
             type="primary"
-            icon={<DoubleRightOutlined />}
+            icon={<ChevronsRight />}
             loading={loadingRight}
             disabled={rightButtonDisabled}
             onClick={handleRightButtonClick}
@@ -100,7 +100,7 @@ const App: React.FC = () => {
           <Button
             key="to-left"
             type="primary"
-            icon={<DoubleLeftOutlined />}
+            icon={<ChevronsLeft />}
             loading={loadingLeft}
             disabled={leftButtonDisabled}
             onClick={handleLeftButtonClick}

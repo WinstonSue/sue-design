@@ -1,5 +1,6 @@
+import { CircleMinus, Plus } from 'lucide-react'
 import React from 'react';
-import { MinusCircleOutlined, PlusOutlined } from '@ant-design/icons';
+;
 import { Button, Form, Input, Space } from '@sue/design-web-react';
 
 const onFinish = (values: any) => {
@@ -25,7 +26,7 @@ const App: React.FC = () => (
                 <Form.Item noStyle name={[field.name, 'firstName']} rules={[{ required: true }]}>
                   <Input placeholder="First Name" />
                 </Form.Item>
-                <MinusCircleOutlined
+                <CircleMinus
                   onClick={() => {
                     remove(field.name);
                   }}
@@ -33,7 +34,7 @@ const App: React.FC = () => (
               </Space>
             ))}
             <Form.Item>
-              <Button type="dashed" onClick={() => add()} block icon={<PlusOutlined />}>
+              <Button type="dashed" onClick={() => add()} block icon={<Plus  />}>
                 Add field
               </Button>
             </Form.Item>

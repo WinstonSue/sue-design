@@ -1,6 +1,6 @@
 import type { ChangeEventHandler } from 'react';
 import React, { version as ReactVersion, useEffect, useRef, useState } from 'react';
-import { AlertFilled } from '@ant-design/icons';
+import { Bell } from 'lucide-react';
 import { createCache, extractStyle, StyleProvider } from '@ant-design/cssinjs';
 import { clsx } from 'clsx';
 import scrollIntoView from 'scroll-into-view-if-needed';
@@ -1670,7 +1670,7 @@ describe('Form', () => {
         </Form>,
       );
 
-      fireEvent.mouseEnter(container.querySelector('.anticon-question-circle')!);
+      fireEvent.mouseEnter(container.querySelector('.lucide-circle-help')!);
       await waitFakeTimer();
 
       expect(container.querySelector('.ant-tooltip-container')).toHaveTextContent('Bamboo');
@@ -1685,8 +1685,8 @@ describe('Form', () => {
         </Form>,
       );
 
-      fireEvent.mouseEnter(container.querySelector('.anticon-question-circle')!);
-      fireEvent.click(container.querySelector('.anticon-question-circle')!);
+      fireEvent.mouseEnter(container.querySelector('.lucide-circle-help')!);
+      fireEvent.click(container.querySelector('.lucide-circle-help')!);
       await waitFakeTimer();
 
       expect(container.querySelector('.ant-tooltip-container')).toHaveTextContent('Bamboo');
@@ -2298,7 +2298,7 @@ describe('Form', () => {
         <Form
           ref={formRef}
           feedbackIcons={() => ({
-            error: <AlertFilled id="custom-error-icon" />,
+            error: <Bell id="custom-error-icon" />,
           })}
         >
           <Form.Item
@@ -2319,7 +2319,7 @@ describe('Form', () => {
             name="name1"
             hasFeedback={{
               icons: () => ({
-                error: <AlertFilled id="custom-error-icon2" />,
+                error: <Bell id="custom-error-icon2" />,
               }),
             }}
             rules={[

@@ -1182,8 +1182,9 @@ const columns: TableProps['columns'] = [
 给函数 `clearFilters` 添加 `boolean` 类型参数 `closeDropdown`，是否关闭筛选菜单，默认为 `true`。添加 `boolean` 类型参数 `confirm`，清除筛选时是否提交已选项，默认 `true`。
 ```vue
 <script setup lang="ts">
+import { Search as SearchIcon } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { SearchOutlined } from '@sue/design-web-vue'
+
 import { h, nextTick, ref } from 'vue'
 
 interface DataType {
@@ -1294,7 +1295,7 @@ function getDataIndex(column: any): DataIndex | null {
 <template>
   <sue-table :columns="columns" :data-source="dataSource">
     <template #filterIcon="{ filtered }">
-      <SearchOutlined :style="{ color: filtered ? '#1677ff' : undefined }" />
+      <SearchIcon :style="{ color: filtered ? '#1677ff' : undefined }" />
     </template>
     <template #filterDropdown="{ column, setSelectedKeys, selectedKeys, confirm, clearFilters, close }">
       <template v-if="getDataIndex(column)">
@@ -2672,8 +2673,8 @@ const dataSource: DataType[] = [
 展示每行数据更详细的信息。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -2760,7 +2761,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -2797,7 +2798,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -2834,7 +2835,7 @@ const expandable = {
               <sue-dropdown :menu="{ items }">
                 <a>
                   More
-                  <DownOutlined />
+                  <ChevronDown  />
                 </a>
               </sue-dropdown>
             </sue-space>
@@ -3691,8 +3692,9 @@ const stylesFn: TableProps['styles'] = (info) => {
 选择不同配置组合查看效果。
 ```vue
 <script setup lang="ts">
+import { ChevronDown } from '@lucide/vue'
 import type { TableProps } from '@sue/design-web-vue'
-import { DownOutlined } from '@sue/design-web-vue'
+
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -3930,7 +3932,7 @@ function handleAction() {}
           <a @click.prevent="handleAction">
             <sue-space>
               More actions
-              <DownOutlined />
+              <ChevronDown  />
             </sue-space>
           </a>
         </sue-space>

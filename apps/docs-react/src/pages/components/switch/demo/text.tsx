@@ -1,5 +1,6 @@
+import { Check, Frown, Smile, X } from 'lucide-react'
 import React from 'react';
-import { CheckOutlined, CloseOutlined, FrownOutlined, SmileOutlined } from '@ant-design/icons';
+;
 import { Flex, Switch } from '@sue/design-web-react';
 
 const Demo: React.FC = () => (
@@ -8,20 +9,20 @@ const Demo: React.FC = () => (
     <Switch checkedChildren={1} unCheckedChildren={0} defaultChecked />
     <Switch
       defaultChecked
-      checkedChildren={<CheckOutlined />}
-      unCheckedChildren={<CloseOutlined />}
+      checkedChildren={<Check  />}
+      unCheckedChildren={<X  />}
     />
     <Switch
       defaultChecked
       checkedChildren={
         <Flex gap={4} justify="flex-start" align="center">
-          <SmileOutlined />
+          <Smile  />
           Happy
         </Flex>
       }
       unCheckedChildren={
         <Flex gap={4} justify="flex-start" align="center">
-          <FrownOutlined />
+          <Frown  />
           Sad
         </Flex>
       }

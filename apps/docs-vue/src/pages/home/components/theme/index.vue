@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { CheckOutlined, CopyOutlined } from '@sue/design-web-vue'
+
+import { Check, Copy as CopyIcon } from '@lucide/vue'
 import { message, theme } from '@sue/design-web-vue'
 import { createStyles } from 'antdv-style'
 import { storeToRefs } from 'pinia'
@@ -355,8 +356,8 @@ onBeforeUnmount(() => {
                     @click="(event) => handleCopyTheme(event, item.name)"
                   >
                     <template #icon>
-                      <CheckOutlined v-if="copiedName === item.name" />
-                      <CopyOutlined v-else />
+                      <Check v-if="copiedName === item.name" />
+                      <CopyIcon v-else />
                     </template>
                   </sue-button>
                 </sue-tooltip>

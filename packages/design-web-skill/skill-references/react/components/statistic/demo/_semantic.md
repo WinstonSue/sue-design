@@ -3,8 +3,9 @@
 ## Source
 
 ```tsx
+import { ArrowUp } from 'lucide-react'
 import React from 'react';
-import { ArrowUpOutlined } from '@ant-design/icons';
+;
 import { Statistic } from '@sue/design-web-react';
 import type { StatisticProps } from '@sue/design-web-react';
 
@@ -55,7 +56,7 @@ const BlockList: React.FC<StatisticProps> = (props) => {
             paddingInline: 8,
           },
         }}
-        prefix={<ArrowUpOutlined />}
+        prefix={<ArrowUp  />}
         suffix="%"
         {...props}
       />

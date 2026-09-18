@@ -1,5 +1,6 @@
+import { CircleX } from 'lucide-react'
 import React from 'react';
-import { CloseCircleOutlined } from '@ant-design/icons';
+;
 import { Flex, Tag } from '@sue/design-web-react';
 
 const App: React.FC = () => (
@@ -7,7 +8,7 @@ const App: React.FC = () => (
     <Tag closable closeIcon="Close">
       Tag1
     </Tag>
-    <Tag closable closeIcon={<CloseCircleOutlined />}>
+    <Tag closable closeIcon={<CircleX  />}>
       Tag2
     </Tag>
   </Flex>

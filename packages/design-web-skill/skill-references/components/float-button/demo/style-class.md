@@ -7,7 +7,7 @@
 ```vue
 <script setup lang="ts">
 import type { FloatButtonProps } from '@sue/design-web-vue'
-import { QuestionCircleOutlined } from '@sue/design-web-vue'
+import { CircleHelp } from '@lucide/vue'
 import { theme } from '@sue/design-web-vue'
 
 const { token } = theme.useToken()
@@ -56,7 +56,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
       :styles="stylesObject"
     >
       <template #icon>
-        <QuestionCircleOutlined />
+        <CircleHelp />
       </template>
     </sue-float-button>
   </sue-float-button-group>

@@ -154,7 +154,7 @@ const genTransferListStyle: GenerateStyle<TransferToken, CSSObject> = (token) =>
 
     [`${componentCls}-list`]: {
       '&-search': {
-        [`${iconCls}-search`]: {
+        [`${iconCls}`]: {
           color: colorTextDisabled,
         },
       },
