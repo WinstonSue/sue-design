@@ -1,6 +1,20 @@
 {
-  "agent": "cursor",
-  "model": "auto",
+  "agent": {
+    "name": "cursor",
+    "model": "auto"
+  },
+  "commit": {
+    "agent": {
+      "name": "cursor",
+      "model": "auto"
+    }
+  },
+  "review": {
+    "agent": {
+      "name": "claude",
+      "model": "deepseek-flash"
+    }
+  },
   "groups": [
     {
       "name": "sue-design",
