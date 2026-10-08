@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-vue",
   "type": "module",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Sue Design Vue3 Component Library",
   "author": {
     "email": "aibayanyu@gamil.com",
@@ -183,6 +183,7 @@
     "@ant-design/fast-color": "^3.0.1",
     "@lucide/vue": "catalog:prod",
     "@sue/cssinjs": "workspace:^",
+    "@sue/design-spec": "workspace:^",
     "@vueuse/core": "^10.11.1",
     "dayjs": "^1.11.21",
     "es-toolkit": "^1.49.0",

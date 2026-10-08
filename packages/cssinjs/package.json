@@ -1,8 +1,8 @@
 {
   "name": "@sue/cssinjs",
   "type": "module",
-  "version": "0.0.1",
-  "description": "cssinjs solution for ant-design-vue",
+  "version": "0.0.6",
+  "description": "cssinjs solution for @sue/design-web-vue",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",

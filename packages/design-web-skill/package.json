@@ -1,6 +1,6 @@
 {
   "name": "@sue/design-web-skill",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Sue Design Web skills：Vue3 TSX 与 React 执行策略及组件 API 资料库",
   "type": "module",
   "bin": {
@@ -34,8 +34,8 @@
     "skill-references"
   ],
   "peerDependencies": {
-    "@sue/design-web-react": ">=0.0.3-beta.1",
-    "@sue/design-web-vue": ">=0.0.3-beta.1"
+    "@sue/design-web-react": "workspace:>=0.0.3-beta.1",
+    "@sue/design-web-vue": "workspace:>=0.0.3-beta.1"
   },
   "peerDependenciesMeta": {
     "@sue/design-web-react": {

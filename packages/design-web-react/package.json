@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-react",
   "type": "module",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Sue Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [
@@ -159,6 +159,7 @@
     "@rc-component/trigger": "^3.10.1",
     "@rc-component/upload": "~1.1.1",
     "@rc-component/util": "^1.12.0",
+    "@sue/design-spec": "workspace:^",
     "clsx": "^2.1.1",
     "dayjs": "catalog:prod",
     "lucide-react": "catalog:prod",
