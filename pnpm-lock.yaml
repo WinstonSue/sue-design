@@ -217,8 +217,8 @@ importers:
         specifier: ^20.12.7
         version: 20.19.41
       '@ylib/code-task-manager':
-        specifier: ^1.0.3
-        version: 1.0.3
+        specifier: ^1.0.6
+        version: 1.0.6
       tinyglobby:
         specifier: ^0.2.17
         version: 0.2.17
@@ -3504,8 +3504,8 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
-  '@ylib/code-task-manager@1.0.3':
-    resolution: {integrity: sha512-VYkGthCS+hmGDCURvS3XRe/qqVmFRLhIu9TSGmDiI3/lx8rmBvPXy+RsN1xXvgreAG07d1xOsJQxIAiu+Njyrw==, tarball: https://packages.aliyun.com/6141c43fdd62cdb60fbbdbda/npm/npm-registry/@ylib/code-task-manager/-/@ylib/code-task-manager-1.0.3.tgz}
+  '@ylib/code-task-manager@1.0.6':
+    resolution: {integrity: sha512-0cv0+hXDqtoj/ylKT468MR+V3Ux2sM5SmDNDuAXru7uGgbrpSvRflUmZW7AIzOx3n+ODcTozIA7JxPlzIQc4xA==, tarball: https://packages.aliyun.com/6141c43fdd62cdb60fbbdbda/npm/npm-registry/@ylib/code-task-manager/-/@ylib/code-task-manager-1.0.6.tgz}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -8140,7 +8140,7 @@ snapshots:
     dependencies:
       vue: 3.5.38(typescript@5.9.3)
 
-  '@ylib/code-task-manager@1.0.3':
+  '@ylib/code-task-manager@1.0.6':
     dependencies:
       tinyglobby: 0.2.17
 

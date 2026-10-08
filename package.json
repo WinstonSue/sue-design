@@ -31,7 +31,7 @@
     "code-task": "code-task"
   },
   "devDependencies": {
-    "@ylib/code-task-manager": "^1.0.3",
+    "@ylib/code-task-manager": "^1.0.6",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/node": "^20.12.7",
     "tinyglobby": "^0.2.17",
