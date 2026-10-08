@@ -1,8 +1,0 @@
-{
-  "packages": [
-    "@sue/design-web-vue",
-    "@sue/design-web-react",
-    "@sue/design-web-scenarios",
-    "@sue/design-web-skill"
-  ]
-}

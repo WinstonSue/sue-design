@@ -1,0 +1,17 @@
+{
+  "agent": "cursor",
+  "model": "auto",
+  "groups": [
+    {
+      "name": "sue-design",
+      "packages": [
+        "@sue/design-spec",
+        "@sue/cssinjs",
+        "@sue/design-web-vue",
+        "@sue/design-web-react",
+        "@sue/design-web-scenarios",
+        "@sue/design-web-skill"
+      ]
+    }
+  ]
+}

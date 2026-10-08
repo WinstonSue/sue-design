@@ -26,11 +26,12 @@
     "docs-vue:preview": "pnpm --filter docs-vue preview",
     "docs-react:dev": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react dev",
     "docs-react:build": "pnpm --filter @sue/design-web-react run build:style && pnpm --filter docs-react build",
-    "build:packages": "ylib-npm-publish build",
-    "publish:packages": "ylib-npm-publish publish"
+    "build:packages": "code-task build",
+    "publish:packages": "code-task publish",
+    "code-task": "code-task"
   },
   "devDependencies": {
-    "@ylib/npm-publish": "workspace:^",
+    "@ylib/code-task-manager": "^1.0.3",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/node": "^20.12.7",
     "tinyglobby": "^0.2.17",
