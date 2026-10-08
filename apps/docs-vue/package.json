@@ -21,7 +21,7 @@
     "@sue/cssinjs": "workspace:^",
     "@sue/design-spec": "workspace:^",
     "@sue/design-web-vue": "workspace:^",
-    "antdv-style": "workspace:^",
+    "@sue/design-web-style": "workspace:^",
     "dayjs": "catalog:prod",
     "es-toolkit": "catalog:prod",
     "flexsearch": "catalog:",

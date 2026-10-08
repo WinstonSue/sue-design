@@ -21,11 +21,11 @@ interface StyleUtils {
   stylish: Record<string, string>
 }
 
-const STYLE_KEY = 'data-antdv-style-key'
+const STYLE_KEY = 'data-sue-style-key'
 const styleCache = new Map<string, string>()
 let styleId = 0
 
-const ThemeProviderSymbol = Symbol('AntdvStyleThemeProvider')
+const ThemeProviderSymbol = Symbol('SueStyleThemeProvider')
 
 export const cx = (...classNames: ClassName[]) => {
   return classNames
@@ -124,7 +124,7 @@ function css(...styles: CSSInterpolation[]) {
   if (cached)
     return cached
 
-  const className = `antdv-style-${++styleId}`
+  const className = `sue-style-${++styleId}`
   const selector = `.${className}`
   const cssText = wrapSelector(selector, `${selector}{${body}}`)
   updateCSS(cssText, className, { mark: STYLE_KEY })
@@ -188,7 +188,7 @@ export const ThemeProvider: Component = defineComponent({
 
 export const StyleProvider = ThemeProvider
 export const keyframes = css
-export const injectGlobal = (style: CSSInterpolation) => updateCSS(serializeStyle(style), `antdv-style-global-${++styleId}`, { mark: STYLE_KEY })
+export const injectGlobal = (style: CSSInterpolation) => updateCSS(serializeStyle(style), `sue-style-global-${++styleId}`, { mark: STYLE_KEY })
 export const cssVarPrefix = 'sue'
 export const useTheme = () => theme.useToken().token
 export const useAntdToken = useTheme
